@@ -1,0 +1,203 @@
+.class public final Lo4/a;
+.super Lo4/f;
+.source "CheckBoxWrapper.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lo4/a$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lo4/f<",
+        "Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\u0008\u0006\u0018\u0000 \u000f2\u0008\u0012\u0004\u0012\u00020\u00020\u0001:\u0001\u0010B=\u0008\u0002\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0014\u0010\u0008\u001a\u0010\u0012\u0004\u0012\u00020\u0006\u0012\u0006\u0012\u0004\u0018\u00010\u00070\u0005\u0012\u0006\u0010\t\u001a\u00020\u0006\u0012\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u00020\u000b0\n\u00a2\u0006\u0004\u0008\r\u0010\u000e\u00a8\u0006\u0011"
+    }
+    d2 = {
+        "Lo4/a;",
+        "Lo4/f;",
+        "Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox;",
+        "Landroid/content/res/TypedArray;",
+        "attrs",
+        "Lkotlin/Function1;",
+        "",
+        "Landroid/view/View;",
+        "findViewById",
+        "drawableIdRes",
+        "Lkotlin/Function0;",
+        "",
+        "getParentEnabled",
+        "<init>",
+        "(Landroid/content/res/TypedArray;Lkotlin/jvm/functions/Function1;ILB6/a;)V",
+        "z",
+        "a",
+        "common_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+.end annotation
+
+
+# static fields
+.field public static final z:Lo4/a$a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lo4/a$a;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lo4/a$a;-><init>(Lkotlin/jvm/internal/h;)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lo4/a;->z:Lo4/a$a;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/res/TypedArray;Lkotlin/jvm/functions/Function1;ILB6/a;)V
+    .locals 19
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/res/TypedArray;",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Ljava/lang/Integer;",
+            "+",
+            "Landroid/view/View;",
+            ">;I",
+            "LB6/a<",
+            "Ljava/lang/Boolean;",
+            ">;)V"
+        }
+    .end annotation
+
+    move-object/from16 v0, p1
+
+    .line 2
+    sget v1, Ll2/i;->W4:I
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result v5
+
+    .line 3
+    sget v6, Ll2/e;->g:I
+
+    .line 4
+    sget v1, Ll2/i;->T4:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 5
+    sget v7, Ll2/e;->h:I
+
+    .line 6
+    sget v1, Ll2/i;->Q4:I
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v9
+
+    .line 7
+    sget v1, Ll2/i;->R4:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v10
+
+    .line 8
+    sget v1, Ll2/i;->P4:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v11
+
+    .line 9
+    sget v1, Ll2/i;->O4:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v12
+
+    .line 10
+    sget v1, Ll2/i;->V4:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result v13
+
+    .line 11
+    sget v1, Ll2/i;->N4:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v14
+
+    .line 12
+    sget v1, Ll2/i;->U4:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v15
+
+    .line 13
+    sget v1, Ll2/i;->S4:I
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+
+    move-result v16
+
+    move-object/from16 v3, p0
+
+    move/from16 v4, p3
+
+    move-object/from16 v17, p2
+
+    move-object/from16 v18, p4
+
+    .line 14
+    invoke-direct/range {v3 .. v18}, Lo4/f;-><init>(IZIILjava/lang/String;IIIIILandroid/graphics/drawable/Drawable;IILkotlin/jvm/functions/Function1;LB6/a;)V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Landroid/content/res/TypedArray;Lkotlin/jvm/functions/Function1;ILB6/a;Lkotlin/jvm/internal/h;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3, p4}, Lo4/a;-><init>(Landroid/content/res/TypedArray;Lkotlin/jvm/functions/Function1;ILB6/a;)V
+
+    return-void
+.end method

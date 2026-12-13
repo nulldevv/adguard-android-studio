@@ -1,18 +1,48 @@
-dependencies {
-    // ABI only. Implementations are already present in prebuilt/dex.
-    compileOnly files('prebuilt/headers.jar')
-}
 android.sourceSets.main.java.srcDir(rootProject.file('shared/src/main/java'))
 
-// AGP 9.5.2 packaging. Use D8 for the Java sources. The original DEX partition
-// provides its own Android compatibility types, so omit duplicate platform stubs.
+configurations { headerGenerator }
+def headers = layout.buildDirectory.file('generated/compileOnly/headers.jar')
+def sourceIndex = file('sources.tsv')
+def headerTool = rootProject.file('tools/Headers.java')
+def headerTask = tasks.register('generateSmaliHeaders', Exec) {
+    group = 'build'
+    inputs.files(headerTool, sourceIndex, file('headers.txt'), configurations.headerGenerator)
+    inputs.files(fileTree('src/main') { include 'smali*/**/*.smali' })
+    outputs.file(headers)
+    doFirst {
+        commandLine new File(System.getProperty('java.home'), 'bin/java'), '-Dfile.encoding=UTF-8',
+            '-cp', configurations.headerGenerator.asPath, headerTool, projectDir, headers.get().asFile
+    }
+}
+dependencies {
+    headerGenerator 'org.ow2.asm:asm:9.9'
+    compileOnly files(headers).builtBy(headerTask)
+}
+
+def jarFile = rootProject.file('tools/apktool.jar')
+def assembler = rootProject.file('tools/AssembleSmali.java')
+def dexDir = layout.buildDirectory.dir('generated/smali')
+def builds = ['', '2', '3'].collect { suffix ->
+    def folder = file('src/main/smali' + (suffix ? '_classes' + suffix : ''))
+    def dex = dexDir.get().file("classes${suffix}.dex").asFile
+    tasks.register("compileSmali${suffix ?: '1'}", Exec) {
+        group = 'build'
+        inputs.dir(folder)
+        inputs.files(jarFile, assembler)
+        outputs.file(dex)
+        commandLine new File(System.getProperty('java.home'), 'bin/java'), '-Xmx1100m', '-XX:ActiveProcessorCount=3', '-Dfile.encoding=UTF-8',
+            '-cp', jarFile, assembler, folder, dex, '28'
+    }
+}
+
+// Register after AGP has added its normal DEX inputs. The recovered code already
+// contains the compatibility classes it uses, so D8 global stubs would collide.
 afterEvaluate {
     ['Debug', 'Release'].each { variant ->
         tasks.named("package${variant}").configure {
-            def fromPlugin = project.files(dexFolders.from.toList())
-            dexFolders.setFrom(project.file('prebuilt/dex'), fromPlugin.filter {
-                !it.absolutePath.contains('global_synthetics_dex')
-            })
+            dependsOn builds
+            def agpDex = project.files(dexFolders.from.toList())
+            dexFolders.setFrom(dexDir, agpDex.filter { !it.absolutePath.contains('global_synthetics_dex') })
         }
     }
 }

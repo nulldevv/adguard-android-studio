@@ -78,22 +78,63 @@ class Dex:
                     yield self.member(self.u32(92 if group >= 2 else 84) + idx * 8, group >= 2)
 
 
+def descriptor(name):
+    return ('L' + name.replace('.', '/') + ';').encode()
+
+
+def check_inputs():
+    # Build outputs are allowed only in build directories. Check tools as well:
+    # a JAR used by the project must never contain an embedded DEX or APK.
+    import os
+    for folder, dirs, files in os.walk(ROOT):
+        path = Path(folder)
+        dirs[:] = [d for d in dirs if d not in {'.git', '.gradle', '.idea', '.kotlin'}]
+        if path in (ROOT, ROOT / 'mobile', ROOT / 'tv'):
+            dirs[:] = [d for d in dirs if d != 'build']
+        for filename in files:
+            file = path / filename
+            suffix = file.suffix.lower()
+            require(suffix not in {'.dex', '.apk', '.class', '.aar'}, f'Compiled input: {file}')
+            if suffix == '.jar':
+                require(file.relative_to(ROOT).as_posix() in {
+                    'tools/apktool.jar', 'gradle/wrapper/gradle-wrapper.jar'
+                }, f'Unexpected JAR: {file}')
+                with ZipFile(file) as jar:
+                    require(not any(n.lower().endswith(('.dex', '.apk')) for n in jar.namelist()),
+                            f'Embedded Android binary: {file}')
+
+
 def check(tag):
     module = ROOT / tag
-    library = module / 'prebuilt'
-    manifest = (library / 'migrated.txt').read_text(encoding='utf8').splitlines()
-    owned = {('L' + name.replace('.', '/') + ';').encode() for name in manifest}
-    sources = set()
-    for root in [ROOT / 'shared/src/main/java', module / 'src/main/java']:
-        for path in root.rglob('*.java'):
-            sources.add(('L' + path.relative_to(root).with_suffix('').as_posix() + ';').encode())
-    require(owned and sources == {k for k in owned if b'$' not in k}, 'Source list differs from migrated types')
-    files = sorted((library / 'dex').glob('*.dex'))
-    require(len(files) == 3, 'Expected three runtime partitions')
+    rows = (module / 'sources.tsv').read_text(encoding='utf8').splitlines()[1:]
+    owned, assembly, java_files = set(), set(), set()
+    for row in rows:
+        name, _, source = row.split('\t')
+        typ = descriptor(name)
+        require(typ not in owned and typ not in assembly, f'Duplicate source mapping: {name}')
+        if source.endswith('.java'):
+            owned.add(typ)
+            java_files.add(source)
+            require(name.split('$', 1)[0].replace('.', '/') + '.java' == source.split('main/java/')[1],
+                    f'Invalid Java mapping: {name}')
+        else:
+            require(source.endswith('.smali'), f'Invalid Smali mapping: {name}')
+            assembly.add(typ)
+    expected_java = {f.relative_to(module).as_posix() for f in (module / 'src/main/java').rglob('*.java')}
+    expected_java.update('../' + f.relative_to(ROOT).as_posix()
+                         for f in (ROOT / 'shared/src/main/java').rglob('*.java'))
+    require(expected_java == java_files, f'Java source list mismatch: {expected_java ^ java_files}')
+    expected_smali = {f.relative_to(module).as_posix() for f in (module / 'src/main').glob('smali*/**/*.smali')}
+    listed_smali = {row.split('\t')[2] for row in rows if row.endswith('.smali')}
+    require(expected_smali == listed_smali and len(expected_smali) == len(assembly),
+            f'Smali source list mismatch: {expected_smali ^ listed_smali}')
+    files = sorted((module / 'build/generated/smali').glob('classes*.dex'))
+    require(len(files) == 3, 'Build the three Smali partitions with assembleDebug first')
     blobs = {hashlib.sha256(f.read_bytes()).digest() for f in files}
     apk = module / 'build/outputs/apk/debug' / (tag + '-debug.apk')
-    seen, compiled, declared, refs = set(), set(), set(), set()
+    seen, compiled, assembled, declared, refs = set(), set(), set(), set(), set()
     with ZipFile(apk) as z:
+        require(z.testzip() is None, f'Bad APK checksum: {apk}')
         for name in z.namelist():
             if not re.fullmatch(r'classes[0-9]*\.dex', name):
                 continue
@@ -104,18 +145,20 @@ def check(tag):
             digest = hashlib.sha256(data).digest()
             if digest in blobs:
                 blobs.remove(digest)
-                require(owned.isdisjoint(dex.classes), 'Java type in prebuilt DEX')
+                assembled.update(dex.classes)
                 refs.update(dex.references(owned))
             else:
                 compiled.update(dex.classes)
                 declared.update(dex.declarations(owned))
-    require(not blobs, 'Runtime partition missing from APK')
+    require(not blobs, 'Smali partition missing from APK')
+    require(assembled == assembly, f'Incorrect assembly output: {assembled ^ assembly}')
     require(owned <= compiled, f'Missing Java types: {owned - compiled}')
     require(refs <= declared, f'Missing members: {refs - declared}')
-    print(f'{tag}: {len(sources)} Java files, {len(owned)} migrated types, '
-          f'{len(refs)} resolved cross-references, {len(seen)} total types')
+    print(f'{tag}: {len(java_files)} Java files, {len(owned)} Java types, {len(assembly)} Smali types, '
+          f'{len(refs)} cross-references, {len(seen)} total types')
 
 
 if __name__ == '__main__':
+    check_inputs()
     for module in ('mobile', 'tv'):
         check(module)

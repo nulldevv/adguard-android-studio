@@ -1,4 +1,4 @@
-param([switch] $Offline)
+param([switch] $Offline, [switch] $Clean, [switch] $Check)
 $ErrorActionPreference = 'Stop'
 $studioJdk = Join-Path $env:ProgramFiles 'Android\Android Studio\jbr'
 if (Test-Path -LiteralPath "$studioJdk\bin\java.exe") { $env:JAVA_HOME = $studioJdk }
@@ -10,5 +10,13 @@ if (!(Test-Path -LiteralPath $aapt)) { throw "Missing Android SDK Build Tools 36
 $env:ANDROID_HOME = $sdk
 $flags = @("-Pandroid.aapt2FromMavenOverride=$aapt", '--console=plain')
 if ($Offline) { $flags += '--offline' }
-& "$PSScriptRoot\gradlew.bat" -p $PSScriptRoot @flags :mobile:assembleDebug :tv:assembleDebug
+$tasks = @()
+if ($Clean) { $tasks += 'clean' }
+if ($Check) { $tasks += @(':mobile:checkSource', ':tv:checkSource') }
+$tasks += @(':mobile:assembleDebug', ':tv:assembleDebug')
+& "$PSScriptRoot\gradlew.bat" -p $PSScriptRoot @flags @tasks
 if ($LASTEXITCODE -ne 0) { throw "Gradle exited with $LASTEXITCODE" }
+if ($Check) {
+    & python "$PSScriptRoot\tools\check_apk.py"
+    if ($LASTEXITCODE -ne 0) { throw "APK checks failed with $LASTEXITCODE" }
+}

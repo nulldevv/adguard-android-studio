@@ -1,0 +1,116 @@
+.class public final LA8/g$e$a;
+.super Lkotlin/jvm/internal/r;
+.source "AbstractTypeConstructor.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LA8/g$e;->a(LA8/g$b;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/r;",
+        "Lkotlin/jvm/functions/Function1<",
+        "LA8/h0;",
+        "Ljava/lang/Iterable<",
+        "+",
+        "LA8/G;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic e:LA8/g;
+
+
+# direct methods
+.method public constructor <init>(LA8/g;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, LA8/g$e$a;->e:LA8/g;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x1
+
+    .line 4
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/r;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(LA8/h0;)Ljava/lang/Iterable;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LA8/h0;",
+            ")",
+            "Ljava/lang/Iterable<",
+            "LA8/G;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "it"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LA8/g$e$a;->e:LA8/g;
+
+    .line 7
+    .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    invoke-static {v0, p1, v1}, LA8/g;->f(LA8/g;LA8/h0;Z)Ljava/util/Collection;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, LA8/h0;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, LA8/g$e$a;->a(LA8/h0;)Ljava/lang/Iterable;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method

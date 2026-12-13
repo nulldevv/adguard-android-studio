@@ -1,0 +1,67 @@
+.class public final Lio/sentry/B0;
+.super Ljava/lang/Object;
+.source "NoOpReplayBreadcrumbConverter.java"
+
+# interfaces
+.implements Lio/sentry/Y0;
+
+
+# static fields
+.field public static final a:Lio/sentry/B0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lio/sentry/B0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lio/sentry/B0;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lio/sentry/B0;->a:Lio/sentry/B0;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static b()Lio/sentry/B0;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lio/sentry/B0;->a:Lio/sentry/B0;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public a(Lio/sentry/e;)Lio/sentry/rrweb/b;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return-object p1
+.end method

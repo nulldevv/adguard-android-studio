@@ -1,61 +1,60 @@
-# AdGuard для Android и Android TV 4.16.2
+# AdGuard 4.16.2 для Android и Android TV
 
-Неофициальная частичная реконструкция двух APK для Android Studio. Gradle компилирует 133 уникальных Java-файла, из них 74 общих. Большая часть приложения, включая базовые классы экранов и сторонние зависимости, пока остаётся в DEX. Нативное ядро поставляется в виде библиотек `.so`. Оригинальный проект на Kotlin и C++ целиком не восстановлен.
+Неофициальная реконструкция двух приложений для Android Studio. Оба APK собираются **без готовых DEX**. Gradle компилирует Java через javac и D8, остальные классы собирает из текстовых файлов Smali. Исходные APK для сборки не нужны.
 
-| Модуль | Java-файлы с учётом общих | Типы из Java, включая вложенные | Типы в готовых DEX |
-| --- | ---: | ---: | ---: |
-| [mobile](mobile/src/main/java/com/adguard) | 104 | [249](mobile/prebuilt/migrated.txt) | [28 499](mobile/prebuilt/runtime.tsv) |
-| [tv](tv/src/main/java/com/adguard) | 103 | [246](tv/prebuilt/migrated.txt) | [19 866](tv/prebuilt/runtime.tsv) |
+Перенос на Java продолжается. В проекте 195 Java-файлов приложения, из них 74 общих. Большая часть кода пока представлена на Smali. Нативное ядро и другие библиотеки `.so` сохранены в двоичном виде для четырёх архитектур. Оригинальные исходники Kotlin и C++ полностью не восстановлены.
 
-## Где менять код
+| Модуль | Файлы Java, включая общие | Классы из Java с вложенными | Классы из Smali | Всего исходных классов |
+| --- | ---: | ---: | ---: | ---: |
+| [Телефон](mobile/sources.tsv) | 140 | 287 | 28 461 | 28 748 |
+| [Android TV](tv/sources.tsv) | 129 | 274 | 19 838 | 20 112 |
 
-- В [SplashActivity для телефона](mobile/src/main/java/com/adguard/android/ui/activity/SplashActivity.java) есть проверка запуска с рабочего стола и переход к обновлениям. У [ТВ](tv/src/main/java/com/adguard/android/ui/activity/SplashActivity.java) своя реализация.
-- В [общей части](shared/src/main/java/com/adguard) находятся Java-обёртки CoreLibs, обработчики событий прокси, модели DNS и фильтров.
-- [DnsProxy](mobile/src/main/java/com/adguard/dnslibs/proxy/DnsProxy.java), [группы фильтров](mobile/src/main/java/com/adguard/android/model/filter/FilterGroup.java) и [настройки](mobile/src/main/java/com/adguard/android/storage) содержат ссылки на классы конкретной сборки. В модуле TV для них есть отдельные файлы.
-- В каждом модуле лежат манифест, ресурсы и таблица `src/main/stable-ids.txt`. Готовый код обращается к ресурсам по числовым ID, поэтому при редактировании важно их сохранять.
-
-В `prebuilt/runtime.tsv` можно найти класс по имени исходного файла, если оно сохранилось в APK. Предыдущую реконструкцию со Smali и справочной декомпиляцией можно открыть в [истории проекта](https://github.com/nulldevv/adguard-android-studio/tree/42edbea652b3cc194b39837cd35c2f4baca11312).
+В каждом модуле файл `sources.tsv` связывает имя класса в APK, исходное имя файла из отладочных данных и путь в проекте. В таблице учтены и сторонние зависимости. При сборке Android Gradle Plugin дополнительно создаёт классы ресурсов.
 
 ## Сборка
 
-Откройте корень проекта в Android Studio. Для сборки нужны JDK 21, Android SDK Platform 36 и Build Tools 36.0.0. Укажите путь к SDK через `ANDROID_HOME` или `local.properties`. При первом запуске Gradle загружает зависимости. Оригинальные APK, Apktool и JADX для сборки не нужны.
+Откройте корень проекта в Android Studio. Потребуются JDK 21, Android SDK Platform 36 и Build Tools 36.0.0. Укажите путь к SDK через `ANDROID_HOME` или `local.properties`. На Windows скрипт также проверяет стандартные пути Android Studio и SDK. Для первой загрузки зависимостей Gradle нужен интернет.
 
-В Windows с установленной Android Studio можно запустить из PowerShell
+Для обычной сборки в PowerShell выполните
 
 ```powershell
 .\assemble.ps1
 ```
 
-С заполненным кешем доступен параметр `-Offline`. Для прямого запуска Gradle используйте `.\gradlew.bat :mobile:assembleDebug :tv:assembleDebug` в Windows или `./gradlew :mobile:assembleDebug :tv:assembleDebug` в Linux и macOS.
+Для чистой сборки с проверками понадобится Python 3.10 или новее. С заполненным кешем Gradle можно добавить параметр `-Offline`.
 
-| Вариант | Результат |
+```powershell
+.\assemble.ps1 -Clean -Check
+```
+
+В Linux и macOS используйте Gradle Wrapper. На Windows эти же задачи доступны через `.\gradlew.bat`.
+
+```sh
+./gradlew clean :mobile:checkSource :tv:checkSource :mobile:assembleDebug :tv:assembleDebug
+python3 tools/check_apk.py
+```
+
+| Вариант | APK |
 | --- | --- |
 | Телефон | `mobile/build/outputs/apk/debug/mobile-debug.apk` |
 | Android TV | `tv/build/outputs/apk/debug/tv-debug.apk` |
 
-Обе сборки используют пакет `com.adguard.android` и локальную отладочную подпись. Для проверки подойдут отдельные эмуляторы с Android 9 или новее. Обновить официальную установку этим APK нельзя.
+Обе сборки используют имя пакета `com.adguard.android` и локальную отладочную подпись. Установить их одновременно в один профиль нельзя. Для тестов подойдут отдельные эмуляторы с Android 9 или новее. Отладочный ключ не позволяет обновить официальную установку.
 
-## Проверки
+## Где менять код
 
-Запустите после сборки из корня проекта с JDK 21 и Python 3.10+.
+- Запуск приложения, настройка WorkManager и события жизненного цикла находятся в [AdguardApplication для телефона](mobile/src/main/java/com/adguard/android/AdguardApplication.java) и [для ТВ](tv/src/main/java/com/adguard/android/AdguardApplication.java).
+- [Экраны телефона](mobile/src/main/java/com/adguard/android/ui/activity) включают запуск приватного браузера из ярлыка и начальную настройку браузера. В [экранах ТВ](tv/src/main/java/com/adguard/android/ui/activity/tv) можно менять навигацию при знакомстве с приложением, входе и отправке журналов.
+- В [общих исходниках](shared/src/main/java/com/adguard) находятся Java-обёртки CoreLibs, модели DNS, настройки и обработчики событий прокси.
+- [Группы фильтров](mobile/src/main/java/com/adguard/android/model/filter/FilterGroup.java), [темы и настройки](mobile/src/main/java/com/adguard/android/storage) и [DnsProxy](mobile/src/main/java/com/adguard/dnslibs/proxy/DnsProxy.java) используют зависимости конкретной версии. В модуле ТВ есть отдельные реализации.
+- В обоих модулях таблицы `src/main/stable-ids.txt` сохраняют числовые ID ресурсов. В [мобильной](mobile/src/main/java/e) и [телевизионной](tv/src/main/java/e) версиях Java-классы связывают старые имена полей с ресурсами `R`.
 
-```powershell
-.\gradlew.bat :mobile:checkSource :tv:checkSource
-python tools/check_apk.py
-```
+## Как собираются классы
 
-[SourceChecks.java](tools/SourceChecks.java) выполняет по 24 проверки на JVM, в том числе для настроек DNS, фильтров и статусов запросов. [check_apk.py](tools/check_apk.py) сверяет наборы классов в APK, выявляет дубли и проверяет прямые ссылки из готовых DEX на перенесённые методы и поля. Эти проверки не покрывают вызовы через рефлексию и JNI. Запуск на устройстве пока не проверен.
+[Сценарий Gradle](runtime.gradle) запускает [Headers.java](tools/Headers.java), который читает объявления Smali из списка `headers.txt` и их базовые типы. Сгенерированный `build/generated/compileOnly/headers.jar` нужен только javac. В APK попадают настоящие реализации, которые [AssembleSmali.java](tools/AssembleSmali.java) собирает с помощью библиотеки из Apktool 3.0.3. При обновлении Android Gradle Plugin проверьте настройку упаковки DEX в `runtime.gradle`.
 
-## Как перенести ещё один класс в Java
+При переносе очередного класса сохраните нужные имена и сигнатуры, замените соответствующие файлы Smali реализацией на Java и обновите пути в `sources.tsv`, включая вложенные классы. Добавьте в `headers.txt` новые зависимости от Smali и уберите перенесённые типы. Для общего кода обновите оба модуля.
 
-1. Добавьте реализацию в `src/main/java` нужного модуля или в `shared/src/main/java`. Сохраните имена и сигнатуры, которые использует байткод, включая вложенные типы.
-2. Внесите новые зависимости от готовых классов в `headers.txt` модуля. [Prepare.java](tools/Prepare.java) генерирует из них `prebuilt/headers.jar`. Он подключён через `compileOnly` и не включается в APK.
-3. Пересоздайте разделы DEX из соответствующих оригинальных APK 4.16.2. Для этого шага нужен JAR из дистрибутива JADX 1.5.7. Пути в примере замените на локальные.
+## Границы проверок
 
-```powershell
-$jadx = 'C:\jadx\lib\jadx-1.5.7-all.jar'
-java -cp $jadx tools\Prepare.java 'C:\apk\adguard-4.16.2.apk' mobile
-java -cp $jadx tools\Prepare.java 'C:\apk\adguard-tv-4.16.2.apk' tv
-```
-
-4. Повторите сборку и проверки. В [runtime.gradle](runtime.gradle) настроена упаковка DEX для Android Gradle Plugin 9.5.2. При обновлении плагина перепроверьте состав APK.
+[SourceChecks.java](tools/SourceChecks.java) выполняет по 24 проверки логики DNS, фильтров и статусов запросов на JVM. [check_apk.py](tools/check_apk.py) проверяет отсутствие готовых DEX во входных файлах, состав каждого раздела APK, дубли классов и прямые ссылки из Smali на поля и методы Java. Проверки не покрывают поведение на устройстве, рефлексию и вызовы через JNI.

@@ -1,0 +1,546 @@
+.class public final Lcom/adguard/flm/protobuf/EntityNotFound;
+.super Lcom/squareup/wire/m;
+.source "EntityNotFound.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/adguard/flm/protobuf/EntityNotFound$Companion;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u00008\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0001\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0002\u0008\u0002\n\u0002\u0010\u000e\n\u0002\u0008\t\u0018\u0000 \u001b2\u000e\u0012\u0004\u0012\u00020\u0000\u0012\u0004\u0012\u00020\u00020\u0001:\u0001\u001bB\u001b\u0012\u0008\u0008\u0002\u0010\u0004\u001a\u00020\u0003\u0012\u0008\u0008\u0002\u0010\u0006\u001a\u00020\u0005\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J\u000f\u0010\t\u001a\u00020\u0002H\u0017\u00a2\u0006\u0004\u0008\t\u0010\nJ\u001a\u0010\u000e\u001a\u00020\r2\u0008\u0010\u000c\u001a\u0004\u0018\u00010\u000bH\u0096\u0002\u00a2\u0006\u0004\u0008\u000e\u0010\u000fJ\u000f\u0010\u0011\u001a\u00020\u0010H\u0016\u00a2\u0006\u0004\u0008\u0011\u0010\u0012J\u000f\u0010\u0014\u001a\u00020\u0013H\u0016\u00a2\u0006\u0004\u0008\u0014\u0010\u0015J!\u0010\u0016\u001a\u00020\u00002\u0008\u0008\u0002\u0010\u0004\u001a\u00020\u00032\u0008\u0008\u0002\u0010\u0006\u001a\u00020\u0005\u00a2\u0006\u0004\u0008\u0016\u0010\u0017R\u001a\u0010\u0004\u001a\u00020\u00038\u0006X\u0087\u0004\u00a2\u0006\u000c\n\u0004\u0008\u0004\u0010\u0018\u001a\u0004\u0008\u0019\u0010\u001a\u00a8\u0006\u001c"
+    }
+    d2 = {
+        "Lcom/adguard/flm/protobuf/EntityNotFound;",
+        "Lcom/squareup/wire/m;",
+        "",
+        "",
+        "entity_id",
+        "LZ8/e;",
+        "unknownFields",
+        "<init>",
+        "(JLZ8/e;)V",
+        "newBuilder",
+        "()Ljava/lang/Void;",
+        "",
+        "other",
+        "",
+        "equals",
+        "(Ljava/lang/Object;)Z",
+        "",
+        "hashCode",
+        "()I",
+        "",
+        "toString",
+        "()Ljava/lang/String;",
+        "copy",
+        "(JLZ8/e;)Lcom/adguard/flm/protobuf/EntityNotFound;",
+        "J",
+        "getEntity_id",
+        "()J",
+        "Companion",
+        "flm_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+.end annotation
+
+
+# static fields
+.field public static final ADAPTER:Lcom/squareup/wire/q;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/squareup/wire/q<",
+            "Lcom/adguard/flm/protobuf/EntityNotFound;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public static final Companion:Lcom/adguard/flm/protobuf/EntityNotFound$Companion;
+
+.field private static final serialVersionUID:J
+
+
+# instance fields
+.field private final entity_id:J
+    .annotation runtime Lcom/squareup/wire/A;
+        adapter = "com.squareup.wire.ProtoAdapter#INT64"
+        jsonName = "entityId"
+        label = .enum Lcom/squareup/wire/A$a;->OMIT_IDENTITY:Lcom/squareup/wire/A$a;
+        schemaIndex = 0x0
+        tag = 0x1
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Lcom/adguard/flm/protobuf/EntityNotFound$Companion;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lcom/adguard/flm/protobuf/EntityNotFound$Companion;-><init>(Lkotlin/jvm/internal/h;)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lcom/adguard/flm/protobuf/EntityNotFound;->Companion:Lcom/adguard/flm/protobuf/EntityNotFound$Companion;
+
+    .line 8
+    .line 9
+    sget-object v0, Lcom/squareup/wire/d;->LENGTH_DELIMITED:Lcom/squareup/wire/d;
+
+    .line 10
+    .line 11
+    const-class v1, Lcom/adguard/flm/protobuf/EntityNotFound;
+
+    .line 12
+    .line 13
+    invoke-static {v1}, Lkotlin/jvm/internal/H;->b(Ljava/lang/Class;)Lkotlin/reflect/KClass;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    sget-object v2, Lcom/squareup/wire/y;->PROTO_3:Lcom/squareup/wire/y;
+
+    .line 18
+    .line 19
+    new-instance v3, Lcom/adguard/flm/protobuf/EntityNotFound$Companion$ADAPTER$1;
+
+    .line 20
+    .line 21
+    invoke-direct {v3, v0, v1, v2}, Lcom/adguard/flm/protobuf/EntityNotFound$Companion$ADAPTER$1;-><init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;Lcom/squareup/wire/y;)V
+
+    .line 22
+    .line 23
+    .line 24
+    sput-object v3, Lcom/adguard/flm/protobuf/EntityNotFound;->ADAPTER:Lcom/squareup/wire/q;
+
+    .line 25
+    .line 26
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 6
+
+    .line 1
+    const/4 v4, 0x3
+
+    const/4 v5, 0x0
+
+    const-wide/16 v1, 0x0
+
+    const/4 v3, 0x0
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v5}, Lcom/adguard/flm/protobuf/EntityNotFound;-><init>(JLZ8/e;ILkotlin/jvm/internal/h;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(JLZ8/e;)V
+    .locals 1
+
+    const-string v0, "unknownFields"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    sget-object v0, Lcom/adguard/flm/protobuf/EntityNotFound;->ADAPTER:Lcom/squareup/wire/q;
+
+    invoke-direct {p0, v0, p3}, Lcom/squareup/wire/m;-><init>(Lcom/squareup/wire/q;LZ8/e;)V
+
+    .line 5
+    iput-wide p1, p0, Lcom/adguard/flm/protobuf/EntityNotFound;->entity_id:J
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(JLZ8/e;ILkotlin/jvm/internal/h;)V
+    .locals 0
+
+    and-int/lit8 p5, p4, 0x1
+
+    if-eqz p5, :cond_0
+
+    const-wide/16 p1, 0x0
+
+    :cond_0
+    and-int/lit8 p4, p4, 0x2
+
+    if-eqz p4, :cond_1
+
+    .line 2
+    sget-object p3, LZ8/e;->l:LZ8/e;
+
+    .line 3
+    :cond_1
+    invoke-direct {p0, p1, p2, p3}, Lcom/adguard/flm/protobuf/EntityNotFound;-><init>(JLZ8/e;)V
+
+    return-void
+.end method
+
+.method public static synthetic copy$default(Lcom/adguard/flm/protobuf/EntityNotFound;JLZ8/e;ILjava/lang/Object;)Lcom/adguard/flm/protobuf/EntityNotFound;
+    .locals 0
+
+    .line 1
+    and-int/lit8 p5, p4, 0x1
+
+    .line 2
+    .line 3
+    if-eqz p5, :cond_0
+
+    .line 4
+    .line 5
+    iget-wide p1, p0, Lcom/adguard/flm/protobuf/EntityNotFound;->entity_id:J
+
+    .line 6
+    .line 7
+    :cond_0
+    and-int/lit8 p4, p4, 0x2
+
+    .line 8
+    .line 9
+    if-eqz p4, :cond_1
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Lcom/squareup/wire/m;->unknownFields()LZ8/e;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p3
+
+    .line 15
+    :cond_1
+    invoke-virtual {p0, p1, p2, p3}, Lcom/adguard/flm/protobuf/EntityNotFound;->copy(JLZ8/e;)Lcom/adguard/flm/protobuf/EntityNotFound;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final copy(JLZ8/e;)Lcom/adguard/flm/protobuf/EntityNotFound;
+    .locals 1
+
+    .line 1
+    const-string v0, "unknownFields"
+
+    .line 2
+    .line 3
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lcom/adguard/flm/protobuf/EntityNotFound;
+
+    .line 7
+    .line 8
+    invoke-direct {v0, p1, p2, p3}, Lcom/adguard/flm/protobuf/EntityNotFound;-><init>(JLZ8/e;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object v0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p1, p0, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lcom/adguard/flm/protobuf/EntityNotFound;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    invoke-virtual {p0}, Lcom/squareup/wire/m;->unknownFields()LZ8/e;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    check-cast p1, Lcom/adguard/flm/protobuf/EntityNotFound;
+
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Lcom/squareup/wire/m;->unknownFields()LZ8/e;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v3
+
+    .line 21
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/p;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v1
+
+    .line 25
+    if-nez v1, :cond_2
+
+    .line 26
+    .line 27
+    return v2
+
+    .line 28
+    :cond_2
+    iget-wide v3, p0, Lcom/adguard/flm/protobuf/EntityNotFound;->entity_id:J
+
+    .line 29
+    .line 30
+    iget-wide v5, p1, Lcom/adguard/flm/protobuf/EntityNotFound;->entity_id:J
+
+    .line 31
+    .line 32
+    cmp-long p1, v3, v5
+
+    .line 33
+    .line 34
+    if-eqz p1, :cond_3
+
+    .line 35
+    .line 36
+    return v2
+
+    .line 37
+    :cond_3
+    return v0
+.end method
+
+.method public final getEntity_id()J
+    .locals 2
+
+    .line 1
+    iget-wide v0, p0, Lcom/adguard/flm/protobuf/EntityNotFound;->entity_id:J
+
+    .line 2
+    .line 3
+    return-wide v0
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lcom/squareup/wire/m;->hashCode:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/squareup/wire/m;->unknownFields()LZ8/e;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0}, LZ8/e;->hashCode()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    mul-int/lit8 v0, v0, 0x25
+
+    .line 14
+    .line 15
+    iget-wide v1, p0, Lcom/adguard/flm/protobuf/EntityNotFound;->entity_id:J
+
+    .line 16
+    .line 17
+    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    add-int/2addr v0, v1
+
+    .line 22
+    iput v0, p0, Lcom/squareup/wire/m;->hashCode:I
+
+    .line 23
+    .line 24
+    :cond_0
+    return v0
+.end method
+
+.method public bridge synthetic newBuilder()Lcom/squareup/wire/m$a;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/adguard/flm/protobuf/EntityNotFound;->newBuilder()Ljava/lang/Void;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/squareup/wire/m$a;
+
+    return-object v0
+.end method
+
+.method public synthetic newBuilder()Ljava/lang/Void;
+    .locals 2
+
+    .line 2
+    new-instance v0, Ljava/lang/AssertionError;
+
+    const-string v1, "Builders are deprecated and only available in a javaInterop build; see https://square.github.io/wire/wire_compiler/#kotlin"
+
+    invoke-direct {v0, v1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+
+    throw v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 9
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-wide v1, p0, Lcom/adguard/flm/protobuf/EntityNotFound;->entity_id:J
+
+    .line 7
+    .line 8
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v4, "entity_id="
+
+    .line 14
+    .line 15
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v3, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+
+    .line 25
+    invoke-interface {v0, v1}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    const/16 v7, 0x38
+
+    .line 29
+    .line 30
+    const/4 v8, 0x0
+
+    .line 31
+    const-string v1, ", "
+
+    .line 32
+    .line 33
+    const-string v2, "EntityNotFound{"
+
+    .line 34
+    .line 35
+    const-string v3, "}"
+
+    .line 36
+    .line 37
+    const/4 v4, 0x0
+
+    .line 38
+    const/4 v5, 0x0
+
+    .line 39
+    const/4 v6, 0x0
+
+    .line 40
+    invoke-static/range {v0 .. v8}, Lf7/q;->u0(Ljava/lang/Iterable;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;ILjava/lang/CharSequence;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v0
+
+    .line 44
+    return-object v0
+.end method
