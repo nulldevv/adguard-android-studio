@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.adguard.android'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'com.adguard.android'
+        minSdk 28
+        targetSdk 36
+        versionCode 42422001
+        versionName '4.16.2'
+    }
+    sourceSets.main {
+        jniLibs.srcDirs = ['src/main/lib']
+        resources.srcDirs = ['src/main/unknown']
+    }
+    packaging.jniLibs {
+        useLegacyPackaging = true
+        keepDebugSymbols += ['**/*.so']
+    }
+    androidResources.noCompress += ['prof','profm','png']
+    buildFeatures { buildConfig = false }
+}
+
+android.androidResources.additionalParameters.addAll(['--stable-ids', file('src/main/stable-ids.txt').absolutePath])
+apply from: rootProject.file('smali.gradle')
+android.packaging.resources.excludes += ['META-INF/com/android/build/gradle/app-metadata.properties','META-INF/version-control-info.textproto']

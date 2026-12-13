@@ -1,0 +1,36 @@
+package androidx.navigation;
+
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import p522kotlin.Metadata;
+import p522kotlin.jvm.functions.Function1;
+import p522kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: androidx.navigation.NavArgumentKt, reason: use source file name */
+/* JADX INFO: compiled from: NavArgument.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(m19801d1 = {"\u0000\u001e\n\u0002\u0010$\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010 \n\u0002\b\u0003\u001a;\u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00010\u0006*\u0010\u0012\u0004\u0012\u00020\u0001\u0012\u0006\u0012\u0004\u0018\u00010\u00020\u00002\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00040\u0003H\u0000¢\u0006\u0004\b\u0007\u0010\b¨\u0006\t"}, m19802d2 = {"", "", "Landroidx/navigation/NavArgument;", "Lkotlin/Function1;", "", "isArgumentMissing", "", "missingRequiredArguments", "(Ljava/util/Map;Lkotlin/jvm/functions/Function1;)Ljava/util/List;", "navigation-common_release"}, m19803k = 2, m19804mv = {1, 8, 0})
+public final class NavArgument2 {
+    public static final List<String> missingRequiredArguments(Map<String, NavArgument> map, Function1<? super String, Boolean> isArgumentMissing) {
+        Intrinsics.m19859f(map, "<this>");
+        Intrinsics.m19859f(isArgumentMissing, "isArgumentMissing");
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        for (Map.Entry<String, NavArgument> entry : map.entrySet()) {
+            NavArgument value = entry.getValue();
+            if (value != null && !value.getIsNullable() && !value.getIsDefaultValuePresent()) {
+                linkedHashMap.put(entry.getKey(), entry.getValue());
+            }
+        }
+        Set setKeySet = linkedHashMap.keySet();
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : setKeySet) {
+            if (isArgumentMissing.invoke((String) obj).booleanValue()) {
+                arrayList.add(obj);
+            }
+        }
+        return arrayList;
+    }
+}

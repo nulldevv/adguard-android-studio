@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scroll_view" android:fillViewport="true" style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/LayoutFullParent.Vertical.NoClip.Padding_64dp">
+        <TextView android:id="@id/title" android:text="@string/tv__screen_custom_telemetry_url_title" style="@style/TV.HighLevel.DialogScreenTitle" />
+        <com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT android:id="@id/input" android:imeOptions="actionDone" app:kit_label__text="@string/tv__screen_custom_telemetry_url_input_label" style="@style/TV.HighLevel.Dialog.FirstConstruct" />
+        <Button android:id="@id/button" android:text="@string/tv__screen_custom_telemetry_url_button" style="@style/TV.HighLevel.Dialog.Button" />
+    </LinearLayout>
+</ScrollView>

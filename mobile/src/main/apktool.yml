@@ -1,0 +1,18 @@
+version: 3.0.3
+apkFileName: adguard-4.16.2.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 28
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 42422001
+  versionName: 4.16.2
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- png
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

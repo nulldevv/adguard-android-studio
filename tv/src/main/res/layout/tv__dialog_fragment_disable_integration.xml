@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/LayoutFullParent.Vertical.NoClip.Padding_64dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:text="@string/tv_screen_adguard_vpn_integration_disable_dialog_title" style="@style/TV.HighLevel.DialogScreenTitle" />
+    <TextView android:text="@string/tv_screen_adguard_vpn_integration_disable_dialog_summary" style="@style/TV.HighLevel.DialogScreenSummary" />
+    <com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI android:id="@id/disable" app:kit_middle_text_block__title_text="@string/tv_screen_adguard_vpn_integration_disable_dialog_button_disable" style="@style/TV.HighLevel.Dialog.FirstConstruct" />
+    <com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI android:id="@id/cancel" app:kit_middle_text_block__title_text="@string/kit_dialog_button_cancel" style="@style/TV.HighLevel.Dialog.NextConstruct" />
+</LinearLayout>

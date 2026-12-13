@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/LayoutFullWidth.Vertical.MarginHorizontal_16dp.MarginTop_32dp.MarginBottom_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/title" style="@style/Text.H5" />
+    <TextView android:id="@id/summary" android:visibility="gone" style="@style/Text.T2.ColorDescription.MarginTop_20dp" />
+</LinearLayout>

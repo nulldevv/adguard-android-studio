@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/story_watch_videos_background" style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:src="@drawable/ic_story_watch_videos" app:layout_constraintBottom_toTopOf="@id/title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutWrapContent" />
+    <TextView android:id="@id/title" android:text="@string/stories_watch_videos_title" app:layout_constraintBottom_toTopOf="@id/summary" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Story.Text.H4.MarginHorizontal_16dp.MarginBottom_12dp" />
+    <TextView android:id="@id/summary" android:text="@string/stories_watch_videos_summary" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Story.Text.T1.MarginHorizontal_16dp.MarginBottom_32dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="about_license_trial_button">
+        <item quantity="other">免費試用 %d 天</item>
+    </plurals>
+    <plurals name="about_license_trial_summary">
+        <item quantity="other">免費試用 AdGuard %d 天：體驗它如何提升您在電腦、平板及手機上的網路瀏覽體驗。</item>
+    </plurals>
+    <plurals name="apps_group_summary">
+        <item quantity="other">%d 應用程式</item>
+    </plurals>
+    <plurals name="firewall_quick_actions_new_actions_counter">
+        <item quantity="other">顯示 %s 新操作</item>
+    </plurals>
+    <plurals name="home_summary_protection_enabled_when_trial">
+        <item quantity="other">試用版將於 %1$s 天後到期，&lt;font color=\"%2$s\">&lt;a href=%3$s>請購買完全版&lt;/a>&lt;/font></item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 則新通知</item>
+        <item quantity="other">%d 則新通知</item>
+    </plurals>
+    <plurals name="preferences_filtering_settings_website_allowlist_summary">
+        <item quantity="other">%d 個網站已加入允許清單</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_firewall_rules_count">
+        <item quantity="other">%s 個規則</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_userscripts_rules_count">
+        <item quantity="other">%s 個擴充功能</item>
+    </plurals>
+    <plurals name="promo_neutral_button_try_trial">
+        <item quantity="other">免費試用 %d 天</item>
+    </plurals>
+    <plurals name="promo_notification_trial_available_one_day_title_with_arg">
+        <item quantity="other">免費延長進階保護 %d 天</item>
+    </plurals>
+    <plurals name="slow_down_notification_button_disable">
+        <item quantity="other">禁用設定</item>
+    </plurals>
+    <plurals name="tv__screen_sign_in_tab_get_free_trial_qr_summary">
+        <item quantity="other">掃碼以建立帳戶並取得免費 %d 天試用</item>
+    </plurals>
+</resources>

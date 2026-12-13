@@ -1,0 +1,14 @@
+package p177R6;
+
+/* JADX INFO: renamed from: R6.d, reason: use source file name */
+/* JADX INFO: compiled from: OnErrorNotImplementedException.java */
+/* JADX INFO: loaded from: classes3.dex */
+public final class OnErrorNotImplementedException extends RuntimeException {
+    public OnErrorNotImplementedException(String str, Throwable th) {
+        super(str, th == null ? new NullPointerException() : th);
+    }
+
+    public OnErrorNotImplementedException(Throwable th) {
+        this("The exception was not handled due to missing onError handler in the subscribe() method call. Further reading: https://github.com/ReactiveX/RxJava/wiki/Error-Handling | " + th, th);
+    }
+}

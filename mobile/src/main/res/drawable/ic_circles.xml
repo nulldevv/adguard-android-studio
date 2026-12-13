@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/inline_ic_circles__0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="circle1_scale" android:animation="@drawable/inline_ic_circles__1" />
+    <target android:name="circle2_scale" android:animation="@drawable/inline_ic_circles__2" />
+    <target android:name="circle3_scale" android:animation="@drawable/inline_ic_circles__3" />
+    <target android:name="circle1" android:animation="@drawable/inline_ic_circles__4" />
+    <target android:name="circle2" android:animation="@drawable/inline_ic_circles__5" />
+    <target android:name="circle3" android:animation="@drawable/inline_ic_circles__6" />
+</animated-vector>

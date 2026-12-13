@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView android:fillViewport="true" style="@style/LayoutFullWidth.MarginTop_32dp"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullWidth">
+        <TextView android:id="@id/transitive_warning" android:visibility="gone" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/HighLevel.ScreenSummary.TransitiveWarning.MarginTop_4dp" />
+        <com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT android:id="@id/input" app:kit_bottom_text__hide_strategy="hideOnChangeAndShowRegular" app:kit_hideable_end_image__hide_strategy="empty" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/transitive_warning" style="@style/LayoutFullWidth.MarginTop_16dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView>

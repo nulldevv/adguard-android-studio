@@ -1,0 +1,27 @@
+package p216V5;
+
+import androidx.annotation.RestrictTo;
+
+/* JADX INFO: renamed from: V5.c, reason: use source file name */
+/* JADX INFO: compiled from: FileExtension.java */
+/* JADX INFO: loaded from: classes2.dex */
+@RestrictTo({RestrictTo.Scope.LIBRARY})
+public enum FileExtension {
+    JSON(".json"),
+    ZIP(".zip");
+
+    public final String extension;
+
+    FileExtension(String str) {
+        this.extension = str;
+    }
+
+    public String tempExtension() {
+        return ".temp" + this.extension;
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return this.extension;
+    }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView android:fillViewport="true" style="@style/LayoutFullWidth"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/LayoutFullWidth">
+        <com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT android:id="@id/input" app:kit_label__text="@string/automatic_dns_outbound_proxy_upstreams_label" style="@style/LayoutFullWidth.MarginTop_24dp" />
+    </LinearLayout>
+</com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView>

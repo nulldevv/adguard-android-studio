@@ -1,0 +1,17 @@
+package p007A6;
+
+import p522kotlin.Metadata;
+
+/* JADX INFO: renamed from: A6.c, reason: use source file name */
+/* JADX INFO: compiled from: KotlinReflectionNotSupportedError.kt */
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(m19801d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\b\u0016\u0018\u00002\u00020\u0001B\t\b\u0016¢\u0006\u0004\b\u0002\u0010\u0003B\u0013\b\u0016\u0012\b\u0010\u0005\u001a\u0004\u0018\u00010\u0004¢\u0006\u0004\b\u0002\u0010\u0006¨\u0006\u0007"}, m19802d2 = {"LA6/c;", "Ljava/lang/Error;", "<init>", "()V", "", "message", "(Ljava/lang/String;)V", "kotlin-stdlib"}, m19803k = 1, m19804mv = {1, 9, 0})
+public class KotlinReflectionNotSupportedError extends Error {
+    public KotlinReflectionNotSupportedError() {
+        super("Kotlin reflection implementation is not found at runtime. Make sure you have kotlin-reflect.jar in the classpath");
+    }
+
+    public KotlinReflectionNotSupportedError(String str) {
+        super(str);
+    }
+}

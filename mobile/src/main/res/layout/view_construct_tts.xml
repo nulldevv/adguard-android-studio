@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullWidth"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/start_title" app:layout_constraintEnd_toStartOf="@id/end_title" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Text.H4.WrapWidth.MarginEnd_8dp" />
+    <TextView android:id="@id/start_summary" app:layout_constraintEnd_toEndOf="@id/start_title" app:layout_constraintStart_toStartOf="@id/start_title" app:layout_constraintTop_toBottomOf="@id/start_title" style="@style/Text.T2.ColorDescription.WidthWrap.MarginEnd_8dp" />
+    <TextView android:id="@id/end_title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/start_title" app:layout_constraintTop_toTopOf="parent" style="@style/Text.H4.WrapWidth" />
+    <TextView android:id="@id/end_summary" app:layout_constraintEnd_toEndOf="@id/end_title" app:layout_constraintStart_toStartOf="@id/end_title" app:layout_constraintTop_toBottomOf="@id/end_title" style="@style/Text.T2.ColorDescription.WidthWrap" />
+    <LinearLayout android:id="@id/bars_container" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/start_summary" style="@style/LayoutFullWidth.Horizontal">
+        <View android:id="@id/start_bar" android:background="@drawable/background_statistics_bar_end" style="@style/HighLevel.BarChart.Bar" />
+        <View android:id="@id/divider" style="@style/HighLevel.BarChart.Divider" />
+        <View android:id="@id/end_bar" android:background="@drawable/background_statistics_bar_start" style="@style/HighLevel.BarChart.Bar" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

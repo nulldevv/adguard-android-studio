@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/screen_onboarding_welcome" style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView android:id="@id/content_scroll" android:fillViewport="true" app:layout_constraintBottom_toTopOf="@id/content_buttons" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutNoWidthNoHeight">
+        <LinearLayout android:orientation="vertical" style="@style/LayoutFullWidth">
+            <ImageView android:id="@id/logo" android:src="@drawable/ic_agnar_intelligent" android:adjustViewBounds="true" style="@style/LayoutFullWidth.MarginHorizontal_40dp.MarginTop_80dp" />
+            <include android:id="@id/content_texts" layout="@layout/sublayout_onboarding_welcome_texts_and_checkboxes" style="@style/LayoutFullWidth" />
+        </LinearLayout>
+    </com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView>
+    <include android:id="@id/content_buttons" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" layout="@layout/sublayout_onboarding_welcome_buttons" style="@style/LayoutFullWidth" />
+</androidx.constraintlayout.widget.ConstraintLayout>

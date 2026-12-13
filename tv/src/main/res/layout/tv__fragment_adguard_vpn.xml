@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/content" android:alpha="0.0" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutFullParent.Horizontal">
+        <LinearLayout style="@style/LayoutFullParent.Vertical.NoClip.Weight1.PaddingEnd_40dp">
+            <TextView android:text="@string/tv__screen_adguard_vpn_title" style="@style/TV.HighLevel.ScreenTitle" />
+            <TextView android:text="@string/tv__screen_adguard_vpn_summary" style="@style/TV.HighLevel.ScreenSummary" />
+            <Button android:id="@id/get_adguard_vpn" android:text="@string/tv__screen_adguard_vpn_button" style="@style/TV.HighLevel.FilledButton.MarginStart_48dp.MarginTop_40dp" />
+            <com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS android:id="@id/integration_switch" android:visibility="gone" android:descendantFocusability="blocksDescendants" app:kit_middle_text_block__note_color="?text_links_attention_link_default" app:kit_middle_text_block__summary_text="@string/tv__screen_adguard_vpn_integration_toggle_subtitle" app:kit_middle_text_block__title_text="@string/tv__screen_adguard_vpn_integration_toggle_title" style="@style/LayoutFullWidth.MarginStart_32dp.MarginTop_16dp" />
+            <Button android:id="@id/open_adguard_vpn" android:visibility="gone" android:text="@string/tv__screen_adguard_vpn_open_button" style="@style/TV.HighLevel.FilledButton.MarginStart_48dp.MarginTop_40dp" />
+        </LinearLayout>
+        <ImageView android:src="@drawable/tv__ic_tengu_meditating" style="@style/LayoutWrapContent.Center.MarginEnd_64dp" />
+    </LinearLayout>
+    <com.adguard.mobile.multikit.common.ui.view.AnimationView android:id="@id/progress" app:kit_anim_view__start_infinitely_on_create="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_circles" style="@style/LayoutFullWidth" />
+</androidx.constraintlayout.widget.ConstraintLayout>

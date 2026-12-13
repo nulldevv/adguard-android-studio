@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullWidth"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.adguard.mobile.multikit.common.ui.view.InteractiveImageView android:id="@id/back_button" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/HighLevel.BackButton.PaddingEnd_16dp.PaddingTop_24dp" />
+    <com.adguard.mobile.multikit.common.ui.view.InteractiveImageView android:id="@id/filter_button" android:src="@drawable/ic_funnel" android:contentDescription="@string/recent_activity_filter_button_description" app:layout_constraintEnd_toStartOf="@id/option" app:layout_constraintTop_toTopOf="parent" style="@style/HighLevel.ContextMenuButton" />
+    <com.adguard.mobile.multikit.common.ui.view.InteractiveImageView android:id="@id/option" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/HighLevel.ContextMenuButton" />
+    <TextView android:id="@id/collapsed_title" android:text="@string/recent_activity_title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Text.T1.NoFontPadding.Center.MarginHorizontal_24dp.MarginTop_26dp" />
+    <com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT android:id="@id/collapsed_search" android:hint="@string/recent_activity_search_hint" android:inputType="textUri" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/collapsed_title" style="@style/LayoutFullWidth.MarginTop_32dp.MarginBottom_16dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

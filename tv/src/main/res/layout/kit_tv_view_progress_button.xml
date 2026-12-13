@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/progress_button" style="@style/LayoutWrapContent.Center"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutWrapContent.Center.PaddingVertical_10dp.PaddingStart_12dp.PaddingEnd_16dp">
+        <TextView android:id="@id/button_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Text.T2_Semibold.WidthWrap" />
+        <ProgressBar android:id="@id/progress_bar" android:alpha="0.0" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/button_text" app:layout_constraintTop_toTopOf="parent" style="@style/Icon18dp.MarginEnd_6dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

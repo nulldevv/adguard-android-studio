@@ -1,0 +1,30 @@
+package p208X0;
+
+import p353k3.Row2;
+import p376m6.Unit;
+import p509F2.Logger2;
+import p509F2.LoggerFactory;
+import p522kotlin.Metadata;
+import p522kotlin.jvm.functions.Function1;
+import p522kotlin.jvm.functions.Function2;
+import p522kotlin.jvm.internal.Intrinsics;
+import p522kotlin.jvm.internal.Reflection;
+
+/* JADX INFO: renamed from: X0.k, reason: use source file name */
+/* JADX INFO: compiled from: SubdomainsByDomainStatisticsAssistant.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(m19801d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\u0018\u0000 \f2\u00020\u0001:\u0001\nB-\u0012$\u0010\u0007\u001a \u0012\u0004\u0012\u00020\u0003\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00060\u0004\u0012\u0004\u0012\u00020\u00060\u0002¢\u0006\u0004\b\b\u0010\tR2\u0010\u0007\u001a \u0012\u0004\u0012\u00020\u0003\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0005\u0012\u0004\u0012\u00020\u00060\u0004\u0012\u0004\u0012\u00020\u00060\u00028\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\n\u0010\u000b¨\u0006\r"}, m19802d2 = {"LX0/k;", "", "Lkotlin/Function2;", "", "Lkotlin/Function1;", "Lk3/e;", "Lm6/E;", "databaseRowAccess", "<init>", "(Lkotlin/jvm/functions/Function2;)V", "a", "Lkotlin/jvm/functions/Function2;", "b", "base_tvRelease"}, m19803k = 1, m19804mv = {1, 9, 0})
+public final class SubdomainsByDomainStatisticsAssistant {
+
+    /* JADX INFO: renamed from: c */
+    public static final Logger2 f6202c = LoggerFactory.f1319a.m1582b(Reflection.m19809b(SubdomainsByDomainStatisticsAssistant.class));
+
+    /* JADX INFO: renamed from: a, reason: from kotlin metadata */
+    public final Function2<String, Function1<? super Row2, Unit>, Unit> databaseRowAccess;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public SubdomainsByDomainStatisticsAssistant(Function2<? super String, ? super Function1<? super Row2, Unit>, Unit> databaseRowAccess) {
+        Intrinsics.m19859f(databaseRowAccess, "databaseRowAccess");
+        this.databaseRowAccess = databaseRowAccess;
+    }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/header" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutFullWidth">
+        <com.adguard.mobile.multikit.common.ui.view.InteractiveImageView android:id="@id/back_button" android:contentDescription="@string/accessibility_private_browser_go_back" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/HighLevel.BackButton.PaddingEnd_12dp.PaddingTop_16dp" />
+        <com.adguard.mobile.multikit.common.ui.view.InteractiveImageView android:id="@id/add_new_tab" android:src="@drawable/ic_plus" android:contentDescription="@string/accessibility_private_browser_new_tab" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutWrapContent.Padding_16dp" />
+        <TextView android:id="@id/title" android:text="@string/private_browser_tabs_title" app:layout_constraintEnd_toStartOf="@id/add_new_tab" app:layout_constraintStart_toEndOf="@id/back_button" app:layout_constraintTop_toTopOf="parent" style="@style/Text.H6.NoFontPadding.NoWidth.GravityStart.MarginTop_16dp.PaddingTop_2dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" app:layout_constraintBottom_toTopOf="@id/close_all" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/header" style="@style/LayoutFullWidthNoHeight" />
+    <Button android:id="@id/close_all" android:text="@string/private_browser_tabs_close_all" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/recycler" style="@style/HighLevel.Button.MarginHorizontal_16dp.MarginVertical_16dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

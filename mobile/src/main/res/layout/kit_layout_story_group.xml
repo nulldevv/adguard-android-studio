@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/story_content_container" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutFullParent" />
+    <LinearLayout android:id="@id/story_top_bar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/KitStoryTopBar">
+        <com.adguard.mobile.multikit.common.ui.stories.StoryProgressView android:id="@id/story_progress" style="@style/KitStoryProgressBar" />
+        <com.adguard.mobile.multikit.common.ui.view.InteractiveImageView android:id="@id/story_close_button" android:src="@drawable/kit_ic_story_close" android:contentDescription="@string/kit_story_close_content_description" style="@style/KitStoryCloseButton" />
+    </LinearLayout>
+    <com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay android:id="@id/story_gesture_overlay" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/story_top_bar" style="@style/LayoutNoWidthNoHeight" />
+</androidx.constraintlayout.widget.ConstraintLayout>

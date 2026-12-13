@@ -1,0 +1,114 @@
+package p386n6;
+
+import ch.qos.logback.core.rolling.helper.IntegerTokenConverter;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+import p025C6.KMarkers;
+import p522kotlin.Metadata;
+import p522kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: n6.T, reason: use source file name */
+/* JADX INFO: compiled from: ReversedViews.kt */
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(m19801d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010(\n\u0002\b\u0002\n\u0002\u0010*\n\u0002\b\t\b\u0012\u0018\u0000*\u0006\b\u0000\u0010\u0001 \u00012\b\u0012\u0004\u0012\u00028\u00000\u0002B\u0015\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00028\u00000\u0003¢\u0006\u0004\b\u0005\u0010\u0006J\u0018\u0010\t\u001a\u00028\u00002\u0006\u0010\b\u001a\u00020\u0007H\u0096\u0002¢\u0006\u0004\b\t\u0010\nJ\u0016\u0010\f\u001a\b\u0012\u0004\u0012\u00028\u00000\u000bH\u0096\u0002¢\u0006\u0004\b\f\u0010\rJ\u0015\u0010\u000f\u001a\b\u0012\u0004\u0012\u00028\u00000\u000eH\u0016¢\u0006\u0004\b\u000f\u0010\u0010J\u001d\u0010\u000f\u001a\b\u0012\u0004\u0012\u00028\u00000\u000e2\u0006\u0010\b\u001a\u00020\u0007H\u0016¢\u0006\u0004\b\u000f\u0010\u0011R\u001a\u0010\u0004\u001a\b\u0012\u0004\u0012\u00028\u00000\u00038\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0012\u0010\u0013R\u0014\u0010\u0016\u001a\u00020\u00078VX\u0096\u0004¢\u0006\u0006\u001a\u0004\b\u0014\u0010\u0015¨\u0006\u0017"}, m19802d2 = {"Ln6/T;", "T", "Ln6/c;", "", "delegate", "<init>", "(Ljava/util/List;)V", "", "index", "get", "(I)Ljava/lang/Object;", "", "iterator", "()Ljava/util/Iterator;", "", "listIterator", "()Ljava/util/ListIterator;", "(I)Ljava/util/ListIterator;", IntegerTokenConverter.CONVERTER_KEY, "Ljava/util/List;", "a", "()I", "size", "kotlin-stdlib"}, m19803k = 1, m19804mv = {1, 9, 0})
+public class ReversedViews2<T> extends AbstractList<T> {
+
+    /* JADX INFO: renamed from: i, reason: from kotlin metadata */
+    public final List<T> delegate;
+
+    /* JADX INFO: renamed from: n6.T$a */
+    /* JADX INFO: compiled from: ReversedViews.kt */
+    @Metadata(m19801d1 = {"\u0000\u0019\n\u0000\n\u0002\u0010*\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0010\b\n\u0002\b\n*\u0001\u0000\b\n\u0018\u00002\b\u0012\u0004\u0012\u00028\u00000\u0001J\u0010\u0010\u0003\u001a\u00020\u0002H\u0096\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u000f\u0010\u0005\u001a\u00020\u0002H\u0016¢\u0006\u0004\b\u0005\u0010\u0004J\u0010\u0010\u0006\u001a\u00028\u0000H\u0096\u0002¢\u0006\u0004\b\u0006\u0010\u0007J\u000f\u0010\t\u001a\u00020\bH\u0016¢\u0006\u0004\b\t\u0010\nJ\u000f\u0010\u000b\u001a\u00028\u0000H\u0016¢\u0006\u0004\b\u000b\u0010\u0007J\u000f\u0010\f\u001a\u00020\bH\u0016¢\u0006\u0004\b\f\u0010\nR\u001d\u0010\u0011\u001a\b\u0012\u0004\u0012\u00028\u00000\u00018\u0006¢\u0006\f\n\u0004\b\r\u0010\u000e\u001a\u0004\b\u000f\u0010\u0010¨\u0006\u0012"}, m19802d2 = {"n6/T$a", "", "", "hasNext", "()Z", "hasPrevious", "next", "()Ljava/lang/Object;", "", "nextIndex", "()I", "previous", "previousIndex", "e", "Ljava/util/ListIterator;", "getDelegateIterator", "()Ljava/util/ListIterator;", "delegateIterator", "kotlin-stdlib"}, m19803k = 1, m19804mv = {1, 9, 0})
+    public static final class a implements ListIterator<T>, KMarkers {
+
+        /* JADX INFO: renamed from: e, reason: from kotlin metadata */
+        public final ListIterator<T> delegateIterator;
+
+        /* JADX INFO: renamed from: i */
+        public final /* synthetic */ ReversedViews2<T> f18790i;
+
+        /* JADX WARN: Multi-variable type inference failed */
+        public a(ReversedViews2<? extends T> reversedViews2, int i9) {
+            this.f18790i = reversedViews2;
+            this.delegateIterator = reversedViews2.delegate.listIterator(ReversedViews3.m22361W(reversedViews2, i9));
+        }
+
+        @Override // java.util.ListIterator
+        public void add(T t9) {
+            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        }
+
+        @Override // java.util.ListIterator, java.util.Iterator
+        public boolean hasNext() {
+            return this.delegateIterator.hasPrevious();
+        }
+
+        @Override // java.util.ListIterator
+        public boolean hasPrevious() {
+            return this.delegateIterator.hasNext();
+        }
+
+        @Override // java.util.ListIterator, java.util.Iterator
+        public T next() {
+            return this.delegateIterator.previous();
+        }
+
+        @Override // java.util.ListIterator
+        public int nextIndex() {
+            return ReversedViews3.m22360V(this.f18790i, this.delegateIterator.previousIndex());
+        }
+
+        @Override // java.util.ListIterator
+        public T previous() {
+            return this.delegateIterator.next();
+        }
+
+        @Override // java.util.ListIterator
+        public int previousIndex() {
+            return ReversedViews3.m22360V(this.f18790i, this.delegateIterator.nextIndex());
+        }
+
+        @Override // java.util.ListIterator, java.util.Iterator
+        public void remove() {
+            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        }
+
+        @Override // java.util.ListIterator
+        public void set(T t9) {
+            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public ReversedViews2(List<? extends T> delegate) {
+        Intrinsics.m19859f(delegate, "delegate");
+        this.delegate = delegate;
+    }
+
+    @Override // p386n6.AbstractCollection
+    /* JADX INFO: renamed from: a */
+    public int get_size() {
+        return this.delegate.size();
+    }
+
+    @Override // p386n6.AbstractList, java.util.List
+    public T get(int index) {
+        return this.delegate.get(ReversedViews3.m22359U(this, index));
+    }
+
+    @Override // p386n6.AbstractList, java.util.Collection, java.lang.Iterable, java.util.List
+    public Iterator<T> iterator() {
+        return listIterator(0);
+    }
+
+    @Override // p386n6.AbstractList, java.util.List
+    public ListIterator<T> listIterator() {
+        return listIterator(0);
+    }
+
+    @Override // p386n6.AbstractList, java.util.List
+    public ListIterator<T> listIterator(int index) {
+        return new a(this, index);
+    }
+}

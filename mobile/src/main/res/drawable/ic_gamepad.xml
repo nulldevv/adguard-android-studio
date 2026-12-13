@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dp" android:width="24.0dp" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h24v24h-24z" />
+        <path android:fillColor="#00000000" android:pathData="M0.866,14.222L1.638,9.159C2.064,6.364 5.091,4.795 7.62,6.06C8.199,6.349 8.837,6.5 9.484,6.5H14.525C15.166,6.5 15.799,6.351 16.373,6.064C18.895,4.802 21.912,6.383 22.311,9.175L23.045,14.314C23.307,16.149 22.195,17.902 20.424,18.447L20.221,18.509C18.417,19.064 16.494,18.107 15.849,16.333C15.339,14.932 14.008,14 12.518,14H11.491C9.995,14 8.66,14.935 8.149,16.34C7.504,18.113 5.587,19.074 3.781,18.53L3.541,18.457C1.719,17.908 0.579,16.103 0.866,14.222Z" android:strokeColor="?stroke_icons_product_icon" android:strokeWidth="1.5" />
+        <path android:fillColor="#00000000" android:pathData="M5.75,9V12.5" android:strokeColor="?stroke_icons_product_icon" android:strokeWidth="1.5" android:strokeLineCap="round" />
+        <path android:fillColor="#00000000" android:pathData="M4,10.75H7.5" android:strokeColor="?stroke_icons_product_icon" android:strokeWidth="1.5" android:strokeLineCap="round" />
+        <path android:fillColor="#00000000" android:pathData="M18.25,9.25V9.25" android:strokeColor="?stroke_icons_product_icon" android:strokeWidth="1.5" android:strokeLineCap="round" />
+        <path android:fillColor="#00000000" android:pathData="M18.25,12.25V12.25" android:strokeColor="?stroke_icons_product_icon" android:strokeWidth="1.5" android:strokeLineCap="round" />
+        <path android:fillColor="#00000000" android:pathData="M16.75,10.75V10.75" android:strokeColor="?stroke_icons_product_icon" android:strokeWidth="1.5" android:strokeLineCap="round" />
+        <path android:fillColor="#00000000" android:pathData="M19.75,10.75V10.75" android:strokeColor="?stroke_icons_product_icon" android:strokeWidth="1.5" android:strokeLineCap="round" />
+    </group>
+</vector>

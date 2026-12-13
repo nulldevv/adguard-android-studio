@@ -1,0 +1,53 @@
+.class public final enum Lorg/jsoup/parser/l$f;
+.super Lorg/jsoup/parser/l;
+.source "TokeniserState.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/jsoup/parser/l;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4011
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;I)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, p1, p2, v0}, Lorg/jsoup/parser/l;-><init>(Ljava/lang/String;ILorg/jsoup/parser/l$k;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public read(Lorg/jsoup/parser/k;Lorg/jsoup/parser/a;)V
+    .locals 2
+
+    .line 1
+    sget-object v0, Lorg/jsoup/parser/l;->RawtextEndTagName:Lorg/jsoup/parser/l;
+
+    .line 2
+    .line 3
+    sget-object v1, Lorg/jsoup/parser/l;->Rawtext:Lorg/jsoup/parser/l;
+
+    .line 4
+    .line 5
+    invoke-static {p1, p2, v0, v1}, Lorg/jsoup/parser/l;->access$400(Lorg/jsoup/parser/k;Lorg/jsoup/parser/a;Lorg/jsoup/parser/l;Lorg/jsoup/parser/l;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

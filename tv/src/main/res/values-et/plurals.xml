@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="about_license_trial_button">
+        <item quantity="one">Proovi %d päev tasuta</item>
+        <item quantity="other">Proovi %d päeva tasuta</item>
+    </plurals>
+    <plurals name="about_license_trial_summary">
+        <item quantity="one">Proovi AdGuardi tasuta %d päev — vaata, kuidas see parandab Webi sinu arvutis, tahvelarvutis või nutitelefonis</item>
+        <item quantity="other">Proovi AdGuardi tasuta %d päeva — vaata, kuidas see parandab Webi sinu arvutis, tahvelarvutis või nutitelefonis</item>
+    </plurals>
+    <plurals name="apps_group_summary">
+        <item quantity="one">%d rakendus</item>
+        <item quantity="other">%d rakendust</item>
+    </plurals>
+    <plurals name="firewall_quick_actions_new_actions_counter">
+        <item quantity="one">Kuva %s uus tegevus</item>
+        <item quantity="other">Kuva %s uut tegevust</item>
+    </plurals>
+    <plurals name="home_summary_protection_enabled_when_trial">
+        <item quantity="one">Prooviperiood lõpeb %1$s päeva pärast. &lt;font color=\"%2$s\">&lt;a href=%3$s>Osta täisversioon&lt;/a>&lt;/font></item>
+        <item quantity="other">Prooviperiood lõpeb %1$s päeva pärast. &lt;font color=\"%2$s\">&lt;a href=%3$s>Osta täisversioon&lt;/a>&lt;/font></item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d uus märguanne</item>
+        <item quantity="other">%d uut märguannet</item>
+    </plurals>
+    <plurals name="preferences_filtering_settings_website_allowlist_summary">
+        <item quantity="one">%d veebisait on lubatud loendis</item>
+        <item quantity="other">%d veebisaiti on lubatud loendis</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_firewall_rules_count">
+        <item quantity="one">%s reegel</item>
+        <item quantity="other">%s reeglit</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_userscripts_rules_count">
+        <item quantity="one">%s laiendus</item>
+        <item quantity="other">%s laiendust</item>
+    </plurals>
+    <plurals name="promo_neutral_button_try_trial">
+        <item quantity="one">Proovi %d päev tasuta</item>
+        <item quantity="other">Proovi %d päeva tasuta</item>
+    </plurals>
+    <plurals name="promo_notification_trial_available_one_day_title_with_arg">
+        <item quantity="one">%d päev laiendatud kaitset tasuta</item>
+        <item quantity="other">%d päeva laiendatud kaitset tasuta</item>
+    </plurals>
+    <plurals name="slow_down_notification_button_disable">
+        <item quantity="one">Lülita see säte välja</item>
+        <item quantity="other">Lülita need sätted välja</item>
+    </plurals>
+    <plurals name="tv__screen_sign_in_tab_get_free_trial_qr_summary">
+        <item quantity="one">Skanni, et luua konto ja saada oma tasuta %d-päevane prooviperiood</item>
+        <item quantity="other">Skanni, et luua konto ja saada oma tasuta %d-päevane prooviperiood</item>
+    </plurals>
+</resources>

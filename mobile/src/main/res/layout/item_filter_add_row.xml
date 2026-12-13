@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:drawableStart="@drawable/ic_plus" style="@style/Text.T2_Semibold.CenterVertical.MarginHorizontal_16dp.MarginBottom_8dp.DrawablePadding_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

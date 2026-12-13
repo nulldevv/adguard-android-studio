@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/LayoutFullWidth.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:text="@string/tracking_protection_details_mask_ip_address_title" style="@style/HighLevel.ScreenTitle" />
+    <TextView android:text="@string/tracking_protection_details_mask_ip_address_summary" style="@style/HighLevel.ScreenSummary.MarginTop_12dp" />
+    <com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT android:id="@id/input" android:hint="@string/tracking_protection_details_mask_ip_address_input_hint" android:inputType="text" app:kit_label__text="@string/tracking_protection_details_mask_ip_address_input_label" style="@style/LayoutFullWidth.MarginTop_32dp" />
+    <Button android:id="@id/button" android:text="@string/tracking_protection_details_hide_referer_button" style="@style/HighLevel.Button.MarginHorizontal_16dp.MarginVertical_24dp" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+package p220W;
+
+import p160Q.ImpexParamsApplier;
+import p568kotlin.Metadata;
+
+/* JADX INFO: renamed from: W.b, reason: use source file name */
+/* JADX INFO: compiled from: FilteringLogImpexParamsApplier.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(m34208d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\bf\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, m34209d2 = {"LW/b;", "LQ/e;", "LW/a;", "base_mobileRelease"}, m34210k = 1, m34211mv = {1, 9, 0})
+public interface FilteringLogImpexParamsApplier extends ImpexParamsApplier<FilteringLogImpExData> {
+}

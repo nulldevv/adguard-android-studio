@@ -1,0 +1,62 @@
+package androidx.window.core;
+
+import p522kotlin.Metadata;
+import p522kotlin.jvm.functions.Function1;
+import p522kotlin.jvm.internal.DefaultConstructorMarker;
+import p522kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: SpecificationComputer.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(m19801d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u000b\b \u0018\u0000 \u0011*\b\b\u0000\u0010\u0002*\u00020\u00012\u00020\u0001:\u0002\u0011\u0012B\u0007¢\u0006\u0004\b\u0003\u0010\u0004J1\u0010\n\u001a\b\u0012\u0004\u0012\u00028\u00000\u00002\u0006\u0010\u0006\u001a\u00020\u00052\u0012\u0010\t\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00020\b0\u0007H&¢\u0006\u0004\b\n\u0010\u000bJ\u0011\u0010\f\u001a\u0004\u0018\u00018\u0000H&¢\u0006\u0004\b\f\u0010\rJ\u001f\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u000e\u001a\u00020\u00012\u0006\u0010\u0006\u001a\u00020\u0005H\u0004¢\u0006\u0004\b\u000f\u0010\u0010¨\u0006\u0013"}, m19802d2 = {"Landroidx/window/core/SpecificationComputer;", "", "T", "<init>", "()V", "", "message", "Lkotlin/Function1;", "", "condition", "require", "(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)Landroidx/window/core/SpecificationComputer;", "compute", "()Ljava/lang/Object;", "value", "createMessage", "(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;", "Companion", "VerificationMode", "window_release"}, m19803k = 1, m19804mv = {1, 6, 0})
+public abstract class SpecificationComputer<T> {
+
+    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+
+    /* JADX INFO: compiled from: SpecificationComputer.kt */
+    @Metadata(m19801d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002J;\u0010\u0003\u001a\b\u0012\u0004\u0012\u0002H\u00050\u0004\"\b\b\u0001\u0010\u0005*\u00020\u0001*\u0002H\u00052\u0006\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u000b¢\u0006\u0002\u0010\f¨\u0006\r"}, m19802d2 = {"Landroidx/window/core/SpecificationComputer$Companion;", "", "()V", "startSpecification", "Landroidx/window/core/SpecificationComputer;", "T", "tag", "", "verificationMode", "Landroidx/window/core/SpecificationComputer$VerificationMode;", "logger", "Landroidx/window/core/Logger;", "(Ljava/lang/Object;Ljava/lang/String;Landroidx/window/core/SpecificationComputer$VerificationMode;Landroidx/window/core/Logger;)Landroidx/window/core/SpecificationComputer;", "window_release"}, m19803k = 1, m19804mv = {1, 6, 0}, m19806xi = 48)
+    public static final class Companion {
+        private Companion() {
+        }
+
+        public static /* synthetic */ SpecificationComputer startSpecification$default(Companion companion, Object obj, String str, VerificationMode verificationMode, SpecificationComputer4 specificationComputer4, int i9, Object obj2) {
+            if ((i9 & 2) != 0) {
+                verificationMode = BuildConfig.INSTANCE.getVerificationMode();
+            }
+            if ((i9 & 4) != 0) {
+                specificationComputer4 = SpecificationComputer2.INSTANCE;
+            }
+            return companion.startSpecification(obj, str, verificationMode, specificationComputer4);
+        }
+
+        public final <T> SpecificationComputer<T> startSpecification(T t9, String tag, VerificationMode verificationMode, SpecificationComputer4 logger) {
+            Intrinsics.m19859f(t9, "<this>");
+            Intrinsics.m19859f(tag, "tag");
+            Intrinsics.m19859f(verificationMode, "verificationMode");
+            Intrinsics.m19859f(logger, "logger");
+            return new SpecificationComputer5(t9, tag, verificationMode, logger);
+        }
+
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+    }
+
+    /* JADX INFO: compiled from: SpecificationComputer.kt */
+    @Metadata(m19801d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0005\b\u0086\u0001\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002j\u0002\b\u0003j\u0002\b\u0004j\u0002\b\u0005¨\u0006\u0006"}, m19802d2 = {"Landroidx/window/core/SpecificationComputer$VerificationMode;", "", "(Ljava/lang/String;I)V", "STRICT", "LOG", "QUIET", "window_release"}, m19803k = 1, m19804mv = {1, 6, 0}, m19806xi = 48)
+    public enum VerificationMode {
+        STRICT,
+        LOG,
+        QUIET
+    }
+
+    public abstract T compute();
+
+    public final String createMessage(Object value, String message) {
+        Intrinsics.m19859f(value, "value");
+        Intrinsics.m19859f(message, "message");
+        return message + " value: " + value;
+    }
+
+    public abstract SpecificationComputer<T> require(String message, Function1<? super T, Boolean> condition);
+}

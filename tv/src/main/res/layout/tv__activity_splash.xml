@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="?kit__background_normal" style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

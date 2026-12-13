@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullParent.NoClip.Padding_64dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.adguard.mobile.multikit.common.ui.view.AnimationView android:id="@id/image" android:src="@drawable/tv__ic_ninja_greeting" app:layout_constraintBottom_toTopOf="@id/title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutNoWidthNoHeight.MarginBottom_16dp" />
+    <TextView android:id="@id/title" android:text="@string/tv__screen_adguard_vpn_update_title" app:layout_constraintBottom_toTopOf="@id/summary" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TV.HighLevel.DialogScreenTitle.Center.MarginBottom_12dp" />
+    <TextView android:id="@id/summary" android:text="@string/tv__screen_adguard_vpn_update_summary" app:layout_constraintBottom_toTopOf="@id/update" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TV.HighLevel.DialogScreenSummary.Center.MarginBottom_40dp" />
+    <Button android:id="@id/update" android:text="@string/tv__screen_adguard_vpn_update_button" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TV.HighLevel.Dialog.Button" />
+</androidx.constraintlayout.widget.ConstraintLayout>

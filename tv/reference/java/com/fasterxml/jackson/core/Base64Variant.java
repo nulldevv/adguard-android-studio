@@ -1,0 +1,475 @@
+package com.fasterxml.jackson.core;
+
+import ch.qos.logback.core.CoreConstants;
+import com.fasterxml.jackson.core.util.ByteArrayBuilder;
+import java.io.Serializable;
+import java.util.Arrays;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class Base64Variant implements Serializable {
+    public static final int BASE64_VALUE_INVALID = -1;
+    public static final int BASE64_VALUE_PADDING = -2;
+    private static final int INT_SPACE = 32;
+    protected static final char PADDING_CHAR_NONE = 0;
+    private static final long serialVersionUID = 1;
+    private final transient int[] _asciiToBase64;
+    private final transient byte[] _base64ToAsciiB;
+    private final transient char[] _base64ToAsciiC;
+    private final int _maxLineLength;
+    final String _name;
+    private final char _paddingChar;
+    private final PaddingReadBehaviour _paddingReadBehaviour;
+    private final boolean _writePadding;
+
+    public enum PaddingReadBehaviour {
+        PADDING_FORBIDDEN,
+        PADDING_REQUIRED,
+        PADDING_ALLOWED
+    }
+
+    public Base64Variant(String str, String str2, boolean z9, char c9, int i9) {
+        int[] iArr = new int[128];
+        this._asciiToBase64 = iArr;
+        char[] cArr = new char[64];
+        this._base64ToAsciiC = cArr;
+        this._base64ToAsciiB = new byte[64];
+        this._name = str;
+        this._writePadding = z9;
+        this._paddingChar = c9;
+        this._maxLineLength = i9;
+        int length = str2.length();
+        if (length != 64) {
+            throw new IllegalArgumentException("Base64Alphabet length must be exactly 64 (was " + length + ")");
+        }
+        str2.getChars(0, length, cArr, 0);
+        Arrays.fill(iArr, -1);
+        for (int i10 = 0; i10 < length; i10++) {
+            char c10 = this._base64ToAsciiC[i10];
+            this._base64ToAsciiB[i10] = (byte) c10;
+            this._asciiToBase64[c10] = i10;
+        }
+        if (z9) {
+            this._asciiToBase64[c9] = -2;
+        }
+        this._paddingReadBehaviour = z9 ? PaddingReadBehaviour.PADDING_REQUIRED : PaddingReadBehaviour.PADDING_FORBIDDEN;
+    }
+
+    public void _reportBase64EOF() {
+        throw new IllegalArgumentException(missingPaddingMessage());
+    }
+
+    public void _reportBase64UnexpectedPadding() {
+        throw new IllegalArgumentException(unexpectedPaddingMessage());
+    }
+
+    public void _reportInvalidBase64(char c9, int i9, String str) {
+        String str2;
+        if (c9 <= ' ') {
+            str2 = "Illegal white space character (code 0x" + Integer.toHexString(c9) + ") as character #" + (i9 + 1) + " of 4-char base64 unit: can only used between units";
+        } else if (usesPaddingChar(c9)) {
+            str2 = "Unexpected padding character ('" + getPaddingChar() + "') as character #" + (i9 + 1) + " of 4-char base64 unit: padding only legal as 3rd or 4th character";
+        } else if (!Character.isDefined(c9) || Character.isISOControl(c9)) {
+            str2 = "Illegal character (code 0x" + Integer.toHexString(c9) + ") in base64 content";
+        } else {
+            str2 = "Illegal character '" + c9 + "' (code 0x" + Integer.toHexString(c9) + ") in base64 content";
+        }
+        if (str != null) {
+            str2 = str2 + ": " + str;
+        }
+        throw new IllegalArgumentException(str2);
+    }
+
+    public boolean acceptsPaddingOnRead() {
+        return this._paddingReadBehaviour != PaddingReadBehaviour.PADDING_FORBIDDEN;
+    }
+
+    public byte[] decode(String str) {
+        ByteArrayBuilder byteArrayBuilder = new ByteArrayBuilder();
+        decode(str, byteArrayBuilder);
+        return byteArrayBuilder.toByteArray();
+    }
+
+    public int decodeBase64Byte(byte b9) {
+        if (b9 < 0) {
+            return -1;
+        }
+        return this._asciiToBase64[b9];
+    }
+
+    public int decodeBase64Char(char c9) {
+        if (c9 <= 127) {
+            return this._asciiToBase64[c9];
+        }
+        return -1;
+    }
+
+    public String encode(byte[] bArr) {
+        return encode(bArr, false);
+    }
+
+    public byte encodeBase64BitsAsByte(int i9) {
+        return this._base64ToAsciiB[i9];
+    }
+
+    public char encodeBase64BitsAsChar(int i9) {
+        return this._base64ToAsciiC[i9];
+    }
+
+    public int encodeBase64Chunk(int i9, char[] cArr, int i10) {
+        char[] cArr2 = this._base64ToAsciiC;
+        cArr[i10] = cArr2[(i9 >> 18) & 63];
+        cArr[i10 + 1] = cArr2[(i9 >> 12) & 63];
+        int i11 = i10 + 3;
+        cArr[i10 + 2] = cArr2[(i9 >> 6) & 63];
+        int i12 = i10 + 4;
+        cArr[i11] = cArr2[i9 & 63];
+        return i12;
+    }
+
+    public int encodeBase64Partial(int i9, int i10, char[] cArr, int i11) {
+        char[] cArr2 = this._base64ToAsciiC;
+        cArr[i11] = cArr2[(i9 >> 18) & 63];
+        int i12 = i11 + 2;
+        cArr[i11 + 1] = cArr2[(i9 >> 12) & 63];
+        if (usesPadding()) {
+            int i13 = i11 + 3;
+            cArr[i12] = i10 == 2 ? this._base64ToAsciiC[(i9 >> 6) & 63] : this._paddingChar;
+            int i14 = i11 + 4;
+            cArr[i13] = this._paddingChar;
+            return i14;
+        }
+        if (i10 != 2) {
+            return i12;
+        }
+        int i15 = i11 + 3;
+        cArr[i12] = this._base64ToAsciiC[(i9 >> 6) & 63];
+        return i15;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj == null || obj.getClass() != Base64Variant.class) {
+            return false;
+        }
+        Base64Variant base64Variant = (Base64Variant) obj;
+        return base64Variant._paddingChar == this._paddingChar && base64Variant._maxLineLength == this._maxLineLength && base64Variant._writePadding == this._writePadding && base64Variant._paddingReadBehaviour == this._paddingReadBehaviour && this._name.equals(base64Variant._name);
+    }
+
+    public int getMaxLineLength() {
+        return this._maxLineLength;
+    }
+
+    public String getName() {
+        return this._name;
+    }
+
+    public byte getPaddingByte() {
+        return (byte) this._paddingChar;
+    }
+
+    public char getPaddingChar() {
+        return this._paddingChar;
+    }
+
+    public int hashCode() {
+        return this._name.hashCode();
+    }
+
+    public String missingPaddingMessage() {
+        return String.format("Unexpected end of base64-encoded String: base64 variant '%s' expects padding (one or more '%c' characters) at the end. This Base64Variant might have been incorrectly configured", getName(), Character.valueOf(getPaddingChar()));
+    }
+
+    public PaddingReadBehaviour paddingReadBehaviour() {
+        return this._paddingReadBehaviour;
+    }
+
+    public Object readResolve() {
+        Base64Variant base64VariantValueOf = Base64Variants.valueOf(this._name);
+        boolean z9 = this._writePadding;
+        boolean z10 = base64VariantValueOf._writePadding;
+        return (z9 == z10 && this._paddingChar == base64VariantValueOf._paddingChar && this._paddingReadBehaviour == base64VariantValueOf._paddingReadBehaviour && this._maxLineLength == base64VariantValueOf._maxLineLength && z9 == z10) ? base64VariantValueOf : new Base64Variant(base64VariantValueOf, this._name, z9, this._paddingChar, this._paddingReadBehaviour, this._maxLineLength);
+    }
+
+    public boolean requiresPaddingOnRead() {
+        return this._paddingReadBehaviour == PaddingReadBehaviour.PADDING_REQUIRED;
+    }
+
+    public String toString() {
+        return this._name;
+    }
+
+    public String unexpectedPaddingMessage() {
+        return String.format("Unexpected end of base64-encoded String: base64 variant '%s' expects no padding at the end while decoding. This Base64Variant might have been incorrectly configured", getName());
+    }
+
+    public boolean usesPadding() {
+        return this._writePadding;
+    }
+
+    public boolean usesPaddingChar(char c9) {
+        return c9 == this._paddingChar;
+    }
+
+    public Base64Variant withPaddingAllowed() {
+        return withReadPadding(PaddingReadBehaviour.PADDING_ALLOWED);
+    }
+
+    public Base64Variant withPaddingForbidden() {
+        return withReadPadding(PaddingReadBehaviour.PADDING_FORBIDDEN);
+    }
+
+    public Base64Variant withPaddingRequired() {
+        return withReadPadding(PaddingReadBehaviour.PADDING_REQUIRED);
+    }
+
+    public Base64Variant withReadPadding(PaddingReadBehaviour paddingReadBehaviour) {
+        return paddingReadBehaviour == this._paddingReadBehaviour ? this : new Base64Variant(this, paddingReadBehaviour);
+    }
+
+    public Base64Variant withWritePadding(boolean z9) {
+        return z9 == this._writePadding ? this : new Base64Variant(this, this._name, z9, this._paddingChar, this._maxLineLength);
+    }
+
+    public int decodeBase64Char(int i9) {
+        if (i9 <= 127) {
+            return this._asciiToBase64[i9];
+        }
+        return -1;
+    }
+
+    public String encode(byte[] bArr, boolean z9) {
+        int length = bArr.length;
+        StringBuilder sb = new StringBuilder((length >> 2) + length + (length >> 3));
+        if (z9) {
+            sb.append('\"');
+        }
+        int maxLineLength = getMaxLineLength() >> 2;
+        int i9 = length - 3;
+        int i10 = 0;
+        while (i10 <= i9) {
+            int i11 = i10 + 2;
+            int i12 = ((bArr[i10 + 1] & 255) | (bArr[i10] << 8)) << 8;
+            i10 += 3;
+            encodeBase64Chunk(sb, i12 | (bArr[i11] & 255));
+            maxLineLength--;
+            if (maxLineLength <= 0) {
+                sb.append(CoreConstants.ESCAPE_CHAR);
+                sb.append('n');
+                maxLineLength = getMaxLineLength() >> 2;
+            }
+        }
+        int i13 = length - i10;
+        if (i13 > 0) {
+            int i14 = i10 + 1;
+            int i15 = bArr[i10] << 16;
+            if (i13 == 2) {
+                i15 |= (bArr[i14] & 255) << 8;
+            }
+            encodeBase64Partial(sb, i15, i13);
+        }
+        if (z9) {
+            sb.append('\"');
+        }
+        return sb.toString();
+    }
+
+    public boolean usesPaddingChar(int i9) {
+        return i9 == this._paddingChar;
+    }
+
+    public void decode(String str, ByteArrayBuilder byteArrayBuilder) {
+        int length = str.length();
+        int i9 = 0;
+        while (i9 < length) {
+            int i10 = i9 + 1;
+            char cCharAt = str.charAt(i9);
+            if (cCharAt > ' ') {
+                int iDecodeBase64Char = decodeBase64Char(cCharAt);
+                if (iDecodeBase64Char < 0) {
+                    _reportInvalidBase64(cCharAt, 0, null);
+                }
+                if (i10 >= length) {
+                    _reportBase64EOF();
+                }
+                int i11 = i9 + 2;
+                char cCharAt2 = str.charAt(i10);
+                int iDecodeBase64Char2 = decodeBase64Char(cCharAt2);
+                if (iDecodeBase64Char2 < 0) {
+                    _reportInvalidBase64(cCharAt2, 1, null);
+                }
+                int i12 = (iDecodeBase64Char << 6) | iDecodeBase64Char2;
+                if (i11 >= length) {
+                    if (!requiresPaddingOnRead()) {
+                        byteArrayBuilder.append(i12 >> 4);
+                        return;
+                    }
+                    _reportBase64EOF();
+                }
+                int i13 = i9 + 3;
+                char cCharAt3 = str.charAt(i11);
+                int iDecodeBase64Char3 = decodeBase64Char(cCharAt3);
+                if (iDecodeBase64Char3 < 0) {
+                    if (iDecodeBase64Char3 != -2) {
+                        _reportInvalidBase64(cCharAt3, 2, null);
+                    }
+                    if (!acceptsPaddingOnRead()) {
+                        _reportBase64UnexpectedPadding();
+                    }
+                    if (i13 >= length) {
+                        _reportBase64EOF();
+                    }
+                    i9 += 4;
+                    char cCharAt4 = str.charAt(i13);
+                    if (!usesPaddingChar(cCharAt4)) {
+                        _reportInvalidBase64(cCharAt4, 3, "expected padding character '" + getPaddingChar() + "'");
+                    }
+                    byteArrayBuilder.append(i12 >> 4);
+                } else {
+                    int i14 = (i12 << 6) | iDecodeBase64Char3;
+                    if (i13 >= length) {
+                        if (!requiresPaddingOnRead()) {
+                            byteArrayBuilder.appendTwoBytes(i14 >> 2);
+                            return;
+                        }
+                        _reportBase64EOF();
+                    }
+                    i9 += 4;
+                    char cCharAt5 = str.charAt(i13);
+                    int iDecodeBase64Char4 = decodeBase64Char(cCharAt5);
+                    if (iDecodeBase64Char4 < 0) {
+                        if (iDecodeBase64Char4 != -2) {
+                            _reportInvalidBase64(cCharAt5, 3, null);
+                        }
+                        if (!acceptsPaddingOnRead()) {
+                            _reportBase64UnexpectedPadding();
+                        }
+                        byteArrayBuilder.appendTwoBytes(i14 >> 2);
+                    } else {
+                        byteArrayBuilder.appendThreeBytes((i14 << 6) | iDecodeBase64Char4);
+                    }
+                }
+            } else {
+                i9 = i10;
+            }
+        }
+    }
+
+    public void encodeBase64Chunk(StringBuilder sb, int i9) {
+        sb.append(this._base64ToAsciiC[(i9 >> 18) & 63]);
+        sb.append(this._base64ToAsciiC[(i9 >> 12) & 63]);
+        sb.append(this._base64ToAsciiC[(i9 >> 6) & 63]);
+        sb.append(this._base64ToAsciiC[i9 & 63]);
+    }
+
+    public void encodeBase64Partial(StringBuilder sb, int i9, int i10) {
+        sb.append(this._base64ToAsciiC[(i9 >> 18) & 63]);
+        sb.append(this._base64ToAsciiC[(i9 >> 12) & 63]);
+        if (usesPadding()) {
+            sb.append(i10 == 2 ? this._base64ToAsciiC[(i9 >> 6) & 63] : this._paddingChar);
+            sb.append(this._paddingChar);
+        } else if (i10 == 2) {
+            sb.append(this._base64ToAsciiC[(i9 >> 6) & 63]);
+        }
+    }
+
+    public int encodeBase64Chunk(int i9, byte[] bArr, int i10) {
+        byte[] bArr2 = this._base64ToAsciiB;
+        bArr[i10] = bArr2[(i9 >> 18) & 63];
+        bArr[i10 + 1] = bArr2[(i9 >> 12) & 63];
+        int i11 = i10 + 3;
+        bArr[i10 + 2] = bArr2[(i9 >> 6) & 63];
+        int i12 = i10 + 4;
+        bArr[i11] = bArr2[i9 & 63];
+        return i12;
+    }
+
+    public int encodeBase64Partial(int i9, int i10, byte[] bArr, int i11) {
+        byte[] bArr2 = this._base64ToAsciiB;
+        bArr[i11] = bArr2[(i9 >> 18) & 63];
+        int i12 = i11 + 2;
+        bArr[i11 + 1] = bArr2[(i9 >> 12) & 63];
+        if (!usesPadding()) {
+            if (i10 != 2) {
+                return i12;
+            }
+            int i13 = i11 + 3;
+            bArr[i12] = this._base64ToAsciiB[(i9 >> 6) & 63];
+            return i13;
+        }
+        byte b9 = (byte) this._paddingChar;
+        int i14 = i11 + 3;
+        bArr[i12] = i10 == 2 ? this._base64ToAsciiB[(i9 >> 6) & 63] : b9;
+        int i15 = i11 + 4;
+        bArr[i14] = b9;
+        return i15;
+    }
+
+    public Base64Variant(Base64Variant base64Variant, String str, int i9) {
+        this(base64Variant, str, base64Variant._writePadding, base64Variant._paddingChar, i9);
+    }
+
+    public String encode(byte[] bArr, boolean z9, String str) {
+        int length = bArr.length;
+        StringBuilder sb = new StringBuilder((length >> 2) + length + (length >> 3));
+        if (z9) {
+            sb.append('\"');
+        }
+        int maxLineLength = getMaxLineLength() >> 2;
+        int i9 = length - 3;
+        int i10 = 0;
+        while (i10 <= i9) {
+            int i11 = i10 + 2;
+            int i12 = ((bArr[i10 + 1] & 255) | (bArr[i10] << 8)) << 8;
+            i10 += 3;
+            encodeBase64Chunk(sb, i12 | (bArr[i11] & 255));
+            maxLineLength--;
+            if (maxLineLength <= 0) {
+                sb.append(str);
+                maxLineLength = getMaxLineLength() >> 2;
+            }
+        }
+        int i13 = length - i10;
+        if (i13 > 0) {
+            int i14 = i10 + 1;
+            int i15 = bArr[i10] << 16;
+            if (i13 == 2) {
+                i15 |= (bArr[i14] & 255) << 8;
+            }
+            encodeBase64Partial(sb, i15, i13);
+        }
+        if (z9) {
+            sb.append('\"');
+        }
+        return sb.toString();
+    }
+
+    public Base64Variant(Base64Variant base64Variant, String str, boolean z9, char c9, int i9) {
+        this(base64Variant, str, z9, c9, base64Variant._paddingReadBehaviour, i9);
+    }
+
+    private Base64Variant(Base64Variant base64Variant, String str, boolean z9, char c9, PaddingReadBehaviour paddingReadBehaviour, int i9) {
+        int[] iArr = new int[128];
+        this._asciiToBase64 = iArr;
+        char[] cArr = new char[64];
+        this._base64ToAsciiC = cArr;
+        byte[] bArr = new byte[64];
+        this._base64ToAsciiB = bArr;
+        this._name = str;
+        byte[] bArr2 = base64Variant._base64ToAsciiB;
+        System.arraycopy(bArr2, 0, bArr, 0, bArr2.length);
+        char[] cArr2 = base64Variant._base64ToAsciiC;
+        System.arraycopy(cArr2, 0, cArr, 0, cArr2.length);
+        int[] iArr2 = base64Variant._asciiToBase64;
+        System.arraycopy(iArr2, 0, iArr, 0, iArr2.length);
+        this._writePadding = z9;
+        this._paddingChar = c9;
+        this._maxLineLength = i9;
+        this._paddingReadBehaviour = paddingReadBehaviour;
+    }
+
+    private Base64Variant(Base64Variant base64Variant, PaddingReadBehaviour paddingReadBehaviour) {
+        this(base64Variant, base64Variant._name, base64Variant._writePadding, base64Variant._paddingChar, paddingReadBehaviour, base64Variant._maxLineLength);
+    }
+}

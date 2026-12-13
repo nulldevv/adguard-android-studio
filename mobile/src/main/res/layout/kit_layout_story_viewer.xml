@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer android:id="@id/story_pager_container" style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

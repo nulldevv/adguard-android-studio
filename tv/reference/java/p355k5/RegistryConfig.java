@@ -1,0 +1,197 @@
+package p355k5;
+
+import com.google.crypto.tink.shaded.protobuf.AbstractMessageLite;
+import com.google.crypto.tink.shaded.protobuf.CodedInputStream;
+import com.google.crypto.tink.shaded.protobuf.ExtensionRegistryLite;
+import com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite;
+import com.google.crypto.tink.shaded.protobuf.Internal2;
+import com.google.crypto.tink.shaded.protobuf.MessageLite;
+import com.google.crypto.tink.shaded.protobuf.MessageLiteOrBuilder;
+import com.google.crypto.tink.shaded.protobuf.Parser2;
+
+/* JADX INFO: renamed from: k5.P, reason: use source file name */
+/* JADX INFO: compiled from: RegistryConfig.java */
+/* JADX INFO: loaded from: classes2.dex */
+@Deprecated
+public final class RegistryConfig extends GeneratedMessageLite<RegistryConfig, b> implements MessageLiteOrBuilder {
+    public static final int CONFIG_NAME_FIELD_NUMBER = 1;
+    private static final RegistryConfig DEFAULT_INSTANCE;
+    public static final int ENTRY_FIELD_NUMBER = 2;
+    private static volatile Parser2<RegistryConfig> PARSER;
+    private String configName_ = "";
+    private Internal2.i<KeyTypeEntry> entry_ = GeneratedMessageLite.m13913x();
+
+    /* JADX INFO: renamed from: k5.P$a */
+    /* JADX INFO: compiled from: RegistryConfig.java */
+    public static /* synthetic */ class a {
+
+        /* JADX INFO: renamed from: a */
+        public static final /* synthetic */ int[] f16674a;
+
+        static {
+            int[] iArr = new int[GeneratedMessageLite.f.values().length];
+            f16674a = iArr;
+            try {
+                iArr[GeneratedMessageLite.f.NEW_MUTABLE_INSTANCE.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                f16674a[GeneratedMessageLite.f.NEW_BUILDER.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                f16674a[GeneratedMessageLite.f.BUILD_MESSAGE_INFO.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            try {
+                f16674a[GeneratedMessageLite.f.GET_DEFAULT_INSTANCE.ordinal()] = 4;
+            } catch (NoSuchFieldError unused4) {
+            }
+            try {
+                f16674a[GeneratedMessageLite.f.GET_PARSER.ordinal()] = 5;
+            } catch (NoSuchFieldError unused5) {
+            }
+            try {
+                f16674a[GeneratedMessageLite.f.GET_MEMOIZED_IS_INITIALIZED.ordinal()] = 6;
+            } catch (NoSuchFieldError unused6) {
+            }
+            try {
+                f16674a[GeneratedMessageLite.f.SET_MEMOIZED_IS_INITIALIZED.ordinal()] = 7;
+            } catch (NoSuchFieldError unused7) {
+            }
+        }
+    }
+
+    /* JADX INFO: renamed from: k5.P$b */
+    /* JADX INFO: compiled from: RegistryConfig.java */
+    public static final class b extends GeneratedMessageLite.a<RegistryConfig, b> implements MessageLiteOrBuilder {
+        public /* synthetic */ b(a aVar) {
+            this();
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.AbstractMessageLite.a, com.google.crypto.tink.shaded.protobuf.MessageLite.a
+        /* JADX INFO: renamed from: N */
+        public /* bridge */ /* synthetic */ MessageLite.a mo13195k(CodedInputStream codedInputStream, ExtensionRegistryLite extensionRegistryLite) {
+            return super.mo13086N(codedInputStream, extensionRegistryLite);
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.MessageLiteOrBuilder
+        /* JADX INFO: renamed from: a */
+        public /* bridge */ /* synthetic */ MessageLite mo13089a() {
+            return super.mo13089a();
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.MessageLite.a
+        public /* bridge */ /* synthetic */ MessageLite build() {
+            return super.build();
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.AbstractMessageLite.a
+        /* JADX INFO: renamed from: clone */
+        public /* bridge */ /* synthetic */ Object mo13193i() {
+            return super.clone();
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.AbstractMessageLite.a, com.google.crypto.tink.shaded.protobuf.MessageLite.a
+        /* JADX INFO: renamed from: g0 */
+        public /* bridge */ /* synthetic */ MessageLite.a mo13087g0(MessageLite messageLite) {
+            return super.mo13087g0(messageLite);
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.AbstractMessageLite.a
+        /* JADX INFO: renamed from: i */
+        public /* bridge */ /* synthetic */ AbstractMessageLite.a mo13193i() {
+            return super.clone();
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.AbstractMessageLite.a
+        /* JADX INFO: renamed from: j */
+        public /* bridge */ /* synthetic */ AbstractMessageLite.a mo13194j(AbstractMessageLite abstractMessageLite) {
+            return super.mo13194j((GeneratedMessageLite) abstractMessageLite);
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.AbstractMessageLite.a
+        /* JADX INFO: renamed from: k */
+        public /* bridge */ /* synthetic */ AbstractMessageLite.a mo13195k(CodedInputStream codedInputStream, ExtensionRegistryLite extensionRegistryLite) {
+            return super.mo13086N(codedInputStream, extensionRegistryLite);
+        }
+
+        @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite.a, com.google.crypto.tink.shaded.protobuf.MessageLite.a
+        /* JADX INFO: renamed from: o0 */
+        public /* bridge */ /* synthetic */ MessageLite mo13088o0() {
+            return super.mo13088o0();
+        }
+
+        public b() {
+            super(RegistryConfig.DEFAULT_INSTANCE);
+        }
+    }
+
+    static {
+        RegistryConfig registryConfig = new RegistryConfig();
+        DEFAULT_INSTANCE = registryConfig;
+        GeneratedMessageLite.m13911S(RegistryConfig.class, registryConfig);
+    }
+
+    /* JADX INFO: renamed from: W */
+    public static RegistryConfig m19448W() {
+        return DEFAULT_INSTANCE;
+    }
+
+    @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite, com.google.crypto.tink.shaded.protobuf.MessageLiteOrBuilder
+    /* JADX INFO: renamed from: a */
+    public /* bridge */ /* synthetic */ MessageLite mo13089a() {
+        return super.mo13089a();
+    }
+
+    @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite, com.google.crypto.tink.shaded.protobuf.MessageLite
+    /* JADX INFO: renamed from: b */
+    public /* bridge */ /* synthetic */ MessageLite.a mo13079b() {
+        return super.mo13079b();
+    }
+
+    @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite, com.google.crypto.tink.shaded.protobuf.MessageLite
+    /* JADX INFO: renamed from: d */
+    public /* bridge */ /* synthetic */ MessageLite.a mo13081d() {
+        return super.mo13081d();
+    }
+
+    @Override // com.google.crypto.tink.shaded.protobuf.GeneratedMessageLite
+    /* JADX INFO: renamed from: w */
+    public final Object mo13932w(GeneratedMessageLite.f fVar, Object obj, Object obj2) {
+        a aVar = null;
+        switch (a.f16674a[fVar.ordinal()]) {
+            case 1:
+                return new RegistryConfig();
+            case 2:
+                return new b(aVar);
+            case 3:
+                return GeneratedMessageLite.m13904J(DEFAULT_INSTANCE, "\u0000\u0002\u0000\u0000\u0001\u0002\u0002\u0000\u0001\u0000\u0001Ȉ\u0002\u001b", new Object[]{"configName_", "entry_", KeyTypeEntry.class});
+            case 4:
+                return DEFAULT_INSTANCE;
+            case 5:
+                Parser2<RegistryConfig> bVar = PARSER;
+                if (bVar == null) {
+                    synchronized (RegistryConfig.class) {
+                        try {
+                            bVar = PARSER;
+                            if (bVar == null) {
+                                bVar = new GeneratedMessageLite.b<>(DEFAULT_INSTANCE);
+                                PARSER = bVar;
+                            }
+                        } catch (Throwable th) {
+                            throw th;
+                        }
+                        break;
+                    }
+                }
+                return bVar;
+            case 6:
+                return (byte) 1;
+            case 7:
+                return null;
+            default:
+                throw new UnsupportedOperationException();
+        }
+    }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/LayoutFullParent.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/kit_layout_navigation_base" style="@style/LayoutFullParent.Weight1" />
+    <View android:id="@id/bottom_div_line" style="@style/KitDivLine" />
+    <include layout="@layout/sublayout_bottom_selector_navigation" style="@style/LayoutFullWidth" />
+</LinearLayout>

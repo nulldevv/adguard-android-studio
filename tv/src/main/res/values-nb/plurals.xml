@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="about_license_trial_button">
+        <item quantity="one">Prøv %d dag gratis</item>
+        <item quantity="other">Prøv %d dager gratis</item>
+    </plurals>
+    <plurals name="about_license_trial_summary">
+        <item quantity="one">Prøv AdGuard gratis i %d dag — se hvordan den forbedrer weben på datamaskinen, nettbrettet eller smarttelefonen din</item>
+        <item quantity="other">Prøv AdGuard gratis i %d dager — se hvordan den forbedrer weben på datamaskinen, nettbrettet eller smarttelefonen din</item>
+    </plurals>
+    <plurals name="apps_group_summary">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apper</item>
+    </plurals>
+    <plurals name="firewall_quick_actions_new_actions_counter">
+        <item quantity="one">Vis %s ny handling</item>
+        <item quantity="other">Vis %s nye handlinger</item>
+    </plurals>
+    <plurals name="home_summary_protection_enabled_when_trial">
+        <item quantity="one">Prøveperioden avsluttes om %1$s dag. &lt;font color=\"%2$s\">&lt;a href=%3$s>Kjøp fullversjonen&lt;/a>&lt;/font></item>
+        <item quantity="other">Prøveperioden avsluttes om %1$s dager. &lt;font color=\"%2$s\">&lt;a href=%3$s>Kjøp fullversjonen&lt;/a>&lt;/font></item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="preferences_filtering_settings_website_allowlist_summary">
+        <item quantity="one">%d nettsted er på tillatelseslisten</item>
+        <item quantity="other">%d nettsteder er på tillatelseslisten</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_firewall_rules_count">
+        <item quantity="one">%s regel</item>
+        <item quantity="other">%s regler</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_userscripts_rules_count">
+        <item quantity="one">%s utvidelse</item>
+        <item quantity="other">%s utvidelser</item>
+    </plurals>
+    <plurals name="promo_neutral_button_try_trial">
+        <item quantity="one">Prøv %d dag gratis</item>
+        <item quantity="other">Prøv %d dager gratis</item>
+    </plurals>
+    <plurals name="promo_notification_trial_available_one_day_title_with_arg">
+        <item quantity="one">%d dag med utvidet beskyttelse gratis</item>
+        <item quantity="other">%d dager med utvidet beskyttelse gratis</item>
+    </plurals>
+    <plurals name="slow_down_notification_button_disable">
+        <item quantity="one">Deaktiver denne innstillingen</item>
+        <item quantity="other">Deaktiver disse innstillingene</item>
+    </plurals>
+    <plurals name="tv__screen_sign_in_tab_get_free_trial_qr_summary">
+        <item quantity="one">Skann for å opprette en konto og få din gratis %d-dagers prøveperiode</item>
+        <item quantity="other">Skann for å opprette en konto og få din gratis %d-dagers prøveperiode</item>
+    </plurals>
+</resources>

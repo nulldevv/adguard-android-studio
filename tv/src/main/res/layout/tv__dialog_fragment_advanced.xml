@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/LayoutFullParent.Vertical.NoClip.Padding_64dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:text="@string/tv__dialog_advanced_title" style="@style/TV.HighLevel.DialogScreenTitle" />
+    <com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS android:id="@id/include_gateway" app:kit_middle_text_block__title_text="@string/tv__dialog_advanced_include_gateway_title" style="@style/TV.HighLevel.Dialog.FirstConstruct" />
+</LinearLayout>

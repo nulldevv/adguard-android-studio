@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="about_license_trial_button">
+        <item quantity="one">Išbandykite %d dieną nemokamai</item>
+        <item quantity="few">Išbandykite %d dienas nemokamai</item>
+        <item quantity="many">Išbandykite %d dienų nemokamai</item>
+        <item quantity="other">Išbandykite %d dienų nemokamai</item>
+    </plurals>
+    <plurals name="about_license_trial_summary">
+        <item quantity="one">Išbandykite AdGuard nemokamai %d dieną — sužinokite, kaip jis pagerina Web jūsų kompiuteryje, planšetėje ar išmaniajame telefone</item>
+        <item quantity="few">Išbandykite AdGuard nemokamai %d dienas — sužinokite, kaip jis pagerina Web jūsų kompiuteryje, planšetėje ar išmaniajame telefone</item>
+        <item quantity="many">Išbandykite AdGuard nemokamai %d dienų — sužinokite, kaip jis pagerina Web jūsų kompiuteryje, planšetėje ar išmaniajame telefone</item>
+        <item quantity="other">Išbandykite AdGuard nemokamai %d dienų — sužinokite, kaip jis pagerina Web jūsų kompiuteryje, planšetėje ar išmaniajame telefone</item>
+    </plurals>
+    <plurals name="apps_group_summary">
+        <item quantity="one">%d programa</item>
+        <item quantity="few">%d programos</item>
+        <item quantity="many">%d programos</item>
+        <item quantity="other">%d programų</item>
+    </plurals>
+    <plurals name="firewall_quick_actions_new_actions_counter">
+        <item quantity="one">Rodyti %s naują veiksmą</item>
+        <item quantity="few">Rodyti %s naujus veiksmus</item>
+        <item quantity="many">Rodyti %s naujus veiksmus</item>
+        <item quantity="other">Rodyti %s naujus veiksmus</item>
+    </plurals>
+    <plurals name="home_summary_protection_enabled_when_trial">
+        <item quantity="one">Bandomoji versija baigsis po %1$s dienos. &lt;font color=\"%2$s\">&lt;a href=%3$s>Pirkite pilną versiją&lt;/a>&lt;/font></item>
+        <item quantity="few">Bandomoji versija baigsis po %1$s dienų. &lt;font color=\"%2$s\">&lt;a href=%3$s>Pirkite pilną versiją&lt;/a>&lt;/font></item>
+        <item quantity="many">Bandomasis laikotarpis baigiasi po %1$s dienų. &lt;font color=\"%2$s\">&lt;a href=%3$s>Įsigyti pilną versiją&lt;/a>&lt;/font></item>
+        <item quantity="other">Bandomasis laikotarpis baigiasi po %1$s dienų. &lt;font color=\"%2$s\">&lt;a href=%3$s>Įsigyti pilną versiją&lt;/a>&lt;/font></item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">%d naujų pranešimų</item>
+    </plurals>
+    <plurals name="preferences_filtering_settings_website_allowlist_summary">
+        <item quantity="one">%d svetainė yra leidžiamų sąraše</item>
+        <item quantity="few">%d svetainės yra leidžiamų sąraše</item>
+        <item quantity="many">%d svetainių yra leidžiamų sąraše</item>
+        <item quantity="other">%d svetainių yra leidžiamų sąraše</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_firewall_rules_count">
+        <item quantity="one">%s taisyklė</item>
+        <item quantity="few">%s taisyklės</item>
+        <item quantity="many">%s taisyklės</item>
+        <item quantity="other">%s taisyklės</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_userscripts_rules_count">
+        <item quantity="one">%s plėtinys</item>
+        <item quantity="few">%s plėtiniai</item>
+        <item quantity="many">%s plėtinių</item>
+        <item quantity="other">%s plėtiniai</item>
+    </plurals>
+    <plurals name="promo_neutral_button_try_trial">
+        <item quantity="one">Išbandykite %d dieną nemokamai</item>
+        <item quantity="few">Išbandykite %d dienas nemokamai</item>
+        <item quantity="many">Išbandykite %d dienų nemokamai</item>
+        <item quantity="other">Išbandykite %d dienų nemokamai</item>
+    </plurals>
+    <plurals name="promo_notification_trial_available_one_day_title_with_arg">
+        <item quantity="one">%d diena papildomos apsaugos nemokamai</item>
+        <item quantity="few">%d dienos papildomos apsaugos nemokamai</item>
+        <item quantity="many">%d dienų papildomos apsaugos nemokamai</item>
+        <item quantity="other">%d dienų papildomos apsaugos nemokamai</item>
+    </plurals>
+    <plurals name="slow_down_notification_button_disable">
+        <item quantity="one">Išjungti šią nuostatą</item>
+        <item quantity="few">Išjungti šias nuostatas</item>
+        <item quantity="many">Išjungti šias nuostatas</item>
+        <item quantity="other">Išjungti šias nuostatas</item>
+    </plurals>
+    <plurals name="tv__screen_sign_in_tab_get_free_trial_qr_summary">
+        <item quantity="one">Nuskaitykite, kad sukurtumėte paskyrą ir gautumėte nemokamą %d dienos bandomąją versiją</item>
+        <item quantity="few">Nuskaitykite, kad sukurtumėte paskyrą ir gautumėte nemokamą %d dienų bandomąją versiją</item>
+        <item quantity="many">Nuskaitykite, kad sukurtumėte paskyrą ir gautumėte nemokamą %d dienų bandomąją versiją</item>
+        <item quantity="other">Nuskaitykite, kad sukurtumėte paskyrą ir gautumėte nemokamą %d dienų bandomąją versiją</item>
+    </plurals>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="about_license_trial_button">
+        <item quantity="one">%d दिन के लिए मुफ्त में आजमाएं</item>
+        <item quantity="other">%d दिनों के लिए मुफ्त में आजमाएं</item>
+    </plurals>
+    <plurals name="about_license_trial_summary">
+        <item quantity="one">%d दिन के लिए AdGuard निःशुल्क आज़माएं — जानें कि यह आपके कंप्यूटर, टैबलेट या स्मार्टफोन पर web को कैसे बेहतर बनाता है</item>
+        <item quantity="other">%d दिनों के लिए AdGuard निःशुल्क आज़माएं — जानें कि यह आपके कंप्यूटर, टैबलेट या स्मार्टफोन पर web को कैसे बेहतर बनाता है</item>
+    </plurals>
+    <plurals name="apps_group_summary">
+        <item quantity="one">%d ऐप</item>
+        <item quantity="other">%d एप्लिकेशन</item>
+    </plurals>
+    <plurals name="firewall_quick_actions_new_actions_counter">
+        <item quantity="one">दर्शाएँ %s नई कार्रवाई</item>
+        <item quantity="other">दर्शाएँ %s नई कार्यवाहियाँ</item>
+    </plurals>
+    <plurals name="home_summary_protection_enabled_when_trial">
+        <item quantity="one">परीक्षण %1$s दिन में समाप्त होता है। &lt;font color=\"%2$s\">&lt;a href=%3$s>पूर्ण संस्करण खरीदें&lt;/a>&lt;/font></item>
+        <item quantity="other">परीक्षण %1$s दिनों में समाप्त होता है। &lt;font color=\"%2$s\">&lt;a href=%3$s>पूर्ण संस्करण खरीदे&lt;/a>&lt;/font></item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d नई सूचनाएं</item>
+        <item quantity="other">%d नई सूचनाएं</item>
+    </plurals>
+    <plurals name="preferences_filtering_settings_website_allowlist_summary">
+        <item quantity="one">%d वेबसाइट अनुमति सूची में है</item>
+        <item quantity="other">%d वेबसाइटें अनुमति सूची में हैं</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_firewall_rules_count">
+        <item quantity="one">%s नियम</item>
+        <item quantity="other">%s नियम</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_userscripts_rules_count">
+        <item quantity="one">%s विस्तार</item>
+        <item quantity="other">%s विस्तार</item>
+    </plurals>
+    <plurals name="promo_neutral_button_try_trial">
+        <item quantity="one">%d दिन के लिए मुफ्त में आजमाएं</item>
+        <item quantity="other">%d दिनों के लिए मुफ्त में आजमाएं</item>
+    </plurals>
+    <plurals name="promo_notification_trial_available_one_day_title_with_arg">
+        <item quantity="one">मुफ्त में %d दिन की विस्तारित सुरक्षा</item>
+        <item quantity="other">मुफ्त में %d दिनों की विस्तारित सुरक्षा</item>
+    </plurals>
+    <plurals name="slow_down_notification_button_disable">
+        <item quantity="one">इस सेटिंग को बंद करें</item>
+        <item quantity="other">इन सेटिंग्स को बंद करें</item>
+    </plurals>
+    <plurals name="tv__screen_sign_in_tab_get_free_trial_qr_summary">
+        <item quantity="one">खाता बनाने और अपनी मुफ़्त %d-दिन की परीक्षण अवधि प्राप्त करने के लिए स्कैन करें</item>
+        <item quantity="other">खाता बनाने और अपनी मुफ़्त %d-दिन की परीक्षण अवधि प्राप्त करने के लिए स्कैन करें</item>
+    </plurals>
+</resources>

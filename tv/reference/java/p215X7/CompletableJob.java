@@ -1,0 +1,10 @@
+package p215X7;
+
+import p522kotlin.Metadata;
+
+/* JADX INFO: renamed from: X7.u, reason: use source file name */
+/* JADX INFO: compiled from: CompletableJob.kt */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(m19801d1 = {"\u0000\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\bf\u0018\u00002\u00020\u0001¨\u0006\u0002"}, m19802d2 = {"LX7/u;", "LX7/n0;", "kotlinx-coroutines-core"}, m19803k = 1, m19804mv = {1, 8, 0})
+public interface CompletableJob extends Job3 {
+}

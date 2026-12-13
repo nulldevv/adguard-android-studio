@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT android:hint="@string/tracking_protection_details_http_request_fragmentation_hint" android:inputType="number" style="@style/LayoutFullWidth.MarginVertical_16dp"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android" />

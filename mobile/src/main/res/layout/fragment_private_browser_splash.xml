@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/browser_splash" style="@style/LayoutFullParent.Vertical.Center.MarginHorizontal_24dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView android:id="@id/loader" style="@style/Icon48dp.Center.MarginHorizontal_24dp" />
+    <TextView android:id="@id/title" android:text="@string/screen_private_browser_title" style="@style/Text.H4.Center.MarginHorizontal_24dp.MarginVertical_12dp" />
+    <TextView android:id="@id/summary" android:text="@string/screen_private_browser_splash_summary" style="@style/Text.T1.ColorDescription.Center.MarginHorizontal_24dp.MarginBottom_16dp" />
+</LinearLayout>

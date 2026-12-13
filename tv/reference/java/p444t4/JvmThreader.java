@@ -1,0 +1,116 @@
+package p444t4;
+
+import java.util.Comparator;
+import java.util.Map;
+import p016B6.InterfaceC0107a;
+import p059G4.StringBuilder;
+import p376m6.Lazy5;
+import p376m6.LazyJVM;
+import p386n6.MapsJVM;
+import p416q6.Comparisons3;
+import p509F2.Logger2;
+import p509F2.LoggerFactory;
+import p522kotlin.Metadata;
+import p522kotlin.jvm.internal.Intrinsics;
+import p522kotlin.jvm.internal.Lambda;
+import p522kotlin.jvm.internal.Reflection;
+
+/* JADX INFO: renamed from: t4.m, reason: use source file name */
+/* JADX INFO: compiled from: JvmThreader.kt */
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(m19801d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0017\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0005\u001a\u00020\u0004H\u0016¢\u0006\u0004\b\u0007\u0010\bJ\u000f\u0010\n\u001a\u00020\tH\u0016¢\u0006\u0004\b\n\u0010\u000bR\u001b\u0010\u0010\u001a\u00020\f8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\n\u0010\r\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u0011"}, m19802d2 = {"Lt4/m;", "Lt4/t;", "<init>", "()V", "", "millis", "Lm6/E;", "b", "(J)V", "", "a", "()Ljava/lang/String;", "LF2/n;", "Lm6/g;", "c", "()LF2/n;", "log", "common_release"}, m19803k = 1, m19804mv = {1, 9, 0})
+public final class JvmThreader implements Threader {
+
+    /* JADX INFO: renamed from: a, reason: from kotlin metadata */
+    public final Lazy5 log = LazyJVM.m21605a(b.f20776e);
+
+    /* JADX INFO: renamed from: t4.m$a */
+    /* JADX INFO: compiled from: Comparisons.kt */
+    @Metadata(m19801d1 = {"\u0000\f\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\u0003\u0010\u0007\u001a\u00020\u0004\"\u0004\b\u0000\u0010\u00002\u000e\u0010\u0002\u001a\n \u0001*\u0004\u0018\u00018\u00008\u00002\u000e\u0010\u0003\u001a\n \u0001*\u0004\u0018\u00018\u00008\u0000H\n¢\u0006\u0004\b\u0005\u0010\u0006"}, m19802d2 = {"T", "kotlin.jvm.PlatformType", "a", "b", "", "compare", "(Ljava/lang/Object;Ljava/lang/Object;)I", "<anonymous>"}, m19803k = 3, m19804mv = {1, 9, 0})
+    public static final class a<T> implements Comparator {
+        /* JADX WARN: Multi-variable type inference failed */
+        @Override // java.util.Comparator
+        public final int compare(T t9, T t10) {
+            return Comparisons3.m23542d(Long.valueOf(((Thread) t9).getId()), Long.valueOf(((Thread) t10).getId()));
+        }
+    }
+
+    /* JADX INFO: renamed from: t4.m$b */
+    /* JADX INFO: compiled from: JvmThreader.kt */
+    @Metadata(m19801d1 = {"\u0000\b\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0001\u0010\u0002"}, m19802d2 = {"LF2/n;", "a", "()LF2/n;"}, m19803k = 3, m19804mv = {1, 9, 0})
+    public static final class b extends Lambda implements InterfaceC0107a<Logger2> {
+
+        /* JADX INFO: renamed from: e */
+        public static final b f20776e = new b();
+
+        public b() {
+            super(0);
+        }
+
+        @Override // p016B6.InterfaceC0107a
+        /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
+        public final Logger2 invoke() {
+            return LoggerFactory.f1319a.m1582b(Reflection.m19809b(JvmThreader.class));
+        }
+    }
+
+    @Override // p444t4.Threader
+    /* JADX INFO: renamed from: a */
+    public String mo24718a() {
+        StringBuilder stringBuilder = new StringBuilder();
+        Map<Thread, StackTraceElement[]> allStackTraces = Thread.getAllStackTraces();
+        Intrinsics.m19858e(allStackTraces, "getAllStackTraces(...)");
+        for (Map.Entry entry : MapsJVM.m21985g(allStackTraces, new a()).entrySet()) {
+            Thread thread = (Thread) entry.getKey();
+            StackTraceElement[] stackTraceElementArr = (StackTraceElement[]) entry.getValue();
+            if (stringBuilder.m1743d()) {
+                stringBuilder.m1739f().m1739f();
+            }
+            try {
+                String name = thread.getName();
+                long id = thread.getId();
+                ThreadGroup threadGroup = thread.getThreadGroup();
+                stringBuilder.m1738e("\"" + name + "\" #" + id + " group='" + (threadGroup != null ? threadGroup.getName() : null) + "' prio=" + thread.getPriority() + " state='" + thread.getState() + "'");
+                if (stackTraceElementArr == null) {
+                    stackTraceElementArr = null;
+                    break;
+                }
+                Intrinsics.m19856c(stackTraceElementArr);
+                int length = stackTraceElementArr.length;
+                int i9 = 0;
+                while (true) {
+                    if (i9 >= length) {
+                        stackTraceElementArr = null;
+                        break;
+                    }
+                    if (stackTraceElementArr[i9] != null) {
+                        break;
+                    }
+                    i9++;
+                }
+                if (stackTraceElementArr == null) {
+                    stringBuilder.m1739f().m1738e("\tStack trace is empty");
+                } else {
+                    for (StackTraceElement stackTraceElement : stackTraceElementArr) {
+                        stringBuilder.m1739f().m1738e("\tat " + stackTraceElement);
+                    }
+                }
+            } catch (Throwable th) {
+                m24720c().debug("The error occurred while dumping stack for all threads", th);
+                stringBuilder.m1738e("Stack hasn't been collected for thread '" + thread.getName() + "', see logs");
+            }
+        }
+        return stringBuilder.m1742c();
+    }
+
+    @Override // p444t4.Threader
+    /* JADX INFO: renamed from: b */
+    public void mo24719b(long millis) throws InterruptedException {
+        Thread.sleep(millis);
+    }
+
+    /* JADX INFO: renamed from: c */
+    public final Logger2 m24720c() {
+        return (Logger2) this.log.getValue();
+    }
+}

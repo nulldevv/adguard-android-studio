@@ -1,0 +1,394 @@
+.class public final Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest$Companion$ADAPTER$1;
+.super Lcom/squareup/wire/q;
+.source "DeleteCustomFilterListsRequest.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/squareup/wire/q<",
+        "Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u00003\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0006*\u0001\u0000\u0008\n\u0018\u00002\u0008\u0012\u0004\u0012\u00020\u00020\u0001J\u0017\u0010\u0005\u001a\u00020\u00042\u0006\u0010\u0003\u001a\u00020\u0002H\u0016\u00a2\u0006\u0004\u0008\u0005\u0010\u0006J\u001f\u0010\n\u001a\u00020\t2\u0006\u0010\u0008\u001a\u00020\u00072\u0006\u0010\u0003\u001a\u00020\u0002H\u0016\u00a2\u0006\u0004\u0008\n\u0010\u000bJ\u001f\u0010\n\u001a\u00020\t2\u0006\u0010\u0008\u001a\u00020\u000c2\u0006\u0010\u0003\u001a\u00020\u0002H\u0016\u00a2\u0006\u0004\u0008\n\u0010\rJ\u0017\u0010\u0010\u001a\u00020\u00022\u0006\u0010\u000f\u001a\u00020\u000eH\u0016\u00a2\u0006\u0004\u0008\u0010\u0010\u0011J\u0017\u0010\u0012\u001a\u00020\u00022\u0006\u0010\u0003\u001a\u00020\u0002H\u0016\u00a2\u0006\u0004\u0008\u0012\u0010\u0013\u00a8\u0006\u0014"
+    }
+    d2 = {
+        "com/adguard/flm/protobuf/DeleteCustomFilterListsRequest$Companion$ADAPTER$1",
+        "Lcom/squareup/wire/q;",
+        "Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;",
+        "value",
+        "",
+        "encodedSize",
+        "(Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)I",
+        "Lcom/squareup/wire/u;",
+        "writer",
+        "Le7/E;",
+        "encode",
+        "(Lcom/squareup/wire/u;Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)V",
+        "Lcom/squareup/wire/w;",
+        "(Lcom/squareup/wire/w;Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)V",
+        "Lcom/squareup/wire/t;",
+        "reader",
+        "decode",
+        "(Lcom/squareup/wire/t;)Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;",
+        "redact",
+        "(Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;",
+        "flm_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;Lcom/squareup/wire/y;)V
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/squareup/wire/d;",
+            "Lkotlin/reflect/KClass<",
+            "Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;",
+            ">;",
+            "Lcom/squareup/wire/y;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    const/4 v5, 0x0
+
+    .line 2
+    const-string v6, "flm_interface.proto"
+
+    .line 3
+    .line 4
+    const-string v3, "type.googleapis.com/filter_list_manager.DeleteCustomFilterListsRequest"
+
+    .line 5
+    .line 6
+    move-object v0, p0
+
+    .line 7
+    move-object v1, p1
+
+    .line 8
+    move-object v2, p2
+
+    .line 9
+    move-object v4, p3
+
+    .line 10
+    invoke-direct/range {v0 .. v6}, Lcom/squareup/wire/q;-><init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;Ljava/lang/String;Lcom/squareup/wire/y;Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+
+# virtual methods
+.method public decode(Lcom/squareup/wire/t;)Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+    .locals 6
+
+    const-string v0, "reader"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    invoke-virtual {p1}, Lcom/squareup/wire/t;->e()J
+
+    move-result-wide v0
+
+    const/4 v2, 0x0
+
+    .line 3
+    :goto_0
+    invoke-virtual {p1}, Lcom/squareup/wire/t;->j()I
+
+    move-result v3
+
+    const/4 v4, -0x1
+
+    if-eq v3, v4, :cond_2
+
+    const/4 v4, 0x1
+
+    if-ne v3, v4, :cond_1
+
+    if-nez v2, :cond_0
+
+    .line 4
+    invoke-virtual {p1}, Lcom/squareup/wire/t;->i()J
+
+    move-result-wide v2
+
+    int-to-long v4, v4
+
+    div-long/2addr v2, v4
+
+    const-wide/32 v4, 0x7fffffff
+
+    .line 5
+    invoke-static {v2, v3, v4, v5}, Lz7/l;->g(JJ)J
+
+    move-result-wide v2
+
+    long-to-int v2, v2
+
+    .line 6
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    move-object v2, v3
+
+    .line 7
+    :cond_0
+    sget-object v3, Lcom/squareup/wire/q;->INT32:Lcom/squareup/wire/q;
+
+    invoke-virtual {v3, p1}, Lcom/squareup/wire/q;->decode(Lcom/squareup/wire/t;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {v2, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    .line 8
+    :cond_1
+    invoke-virtual {p1, v3}, Lcom/squareup/wire/t;->p(I)V
+
+    goto :goto_0
+
+    .line 9
+    :cond_2
+    invoke-virtual {p1, v0, v1}, Lcom/squareup/wire/t;->f(J)LZ8/e;
+
+    move-result-object p1
+
+    .line 10
+    new-instance v0, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    if-nez v2, :cond_3
+
+    .line 11
+    invoke-static {}, Lf7/q;->m()Ljava/util/List;
+
+    move-result-object v2
+
+    .line 12
+    :cond_3
+    invoke-direct {v0, v2, p1}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;-><init>(Ljava/util/List;LZ8/e;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic decode(Lcom/squareup/wire/t;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest$Companion$ADAPTER$1;->decode(Lcom/squareup/wire/t;)Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public encode(Lcom/squareup/wire/u;Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)V
+    .locals 3
+
+    const-string v0, "writer"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "value"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 3
+    sget-object v0, Lcom/squareup/wire/q;->INT32:Lcom/squareup/wire/q;
+
+    invoke-virtual {v0}, Lcom/squareup/wire/q;->asPacked()Lcom/squareup/wire/q;
+
+    move-result-object v0
+
+    invoke-virtual {p2}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;->getIds()Ljava/util/List;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, p1, v2, v1}, Lcom/squareup/wire/q;->encodeWithTag(Lcom/squareup/wire/u;ILjava/lang/Object;)V
+
+    .line 4
+    invoke-virtual {p2}, Lcom/squareup/wire/m;->unknownFields()LZ8/e;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Lcom/squareup/wire/u;->a(LZ8/e;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic encode(Lcom/squareup/wire/u;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p2, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    invoke-virtual {p0, p1, p2}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest$Companion$ADAPTER$1;->encode(Lcom/squareup/wire/u;Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)V
+
+    return-void
+.end method
+
+.method public encode(Lcom/squareup/wire/w;Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)V
+    .locals 2
+
+    const-string v0, "writer"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "value"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 5
+    invoke-virtual {p2}, Lcom/squareup/wire/m;->unknownFields()LZ8/e;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Lcom/squareup/wire/w;->g(LZ8/e;)V
+
+    .line 6
+    sget-object v0, Lcom/squareup/wire/q;->INT32:Lcom/squareup/wire/q;
+
+    invoke-virtual {v0}, Lcom/squareup/wire/q;->asPacked()Lcom/squareup/wire/q;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    invoke-virtual {p2}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;->getIds()Ljava/util/List;
+
+    move-result-object p2
+
+    invoke-virtual {v0, p1, v1, p2}, Lcom/squareup/wire/q;->encodeWithTag(Lcom/squareup/wire/w;ILjava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic encode(Lcom/squareup/wire/w;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 2
+    check-cast p2, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    invoke-virtual {p0, p1, p2}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest$Companion$ADAPTER$1;->encode(Lcom/squareup/wire/w;Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)V
+
+    return-void
+.end method
+
+.method public encodedSize(Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)I
+    .locals 3
+
+    const-string v0, "value"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    invoke-virtual {p1}, Lcom/squareup/wire/m;->unknownFields()LZ8/e;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LZ8/e;->u()I
+
+    move-result v0
+
+    .line 3
+    sget-object v1, Lcom/squareup/wire/q;->INT32:Lcom/squareup/wire/q;
+
+    invoke-virtual {v1}, Lcom/squareup/wire/q;->asPacked()Lcom/squareup/wire/q;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p1}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;->getIds()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-virtual {v1, v2, p1}, Lcom/squareup/wire/q;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    move-result p1
+
+    add-int/2addr v0, p1
+
+    return v0
+.end method
+
+.method public bridge synthetic encodedSize(Ljava/lang/Object;)I
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    invoke-virtual {p0, p1}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest$Companion$ADAPTER$1;->encodedSize(Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public redact(Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+    .locals 3
+
+    const-string v0, "value"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/p;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    sget-object v0, LZ8/e;->l:LZ8/e;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    .line 3
+    invoke-static {p1, v2, v0, v1, v2}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;->copy$default(Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;Ljava/util/List;LZ8/e;ILjava/lang/Object;)Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic redact(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    invoke-virtual {p0, p1}, Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest$Companion$ADAPTER$1;->redact(Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;)Lcom/adguard/flm/protobuf/DeleteCustomFilterListsRequest;
+
+    move-result-object p1
+
+    return-object p1
+.end method

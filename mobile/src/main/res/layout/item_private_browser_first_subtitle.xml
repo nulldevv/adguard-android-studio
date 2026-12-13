@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/LayoutFullWidth"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/title" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/close" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Text.H6.NoFontPadding.NoWidth.GravityStart.MarginHorizontal_16dp.MarginVertical_16dp" />
+    <com.adguard.mobile.multikit.common.ui.view.InteractiveImageView android:id="@id/close" android:src="@drawable/ic_cross_gray" android:contentDescription="@string/accessibility_private_browser_close_suggestions" app:layout_constraintBottom_toBottomOf="@id/title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/title" style="@style/Icon24dp.MarginEnd_16dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

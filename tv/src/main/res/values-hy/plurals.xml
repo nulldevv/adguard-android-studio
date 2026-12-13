@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="about_license_trial_button">
+        <item quantity="one">Փորձեք %d օր անվճար</item>
+        <item quantity="other">Փորձեք %d օր անվճար</item>
+    </plurals>
+    <plurals name="about_license_trial_summary">
+        <item quantity="one">Փորձեք AdGuard-ը անվճար %d օր — տեսեք՝ ինչպես է այն բարելավում web-ը Ձեր համակարգչում, պլանշետում կամ սմարթֆոնում</item>
+        <item quantity="other">Փորձեք AdGuard-ը անվճար %d օր — տեսեք՝ ինչպես է այն բարելավում web-ը Ձեր համակարգչում, պլանշետում կամ սմարթֆոնում</item>
+    </plurals>
+    <plurals name="apps_group_summary">
+        <item quantity="one">%d հավելված</item>
+        <item quantity="other">%d հավելվածներ</item>
+    </plurals>
+    <plurals name="firewall_quick_actions_new_actions_counter">
+        <item quantity="one">Ցուցադրել %s նոր գործողություն</item>
+        <item quantity="other">Ցուցադրել %s նոր գործողություններ</item>
+    </plurals>
+    <plurals name="home_summary_protection_enabled_when_trial">
+        <item quantity="one">Մեկնարկը ավարտվում է %1$s օրում. &lt;font color=\"%2$s\">&lt;a href=%3$s>Գնել լիարժեք տարբերակը&lt;/a>&lt;/font></item>
+        <item quantity="other">Դատավարությունը ավարտվում է %1$s օրից: &lt;font color=\"%2$s\">&lt;a href=%3$s>Գնել ամբողջական տարբերակը&lt;/a>&lt;/font></item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d նոր ծանուցում</item>
+        <item quantity="other">%d նոր ծանուցում</item>
+    </plurals>
+    <plurals name="preferences_filtering_settings_website_allowlist_summary">
+        <item quantity="one">%d կայք թույլատրվածների ցանկում է</item>
+        <item quantity="other">%d կայքեր թույլատրվածների ցանկում են</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_firewall_rules_count">
+        <item quantity="one">%s կանոն</item>
+        <item quantity="other">%s կանոն</item>
+    </plurals>
+    <plurals name="preferences_import_export_settings_dialog_category_userscripts_rules_count">
+        <item quantity="one">%s ընդլայնում</item>
+        <item quantity="other">%s ընդլայնումներ</item>
+    </plurals>
+    <plurals name="promo_neutral_button_try_trial">
+        <item quantity="one">Փորձեք %d օր անվճար</item>
+        <item quantity="other">Փորձեք %d օր անվճար</item>
+    </plurals>
+    <plurals name="promo_notification_trial_available_one_day_title_with_arg">
+        <item quantity="one">%d օր ընդլայնված պաշտպանության համար անվճար</item>
+        <item quantity="other">%d օր ընդլայնված պաշտպանության համար անվճար</item>
+    </plurals>
+    <plurals name="slow_down_notification_button_disable">
+        <item quantity="one">Այս կարգավորումը անջատել</item>
+        <item quantity="other">Այն կարգավորումները անջատել</item>
+    </plurals>
+    <plurals name="tv__screen_sign_in_tab_get_free_trial_qr_summary">
+        <item quantity="one">Սկանավորեք՝ հաշիվ ստեղծելու ու ստանալու ձեր անվճար %d-օրյա փորձաշրջանը</item>
+        <item quantity="other">Սկանավորեք՝ հաշիվ ստեղծելու ու ստանալու ձեր անվճար %d-օրյա փորձաշրջանը</item>
+    </plurals>
+</resources>

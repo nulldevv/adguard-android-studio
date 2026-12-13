@@ -1,0 +1,227 @@
+package p045F;
+
+import ch.qos.logback.core.joran.action.Action;
+import ch.qos.logback.core.rolling.helper.DateTokenConverter;
+import ch.qos.logback.core.rolling.helper.IntegerTokenConverter;
+import com.adguard.mobile.multikit.common.management.connectivity.NetworkType;
+import java.util.List;
+import p238a3.JsonDeserializable;
+import p303f3.DeserializedJsonView;
+import p303f3.SerializedJsonView;
+import p376m6.NoWhenBranchMatchedException;
+import p376m6.Unit;
+import p386n6._Collections;
+import p522kotlin.Metadata;
+import p522kotlin.jvm.functions.Function1;
+import p522kotlin.jvm.internal.DefaultConstructorMarker;
+import p522kotlin.jvm.internal.Intrinsics;
+import p522kotlin.jvm.internal.Lambda;
+
+/* JADX INFO: renamed from: F.v */
+/* JADX INFO: compiled from: FirewallStrategies.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(m19801d1 = {"\u0000N\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u0000 \u00112\u00020\u0001:\u0001\u0012B\u001b\b\u0004\u0012\b\b\u0002\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010\u0005\u001a\u00020\u0004¢\u0006\u0004\b\u0006\u0010\u0007J\u0017\u0010\u000b\u001a\u00020\n2\u0006\u0010\t\u001a\u00020\bH\u0016¢\u0006\u0004\b\u000b\u0010\fR\u0017\u0010\u0003\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\r\u0010\u000e\u001a\u0004\b\u000f\u0010\u0010\u0082\u0001\n\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c¨\u0006\u001d"}, m19802d2 = {"LF/v;", "LF/A;", "Lcom/adguard/mobile/multikit/common/management/connectivity/NetworkType;", "networkType", "", "reason", "<init>", "(Lcom/adguard/mobile/multikit/common/management/connectivity/NetworkType;Ljava/lang/String;)V", "Lf3/b;", "view", "Lm6/E;", "serialize", "(Lf3/b;)V", IntegerTokenConverter.CONVERTER_KEY, "Lcom/adguard/mobile/multikit/common/management/connectivity/NetworkType;", "b", "()Lcom/adguard/mobile/multikit/common/management/connectivity/NetworkType;", "j", "a", "LF/a;", "LF/b;", "LF/c;", "LF/d;", "LF/e;", "LF/f;", "LF/g;", "LF/h;", "LF/i;", "LF/j;", "base_tvRelease"}, m19803k = 1, m19804mv = {1, 9, 0})
+public abstract class AbstractC0337v extends AbstractC0313A {
+
+    /* JADX INFO: renamed from: j, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+
+    /* JADX INFO: renamed from: i, reason: from kotlin metadata */
+    public final NetworkType networkType;
+
+    /* JADX INFO: renamed from: F.v$a, reason: from kotlin metadata */
+    /* JADX INFO: compiled from: FirewallStrategies.kt */
+    @Metadata(m19801d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0003\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u0017\u0010\u0007\u001a\u00020\u00022\u0006\u0010\u0006\u001a\u00020\u0005H\u0016¢\u0006\u0004\b\u0007\u0010\bJ\u0017\u0010\u000b\u001a\u00020\n2\u0006\u0010\t\u001a\u00020\u0002H\u0002¢\u0006\u0004\b\u000b\u0010\fJ/\u0010\u0011\u001a\u00028\u0000\"\u000e\b\u0000\u0010\u000e*\b\u0012\u0004\u0012\u00028\u00000\r2\u0006\u0010\u000f\u001a\u00020\n2\u0006\u0010\u0010\u001a\u00028\u0000H\u0002¢\u0006\u0004\b\u0011\u0010\u0012¨\u0006\u0013"}, m19802d2 = {"LF/v$a;", "La3/a;", "LF/v;", "<init>", "()V", "Lf3/a;", "view", DateTokenConverter.CONVERTER_KEY, "(Lf3/a;)LF/v;", "strategy", "", "f", "(LF/v;)Ljava/lang/String;", "", "E", Action.NAME_ATTRIBUTE, "default", "e", "(Ljava/lang/String;Ljava/lang/Enum;)Ljava/lang/Enum;", "base_tvRelease"}, m19803k = 1, m19804mv = {1, 9, 0})
+    public static final class Companion implements JsonDeserializable<AbstractC0337v> {
+
+        /* JADX INFO: renamed from: F.v$a$a, reason: collision with other inner class name */
+        /* JADX INFO: compiled from: FirewallStrategies.kt */
+        @Metadata(m19801d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, m19802d2 = {"Lf3/a;", "view", "LF/v;", "a", "(Lf3/a;)LF/v;"}, m19803k = 3, m19804mv = {1, 9, 0})
+        public static final class C7666a extends Lambda implements Function1<DeserializedJsonView, AbstractC0337v> {
+
+            /* JADX INFO: renamed from: e */
+            public final /* synthetic */ String f1156e;
+
+            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+            public C7666a(String str) {
+                super(1);
+                this.f1156e = str;
+            }
+
+            /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+            @Override // p522kotlin.jvm.functions.Function1
+            /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
+            public final AbstractC0337v invoke(DeserializedJsonView view) {
+                NetworkType networkType;
+                Intrinsics.m19859f(view, "view");
+                String strMo10221o = view.mo10221o("networkType");
+                if (strMo10221o == null || (networkType = (NetworkType) AbstractC0337v.INSTANCE.m1371e(strMo10221o, NetworkType.None)) == null) {
+                    networkType = NetworkType.None;
+                }
+                String str = this.f1156e;
+                switch (str.hashCode()) {
+                    case -1917023774:
+                        if (str.equals("allowedGloballyOnRoaming")) {
+                            return new C0323h(networkType);
+                        }
+                        break;
+                    case -1764639065:
+                        if (str.equals("allowedByAppRuleOnCellular")) {
+                            return new C0316a(networkType);
+                        }
+                        break;
+                    case -1119765806:
+                        if (str.equals("allowedByAppRuleOnWifi")) {
+                            return new C0319d(networkType);
+                        }
+                        break;
+                    case 92691260:
+                        if (str.equals("allowedByAppRuleOnRoaming")) {
+                            return new C0318c(networkType);
+                        }
+                        break;
+                    case 281945613:
+                        if (str.equals("allowedByAppRuleOnWifiWhenScreenIsOff")) {
+                            return new C0320e(networkType);
+                        }
+                        break;
+                    case 358704321:
+                        if (str.equals("allowedGloballyOnCellular")) {
+                            return new C0321f(networkType);
+                        }
+                        break;
+                    case 729578988:
+                        if (str.equals("allowedGloballyOnWifi")) {
+                            return new C0324i(networkType);
+                        }
+                        break;
+                    case 740658099:
+                        if (str.equals("allowedGloballyOnWifiWhenScreenIsOff")) {
+                            return new C0325j(networkType);
+                        }
+                        break;
+                    case 1228234136:
+                        if (str.equals("allowedByAppRuleOnCellularWhenScreenIsOff")) {
+                            return new C0317b(networkType);
+                        }
+                        break;
+                    case 2037743678:
+                        if (str.equals("allowedGloballyOnCellularWhenScreenIsOff")) {
+                            return new C0322g(networkType);
+                        }
+                        break;
+                }
+                return new C0324i(networkType);
+            }
+        }
+
+        public Companion() {
+        }
+
+        @Override // p238a3.JsonDeserializable
+        /* JADX INFO: renamed from: d, reason: merged with bridge method [inline-methods] */
+        public AbstractC0337v mo7a(DeserializedJsonView view) {
+            String str;
+            Intrinsics.m19859f(view, "view");
+            List<String> listMo10215i = view.mo10215i();
+            if (listMo10215i == null || (str = (String) _Collections.m21925o0(listMo10215i)) == null) {
+                return new C0324i(NetworkType.None);
+            }
+            AbstractC0337v abstractC0337v = (AbstractC0337v) view.mo10217k(str, new C7666a(str));
+            return abstractC0337v == null ? new C0324i(NetworkType.None) : abstractC0337v;
+        }
+
+        /* JADX INFO: renamed from: e */
+        public final <E extends Enum<E>> E m1371e(String name, E e9) {
+            Class<?> cls = e9.getClass();
+            Intrinsics.m19857d(cls, "null cannot be cast to non-null type java.lang.Class<E of com.adguard.android.management.firewall.FirewallAllowingStrategy.Companion.parseEnumOrDefault>");
+            try {
+                E e10 = (E) Enum.valueOf(cls, name);
+                Intrinsics.m19856c(e10);
+                return e10;
+            } catch (IllegalArgumentException unused) {
+                return e9;
+            }
+        }
+
+        /* JADX INFO: renamed from: f */
+        public final String m1372f(AbstractC0337v strategy) {
+            if (strategy instanceof C0324i) {
+                return "allowedGloballyOnWifi";
+            }
+            if (strategy instanceof C0325j) {
+                return "allowedGloballyOnWifiWhenScreenIsOff";
+            }
+            if (strategy instanceof C0321f) {
+                return "allowedGloballyOnCellular";
+            }
+            if (strategy instanceof C0322g) {
+                return "allowedGloballyOnCellularWhenScreenIsOff";
+            }
+            if (strategy instanceof C0319d) {
+                return "allowedByAppRuleOnWifi";
+            }
+            if (strategy instanceof C0320e) {
+                return "allowedByAppRuleOnWifiWhenScreenIsOff";
+            }
+            if (strategy instanceof C0316a) {
+                return "allowedByAppRuleOnCellular";
+            }
+            if (strategy instanceof C0317b) {
+                return "allowedByAppRuleOnCellularWhenScreenIsOff";
+            }
+            if (strategy instanceof C0318c) {
+                return "allowedByAppRuleOnRoaming";
+            }
+            if (strategy instanceof C0323h) {
+                return "allowedGloballyOnRoaming";
+            }
+            throw new NoWhenBranchMatchedException();
+        }
+
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+    }
+
+    /* JADX INFO: renamed from: F.v$b */
+    /* JADX INFO: compiled from: FirewallStrategies.kt */
+    @Metadata(m19801d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, m19802d2 = {"Lf3/b;", "view", "Lm6/E;", "a", "(Lf3/b;)V"}, m19803k = 3, m19804mv = {1, 9, 0})
+    public static final class b extends Lambda implements Function1<SerializedJsonView, Unit> {
+        public b() {
+            super(1);
+        }
+
+        /* JADX INFO: renamed from: a */
+        public final void m1374a(SerializedJsonView view) {
+            Intrinsics.m19859f(view, "view");
+            view.mo10236b("networkType", AbstractC0337v.this.getNetworkType().name());
+        }
+
+        @Override // p522kotlin.jvm.functions.Function1
+        public /* bridge */ /* synthetic */ Unit invoke(SerializedJsonView serializedJsonView) {
+            m1374a(serializedJsonView);
+            return Unit.f18551a;
+        }
+    }
+
+    public /* synthetic */ AbstractC0337v(NetworkType networkType, String str, DefaultConstructorMarker defaultConstructorMarker) {
+        this(networkType, str);
+    }
+
+    /* JADX INFO: renamed from: b, reason: from getter */
+    public final NetworkType getNetworkType() {
+        return this.networkType;
+    }
+
+    @Override // p238a3.JsonSerializable2
+    public void serialize(SerializedJsonView view) {
+        Intrinsics.m19859f(view, "view");
+        view.mo10235a(INSTANCE.m1372f(this), new b());
+    }
+
+    public AbstractC0337v(NetworkType networkType, String str) {
+        super(str, null);
+        this.networkType = networkType;
+    }
+}

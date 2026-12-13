@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/parent" android:background="?youtube_player_background" style="@style/LayoutFullParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@id/main_toolbar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/YouTubeToolBar" />
+    <FrameLayout android:id="@id/player_ui_container" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/main_toolbar" style="@style/LayoutNoWidthNoHeight">
+        <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView android:id="@id/player_view" style="@style/LayoutFullParent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/full_screen_view_container" android:visibility="gone" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/LayoutFullParent" />
+    <ImageView android:id="@id/error_icon" android:visibility="gone" android:src="?youtube_error_icon_drawable" app:layout_constraintBottom_toTopOf="@id/error_summary" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="?youtube_error_icon_style" />
+    <TextView android:id="@id/error_summary" android:visibility="gone" app:layout_constraintBottom_toTopOf="@id/error_button" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/error_icon" style="?youtube_error_summary_style" />
+    <TextView android:id="@id/error_button" android:visibility="gone" android:text="?youtube_error_button_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/error_summary" style="?youtube_error_button_style" />
+</androidx.constraintlayout.widget.ConstraintLayout>

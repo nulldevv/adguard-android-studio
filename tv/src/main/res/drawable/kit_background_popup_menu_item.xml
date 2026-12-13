@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="?kit_popup__background_color" />
+    <corners android:radius="?kit_popup__background_corner_radius" />
+</shape>
