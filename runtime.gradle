@@ -1,0 +1,29 @@
+dependencies {
+    // ABI only. Implementations are already present in prebuilt/dex.
+    compileOnly files('prebuilt/headers.jar')
+}
+android.sourceSets.main.java.srcDir(rootProject.file('shared/src/main/java'))
+
+// AGP 9.5.2 packaging. Use D8 for the Java sources. The original DEX partition
+// provides its own Android compatibility types, so omit duplicate platform stubs.
+afterEvaluate {
+    ['Debug', 'Release'].each { variant ->
+        tasks.named("package${variant}").configure {
+            def fromPlugin = project.files(dexFolders.from.toList())
+            dexFolders.setFrom(project.file('prebuilt/dex'), fromPlugin.filter {
+                !it.absolutePath.contains('global_synthetics_dex')
+            })
+        }
+    }
+}
+
+afterEvaluate {
+    def compiler = tasks.named('compileDebugJavaWithJavac', JavaCompile)
+    tasks.register('checkSource', Exec) {
+        group = 'verification'
+        description = 'Exercise recovered Java implementations on the desktop JVM.'
+        dependsOn compiler
+        commandLine new File(System.getProperty('java.home'), 'bin/java'), '-cp',
+            compiler.get().destinationDirectory.get().asFile, rootProject.file('tools/SourceChecks.java')
+    }
+}

@@ -1,4 +1,7 @@
-/gradlew text eol=lf
-/gradlew.bat text eol=crlf
-*.so binary
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.dex binary
 *.jar binary
+*.so binary
+*.png binary
+*.webp binary

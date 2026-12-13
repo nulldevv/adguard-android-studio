@@ -5,11 +5,7 @@ local.properties
 *.iml
 *.jks
 *.keystore
-.kotlin/
 *.apk
-*.aab
 *.idsig
-*.p12
-*.pfx
-.env
-.env.*
+__pycache__/
+.kotlin/
