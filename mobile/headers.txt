@@ -29,11 +29,13 @@ androidx.lifecycle.ProcessLifecycleOwner$Companion
 androidx.navigation.NavController
 androidx.navigation.NavGraph
 androidx.navigation.NavInflater
+androidx.recyclerview.widget.RecyclerView
 androidx.work.Configuration
 b3.c
 com.adguard.android.ui.activity.PrivateBrowserActivity
 com.adguard.android.ui.viewmodel.browser.BrowserViewModel
 com.adguard.mobile.multikit.common.telemetry.a
+com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox
 d3.a
 e.a
 e7.E
