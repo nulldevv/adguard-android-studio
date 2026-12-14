@@ -13,6 +13,9 @@ L3.d
 L3.d$b
 N1.c
 N1.t
+N8.w
+N8.x
+N8.y
 T4.d
 T4.f
 W3.e
@@ -60,7 +63,9 @@ d3.a
 e.a
 e7.E
 e7.l
+f7.A
 f7.q
+f7.s
 g5.k
 i4.d
 i4.d$a

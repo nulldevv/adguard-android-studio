@@ -31,7 +31,7 @@ public abstract class ProxyServer implements Closeable {
     private static final NativeLogger.Facade LOG = NativeLogger.getFacade(ProxyServer.class);
     private static final AtomicBoolean isActive = new AtomicBoolean(false);
 
-    // Entry points for callback objects that are still part of the compiled runtime.
+    // Entry points used by the proxy callback adapters.
     public static void f(ProxyServer server, long id, int fd, byte[] data, int offset, int size) {
         server.lambda$onNewConnection0$0(id, fd, data, offset, size);
     }
@@ -41,7 +41,7 @@ public abstract class ProxyServer implements Closeable {
             callbacks.lambda$execute$0(work, method);
         }
 
-        public static Object b(Callbacks callbacks, Callable<?> work, String method) throws Exception {
+        public static <T> T b(Callbacks callbacks, Callable<T> work, String method) throws Exception {
             return callbacks.lambda$submit$1(work, method);
         }
 
@@ -79,9 +79,9 @@ public abstract class ProxyServer implements Closeable {
             }
         }
 
-        public Object lambda$submit$1(Callable callable, String str) throws Exception {
+        public <T> T lambda$submit$1(Callable<T> callable, String str) throws Exception {
             long jNanoTime = System.nanoTime();
-            Object objCall = callable.call();
+            T objCall = callable.call();
             long jNanoTime2 = System.nanoTime() - jNanoTime;
             if (jNanoTime2 > this.threshold) {
                 ProxyServer.LOG.warn("Application-side handler for {} ran for {} ms, threshold {} ms", str, Double.valueOf(jNanoTime2 / 1000000.0d), Double.valueOf(this.threshold / 1000000.0d));
@@ -89,6 +89,7 @@ public abstract class ProxyServer implements Closeable {
             return objCall;
         }
 
+        // Declaration order preserves the callback class names used by both builds.
         public void execute(final Runnable runnable) {
             if (this.threshold > 0) {
                 final String name = getClass().getName();
@@ -112,150 +113,10 @@ public abstract class ProxyServer implements Closeable {
                         return "";
                     }
                 }.call();
-                this.listenerExecutor.execute(new Runnable() {
-                    @Override
-                    public final void run() {
-                        Callbacks.this.lambda$execute$0(runnable, strCall);
-                    }
-                });
+                this.listenerExecutor.execute(new d(this, runnable, strCall));
                 return;
             }
             this.listenerExecutor.execute(runnable);
-        }
-
-        public void onBeforeRequest(final BeforeRequestEvent beforeRequestEvent) {
-            execute(new Runnable() {
-                @Override
-                public void run() {
-                    try {
-                        if (Callbacks.this.listener != null) {
-                            Callbacks.this.listener.onBeforeRequest(beforeRequestEvent);
-                        }
-                    } catch (Throwable th) {
-                        ProxyServer.LOG.warn("Uncaught exception in onRequestProcessed handler", th);
-                    }
-                }
-            });
-        }
-
-        public void onBrowserApiRequest(final BrowserApiRequestEvent browserApiRequestEvent) {
-            execute(new Runnable() {
-                @Override
-                public void run() {
-                    try {
-                        if (Callbacks.this.listener != null) {
-                            Callbacks.this.listener.onBrowserApiRequest(browserApiRequestEvent);
-                        }
-                    } catch (Throwable th) {
-                        throw new RuntimeException("Uncaught exception in onBrowserApiRequest handler", th);
-                    }
-                }
-            });
-        }
-
-        public int onCertificate(final CertificateEvent certificateEvent) {
-            try {
-                return ((CertificateEvent.Action) submit(new Callable<CertificateEvent.Action>() {
-                    @Override
-                    public CertificateEvent.Action call() {
-                        try {
-                            CertificateEvent.Type type = certificateEvent.type;
-                            if (type == CertificateEvent.Type.EV_CERT || type == CertificateEvent.Type.UNKNOWN_CA) {
-                                return Callbacks.this.listener != null ? Callbacks.this.listener.onCertificate(certificateEvent) : CertificateEvent.Action.ADD_EXCEPTION;
-                            }
-                            return CertificateEvent.Action.IGNORE;
-                        } catch (Throwable th) {
-                            throw new RuntimeException("Uncaught exception in onCertificate handler", th);
-                        }
-                    }
-                }).get()).getCode();
-            } catch (InterruptedException | ExecutionException unused) {
-                return CertificateEvent.Action.ADD_EXCEPTION.getCode();
-            }
-        }
-
-        public void onConnectionClosed(final ConnectionClosedEvent connectionClosedEvent) {
-            execute(new Runnable() {
-                @Override
-                public void run() {
-                    try {
-                        if (Callbacks.this.listener != null) {
-                            Callbacks.this.listener.onConnectionClosed(connectionClosedEvent);
-                        }
-                    } catch (Throwable th) {
-                        throw new RuntimeException("Uncaught exception in onConnectionClosed handler", th);
-                    }
-                }
-            });
-        }
-
-        public void onCookieModified(final CookieModifiedEvent cookieModifiedEvent) {
-            execute(new Runnable() {
-                @Override
-                public void run() {
-                    try {
-                        if (Callbacks.this.listener != null) {
-                            Callbacks.this.listener.onCookieModified(cookieModifiedEvent);
-                        }
-                    } catch (Throwable th) {
-                        throw new RuntimeException("Uncaught exception in onCookieModified handler", th);
-                    }
-                }
-            });
-        }
-
-        public void onDnsMessage(final DnsMessageEvent dnsMessageEvent) {
-            execute(new Runnable() {
-                @Override
-                public final void run() {
-                    Callbacks.this.lambda$onDnsMessage$2(dnsMessageEvent);
-                }
-            });
-        }
-
-        public void onHtmlElementRemoved(final HtmlElementRemovedEvent htmlElementRemovedEvent) {
-            execute(new Runnable() {
-                @Override
-                public void run() {
-                    try {
-                        if (Callbacks.this.listener != null) {
-                            Callbacks.this.listener.onHtmlElementRemoved(htmlElementRemovedEvent);
-                        }
-                    } catch (Throwable th) {
-                        throw new RuntimeException("Uncaught exception in onHtmlElementRemoved handler", th);
-                    }
-                }
-            });
-        }
-
-        public void onRequestProcessed(final RequestProcessedEvent requestProcessedEvent) {
-            execute(new Runnable() {
-                @Override
-                public void run() {
-                    try {
-                        if (Callbacks.this.listener != null) {
-                            Callbacks.this.listener.onRequestProcessed(requestProcessedEvent);
-                        }
-                    } catch (Throwable th) {
-                        throw new RuntimeException("Uncaught exception in onRequestProcessed handler", th);
-                    }
-                }
-            });
-        }
-
-        public void onTlsInfo(final TlsInfoEvent tlsInfoEvent) {
-            execute(new Runnable() {
-                @Override
-                public void run() {
-                    try {
-                        if (Callbacks.this.listener != null) {
-                            Callbacks.this.listener.onTlsInfo(tlsInfoEvent);
-                        }
-                    } catch (Throwable th) {
-                        throw new RuntimeException("Uncaught exception in onTlsInfo handler", th);
-                    }
-                }
-            });
         }
 
         public <T> Future<T> submit(final Callable<T> callable) {
@@ -277,14 +138,142 @@ public abstract class ProxyServer implements Closeable {
                         return "";
                     }
                 }.call();
-                return this.listenerExecutor.submit(new Callable<T>() {
-                    @Override
-                    public T call() throws Exception {
-                        return (T) Callbacks.this.lambda$submit$1(callable, strCall);
-                    }
-                });
+                return this.listenerExecutor.submit(new b<>(this, callable, strCall));
             }
             return this.listenerExecutor.submit(callable);
+        }
+
+        public void onBeforeRequest(final BeforeRequestEvent event) {
+            execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        if (Callbacks.this.listener != null) {
+                            Callbacks.this.listener.onBeforeRequest(event);
+                        }
+                    } catch (Throwable th) {
+                        ProxyServer.LOG.warn("Uncaught exception in onRequestProcessed handler", th);
+                    }
+                }
+            });
+        }
+
+        public void onRequestProcessed(final RequestProcessedEvent event) {
+            execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        if (Callbacks.this.listener != null) {
+                            Callbacks.this.listener.onRequestProcessed(event);
+                        }
+                    } catch (Throwable th) {
+                        throw new RuntimeException("Uncaught exception in onRequestProcessed handler", th);
+                    }
+                }
+            });
+        }
+
+        public void onConnectionClosed(final ConnectionClosedEvent event) {
+            execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        if (Callbacks.this.listener != null) {
+                            Callbacks.this.listener.onConnectionClosed(event);
+                        }
+                    } catch (Throwable th) {
+                        throw new RuntimeException("Uncaught exception in onConnectionClosed handler", th);
+                    }
+                }
+            });
+        }
+
+        public void onBrowserApiRequest(final BrowserApiRequestEvent event) {
+            execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        if (Callbacks.this.listener != null) {
+                            Callbacks.this.listener.onBrowserApiRequest(event);
+                        }
+                    } catch (Throwable th) {
+                        throw new RuntimeException("Uncaught exception in onBrowserApiRequest handler", th);
+                    }
+                }
+            });
+        }
+
+        public int onCertificate(final CertificateEvent event) {
+            try {
+                return ((CertificateEvent.Action) submit(new Callable<CertificateEvent.Action>() {
+                    @Override
+                    public CertificateEvent.Action call() {
+                        try {
+                            switch (event.type) {
+                                case EV_CERT:
+                                case UNKNOWN_CA:
+                                    return listener != null ? listener.onCertificate(event)
+                                            : CertificateEvent.Action.ADD_EXCEPTION;
+                                default:
+                                    return CertificateEvent.Action.IGNORE;
+                            }
+                        } catch (Throwable th) {
+                            throw new RuntimeException("Uncaught exception in onCertificate handler", th);
+                        }
+                    }
+                }).get()).getCode();
+            } catch (InterruptedException | ExecutionException unused) {
+                return CertificateEvent.Action.ADD_EXCEPTION.getCode();
+            }
+        }
+
+        public void onTlsInfo(final TlsInfoEvent event) {
+            execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        if (Callbacks.this.listener != null) {
+                            Callbacks.this.listener.onTlsInfo(event);
+                        }
+                    } catch (Throwable th) {
+                        throw new RuntimeException("Uncaught exception in onTlsInfo handler", th);
+                    }
+                }
+            });
+        }
+
+        public void onHtmlElementRemoved(final HtmlElementRemovedEvent event) {
+            execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        if (Callbacks.this.listener != null) {
+                            Callbacks.this.listener.onHtmlElementRemoved(event);
+                        }
+                    } catch (Throwable th) {
+                        throw new RuntimeException("Uncaught exception in onHtmlElementRemoved handler", th);
+                    }
+                }
+            });
+        }
+
+        public void onCookieModified(final CookieModifiedEvent event) {
+            execute(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        if (Callbacks.this.listener != null) {
+                            Callbacks.this.listener.onCookieModified(event);
+                        }
+                    } catch (Throwable th) {
+                        throw new RuntimeException("Uncaught exception in onCookieModified handler", th);
+                    }
+                }
+            });
+        }
+
+        public void onDnsMessage(final DnsMessageEvent event) {
+            execute(new c(this, event));
         }
     }
 
@@ -389,12 +378,7 @@ public abstract class ProxyServer implements Closeable {
     }
 
     private void onNewConnection0(final long j, final int i, final byte[] bArr, final int i2, final int i3) {
-        this.callbacks.execute(new Runnable() {
-            @Override
-            public final void run() {
-                ProxyServer.this.lambda$onNewConnection0$0(j, i, bArr, i2, i3);
-            }
-        });
+        this.callbacks.execute(new a(this, j, i, bArr, i2, i3));
     }
 
     private static native long openProxyFilter0(long j);

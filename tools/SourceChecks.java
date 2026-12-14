@@ -13,7 +13,36 @@ public class SourceChecks {
         checks++;
     }
 
-    public static void main(String[] args) {
+    // The two builds use different binary names for the same packed JSON entry.
+    private static void checkPackedJson(String module) throws ReflectiveOperationException {
+        Class<?> entry = Class.forName(switch (module) {
+            case "mobile" -> "Z3.b";
+            case "tv" -> "c3.b";
+            default -> throw new IllegalArgumentException(module);
+        });
+        var read = entry.getDeclaredMethod("read", String.class, int.class);
+        read.setAccessible(true);
+        var type = entry.getMethod("a");
+        var subtype = entry.getMethod("b");
+        var start = entry.getMethod("d");
+        var end = entry.getMethod("c");
+        String packed = "2:PO3:a:b1:N0:";
+        Object first = read.invoke(null, packed, 0);
+        require((char) type.invoke(first) == 'P' && (char) subtype.invoke(first) == 'O', "Object type");
+        int next = (int) end.invoke(first);
+        require("a:b".equals(packed.substring((int) start.invoke(first), next)), "Embedded delimiter");
+        Object last = read.invoke(null, packed, next);
+        require((char) type.invoke(last) == 'N' && (char) subtype.invoke(last) == 0, "Null type");
+        require((int) start.invoke(last) == packed.length() && (int) end.invoke(last) == packed.length(), "Empty payload");
+        require(read.invoke(null, "1:S4:abc", 0) == null, "Truncated payload");
+        require(read.invoke(null, "1:S4", 0) == null, "Missing length delimiter");
+        require(read.invoke(null, "", 0) == null, "Empty input");
+        Object longValue = read.invoke(null, "1:S10:0123456789", 0);
+        require((int) end.invoke(longValue) - (int) start.invoke(longValue) == 10, "Multi-digit length");
+    }
+
+    public static void main(String[] args) throws ReflectiveOperationException {
+        checkPackedJson(args[0]);
         for (var value : Protocol.values()) {
             require(Protocol.getByCode(value.getCode()) == value, value.name());
         }

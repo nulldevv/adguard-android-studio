@@ -227,12 +227,7 @@ public class DnsProxy implements Closeable {
     private native DnsProxySettings getDefaultSettings(long j);
 
     public static Logger getLogger(final Class<?> cls) {
-        return new Logger() {
-            @Override
-            public final void log(DnsProxy.LogLevel logLevel, String str, Object[] objArr) {
-                DnsProxy.lambda$getLogger$0(cls, logLevel, str, objArr);
-            }
-        };
+        return new a(cls);
     }
 
     private native DnsProxySettings getSettings(long j);

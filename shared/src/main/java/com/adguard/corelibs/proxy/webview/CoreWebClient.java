@@ -35,7 +35,6 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 import java.util.function.BiConsumer;
-import java.util.function.Function;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -278,12 +277,7 @@ public class CoreWebClient extends WebViewClient implements Closeable {
             }
         }
         final String strExtractRealm = realm;
-        webView.post(new Runnable() {
-            @Override
-            public final void run() {
-                CoreWebClient.this.lambda$handleHttpAuthentication$3(webView, atomicBoolean, host, atomicBoolean2, strExtractRealm);
-            }
-        });
+        webView.post(new f(this, webView, atomicBoolean, host, atomicBoolean2, strExtractRealm));
         synchronized (this.lastAuthorizationLock) {
             if (!atomicBoolean.get()) {
                 try {
@@ -335,12 +329,7 @@ public class CoreWebClient extends WebViewClient implements Closeable {
     }
 
     public void lambda$handleHttpAuthentication$3(WebView webView, final AtomicBoolean atomicBoolean, final String str, final AtomicBoolean atomicBoolean2, String str2) {
-        onReceivedCoreHttpAuthRequest(webView, new BiConsumer() {
-            @Override
-            public final void accept(Object obj, Object obj2) {
-                CoreWebClient.this.lambda$handleHttpAuthentication$2(atomicBoolean, str, atomicBoolean2, (String) obj, (String) obj2);
-            }
-        }, str, str2);
+        onReceivedCoreHttpAuthRequest(webView, new c(this, atomicBoolean, str, atomicBoolean2), str, str2);
     }
 
     public static ViewInfo lambda$shouldInterceptRequest$0(WebView webView) {
@@ -477,12 +466,7 @@ public class CoreWebClient extends WebViewClient implements Closeable {
     @Override
     public void doUpdateVisitedHistory(WebView webView, String str, boolean z) {
         synchronized (this) {
-            this.viewInfoByView.computeIfAbsent(webView, new Function() {
-                @Override
-                public final Object apply(Object obj) {
-                    return CoreWebClient.lambda$doUpdateVisitedHistory$5((WebView) obj);
-                }
-            }).redirectCount = 0;
+            this.viewInfoByView.computeIfAbsent(webView, new b()).redirectCount = 0;
         }
         super.doUpdateVisitedHistory(webView, str, z);
     }
@@ -509,12 +493,7 @@ public class CoreWebClient extends WebViewClient implements Closeable {
     public ViewInfo getViewInfo(WebView webView) {
         ViewInfo viewInfo;
         synchronized (this) {
-            ViewInfo viewInfoComputeIfAbsent = this.viewInfoByView.computeIfAbsent(webView, new Function() {
-                @Override
-                public final Object apply(Object obj) {
-                    return CoreWebClient.lambda$getViewInfo$4((WebView) obj);
-                }
-            });
+            ViewInfo viewInfoComputeIfAbsent = this.viewInfoByView.computeIfAbsent(webView, new a());
             viewInfo = new ViewInfo();
             viewInfo.redirectCount = viewInfoComputeIfAbsent.redirectCount;
             viewInfo.url = viewInfoComputeIfAbsent.url;
@@ -643,12 +622,7 @@ public class CoreWebClient extends WebViewClient implements Closeable {
                     if (webResourceRequest.isForMainFrame() && requestResultPerformFilteredRequest.redirectUrl == null) {
                         this.viewInfoByView.remove(webView);
                     }
-                    ViewInfo viewInfoComputeIfAbsent = this.viewInfoByView.computeIfAbsent(webView, new Function() {
-                        @Override
-                        public final Object apply(Object obj) {
-                            return CoreWebClient.lambda$shouldInterceptRequest$0((WebView) obj);
-                        }
-                    });
+                    ViewInfo viewInfoComputeIfAbsent = this.viewInfoByView.computeIfAbsent(webView, new d());
                     if (requestResultPerformFilteredRequest.isBlocked) {
                         viewInfoComputeIfAbsent.blockedCount++;
                     }
@@ -678,12 +652,7 @@ public class CoreWebClient extends WebViewClient implements Closeable {
                         return webResourceResponse4;
                     }
                     final String string = uri.toString();
-                    webView.post(new Runnable() {
-                        @Override
-                        public final void run() {
-                            webView.loadUrl(string);
-                        }
-                    });
+                    webView.post(new e(webView, string));
                     WebResourceResponse webResourceResponse5 = new WebResourceResponse("text/plain", null, new ByteArrayInputStream(new byte[0]));
                     if (proxyFilterUpref != null) {
                         proxyFilterUpref.close();
@@ -768,7 +737,7 @@ public class CoreWebClient extends WebViewClient implements Closeable {
         return requestResult;
     }
 
-    // Existing DEX adapters call different bridge names on Android and Android TV.
+    // WebView adapters call different bridge names on Android and Android TV.
     public static void D(WebView view, String url) { view.loadUrl(url); }
     public static void B(WebView view, String url) { view.loadUrl(url); }
     public static ViewInfo f(WebView view) { return lambda$getViewInfo$4(view); }

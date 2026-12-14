@@ -115,8 +115,10 @@ def check(tag):
         if source.endswith('.java'):
             owned.add(typ)
             java_files.add(source)
-            require(name.split('$', 1)[0].replace('.', '/') + '.java' == source.split('main/java/')[1],
-                    f'Invalid Java mapping: {name}')
+            # A nested 'a' inside 'a' is illegal in Java. Its binary name can be a top-level class.
+            binary = name.replace('.', '/')
+            candidates = {binary.split('$', 1)[0] + '.java', binary + '.java'}
+            require(source.split('main/java/')[1] in candidates, f'Invalid Java mapping: {name}')
         else:
             require(source.endswith('.smali'), f'Invalid Smali mapping: {name}')
             assembly.add(typ)

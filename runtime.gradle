@@ -54,6 +54,6 @@ afterEvaluate {
         description = 'Exercise recovered Java implementations on the desktop JVM.'
         dependsOn compiler
         commandLine new File(System.getProperty('java.home'), 'bin/java'), '-cp',
-            compiler.get().destinationDirectory.get().asFile, rootProject.file('tools/SourceChecks.java')
+            compiler.get().destinationDirectory.get().asFile, rootProject.file('tools/SourceChecks.java'), project.name
     }
 }

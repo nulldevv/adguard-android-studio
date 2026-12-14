@@ -6467,9 +6467,9 @@ X2.c$w	UserRulesViewModel.kt	src/main/smali_classes2/X2/c$w.smali
 X2.c$x	UserRulesViewModel.kt	src/main/smali_classes2/X2/c$x.smali
 X2.c$y	UserRulesViewModel.kt	src/main/smali_classes2/X2/c$y.smali
 X2.c$z	UserRulesViewModel.kt	src/main/smali_classes2/X2/c$z.smali
-X3.a	JsonDeserializable.kt	src/main/smali_classes2/X3/a.smali
-X3.b	JsonSerializable.kt	src/main/smali_classes2/X3/b.smali
-X3.c	JsonSerializer.kt	src/main/smali_classes2/X3/c.smali
+X3.a	JsonDeserializable.kt	src/main/java/X3/a.java
+X3.b	JsonSerializable.kt	src/main/java/X3/b.java
+X3.c	JsonSerializer.kt	src/main/java/X3/c.java
 X4.a	ColorStrategy.kt	src/main/smali_classes2/X4/a.smali
 X4.b	ViewColorStrategyExtensions.kt	src/main/smali_classes2/X4/b.smali
 X4.b$a	ViewColorStrategyExtensions.kt	src/main/smali_classes2/X4/b$a.smali
@@ -6566,8 +6566,8 @@ Y2.f	FilterUtils.kt	src/main/smali_classes2/Y2/f.smali
 Y2.f$a	FilterUtils.kt	src/main/smali_classes2/Y2/f$a.smali
 Y2.g	RandomTextUtils.kt	src/main/smali_classes2/Y2/g.smali
 Y2.g$a	RandomTextUtils.kt	src/main/smali_classes2/Y2/g$a.smali
-Y3.a	JsonerNativeLoader.kt	src/main/smali_classes2/Y3/a.smali
-Y3.a$a	JsonerNativeLoader.kt	src/main/smali_classes2/Y3/a$a.smali
+Y3.a	JsonerNativeLoader.kt	src/main/java/Y3/a.java
+Y3.a$a	JsonerNativeLoader.kt	src/main/java/Y3/a$a.java
 Y4.a	LiveData.kt	src/main/smali_classes2/Y4/a.smali
 Y4.a$a	LiveData.kt	src/main/smali_classes2/Y4/a$a.smali
 Y4.a$b	LiveData.kt	src/main/smali_classes2/Y4/a$b.smali
@@ -6678,15 +6678,15 @@ Z2.a	DataConverters.kt	src/main/smali_classes2/Z2/a.smali
 Z2.a$a	DataConverters.kt	src/main/smali_classes2/Z2/a$a.smali
 Z2.a$b	DataConverters.kt	src/main/smali_classes2/Z2/a$b.smali
 Z2.a$c	DataConverters.kt	src/main/smali_classes2/Z2/a$c.smali
-Z3.a	NativeJsonSerializer.kt	src/main/smali_classes2/Z3/a.smali
-Z3.b	PreparsedObjectView.kt	src/main/smali_classes2/Z3/b.smali
-Z3.c	PreparsedArrayView.kt	src/main/smali_classes2/Z3/c.smali
-Z3.c$a	PreparsedArrayView.kt	src/main/smali_classes2/Z3/c$a.smali
-Z3.d	PreparsedObjectView.kt	src/main/smali_classes2/Z3/d.smali
-Z3.d$a	PreparsedObjectView.kt	src/main/smali_classes2/Z3/d$a.smali
-Z3.d$b	PreparsedObjectView.kt	src/main/smali_classes2/Z3/d$b.smali
-Z3.e	PreparsedPrimitiveView.kt	src/main/smali_classes2/Z3/e.smali
-Z3.f	SerializedJsonViewImpl.kt	src/main/smali_classes2/Z3/f.smali
+Z3.a	NativeJsonSerializer.kt	src/main/java/Z3/a.java
+Z3.b	PreparsedObjectView.kt	src/main/java/Z3/b.java
+Z3.c	PreparsedArrayView.kt	src/main/java/Z3/c.java
+Z3.c$a	PreparsedArrayView.kt	src/main/java/Z3/c.java
+Z3.d	PreparsedObjectView.kt	src/main/java/Z3/d.java
+Z3.d$a	PreparsedObjectView.kt	src/main/java/Z3/d.java
+Z3.d$b	PreparsedObjectView.kt	src/main/java/Z3/d.java
+Z3.e	PreparsedPrimitiveView.kt	src/main/java/Z3/e.java
+Z3.f	SerializedJsonViewImpl.kt	src/main/java/Z3/f.java
 Z4.a	R8$$SyntheticClass	src/main/smali_classes2/Z4/a.smali
 Z4.b	R8$$SyntheticClass	src/main/smali_classes2/Z4/b.smali
 Z4.c	R8$$SyntheticClass	src/main/smali_classes2/Z4/c.smali
@@ -7095,8 +7095,8 @@ androidx.activity.PipHintTrackerKt$trackPipAnimationHintView$2	PipHintTracker.kt
 androidx.activity.PipHintTrackerKt$trackPipAnimationHintView$flow$1	PipHintTracker.kt	src/main/smali/androidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1.smali
 androidx.activity.PipHintTrackerKt$trackPipAnimationHintView$flow$1$1	PipHintTracker.kt	src/main/smali/androidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$1.smali
 androidx.activity.PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1	PipHintTracker.kt	src/main/smali/androidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1.smali
-androidx.activity.R		src/main/smali/androidx/activity/R.smali
-androidx.activity.R$id		src/main/smali/androidx/activity/R$id.smali
+androidx.activity.R		../shared/src/main/java/androidx/activity/R.java
+androidx.activity.R$id		../shared/src/main/java/androidx/activity/R.java
 androidx.activity.SystemBarStyle	EdgeToEdge.kt	src/main/smali/androidx/activity/SystemBarStyle.smali
 androidx.activity.SystemBarStyle$Companion	EdgeToEdge.kt	src/main/smali/androidx/activity/SystemBarStyle$Companion.smali
 androidx.activity.SystemBarStyle$Companion$auto$1	EdgeToEdge.kt	src/main/smali/androidx/activity/SystemBarStyle$Companion$auto$1.smali
@@ -7125,7 +7125,7 @@ androidx.activity.h	R8$$SyntheticClass	src/main/smali/androidx/activity/h.smali
 androidx.activity.i	R8$$SyntheticClass	src/main/smali/androidx/activity/i.smali
 androidx.activity.j	R8$$SyntheticClass	src/main/smali/androidx/activity/j.smali
 androidx.activity.k	R8$$SyntheticClass	src/main/smali/androidx/activity/k.smali
-androidx.activity.ktx.R		src/main/smali/androidx/activity/ktx/R.smali
+androidx.activity.ktx.R		../shared/src/main/java/androidx/activity/ktx/R.java
 androidx.activity.l	R8$$SyntheticClass	src/main/smali/androidx/activity/l.smali
 androidx.activity.m	R8$$SyntheticClass	src/main/smali/androidx/activity/m.smali
 androidx.activity.result.ActivityResult	ActivityResult.java	src/main/smali/androidx/activity/result/ActivityResult.smali
@@ -7266,22 +7266,22 @@ androidx.annotation.WorkerThread	WorkerThread.kt	src/main/smali/androidx/annotat
 androidx.annotation.XmlRes	XmlRes.kt	src/main/smali/androidx/annotation/XmlRes.smali
 androidx.annotation.experimental.Experimental	Experimental.kt	src/main/smali/androidx/annotation/experimental/Experimental.smali
 androidx.annotation.experimental.Experimental$Level	Experimental.kt	src/main/smali/androidx/annotation/experimental/Experimental$Level.smali
-androidx.annotation.experimental.R		src/main/smali/androidx/annotation/experimental/R.smali
+androidx.annotation.experimental.R		../shared/src/main/java/androidx/annotation/experimental/R.java
 androidx.annotation.experimental.UseExperimental	UseExperimental.kt	src/main/smali/androidx/annotation/experimental/UseExperimental.smali
-androidx.appcompat.R		src/main/smali/androidx/appcompat/R.smali
-androidx.appcompat.R$anim		src/main/smali/androidx/appcompat/R$anim.smali
-androidx.appcompat.R$attr		src/main/smali/androidx/appcompat/R$attr.smali
-androidx.appcompat.R$bool		src/main/smali/androidx/appcompat/R$bool.smali
-androidx.appcompat.R$color		src/main/smali/androidx/appcompat/R$color.smali
-androidx.appcompat.R$dimen		src/main/smali/androidx/appcompat/R$dimen.smali
-androidx.appcompat.R$drawable		src/main/smali/androidx/appcompat/R$drawable.smali
-androidx.appcompat.R$id		src/main/smali/androidx/appcompat/R$id.smali
-androidx.appcompat.R$integer		src/main/smali/androidx/appcompat/R$integer.smali
-androidx.appcompat.R$interpolator		src/main/smali/androidx/appcompat/R$interpolator.smali
-androidx.appcompat.R$layout		src/main/smali/androidx/appcompat/R$layout.smali
-androidx.appcompat.R$string		src/main/smali/androidx/appcompat/R$string.smali
-androidx.appcompat.R$style		src/main/smali/androidx/appcompat/R$style.smali
-androidx.appcompat.R$styleable		src/main/smali/androidx/appcompat/R$styleable.smali
+androidx.appcompat.R		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$anim		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$attr		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$bool		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$color		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$dimen		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$drawable		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$id		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$integer		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$interpolator		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$layout		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$string		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$style		../shared/src/main/java/androidx/appcompat/R.java
+androidx.appcompat.R$styleable		../shared/src/main/java/androidx/appcompat/R.java
 androidx.appcompat.app.ActionBar	ActionBar.java	src/main/smali/androidx/appcompat/app/ActionBar.smali
 androidx.appcompat.app.ActionBar$DisplayOptions	ActionBar.java	src/main/smali/androidx/appcompat/app/ActionBar$DisplayOptions.smali
 androidx.appcompat.app.ActionBar$LayoutParams	ActionBar.java	src/main/smali/androidx/appcompat/app/ActionBar$LayoutParams.smali
@@ -7407,9 +7407,9 @@ androidx.appcompat.graphics.drawable.StateListDrawableCompat	StateListDrawableCo
 androidx.appcompat.graphics.drawable.StateListDrawableCompat$StateListState	StateListDrawableCompat.java	src/main/smali/androidx/appcompat/graphics/drawable/StateListDrawableCompat$StateListState.smali
 androidx.appcompat.resources.Compatibility	Compatibility.java	src/main/smali/androidx/appcompat/resources/Compatibility.smali
 androidx.appcompat.resources.Compatibility$Api21Impl	Compatibility.java	src/main/smali/androidx/appcompat/resources/Compatibility$Api21Impl.smali
-androidx.appcompat.resources.R		src/main/smali/androidx/appcompat/resources/R.smali
-androidx.appcompat.resources.R$drawable		src/main/smali/androidx/appcompat/resources/R$drawable.smali
-androidx.appcompat.resources.R$styleable		src/main/smali/androidx/appcompat/resources/R$styleable.smali
+androidx.appcompat.resources.R		../shared/src/main/java/androidx/appcompat/resources/R.java
+androidx.appcompat.resources.R$drawable		../shared/src/main/java/androidx/appcompat/resources/R.java
+androidx.appcompat.resources.R$styleable		../shared/src/main/java/androidx/appcompat/resources/R.java
 androidx.appcompat.text.AllCapsTransformationMethod	AllCapsTransformationMethod.java	src/main/smali/androidx/appcompat/text/AllCapsTransformationMethod.smali
 androidx.appcompat.view.ActionBarPolicy	ActionBarPolicy.java	src/main/smali/androidx/appcompat/view/ActionBarPolicy.smali
 androidx.appcompat.view.ActionMode	ActionMode.java	src/main/smali/androidx/appcompat/view/ActionMode.smali
@@ -7758,7 +7758,7 @@ androidx.appcompat.widget.w	R8$$SyntheticClass	src/main/smali/androidx/appcompat
 androidx.appcompat.widget.x	R8$$SyntheticClass	src/main/smali/androidx/appcompat/widget/x.smali
 androidx.appcompat.widget.y	R8$$SyntheticClass	src/main/smali/androidx/appcompat/widget/y.smali
 androidx.appcompat.widget.z	R8$$SyntheticClass	src/main/smali/androidx/appcompat/widget/z.smali
-androidx.arch.core.R		src/main/smali/androidx/arch/core/R.smali
+androidx.arch.core.R		../shared/src/main/java/androidx/arch/core/R.java
 androidx.arch.core.executor.ArchTaskExecutor	ArchTaskExecutor.java	src/main/smali/androidx/arch/core/executor/ArchTaskExecutor.smali
 androidx.arch.core.executor.DefaultTaskExecutor	DefaultTaskExecutor.java	src/main/smali/androidx/arch/core/executor/DefaultTaskExecutor.smali
 androidx.arch.core.executor.DefaultTaskExecutor$1	DefaultTaskExecutor.java	src/main/smali/androidx/arch/core/executor/DefaultTaskExecutor$1.smali
@@ -7775,18 +7775,18 @@ androidx.arch.core.internal.SafeIterableMap$IteratorWithAdditions	SafeIterableMa
 androidx.arch.core.internal.SafeIterableMap$ListIterator	SafeIterableMap.java	src/main/smali/androidx/arch/core/internal/SafeIterableMap$ListIterator.smali
 androidx.arch.core.internal.SafeIterableMap$SupportRemove	SafeIterableMap.java	src/main/smali/androidx/arch/core/internal/SafeIterableMap$SupportRemove.smali
 androidx.arch.core.util.Function	Function.java	src/main/smali/androidx/arch/core/util/Function.smali
-androidx.browser.R		src/main/smali/androidx/browser/R.smali
-androidx.browser.R$attr		src/main/smali/androidx/browser/R$attr.smali
-androidx.browser.R$color		src/main/smali/androidx/browser/R$color.smali
-androidx.browser.R$dimen		src/main/smali/androidx/browser/R$dimen.smali
-androidx.browser.R$drawable		src/main/smali/androidx/browser/R$drawable.smali
-androidx.browser.R$id		src/main/smali/androidx/browser/R$id.smali
-androidx.browser.R$integer		src/main/smali/androidx/browser/R$integer.smali
-androidx.browser.R$layout		src/main/smali/androidx/browser/R$layout.smali
-androidx.browser.R$string		src/main/smali/androidx/browser/R$string.smali
-androidx.browser.R$style		src/main/smali/androidx/browser/R$style.smali
-androidx.browser.R$styleable		src/main/smali/androidx/browser/R$styleable.smali
-androidx.browser.R$xml		src/main/smali/androidx/browser/R$xml.smali
+androidx.browser.R		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$attr		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$color		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$dimen		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$drawable		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$id		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$integer		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$layout		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$string		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$style		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$styleable		../shared/src/main/java/androidx/browser/R.java
+androidx.browser.R$xml		../shared/src/main/java/androidx/browser/R.java
 androidx.browser.browseractions.BrowserActionItem	BrowserActionItem.java	src/main/smali/androidx/browser/browseractions/BrowserActionItem.smali
 androidx.browser.browseractions.BrowserActionsFallbackMenuAdapter	BrowserActionsFallbackMenuAdapter.java	src/main/smali/androidx/browser/browseractions/BrowserActionsFallbackMenuAdapter.smali
 androidx.browser.browseractions.BrowserActionsFallbackMenuAdapter$1	BrowserActionsFallbackMenuAdapter.java	src/main/smali/androidx/browser/browseractions/BrowserActionsFallbackMenuAdapter$1.smali
@@ -7886,12 +7886,12 @@ androidx.browser.trusted.sharing.ShareTarget$Params	ShareTarget.java	src/main/sm
 androidx.browser.trusted.sharing.ShareTarget$RequestMethod	ShareTarget.java	src/main/smali/androidx/browser/trusted/sharing/ShareTarget$RequestMethod.smali
 androidx.browser.trusted.splashscreens.SplashScreenParamKey	SplashScreenParamKey.java	src/main/smali/androidx/browser/trusted/splashscreens/SplashScreenParamKey.smali
 androidx.browser.trusted.splashscreens.SplashScreenVersion	SplashScreenVersion.java	src/main/smali/androidx/browser/trusted/splashscreens/SplashScreenVersion.smali
-androidx.cardview.R		src/main/smali/androidx/cardview/R.smali
-androidx.cardview.R$attr		src/main/smali/androidx/cardview/R$attr.smali
-androidx.cardview.R$color		src/main/smali/androidx/cardview/R$color.smali
-androidx.cardview.R$dimen		src/main/smali/androidx/cardview/R$dimen.smali
-androidx.cardview.R$style		src/main/smali/androidx/cardview/R$style.smali
-androidx.cardview.R$styleable		src/main/smali/androidx/cardview/R$styleable.smali
+androidx.cardview.R		../shared/src/main/java/androidx/cardview/R.java
+androidx.cardview.R$attr		../shared/src/main/java/androidx/cardview/R.java
+androidx.cardview.R$color		../shared/src/main/java/androidx/cardview/R.java
+androidx.cardview.R$dimen		../shared/src/main/java/androidx/cardview/R.java
+androidx.cardview.R$style		../shared/src/main/java/androidx/cardview/R.java
+androidx.cardview.R$styleable		../shared/src/main/java/androidx/cardview/R.java
 androidx.cardview.widget.CardView	CardView.java	src/main/smali/androidx/cardview/widget/CardView.smali
 androidx.cardview.widget.CardView$1	CardView.java	src/main/smali/androidx/cardview/widget/CardView$1.smali
 androidx.cardview.widget.CardViewApi17Impl	CardViewApi17Impl.java	src/main/smali/androidx/cardview/widget/CardViewApi17Impl.smali
@@ -8293,20 +8293,20 @@ androidx.constraintlayout.widget.ConstraintsChangedListener	ConstraintsChangedLi
 androidx.constraintlayout.widget.Group	Group.java	src/main/smali/androidx/constraintlayout/widget/Group.smali
 androidx.constraintlayout.widget.Guideline	Guideline.java	src/main/smali/androidx/constraintlayout/widget/Guideline.smali
 androidx.constraintlayout.widget.Placeholder	Placeholder.java	src/main/smali/androidx/constraintlayout/widget/Placeholder.smali
-androidx.constraintlayout.widget.R		src/main/smali/androidx/constraintlayout/widget/R.smali
-androidx.constraintlayout.widget.R$anim		src/main/smali/androidx/constraintlayout/widget/R$anim.smali
-androidx.constraintlayout.widget.R$attr		src/main/smali/androidx/constraintlayout/widget/R$attr.smali
-androidx.constraintlayout.widget.R$bool		src/main/smali/androidx/constraintlayout/widget/R$bool.smali
-androidx.constraintlayout.widget.R$color		src/main/smali/androidx/constraintlayout/widget/R$color.smali
-androidx.constraintlayout.widget.R$dimen		src/main/smali/androidx/constraintlayout/widget/R$dimen.smali
-androidx.constraintlayout.widget.R$drawable		src/main/smali/androidx/constraintlayout/widget/R$drawable.smali
-androidx.constraintlayout.widget.R$id		src/main/smali/androidx/constraintlayout/widget/R$id.smali
-androidx.constraintlayout.widget.R$integer		src/main/smali/androidx/constraintlayout/widget/R$integer.smali
-androidx.constraintlayout.widget.R$interpolator		src/main/smali/androidx/constraintlayout/widget/R$interpolator.smali
-androidx.constraintlayout.widget.R$layout		src/main/smali/androidx/constraintlayout/widget/R$layout.smali
-androidx.constraintlayout.widget.R$string		src/main/smali/androidx/constraintlayout/widget/R$string.smali
-androidx.constraintlayout.widget.R$style		src/main/smali/androidx/constraintlayout/widget/R$style.smali
-androidx.constraintlayout.widget.R$styleable		src/main/smali/androidx/constraintlayout/widget/R$styleable.smali
+androidx.constraintlayout.widget.R		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$anim		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$attr		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$bool		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$color		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$dimen		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$drawable		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$id		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$integer		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$interpolator		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$layout		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$string		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$style		../shared/src/main/java/androidx/constraintlayout/widget/R.java
+androidx.constraintlayout.widget.R$styleable		../shared/src/main/java/androidx/constraintlayout/widget/R.java
 androidx.constraintlayout.widget.ReactiveGuide	ReactiveGuide.java	src/main/smali/androidx/constraintlayout/widget/ReactiveGuide.smali
 androidx.constraintlayout.widget.SharedValues	SharedValues.java	src/main/smali/androidx/constraintlayout/widget/SharedValues.smali
 androidx.constraintlayout.widget.SharedValues$SharedValuesListener	SharedValues.java	src/main/smali/androidx/constraintlayout/widget/SharedValues$SharedValuesListener.smali
@@ -8314,17 +8314,17 @@ androidx.constraintlayout.widget.StateSet	StateSet.java	src/main/smali/androidx/
 androidx.constraintlayout.widget.StateSet$State	StateSet.java	src/main/smali/androidx/constraintlayout/widget/StateSet$State.smali
 androidx.constraintlayout.widget.StateSet$Variant	StateSet.java	src/main/smali/androidx/constraintlayout/widget/StateSet$Variant.smali
 androidx.constraintlayout.widget.VirtualLayout	VirtualLayout.java	src/main/smali/androidx/constraintlayout/widget/VirtualLayout.smali
-androidx.coordinatorlayout.R		src/main/smali/androidx/coordinatorlayout/R.smali
-androidx.coordinatorlayout.R$attr		src/main/smali/androidx/coordinatorlayout/R$attr.smali
-androidx.coordinatorlayout.R$color		src/main/smali/androidx/coordinatorlayout/R$color.smali
-androidx.coordinatorlayout.R$dimen		src/main/smali/androidx/coordinatorlayout/R$dimen.smali
-androidx.coordinatorlayout.R$drawable		src/main/smali/androidx/coordinatorlayout/R$drawable.smali
-androidx.coordinatorlayout.R$id		src/main/smali/androidx/coordinatorlayout/R$id.smali
-androidx.coordinatorlayout.R$integer		src/main/smali/androidx/coordinatorlayout/R$integer.smali
-androidx.coordinatorlayout.R$layout		src/main/smali/androidx/coordinatorlayout/R$layout.smali
-androidx.coordinatorlayout.R$string		src/main/smali/androidx/coordinatorlayout/R$string.smali
-androidx.coordinatorlayout.R$style		src/main/smali/androidx/coordinatorlayout/R$style.smali
-androidx.coordinatorlayout.R$styleable		src/main/smali/androidx/coordinatorlayout/R$styleable.smali
+androidx.coordinatorlayout.R		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$attr		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$color		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$dimen		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$drawable		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$id		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$integer		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$layout		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$string		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$style		../shared/src/main/java/androidx/coordinatorlayout/R.java
+androidx.coordinatorlayout.R$styleable		../shared/src/main/java/androidx/coordinatorlayout/R.java
 androidx.coordinatorlayout.widget.CoordinatorLayout	CoordinatorLayout.java	src/main/smali/androidx/coordinatorlayout/widget/CoordinatorLayout.smali
 androidx.coordinatorlayout.widget.CoordinatorLayout$1	CoordinatorLayout.java	src/main/smali/androidx/coordinatorlayout/widget/CoordinatorLayout$1.smali
 androidx.coordinatorlayout.widget.CoordinatorLayout$AttachedBehavior	CoordinatorLayout.java	src/main/smali/androidx/coordinatorlayout/widget/CoordinatorLayout$AttachedBehavior.smali
@@ -8340,17 +8340,17 @@ androidx.coordinatorlayout.widget.CoordinatorLayout$ViewElevationComparator	Coor
 androidx.coordinatorlayout.widget.DirectedAcyclicGraph	DirectedAcyclicGraph.java	src/main/smali/androidx/coordinatorlayout/widget/DirectedAcyclicGraph.smali
 androidx.coordinatorlayout.widget.ViewGroupUtils	ViewGroupUtils.java	src/main/smali/androidx/coordinatorlayout/widget/ViewGroupUtils.smali
 androidx.coordinatorlayout.widget.a	R8$$SyntheticClass	src/main/smali/androidx/coordinatorlayout/widget/a.smali
-androidx.core.R		src/main/smali/androidx/core/R.smali
-androidx.core.R$attr		src/main/smali/androidx/core/R$attr.smali
-androidx.core.R$color		src/main/smali/androidx/core/R$color.smali
-androidx.core.R$dimen		src/main/smali/androidx/core/R$dimen.smali
-androidx.core.R$drawable		src/main/smali/androidx/core/R$drawable.smali
-androidx.core.R$id		src/main/smali/androidx/core/R$id.smali
-androidx.core.R$integer		src/main/smali/androidx/core/R$integer.smali
-androidx.core.R$layout		src/main/smali/androidx/core/R$layout.smali
-androidx.core.R$string		src/main/smali/androidx/core/R$string.smali
-androidx.core.R$style		src/main/smali/androidx/core/R$style.smali
-androidx.core.R$styleable		src/main/smali/androidx/core/R$styleable.smali
+androidx.core.R		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$attr		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$color		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$dimen		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$drawable		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$id		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$integer		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$layout		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$string		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$style		../shared/src/main/java/androidx/core/R.java
+androidx.core.R$styleable		../shared/src/main/java/androidx/core/R.java
 androidx.core.accessibilityservice.AccessibilityServiceInfoCompat	AccessibilityServiceInfoCompat.java	src/main/smali/androidx/core/accessibilityservice/AccessibilityServiceInfoCompat.smali
 androidx.core.animation.AnimatorKt	Animator.kt	src/main/smali/androidx/core/animation/AnimatorKt.smali
 androidx.core.animation.AnimatorKt$addListener$1	Animator.kt	src/main/smali/androidx/core/animation/AnimatorKt$addListener$1.smali
@@ -8810,7 +8810,7 @@ androidx.core.internal.package-info	package-info.java	src/main/smali/androidx/co
 androidx.core.internal.view.SupportMenu	SupportMenu.java	src/main/smali/androidx/core/internal/view/SupportMenu.smali
 androidx.core.internal.view.SupportMenuItem	SupportMenuItem.java	src/main/smali/androidx/core/internal/view/SupportMenuItem.smali
 androidx.core.internal.view.SupportSubMenu	SupportSubMenu.java	src/main/smali/androidx/core/internal/view/SupportSubMenu.smali
-androidx.core.ktx.R		src/main/smali/androidx/core/ktx/R.smali
+androidx.core.ktx.R		../shared/src/main/java/androidx/core/ktx/R.java
 androidx.core.location.GnssStatusCompat	GnssStatusCompat.java	src/main/smali/androidx/core/location/GnssStatusCompat.smali
 androidx.core.location.GnssStatusCompat$Callback	GnssStatusCompat.java	src/main/smali/androidx/core/location/GnssStatusCompat$Callback.smali
 androidx.core.location.GnssStatusCompat$ConstellationType	GnssStatusCompat.java	src/main/smali/androidx/core/location/GnssStatusCompat$ConstellationType.smali
@@ -8979,14 +8979,14 @@ androidx.core.service.quicksettings.TileServiceCompat$Api24Impl	TileServiceCompa
 androidx.core.service.quicksettings.TileServiceCompat$Api34Impl	TileServiceCompat.java	src/main/smali/androidx/core/service/quicksettings/TileServiceCompat$Api34Impl.smali
 androidx.core.service.quicksettings.TileServiceCompat$TileServiceWrapper	TileServiceCompat.java	src/main/smali/androidx/core/service/quicksettings/TileServiceCompat$TileServiceWrapper.smali
 androidx.core.splashscreen.MaskedDrawable	MaskedDrawable.kt	src/main/smali/androidx/core/splashscreen/MaskedDrawable.smali
-androidx.core.splashscreen.R		src/main/smali/androidx/core/splashscreen/R.smali
-androidx.core.splashscreen.R$attr		src/main/smali/androidx/core/splashscreen/R$attr.smali
-androidx.core.splashscreen.R$dimen		src/main/smali/androidx/core/splashscreen/R$dimen.smali
-androidx.core.splashscreen.R$drawable		src/main/smali/androidx/core/splashscreen/R$drawable.smali
-androidx.core.splashscreen.R$id		src/main/smali/androidx/core/splashscreen/R$id.smali
-androidx.core.splashscreen.R$integer		src/main/smali/androidx/core/splashscreen/R$integer.smali
-androidx.core.splashscreen.R$layout		src/main/smali/androidx/core/splashscreen/R$layout.smali
-androidx.core.splashscreen.R$style		src/main/smali/androidx/core/splashscreen/R$style.smali
+androidx.core.splashscreen.R		../shared/src/main/java/androidx/core/splashscreen/R.java
+androidx.core.splashscreen.R$attr		../shared/src/main/java/androidx/core/splashscreen/R.java
+androidx.core.splashscreen.R$dimen		../shared/src/main/java/androidx/core/splashscreen/R.java
+androidx.core.splashscreen.R$drawable		../shared/src/main/java/androidx/core/splashscreen/R.java
+androidx.core.splashscreen.R$id		../shared/src/main/java/androidx/core/splashscreen/R.java
+androidx.core.splashscreen.R$integer		../shared/src/main/java/androidx/core/splashscreen/R.java
+androidx.core.splashscreen.R$layout		../shared/src/main/java/androidx/core/splashscreen/R.java
+androidx.core.splashscreen.R$style		../shared/src/main/java/androidx/core/splashscreen/R.java
 androidx.core.splashscreen.SplashScreen	SplashScreen.kt	src/main/smali/androidx/core/splashscreen/SplashScreen.smali
 androidx.core.splashscreen.SplashScreen$Companion	SplashScreen.kt	src/main/smali/androidx/core/splashscreen/SplashScreen$Companion.smali
 androidx.core.splashscreen.SplashScreen$Impl	SplashScreen.kt	src/main/smali/androidx/core/splashscreen/SplashScreen$Impl.smali
@@ -9563,7 +9563,7 @@ androidx.core.widget.a	R8$$SyntheticClass	src/main/smali/androidx/core/widget/a.
 androidx.core.widget.b	R8$$SyntheticClass	src/main/smali/androidx/core/widget/b.smali
 androidx.core.widget.c	R8$$SyntheticClass	src/main/smali/androidx/core/widget/c.smali
 androidx.core.widget.d	R8$$SyntheticClass	src/main/smali/androidx/core/widget/d.smali
-androidx.cursoradapter.R		src/main/smali/androidx/cursoradapter/R.smali
+androidx.cursoradapter.R		../shared/src/main/java/androidx/cursoradapter/R.java
 androidx.cursoradapter.widget.CursorAdapter	CursorAdapter.java	src/main/smali/androidx/cursoradapter/widget/CursorAdapter.smali
 androidx.cursoradapter.widget.CursorAdapter$ChangeObserver	CursorAdapter.java	src/main/smali/androidx/cursoradapter/widget/CursorAdapter$ChangeObserver.smali
 androidx.cursoradapter.widget.CursorAdapter$MyDataSetObserver	CursorAdapter.java	src/main/smali/androidx/cursoradapter/widget/CursorAdapter$MyDataSetObserver.smali
@@ -9573,17 +9573,17 @@ androidx.cursoradapter.widget.ResourceCursorAdapter	ResourceCursorAdapter.java	s
 androidx.cursoradapter.widget.SimpleCursorAdapter	SimpleCursorAdapter.java	src/main/smali/androidx/cursoradapter/widget/SimpleCursorAdapter.smali
 androidx.cursoradapter.widget.SimpleCursorAdapter$CursorToStringConverter	SimpleCursorAdapter.java	src/main/smali/androidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter.smali
 androidx.cursoradapter.widget.SimpleCursorAdapter$ViewBinder	SimpleCursorAdapter.java	src/main/smali/androidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder.smali
-androidx.customview.R		src/main/smali/androidx/customview/R.smali
-androidx.customview.R$attr		src/main/smali/androidx/customview/R$attr.smali
-androidx.customview.R$color		src/main/smali/androidx/customview/R$color.smali
-androidx.customview.R$dimen		src/main/smali/androidx/customview/R$dimen.smali
-androidx.customview.R$drawable		src/main/smali/androidx/customview/R$drawable.smali
-androidx.customview.R$id		src/main/smali/androidx/customview/R$id.smali
-androidx.customview.R$integer		src/main/smali/androidx/customview/R$integer.smali
-androidx.customview.R$layout		src/main/smali/androidx/customview/R$layout.smali
-androidx.customview.R$string		src/main/smali/androidx/customview/R$string.smali
-androidx.customview.R$style		src/main/smali/androidx/customview/R$style.smali
-androidx.customview.R$styleable		src/main/smali/androidx/customview/R$styleable.smali
+androidx.customview.R		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$attr		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$color		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$dimen		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$drawable		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$id		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$integer		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$layout		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$string		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$style		../shared/src/main/java/androidx/customview/R.java
+androidx.customview.R$styleable		../shared/src/main/java/androidx/customview/R.java
 androidx.customview.view.AbsSavedState	AbsSavedState.java	src/main/smali/androidx/customview/view/AbsSavedState.smali
 androidx.customview.view.AbsSavedState$1	AbsSavedState.java	src/main/smali/androidx/customview/view/AbsSavedState$1.smali
 androidx.customview.view.AbsSavedState$2	AbsSavedState.java	src/main/smali/androidx/customview/view/AbsSavedState$2.smali
@@ -9600,23 +9600,23 @@ androidx.customview.widget.ViewDragHelper	ViewDragHelper.java	src/main/smali/and
 androidx.customview.widget.ViewDragHelper$1	ViewDragHelper.java	src/main/smali/androidx/customview/widget/ViewDragHelper$1.smali
 androidx.customview.widget.ViewDragHelper$2	ViewDragHelper.java	src/main/smali/androidx/customview/widget/ViewDragHelper$2.smali
 androidx.customview.widget.ViewDragHelper$Callback	ViewDragHelper.java	src/main/smali/androidx/customview/widget/ViewDragHelper$Callback.smali
-androidx.documentfile.R		src/main/smali/androidx/documentfile/R.smali
+androidx.documentfile.R		../shared/src/main/java/androidx/documentfile/R.java
 androidx.documentfile.provider.DocumentFile	DocumentFile.java	src/main/smali/androidx/documentfile/provider/DocumentFile.smali
 androidx.documentfile.provider.DocumentsContractApi19	DocumentsContractApi19.java	src/main/smali/androidx/documentfile/provider/DocumentsContractApi19.smali
 androidx.documentfile.provider.RawDocumentFile	RawDocumentFile.java	src/main/smali/androidx/documentfile/provider/RawDocumentFile.smali
 androidx.documentfile.provider.SingleDocumentFile	SingleDocumentFile.java	src/main/smali/androidx/documentfile/provider/SingleDocumentFile.smali
 androidx.documentfile.provider.TreeDocumentFile	TreeDocumentFile.java	src/main/smali/androidx/documentfile/provider/TreeDocumentFile.smali
-androidx.drawerlayout.R		src/main/smali/androidx/drawerlayout/R.smali
-androidx.drawerlayout.R$attr		src/main/smali/androidx/drawerlayout/R$attr.smali
-androidx.drawerlayout.R$color		src/main/smali/androidx/drawerlayout/R$color.smali
-androidx.drawerlayout.R$dimen		src/main/smali/androidx/drawerlayout/R$dimen.smali
-androidx.drawerlayout.R$drawable		src/main/smali/androidx/drawerlayout/R$drawable.smali
-androidx.drawerlayout.R$id		src/main/smali/androidx/drawerlayout/R$id.smali
-androidx.drawerlayout.R$integer		src/main/smali/androidx/drawerlayout/R$integer.smali
-androidx.drawerlayout.R$layout		src/main/smali/androidx/drawerlayout/R$layout.smali
-androidx.drawerlayout.R$string		src/main/smali/androidx/drawerlayout/R$string.smali
-androidx.drawerlayout.R$style		src/main/smali/androidx/drawerlayout/R$style.smali
-androidx.drawerlayout.R$styleable		src/main/smali/androidx/drawerlayout/R$styleable.smali
+androidx.drawerlayout.R		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$attr		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$color		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$dimen		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$drawable		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$id		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$integer		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$layout		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$string		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$style		../shared/src/main/java/androidx/drawerlayout/R.java
+androidx.drawerlayout.R$styleable		../shared/src/main/java/androidx/drawerlayout/R.java
 androidx.drawerlayout.widget.DrawerLayout	DrawerLayout.java	src/main/smali/androidx/drawerlayout/widget/DrawerLayout.smali
 androidx.drawerlayout.widget.DrawerLayout$1	DrawerLayout.java	src/main/smali/androidx/drawerlayout/widget/DrawerLayout$1.smali
 androidx.drawerlayout.widget.DrawerLayout$2	DrawerLayout.java	src/main/smali/androidx/drawerlayout/widget/DrawerLayout$2.smali
@@ -9629,17 +9629,17 @@ androidx.drawerlayout.widget.DrawerLayout$SavedState$1	DrawerLayout.java	src/mai
 androidx.drawerlayout.widget.DrawerLayout$SimpleDrawerListener	DrawerLayout.java	src/main/smali/androidx/drawerlayout/widget/DrawerLayout$SimpleDrawerListener.smali
 androidx.drawerlayout.widget.DrawerLayout$ViewDragCallback	DrawerLayout.java	src/main/smali/androidx/drawerlayout/widget/DrawerLayout$ViewDragCallback.smali
 androidx.drawerlayout.widget.DrawerLayout$ViewDragCallback$1	DrawerLayout.java	src/main/smali/androidx/drawerlayout/widget/DrawerLayout$ViewDragCallback$1.smali
-androidx.dynamicanimation.R		src/main/smali/androidx/dynamicanimation/R.smali
-androidx.dynamicanimation.R$attr		src/main/smali/androidx/dynamicanimation/R$attr.smali
-androidx.dynamicanimation.R$color		src/main/smali/androidx/dynamicanimation/R$color.smali
-androidx.dynamicanimation.R$dimen		src/main/smali/androidx/dynamicanimation/R$dimen.smali
-androidx.dynamicanimation.R$drawable		src/main/smali/androidx/dynamicanimation/R$drawable.smali
-androidx.dynamicanimation.R$id		src/main/smali/androidx/dynamicanimation/R$id.smali
-androidx.dynamicanimation.R$integer		src/main/smali/androidx/dynamicanimation/R$integer.smali
-androidx.dynamicanimation.R$layout		src/main/smali/androidx/dynamicanimation/R$layout.smali
-androidx.dynamicanimation.R$string		src/main/smali/androidx/dynamicanimation/R$string.smali
-androidx.dynamicanimation.R$style		src/main/smali/androidx/dynamicanimation/R$style.smali
-androidx.dynamicanimation.R$styleable		src/main/smali/androidx/dynamicanimation/R$styleable.smali
+androidx.dynamicanimation.R		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$attr		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$color		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$dimen		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$drawable		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$id		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$integer		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$layout		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$string		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$style		../shared/src/main/java/androidx/dynamicanimation/R.java
+androidx.dynamicanimation.R$styleable		../shared/src/main/java/androidx/dynamicanimation/R.java
 androidx.dynamicanimation.animation.AnimationHandler	AnimationHandler.java	src/main/smali/androidx/dynamicanimation/animation/AnimationHandler.smali
 androidx.dynamicanimation.animation.AnimationHandler$AnimationCallbackDispatcher	AnimationHandler.java	src/main/smali/androidx/dynamicanimation/animation/AnimationHandler$AnimationCallbackDispatcher.smali
 androidx.dynamicanimation.animation.AnimationHandler$AnimationFrameCallback	AnimationHandler.java	src/main/smali/androidx/dynamicanimation/animation/AnimationHandler$AnimationFrameCallback.smali
@@ -9676,7 +9676,7 @@ androidx.dynamicanimation.animation.FloatValueHolder	FloatValueHolder.java	src/m
 androidx.dynamicanimation.animation.Force	Force.java	src/main/smali/androidx/dynamicanimation/animation/Force.smali
 androidx.dynamicanimation.animation.SpringAnimation	SpringAnimation.java	src/main/smali/androidx/dynamicanimation/animation/SpringAnimation.smali
 androidx.dynamicanimation.animation.SpringForce	SpringForce.java	src/main/smali/androidx/dynamicanimation/animation/SpringForce.smali
-androidx.emoji2.R		src/main/smali/androidx/emoji2/R.smali
+androidx.emoji2.R		../shared/src/main/java/androidx/emoji2/R.java
 androidx.emoji2.text.ConcurrencyHelpers	ConcurrencyHelpers.java	src/main/smali/androidx/emoji2/text/ConcurrencyHelpers.smali
 androidx.emoji2.text.ConcurrencyHelpers$Handler28Impl	ConcurrencyHelpers.java	src/main/smali/androidx/emoji2/text/ConcurrencyHelpers$Handler28Impl.smali
 androidx.emoji2.text.DefaultEmojiCompatConfig	DefaultEmojiCompatConfig.java	src/main/smali/androidx/emoji2/text/DefaultEmojiCompatConfig.smali
@@ -9812,12 +9812,12 @@ androidx.emoji2.viewsintegration.EmojiTextViewHelper$SkippingHelper19	EmojiTextV
 androidx.emoji2.viewsintegration.EmojiTextWatcher	EmojiTextWatcher.java	src/main/smali/androidx/emoji2/viewsintegration/EmojiTextWatcher.smali
 androidx.emoji2.viewsintegration.EmojiTextWatcher$InitCallbackImpl	EmojiTextWatcher.java	src/main/smali/androidx/emoji2/viewsintegration/EmojiTextWatcher$InitCallbackImpl.smali
 androidx.emoji2.viewsintegration.EmojiTransformationMethod	EmojiTransformationMethod.java	src/main/smali/androidx/emoji2/viewsintegration/EmojiTransformationMethod.smali
-androidx.emoji2.viewsintegration.R		src/main/smali/androidx/emoji2/viewsintegration/R.smali
-androidx.fragment.R		src/main/smali/androidx/fragment/R.smali
-androidx.fragment.R$anim		src/main/smali/androidx/fragment/R$anim.smali
-androidx.fragment.R$animator		src/main/smali/androidx/fragment/R$animator.smali
-androidx.fragment.R$id		src/main/smali/androidx/fragment/R$id.smali
-androidx.fragment.R$styleable		src/main/smali/androidx/fragment/R$styleable.smali
+androidx.emoji2.viewsintegration.R		../shared/src/main/java/androidx/emoji2/viewsintegration/R.java
+androidx.fragment.R		../shared/src/main/java/androidx/fragment/R.java
+androidx.fragment.R$anim		../shared/src/main/java/androidx/fragment/R.java
+androidx.fragment.R$animator		../shared/src/main/java/androidx/fragment/R.java
+androidx.fragment.R$id		../shared/src/main/java/androidx/fragment/R.java
+androidx.fragment.R$styleable		../shared/src/main/java/androidx/fragment/R.java
 androidx.fragment.app.BackStackRecord	BackStackRecord.java	src/main/smali/androidx/fragment/app/BackStackRecord.smali
 androidx.fragment.app.BackStackRecordState	BackStackRecordState.java	src/main/smali/androidx/fragment/app/BackStackRecordState.smali
 androidx.fragment.app.BackStackRecordState$1	BackStackRecordState.java	src/main/smali/androidx/fragment/app/BackStackRecordState$1.smali
@@ -10006,25 +10006,25 @@ androidx.fragment.app.strictmode.WrongNestedHierarchyViolation	WrongNestedHierar
 androidx.fragment.app.t	R8$$SyntheticClass	src/main/smali/androidx/fragment/app/t.smali
 androidx.fragment.app.u	R8$$SyntheticClass	src/main/smali/androidx/fragment/app/u.smali
 androidx.fragment.app.v	R8$$SyntheticClass	src/main/smali/androidx/fragment/app/v.smali
-androidx.fragment.ktx.R		src/main/smali/androidx/fragment/ktx/R.smali
+androidx.fragment.ktx.R		../shared/src/main/java/androidx/fragment/ktx/R.java
 androidx.inspection.work.runtime.ProguardDetection	ProguardDetection.kt	src/main/smali/androidx/inspection/work/runtime/ProguardDetection.smali
-androidx.interpolator.R		src/main/smali/androidx/interpolator/R.smali
+androidx.interpolator.R		../shared/src/main/java/androidx/interpolator/R.java
 androidx.interpolator.view.animation.FastOutLinearInInterpolator	FastOutLinearInInterpolator.java	src/main/smali/androidx/interpolator/view/animation/FastOutLinearInInterpolator.smali
 androidx.interpolator.view.animation.FastOutSlowInInterpolator	FastOutSlowInInterpolator.java	src/main/smali/androidx/interpolator/view/animation/FastOutSlowInInterpolator.smali
 androidx.interpolator.view.animation.LinearOutSlowInInterpolator	LinearOutSlowInInterpolator.java	src/main/smali/androidx/interpolator/view/animation/LinearOutSlowInInterpolator.smali
 androidx.interpolator.view.animation.LookupTableInterpolator	LookupTableInterpolator.java	src/main/smali/androidx/interpolator/view/animation/LookupTableInterpolator.smali
 androidx.legacy.content.WakefulBroadcastReceiver	WakefulBroadcastReceiver.java	src/main/smali/androidx/legacy/content/WakefulBroadcastReceiver.smali
-androidx.legacy.coreutils.R		src/main/smali/androidx/legacy/coreutils/R.smali
-androidx.legacy.coreutils.R$attr		src/main/smali/androidx/legacy/coreutils/R$attr.smali
-androidx.legacy.coreutils.R$color		src/main/smali/androidx/legacy/coreutils/R$color.smali
-androidx.legacy.coreutils.R$dimen		src/main/smali/androidx/legacy/coreutils/R$dimen.smali
-androidx.legacy.coreutils.R$drawable		src/main/smali/androidx/legacy/coreutils/R$drawable.smali
-androidx.legacy.coreutils.R$id		src/main/smali/androidx/legacy/coreutils/R$id.smali
-androidx.legacy.coreutils.R$integer		src/main/smali/androidx/legacy/coreutils/R$integer.smali
-androidx.legacy.coreutils.R$layout		src/main/smali/androidx/legacy/coreutils/R$layout.smali
-androidx.legacy.coreutils.R$string		src/main/smali/androidx/legacy/coreutils/R$string.smali
-androidx.legacy.coreutils.R$style		src/main/smali/androidx/legacy/coreutils/R$style.smali
-androidx.legacy.coreutils.R$styleable		src/main/smali/androidx/legacy/coreutils/R$styleable.smali
+androidx.legacy.coreutils.R		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$attr		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$color		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$dimen		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$drawable		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$id		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$integer		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$layout		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$string		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$style		../shared/src/main/java/androidx/legacy/coreutils/R.java
+androidx.legacy.coreutils.R$styleable		../shared/src/main/java/androidx/legacy/coreutils/R.java
 androidx.lifecycle.AbstractSavedStateViewModelFactory	AbstractSavedStateViewModelFactory.kt	src/main/smali/androidx/lifecycle/AbstractSavedStateViewModelFactory.smali
 androidx.lifecycle.AbstractSavedStateViewModelFactory$Companion	AbstractSavedStateViewModelFactory.kt	src/main/smali/androidx/lifecycle/AbstractSavedStateViewModelFactory$Companion.smali
 androidx.lifecycle.AndroidViewModel	AndroidViewModel.kt	src/main/smali/androidx/lifecycle/AndroidViewModel.smali
@@ -10178,14 +10178,14 @@ androidx.lifecycle.e	R8$$SyntheticClass	src/main/smali/androidx/lifecycle/e.smal
 androidx.lifecycle.f	R8$$SyntheticClass	src/main/smali/androidx/lifecycle/f.smali
 androidx.lifecycle.g	R8$$SyntheticClass	src/main/smali/androidx/lifecycle/g.smali
 androidx.lifecycle.h	R8$$SyntheticClass	src/main/smali/androidx/lifecycle/h.smali
-androidx.lifecycle.ktx.R		src/main/smali/androidx/lifecycle/ktx/R.smali
-androidx.lifecycle.livedata.R		src/main/smali/androidx/lifecycle/livedata/R.smali
-androidx.lifecycle.livedata.core.R		src/main/smali/androidx/lifecycle/livedata/core/R.smali
-androidx.lifecycle.livedata.core.ktx.R		src/main/smali/androidx/lifecycle/livedata/core/ktx/R.smali
-androidx.lifecycle.process.R		src/main/smali/androidx/lifecycle/process/R.smali
-androidx.lifecycle.runtime.R		src/main/smali/androidx/lifecycle/runtime/R.smali
-androidx.lifecycle.runtime.R$id		src/main/smali/androidx/lifecycle/runtime/R$id.smali
-androidx.lifecycle.service.R		src/main/smali/androidx/lifecycle/service/R.smali
+androidx.lifecycle.ktx.R		../shared/src/main/java/androidx/lifecycle/ktx/R.java
+androidx.lifecycle.livedata.R		../shared/src/main/java/androidx/lifecycle/livedata/R.java
+androidx.lifecycle.livedata.core.R		../shared/src/main/java/androidx/lifecycle/livedata/core/R.java
+androidx.lifecycle.livedata.core.ktx.R		../shared/src/main/java/androidx/lifecycle/livedata/core/ktx/R.java
+androidx.lifecycle.process.R		../shared/src/main/java/androidx/lifecycle/process/R.java
+androidx.lifecycle.runtime.R		../shared/src/main/java/androidx/lifecycle/runtime/R.java
+androidx.lifecycle.runtime.R$id		../shared/src/main/java/androidx/lifecycle/runtime/R.java
+androidx.lifecycle.service.R		../shared/src/main/java/androidx/lifecycle/service/R.java
 androidx.lifecycle.viewmodel.CreationExtras	CreationExtras.kt	src/main/smali/androidx/lifecycle/viewmodel/CreationExtras.smali
 androidx.lifecycle.viewmodel.CreationExtras$Empty	CreationExtras.kt	src/main/smali/androidx/lifecycle/viewmodel/CreationExtras$Empty.smali
 androidx.lifecycle.viewmodel.CreationExtras$Key	CreationExtras.kt	src/main/smali/androidx/lifecycle/viewmodel/CreationExtras$Key.smali
@@ -10193,23 +10193,23 @@ androidx.lifecycle.viewmodel.InitializerViewModelFactory	InitializerViewModelFac
 androidx.lifecycle.viewmodel.InitializerViewModelFactoryBuilder	InitializerViewModelFactory.kt	src/main/smali/androidx/lifecycle/viewmodel/InitializerViewModelFactoryBuilder.smali
 androidx.lifecycle.viewmodel.InitializerViewModelFactoryKt	InitializerViewModelFactory.kt	src/main/smali/androidx/lifecycle/viewmodel/InitializerViewModelFactoryKt.smali
 androidx.lifecycle.viewmodel.MutableCreationExtras	CreationExtras.kt	src/main/smali/androidx/lifecycle/viewmodel/MutableCreationExtras.smali
-androidx.lifecycle.viewmodel.R		src/main/smali/androidx/lifecycle/viewmodel/R.smali
-androidx.lifecycle.viewmodel.R$id		src/main/smali/androidx/lifecycle/viewmodel/R$id.smali
+androidx.lifecycle.viewmodel.R		../shared/src/main/java/androidx/lifecycle/viewmodel/R.java
+androidx.lifecycle.viewmodel.R$id		../shared/src/main/java/androidx/lifecycle/viewmodel/R.java
 androidx.lifecycle.viewmodel.ViewModelFactoryDsl	InitializerViewModelFactory.kt	src/main/smali/androidx/lifecycle/viewmodel/ViewModelFactoryDsl.smali
 androidx.lifecycle.viewmodel.ViewModelInitializer	InitializerViewModelFactory.kt	src/main/smali/androidx/lifecycle/viewmodel/ViewModelInitializer.smali
-androidx.lifecycle.viewmodel.ktx.R		src/main/smali/androidx/lifecycle/viewmodel/ktx/R.smali
-androidx.lifecycle.viewmodel.savedstate.R		src/main/smali/androidx/lifecycle/viewmodel/savedstate/R.smali
-androidx.loader.R		src/main/smali/androidx/loader/R.smali
-androidx.loader.R$attr		src/main/smali/androidx/loader/R$attr.smali
-androidx.loader.R$color		src/main/smali/androidx/loader/R$color.smali
-androidx.loader.R$dimen		src/main/smali/androidx/loader/R$dimen.smali
-androidx.loader.R$drawable		src/main/smali/androidx/loader/R$drawable.smali
-androidx.loader.R$id		src/main/smali/androidx/loader/R$id.smali
-androidx.loader.R$integer		src/main/smali/androidx/loader/R$integer.smali
-androidx.loader.R$layout		src/main/smali/androidx/loader/R$layout.smali
-androidx.loader.R$string		src/main/smali/androidx/loader/R$string.smali
-androidx.loader.R$style		src/main/smali/androidx/loader/R$style.smali
-androidx.loader.R$styleable		src/main/smali/androidx/loader/R$styleable.smali
+androidx.lifecycle.viewmodel.ktx.R		../shared/src/main/java/androidx/lifecycle/viewmodel/ktx/R.java
+androidx.lifecycle.viewmodel.savedstate.R		../shared/src/main/java/androidx/lifecycle/viewmodel/savedstate/R.java
+androidx.loader.R		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$attr		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$color		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$dimen		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$drawable		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$id		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$integer		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$layout		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$string		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$style		../shared/src/main/java/androidx/loader/R.java
+androidx.loader.R$styleable		../shared/src/main/java/androidx/loader/R.java
 androidx.loader.app.LoaderManager	LoaderManager.java	src/main/smali/androidx/loader/app/LoaderManager.smali
 androidx.loader.app.LoaderManager$LoaderCallbacks	LoaderManager.java	src/main/smali/androidx/loader/app/LoaderManager$LoaderCallbacks.smali
 androidx.loader.app.LoaderManagerImpl	LoaderManagerImpl.java	src/main/smali/androidx/loader/app/LoaderManagerImpl.smali
@@ -10233,7 +10233,7 @@ androidx.loader.content.ModernAsyncTask$AsyncTaskResult	ModernAsyncTask.java	src
 androidx.loader.content.ModernAsyncTask$InternalHandler	ModernAsyncTask.java	src/main/smali/androidx/loader/content/ModernAsyncTask$InternalHandler.smali
 androidx.loader.content.ModernAsyncTask$Status	ModernAsyncTask.java	src/main/smali/androidx/loader/content/ModernAsyncTask$Status.smali
 androidx.loader.content.ModernAsyncTask$WorkerRunnable	ModernAsyncTask.java	src/main/smali/androidx/loader/content/ModernAsyncTask$WorkerRunnable.smali
-androidx.localbroadcastmanager.R		src/main/smali/androidx/localbroadcastmanager/R.smali
+androidx.localbroadcastmanager.R		../shared/src/main/java/androidx/localbroadcastmanager/R.java
 androidx.localbroadcastmanager.content.LocalBroadcastManager	LocalBroadcastManager.java	src/main/smali/androidx/localbroadcastmanager/content/LocalBroadcastManager.smali
 androidx.localbroadcastmanager.content.LocalBroadcastManager$1	LocalBroadcastManager.java	src/main/smali/androidx/localbroadcastmanager/content/LocalBroadcastManager$1.smali
 androidx.localbroadcastmanager.content.LocalBroadcastManager$BroadcastRecord	LocalBroadcastManager.java	src/main/smali/androidx/localbroadcastmanager/content/LocalBroadcastManager$BroadcastRecord.smali
@@ -10311,17 +10311,17 @@ androidx.media.MediaSessionManagerImplApi28	MediaSessionManagerImplApi28.java	sr
 androidx.media.MediaSessionManagerImplApi28$RemoteUserInfoImplApi28	MediaSessionManagerImplApi28.java	src/main/smali/androidx/media/MediaSessionManagerImplApi28$RemoteUserInfoImplApi28.smali
 androidx.media.MediaSessionManagerImplBase	MediaSessionManagerImplBase.java	src/main/smali/androidx/media/MediaSessionManagerImplBase.smali
 androidx.media.MediaSessionManagerImplBase$RemoteUserInfoImplBase	MediaSessionManagerImplBase.java	src/main/smali/androidx/media/MediaSessionManagerImplBase$RemoteUserInfoImplBase.smali
-androidx.media.R		src/main/smali/androidx/media/R.smali
-androidx.media.R$attr		src/main/smali/androidx/media/R$attr.smali
-androidx.media.R$color		src/main/smali/androidx/media/R$color.smali
-androidx.media.R$dimen		src/main/smali/androidx/media/R$dimen.smali
-androidx.media.R$drawable		src/main/smali/androidx/media/R$drawable.smali
-androidx.media.R$id		src/main/smali/androidx/media/R$id.smali
-androidx.media.R$integer		src/main/smali/androidx/media/R$integer.smali
-androidx.media.R$layout		src/main/smali/androidx/media/R$layout.smali
-androidx.media.R$string		src/main/smali/androidx/media/R$string.smali
-androidx.media.R$style		src/main/smali/androidx/media/R$style.smali
-androidx.media.R$styleable		src/main/smali/androidx/media/R$styleable.smali
+androidx.media.R		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$attr		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$color		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$dimen		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$drawable		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$id		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$integer		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$layout		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$string		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$style		../shared/src/main/java/androidx/media/R.java
+androidx.media.R$styleable		../shared/src/main/java/androidx/media/R.java
 androidx.media.VolumeProviderCompat	VolumeProviderCompat.java	src/main/smali/androidx/media/VolumeProviderCompat.smali
 androidx.media.VolumeProviderCompat$1	VolumeProviderCompat.java	src/main/smali/androidx/media/VolumeProviderCompat$1.smali
 androidx.media.VolumeProviderCompat$2	VolumeProviderCompat.java	src/main/smali/androidx/media/VolumeProviderCompat$2.smali
@@ -10501,18 +10501,18 @@ androidx.navigation.NavigatorProviderKt	NavigatorProvider.kt	src/main/smali/andr
 androidx.navigation.NavigatorState	NavigatorState.kt	src/main/smali/androidx/navigation/NavigatorState.smali
 androidx.navigation.NoOpNavigator	NoOpNavigator.kt	src/main/smali/androidx/navigation/NoOpNavigator.smali
 androidx.navigation.PopUpToBuilder	NavOptionsBuilder.kt	src/main/smali/androidx/navigation/PopUpToBuilder.smali
-androidx.navigation.R		src/main/smali/androidx/navigation/R.smali
-androidx.navigation.R$attr		src/main/smali/androidx/navigation/R$attr.smali
-androidx.navigation.R$id		src/main/smali/androidx/navigation/R$id.smali
-androidx.navigation.R$styleable		src/main/smali/androidx/navigation/R$styleable.smali
+androidx.navigation.R		../shared/src/main/java/androidx/navigation/R.java
+androidx.navigation.R$attr		../shared/src/main/java/androidx/navigation/R.java
+androidx.navigation.R$id		../shared/src/main/java/androidx/navigation/R.java
+androidx.navigation.R$styleable		../shared/src/main/java/androidx/navigation/R.java
 androidx.navigation.ViewKt	View.kt	src/main/smali/androidx/navigation/ViewKt.smali
 androidx.navigation.a	R8$$SyntheticClass	src/main/smali/androidx/navigation/a.smali
 androidx.navigation.b	R8$$SyntheticClass	src/main/smali/androidx/navigation/b.smali
 androidx.navigation.c	R8$$SyntheticClass	src/main/smali/androidx/navigation/c.smali
-androidx.navigation.common.R		src/main/smali/androidx/navigation/common/R.smali
-androidx.navigation.common.R$attr		src/main/smali/androidx/navigation/common/R$attr.smali
-androidx.navigation.common.R$styleable		src/main/smali/androidx/navigation/common/R$styleable.smali
-androidx.navigation.common.ktx.R		src/main/smali/androidx/navigation/common/ktx/R.smali
+androidx.navigation.common.R		../shared/src/main/java/androidx/navigation/common/R.java
+androidx.navigation.common.R$attr		../shared/src/main/java/androidx/navigation/common/R.java
+androidx.navigation.common.R$styleable		../shared/src/main/java/androidx/navigation/common/R.java
+androidx.navigation.common.ktx.R		../shared/src/main/java/androidx/navigation/common/ktx/R.java
 androidx.navigation.fragment.AbstractListDetailFragment	AbstractListDetailFragment.kt	src/main/smali/androidx/navigation/fragment/AbstractListDetailFragment.smali
 androidx.navigation.fragment.AbstractListDetailFragment$InnerOnBackPressedCallback	AbstractListDetailFragment.kt	src/main/smali/androidx/navigation/fragment/AbstractListDetailFragment$InnerOnBackPressedCallback.smali
 androidx.navigation.fragment.AbstractListDetailFragment$onCreateView$$inlined$doOnLayout$1	View.kt	src/main/smali/androidx/navigation/fragment/AbstractListDetailFragment$onCreateView$$inlined$doOnLayout$1.smali
@@ -10546,19 +10546,19 @@ androidx.navigation.fragment.FragmentNavigatorExtrasKt	FragmentNavigatorExtras.k
 androidx.navigation.fragment.NavHostFragment	NavHostFragment.kt	src/main/smali/androidx/navigation/fragment/NavHostFragment.smali
 androidx.navigation.fragment.NavHostFragment$Companion	NavHostFragment.kt	src/main/smali/androidx/navigation/fragment/NavHostFragment$Companion.smali
 androidx.navigation.fragment.NavHostFragment$navHostController$2	NavHostFragment.kt	src/main/smali/androidx/navigation/fragment/NavHostFragment$navHostController$2.smali
-androidx.navigation.fragment.R		src/main/smali/androidx/navigation/fragment/R.smali
-androidx.navigation.fragment.R$attr		src/main/smali/androidx/navigation/fragment/R$attr.smali
-androidx.navigation.fragment.R$dimen		src/main/smali/androidx/navigation/fragment/R$dimen.smali
-androidx.navigation.fragment.R$id		src/main/smali/androidx/navigation/fragment/R$id.smali
-androidx.navigation.fragment.R$styleable		src/main/smali/androidx/navigation/fragment/R$styleable.smali
+androidx.navigation.fragment.R		../shared/src/main/java/androidx/navigation/fragment/R.java
+androidx.navigation.fragment.R$attr		../shared/src/main/java/androidx/navigation/fragment/R.java
+androidx.navigation.fragment.R$dimen		../shared/src/main/java/androidx/navigation/fragment/R.java
+androidx.navigation.fragment.R$id		../shared/src/main/java/androidx/navigation/fragment/R.java
+androidx.navigation.fragment.R$styleable		../shared/src/main/java/androidx/navigation/fragment/R.java
 androidx.navigation.fragment.a	R8$$SyntheticClass	src/main/smali/androidx/navigation/fragment/a.smali
 androidx.navigation.fragment.b	R8$$SyntheticClass	src/main/smali/androidx/navigation/fragment/b.smali
 androidx.navigation.fragment.c	R8$$SyntheticClass	src/main/smali/androidx/navigation/fragment/c.smali
 androidx.navigation.fragment.d	R8$$SyntheticClass	src/main/smali/androidx/navigation/fragment/d.smali
 androidx.navigation.fragment.e	R8$$SyntheticClass	src/main/smali/androidx/navigation/fragment/e.smali
 androidx.navigation.fragment.f	R8$$SyntheticClass	src/main/smali/androidx/navigation/fragment/f.smali
-androidx.navigation.fragment.ktx.R		src/main/smali/androidx/navigation/fragment/ktx/R.smali
-androidx.navigation.ktx.R		src/main/smali/androidx/navigation/ktx/R.smali
+androidx.navigation.fragment.ktx.R		../shared/src/main/java/androidx/navigation/fragment/ktx/R.java
+androidx.navigation.ktx.R		../shared/src/main/java/androidx/navigation/ktx/R.java
 androidx.navigation.ui.AbstractAppBarOnDestinationChangedListener	AbstractAppBarOnDestinationChangedListener.kt	src/main/smali/androidx/navigation/ui/AbstractAppBarOnDestinationChangedListener.smali
 androidx.navigation.ui.ActionBarOnDestinationChangedListener	ActionBarOnDestinationChangedListener.kt	src/main/smali/androidx/navigation/ui/ActionBarOnDestinationChangedListener.smali
 androidx.navigation.ui.ActivityKt	Activity.kt	src/main/smali/androidx/navigation/ui/ActivityKt.smali
@@ -10582,11 +10582,11 @@ androidx.navigation.ui.NavigationUI$setupWithNavController$7	NavigationUI.kt	src
 androidx.navigation.ui.NavigationUI$setupWithNavController$9	NavigationUI.kt	src/main/smali/androidx/navigation/ui/NavigationUI$setupWithNavController$9.smali
 androidx.navigation.ui.NavigationUiSaveStateControl	NavigationUiSaveStateControl.kt	src/main/smali/androidx/navigation/ui/NavigationUiSaveStateControl.smali
 androidx.navigation.ui.NavigationViewKt	NavigationView.kt	src/main/smali/androidx/navigation/ui/NavigationViewKt.smali
-androidx.navigation.ui.R		src/main/smali/androidx/navigation/ui/R.smali
-androidx.navigation.ui.R$anim		src/main/smali/androidx/navigation/ui/R$anim.smali
-androidx.navigation.ui.R$animator		src/main/smali/androidx/navigation/ui/R$animator.smali
-androidx.navigation.ui.R$integer		src/main/smali/androidx/navigation/ui/R$integer.smali
-androidx.navigation.ui.R$string		src/main/smali/androidx/navigation/ui/R$string.smali
+androidx.navigation.ui.R		../shared/src/main/java/androidx/navigation/ui/R.java
+androidx.navigation.ui.R$anim		../shared/src/main/java/androidx/navigation/ui/R.java
+androidx.navigation.ui.R$animator		../shared/src/main/java/androidx/navigation/ui/R.java
+androidx.navigation.ui.R$integer		../shared/src/main/java/androidx/navigation/ui/R.java
+androidx.navigation.ui.R$string		../shared/src/main/java/androidx/navigation/ui/R.java
 androidx.navigation.ui.ToolbarKt	Toolbar.kt	src/main/smali/androidx/navigation/ui/ToolbarKt.smali
 androidx.navigation.ui.ToolbarOnDestinationChangedListener	ToolbarOnDestinationChangedListener.kt	src/main/smali/androidx/navigation/ui/ToolbarOnDestinationChangedListener.smali
 androidx.navigation.ui.a	R8$$SyntheticClass	src/main/smali/androidx/navigation/ui/a.smali
@@ -10595,18 +10595,18 @@ androidx.navigation.ui.c	R8$$SyntheticClass	src/main/smali/androidx/navigation/u
 androidx.navigation.ui.d	R8$$SyntheticClass	src/main/smali/androidx/navigation/ui/d.smali
 androidx.navigation.ui.e	R8$$SyntheticClass	src/main/smali/androidx/navigation/ui/e.smali
 androidx.navigation.ui.f	R8$$SyntheticClass	src/main/smali/androidx/navigation/ui/f.smali
-androidx.navigation.ui.ktx.R		src/main/smali/androidx/navigation/ui/ktx/R.smali
-androidx.palette.R		src/main/smali/androidx/palette/R.smali
-androidx.palette.R$attr		src/main/smali/androidx/palette/R$attr.smali
-androidx.palette.R$color		src/main/smali/androidx/palette/R$color.smali
-androidx.palette.R$dimen		src/main/smali/androidx/palette/R$dimen.smali
-androidx.palette.R$drawable		src/main/smali/androidx/palette/R$drawable.smali
-androidx.palette.R$id		src/main/smali/androidx/palette/R$id.smali
-androidx.palette.R$integer		src/main/smali/androidx/palette/R$integer.smali
-androidx.palette.R$layout		src/main/smali/androidx/palette/R$layout.smali
-androidx.palette.R$string		src/main/smali/androidx/palette/R$string.smali
-androidx.palette.R$style		src/main/smali/androidx/palette/R$style.smali
-androidx.palette.R$styleable		src/main/smali/androidx/palette/R$styleable.smali
+androidx.navigation.ui.ktx.R		../shared/src/main/java/androidx/navigation/ui/ktx/R.java
+androidx.palette.R		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$attr		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$color		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$dimen		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$drawable		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$id		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$integer		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$layout		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$string		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$style		../shared/src/main/java/androidx/palette/R.java
+androidx.palette.R$styleable		../shared/src/main/java/androidx/palette/R.java
 androidx.palette.graphics.ColorCutQuantizer	ColorCutQuantizer.java	src/main/smali/androidx/palette/graphics/ColorCutQuantizer.smali
 androidx.palette.graphics.ColorCutQuantizer$1	ColorCutQuantizer.java	src/main/smali/androidx/palette/graphics/ColorCutQuantizer$1.smali
 androidx.palette.graphics.ColorCutQuantizer$Vbox	ColorCutQuantizer.java	src/main/smali/androidx/palette/graphics/ColorCutQuantizer$Vbox.smali
@@ -10620,17 +10620,17 @@ androidx.palette.graphics.Palette$Swatch	Palette.java	src/main/smali/androidx/pa
 androidx.palette.graphics.PaletteKt	Palette.kt	src/main/smali/androidx/palette/graphics/PaletteKt.smali
 androidx.palette.graphics.Target	Target.java	src/main/smali/androidx/palette/graphics/Target.smali
 androidx.palette.graphics.Target$Builder	Target.java	src/main/smali/androidx/palette/graphics/Target$Builder.smali
-androidx.palette.ktx.R		src/main/smali/androidx/palette/ktx/R.smali
-androidx.palette.ktx.R$attr		src/main/smali/androidx/palette/ktx/R$attr.smali
-androidx.palette.ktx.R$color		src/main/smali/androidx/palette/ktx/R$color.smali
-androidx.palette.ktx.R$dimen		src/main/smali/androidx/palette/ktx/R$dimen.smali
-androidx.palette.ktx.R$drawable		src/main/smali/androidx/palette/ktx/R$drawable.smali
-androidx.palette.ktx.R$id		src/main/smali/androidx/palette/ktx/R$id.smali
-androidx.palette.ktx.R$integer		src/main/smali/androidx/palette/ktx/R$integer.smali
-androidx.palette.ktx.R$layout		src/main/smali/androidx/palette/ktx/R$layout.smali
-androidx.palette.ktx.R$string		src/main/smali/androidx/palette/ktx/R$string.smali
-androidx.palette.ktx.R$style		src/main/smali/androidx/palette/ktx/R$style.smali
-androidx.palette.ktx.R$styleable		src/main/smali/androidx/palette/ktx/R$styleable.smali
+androidx.palette.ktx.R		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$attr		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$color		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$dimen		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$drawable		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$id		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$integer		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$layout		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$string		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$style		../shared/src/main/java/androidx/palette/ktx/R.java
+androidx.palette.ktx.R$styleable		../shared/src/main/java/androidx/palette/ktx/R.java
 androidx.preference.AndroidResources	AndroidResources.java	src/main/smali/androidx/preference/AndroidResources.smali
 androidx.preference.CheckBoxPreference	CheckBoxPreference.java	src/main/smali/androidx/preference/CheckBoxPreference.smali
 androidx.preference.CheckBoxPreference$Listener	CheckBoxPreference.java	src/main/smali/androidx/preference/CheckBoxPreference$Listener.smali
@@ -10723,18 +10723,18 @@ androidx.preference.PreferenceRecyclerViewAccessibilityDelegate	PreferenceRecycl
 androidx.preference.PreferenceRecyclerViewAccessibilityDelegate$1	PreferenceRecyclerViewAccessibilityDelegate.java	src/main/smali/androidx/preference/PreferenceRecyclerViewAccessibilityDelegate$1.smali
 androidx.preference.PreferenceScreen	PreferenceScreen.java	src/main/smali/androidx/preference/PreferenceScreen.smali
 androidx.preference.PreferenceViewHolder	PreferenceViewHolder.java	src/main/smali/androidx/preference/PreferenceViewHolder.smali
-androidx.preference.R		src/main/smali/androidx/preference/R.smali
-androidx.preference.R$attr		src/main/smali/androidx/preference/R$attr.smali
-androidx.preference.R$bool		src/main/smali/androidx/preference/R$bool.smali
-androidx.preference.R$color		src/main/smali/androidx/preference/R$color.smali
-androidx.preference.R$dimen		src/main/smali/androidx/preference/R$dimen.smali
-androidx.preference.R$drawable		src/main/smali/androidx/preference/R$drawable.smali
-androidx.preference.R$id		src/main/smali/androidx/preference/R$id.smali
-androidx.preference.R$integer		src/main/smali/androidx/preference/R$integer.smali
-androidx.preference.R$layout		src/main/smali/androidx/preference/R$layout.smali
-androidx.preference.R$string		src/main/smali/androidx/preference/R$string.smali
-androidx.preference.R$style		src/main/smali/androidx/preference/R$style.smali
-androidx.preference.R$styleable		src/main/smali/androidx/preference/R$styleable.smali
+androidx.preference.R		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$attr		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$bool		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$color		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$dimen		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$drawable		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$id		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$integer		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$layout		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$string		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$style		../shared/src/main/java/androidx/preference/R.java
+androidx.preference.R$styleable		../shared/src/main/java/androidx/preference/R.java
 androidx.preference.SeekBarPreference	SeekBarPreference.java	src/main/smali/androidx/preference/SeekBarPreference.smali
 androidx.preference.SeekBarPreference$1	SeekBarPreference.java	src/main/smali/androidx/preference/SeekBarPreference$1.smali
 androidx.preference.SeekBarPreference$2	SeekBarPreference.java	src/main/smali/androidx/preference/SeekBarPreference$2.smali
@@ -10751,7 +10751,7 @@ androidx.preference.UnPressableLinearLayout	UnPressableLinearLayout.java	src/mai
 androidx.preference.a	R8$$SyntheticClass	src/main/smali/androidx/preference/a.smali
 androidx.preference.internal.PreferenceImageView	PreferenceImageView.java	src/main/smali/androidx/preference/internal/PreferenceImageView.smali
 androidx.preference.internal.package-info	package-info.java	src/main/smali/androidx/preference/internal/package-info.smali
-androidx.preference.ktx.R		src/main/smali/androidx/preference/ktx/R.smali
+androidx.preference.ktx.R		../shared/src/main/java/androidx/preference/ktx/R.java
 androidx.print.PrintHelper	PrintHelper.java	src/main/smali/androidx/print/PrintHelper.smali
 androidx.print.PrintHelper$1	PrintHelper.java	src/main/smali/androidx/print/PrintHelper$1.smali
 androidx.print.PrintHelper$OnPrintFinishCallback	PrintHelper.java	src/main/smali/androidx/print/PrintHelper$OnPrintFinishCallback.smali
@@ -10759,7 +10759,7 @@ androidx.print.PrintHelper$PrintBitmapAdapter	PrintHelper.java	src/main/smali/an
 androidx.print.PrintHelper$PrintUriAdapter	PrintHelper.java	src/main/smali/androidx/print/PrintHelper$PrintUriAdapter.smali
 androidx.print.PrintHelper$PrintUriAdapter$1	PrintHelper.java	src/main/smali/androidx/print/PrintHelper$PrintUriAdapter$1.smali
 androidx.print.PrintHelper$PrintUriAdapter$1$1	PrintHelper.java	src/main/smali/androidx/print/PrintHelper$PrintUriAdapter$1$1.smali
-androidx.print.R		src/main/smali/androidx/print/R.smali
+androidx.print.R		../shared/src/main/java/androidx/print/R.java
 androidx.profileinstaller.BenchmarkOperation	BenchmarkOperation.java	src/main/smali/androidx/profileinstaller/BenchmarkOperation.smali
 androidx.profileinstaller.BenchmarkOperation$Api21ContextHelper	BenchmarkOperation.java	src/main/smali/androidx/profileinstaller/BenchmarkOperation$Api21ContextHelper.smali
 androidx.profileinstaller.BenchmarkOperation$Api24ContextHelper	BenchmarkOperation.java	src/main/smali/androidx/profileinstaller/BenchmarkOperation$Api24ContextHelper.smali
@@ -10786,7 +10786,7 @@ androidx.profileinstaller.ProfileVerifier$Cache	ProfileVerifier.java	src/main/sm
 androidx.profileinstaller.ProfileVerifier$CompilationStatus	ProfileVerifier.java	src/main/smali/androidx/profileinstaller/ProfileVerifier$CompilationStatus.smali
 androidx.profileinstaller.ProfileVerifier$CompilationStatus$ResultCode	ProfileVerifier.java	src/main/smali/androidx/profileinstaller/ProfileVerifier$CompilationStatus$ResultCode.smali
 androidx.profileinstaller.ProfileVersion	ProfileVersion.java	src/main/smali/androidx/profileinstaller/ProfileVersion.smali
-androidx.profileinstaller.R		src/main/smali/androidx/profileinstaller/R.smali
+androidx.profileinstaller.R		../shared/src/main/java/androidx/profileinstaller/R.java
 androidx.profileinstaller.WritableFileSection	WritableFileSection.java	src/main/smali/androidx/profileinstaller/WritableFileSection.smali
 androidx.profileinstaller.a	R8$$SyntheticClass	src/main/smali/androidx/profileinstaller/a.smali
 androidx.profileinstaller.b	R8$$SyntheticClass	src/main/smali/androidx/profileinstaller/b.smali
@@ -10796,17 +10796,17 @@ androidx.profileinstaller.e	R8$$SyntheticClass	src/main/smali/androidx/profilein
 androidx.profileinstaller.f	R8$$SyntheticClass	src/main/smali/androidx/profileinstaller/f.smali
 androidx.profileinstaller.g	R8$$SyntheticClass	src/main/smali/androidx/profileinstaller/g.smali
 androidx.profileinstaller.h	R8$$SyntheticClass	src/main/smali/androidx/profileinstaller/h.smali
-androidx.recyclerview.R		src/main/smali/androidx/recyclerview/R.smali
-androidx.recyclerview.R$attr		src/main/smali/androidx/recyclerview/R$attr.smali
-androidx.recyclerview.R$color		src/main/smali/androidx/recyclerview/R$color.smali
-androidx.recyclerview.R$dimen		src/main/smali/androidx/recyclerview/R$dimen.smali
-androidx.recyclerview.R$drawable		src/main/smali/androidx/recyclerview/R$drawable.smali
-androidx.recyclerview.R$id		src/main/smali/androidx/recyclerview/R$id.smali
-androidx.recyclerview.R$integer		src/main/smali/androidx/recyclerview/R$integer.smali
-androidx.recyclerview.R$layout		src/main/smali/androidx/recyclerview/R$layout.smali
-androidx.recyclerview.R$string		src/main/smali/androidx/recyclerview/R$string.smali
-androidx.recyclerview.R$style		src/main/smali/androidx/recyclerview/R$style.smali
-androidx.recyclerview.R$styleable		src/main/smali/androidx/recyclerview/R$styleable.smali
+androidx.recyclerview.R		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$attr		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$color		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$dimen		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$drawable		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$id		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$integer		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$layout		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$string		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$style		../shared/src/main/java/androidx/recyclerview/R.java
+androidx.recyclerview.R$styleable		../shared/src/main/java/androidx/recyclerview/R.java
 androidx.recyclerview.widget.AdapterHelper	AdapterHelper.java	src/main/smali/androidx/recyclerview/widget/AdapterHelper.smali
 androidx.recyclerview.widget.AdapterHelper$Callback	AdapterHelper.java	src/main/smali/androidx/recyclerview/widget/AdapterHelper$Callback.smali
 androidx.recyclerview.widget.AdapterHelper$UpdateOp	AdapterHelper.java	src/main/smali/androidx/recyclerview/widget/AdapterHelper$UpdateOp.smali
@@ -11115,7 +11115,7 @@ androidx.room.QueryInterceptorOpenHelper	QueryInterceptorOpenHelper.kt	src/main/
 androidx.room.QueryInterceptorOpenHelperFactory	QueryInterceptorOpenHelperFactory.kt	src/main/smali/androidx/room/QueryInterceptorOpenHelperFactory.smali
 androidx.room.QueryInterceptorProgram	QueryInterceptorProgram.kt	src/main/smali/androidx/room/QueryInterceptorProgram.smali
 androidx.room.QueryInterceptorStatement	QueryInterceptorStatement.kt	src/main/smali/androidx/room/QueryInterceptorStatement.smali
-androidx.room.R		src/main/smali/androidx/room/R.smali
+androidx.room.R		../shared/src/main/java/androidx/room/R.java
 androidx.room.RawQuery	RawQuery.kt	src/main/smali/androidx/room/RawQuery.smali
 androidx.room.Relation	Relation.kt	src/main/smali/androidx/room/Relation.smali
 androidx.room.RenameColumn	RenameColumn.kt	src/main/smali/androidx/room/RenameColumn.smali
@@ -11180,7 +11180,7 @@ androidx.room.h	R8$$SyntheticClass	src/main/smali/androidx/room/h.smali
 androidx.room.i	R8$$SyntheticClass	src/main/smali/androidx/room/i.smali
 androidx.room.j	R8$$SyntheticClass	src/main/smali/androidx/room/j.smali
 androidx.room.k	R8$$SyntheticClass	src/main/smali/androidx/room/k.smali
-androidx.room.ktx.R		src/main/smali/androidx/room/ktx/R.smali
+androidx.room.ktx.R		../shared/src/main/java/androidx/room/ktx/R.java
 androidx.room.l	R8$$SyntheticClass	src/main/smali/androidx/room/l.smali
 androidx.room.m	R8$$SyntheticClass	src/main/smali/androidx/room/m.smali
 androidx.room.migration.AutoMigrationSpec	AutoMigrationSpec.java	src/main/smali/androidx/room/migration/AutoMigrationSpec.smali
@@ -11222,8 +11222,8 @@ androidx.room.w	R8$$SyntheticClass	src/main/smali/androidx/room/w.smali
 androidx.room.x	R8$$SyntheticClass	src/main/smali/androidx/room/x.smali
 androidx.room.y	R8$$SyntheticClass	src/main/smali/androidx/room/y.smali
 androidx.room.z	R8$$SyntheticClass	src/main/smali/androidx/room/z.smali
-androidx.savedstate.R		src/main/smali/androidx/savedstate/R.smali
-androidx.savedstate.R$id		src/main/smali/androidx/savedstate/R$id.smali
+androidx.savedstate.R		../shared/src/main/java/androidx/savedstate/R.java
+androidx.savedstate.R$id		../shared/src/main/java/androidx/savedstate/R.java
 androidx.savedstate.Recreator	Recreator.kt	src/main/smali/androidx/savedstate/Recreator.smali
 androidx.savedstate.Recreator$Companion	Recreator.kt	src/main/smali/androidx/savedstate/Recreator$Companion.smali
 androidx.savedstate.Recreator$SavedStateProvider	Recreator.kt	src/main/smali/androidx/savedstate/Recreator$SavedStateProvider.smali
@@ -11239,8 +11239,8 @@ androidx.savedstate.ViewTreeSavedStateRegistryOwner	ViewTreeSavedStateRegistryOw
 androidx.savedstate.ViewTreeSavedStateRegistryOwner$findViewTreeSavedStateRegistryOwner$1	ViewTreeSavedStateRegistryOwner.kt	src/main/smali/androidx/savedstate/ViewTreeSavedStateRegistryOwner$findViewTreeSavedStateRegistryOwner$1.smali
 androidx.savedstate.ViewTreeSavedStateRegistryOwner$findViewTreeSavedStateRegistryOwner$2	ViewTreeSavedStateRegistryOwner.kt	src/main/smali/androidx/savedstate/ViewTreeSavedStateRegistryOwner$findViewTreeSavedStateRegistryOwner$2.smali
 androidx.savedstate.a	R8$$SyntheticClass	src/main/smali/androidx/savedstate/a.smali
-androidx.savedstate.ktx.R		src/main/smali/androidx/savedstate/ktx/R.smali
-androidx.security.R		src/main/smali/androidx/security/R.smali
+androidx.savedstate.ktx.R		../shared/src/main/java/androidx/savedstate/ktx/R.java
+androidx.security.R		../shared/src/main/java/androidx/security/R.java
 androidx.security.crypto.EncryptedFile	EncryptedFile.java	src/main/smali/androidx/security/crypto/EncryptedFile.smali
 androidx.security.crypto.EncryptedFile$Builder	EncryptedFile.java	src/main/smali/androidx/security/crypto/EncryptedFile$Builder.smali
 androidx.security.crypto.EncryptedFile$EncryptedFileInputStream	EncryptedFile.java	src/main/smali/androidx/security/crypto/EncryptedFile$EncryptedFileInputStream.smali
@@ -11263,7 +11263,7 @@ androidx.security.crypto.MasterKey$Builder$Api23Impl$Api30Impl	MasterKey.java	sr
 androidx.security.crypto.MasterKey$KeyScheme	MasterKey.java	src/main/smali/androidx/security/crypto/MasterKey$KeyScheme.smali
 androidx.security.crypto.MasterKeys	MasterKeys.java	src/main/smali/androidx/security/crypto/MasterKeys.smali
 androidx.security.crypto.a	R8$$SyntheticClass	src/main/smali/androidx/security/crypto/a.smali
-androidx.slidingpanelayout.R		src/main/smali/androidx/slidingpanelayout/R.smali
+androidx.slidingpanelayout.R		../shared/src/main/java/androidx/slidingpanelayout/R.java
 androidx.slidingpanelayout.widget.FoldingFeatureObserver	FoldingFeatureObserver.kt	src/main/smali/androidx/slidingpanelayout/widget/FoldingFeatureObserver.smali
 androidx.slidingpanelayout.widget.FoldingFeatureObserver$OnFoldingFeatureChangeListener	FoldingFeatureObserver.kt	src/main/smali/androidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener.smali
 androidx.slidingpanelayout.widget.FoldingFeatureObserver$registerLayoutStateChangeCallback$1	FoldingFeatureObserver.kt	src/main/smali/androidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1.smali
@@ -11282,7 +11282,7 @@ androidx.slidingpanelayout.widget.SlidingPaneLayout$SavedState	SlidingPaneLayout
 androidx.slidingpanelayout.widget.SlidingPaneLayout$SavedState$1	SlidingPaneLayout.java	src/main/smali/androidx/slidingpanelayout/widget/SlidingPaneLayout$SavedState$1.smali
 androidx.slidingpanelayout.widget.SlidingPaneLayout$SimplePanelSlideListener	SlidingPaneLayout.java	src/main/smali/androidx/slidingpanelayout/widget/SlidingPaneLayout$SimplePanelSlideListener.smali
 androidx.slidingpanelayout.widget.SlidingPaneLayout$TouchBlocker	SlidingPaneLayout.java	src/main/smali/androidx/slidingpanelayout/widget/SlidingPaneLayout$TouchBlocker.smali
-androidx.sqlite.db.R		src/main/smali/androidx/sqlite/db/R.smali
+androidx.sqlite.db.R		../shared/src/main/java/androidx/sqlite/db/R.java
 androidx.sqlite.db.SimpleSQLiteQuery	SimpleSQLiteQuery.kt	src/main/smali/androidx/sqlite/db/SimpleSQLiteQuery.smali
 androidx.sqlite.db.SimpleSQLiteQuery$Companion	SimpleSQLiteQuery.kt	src/main/smali/androidx/sqlite/db/SimpleSQLiteQuery$Companion.smali
 androidx.sqlite.db.SupportSQLiteCompat	SupportSQLiteCompat.kt	src/main/smali/androidx/sqlite/db/SupportSQLiteCompat.smali
@@ -11320,7 +11320,7 @@ androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$lazyDelegate$1	FrameworkS
 androidx.sqlite.db.framework.FrameworkSQLiteOpenHelperFactory	FrameworkSQLiteOpenHelperFactory.kt	src/main/smali/androidx/sqlite/db/framework/FrameworkSQLiteOpenHelperFactory.smali
 androidx.sqlite.db.framework.FrameworkSQLiteProgram	FrameworkSQLiteProgram.kt	src/main/smali/androidx/sqlite/db/framework/FrameworkSQLiteProgram.smali
 androidx.sqlite.db.framework.FrameworkSQLiteStatement	FrameworkSQLiteStatement.kt	src/main/smali/androidx/sqlite/db/framework/FrameworkSQLiteStatement.smali
-androidx.sqlite.db.framework.R		src/main/smali/androidx/sqlite/db/framework/R.smali
+androidx.sqlite.db.framework.R		../shared/src/main/java/androidx/sqlite/db/framework/R.java
 androidx.sqlite.db.framework.a	R8$$SyntheticClass	src/main/smali/androidx/sqlite/db/framework/a.smali
 androidx.sqlite.db.framework.b	R8$$SyntheticClass	src/main/smali/androidx/sqlite/db/framework/b.smali
 androidx.sqlite.db.framework.c	R8$$SyntheticClass	src/main/smali/androidx/sqlite/db/framework/c.smali
@@ -11329,11 +11329,11 @@ androidx.sqlite.util.ProcessLock$Companion	ProcessLock.kt	src/main/smali/android
 androidx.startup.AppInitializer	AppInitializer.java	src/main/smali/androidx/startup/AppInitializer.smali
 androidx.startup.InitializationProvider	InitializationProvider.java	src/main/smali/androidx/startup/InitializationProvider.smali
 androidx.startup.Initializer	Initializer.java	src/main/smali/androidx/startup/Initializer.smali
-androidx.startup.R		src/main/smali/androidx/startup/R.smali
-androidx.startup.R$string		src/main/smali/androidx/startup/R$string.smali
+androidx.startup.R		../shared/src/main/java/androidx/startup/R.java
+androidx.startup.R$string		../shared/src/main/java/androidx/startup/R.java
 androidx.startup.StartupException	StartupException.java	src/main/smali/androidx/startup/StartupException.smali
 androidx.startup.StartupLogger	StartupLogger.java	src/main/smali/androidx/startup/StartupLogger.smali
-androidx.tracing.R		src/main/smali/androidx/tracing/R.smali
+androidx.tracing.R		../shared/src/main/java/androidx/tracing/R.java
 androidx.tracing.Trace	Trace.java	src/main/smali/androidx/tracing/Trace.smali
 androidx.tracing.TraceApi18Impl	TraceApi18Impl.java	src/main/smali/androidx/tracing/TraceApi18Impl.smali
 androidx.tracing.TraceApi29Impl	TraceApi29Impl.java	src/main/smali/androidx/tracing/TraceApi29Impl.smali
@@ -11396,19 +11396,19 @@ androidx.transition.PathMotion	PathMotion.java	src/main/smali/androidx/transitio
 androidx.transition.PathProperty	PathProperty.java	src/main/smali/androidx/transition/PathProperty.smali
 androidx.transition.PatternPathMotion	PatternPathMotion.java	src/main/smali/androidx/transition/PatternPathMotion.smali
 androidx.transition.PropertyValuesHolderUtils	PropertyValuesHolderUtils.java	src/main/smali/androidx/transition/PropertyValuesHolderUtils.smali
-androidx.transition.R		src/main/smali/androidx/transition/R.smali
-androidx.transition.R$anim		src/main/smali/androidx/transition/R$anim.smali
-androidx.transition.R$attr		src/main/smali/androidx/transition/R$attr.smali
-androidx.transition.R$bool		src/main/smali/androidx/transition/R$bool.smali
-androidx.transition.R$color		src/main/smali/androidx/transition/R$color.smali
-androidx.transition.R$dimen		src/main/smali/androidx/transition/R$dimen.smali
-androidx.transition.R$drawable		src/main/smali/androidx/transition/R$drawable.smali
-androidx.transition.R$id		src/main/smali/androidx/transition/R$id.smali
-androidx.transition.R$integer		src/main/smali/androidx/transition/R$integer.smali
-androidx.transition.R$layout		src/main/smali/androidx/transition/R$layout.smali
-androidx.transition.R$string		src/main/smali/androidx/transition/R$string.smali
-androidx.transition.R$style		src/main/smali/androidx/transition/R$style.smali
-androidx.transition.R$styleable		src/main/smali/androidx/transition/R$styleable.smali
+androidx.transition.R		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$anim		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$attr		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$bool		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$color		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$dimen		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$drawable		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$id		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$integer		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$layout		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$string		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$style		../shared/src/main/java/androidx/transition/R.java
+androidx.transition.R$styleable		../shared/src/main/java/androidx/transition/R.java
 androidx.transition.RectEvaluator	RectEvaluator.java	src/main/smali/androidx/transition/RectEvaluator.smali
 androidx.transition.Scene	Scene.java	src/main/smali/androidx/transition/Scene.smali
 androidx.transition.SidePropagation	SidePropagation.java	src/main/smali/androidx/transition/SidePropagation.smali
@@ -11499,28 +11499,28 @@ androidx.transition.i	R8$$SyntheticClass	src/main/smali/androidx/transition/i.sm
 androidx.transition.j	R8$$SyntheticClass	src/main/smali/androidx/transition/j.smali
 androidx.transition.k	R8$$SyntheticClass	src/main/smali/androidx/transition/k.smali
 androidx.transition.l	R8$$SyntheticClass	src/main/smali/androidx/transition/l.smali
-androidx.vectordrawable.R		src/main/smali/androidx/vectordrawable/R.smali
-androidx.vectordrawable.R$attr		src/main/smali/androidx/vectordrawable/R$attr.smali
-androidx.vectordrawable.R$color		src/main/smali/androidx/vectordrawable/R$color.smali
-androidx.vectordrawable.R$dimen		src/main/smali/androidx/vectordrawable/R$dimen.smali
-androidx.vectordrawable.R$drawable		src/main/smali/androidx/vectordrawable/R$drawable.smali
-androidx.vectordrawable.R$id		src/main/smali/androidx/vectordrawable/R$id.smali
-androidx.vectordrawable.R$integer		src/main/smali/androidx/vectordrawable/R$integer.smali
-androidx.vectordrawable.R$layout		src/main/smali/androidx/vectordrawable/R$layout.smali
-androidx.vectordrawable.R$string		src/main/smali/androidx/vectordrawable/R$string.smali
-androidx.vectordrawable.R$style		src/main/smali/androidx/vectordrawable/R$style.smali
-androidx.vectordrawable.R$styleable		src/main/smali/androidx/vectordrawable/R$styleable.smali
-androidx.vectordrawable.animated.R		src/main/smali/androidx/vectordrawable/animated/R.smali
-androidx.vectordrawable.animated.R$attr		src/main/smali/androidx/vectordrawable/animated/R$attr.smali
-androidx.vectordrawable.animated.R$color		src/main/smali/androidx/vectordrawable/animated/R$color.smali
-androidx.vectordrawable.animated.R$dimen		src/main/smali/androidx/vectordrawable/animated/R$dimen.smali
-androidx.vectordrawable.animated.R$drawable		src/main/smali/androidx/vectordrawable/animated/R$drawable.smali
-androidx.vectordrawable.animated.R$id		src/main/smali/androidx/vectordrawable/animated/R$id.smali
-androidx.vectordrawable.animated.R$integer		src/main/smali/androidx/vectordrawable/animated/R$integer.smali
-androidx.vectordrawable.animated.R$layout		src/main/smali/androidx/vectordrawable/animated/R$layout.smali
-androidx.vectordrawable.animated.R$string		src/main/smali/androidx/vectordrawable/animated/R$string.smali
-androidx.vectordrawable.animated.R$style		src/main/smali/androidx/vectordrawable/animated/R$style.smali
-androidx.vectordrawable.animated.R$styleable		src/main/smali/androidx/vectordrawable/animated/R$styleable.smali
+androidx.vectordrawable.R		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$attr		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$color		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$dimen		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$drawable		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$id		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$integer		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$layout		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$string		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$style		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.R$styleable		../shared/src/main/java/androidx/vectordrawable/R.java
+androidx.vectordrawable.animated.R		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$attr		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$color		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$dimen		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$drawable		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$id		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$integer		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$layout		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$string		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$style		../shared/src/main/java/androidx/vectordrawable/animated/R.java
+androidx.vectordrawable.animated.R$styleable		../shared/src/main/java/androidx/vectordrawable/animated/R.java
 androidx.vectordrawable.graphics.drawable.AndroidResources	AndroidResources.java	src/main/smali/androidx/vectordrawable/graphics/drawable/AndroidResources.smali
 androidx.vectordrawable.graphics.drawable.Animatable2Compat	Animatable2Compat.java	src/main/smali/androidx/vectordrawable/graphics/drawable/Animatable2Compat.smali
 androidx.vectordrawable.graphics.drawable.Animatable2Compat$AnimationCallback	Animatable2Compat.java	src/main/smali/androidx/vectordrawable/graphics/drawable/Animatable2Compat$AnimationCallback.smali
@@ -11552,7 +11552,7 @@ androidx.versionedparcelable.ParcelField	ParcelField.java	src/main/smali/android
 androidx.versionedparcelable.ParcelImpl	ParcelImpl.java	src/main/smali/androidx/versionedparcelable/ParcelImpl.smali
 androidx.versionedparcelable.ParcelImpl$1	ParcelImpl.java	src/main/smali/androidx/versionedparcelable/ParcelImpl$1.smali
 androidx.versionedparcelable.ParcelUtils	ParcelUtils.java	src/main/smali/androidx/versionedparcelable/ParcelUtils.smali
-androidx.versionedparcelable.R		src/main/smali/androidx/versionedparcelable/R.smali
+androidx.versionedparcelable.R		../shared/src/main/java/androidx/versionedparcelable/R.java
 androidx.versionedparcelable.VersionedParcel	VersionedParcel.java	src/main/smali/androidx/versionedparcelable/VersionedParcel.smali
 androidx.versionedparcelable.VersionedParcel$1	VersionedParcel.java	src/main/smali/androidx/versionedparcelable/VersionedParcel$1.smali
 androidx.versionedparcelable.VersionedParcel$ParcelException	VersionedParcel.java	src/main/smali/androidx/versionedparcelable/VersionedParcel$ParcelException.smali
@@ -11562,20 +11562,20 @@ androidx.versionedparcelable.VersionedParcelStream$1	VersionedParcelStream.java	
 androidx.versionedparcelable.VersionedParcelStream$FieldBuffer	VersionedParcelStream.java	src/main/smali/androidx/versionedparcelable/VersionedParcelStream$FieldBuffer.smali
 androidx.versionedparcelable.VersionedParcelable	VersionedParcelable.java	src/main/smali/androidx/versionedparcelable/VersionedParcelable.smali
 androidx.versionedparcelable.VersionedParcelize	VersionedParcelize.java	src/main/smali/androidx/versionedparcelable/VersionedParcelize.smali
-androidx.viewbinding.R		src/main/smali/androidx/viewbinding/R.smali
+androidx.viewbinding.R		../shared/src/main/java/androidx/viewbinding/R.java
 androidx.viewbinding.ViewBinding	ViewBinding.java	src/main/smali/androidx/viewbinding/ViewBinding.smali
 androidx.viewbinding.ViewBindings	ViewBindings.java	src/main/smali/androidx/viewbinding/ViewBindings.smali
-androidx.viewpager.R		src/main/smali/androidx/viewpager/R.smali
-androidx.viewpager.R$attr		src/main/smali/androidx/viewpager/R$attr.smali
-androidx.viewpager.R$color		src/main/smali/androidx/viewpager/R$color.smali
-androidx.viewpager.R$dimen		src/main/smali/androidx/viewpager/R$dimen.smali
-androidx.viewpager.R$drawable		src/main/smali/androidx/viewpager/R$drawable.smali
-androidx.viewpager.R$id		src/main/smali/androidx/viewpager/R$id.smali
-androidx.viewpager.R$integer		src/main/smali/androidx/viewpager/R$integer.smali
-androidx.viewpager.R$layout		src/main/smali/androidx/viewpager/R$layout.smali
-androidx.viewpager.R$string		src/main/smali/androidx/viewpager/R$string.smali
-androidx.viewpager.R$style		src/main/smali/androidx/viewpager/R$style.smali
-androidx.viewpager.R$styleable		src/main/smali/androidx/viewpager/R$styleable.smali
+androidx.viewpager.R		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$attr		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$color		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$dimen		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$drawable		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$id		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$integer		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$layout		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$string		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$style		../shared/src/main/java/androidx/viewpager/R.java
+androidx.viewpager.R$styleable		../shared/src/main/java/androidx/viewpager/R.java
 androidx.viewpager.widget.PagerAdapter	PagerAdapter.java	src/main/smali/androidx/viewpager/widget/PagerAdapter.smali
 androidx.viewpager.widget.PagerTabStrip	PagerTabStrip.java	src/main/smali/androidx/viewpager/widget/PagerTabStrip.smali
 androidx.viewpager.widget.PagerTabStrip$1	PagerTabStrip.java	src/main/smali/androidx/viewpager/widget/PagerTabStrip$1.smali
@@ -11600,17 +11600,17 @@ androidx.viewpager.widget.ViewPager$SavedState	ViewPager.java	src/main/smali/and
 androidx.viewpager.widget.ViewPager$SavedState$1	ViewPager.java	src/main/smali/androidx/viewpager/widget/ViewPager$SavedState$1.smali
 androidx.viewpager.widget.ViewPager$SimpleOnPageChangeListener	ViewPager.java	src/main/smali/androidx/viewpager/widget/ViewPager$SimpleOnPageChangeListener.smali
 androidx.viewpager.widget.ViewPager$ViewPositionComparator	ViewPager.java	src/main/smali/androidx/viewpager/widget/ViewPager$ViewPositionComparator.smali
-androidx.viewpager2.R		src/main/smali/androidx/viewpager2/R.smali
-androidx.viewpager2.R$attr		src/main/smali/androidx/viewpager2/R$attr.smali
-androidx.viewpager2.R$color		src/main/smali/androidx/viewpager2/R$color.smali
-androidx.viewpager2.R$dimen		src/main/smali/androidx/viewpager2/R$dimen.smali
-androidx.viewpager2.R$drawable		src/main/smali/androidx/viewpager2/R$drawable.smali
-androidx.viewpager2.R$id		src/main/smali/androidx/viewpager2/R$id.smali
-androidx.viewpager2.R$integer		src/main/smali/androidx/viewpager2/R$integer.smali
-androidx.viewpager2.R$layout		src/main/smali/androidx/viewpager2/R$layout.smali
-androidx.viewpager2.R$string		src/main/smali/androidx/viewpager2/R$string.smali
-androidx.viewpager2.R$style		src/main/smali/androidx/viewpager2/R$style.smali
-androidx.viewpager2.R$styleable		src/main/smali/androidx/viewpager2/R$styleable.smali
+androidx.viewpager2.R		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$attr		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$color		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$dimen		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$drawable		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$id		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$integer		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$layout		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$string		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$style		../shared/src/main/java/androidx/viewpager2/R.java
+androidx.viewpager2.R$styleable		../shared/src/main/java/androidx/viewpager2/R.java
 androidx.viewpager2.adapter.FragmentStateAdapter	FragmentStateAdapter.java	src/main/smali/androidx/viewpager2/adapter/FragmentStateAdapter.smali
 androidx.viewpager2.adapter.FragmentStateAdapter$1	FragmentStateAdapter.java	src/main/smali/androidx/viewpager2/adapter/FragmentStateAdapter$1.smali
 androidx.viewpager2.adapter.FragmentStateAdapter$2	FragmentStateAdapter.java	src/main/smali/androidx/viewpager2/adapter/FragmentStateAdapter$2.smali
@@ -11657,10 +11657,10 @@ androidx.viewpager2.widget.ViewPager2$SavedState$1	ViewPager2.java	src/main/smal
 androidx.viewpager2.widget.ViewPager2$ScrollState	ViewPager2.java	src/main/smali/androidx/viewpager2/widget/ViewPager2$ScrollState.smali
 androidx.viewpager2.widget.ViewPager2$SmoothScrollToPosition	ViewPager2.java	src/main/smali/androidx/viewpager2/widget/ViewPager2$SmoothScrollToPosition.smali
 androidx.viewpager2.widget.a	R8$$SyntheticClass	src/main/smali/androidx/viewpager2/widget/a.smali
-androidx.window.R		src/main/smali/androidx/window/R.smali
-androidx.window.R$attr		src/main/smali/androidx/window/R$attr.smali
-androidx.window.R$id		src/main/smali/androidx/window/R$id.smali
-androidx.window.R$styleable		src/main/smali/androidx/window/R$styleable.smali
+androidx.window.R		../shared/src/main/java/androidx/window/R.java
+androidx.window.R$attr		../shared/src/main/java/androidx/window/R.java
+androidx.window.R$id		../shared/src/main/java/androidx/window/R.java
+androidx.window.R$styleable		../shared/src/main/java/androidx/window/R.java
 androidx.window.core.AndroidLogger	SpecificationComputer.kt	src/main/smali/androidx/window/core/AndroidLogger.smali
 androidx.window.core.Bounds	Bounds.kt	src/main/smali/androidx/window/core/Bounds.smali
 androidx.window.core.BuildConfig	BuildConfig.kt	src/main/smali/androidx/window/core/BuildConfig.smali
@@ -11837,8 +11837,8 @@ androidx.work.PeriodicWorkRequest$Builder	PeriodicWorkRequest.kt	src/main/smali/
 androidx.work.PeriodicWorkRequest$Companion	PeriodicWorkRequest.kt	src/main/smali/androidx/work/PeriodicWorkRequest$Companion.smali
 androidx.work.PeriodicWorkRequestKt	PeriodicWorkRequest.kt	src/main/smali/androidx/work/PeriodicWorkRequestKt.smali
 androidx.work.ProgressUpdater	ProgressUpdater.java	src/main/smali/androidx/work/ProgressUpdater.smali
-androidx.work.R		src/main/smali/androidx/work/R.smali
-androidx.work.R$bool		src/main/smali/androidx/work/R$bool.smali
+androidx.work.R		../shared/src/main/java/androidx/work/R.java
+androidx.work.R$bool		../shared/src/main/java/androidx/work/R.java
 androidx.work.RunnableScheduler	RunnableScheduler.java	src/main/smali/androidx/work/RunnableScheduler.smali
 androidx.work.StopReason	WorkInfo.kt	src/main/smali/androidx/work/StopReason.smali
 androidx.work.SystemClock	SystemClock.java	src/main/smali/androidx/work/SystemClock.smali
@@ -12698,8 +12698,8 @@ c2.d	R8$$SyntheticClass	src/main/smali_classes2/c2.1/d.smali
 c2.e	R8$$SyntheticClass	src/main/smali_classes2/c2.1/e.smali
 c2.f	R8$$SyntheticClass	src/main/smali_classes2/c2.1/f.smali
 c3.a	R8$$SyntheticClass	src/main/smali_classes2/c3.1/a.smali
-c4.a	DeserializedJsonView.kt	src/main/smali_classes2/c4.1/a.smali
-c4.b	SerializedJsonView.kt	src/main/smali_classes2/c4.1/b.smali
+c4.a	DeserializedJsonView.kt	src/main/java/c4/a.java
+c4.b	SerializedJsonView.kt	src/main/java/c4/b.java
 c5.a	R8$$SyntheticClass	src/main/smali_classes2/c5.1/a.smali
 c5.b	R8$$SyntheticClass	src/main/smali_classes2/c5.1/b.smali
 c5.c	HandlerStoryPlaybackScheduler.kt	src/main/smali_classes2/c5.1/c.smali
@@ -13633,48 +13633,48 @@ com.adguard.android.storage.TrialExpirationPeriod$Companion$a	TrialExpirationPer
 com.adguard.android.storage.UpdateChannel	UpdateChannel.kt	src/main/java/com/adguard/android/storage/UpdateChannel.java
 com.adguard.android.storage.UpdateChannel$Companion	UpdateChannel.kt	src/main/java/com/adguard/android/storage/UpdateChannel.java
 com.adguard.android.storage.UpdateChannel$Companion$a	UpdateChannel.kt	src/main/java/com/adguard/android/storage/UpdateChannel.java
-com.adguard.android.timevariance.timeline_type.N85.FilterGroup_N85_7efee084	FilterGroup_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/FilterGroup_N85_7efee084.smali
-com.adguard.android.timevariance.timeline_type.N85.FilterGroup_N85_7efee084$a	FilterGroup_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/FilterGroup_N85_7efee084$a.smali
-com.adguard.android.timevariance.timeline_type.N85.FilterSecureDnsType_N85_d339bbaf8	FilterSecureDnsType_N85_d339bbaf8.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/FilterSecureDnsType_N85_d339bbaf8.smali
-com.adguard.android.timevariance.timeline_type.N85.NetworkTypeForUI_N85_7efee084	NetworkTypeForUI_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/NetworkTypeForUI_N85_7efee084.smali
-com.adguard.android.timevariance.timeline_type.N85.NetworkType_N85_7efee084	NetworkType_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/NetworkType_N85_7efee084.smali
-com.adguard.android.timevariance.timeline_type.N85.a	DnsFilterJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/a.smali
-com.adguard.android.timevariance.timeline_type.N85.a$a	DnsFilterJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/a$a.smali
-com.adguard.android.timevariance.timeline_type.N85.b	DnsFilterMetaJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/b.smali
-com.adguard.android.timevariance.timeline_type.N85.b$a	DnsFilterMetaJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/b$a.smali
-com.adguard.android.timevariance.timeline_type.N85.b$a$a	DnsFilterMetaJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/b$a$a.smali
-com.adguard.android.timevariance.timeline_type.N85.c	FilterJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/c.smali
-com.adguard.android.timevariance.timeline_type.N85.c$a	FilterJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/c$a.smali
-com.adguard.android.timevariance.timeline_type.N85.d	FilterMetaJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/d.smali
-com.adguard.android.timevariance.timeline_type.N85.d$a	FilterMetaJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/d$a.smali
-com.adguard.android.timevariance.timeline_type.N85.d$a$a	FilterMetaJsonDto_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/d$a$a.smali
-com.adguard.android.timevariance.timeline_type.N85.e	FilterTag_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/e.smali
-com.adguard.android.timevariance.timeline_type.N85.e$a	FilterTag_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/e$a.smali
-com.adguard.android.timevariance.timeline_type.N85.f	Filter_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/f.smali
-com.adguard.android.timevariance.timeline_type.N85.f$a	Filter_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/f$a.smali
-com.adguard.android.timevariance.timeline_type.N85.f$a$a	Filter_N85_7efee084.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N85/f$a$a.smali
-com.adguard.android.timevariance.timeline_type.N86.Card_N86_4509e61d	Card_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/Card_N86_4509e61d.smali
-com.adguard.android.timevariance.timeline_type.N86.FilterGroup_N86_4509e61d	FilterGroup_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/FilterGroup_N86_4509e61d.smali
-com.adguard.android.timevariance.timeline_type.N86.FilterGroup_N86_4509e61d$a	FilterGroup_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/FilterGroup_N86_4509e61d$a.smali
-com.adguard.android.timevariance.timeline_type.N86.FilterSecureDnsType_N86_4509e61d	FilterSecureDnsType_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/FilterSecureDnsType_N86_4509e61d.smali
-com.adguard.android.timevariance.timeline_type.N86.NetworkTypeForUI_N86_4509e61d	NetworkTypeForUI_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/NetworkTypeForUI_N86_4509e61d.smali
-com.adguard.android.timevariance.timeline_type.N86.NetworkType_N86_4509e61d	NetworkType_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/NetworkType_N86_4509e61d.smali
-com.adguard.android.timevariance.timeline_type.N86.a	DnsFilterJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/a.smali
-com.adguard.android.timevariance.timeline_type.N86.a$a	DnsFilterJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/a$a.smali
-com.adguard.android.timevariance.timeline_type.N86.b	DnsFilterMetaJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/b.smali
-com.adguard.android.timevariance.timeline_type.N86.b$a	DnsFilterMetaJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/b$a.smali
-com.adguard.android.timevariance.timeline_type.N86.b$a$a	DnsFilterMetaJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/b$a$a.smali
-com.adguard.android.timevariance.timeline_type.N86.c	FilterJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/c.smali
-com.adguard.android.timevariance.timeline_type.N86.c$a	FilterJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/c$a.smali
-com.adguard.android.timevariance.timeline_type.N86.d	FilterMetaJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/d.smali
-com.adguard.android.timevariance.timeline_type.N86.d$a	FilterMetaJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/d$a.smali
-com.adguard.android.timevariance.timeline_type.N86.d$a$a	FilterMetaJsonDto_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/d$a$a.smali
-com.adguard.android.timevariance.timeline_type.N86.e	FilterTag_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/e.smali
-com.adguard.android.timevariance.timeline_type.N86.e$a	FilterTag_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/e$a.smali
-com.adguard.android.timevariance.timeline_type.N86.f	Filter_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/f.smali
-com.adguard.android.timevariance.timeline_type.N86.f$a	Filter_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/f$a.smali
-com.adguard.android.timevariance.timeline_type.N86.f$a$a	Filter_N86_4509e61d.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N86/f$a$a.smali
-com.adguard.android.timevariance.timeline_type.N93.ClientHelloSplitStrategy_N93_9cf44d868c	ClientHelloSplitStrategy_N93_9cf44d868c.kt	src/main/smali/com/adguard/android/timevariance/timeline_type/N93/ClientHelloSplitStrategy_N93_9cf44d868c.smali
+com.adguard.android.timevariance.timeline_type.N85.FilterGroup_N85_7efee084	FilterGroup_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/FilterGroup_N85_7efee084.java
+com.adguard.android.timevariance.timeline_type.N85.FilterGroup_N85_7efee084$a	FilterGroup_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/FilterGroup_N85_7efee084.java
+com.adguard.android.timevariance.timeline_type.N85.FilterSecureDnsType_N85_d339bbaf8	FilterSecureDnsType_N85_d339bbaf8.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/FilterSecureDnsType_N85_d339bbaf8.java
+com.adguard.android.timevariance.timeline_type.N85.NetworkTypeForUI_N85_7efee084	NetworkTypeForUI_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/NetworkTypeForUI_N85_7efee084.java
+com.adguard.android.timevariance.timeline_type.N85.NetworkType_N85_7efee084	NetworkType_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/NetworkType_N85_7efee084.java
+com.adguard.android.timevariance.timeline_type.N85.a	DnsFilterJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/a.java
+com.adguard.android.timevariance.timeline_type.N85.a$a	DnsFilterJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/a$a.java
+com.adguard.android.timevariance.timeline_type.N85.b	DnsFilterMetaJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/b.java
+com.adguard.android.timevariance.timeline_type.N85.b$a	DnsFilterMetaJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/b.java
+com.adguard.android.timevariance.timeline_type.N85.b$a$a	DnsFilterMetaJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/b.java
+com.adguard.android.timevariance.timeline_type.N85.c	FilterJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/c.java
+com.adguard.android.timevariance.timeline_type.N85.c$a	FilterJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/c.java
+com.adguard.android.timevariance.timeline_type.N85.d	FilterMetaJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/d.java
+com.adguard.android.timevariance.timeline_type.N85.d$a	FilterMetaJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/d.java
+com.adguard.android.timevariance.timeline_type.N85.d$a$a	FilterMetaJsonDto_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/d.java
+com.adguard.android.timevariance.timeline_type.N85.e	FilterTag_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/e.java
+com.adguard.android.timevariance.timeline_type.N85.e$a	FilterTag_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/e.java
+com.adguard.android.timevariance.timeline_type.N85.f	Filter_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/f.java
+com.adguard.android.timevariance.timeline_type.N85.f$a	Filter_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/f.java
+com.adguard.android.timevariance.timeline_type.N85.f$a$a	Filter_N85_7efee084.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N85/f.java
+com.adguard.android.timevariance.timeline_type.N86.Card_N86_4509e61d	Card_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/Card_N86_4509e61d.java
+com.adguard.android.timevariance.timeline_type.N86.FilterGroup_N86_4509e61d	FilterGroup_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/FilterGroup_N86_4509e61d.java
+com.adguard.android.timevariance.timeline_type.N86.FilterGroup_N86_4509e61d$a	FilterGroup_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/FilterGroup_N86_4509e61d.java
+com.adguard.android.timevariance.timeline_type.N86.FilterSecureDnsType_N86_4509e61d	FilterSecureDnsType_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/FilterSecureDnsType_N86_4509e61d.java
+com.adguard.android.timevariance.timeline_type.N86.NetworkTypeForUI_N86_4509e61d	NetworkTypeForUI_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/NetworkTypeForUI_N86_4509e61d.java
+com.adguard.android.timevariance.timeline_type.N86.NetworkType_N86_4509e61d	NetworkType_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/NetworkType_N86_4509e61d.java
+com.adguard.android.timevariance.timeline_type.N86.a	DnsFilterJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/a.java
+com.adguard.android.timevariance.timeline_type.N86.a$a	DnsFilterJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/a$a.java
+com.adguard.android.timevariance.timeline_type.N86.b	DnsFilterMetaJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/b.java
+com.adguard.android.timevariance.timeline_type.N86.b$a	DnsFilterMetaJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/b.java
+com.adguard.android.timevariance.timeline_type.N86.b$a$a	DnsFilterMetaJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/b.java
+com.adguard.android.timevariance.timeline_type.N86.c	FilterJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/c.java
+com.adguard.android.timevariance.timeline_type.N86.c$a	FilterJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/c.java
+com.adguard.android.timevariance.timeline_type.N86.d	FilterMetaJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/d.java
+com.adguard.android.timevariance.timeline_type.N86.d$a	FilterMetaJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/d.java
+com.adguard.android.timevariance.timeline_type.N86.d$a$a	FilterMetaJsonDto_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/d.java
+com.adguard.android.timevariance.timeline_type.N86.e	FilterTag_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/e.java
+com.adguard.android.timevariance.timeline_type.N86.e$a	FilterTag_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/e.java
+com.adguard.android.timevariance.timeline_type.N86.f	Filter_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/f.java
+com.adguard.android.timevariance.timeline_type.N86.f$a	Filter_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/f.java
+com.adguard.android.timevariance.timeline_type.N86.f$a$a	Filter_N86_4509e61d.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N86/f.java
+com.adguard.android.timevariance.timeline_type.N93.ClientHelloSplitStrategy_N93_9cf44d868c	ClientHelloSplitStrategy_N93_9cf44d868c.kt	src/main/java/com/adguard/android/timevariance/timeline_type/N93/ClientHelloSplitStrategy_N93_9cf44d868c.java
 com.adguard.android.ui.activity.AdGuardSchemeSortingActivity	AdGuardSchemeSortingActivity.kt	src/main/smali_classes2/com/adguard/android/ui/activity/AdGuardSchemeSortingActivity.smali
 com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$a	AdGuardSchemeSortingActivity.kt	src/main/smali_classes2/com/adguard/android/ui/activity/AdGuardSchemeSortingActivity$a.smali
 com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$b	DI.kt	src/main/smali_classes2/com/adguard/android/ui/activity/AdGuardSchemeSortingActivity$b.smali
@@ -18319,8 +18319,8 @@ com.adguard.corelibs.CoreLibsConfig	CoreLibsConfig.java	../shared/src/main/java/
 com.adguard.corelibs.CoreLibsConfig$AppUpdateChannel	CoreLibsConfig.java	../shared/src/main/java/com/adguard/corelibs/CoreLibsConfig.java
 com.adguard.corelibs.CoreLibsConfig$DefaultOverrides	CoreLibsConfig.java	../shared/src/main/java/com/adguard/corelibs/CoreLibsConfig.java
 com.adguard.corelibs.HttpRequestHelper	HttpRequestHelper.java	../shared/src/main/java/com/adguard/corelibs/HttpRequestHelper.java
-com.adguard.corelibs.R		src/main/smali_classes2/com/adguard/corelibs/R.smali
-com.adguard.corelibs.R$drawable		src/main/smali_classes2/com/adguard/corelibs/R$drawable.smali
+com.adguard.corelibs.R		../shared/src/main/java/com/adguard/corelibs/R.java
+com.adguard.corelibs.R$drawable		../shared/src/main/java/com/adguard/corelibs/R.java
 com.adguard.corelibs.logger.NativeLogger	NativeLogger.java	src/main/java/com/adguard/corelibs/logger/NativeLogger.java
 com.adguard.corelibs.logger.NativeLogger$Callback	NativeLogger.java	src/main/java/com/adguard/corelibs/logger/NativeLogger.java
 com.adguard.corelibs.logger.NativeLogger$Facade	NativeLogger.java	src/main/java/com/adguard/corelibs/logger/NativeLogger.java
@@ -18409,10 +18409,10 @@ com.adguard.corelibs.proxy.RequestStatus	RequestStatus.java	../shared/src/main/j
 com.adguard.corelibs.proxy.RuleTypes	RuleTypes.java	../shared/src/main/java/com/adguard/corelibs/proxy/RuleTypes.java
 com.adguard.corelibs.proxy.SplitStrategy	SplitStrategy.java	../shared/src/main/java/com/adguard/corelibs/proxy/SplitStrategy.java
 com.adguard.corelibs.proxy.TlsInfoEvent	TlsInfoEvent.java	../shared/src/main/java/com/adguard/corelibs/proxy/TlsInfoEvent.java
-com.adguard.corelibs.proxy.a	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/a.smali
-com.adguard.corelibs.proxy.b	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/b.smali
-com.adguard.corelibs.proxy.c	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/c.smali
-com.adguard.corelibs.proxy.d	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/d.smali
+com.adguard.corelibs.proxy.a	R8$$SyntheticClass	../shared/src/main/java/com/adguard/corelibs/proxy/a.java
+com.adguard.corelibs.proxy.b	R8$$SyntheticClass	../shared/src/main/java/com/adguard/corelibs/proxy/b.java
+com.adguard.corelibs.proxy.c	R8$$SyntheticClass	../shared/src/main/java/com/adguard/corelibs/proxy/c.java
+com.adguard.corelibs.proxy.d	R8$$SyntheticClass	../shared/src/main/java/com/adguard/corelibs/proxy/d.java
 com.adguard.corelibs.proxy.userscripts.GmStorage	GmStorage.java	../shared/src/main/java/com/adguard/corelibs/proxy/userscripts/GmStorage.java
 com.adguard.corelibs.proxy.userscripts.UserscriptParser	UserscriptParser.java	../shared/src/main/java/com/adguard/corelibs/proxy/userscripts/UserscriptParser.java
 com.adguard.corelibs.proxy.userscripts.UserscriptParser$DownloadTaskOutputStream	UserscriptParser.java	../shared/src/main/java/com/adguard/corelibs/proxy/userscripts/UserscriptParser.java
@@ -18425,12 +18425,12 @@ com.adguard.corelibs.proxy.webview.CoreWebClient$AutoLock	CoreWebClient.java	../
 com.adguard.corelibs.proxy.webview.CoreWebClient$RequestResult	CoreWebClient.java	../shared/src/main/java/com/adguard/corelibs/proxy/webview/CoreWebClient.java
 com.adguard.corelibs.proxy.webview.CoreWebClient$Settings	CoreWebClient.java	../shared/src/main/java/com/adguard/corelibs/proxy/webview/CoreWebClient.java
 com.adguard.corelibs.proxy.webview.CoreWebClient$ViewInfo	CoreWebClient.java	../shared/src/main/java/com/adguard/corelibs/proxy/webview/CoreWebClient.java
-com.adguard.corelibs.proxy.webview.a	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/webview/a.smali
-com.adguard.corelibs.proxy.webview.b	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/webview/b.smali
-com.adguard.corelibs.proxy.webview.c	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/webview/c.smali
-com.adguard.corelibs.proxy.webview.d	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/webview/d.smali
-com.adguard.corelibs.proxy.webview.e	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/webview/e.smali
-com.adguard.corelibs.proxy.webview.f	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/corelibs/proxy/webview/f.smali
+com.adguard.corelibs.proxy.webview.a	R8$$SyntheticClass	../shared/src/main/java/com/adguard/corelibs/proxy/webview/a.java
+com.adguard.corelibs.proxy.webview.b	R8$$SyntheticClass	src/main/java/com/adguard/corelibs/proxy/webview/b.java
+com.adguard.corelibs.proxy.webview.c	R8$$SyntheticClass	../shared/src/main/java/com/adguard/corelibs/proxy/webview/c.java
+com.adguard.corelibs.proxy.webview.d	R8$$SyntheticClass	src/main/java/com/adguard/corelibs/proxy/webview/d.java
+com.adguard.corelibs.proxy.webview.e	R8$$SyntheticClass	src/main/java/com/adguard/corelibs/proxy/webview/e.java
+com.adguard.corelibs.proxy.webview.f	R8$$SyntheticClass	src/main/java/com/adguard/corelibs/proxy/webview/f.java
 com.adguard.corelibs.tcpip.ConnectionRequestResult	ConnectionRequestResult.java	../shared/src/main/java/com/adguard/corelibs/tcpip/ConnectionRequestResult.java
 com.adguard.corelibs.tcpip.ConnectionRequestResultType	ConnectionRequestResultType.java	../shared/src/main/java/com/adguard/corelibs/tcpip/ConnectionRequestResultType.java
 com.adguard.corelibs.tcpip.NativeRunner	NativeRunner.java	../shared/src/main/java/com/adguard/corelibs/tcpip/NativeRunner.java
@@ -18450,7 +18450,7 @@ com.adguard.corelibs.tcpip.NativeTcpIpStackListener	NativeTcpIpStackListener.jav
 com.adguard.corelibs.tcpip.TcpIpConnectionInfo	TcpIpConnectionInfo.java	../shared/src/main/java/com/adguard/corelibs/tcpip/TcpIpConnectionInfo.java
 com.adguard.corelibs.utils.IOUtils	IOUtils.java	../shared/src/main/java/com/adguard/corelibs/utils/IOUtils.java
 com.adguard.dnslibs.BuildConfig	BuildConfig.java	../shared/src/main/java/com/adguard/dnslibs/BuildConfig.java
-com.adguard.dnslibs.R		src/main/smali_classes2/com/adguard/dnslibs/R.smali
+com.adguard.dnslibs.R		../shared/src/main/java/com/adguard/dnslibs/R.java
 com.adguard.dnslibs.proxy.CertificateVerificationEvent	CertificateVerificationEvent.java	../shared/src/main/java/com/adguard/dnslibs/proxy/CertificateVerificationEvent.java
 com.adguard.dnslibs.proxy.Dns64Settings	Dns64Settings.java	../shared/src/main/java/com/adguard/dnslibs/proxy/Dns64Settings.java
 com.adguard.dnslibs.proxy.DnsBlockingReason	DnsBlockingReason.java	../shared/src/main/java/com/adguard/dnslibs/proxy/DnsBlockingReason.java
@@ -18492,7 +18492,7 @@ com.adguard.dnslibs.proxy.OutboundProxySettings$AuthInfo	OutboundProxySettings.j
 com.adguard.dnslibs.proxy.OutboundProxySettings$Protocol	OutboundProxySettings.java	../shared/src/main/java/com/adguard/dnslibs/proxy/OutboundProxySettings.java
 com.adguard.dnslibs.proxy.ProxySettingsOverrides	ProxySettingsOverrides.java	../shared/src/main/java/com/adguard/dnslibs/proxy/ProxySettingsOverrides.java
 com.adguard.dnslibs.proxy.UpstreamSettings	UpstreamSettings.java	../shared/src/main/java/com/adguard/dnslibs/proxy/UpstreamSettings.java
-com.adguard.dnslibs.proxy.a	R8$$SyntheticClass	src/main/smali_classes2/com/adguard/dnslibs/proxy/a.smali
+com.adguard.dnslibs.proxy.a	R8$$SyntheticClass	../shared/src/main/java/com/adguard/dnslibs/proxy/a.java
 com.adguard.filter.NativeFilterRule	NativeFilterRule.java	../shared/src/main/java/com/adguard/filter/NativeFilterRule.java
 com.adguard.filter.NativeFilterRule$RuleType	NativeFilterRule.java	../shared/src/main/java/com/adguard/filter/NativeFilterRule.java
 com.adguard.filter.NativeNetworkFilter	NativeNetworkFilter.java	../shared/src/main/java/com/adguard/filter/NativeNetworkFilter.java
@@ -18904,9 +18904,9 @@ com.adguard.mobile.multikit.common.navigation.FragmentTechnology$coveredStackOf$
 com.adguard.mobile.multikit.common.navigation.a	FragmentTechnology.kt	src/main/smali_classes2/com/adguard/mobile/multikit/common/navigation/a.smali
 com.adguard.mobile.multikit.common.navigation.a$a	FragmentTechnology.kt	src/main/smali_classes2/com/adguard/mobile/multikit/common/navigation/a$a.smali
 com.adguard.mobile.multikit.common.navigation.a$b	FragmentTechnology.kt	src/main/smali_classes2/com/adguard/mobile/multikit/common/navigation/a$b.smali
-com.adguard.mobile.multikit.common.serialization.json.driver.DeserializedJsonViewDriver	DeserializedJsonViewDriver.android.kt	src/main/smali_classes2/com/adguard/mobile/multikit/common/serialization/json/driver/DeserializedJsonViewDriver.smali
-com.adguard.mobile.multikit.common.serialization.json.driver.JsonerDriver	JsonerDriver.android.kt	src/main/smali_classes2/com/adguard/mobile/multikit/common/serialization/json/driver/JsonerDriver.smali
-com.adguard.mobile.multikit.common.serialization.json.driver.SerializedJsonViewDriver	SerializedJsonViewDriver.android.kt	src/main/smali_classes2/com/adguard/mobile/multikit/common/serialization/json/driver/SerializedJsonViewDriver.smali
+com.adguard.mobile.multikit.common.serialization.json.driver.DeserializedJsonViewDriver	DeserializedJsonViewDriver.android.kt	../shared/src/main/java/com/adguard/mobile/multikit/common/serialization/json/driver/DeserializedJsonViewDriver.java
+com.adguard.mobile.multikit.common.serialization.json.driver.JsonerDriver	JsonerDriver.android.kt	src/main/java/com/adguard/mobile/multikit/common/serialization/json/driver/JsonerDriver.java
+com.adguard.mobile.multikit.common.serialization.json.driver.SerializedJsonViewDriver	SerializedJsonViewDriver.android.kt	src/main/java/com/adguard/mobile/multikit/common/serialization/json/driver/SerializedJsonViewDriver.java
 com.adguard.mobile.multikit.common.storage.db.driver.SqliteDbStatement	SqliteDbStatement.kt	../shared/src/main/java/com/adguard/mobile/multikit/common/storage/db/driver/SqliteDbStatement.java
 com.adguard.mobile.multikit.common.storage.db.driver.SqliteDriver	SqliteDriver.kt	src/main/java/com/adguard/mobile/multikit/common/storage/db/driver/SqliteDriver.java
 com.adguard.mobile.multikit.common.storage.db.driver.SqliteDriver$a	SqliteDriver.kt	src/main/java/com/adguard/mobile/multikit/common/storage/db/driver/SqliteDriver.java
@@ -20438,22 +20438,22 @@ com.fasterxml.jackson.module.paramnames.PackageVersion	PackageVersion.java	src/m
 com.fasterxml.jackson.module.paramnames.ParameterExtractor	ParameterExtractor.java	src/main/smali_classes3/com/fasterxml/jackson/module/paramnames/ParameterExtractor.smali
 com.fasterxml.jackson.module.paramnames.ParameterNamesAnnotationIntrospector	ParameterNamesAnnotationIntrospector.java	src/main/smali_classes3/com/fasterxml/jackson/module/paramnames/ParameterNamesAnnotationIntrospector.smali
 com.fasterxml.jackson.module.paramnames.ParameterNamesModule	ParameterNamesModule.java	src/main/smali_classes3/com/fasterxml/jackson/module/paramnames/ParameterNamesModule.smali
-com.google.android.material.R		src/main/smali_classes3/com/google/android/material/R.smali
-com.google.android.material.R$anim		src/main/smali_classes3/com/google/android/material/R$anim.smali
-com.google.android.material.R$animator		src/main/smali_classes3/com/google/android/material/R$animator.smali
-com.google.android.material.R$attr		src/main/smali_classes3/com/google/android/material/R$attr.smali
-com.google.android.material.R$bool		src/main/smali_classes3/com/google/android/material/R$bool.smali
-com.google.android.material.R$color		src/main/smali_classes3/com/google/android/material/R$color.smali
-com.google.android.material.R$dimen		src/main/smali_classes3/com/google/android/material/R$dimen.smali
-com.google.android.material.R$drawable		src/main/smali_classes3/com/google/android/material/R$drawable.smali
-com.google.android.material.R$id		src/main/smali_classes3/com/google/android/material/R$id.smali
-com.google.android.material.R$integer		src/main/smali_classes3/com/google/android/material/R$integer.smali
-com.google.android.material.R$interpolator		src/main/smali_classes3/com/google/android/material/R$interpolator.smali
-com.google.android.material.R$layout		src/main/smali_classes3/com/google/android/material/R$layout.smali
-com.google.android.material.R$plurals		src/main/smali_classes3/com/google/android/material/R$plurals.smali
-com.google.android.material.R$string		src/main/smali_classes3/com/google/android/material/R$string.smali
-com.google.android.material.R$style		src/main/smali_classes3/com/google/android/material/R$style.smali
-com.google.android.material.R$styleable		src/main/smali_classes3/com/google/android/material/R$styleable.smali
+com.google.android.material.R		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$anim		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$animator		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$attr		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$bool		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$color		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$dimen		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$drawable		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$id		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$integer		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$interpolator		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$layout		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$plurals		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$string		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$style		../shared/src/main/java/com/google/android/material/R.java
+com.google.android.material.R$styleable		../shared/src/main/java/com/google/android/material/R.java
 com.google.android.material.animation.AnimatableView	AnimatableView.java	src/main/smali_classes3/com/google/android/material/animation/AnimatableView.smali
 com.google.android.material.animation.AnimatableView$Listener	AnimatableView.java	src/main/smali_classes3/com/google/android/material/animation/AnimatableView$Listener.smali
 com.google.android.material.animation.AnimationUtils	AnimationUtils.java	src/main/smali_classes3/com/google/android/material/animation/AnimationUtils.smali
