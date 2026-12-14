@@ -1,0 +1,30 @@
+package t4;
+
+/** DismissOnHideCallback.kt */
+public final class b extends com.google.android.material.bottomsheet.BottomSheetBehavior$BottomSheetCallback {
+    public final t7.a a;
+
+    public b(t7.a dismissImmediately) {
+        super();
+        kotlin.jvm.internal.p.g((Object) dismissImmediately, "dismissImmediately");
+        this.a = dismissImmediately;
+    }
+
+    public void onSlide(android.view.View bottomSheet, float value) {
+        kotlin.jvm.internal.p.g((Object) bottomSheet, "bottomSheet");
+    }
+
+    public void onStateChanged(android.view.View bottomSheet, int value) {
+        kotlin.jvm.internal.p.g((Object) bottomSheet, "bottomSheet");
+        if (value == 5) {
+            t7.a item = this.a;
+            item.invoke();
+            return;
+        }
+        if (value == 6) {
+            t7.a item2 = this.a;
+            item2.invoke();
+            return;
+        }
+    }
+}

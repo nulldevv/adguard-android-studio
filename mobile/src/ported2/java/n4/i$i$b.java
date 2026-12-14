@@ -1,0 +1,23 @@
+package n4;
+
+/** MigrationManagerImpl.kt */
+public final class i$i$b extends kotlin.jvm.internal.r implements t7.a {
+    public final n4.n e;
+
+    public i$i$b(n4.n item) {
+        super(0);
+        this.e = item;
+    }
+
+    public Object invoke() {
+        java.util.List list = this.invokeTyped();
+        return list;
+    }
+
+    public final java.util.List invokeTyped() {
+        n4.n item = this.e;
+        String text = item.a();
+        String[] array = new String[] {"Description", text};
+        return f7.q.p((Object[]) array);
+    }
+}

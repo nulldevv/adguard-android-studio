@@ -1,0 +1,46 @@
+package com.adguard.android.management.filtering;
+
+/** FilteringManager.kt */
+public final class a$e$c implements com.adguard.android.management.filtering.a$e {
+    public final long a;
+
+    public a$e$c(long value) {
+        this.a = value;
+    }
+
+    public final long a() {
+        return this.a;
+    }
+
+    public boolean equals(Object object) {
+        if (this != object) {
+            boolean flag = object instanceof com.adguard.android.management.filtering.a$e$c;
+            if (flag) {
+                com.adguard.android.management.filtering.a$e$c item = (com.adguard.android.management.filtering.a$e$c) object;
+                long value = this.a;
+                long value2 = item.a;
+                int value3 = Long.compare(value, value2);
+                if (value3 == 0) {
+                    return true;
+                }
+                return false;
+            }
+            return false;
+        }
+        return true;
+    }
+
+    public int hashCode() {
+        long value = this.a;
+        return Long.hashCode(value);
+    }
+
+    public String toString() {
+        long value = this.a;
+        StringBuilder stringBuilder = new StringBuilder();
+        stringBuilder.append("UpToDate(millis=");
+        stringBuilder.append(value);
+        stringBuilder.append(")");
+        return stringBuilder.toString();
+    }
+}

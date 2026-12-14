@@ -1,0 +1,34 @@
+package m3;
+
+/** BusImpl.kt */
+public final class f$b extends kotlin.jvm.internal.r implements kotlin.jvm.functions.Function2 {
+    public final int e;
+    public final kotlin.jvm.functions.Function1 i;
+
+    public f$b(int value, kotlin.jvm.functions.Function1 function1) {
+        super(2);
+        this.e = value;
+        this.i = function1;
+    }
+
+    public final void a(Object type, Object value) {
+        kotlin.jvm.internal.p.g(type, "type");
+        kotlin.jvm.internal.p.g(value, "value");
+        int value2 = x5.x.a(type);
+        int value3 = this.e;
+        if (value2 == value3) {
+            if (value != null) {
+                kotlin.jvm.functions.Function1 function1 = this.i;
+                function1.invoke(value);
+                return;
+            }
+            return;
+        }
+    }
+
+    public Object invoke(Object object, Object object2) {
+        this.a(object, object2);
+        e7.E item = e7.E.a;
+        return item;
+    }
+}

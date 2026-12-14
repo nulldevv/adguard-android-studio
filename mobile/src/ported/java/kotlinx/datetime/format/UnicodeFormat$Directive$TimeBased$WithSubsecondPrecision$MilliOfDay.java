@@ -1,0 +1,32 @@
+package kotlinx.datetime.format;
+
+/** Unicode.kt */
+public final class UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$MilliOfDay extends kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision {
+    private final int formatLength;
+    private final char formatLetter;
+
+    public UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$MilliOfDay(int value) {
+        super((kotlin.jvm.internal.h) null);
+        this.formatLength = value;
+        this.formatLetter = (char) 65;
+    }
+
+    public Void addToFormatTyped(kotlinx.datetime.format.DateTimeFormatBuilder$WithTime builder) {
+        kotlin.jvm.internal.p.g((Object) builder, "builder");
+        kotlinx.datetime.format.UnicodeKt.unsupportedDirective$default("millisecond-of-day", (String) null, 2, (Object) null);
+        e7.d item = new e7.d();
+        throw item;
+    }
+
+    public void addToFormat(kotlinx.datetime.format.DateTimeFormatBuilder$WithTime withTime) {
+        this.addToFormatTyped(withTime);
+    }
+
+    public int getFormatLength() {
+        return this.formatLength;
+    }
+
+    public char getFormatLetter() {
+        return this.formatLetter;
+    }
+}

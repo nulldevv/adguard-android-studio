@@ -1,0 +1,29 @@
+package io.sentry.android.sqlite;
+
+/** SentrySupportSQLiteDatabase.kt */
+public final class c$c extends kotlin.jvm.internal.r implements B6.a {
+    public final io.sentry.android.sqlite.c e;
+    public final String i;
+    public final Object[] j;
+
+    public c$c(io.sentry.android.sqlite.c item, String text, Object[] array) {
+        super(0);
+        this.e = item;
+        this.i = text;
+        this.j = array;
+    }
+
+    public Object invoke() {
+        this.invokeTyped();
+        m6.E item = m6.E.a;
+        return item;
+    }
+
+    public final void invokeTyped() {
+        io.sentry.android.sqlite.c item = this.e;
+        androidx.sqlite.db.SupportSQLiteDatabase supportSQLiteDatabase = io.sentry.android.sqlite.c.f(item);
+        String text = this.i;
+        Object[] array = this.j;
+        supportSQLiteDatabase.execSQL(text, array);
+    }
+}

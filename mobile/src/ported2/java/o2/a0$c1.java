@@ -1,0 +1,23 @@
+package o2;
+
+/** LowLevelSettingsCatalog.kt */
+public final class a0$c1 extends kotlin.jvm.internal.r implements t7.a {
+    public final o2.a0 e;
+
+    public a0$c1(o2.a0 item) {
+        super(0);
+        this.e = item;
+    }
+
+    public final Boolean invokeTyped() {
+        o2.a0 item = this.e;
+        l1.a item2 = o2.a0.q(item);
+        boolean flag = item2.u2();
+        return Boolean.valueOf(flag);
+    }
+
+    public Object invoke() {
+        Boolean item = this.invokeTyped();
+        return item;
+    }
+}

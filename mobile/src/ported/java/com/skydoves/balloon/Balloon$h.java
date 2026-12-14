@@ -1,0 +1,276 @@
+package com.skydoves.balloon;
+
+/** Balloon.kt */
+public final class Balloon$h implements Runnable {
+    public final androidx.appcompat.widget.AppCompatImageView e;
+    public final com.skydoves.balloon.Balloon i;
+    public final android.view.View j;
+
+    public Balloon$h(androidx.appcompat.widget.AppCompatImageView appCompatImageView, com.skydoves.balloon.Balloon balloon, android.view.View view) {
+        this.e = appCompatImageView;
+        this.i = balloon;
+        this.j = view;
+    }
+
+    public final void run() {
+        com.skydoves.balloon.Balloon balloon = this.i;
+        balloon.getClass();
+        com.skydoves.balloon.Balloon balloon2 = this.i;
+        android.view.View view = this.j;
+        com.skydoves.balloon.Balloon.b(balloon2, view);
+        com.skydoves.balloon.Balloon balloon3 = this.i;
+        com.skydoves.balloon.Balloon$b item = com.skydoves.balloon.Balloon.l(balloon3);
+        z6.a item2 = item.x;
+        int[] array = z6.e.a;
+        int value = ((Enum) item2).ordinal();
+        int value2 = array[value];
+        if (value2 == 1) {
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView = this.e;
+            ((android.view.View) appCompatImageView).setRotation(180.0f);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView2 = this.e;
+            com.skydoves.balloon.Balloon balloon4 = this.i;
+            android.view.View view2 = this.j;
+            float value3 = com.skydoves.balloon.Balloon.e(balloon4, view2);
+            ((android.view.View) appCompatImageView2).setX(value3);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView3 = this.e;
+            com.skydoves.balloon.Balloon balloon5 = this.i;
+            A6.a item3 = com.skydoves.balloon.Balloon.j(balloon5);
+            com.skydoves.balloon.radius.RadiusLayout radiusLayout = item3.d;
+            kotlin.jvm.internal.p.f((Object) radiusLayout, "binding.balloonCard");
+            float value4 = ((android.view.View) radiusLayout).getY();
+            com.skydoves.balloon.Balloon balloon6 = this.i;
+            A6.a item4 = com.skydoves.balloon.Balloon.j(balloon6);
+            com.skydoves.balloon.radius.RadiusLayout radiusLayout2 = item4.d;
+            kotlin.jvm.internal.p.f((Object) radiusLayout2, "binding.balloonCard");
+            int value5 = ((android.view.View) radiusLayout2).getHeight();
+            float value6 = (float) value5;
+            float value7 = (value4 + value6);
+            float value8 = (float) 1;
+            float value9 = (value7 - value8);
+            ((android.view.View) appCompatImageView3).setY(value9);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView4 = this.e;
+            com.skydoves.balloon.Balloon balloon7 = this.i;
+            com.skydoves.balloon.Balloon$b item5 = com.skydoves.balloon.Balloon.l(balloon7);
+            float value10 = item5.F;
+            androidx.core.view.ViewCompat.setElevation((android.view.View) appCompatImageView4, value10);
+            com.skydoves.balloon.Balloon balloon8 = this.i;
+            com.skydoves.balloon.Balloon$b item6 = com.skydoves.balloon.Balloon.l(balloon8);
+            boolean flag = item6.r;
+            if (!flag) {
+                androidx.appcompat.widget.AppCompatImageView appCompatImageView5 = this.e;
+                com.skydoves.balloon.Balloon balloon9 = this.i;
+                com.skydoves.balloon.Balloon$b item7 = com.skydoves.balloon.Balloon.l(balloon9);
+                boolean flag2 = item7.p;
+                B6.e.d((android.view.View) appCompatImageView5, flag2);
+                return;
+            }
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView6 = this.e;
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView7 = this.e;
+            android.content.res.Resources resources = ((android.view.View) appCompatImageView7).getResources();
+            com.skydoves.balloon.Balloon balloon10 = this.i;
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView8 = this.e;
+            kotlin.jvm.internal.p.f((Object) appCompatImageView8, "this");
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView9 = this.e;
+            float value11 = ((android.view.View) appCompatImageView9).getX();
+            com.skydoves.balloon.Balloon balloon11 = this.i;
+            A6.a item8 = com.skydoves.balloon.Balloon.j(balloon11);
+            com.skydoves.balloon.radius.RadiusLayout radiusLayout3 = item8.d;
+            kotlin.jvm.internal.p.f((Object) radiusLayout3, "binding.balloonCard");
+            int value12 = ((android.view.View) radiusLayout3).getHeight();
+            float value13 = (float) value12;
+            android.graphics.Bitmap bitmap = com.skydoves.balloon.Balloon.a(balloon10, appCompatImageView8, value11, value13);
+            android.graphics.drawable.BitmapDrawable bitmapDrawable = new android.graphics.drawable.BitmapDrawable(resources, bitmap);
+            ((android.view.View) appCompatImageView6).setForeground((android.graphics.drawable.Drawable) bitmapDrawable);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView10 = this.e;
+            com.skydoves.balloon.Balloon balloon12 = this.i;
+            com.skydoves.balloon.Balloon$b item9 = com.skydoves.balloon.Balloon.l(balloon12);
+            boolean flag3 = item9.p;
+            B6.e.d((android.view.View) appCompatImageView10, flag3);
+            return;
+        }
+        if (value2 == 2) {
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView11 = this.e;
+            ((android.view.View) appCompatImageView11).setRotation(0.0f);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView12 = this.e;
+            com.skydoves.balloon.Balloon balloon13 = this.i;
+            android.view.View view3 = this.j;
+            float value14 = com.skydoves.balloon.Balloon.e(balloon13, view3);
+            ((android.view.View) appCompatImageView12).setX(value14);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView13 = this.e;
+            com.skydoves.balloon.Balloon balloon14 = this.i;
+            A6.a item10 = com.skydoves.balloon.Balloon.j(balloon14);
+            com.skydoves.balloon.radius.RadiusLayout radiusLayout4 = item10.d;
+            kotlin.jvm.internal.p.f((Object) radiusLayout4, "binding.balloonCard");
+            float value15 = ((android.view.View) radiusLayout4).getY();
+            com.skydoves.balloon.Balloon balloon15 = this.i;
+            com.skydoves.balloon.Balloon$b item11 = com.skydoves.balloon.Balloon.l(balloon15);
+            int value16 = item11.s;
+            float value17 = (float) value16;
+            float value18 = (value15 - value17);
+            float value19 = (float) 1;
+            float value20 = (value18 + value19);
+            ((android.view.View) appCompatImageView13).setY(value20);
+            com.skydoves.balloon.Balloon balloon16 = this.i;
+            com.skydoves.balloon.Balloon$b item12 = com.skydoves.balloon.Balloon.l(balloon16);
+            boolean flag4 = item12.r;
+            if (!flag4) {
+                androidx.appcompat.widget.AppCompatImageView appCompatImageView14 = this.e;
+                com.skydoves.balloon.Balloon balloon17 = this.i;
+                com.skydoves.balloon.Balloon$b item13 = com.skydoves.balloon.Balloon.l(balloon17);
+                boolean flag5 = item13.p;
+                B6.e.d((android.view.View) appCompatImageView14, flag5);
+                return;
+            }
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView15 = this.e;
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView16 = this.e;
+            android.content.res.Resources resources2 = ((android.view.View) appCompatImageView16).getResources();
+            com.skydoves.balloon.Balloon balloon18 = this.i;
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView17 = this.e;
+            kotlin.jvm.internal.p.f((Object) appCompatImageView17, "this");
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView18 = this.e;
+            float value21 = ((android.view.View) appCompatImageView18).getX();
+            android.graphics.Bitmap bitmap2 = com.skydoves.balloon.Balloon.a(balloon18, appCompatImageView17, value21, 0.0f);
+            android.graphics.drawable.BitmapDrawable bitmapDrawable2 = new android.graphics.drawable.BitmapDrawable(resources2, bitmap2);
+            ((android.view.View) appCompatImageView15).setForeground((android.graphics.drawable.Drawable) bitmapDrawable2);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView19 = this.e;
+            com.skydoves.balloon.Balloon balloon19 = this.i;
+            com.skydoves.balloon.Balloon$b item14 = com.skydoves.balloon.Balloon.l(balloon19);
+            boolean flag6 = item14.p;
+            B6.e.d((android.view.View) appCompatImageView19, flag6);
+            return;
+        }
+        if (value2 == 3) {
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView20 = this.e;
+            ((android.view.View) appCompatImageView20).setRotation(-90.0f);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView21 = this.e;
+            com.skydoves.balloon.Balloon balloon20 = this.i;
+            A6.a item15 = com.skydoves.balloon.Balloon.j(balloon20);
+            com.skydoves.balloon.radius.RadiusLayout radiusLayout5 = item15.d;
+            kotlin.jvm.internal.p.f((Object) radiusLayout5, "binding.balloonCard");
+            float value22 = ((android.view.View) radiusLayout5).getX();
+            com.skydoves.balloon.Balloon balloon21 = this.i;
+            com.skydoves.balloon.Balloon$b item16 = com.skydoves.balloon.Balloon.l(balloon21);
+            int value23 = item16.s;
+            float value24 = (float) value23;
+            float value25 = (value22 - value24);
+            float value26 = (float) 1;
+            float value27 = (value25 + value26);
+            com.skydoves.balloon.Balloon balloon22 = this.i;
+            com.skydoves.balloon.Balloon$b item17 = com.skydoves.balloon.Balloon.l(balloon22);
+            int value28 = item17.t;
+            com.skydoves.balloon.Balloon balloon23 = this.i;
+            com.skydoves.balloon.Balloon$b item18 = com.skydoves.balloon.Balloon.l(balloon23);
+            int value29 = item18.s;
+            int value30 = (value28 - value29);
+            int value31 = (value30 / 2);
+            int value32 = Math.abs(value31);
+            float value33 = (float) value32;
+            float value34 = (value27 + value33);
+            ((android.view.View) appCompatImageView21).setX(value34);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView22 = this.e;
+            com.skydoves.balloon.Balloon balloon24 = this.i;
+            android.view.View view4 = this.j;
+            float value35 = com.skydoves.balloon.Balloon.f(balloon24, view4);
+            ((android.view.View) appCompatImageView22).setY(value35);
+            com.skydoves.balloon.Balloon balloon25 = this.i;
+            com.skydoves.balloon.Balloon$b item19 = com.skydoves.balloon.Balloon.l(balloon25);
+            boolean flag7 = item19.r;
+            if (!flag7) {
+                androidx.appcompat.widget.AppCompatImageView appCompatImageView23 = this.e;
+                com.skydoves.balloon.Balloon balloon26 = this.i;
+                com.skydoves.balloon.Balloon$b item20 = com.skydoves.balloon.Balloon.l(balloon26);
+                boolean flag8 = item20.p;
+                B6.e.d((android.view.View) appCompatImageView23, flag8);
+                return;
+            }
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView24 = this.e;
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView25 = this.e;
+            android.content.res.Resources resources3 = ((android.view.View) appCompatImageView25).getResources();
+            com.skydoves.balloon.Balloon balloon27 = this.i;
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView26 = this.e;
+            kotlin.jvm.internal.p.f((Object) appCompatImageView26, "this");
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView27 = this.e;
+            float value36 = ((android.view.View) appCompatImageView27).getY();
+            android.graphics.Bitmap bitmap3 = com.skydoves.balloon.Balloon.a(balloon27, appCompatImageView26, 0.0f, value36);
+            android.graphics.drawable.BitmapDrawable bitmapDrawable3 = new android.graphics.drawable.BitmapDrawable(resources3, bitmap3);
+            ((android.view.View) appCompatImageView24).setForeground((android.graphics.drawable.Drawable) bitmapDrawable3);
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView28 = this.e;
+            com.skydoves.balloon.Balloon balloon28 = this.i;
+            com.skydoves.balloon.Balloon$b item21 = com.skydoves.balloon.Balloon.l(balloon28);
+            boolean flag9 = item21.p;
+            B6.e.d((android.view.View) appCompatImageView28, flag9);
+            return;
+        }
+        if (value2 != 4) {
+            e7.l item22 = new e7.l();
+            throw item22;
+        }
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView29 = this.e;
+        ((android.view.View) appCompatImageView29).setRotation(90.0f);
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView30 = this.e;
+        com.skydoves.balloon.Balloon balloon29 = this.i;
+        A6.a item23 = com.skydoves.balloon.Balloon.j(balloon29);
+        com.skydoves.balloon.radius.RadiusLayout radiusLayout6 = item23.d;
+        kotlin.jvm.internal.p.f((Object) radiusLayout6, "binding.balloonCard");
+        float value37 = ((android.view.View) radiusLayout6).getX();
+        com.skydoves.balloon.Balloon balloon30 = this.i;
+        A6.a item24 = com.skydoves.balloon.Balloon.j(balloon30);
+        com.skydoves.balloon.radius.RadiusLayout radiusLayout7 = item24.d;
+        kotlin.jvm.internal.p.f((Object) radiusLayout7, "binding.balloonCard");
+        int value38 = ((android.view.View) radiusLayout7).getWidth();
+        float value39 = (float) value38;
+        float value40 = (value37 + value39);
+        float value41 = (float) 1;
+        float value42 = (value40 - value41);
+        com.skydoves.balloon.Balloon balloon31 = this.i;
+        com.skydoves.balloon.Balloon$b item25 = com.skydoves.balloon.Balloon.l(balloon31);
+        int value43 = item25.t;
+        com.skydoves.balloon.Balloon balloon32 = this.i;
+        com.skydoves.balloon.Balloon$b item26 = com.skydoves.balloon.Balloon.l(balloon32);
+        int value44 = item26.s;
+        int value45 = (value43 - value44);
+        int value46 = (value45 / 2);
+        int value47 = Math.abs(value46);
+        float value48 = (float) value47;
+        float value49 = (value42 - value48);
+        ((android.view.View) appCompatImageView30).setX(value49);
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView31 = this.e;
+        com.skydoves.balloon.Balloon balloon33 = this.i;
+        android.view.View view5 = this.j;
+        float value50 = com.skydoves.balloon.Balloon.f(balloon33, view5);
+        ((android.view.View) appCompatImageView31).setY(value50);
+        com.skydoves.balloon.Balloon balloon34 = this.i;
+        com.skydoves.balloon.Balloon$b item27 = com.skydoves.balloon.Balloon.l(balloon34);
+        boolean flag10 = item27.r;
+        if (!flag10) {
+            androidx.appcompat.widget.AppCompatImageView appCompatImageView32 = this.e;
+            com.skydoves.balloon.Balloon balloon35 = this.i;
+            com.skydoves.balloon.Balloon$b item28 = com.skydoves.balloon.Balloon.l(balloon35);
+            boolean flag11 = item28.p;
+            B6.e.d((android.view.View) appCompatImageView32, flag11);
+            return;
+        }
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView33 = this.e;
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView34 = this.e;
+        android.content.res.Resources resources4 = ((android.view.View) appCompatImageView34).getResources();
+        com.skydoves.balloon.Balloon balloon36 = this.i;
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView35 = this.e;
+        kotlin.jvm.internal.p.f((Object) appCompatImageView35, "this");
+        com.skydoves.balloon.Balloon balloon37 = this.i;
+        A6.a item29 = com.skydoves.balloon.Balloon.j(balloon37);
+        com.skydoves.balloon.radius.RadiusLayout radiusLayout8 = item29.d;
+        kotlin.jvm.internal.p.f((Object) radiusLayout8, "binding.balloonCard");
+        int value51 = ((android.view.View) radiusLayout8).getWidth();
+        float value52 = (float) value51;
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView36 = this.e;
+        float value53 = ((android.view.View) appCompatImageView36).getY();
+        android.graphics.Bitmap bitmap4 = com.skydoves.balloon.Balloon.a(balloon36, appCompatImageView35, value52, value53);
+        android.graphics.drawable.BitmapDrawable bitmapDrawable4 = new android.graphics.drawable.BitmapDrawable(resources4, bitmap4);
+        ((android.view.View) appCompatImageView33).setForeground((android.graphics.drawable.Drawable) bitmapDrawable4);
+        androidx.appcompat.widget.AppCompatImageView appCompatImageView37 = this.e;
+        com.skydoves.balloon.Balloon balloon38 = this.i;
+        com.skydoves.balloon.Balloon$b item30 = com.skydoves.balloon.Balloon.l(balloon38);
+        boolean flag12 = item30.p;
+        B6.e.d((android.view.View) appCompatImageView37, flag12);
+    }
+}

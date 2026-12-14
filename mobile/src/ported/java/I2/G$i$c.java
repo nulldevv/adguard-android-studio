@@ -1,0 +1,9 @@
+package I2;
+
+/** HomeViewModel.kt */
+public final class G$i$c extends I2.G$i {
+    public G$i$c(t7.a shouldShowDialog) {
+        super(shouldShowDialog, (kotlin.jvm.internal.h) null);
+        kotlin.jvm.internal.p.g((Object) shouldShowDialog, "shouldShowDialog");
+    }
+}

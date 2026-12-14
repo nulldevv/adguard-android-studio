@@ -1,0 +1,64 @@
+package v5;
+
+/** EditWrapper.kt */
+public final class d$b extends kotlin.jvm.internal.r implements kotlin.jvm.functions.Function1 {
+    public final v5.d e;
+
+    public d$b(v5.d item) {
+        super(1);
+        this.e = item;
+    }
+
+    public final void a(com.adguard.mobile.multikit.common.ui.view.ConstructEditText it) {
+        kotlin.jvm.internal.p.g((Object) it, "it");
+        v5.d item = this.e;
+        com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText = item.c();
+        if (constructEditText != null) {
+            ((android.view.View) constructEditText).setFocusableInTouchMode(false);
+            v5.d item2 = this.e;
+            com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText2 = item2.c();
+            if (constructEditText2 == null) {
+                v5.d item3 = this.e;
+                com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText3 = item3.c();
+                if (constructEditText3 != null) {
+                    ((android.view.View) constructEditText3).setFocusableInTouchMode(true);
+                    return;
+                }
+                return;
+            }
+            ((android.view.View) constructEditText2).clearFocus();
+            v5.d item4 = this.e;
+            com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText4 = item4.c();
+            if (constructEditText4 != null) {
+                ((android.view.View) constructEditText4).setFocusableInTouchMode(true);
+                return;
+            }
+            return;
+        }
+        v5.d item5 = this.e;
+        com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText5 = item5.c();
+        if (constructEditText5 == null) {
+            v5.d item6 = this.e;
+            com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText6 = item6.c();
+            if (constructEditText6 != null) {
+                ((android.view.View) constructEditText6).setFocusableInTouchMode(true);
+                return;
+            }
+            return;
+        }
+        ((android.view.View) constructEditText5).clearFocus();
+        v5.d item7 = this.e;
+        com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText7 = item7.c();
+        if (constructEditText7 != null) {
+            ((android.view.View) constructEditText7).setFocusableInTouchMode(true);
+            return;
+        }
+    }
+
+    public Object invoke(Object object) {
+        com.adguard.mobile.multikit.common.ui.view.ConstructEditText constructEditText = (com.adguard.mobile.multikit.common.ui.view.ConstructEditText) object;
+        this.a(constructEditText);
+        e7.E item = e7.E.a;
+        return item;
+    }
+}

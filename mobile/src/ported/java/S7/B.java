@@ -1,0 +1,105 @@
+package S7;
+
+/** JvmAnnotationNames.java */
+public final class B {
+    public static final i8.c a;
+    public static final String b;
+    public static final i8.f c;
+    public static final i8.c d;
+    public static final i8.c e;
+    public static final i8.c f;
+    public static final i8.c g;
+    public static final i8.c h;
+    public static final i8.c i;
+    public static final i8.c j;
+    public static final i8.c k;
+    public static final i8.c l;
+    public static final i8.c m;
+    public static final i8.c n;
+    public static final i8.c o;
+    public static final i8.c p;
+    public static final i8.c q;
+    public static final i8.c r;
+    public static final i8.c s;
+    public static final i8.c t;
+    public static final String u;
+    public static final i8.c v;
+    public static final i8.c w;
+
+    private B() {}
+
+    static {
+        i8.c item = new i8.c("kotlin.Metadata");
+        a = item;
+        StringBuilder stringBuilder = new StringBuilder();
+        stringBuilder.append("L");
+        r8.d item2 = r8.d.c(item);
+        String text = item2.f();
+        stringBuilder.append(text);
+        stringBuilder.append(";");
+        String text2 = stringBuilder.toString();
+        b = text2;
+        i8.f item3 = i8.f.j("value");
+        c = item3;
+        Class type = java.lang.annotation.Target.class;
+        String text3 = type.getName();
+        i8.c item4 = new i8.c(text3);
+        d = item4;
+        Class type2 = java.lang.annotation.ElementType.class;
+        String text4 = type2.getName();
+        i8.c item5 = new i8.c(text4);
+        e = item5;
+        Class type3 = java.lang.annotation.Retention.class;
+        String text5 = type3.getName();
+        i8.c item6 = new i8.c(text5);
+        f = item6;
+        Class type4 = java.lang.annotation.RetentionPolicy.class;
+        String text6 = type4.getName();
+        i8.c item7 = new i8.c(text6);
+        g = item7;
+        Class type5 = Deprecated.class;
+        String text7 = type5.getName();
+        i8.c item8 = new i8.c(text7);
+        h = item8;
+        Class type6 = java.lang.annotation.Documented.class;
+        String text8 = type6.getName();
+        i8.c item9 = new i8.c(text8);
+        i = item9;
+        i8.c item10 = new i8.c("java.lang.annotation.Repeatable");
+        j = item10;
+        Class type7 = Override.class;
+        String text9 = type7.getName();
+        i8.c item11 = new i8.c(text9);
+        k = item11;
+        i8.c item12 = new i8.c("org.jetbrains.annotations.NotNull");
+        l = item12;
+        i8.c item13 = new i8.c("org.jetbrains.annotations.Nullable");
+        m = item13;
+        i8.c item14 = new i8.c("org.jetbrains.annotations.Mutable");
+        n = item14;
+        i8.c item15 = new i8.c("org.jetbrains.annotations.ReadOnly");
+        o = item15;
+        i8.c item16 = new i8.c("kotlin.annotations.jvm.ReadOnly");
+        p = item16;
+        i8.c item17 = new i8.c("kotlin.annotations.jvm.Mutable");
+        q = item17;
+        i8.c item18 = new i8.c("kotlin.jvm.PurelyImplements");
+        r = item18;
+        i8.c item19 = new i8.c("kotlin.jvm.internal");
+        s = item19;
+        i8.c item20 = new i8.c("kotlin.jvm.internal.SerializedIr");
+        t = item20;
+        StringBuilder stringBuilder2 = new StringBuilder();
+        stringBuilder2.append("L");
+        r8.d item21 = r8.d.c(item20);
+        String text10 = item21.f();
+        stringBuilder2.append(text10);
+        stringBuilder2.append(";");
+        String text11 = stringBuilder2.toString();
+        u = text11;
+        i8.c item22 = new i8.c("kotlin.jvm.internal.EnhancedNullability");
+        v = item22;
+        i8.c item23 = new i8.c("kotlin.jvm.internal.EnhancedMutability");
+        w = item23;
+    }
+}

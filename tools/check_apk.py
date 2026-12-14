@@ -118,11 +118,16 @@ def check(tag):
             # A nested 'a' inside 'a' is illegal in Java. Its binary name can be a top-level class.
             binary = name.replace('.', '/')
             candidates = {binary.split('$', 1)[0] + '.java', binary + '.java'}
-            require(source.split('main/java/')[1] in candidates, f'Invalid Java mapping: {name}')
+            if source.startswith('src/ported'):
+                require(source.split('/java/', 1)[1] == binary + '.java', f'Invalid ported mapping: {name}')
+            else:
+                require(source.split('main/java/')[1] in candidates, f'Invalid Java mapping: {name}')
         else:
             require(source.endswith('.smali'), f'Invalid Smali mapping: {name}')
             assembly.add(typ)
     expected_java = {f.relative_to(module).as_posix() for f in (module / 'src/main/java').rglob('*.java')}
+    expected_java.update(f.relative_to(module).as_posix()
+                         for f in (module / 'src').glob('ported*/java/**/*.java'))
     expected_java.update('../' + f.relative_to(ROOT).as_posix()
                          for f in (ROOT / 'shared/src/main/java').rglob('*.java'))
     require(expected_java == java_files, f'Java source list mismatch: {expected_java ^ java_files}')
@@ -133,6 +138,13 @@ def check(tag):
     files = sorted((module / 'build/generated/smali').glob('classes*.dex'))
     require(len(files) == 3, 'Build the three Smali partitions with assembleDebug first')
     blobs = {hashlib.sha256(f.read_bytes()).digest() for f in files}
+    ported = {descriptor(r.split('\t')[0]) for r in rows if '\tsrc/ported' in r}
+    port_dir = module / 'build/generated/ported/Debug'
+    with ZipFile(port_dir / 'classes.jar') as jar:
+        types = {('L' + n[:-6] + ';').encode() for n in jar.namelist() if n.endswith('.class')}
+        require(types == ported, f'Ported Java class list mismatch: {types ^ ported}')
+    port_blobs = {hashlib.sha256(f.read_bytes()).digest() for f in (port_dir / 'dex').glob('classes*.dex')}
+    require(port_blobs, 'Missing D8 output for ported classes')
     apk = module / 'build/outputs/apk/debug' / (tag + '-debug.apk')
     seen, compiled, assembled, declared, refs = set(), set(), set(), set(), set()
     with ZipFile(apk) as z:
@@ -150,8 +162,11 @@ def check(tag):
                 assembled.update(dex.classes)
                 refs.update(dex.references(owned))
             else:
+                if digest in port_blobs:
+                    port_blobs.remove(digest)
                 compiled.update(dex.classes)
                 declared.update(dex.declarations(owned))
+    require(not port_blobs, 'D8 output missing from APK')
     require(not blobs, 'Smali partition missing from APK')
     require(assembled == assembly, f'Incorrect assembly output: {assembled ^ assembly}')
     require(owned <= compiled, f'Missing Java types: {owned - compiled}')

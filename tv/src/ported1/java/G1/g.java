@@ -1,0 +1,18 @@
+package G1;
+
+/** R8$$SyntheticClass */
+public final class g implements android.view.View.OnFocusChangeListener {
+    public final L3.v$a e;
+    public final com.adguard.android.ui.fragment.tv.TvAppsManagementFragment i;
+
+    public g(L3.v$a item, com.adguard.android.ui.fragment.tv.TvAppsManagementFragment tvAppsManagementFragment) {
+        this.e = item;
+        this.i = tvAppsManagementFragment;
+    }
+
+    public final void onFocusChange(android.view.View view, boolean flag) {
+        L3.v$a item = this.e;
+        com.adguard.android.ui.fragment.tv.TvAppsManagementFragment tvAppsManagementFragment = this.i;
+        com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$a$a.a(item, tvAppsManagementFragment, view, flag);
+    }
+}

@@ -1,0 +1,6 @@
+package I2;
+
+/** ExtensionEditorViewModel.kt */
+public interface v$f {
+
+}

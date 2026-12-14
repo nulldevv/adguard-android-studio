@@ -1,0 +1,41 @@
+package W3;
+
+/** CommonRespawnConfigurator.kt */
+public final class c$c$k extends kotlin.jvm.internal.r implements t7.a {
+    public final v3.e e;
+
+    public c$c$k(v3.e item) {
+        super(0);
+        this.e = item;
+    }
+
+    public final J3.t a() {
+        v3.e item = this.e;
+        Class type = J3.v.class;
+        kotlin.reflect.KClass kClass = kotlin.jvm.internal.H.b(type);
+        Object object = item.b((Object) kClass, (String) null);
+        J3.v item2 = (J3.v) object;
+        v3.e item3 = this.e;
+        Class type2 = J3.s.class;
+        kotlin.reflect.KClass kClass2 = kotlin.jvm.internal.H.b(type2);
+        Object object2 = item3.b((Object) kClass2, (String) null);
+        J3.s item4 = (J3.s) object2;
+        v3.e item5 = this.e;
+        Class type3 = J3.x.class;
+        kotlin.reflect.KClass kClass3 = kotlin.jvm.internal.H.b(type3);
+        Object object3 = item5.b((Object) kClass3, (String) null);
+        J3.x item6 = (J3.x) object3;
+        v3.e item7 = this.e;
+        Class type4 = m3.N.class;
+        kotlin.reflect.KClass kClass4 = kotlin.jvm.internal.H.b(type4);
+        Object object4 = item7.b((Object) kClass4, (String) null);
+        m3.N item8 = (m3.N) object4;
+        J3.u item9 = new J3.u(item2, item4, item6, item8, (K3.d) null);
+        return item9;
+    }
+
+    public Object invoke() {
+        J3.t item = this.a();
+        return item;
+    }
+}

@@ -1,0 +1,12 @@
+package h8;
+
+/** Timeout.kt */
+public final class t$a extends h8.t {
+    public t$a() {
+        super();
+    }
+
+    public void a() {
+
+    }
+}

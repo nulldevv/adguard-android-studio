@@ -1,0 +1,34 @@
+package androidx.transition;
+
+/** ChangeBounds.java */
+class ChangeBounds$5 extends android.util.Property {
+    public ChangeBounds$5(Class type, String text) {
+        super(type, text);
+    }
+
+    public android.graphics.PointF get(android.view.View view) {
+        return null;
+    }
+
+    public Object get(Object object) {
+        android.view.View view = (android.view.View) object;
+        android.graphics.PointF pointF = this.get(view);
+        return pointF;
+    }
+
+    public void set(android.view.View view, android.graphics.PointF pointF) {
+        float value = pointF.x;
+        int value2 = Math.round(value);
+        float value3 = pointF.y;
+        int value4 = Math.round(value3);
+        int value5 = view.getRight();
+        int value6 = view.getBottom();
+        androidx.transition.ViewUtils.setLeftTopRightBottom(view, value2, value4, value5, value6);
+    }
+
+    public void set(Object object, Object object2) {
+        android.view.View view = (android.view.View) object;
+        android.graphics.PointF pointF = (android.graphics.PointF) object2;
+        this.set(view, pointF);
+    }
+}

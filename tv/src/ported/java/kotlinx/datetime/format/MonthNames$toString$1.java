@@ -1,0 +1,26 @@
+package kotlinx.datetime.format;
+
+/** LocalDateFormat.kt */
+final class MonthNames$toString$1 extends kotlin.jvm.internal.n implements kotlin.jvm.functions.Function1 {
+    public static final kotlinx.datetime.format.MonthNames$toString$1 INSTANCE;
+
+    static {
+        kotlinx.datetime.format.MonthNames$toString$1 item = new kotlinx.datetime.format.MonthNames$toString$1();
+        INSTANCE = item;
+    }
+
+    public MonthNames$toString$1() {
+        super(1, String.class, "toString", "toString()Ljava/lang/String;", 0);
+    }
+
+    public Object invoke(Object object) {
+        String text = (String) object;
+        String text2 = this.invoke(text);
+        return text2;
+    }
+
+    public final String invoke(String p0) {
+        kotlin.jvm.internal.p.f((Object) p0, "p0");
+        return p0.toString();
+    }
+}

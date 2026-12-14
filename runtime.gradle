@@ -57,3 +57,5 @@ afterEvaluate {
             compiler.get().destinationDirectory.get().asFile, rootProject.file('tools/SourceChecks.java'), project.name
     }
 }
+
+apply from: rootProject.file('ported.gradle')

@@ -56,7 +56,12 @@ public final class Headers {
             }
         }
         var cw = new ClassWriter(ClassWriter.COMPUTE_MAXS);
-        String signature = "java/lang/Enum".equals(parent) ? "Ljava/lang/Enum<L" + type + ";>;" : null;
+        String signature = null;
+        if ("java/lang/Enum".equals(parent)) {
+            var generic = new StringBuilder("Ljava/lang/Enum<L").append(type).append(";>;");
+            for (String iface : interfaces) generic.append('L').append(iface).append(';');
+            signature = generic.toString();
+        }
         cw.visit(V1_8, modifiers, type, signature, parent, interfaces.toArray(String[]::new));
         for (String[] member : members) {
             String entry = member[member.length-1];
@@ -90,7 +95,9 @@ public final class Headers {
             if (fields[2].endsWith(".smali")) index.put(fields[0].replace('.', '/'), module.resolve(fields[2]));
         }
         Queue<String> queue = new ArrayDeque<>();
-        for (String line : Files.readAllLines(module.resolve("headers.txt"))) {
+        Collection<String> requested = args.length > 2 && "--all".equals(args[2])
+                ? new TreeSet<>(index.keySet()) : Files.readAllLines(module.resolve("headers.txt"));
+        for (String line : requested) {
             if (line.isBlank() || line.startsWith("#")) continue;
             String type = line.trim().replace('.', '/');
             if (!index.containsKey(type)) throw new IOException("Unknown Smali type " + line);

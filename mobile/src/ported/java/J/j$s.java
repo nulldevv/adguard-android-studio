@@ -1,0 +1,24 @@
+package J;
+
+/** HttpsFilteringManagerImpl.kt */
+public final class j$s extends kotlin.jvm.internal.r implements kotlin.jvm.functions.Function1 {
+    public final String e;
+
+    public j$s(String text) {
+        super(1);
+        this.e = text;
+    }
+
+    public Object invoke(Object object) {
+        java.util.List list = (java.util.List) object;
+        this.invoke(list);
+        e7.E item = e7.E.a;
+        return item;
+    }
+
+    public final void invoke(java.util.List it) {
+        kotlin.jvm.internal.p.g((Object) it, "it");
+        String text = this.e;
+        it.remove((Object) text);
+    }
+}

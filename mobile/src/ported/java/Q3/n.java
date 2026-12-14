@@ -1,0 +1,6 @@
+package Q3;
+
+/** HttpResponseSink.kt */
+public interface n {
+    void a(byte[] array, int value, int value2);
+}

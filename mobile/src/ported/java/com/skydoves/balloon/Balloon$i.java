@@ -1,0 +1,21 @@
+package com.skydoves.balloon;
+
+/** Balloon.kt */
+public final class Balloon$i implements android.view.View.OnClickListener {
+    public final com.skydoves.balloon.Balloon e;
+
+    public Balloon$i(com.skydoves.balloon.Balloon balloon, z6.l item) {
+        this.e = balloon;
+    }
+
+    public final void onClick(android.view.View view) {
+        com.skydoves.balloon.Balloon balloon = this.e;
+        com.skydoves.balloon.Balloon$b item = com.skydoves.balloon.Balloon.l(balloon);
+        boolean flag = item.m0;
+        if (!flag) {
+            return;
+        }
+        com.skydoves.balloon.Balloon balloon2 = this.e;
+        balloon2.D();
+    }
+}

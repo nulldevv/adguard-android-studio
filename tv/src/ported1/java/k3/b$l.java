@@ -1,0 +1,24 @@
+package k3;
+
+/** DatabaseAdapterImpl.kt */
+public final class b$l extends kotlin.jvm.internal.r implements B6.a {
+    public final String e;
+
+    public b$l(String text) {
+        super(0);
+        this.e = text;
+    }
+
+    public Object invoke() {
+        String text = this.invokeTyped();
+        return text;
+    }
+
+    public final String invokeTyped() {
+        String text = this.e;
+        StringBuilder stringBuilder = new StringBuilder();
+        stringBuilder.append("Can\'t open DB at ");
+        stringBuilder.append(text);
+        return stringBuilder.toString();
+    }
+}

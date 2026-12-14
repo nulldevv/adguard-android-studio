@@ -1,0 +1,29 @@
+package N3;
+
+/** CidrRange.kt */
+public final class b$b extends kotlin.jvm.internal.r implements kotlin.jvm.functions.Function1 {
+    public static final N3.b$b e;
+
+    static {
+        N3.b$b item = new N3.b$b();
+        e = item;
+    }
+
+    public b$b() {
+        super(1);
+    }
+
+    public final CharSequence a(int value) {
+        int value2 = N8.a.a(16);
+        String text = Integer.toString(value, value2);
+        kotlin.jvm.internal.p.f((Object) text, "toString(...)");
+        return text;
+    }
+
+    public Object invoke(Object object) {
+        Number number = (Number) object;
+        int value = number.intValue();
+        CharSequence charSequence = this.a(value);
+        return charSequence;
+    }
+}

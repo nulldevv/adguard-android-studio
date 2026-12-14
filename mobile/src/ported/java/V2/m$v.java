@@ -1,0 +1,28 @@
+package V2;
+
+/** StatisticsViewModel.kt */
+public final class m$v extends kotlin.jvm.internal.r implements t7.a {
+    public final V2.m e;
+    public final com.adguard.android.ui.viewmodel.statistics.support.NetworkTypeForUI i;
+
+    public m$v(V2.m item, com.adguard.android.ui.viewmodel.statistics.support.NetworkTypeForUI networkTypeForUI) {
+        super(0);
+        this.e = item;
+        this.i = networkTypeForUI;
+    }
+
+    public Object invoke() {
+        this.invokeTyped();
+        e7.E item = e7.E.a;
+        return item;
+    }
+
+    public final void invokeTyped() {
+        V2.m item = this.e;
+        j1.c item2 = V2.m.h(item);
+        com.adguard.android.ui.viewmodel.statistics.support.NetworkTypeForUI networkTypeForUI = this.i;
+        item2.H3(networkTypeForUI);
+        V2.m item3 = this.e;
+        item3.u();
+    }
+}

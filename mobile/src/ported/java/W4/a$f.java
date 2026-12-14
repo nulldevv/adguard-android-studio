@@ -1,0 +1,24 @@
+package W4;
+
+/** ApplyConfigExtensions.kt */
+public final class a$f extends kotlin.jvm.internal.r implements kotlin.jvm.functions.Function1 {
+    public final androidx.constraintlayout.widget.ConstraintLayout$LayoutParams e;
+
+    public a$f(androidx.constraintlayout.widget.ConstraintLayout$LayoutParams layoutParams) {
+        super(1);
+        this.e = layoutParams;
+    }
+
+    public final void a(int value) {
+        androidx.constraintlayout.widget.ConstraintLayout$LayoutParams layoutParams = this.e;
+        layoutParams.startToEnd = value;
+    }
+
+    public Object invoke(Object object) {
+        Number number = (Number) object;
+        int value = number.intValue();
+        this.a(value);
+        e7.E item = e7.E.a;
+        return item;
+    }
+}

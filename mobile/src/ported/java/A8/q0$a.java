@@ -1,0 +1,33 @@
+package A8;
+
+/** TypeSubstitutor.java */
+public final class q0$a implements kotlin.jvm.functions.Function1 {
+    public q0$a() {}
+
+    private static void a(int value) {
+        Object[] array = new Object[] {"name", "kotlin/reflect/jvm/internal/impl/types/TypeSubstitutor$1", "invoke"};
+        String text = String.format("Argument for @NotNull parameter \'%s\' of %s.%s must not be null", array);
+        IllegalArgumentException illegalArgumentException = new IllegalArgumentException(text);
+        throw illegalArgumentException;
+    }
+
+    public Boolean b(i8.c item) {
+        if (item != null) {
+            i8.c item2 = G7.k$a.Q;
+            boolean flag = item.equals((Object) item2);
+            boolean flag2 = (flag ^ true);
+            return Boolean.valueOf(flag2);
+        }
+        A8.q0$a.a(0);
+        i8.c item3 = G7.k$a.Q;
+        boolean flag3 = item.equals((Object) item3);
+        boolean flag4 = (flag3 ^ true);
+        return Boolean.valueOf(flag4);
+    }
+
+    public Object invoke(Object object) {
+        i8.c item = (i8.c) object;
+        Boolean item2 = this.b(item);
+        return item2;
+    }
+}

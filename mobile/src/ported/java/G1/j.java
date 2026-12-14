@@ -1,0 +1,122 @@
+package G1;
+
+/** GlobalFirewallRule_N85_7efee084.kt */
+public final class j implements X3.b {
+    public static final G1.j$a m;
+    public boolean e;
+    public boolean i;
+    public boolean j;
+    public boolean k;
+    public boolean l;
+
+    static {
+        G1.j$a item = new G1.j$a((kotlin.jvm.internal.h) null);
+        m = item;
+    }
+
+    public j(boolean flag, boolean flag2, boolean flag3, boolean flag4, boolean flag5) {
+        this.e = flag;
+        this.i = flag2;
+        this.j = flag3;
+        this.k = flag4;
+        this.l = flag5;
+    }
+
+    public boolean equals(Object object) {
+        if (this != object) {
+            boolean flag = object instanceof G1.j;
+            if (flag) {
+                G1.j item = (G1.j) object;
+                boolean flag2 = this.e;
+                boolean flag3 = item.e;
+                if (flag2 == flag3) {
+                    boolean flag4 = this.i;
+                    boolean flag5 = item.i;
+                    if (flag4 == flag5) {
+                        boolean flag6 = this.j;
+                        boolean flag7 = item.j;
+                        if (flag6 == flag7) {
+                            boolean flag8 = this.k;
+                            boolean flag9 = item.k;
+                            if (flag8 == flag9) {
+                                boolean flag10 = this.l;
+                                boolean flag11 = item.l;
+                                if (flag10 == flag11) {
+                                    return true;
+                                }
+                                return false;
+                            }
+                            return false;
+                        }
+                        return false;
+                    }
+                    return false;
+                }
+                return false;
+            }
+            return false;
+        }
+        return true;
+    }
+
+    public int hashCode() {
+        boolean flag = this.e;
+        int value = Boolean.hashCode(flag);
+        int value2 = (value * 31);
+        boolean flag2 = this.i;
+        int value3 = Boolean.hashCode(flag2);
+        int value4 = (value2 + value3);
+        int value5 = (value4 * 31);
+        boolean flag3 = this.j;
+        int value6 = Boolean.hashCode(flag3);
+        int value7 = (value5 + value6);
+        int value8 = (value7 * 31);
+        boolean flag4 = this.k;
+        int value9 = Boolean.hashCode(flag4);
+        int value10 = (value8 + value9);
+        int value11 = (value10 * 31);
+        boolean flag5 = this.l;
+        int value12 = Boolean.hashCode(flag5);
+        return (value11 + value12);
+    }
+
+    public void serialize(c4.b view) {
+        kotlin.jvm.internal.p.g((Object) view, "view");
+        boolean flag = this.e;
+        Boolean item = Boolean.valueOf(flag);
+        view.o("internetOnCellularIsAllowed", item);
+        boolean flag2 = this.i;
+        Boolean item2 = Boolean.valueOf(flag2);
+        view.o("internetOnCellularIsAllowedWhenScreenTurnedOff", item2);
+        boolean flag3 = this.j;
+        Boolean item3 = Boolean.valueOf(flag3);
+        view.o("internetOnWiFiIsAllowed", item3);
+        boolean flag4 = this.k;
+        Boolean item4 = Boolean.valueOf(flag4);
+        view.o("internetOnWiFiIsAllowedWhenScreenTurnedOff", item4);
+        boolean flag5 = this.l;
+        Boolean item5 = Boolean.valueOf(flag5);
+        view.o("internetRoamingState", item5);
+    }
+
+    public String toString() {
+        boolean flag = this.e;
+        boolean flag2 = this.i;
+        boolean flag3 = this.j;
+        boolean flag4 = this.k;
+        boolean flag5 = this.l;
+        StringBuilder stringBuilder = new StringBuilder();
+        stringBuilder.append("GlobalFirewallRule_N85_7efee084(internetOnCellularIsAllowed=");
+        stringBuilder.append(flag);
+        stringBuilder.append(", internetOnCellularIsAllowedWhenScreenTurnedOff=");
+        stringBuilder.append(flag2);
+        stringBuilder.append(", internetOnWiFiIsAllowed=");
+        stringBuilder.append(flag3);
+        stringBuilder.append(", internetOnWiFiIsAllowedWhenScreenTurnedOff=");
+        stringBuilder.append(flag4);
+        stringBuilder.append(", internetRoamingState=");
+        stringBuilder.append(flag5);
+        stringBuilder.append(")");
+        return stringBuilder.toString();
+    }
+}
