@@ -1,0 +1,16 @@
+package M6;
+
+/** CallerImpl.kt */
+public final class f$g$d extends M6.f$g {
+    public f$g$d(java.lang.reflect.Field field, boolean flag) {
+        super(field, flag, true, (kotlin.jvm.internal.h) null);
+        kotlin.jvm.internal.p.f((Object) field, "field");
+    }
+
+    public void b(Object[] args) {
+        kotlin.jvm.internal.p.f((Object) args, "args");
+        super.b(args);
+        Object object = n6.i.J(args);
+        this.c(object);
+    }
+}

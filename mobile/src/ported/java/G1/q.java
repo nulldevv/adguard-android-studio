@@ -1,0 +1,121 @@
+package G1;
+
+/** OutboundProxy_N85_7efee084.kt */
+public final class q implements X3.b {
+    public static final G1.q$a l;
+    public Integer e;
+    public String i;
+    public G1.q$b j;
+    public boolean k;
+
+    static {
+        G1.q$a item = new G1.q$a((kotlin.jvm.internal.h) null);
+        l = item;
+    }
+
+    public q(Integer integer, String name, G1.q$b settings, boolean flag) {
+        kotlin.jvm.internal.p.g((Object) name, "name");
+        kotlin.jvm.internal.p.g((Object) settings, "settings");
+        this.e = integer;
+        this.i = name;
+        this.j = settings;
+        this.k = flag;
+    }
+
+    public boolean equals(Object object) {
+        if (this != object) {
+            boolean flag = object instanceof G1.q;
+            if (flag) {
+                G1.q item = (G1.q) object;
+                Integer integer = this.e;
+                Integer integer2 = item.e;
+                boolean flag2 = kotlin.jvm.internal.p.b((Object) integer, (Object) integer2);
+                if (flag2) {
+                    String text = this.i;
+                    String text2 = item.i;
+                    boolean flag3 = kotlin.jvm.internal.p.b((Object) text, (Object) text2);
+                    if (flag3) {
+                        G1.q$b item2 = this.j;
+                        G1.q$b item3 = item.j;
+                        boolean flag4 = kotlin.jvm.internal.p.b((Object) item2, (Object) item3);
+                        if (flag4) {
+                            boolean flag5 = this.k;
+                            boolean flag6 = item.k;
+                            if (flag5 == flag6) {
+                                return true;
+                            }
+                            return false;
+                        }
+                        return false;
+                    }
+                    return false;
+                }
+                return false;
+            }
+            return false;
+        }
+        return true;
+    }
+
+    public int hashCode() {
+        Integer integer = this.e;
+        if (integer != null) {
+            int value = integer.hashCode();
+            int value2 = (value * 31);
+            String text = this.i;
+            int value3 = text.hashCode();
+            int value4 = (value2 + value3);
+            int value5 = (value4 * 31);
+            G1.q$b item = this.j;
+            int value6 = item.hashCode();
+            int value7 = (value5 + value6);
+            int value8 = (value7 * 31);
+            boolean flag = this.k;
+            int value9 = Boolean.hashCode(flag);
+            return (value8 + value9);
+        }
+        int value10 = (0 * 31);
+        String text2 = this.i;
+        int value11 = text2.hashCode();
+        int value12 = (value10 + value11);
+        int value13 = (value12 * 31);
+        G1.q$b item2 = this.j;
+        int value14 = item2.hashCode();
+        int value15 = (value13 + value14);
+        int value16 = (value15 * 31);
+        boolean flag2 = this.k;
+        int value17 = Boolean.hashCode(flag2);
+        return (value16 + value17);
+    }
+
+    public void serialize(c4.b view) {
+        kotlin.jvm.internal.p.g((Object) view, "view");
+        Integer integer = this.e;
+        view.j("id", integer);
+        String text = this.i;
+        view.e("name", text);
+        G1.q$b item = this.j;
+        view.c("settings", (X3.b) item);
+        boolean flag = this.k;
+        Boolean item2 = Boolean.valueOf(flag);
+        view.o("orbotIntegration", item2);
+    }
+
+    public String toString() {
+        Integer integer = this.e;
+        String text = this.i;
+        G1.q$b item = this.j;
+        boolean flag = this.k;
+        StringBuilder stringBuilder = new StringBuilder();
+        stringBuilder.append("OutboundProxy_N85_7efee084(id=");
+        stringBuilder.append((Object) integer);
+        stringBuilder.append(", name=");
+        stringBuilder.append(text);
+        stringBuilder.append(", settings=");
+        stringBuilder.append((Object) item);
+        stringBuilder.append(", orbotIntegration=");
+        stringBuilder.append(flag);
+        stringBuilder.append(")");
+        return stringBuilder.toString();
+    }
+}

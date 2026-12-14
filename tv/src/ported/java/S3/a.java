@@ -1,0 +1,43 @@
+package S3;
+
+/** VpnNotPreparedException.kt */
+public final class a extends Exception {
+    public final S3.a$a e;
+
+    public a(Exception exception) {
+        super("VPN cannot be prepared", (Throwable) exception);
+        if (exception != null) {
+            boolean flag = exception instanceof NullPointerException;
+            if (!flag) {
+                boolean flag2 = exception instanceof android.content.ActivityNotFoundException;
+                if (!flag2) {
+                    S3.a$a item = S3.a$a.NoFirmwareSupport;
+                    this.e = item;
+                    return;
+                }
+                S3.a$a item2 = S3.a$a.SystemDialogDoesNotSupport;
+                this.e = item2;
+                return;
+            }
+            S3.a$a item3 = S3.a$a.NotReady;
+            this.e = item3;
+            return;
+        }
+        S3.a$a item4 = S3.a$a.Canceled;
+        this.e = item4;
+    }
+
+    public final S3.a$a a() {
+        return this.e;
+    }
+
+    public String toString() {
+        S3.a$a item = this.e;
+        String text = super.toString();
+        StringBuilder stringBuilder = new StringBuilder();
+        stringBuilder.append((Object) item);
+        stringBuilder.append(": ");
+        stringBuilder.append(text);
+        return stringBuilder.toString();
+    }
+}

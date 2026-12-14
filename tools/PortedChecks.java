@@ -1,3 +1,4 @@
+import androidx.core.text.TextDirectionHeuristicsCompat;
 import androidx.core.util.ObjectsCompat;
 import androidx.core.util.Preconditions;
 import com.google.android.material.color.utilities.MathUtils;
@@ -39,6 +40,18 @@ public class PortedChecks {
         expectArgumentError(() -> Preconditions.checkArgumentInRange(-1, 0, 7, "limit"));
         expectArgumentError(() -> Preconditions.checkArgumentFinite(Float.NaN, "scale"));
         expectArgumentError(() -> Preconditions.checkFlagsArgument(8, 7));
+        var first = TextDirectionHeuristicsCompat.FIRSTSTRONG_LTR;
+        var any = TextDirectionHeuristicsCompat.ANYRTL_LTR;
+        require(!first.isRtl("A\u05d0", 0, 2), "First character is Latin");
+        require(first.isRtl("A\u05d0", 1, 1), "Offset into Hebrew text");
+        require(any.isRtl("A\u05d0", 0, 2), "Mixed content includes RTL");
+        require(!any.isRtl("A\u05d0", 0, 1), "Ignore content outside range");
+        require(first.isRtl("1 \u0627", 0, 3), "Skip neutral characters");
+        require(first.isRtl("\u202bA", 0, 2), "Right-to-left embedding");
+        require(!first.isRtl("\u202d\u05d0", 0, 2), "Left-to-right override");
+        require(TextDirectionHeuristicsCompat.FIRSTSTRONG_RTL.isRtl("", 0, 0), "Default for empty text");
+        expectArgumentError(() -> first.isRtl("A", 0, 2));
+        expectArgumentError(() -> any.isRtl("A", -1, 1));
         System.out.println(checks + " ported Java checks passed");
     }
 }
