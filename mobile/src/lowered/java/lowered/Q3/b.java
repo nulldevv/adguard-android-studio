@@ -1,0 +1,157 @@
+package lowered.Q3;
+
+/** Q3.b */
+public final class b {
+    public String a;
+    public String b;
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, i1 = 0;
+        i0 = 0;
+        o0 = null;
+        i1 = 3;
+        ((api.Q3.b) self).$init(o0, o0, i1, o0);
+        return;
+    }
+
+    /** <init>(Ljava/lang/String;Ljava/lang/String;)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+        ((api.java.lang.Object) self).$init();
+        ((api.Q3.b) self).a = arg1;
+        ((api.Q3.b) self).b = arg2;
+        return;
+    }
+
+    /** <init>(Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/h;)V */
+    public static void initialize$3(Object self, Object arg1, Object arg2, int arg3, Object arg4) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    iA4 = arg3 & 1;
+                    i0 = 0;
+                    o0 = null;
+                    if (iA4 == 0) { block = 2; continue; }
+                case 1:
+                    arg1 = o0;
+                case 2:
+                    arg3 = arg3 & 2;
+                    if (arg3 == 0) { block = 4; continue; }
+                case 3:
+                    arg2 = o0;
+                case 4:
+                    ((api.Q3.b) self).$init(arg1, arg2);
+                    return;
+            }
+        }
+    }
+
+    /** a()Ljava/lang/String; */
+    public static Object a(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.Q3.b) self).a;
+        return o0;
+    }
+
+    /** b()Ljava/lang/String; */
+    public static Object b(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.Q3.b) self).b;
+        return o0;
+    }
+
+    /** equals(Ljava/lang/Object;)Z */
+    public static int $equals(Object self, Object arg1) throws Throwable {
+        Object o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = 1;
+                    if (self != arg1) { block = 2; continue; }
+                case 1:
+                    return i0;
+                case 2:
+                    i1 = (arg1 instanceof api.Q3.b ? 1 : 0);
+                    i2 = 0;
+                    o2 = null;
+                    if (i1 != 0) { block = 4; continue; }
+                case 3:
+                    return i2;
+                case 4:
+                    arg1 = bridge.Runtime.cast(arg1, api.Q3.b.class);
+                    o1 = ((api.Q3.b) self).a;
+                    o3 = ((api.Q3.b) arg1).a;
+                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    if (i1 != 0) { block = 6; continue; }
+                case 5:
+                    return i2;
+                case 6:
+                    o1 = ((api.Q3.b) self).b;
+                    arg1 = ((api.Q3.b) arg1).b;
+                    iA1 = api.kotlin.jvm.internal.p.b(o1, arg1);
+                    if (iA1 != 0) { block = 8; continue; }
+                case 7:
+                    return i2;
+                case 8:
+                    return i0;
+            }
+        }
+    }
+
+    /** hashCode()I */
+    public static int $hashCode(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.Q3.b) self).a;
+                    i1 = 0;
+                    o1 = null;
+                    if (o0 != null) { block = 2; continue; }
+                case 1:
+                    i0 = i1;
+                    block = 3; continue;
+                case 2:
+                    i0 = ((api.java.lang.String) o0).$hashCode();
+                case 3:
+                    i0 = i0 * 31;
+                    o2 = ((api.Q3.b) self).b;
+                    if (o2 != null) { block = 5; continue; }
+                case 4:
+                    block = 6; continue;
+                case 5:
+                    i1 = ((api.java.lang.String) o2).$hashCode();
+                case 6:
+                    i0 = i0 + i1;
+                    return i0;
+            }
+        }
+    }
+
+    /** toString()Ljava/lang/String; */
+    public static Object $toString(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        o0 = ((api.Q3.b) self).a;
+        o1 = ((api.Q3.b) self).b;
+        o2 = api.java.lang.StringBuilder.$allocate();
+        ((api.java.lang.StringBuilder) o2).$init();
+        o3 = "HttpClientConfiguration(appName=";
+        ((api.java.lang.StringBuilder) o2).append(o3);
+        ((api.java.lang.StringBuilder) o2).append(o0);
+        o0 = ", appVersion=";
+        ((api.java.lang.StringBuilder) o2).append(o0);
+        ((api.java.lang.StringBuilder) o2).append(o1);
+        o0 = ")";
+        ((api.java.lang.StringBuilder) o2).append(o0);
+        o0 = ((api.java.lang.StringBuilder) o2).$toString();
+        return o0;
+    }
+}

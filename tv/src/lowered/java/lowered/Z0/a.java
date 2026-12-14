@@ -1,0 +1,204 @@
+package lowered.Z0;
+
+/** Z0.a */
+public final class a {
+    /** Ljava/util/Map; */
+    public Object a;
+    /** Lp2/K; */
+    public Object b;
+
+    /** <init>(Ljava/util/Map;Lp2/e;Lp2/M;)V */
+    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null;
+        int i2 = 0, i3 = 0, i4 = 0;
+        o0 = "reduceStrategies";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "bus";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = "threading";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        ((api.java.lang.Object) self).$init();
+        ((api.Z0.a) self).a = arg1;
+        arg1 = "reduce-assistant";
+        arg1 = ((api.p2.M) arg3).b(arg1);
+        ((api.Z0.a) self).b = arg1;
+        o5 = api.Z0.a$a.$allocate();
+        ((api.Z0.a$a) o5).$init(self);
+        arg1 = api.N0.i.class;
+        o1 = api.kotlin.jvm.internal.G.b(arg1);
+        i2 = 0;
+        o2 = null;
+        i3 = 0;
+        o3 = null;
+        i4 = 1;
+        o0 = arg2;
+        ((api.p2.e) o0).c(o1, i2, i3, i4, o5);
+        return;
+    }
+
+    /** a(LZ0/a;)Ljava/util/Map; */
+    public static Object a(Object arg1) throws Throwable {
+        arg1 = ((api.Z0.a) arg1).a;
+        return arg1;
+    }
+
+    /** b(LZ0/a;LN0/i;)V */
+    public static void b(Object arg1, Object arg2) throws Throwable {
+        ((api.Z0.a) arg1).c(arg2);
+        return;
+    }
+
+    /** h(LZ0/a;LW0/a;JJJJJJJILjava/lang/Object;)V */
+    public static void h(Object arg1, Object arg2, long arg3, long arg4, long arg5, long arg6, long arg7, long arg8, long arg9, int arg10, Object arg11) throws Throwable {
+        Object oA2 = null, oA3 = null;
+        int i0 = 0, i1 = 0;
+        long l2 = 0L, l4 = 0L, l6 = 0L, l8 = 0L, l10 = 0L, l12 = 0L, l14 = 0L, lA16 = 0L;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = arg10;
+                    i1 = i0 & 2;
+                    l2 = 0L;
+                    if (i1 == 0) { block = 2; continue; }
+                case 1:
+                    l4 = l2;
+                    block = 3; continue;
+                case 2:
+                    l4 = arg3;
+                case 3:
+                    i1 = i0 & 4;
+                    if (i1 == 0) { block = 5; continue; }
+                case 4:
+                    l6 = l2;
+                    block = 6; continue;
+                case 5:
+                    l6 = arg4;
+                case 6:
+                    i1 = i0 & 8;
+                    if (i1 == 0) { block = 8; continue; }
+                case 7:
+                    l8 = l2;
+                    block = 9; continue;
+                case 8:
+                    l8 = arg5;
+                case 9:
+                    i1 = i0 & 16;
+                    if (i1 == 0) { block = 11; continue; }
+                case 10:
+                    l10 = l2;
+                    block = 12; continue;
+                case 11:
+                    l10 = arg6;
+                case 12:
+                    i1 = i0 & 32;
+                    if (i1 == 0) { block = 14; continue; }
+                case 13:
+                    l12 = l2;
+                    block = 15; continue;
+                case 14:
+                    l12 = arg7;
+                case 15:
+                    i1 = i0 & 64;
+                    if (i1 == 0) { block = 17; continue; }
+                case 16:
+                    l14 = l2;
+                    block = 18; continue;
+                case 17:
+                    l14 = arg8;
+                case 18:
+                    i0 = i0 & 128;
+                    if (i0 == 0) { block = 20; continue; }
+                case 19:
+                    block = 21; continue;
+                case 20:
+                    l2 = arg9;
+                case 21:
+                    oA2 = arg1;
+                    oA3 = arg2;
+                    arg4 = l4;
+                    arg5 = l6;
+                    arg6 = l8;
+                    arg7 = l10;
+                    arg8 = l12;
+                    arg9 = l14;
+                    lA16 = l2;
+                    ((api.Z0.a) oA2).g(oA3, arg4, arg5, arg6, arg7, arg8, arg9, lA16);
+                    return;
+            }
+        }
+    }
+
+    /** c(LN0/i;)V */
+    public static void c(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.Z0.a) self).b;
+        o1 = api.Z0.a$b.$allocate();
+        ((api.Z0.a$b) o1).$init(arg1, self);
+        ((api.p2.O) o0).a(o1);
+        return;
+    }
+
+    /** d()V */
+    public static void d(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.Z0.a) self).b;
+        o1 = api.Z0.a$c.$allocate();
+        ((api.Z0.a$c) o1).$init(self);
+        ((api.p2.O) o0).a(o1);
+        return;
+    }
+
+    /** e()V */
+    public static void e(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.Z0.a) self).b;
+        o1 = api.Z0.a$d.$allocate();
+        ((api.Z0.a$d) o1).$init(self);
+        ((api.p2.O) o0).a(o1);
+        return;
+    }
+
+    /** f(LW0/a;)V */
+    public static void f(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "data";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.Z0.a) self).b;
+        o1 = api.Z0.a$e.$allocate();
+        ((api.Z0.a$e) o1).$init(self, arg1);
+        ((api.p2.O) o0).a(o1);
+        return;
+    }
+
+    /** g(LW0/a;JJJJJJJ)V */
+    public static void g(Object self, Object arg1, long arg2, long arg3, long arg4, long arg5, long arg6, long arg7, long arg8) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o17 = null, o18 = null, o19 = null;
+        long l3 = 0L, l5 = 0L, l7 = 0L, l9 = 0L, l11 = 0L, l13 = 0L, l15 = 0L;
+        o1 = self;
+        o2 = arg1;
+        l3 = arg2;
+        l5 = arg3;
+        l7 = arg4;
+        l9 = arg5;
+        l11 = arg6;
+        l13 = arg7;
+        l15 = arg8;
+        o0 = "data";
+        o17 = o1;
+        o1 = arg1;
+        api.kotlin.jvm.internal.p.f(o1, o0);
+        o1 = self;
+        o0 = ((api.Z0.a) o1).b;
+        o1 = api.Z0.a$f.$allocate();
+        o18 = o0;
+        o0 = o1;
+        o19 = o1;
+        o1 = o17;
+        ((api.Z0.a$f) o0).$init(o1, o2, l3, l5, l7, l9, l11, l13, l15);
+        o0 = o18;
+        o1 = o19;
+        ((api.p2.O) o0).a(o1);
+        return;
+    }
+}

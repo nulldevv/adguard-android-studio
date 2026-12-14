@@ -1,0 +1,24 @@
+package lowered.com.google.android.material.datepicker;
+
+/** com.google.android.material.datepicker.MaterialCalendar$4 */
+public final class MaterialCalendar$4 {
+    /** Lcom/google/android/material/datepicker/MaterialCalendar; */
+    public Object this$0;
+
+    /** <init>(Lcom/google/android/material/datepicker/MaterialCalendar;)V */
+    public static void initialize(Object self, Object arg1) throws Throwable {
+        ((api.com.google.android.material.datepicker.MaterialCalendar$4) self).this$0 = arg1;
+        ((api.androidx.core.view.AccessibilityDelegateCompat) self).$init();
+        return;
+    }
+
+    /** onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V */
+    public static void onInitializeAccessibilityNodeInfo(Object self, Object arg1, Object arg2) throws Throwable {
+        int iA1 = 0;
+        ((api.androidx.core.view.AccessibilityDelegateCompat) self).$parent$onInitializeAccessibilityNodeInfo(arg1, arg2);
+        iA1 = 0;
+        arg1 = null;
+        ((api.androidx.core.view.accessibility.AccessibilityNodeInfoCompat) arg2).setScrollable(iA1);
+        return;
+    }
+}

@@ -1,0 +1,37 @@
+package lowered.androidx.work.impl.utils;
+
+/** androidx.work.impl.utils.StatusRunnable$3 */
+public final class StatusRunnable$3 {
+    public String val$tag;
+    /** Landroidx/work/impl/WorkManagerImpl; */
+    public Object val$workManager;
+
+    /** <init>(Landroidx/work/impl/WorkManagerImpl;Ljava/lang/String;)V */
+    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+        ((api.androidx.work.impl.utils.StatusRunnable$3) self).val$workManager = arg1;
+        ((api.androidx.work.impl.utils.StatusRunnable$3) self).val$tag = arg2;
+        ((api.androidx.work.impl.utils.StatusRunnable) self).$init();
+        return;
+    }
+
+    /** runInternal()Ljava/lang/Object; */
+    public static Object runInternal(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.work.impl.utils.StatusRunnable$3) self).runInternal();
+        return o0;
+    }
+
+    /** runInternal()Ljava/util/List; */
+    public static Object runInternal$2(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.androidx.work.impl.utils.StatusRunnable$3) self).val$workManager;
+        o0 = ((api.androidx.work.impl.WorkManagerImpl) o0).getWorkDatabase();
+        o0 = ((api.androidx.work.impl.WorkDatabase) o0).workSpecDao();
+        o1 = ((api.androidx.work.impl.utils.StatusRunnable$3) self).val$tag;
+        o0 = ((api.androidx.work.impl.model.WorkSpecDao) o0).getWorkStatusPojoForTag(o1);
+        o1 = api.androidx.work.impl.model.WorkSpec.WORK_INFO_MAPPER;
+        o0 = ((api.androidx.arch.core.util.Function) o1).apply(o0);
+        o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
+        return o0;
+    }
+}

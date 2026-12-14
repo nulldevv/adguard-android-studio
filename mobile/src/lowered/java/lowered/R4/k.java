@@ -1,0 +1,442 @@
+package lowered.R4;
+
+/** R4.k */
+public final class k {
+    /** Lkotlin/jvm/functions/Function1; */
+    public Object a;
+    /** Li5/d; */
+    public Object b;
+    public int c;
+    /** Lkotlin/jvm/functions/Function1; */
+    public Object d;
+    /** LC5/a; */
+    public Object e;
+    /** LC5/b; */
+    public Object f;
+    /** LR4/i; */
+    public Object g;
+
+    /** <init>(Landroidx/recyclerview/widget/RecyclerView;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Li5/d;LR4/e;ILN4/Z;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V */
+    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, int arg6, Object arg7, Object arg8, Object arg9, Object arg10, Object arg11) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null;
+        int i0 = 0, i1 = 0, i7 = 0;
+        o0 = "recyclerView";
+        o2 = arg1;
+        api.kotlin.jvm.internal.p.g(o2, o0);
+        o0 = "backgroundColorProvider";
+        o3 = arg2;
+        api.kotlin.jvm.internal.p.g(o3, o0);
+        o0 = "swipeContentProvider";
+        o4 = arg3;
+        api.kotlin.jvm.internal.p.g(o4, o0);
+        o0 = "snackMessageText";
+        o5 = arg4;
+        api.kotlin.jvm.internal.p.g(o5, o0);
+        o0 = "direction";
+        o8 = arg7;
+        api.kotlin.jvm.internal.p.g(o8, o0);
+        o0 = "processOnSwiped";
+        o9 = arg8;
+        api.kotlin.jvm.internal.p.g(o9, o0);
+        o0 = "canSwipe";
+        o12 = arg10;
+        api.kotlin.jvm.internal.p.g(o12, o0);
+        o0 = "snackCreated";
+        o11 = arg11;
+        api.kotlin.jvm.internal.p.g(o11, o0);
+        o13 = api.C5.a.$allocate();
+        o0 = api.java.lang.Boolean.TRUE;
+        ((api.C5.a) o13).$init(o0);
+        o14 = api.C5.b.$allocate();
+        i0 = 0;
+        o0 = null;
+        i1 = 1;
+        ((api.C5.b) o14).$init(o0, i1, o0);
+        o1 = self;
+        o6 = arg5;
+        i7 = arg6;
+        o10 = arg9;
+        ((api.R4.k) o1).$init(o2, o3, o4, o5, o6, i7, o8, o9, o10, o11, o12, o13, o14);
+        return;
+    }
+
+    /** <init>(Landroidx/recyclerview/widget/RecyclerView;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Li5/d;LR4/e;ILN4/Z;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;LC5/a;LC5/b;)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, int arg6, Object arg7, Object arg8, Object arg9, Object arg10, Object arg11, Object arg12, Object arg13) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null;
+        int i1 = 0, i8 = 0;
+        o0 = self;
+        o1 = arg13;
+        o15 = api.R4.g.$allocate();
+        o3 = ((api.android.view.View) arg1).getContext();
+        o14 = "getContext(...)";
+        api.kotlin.jvm.internal.p.f(o3, o14);
+        o13 = api.R4.k$a.$allocate();
+        ((api.R4.k$a) o13).$init(o1);
+        o2 = o15;
+        o4 = arg2;
+        o5 = arg3;
+        o6 = arg4;
+        o7 = arg5;
+        i8 = arg6;
+        o9 = arg7;
+        o10 = arg8;
+        o11 = arg9;
+        o12 = arg11;
+        o16 = o13;
+        o13 = arg10;
+        o17 = o14;
+        o14 = arg12;
+        o1 = o15;
+        o15 = o16;
+        ((api.R4.g) o2).$init(o3, o4, o5, o6, o7, i8, o9, o10, o11, o12, o13, o14, o15);
+        ((api.androidx.recyclerview.widget.ItemTouchHelper) o0).$init(o1);
+        o1 = arg2;
+        ((api.R4.k) o0).a = o1;
+        o1 = arg4;
+        ((api.R4.k) o0).b = o1;
+        i1 = arg6;
+        ((api.R4.k) o0).c = i1;
+        o1 = arg11;
+        ((api.R4.k) o0).d = o1;
+        o1 = arg12;
+        ((api.R4.k) o0).e = o1;
+        o1 = arg13;
+        ((api.R4.k) o0).f = o1;
+        o1 = api.R4.i.$allocate();
+        o2 = ((api.android.view.View) arg1).getContext();
+        o3 = o17;
+        api.kotlin.jvm.internal.p.f(o2, o3);
+        ((api.R4.i) o1).$init(o2);
+        ((api.R4.k) o0).g = o1;
+        ((api.androidx.recyclerview.widget.ItemTouchHelper) self).attachToRecyclerView(arg1);
+        return;
+    }
+
+    /** a(Landroidx/recyclerview/widget/RecyclerView;)Le7/n; */
+    public static Object a(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i7 = 0, i8 = 0, i9 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.androidx.recyclerview.widget.RecyclerView) arg1).getLayoutManager();
+                    i1 = 0;
+                    o1 = null;
+                    if (o0 == null) { block = 17; continue; }
+                case 1:
+                    i2 = ((api.androidx.recyclerview.widget.RecyclerView$LayoutManager) o0).getChildCount();
+                    i3 = 0;
+                    o3 = null;
+                    o4 = o1;
+                    o5 = o4;
+                case 2:
+                    if (i3 >= i2) { block = 16; continue; }
+                case 3:
+                    o6 = ((api.androidx.recyclerview.widget.RecyclerView$LayoutManager) o0).getChildAt(i3);
+                    if (o6 != null) { block = 5; continue; }
+                case 4:
+                    block = 15; continue;
+                case 5:
+                    api.kotlin.jvm.internal.p.d(o6);
+                    i7 = ((api.androidx.recyclerview.widget.RecyclerView) arg1).getChildAdapterPosition(o6);
+                    o7 = api.java.lang.Integer.valueOf(i7);
+                    i8 = ((api.java.lang.Number) o7).intValue();
+                    i9 = -1;
+                    if (i8 == i9) { block = 8; continue; }
+                case 6:
+                    o9 = ((api.R4.k) self).d;
+                    o8 = api.java.lang.Integer.valueOf(i8);
+                    o8 = ((api.kotlin.jvm.functions.Function1) o9).invoke(o8);
+                    o8 = bridge.Runtime.cast(o8, api.java.lang.Boolean.class);
+                    i8 = ((api.java.lang.Boolean) o8).booleanValue();
+                    if (i8 == 0) { block = 8; continue; }
+                case 7:
+                    block = 9; continue;
+                case 8:
+                    o7 = o1;
+                case 9:
+                    if (o7 == null) { block = 15; continue; }
+                case 10:
+                    i7 = Float.floatToRawIntBits(((api.android.view.View) o6).getTranslationY());
+                    i8 = 0;
+                    o8 = null;
+                    i7 = bridge.Runtime.cmpg(Float.intBitsToFloat(i7), Float.intBitsToFloat(i8));
+                    if (i7 >= 0) { block = 12; continue; }
+                case 11:
+                    o4 = o6;
+                    block = 15; continue;
+                case 12:
+                    i7 = Float.floatToRawIntBits(((api.android.view.View) o6).getTranslationY());
+                    i7 = bridge.Runtime.cmpl(Float.intBitsToFloat(i7), Float.intBitsToFloat(i8));
+                    if (i7 <= 0) { block = 15; continue; }
+                case 13:
+                    if (o5 != null) { block = 15; continue; }
+                case 14:
+                    o5 = o6;
+                case 15:
+                    i3 = i3 + 1;
+                    block = 2; continue;
+                case 16:
+                    o1 = o4;
+                    block = 18; continue;
+                case 17:
+                    o5 = o1;
+                case 18:
+                    arg1 = api.e7.n.$allocate();
+                    ((api.e7.n) arg1).$init(o1, o5);
+                    return arg1;
+            }
+        }
+    }
+
+    /** b(Landroidx/recyclerview/widget/RecyclerView;)Le7/n; */
+    public static Object b(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg1 = ((api.R4.k) self).a(arg1);
+                    o0 = ((api.e7.n) arg1).a();
+                    o0 = bridge.Runtime.cast(o0, api.android.view.View.class);
+                    arg1 = ((api.e7.n) arg1).b();
+                    arg1 = bridge.Runtime.cast(arg1, api.android.view.View.class);
+                    i1 = 0;
+                    o1 = null;
+                    i2 = 0;
+                    o2 = null;
+                    if (o0 == null) { block = 13; continue; }
+                case 1:
+                    if (arg1 == null) { block = 13; continue; }
+                case 2:
+                    i3 = ((api.android.view.View) o0).getBottom();
+                    i4 = Float.floatToRawIntBits(((api.android.view.View) o0).getTranslationY());
+                    i4 = (int) Float.intBitsToFloat(i4);
+                    i3 = i3 + i4;
+                    o0 = ((api.android.view.View) o0).getLayoutParams();
+                    i4 = (o0 instanceof api.android.view.ViewGroup$MarginLayoutParams ? 1 : 0);
+                    if (i4 == 0) { block = 4; continue; }
+                case 3:
+                    o0 = bridge.Runtime.cast(o0, api.android.view.ViewGroup$MarginLayoutParams.class);
+                    block = 5; continue;
+                case 4:
+                    o0 = o1;
+                case 5:
+                    if (o0 == null) { block = 7; continue; }
+                case 6:
+                    i0 = ((api.android.view.ViewGroup$MarginLayoutParams) o0).bottomMargin;
+                    block = 8; continue;
+                case 7:
+                    i0 = i2;
+                case 8:
+                    i3 = i3 + i0;
+                    i0 = ((api.android.view.View) arg1).getTop();
+                    i4 = Float.floatToRawIntBits(((api.android.view.View) arg1).getTranslationY());
+                    i4 = (int) Float.intBitsToFloat(i4);
+                    i0 = i0 + i4;
+                    arg1 = ((api.android.view.View) arg1).getLayoutParams();
+                    i4 = (arg1 instanceof api.android.view.ViewGroup$MarginLayoutParams ? 1 : 0);
+                    if (i4 == 0) { block = 10; continue; }
+                case 9:
+                    o1 = arg1;
+                    o1 = bridge.Runtime.cast(o1, api.android.view.ViewGroup$MarginLayoutParams.class);
+                case 10:
+                    if (o1 == null) { block = 12; continue; }
+                case 11:
+                    i2 = ((api.android.view.ViewGroup$MarginLayoutParams) o1).topMargin;
+                case 12:
+                    i2 = i0 - i2;
+                    iA1 = i2;
+                    i2 = i3;
+                    block = 38; continue;
+                case 13:
+                    if (o0 == null) { block = 25; continue; }
+                case 14:
+                    iA1 = ((api.android.view.View) o0).getBottom();
+                    i3 = Float.floatToRawIntBits(((api.android.view.View) o0).getTranslationY());
+                    i3 = (int) Float.intBitsToFloat(i3);
+                    iA1 = iA1 + i3;
+                    o3 = ((api.android.view.View) o0).getLayoutParams();
+                    i4 = (o3 instanceof api.android.view.ViewGroup$MarginLayoutParams ? 1 : 0);
+                    if (i4 == 0) { block = 16; continue; }
+                case 15:
+                    o3 = bridge.Runtime.cast(o3, api.android.view.ViewGroup$MarginLayoutParams.class);
+                    block = 17; continue;
+                case 16:
+                    o3 = o1;
+                case 17:
+                    if (o3 == null) { block = 19; continue; }
+                case 18:
+                    i3 = ((api.android.view.ViewGroup$MarginLayoutParams) o3).bottomMargin;
+                    block = 20; continue;
+                case 19:
+                    i3 = i2;
+                case 20:
+                    iA1 = iA1 + i3;
+                    i3 = ((api.android.view.View) o0).getBottom();
+                    o0 = ((api.android.view.View) o0).getLayoutParams();
+                    i4 = (o0 instanceof api.android.view.ViewGroup$MarginLayoutParams ? 1 : 0);
+                    if (i4 == 0) { block = 22; continue; }
+                case 21:
+                    o1 = o0;
+                    o1 = bridge.Runtime.cast(o1, api.android.view.ViewGroup$MarginLayoutParams.class);
+                case 22:
+                    if (o1 == null) { block = 24; continue; }
+                case 23:
+                    i2 = ((api.android.view.ViewGroup$MarginLayoutParams) o1).bottomMargin;
+                case 24:
+                    i2 = i2 + i3;
+                    i5 = i2;
+                    i2 = iA1;
+                    iA1 = i5;
+                    block = 38; continue;
+                case 25:
+                    if (arg1 == null) { block = 37; continue; }
+                case 26:
+                    i0 = ((api.android.view.View) arg1).getTop();
+                    o3 = ((api.android.view.View) arg1).getLayoutParams();
+                    i4 = (o3 instanceof api.android.view.ViewGroup$MarginLayoutParams ? 1 : 0);
+                    if (i4 == 0) { block = 28; continue; }
+                case 27:
+                    o3 = bridge.Runtime.cast(o3, api.android.view.ViewGroup$MarginLayoutParams.class);
+                    block = 29; continue;
+                case 28:
+                    o3 = o1;
+                case 29:
+                    if (o3 == null) { block = 31; continue; }
+                case 30:
+                    i3 = ((api.android.view.ViewGroup$MarginLayoutParams) o3).topMargin;
+                    block = 32; continue;
+                case 31:
+                    i3 = i2;
+                case 32:
+                    i0 = i0 - i3;
+                    i3 = ((api.android.view.View) arg1).getTop();
+                    i4 = Float.floatToRawIntBits(((api.android.view.View) arg1).getTranslationY());
+                    i4 = (int) Float.intBitsToFloat(i4);
+                    i3 = i3 + i4;
+                    arg1 = ((api.android.view.View) arg1).getLayoutParams();
+                    i4 = (arg1 instanceof api.android.view.ViewGroup$MarginLayoutParams ? 1 : 0);
+                    if (i4 == 0) { block = 34; continue; }
+                case 33:
+                    o1 = arg1;
+                    o1 = bridge.Runtime.cast(o1, api.android.view.ViewGroup$MarginLayoutParams.class);
+                case 34:
+                    if (o1 == null) { block = 36; continue; }
+                case 35:
+                    i2 = ((api.android.view.ViewGroup$MarginLayoutParams) o1).topMargin;
+                case 36:
+                    i2 = i3 - i2;
+                    iA1 = i2;
+                    i2 = i0;
+                    block = 38; continue;
+                case 37:
+                    iA1 = i2;
+                case 38:
+                    o0 = api.e7.n.$allocate();
+                    o1 = api.java.lang.Integer.valueOf(i2);
+                    arg1 = api.java.lang.Integer.valueOf(iA1);
+                    ((api.e7.n) o0).$init(o1, arg1);
+                    return o0;
+            }
+        }
+    }
+
+    /** c(Z)V */
+    public static void c(Object self, int arg1) throws Throwable {
+        Object o0 = null, oA1 = null;
+        o0 = ((api.R4.k) self).e;
+        oA1 = api.java.lang.Boolean.valueOf(arg1);
+        ((api.C5.a) o0).b(oA1);
+        return;
+    }
+
+    /** d(Landroid/graphics/drawable/Drawable;Landroid/graphics/Canvas;II)V */
+    public static void d(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0, i1 = 0;
+        o0 = ((api.android.graphics.drawable.Drawable) arg1).getBounds();
+        i0 = ((api.android.graphics.Rect) o0).left;
+        o1 = ((api.android.graphics.drawable.Drawable) arg1).getBounds();
+        i1 = ((api.android.graphics.Rect) o1).right;
+        ((api.android.graphics.drawable.Drawable) arg1).setBounds(i0, arg3, i1, arg4);
+        ((api.android.graphics.drawable.Drawable) arg1).draw(arg2);
+        return;
+    }
+
+    /** onDraw(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V */
+    public static void onDraw(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null, o6 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0;
+        Throwable caughtError = null;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "c";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    o0 = "parent";
+                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    o0 = "state";
+                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    o0 = ((api.androidx.recyclerview.widget.RecyclerView) arg2).getItemAnimator();
+                    if (o0 == null) { block = 11; continue; }
+                case 1:
+                    o1 = ((api.R4.k) self).f;
+                    o1 = ((api.C5.b) o1).a();
+                    o1 = bridge.Runtime.cast(o1, api.R4.f.class);
+                    if (o1 == null) { block = 10; continue; }
+                case 2:
+                    i0 = ((api.androidx.recyclerview.widget.RecyclerView$ItemAnimator) o0).isRunning();
+                    if (i0 == 0) { block = 10; continue; }
+                case 3:
+                    o0 = ((api.R4.k) self).b(arg2);
+                    o2 = ((api.e7.n) o0).a();
+                    o2 = bridge.Runtime.cast(o2, api.java.lang.Number.class);
+                    i2 = ((api.java.lang.Number) o2).intValue();
+                    o0 = ((api.e7.n) o0).b();
+                    o0 = bridge.Runtime.cast(o0, api.java.lang.Number.class);
+                    i0 = ((api.java.lang.Number) o0).intValue();
+                    o3 = ((api.R4.f) o1).a();
+                    if (o3 == null) { block = 5; continue; }
+                case 4:
+                    ((api.R4.k) self).d(o3, arg1, i2, i0);
+                case 5:
+                    o3 = ((api.R4.f) o1).b();
+                    if (o3 == null) { block = 11; continue; }
+                case 6:
+                    i4 = ((api.android.graphics.Canvas) arg1).save();
+                case 7:
+                    try {
+                        o5 = ((api.R4.f) o1).c();
+                        i5 = ((api.android.graphics.Rect) o5).left;
+                        o6 = ((api.R4.f) o1).c();
+                        i6 = ((api.android.graphics.Rect) o6).right;
+                        ((api.android.graphics.Canvas) arg1).clipRect(i5, i2, i6, i0);
+                        o0 = ((api.R4.f) o1).c();
+                        i1 = ((api.R4.f) o1).d();
+                        o2 = ((api.R4.k) self).g;
+                        ((api.R4.h) o3).a(arg1, o0, i1, o2);
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 9; continue;
+                    }
+                case 8:
+                    ((api.android.graphics.Canvas) arg1).restoreToCount(i4);
+                    block = 11; continue;
+                case 9:
+                    arg2 = caughtError;
+                    ((api.android.graphics.Canvas) arg1).restoreToCount(i4);
+                    throw (Throwable) arg2;
+                case 10:
+                    o0 = ((api.R4.k) self).f;
+                    ((api.C5.b) o0).d();
+                case 11:
+                    ((api.androidx.recyclerview.widget.ItemTouchHelper) self).$parent$onDraw(arg1, arg2, arg3);
+                    return;
+            }
+        }
+    }
+}

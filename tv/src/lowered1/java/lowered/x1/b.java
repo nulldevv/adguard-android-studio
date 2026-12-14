@@ -1,0 +1,320 @@
+package lowered.x1;
+
+/** x1.b */
+public final class b {
+    /** Lx1/b$a; */
+    public static Object n;
+    public int e;
+    public int i;
+    public String j;
+    /** Lx1/a; */
+    public Object k;
+    /** Ljava/util/List; */
+    public Object l;
+    public boolean m;
+
+    /** <clinit>()V */
+    public static void initializeClass() throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0;
+        o0 = api.x1.b$a.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.x1.b$a) o0).$init(o1);
+        api.x1.b.n = o0;
+        return;
+    }
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
+        i7 = 63;
+        i8 = 0;
+        o8 = null;
+        i1 = 0;
+        o1 = null;
+        i2 = 0;
+        o2 = null;
+        i3 = 0;
+        o3 = null;
+        i4 = 0;
+        o4 = null;
+        i5 = 0;
+        o5 = null;
+        i6 = 0;
+        o6 = null;
+        o0 = self;
+        ((api.x1.b) o0).$init(i1, i2, o3, o4, o5, i6, i7, o8);
+        return;
+    }
+
+    /** <init>(IILjava/lang/String;Lx1/a;Ljava/util/List;Z)V */
+    public static void initialize$2(Object self, int arg1, int arg2, Object arg3, Object arg4, Object arg5, int arg6) throws Throwable {
+        Object o0 = null;
+        o0 = "name";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        o0 = "type";
+        api.kotlin.jvm.internal.p.f(arg4, o0);
+        o0 = "upstreams";
+        api.kotlin.jvm.internal.p.f(arg5, o0);
+        ((api.java.lang.Object) self).$init();
+        ((api.x1.b) self).e = arg1;
+        ((api.x1.b) self).i = arg2;
+        ((api.x1.b) self).j = arg3;
+        ((api.x1.b) self).k = arg4;
+        ((api.x1.b) self).l = arg5;
+        ((api.x1.b) self).m = arg6;
+        return;
+    }
+
+    /** <init>(IILjava/lang/String;Lx1/a;Ljava/util/List;ZILkotlin/jvm/internal/h;)V */
+    public static void initialize$3(Object self, int arg1, int arg2, Object arg3, Object arg4, Object arg5, int arg6, int arg7, Object arg8) throws Throwable {
+        Object o1 = null, o2 = null, o3 = null, oA1 = null, oA6 = null;
+        int i0 = 0, iA3 = 0, iA8 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    iA8 = arg7 & 1;
+                    i0 = -2147483648;
+                    if (iA8 == 0) { block = 2; continue; }
+                case 1:
+                    iA8 = i0;
+                    block = 3; continue;
+                case 2:
+                    iA8 = arg1;
+                case 3:
+                    arg1 = arg7 & 2;
+                    if (arg1 == 0) { block = 5; continue; }
+                case 4:
+                    block = 6; continue;
+                case 5:
+                    i0 = arg2;
+                case 6:
+                    arg1 = arg7 & 4;
+                    if (arg1 == 0) { block = 8; continue; }
+                case 7:
+                    arg3 = "";
+                case 8:
+                    o1 = arg3;
+                    arg1 = arg7 & 8;
+                    if (arg1 == 0) { block = 10; continue; }
+                case 9:
+                    arg4 = api.x1.a.Regular;
+                case 10:
+                    o2 = arg4;
+                    arg1 = arg7 & 16;
+                    if (arg1 == 0) { block = 12; continue; }
+                case 11:
+                    arg5 = api.n6.q.m();
+                case 12:
+                    o3 = arg5;
+                    arg1 = arg7 & 32;
+                    if (arg1 == 0) { block = 14; continue; }
+                case 13:
+                    arg6 = 0;
+                    oA6 = null;
+                case 14:
+                    arg7 = arg6;
+                    oA1 = self;
+                    arg2 = iA8;
+                    iA3 = i0;
+                    arg4 = o1;
+                    arg5 = o2;
+                    oA6 = o3;
+                    ((api.x1.b) oA1).$init(arg2, iA3, arg4, arg5, oA6, arg7);
+                    return;
+            }
+        }
+    }
+
+    /** a()I */
+    public static int a(Object self) throws Throwable {
+        int i0 = 0;
+        i0 = ((api.x1.b) self).e;
+        return i0;
+    }
+
+    /** b()Ljava/lang/String; */
+    public static Object b(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.x1.b) self).j;
+        return o0;
+    }
+
+    /** c()Lx1/a; */
+    public static Object c(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.x1.b) self).k;
+        return o0;
+    }
+
+    /** d()Ljava/util/List; */
+    public static Object d(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.x1.b) self).l;
+        return o0;
+    }
+
+    /** equals(Ljava/lang/Object;)Z */
+    public static int $equals(Object self, Object arg1) throws Throwable {
+        Object o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = 1;
+                    if (self != arg1) { block = 2; continue; }
+                case 1:
+                    return i0;
+                case 2:
+                    i1 = (arg1 instanceof api.x1.b ? 1 : 0);
+                    i2 = 0;
+                    o2 = null;
+                    if (i1 != 0) { block = 4; continue; }
+                case 3:
+                    return i2;
+                case 4:
+                    arg1 = bridge.Runtime.cast(arg1, api.x1.b.class);
+                    i1 = ((api.x1.b) self).e;
+                    i3 = ((api.x1.b) arg1).e;
+                    if (i1 == i3) { block = 6; continue; }
+                case 5:
+                    return i2;
+                case 6:
+                    i1 = ((api.x1.b) self).i;
+                    i3 = ((api.x1.b) arg1).i;
+                    if (i1 == i3) { block = 8; continue; }
+                case 7:
+                    return i2;
+                case 8:
+                    o1 = ((api.x1.b) self).j;
+                    o3 = ((api.x1.b) arg1).j;
+                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    if (i1 != 0) { block = 10; continue; }
+                case 9:
+                    return i2;
+                case 10:
+                    o1 = ((api.x1.b) self).k;
+                    o3 = ((api.x1.b) arg1).k;
+                    if (o1 == o3) { block = 12; continue; }
+                case 11:
+                    return i2;
+                case 12:
+                    o1 = ((api.x1.b) self).l;
+                    o3 = ((api.x1.b) arg1).l;
+                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    if (i1 != 0) { block = 14; continue; }
+                case 13:
+                    return i2;
+                case 14:
+                    i1 = ((api.x1.b) self).m;
+                    iA1 = ((api.x1.b) arg1).m;
+                    if (i1 == iA1) { block = 16; continue; }
+                case 15:
+                    return i2;
+                case 16:
+                    return i0;
+            }
+        }
+    }
+
+    /** hashCode()I */
+    public static int $hashCode(Object self) throws Throwable {
+        Object o1 = null;
+        int i0 = 0, i1 = 0;
+        i0 = ((api.x1.b) self).e;
+        i0 = api.java.lang.Integer.$hashCode(i0);
+        i0 = i0 * 31;
+        i1 = ((api.x1.b) self).i;
+        i1 = api.java.lang.Integer.$hashCode(i1);
+        i0 = i0 + i1;
+        i0 = i0 * 31;
+        o1 = ((api.x1.b) self).j;
+        i1 = ((api.java.lang.String) o1).$hashCode();
+        i0 = i0 + i1;
+        i0 = i0 * 31;
+        o1 = ((api.x1.b) self).k;
+        i1 = ((api.java.lang.Object) o1).$hashCode();
+        i0 = i0 + i1;
+        i0 = i0 * 31;
+        o1 = ((api.x1.b) self).l;
+        i1 = ((api.java.lang.Object) o1).$hashCode();
+        i0 = i0 + i1;
+        i0 = i0 * 31;
+        i1 = ((api.x1.b) self).m;
+        i1 = api.java.lang.Boolean.$hashCode(i1);
+        i0 = i0 + i1;
+        return i0;
+    }
+
+    /** serialize(Lf3/b;)V */
+    public static void serialize(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0;
+        o0 = "view";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        i0 = ((api.x1.b) self).e;
+        o0 = api.java.lang.Integer.valueOf(i0);
+        o1 = "id";
+        ((api.f3.b) arg1).g(o1, o0);
+        i0 = ((api.x1.b) self).i;
+        o0 = api.java.lang.Integer.valueOf(i0);
+        o1 = "providerId";
+        ((api.f3.b) arg1).g(o1, o0);
+        o0 = "name";
+        o1 = ((api.x1.b) self).j;
+        ((api.f3.b) arg1).b(o0, o1);
+        o0 = ((api.x1.b) self).k;
+        o0 = ((api.java.lang.Object) o0).$toString();
+        o1 = "type";
+        ((api.f3.b) arg1).b(o1, o0);
+        o0 = ((api.x1.b) self).l;
+        o1 = api.x1.b$b.e;
+        o2 = "upstreams";
+        ((api.f3.b) arg1).e(o2, o0, o1);
+        i0 = ((api.x1.b) self).m;
+        o0 = api.java.lang.Boolean.valueOf(i0);
+        o1 = "parallelResolve";
+        ((api.f3.b) arg1).l(o1, o0);
+        return;
+    }
+
+    /** toString()Ljava/lang/String; */
+    public static Object $toString(Object self) throws Throwable {
+        Object o0 = null, o2 = null, o3 = null, o4 = null, o6 = null, o7 = null;
+        int i0 = 0, i1 = 0, i5 = 0;
+        i0 = ((api.x1.b) self).e;
+        i1 = ((api.x1.b) self).i;
+        o2 = ((api.x1.b) self).j;
+        o3 = ((api.x1.b) self).k;
+        o4 = ((api.x1.b) self).l;
+        i5 = ((api.x1.b) self).m;
+        o6 = api.java.lang.StringBuilder.$allocate();
+        ((api.java.lang.StringBuilder) o6).$init();
+        o7 = "DnsServer_N90_53d8b62d(id=";
+        ((api.java.lang.StringBuilder) o6).append(o7);
+        ((api.java.lang.StringBuilder) o6).append(i0);
+        o0 = ", providerId=";
+        ((api.java.lang.StringBuilder) o6).append(o0);
+        ((api.java.lang.StringBuilder) o6).append(i1);
+        o0 = ", name=";
+        ((api.java.lang.StringBuilder) o6).append(o0);
+        ((api.java.lang.StringBuilder) o6).append(o2);
+        o0 = ", type=";
+        ((api.java.lang.StringBuilder) o6).append(o0);
+        ((api.java.lang.StringBuilder) o6).append$2(o3);
+        o0 = ", upstreams=";
+        ((api.java.lang.StringBuilder) o6).append(o0);
+        ((api.java.lang.StringBuilder) o6).append$2(o4);
+        o0 = ", parallelResolve=";
+        ((api.java.lang.StringBuilder) o6).append(o0);
+        ((api.java.lang.StringBuilder) o6).append$3(i5);
+        o0 = ")";
+        ((api.java.lang.StringBuilder) o6).append(o0);
+        o0 = ((api.java.lang.StringBuilder) o6).$toString();
+        return o0;
+    }
+}

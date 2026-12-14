@@ -1,0 +1,33 @@
+package lowered.androidx.navigation;
+
+/** androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$6 */
+public final class NavGraphViewModelLazyKt$navGraphViewModels$6 {
+    /** Le7/g; */
+    public Object $backStackEntry$delegate;
+
+    /** <init>(Le7/g;)V */
+    public static void initialize(Object self, Object arg1) throws Throwable {
+        int iA1 = 0;
+        ((api.androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$6) self).$backStackEntry$delegate = arg1;
+        iA1 = 0;
+        arg1 = null;
+        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        return;
+    }
+
+    /** invoke()Landroidx/lifecycle/ViewModelProvider$Factory; */
+    public static Object invoke(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$6) self).$backStackEntry$delegate;
+        o0 = api.androidx.navigation.NavGraphViewModelLazyKt.access$navGraphViewModels$lambda$u002d2(o0);
+        o0 = ((api.androidx.navigation.NavBackStackEntry) o0).getDefaultViewModelProviderFactory();
+        return o0;
+    }
+
+    /** invoke()Ljava/lang/Object; */
+    public static Object invoke$2(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$6) self).invoke();
+        return o0;
+    }
+}

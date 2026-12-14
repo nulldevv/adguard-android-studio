@@ -1,0 +1,84 @@
+package lowered.i;
+
+/** i.d$k */
+public final class d$k {
+    /** Li/d; */
+    public Object e;
+
+    /** <init>(Li/d;)V */
+    public static void initialize(Object self, Object arg1) throws Throwable {
+        int iA1 = 0;
+        ((api.i.d$k) self).e = arg1;
+        iA1 = 0;
+        arg1 = null;
+        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        return;
+    }
+
+    /** invoke()Le7/n; */
+    public static Object invoke(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.i.d$k) self).e;
+                    o0 = api.i.d.s6(o0);
+                    o0 = ((api.j3.a) o0).b();
+                    o0 = bridge.Runtime.cast(o0, api.Q3.l.class);
+                    if (o0 == null) { block = 2; continue; }
+                case 1:
+                    o1 = api.i.e.m;
+                    o2 = ((api.i.d$k) self).e;
+                    o2 = api.i.d.o7(o2);
+                    o0 = api.Q3.m.a(o0, o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.i.e.class);
+                    block = 3; continue;
+                case 2:
+                    i0 = 0;
+                    o0 = null;
+                case 3:
+                    if (o0 != null) { block = 5; continue; }
+                case 4:
+                    o0 = api.i.d$d$a.a;
+                    block = 10; continue;
+                case 5:
+                    o1 = ((api.i.e) o0).b();
+                    if (o1 == null) { block = 9; continue; }
+                case 6:
+                    i1 = api.N8.o.y(o1);
+                    if (i1 == 0) { block = 8; continue; }
+                case 7:
+                    block = 9; continue;
+                case 8:
+                    o1 = api.i.d$d$c.$allocate();
+                    o2 = api.i.c.$allocate();
+                    o3 = ((api.i.e) o0).c();
+                    o4 = ((api.i.e) o0).d();
+                    o5 = ((api.i.e) o0).b();
+                    api.kotlin.jvm.internal.p.d(o5);
+                    o0 = ((api.i.e) o0).a();
+                    ((api.i.c) o2).$init(o3, o4, o5, o0);
+                    ((api.i.d$d$c) o1).$init(o2);
+                    o0 = o1;
+                    block = 10; continue;
+                case 9:
+                    o0 = api.i.d$d$b.a;
+                case 10:
+                    o1 = api.i.d$b$a.$allocate();
+                    ((api.i.d$b$a) o1).$init(o0);
+                    o0 = api.java.lang.Boolean.TRUE;
+                    o0 = api.e7.t.a(o1, o0);
+                    return o0;
+            }
+        }
+    }
+
+    /** invoke()Ljava/lang/Object; */
+    public static Object invoke$2(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.i.d$k) self).invoke();
+        return o0;
+    }
+}

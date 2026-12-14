@@ -1,0 +1,84 @@
+package lowered.org.jsoup.parser;
+
+/** org.jsoup.parser.l$U */
+public final class l$U {
+
+    /** <init>(Ljava/lang/String;I)V */
+    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        i0 = 0;
+        o0 = null;
+        ((api.org.jsoup.parser.l) self).$init(arg1, arg2, o0);
+        return;
+    }
+
+    /** read(Lorg/jsoup/parser/k;Lorg/jsoup/parser/a;)V */
+    public static void read(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = ((api.org.jsoup.parser.a) arg2).E();
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    ((api.org.jsoup.parser.k) arg1).g();
+                    arg2 = api.org.jsoup.parser.l.DoctypeName;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                    return;
+                case 2:
+                    iA2 = ((api.org.jsoup.parser.a) arg2).e();
+                    if (iA2 == 0) { block = 11; continue; }
+                case 3:
+                    i0 = 32;
+                    if (iA2 == i0) { block = 12; continue; }
+                case 4:
+                    i0 = 65535;
+                    if (iA2 == i0) { block = 10; continue; }
+                case 5:
+                    i0 = 9;
+                    if (iA2 == i0) { block = 12; continue; }
+                case 6:
+                    i0 = 10;
+                    if (iA2 == i0) { block = 12; continue; }
+                case 7:
+                    i0 = 12;
+                    if (iA2 == i0) { block = 12; continue; }
+                case 8:
+                    i0 = 13;
+                    if (iA2 == i0) { block = 12; continue; }
+                case 9:
+                    ((api.org.jsoup.parser.k) arg1).g();
+                    o0 = ((api.org.jsoup.parser.k) arg1).m;
+                    o0 = ((api.org.jsoup.parser.i$e) o0).b;
+                    ((api.java.lang.StringBuilder) o0).append$3(iA2);
+                    arg2 = api.org.jsoup.parser.l.DoctypeName;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                    block = 12; continue;
+                case 10:
+                    ((api.org.jsoup.parser.k) arg1).q(self);
+                    ((api.org.jsoup.parser.k) arg1).g();
+                    arg2 = ((api.org.jsoup.parser.k) arg1).m;
+                    i0 = 1;
+                    ((api.org.jsoup.parser.i$e) arg2).f = i0;
+                    ((api.org.jsoup.parser.k) arg1).o();
+                    arg2 = api.org.jsoup.parser.l.Data;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                    block = 12; continue;
+                case 11:
+                    ((api.org.jsoup.parser.k) arg1).s(self);
+                    ((api.org.jsoup.parser.k) arg1).g();
+                    arg2 = ((api.org.jsoup.parser.k) arg1).m;
+                    arg2 = ((api.org.jsoup.parser.i$e) arg2).b;
+                    i0 = 65533;
+                    ((api.java.lang.StringBuilder) arg2).append$3(i0);
+                    arg2 = api.org.jsoup.parser.l.DoctypeName;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                case 12:
+                    return;
+            }
+        }
+    }
+}

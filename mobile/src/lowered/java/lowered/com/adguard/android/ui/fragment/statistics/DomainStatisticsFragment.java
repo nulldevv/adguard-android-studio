@@ -1,0 +1,340 @@
+package lowered.com.adguard.android.ui.fragment.statistics;
+
+/** com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment */
+public final class DomainStatisticsFragment {
+    /** Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment$f; */
+    public static Object s;
+    /** Le7/g; */
+    public Object k;
+    /** Le7/g; */
+    public Object l;
+    /** Le7/g; */
+    public Object m;
+    /** Landroidx/recyclerview/widget/RecyclerView; */
+    public Object n;
+    /** Lcom/adguard/mobile/multikit/common/ui/view/AnimationView; */
+    public Object o;
+    public String p;
+    public String q;
+    /** LN4/Q; */
+    public Object r;
+
+    /** <clinit>()V */
+    public static void initializeClass() throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0;
+        o0 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$f.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$f) o0).$init(o1);
+        api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment.s = o0;
+        return;
+    }
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
+        int i1 = 0;
+        ((api.Z4.m) self).$init();
+        o0 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$x.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$x) o0).$init(o1);
+        o2 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$y.$allocate();
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$y) o2).$init(self);
+        o3 = api.e7.k.NONE;
+        o4 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$z.$allocate();
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$z) o4).$init(o2);
+        o2 = api.e7.h.a(o3, o4);
+        o3 = api.V2.j.class;
+        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o4 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$A.$allocate();
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$A) o4).$init(o2);
+        o5 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$B.$allocate();
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$B) o5).$init(o1, o2);
+        o0 = api.androidx.fragment.app.FragmentViewModelLazyKt.createViewModelLazy(self, o3, o4, o5, o0);
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).k = o0;
+        o0 = api.v3.d.a;
+        o0 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$v.$allocate();
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$v) o0).$init(o1);
+        o0 = api.e7.h.b(o0);
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).l = o0;
+        o0 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$w.$allocate();
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$w) o0).$init(o1);
+        o0 = api.e7.h.b(o0);
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).m = o0;
+        return;
+    }
+
+    /** A(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;)Lcom/adguard/mobile/multikit/common/ui/view/AnimationView; */
+    public static Object A(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).o;
+        return arg1;
+    }
+
+    /** B(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;)Landroidx/recyclerview/widget/RecyclerView; */
+    public static Object B(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).n;
+        return arg1;
+    }
+
+    /** C(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;)LN4/Q; */
+    public static Object C(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).r;
+        return arg1;
+    }
+
+    /** D(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;)LV2/j; */
+    public static Object D(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).L();
+        return arg1;
+    }
+
+    /** E(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;ILandroid/os/Bundle;)V */
+    public static void E(Object arg1, int arg2, Object arg3) throws Throwable {
+        ((api.Z4.k) arg1).o(arg2, arg3);
+        return;
+    }
+
+    /** F(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;Lcom/adguard/android/ui/view/ConstructTTTS;Ljava/util/Map;LC5/a;LC5/b;LN4/P$b;LN4/e0$a;)V */
+    public static void F(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6, Object arg7) throws Throwable {
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).M(arg2, arg3, arg4, arg5, arg6, arg7);
+        return;
+    }
+
+    /** G(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;LN4/Q;)V */
+    public static void G(Object arg1, Object arg2) throws Throwable {
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).r = arg2;
+        return;
+    }
+
+    /** H(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;LC5/b;)LN4/Q; */
+    public static Object H(Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).N(arg2);
+        return arg1;
+    }
+
+    /** I(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;Lcom/adguard/android/storage/DatePeriod;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;)V */
+    public static void I(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).O(arg2, arg3, arg4, arg5);
+        return;
+    }
+
+    /** J()Lx5/n; */
+    public static Object J(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).l;
+        o0 = ((api.e7.g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.x5.n.class);
+        return o0;
+    }
+
+    /** K()LF5/f; */
+    public static Object K(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).m;
+        o0 = ((api.e7.g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.F5.f.class);
+        return o0;
+    }
+
+    /** M(Lcom/adguard/android/ui/view/ConstructTTTS;Ljava/util/Map;LC5/a;LC5/b;LN4/P$b;LN4/e0$a;)V */
+    public static void M(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
+        o0 = ((api.C5.b) arg4).a();
+        o0 = bridge.Runtime.cast(o0, api.F2.g.class);
+        ((api.com.adguard.android.ui.view.ConstructTTTS) arg1).setItemSelectedQuietly(o0);
+        o0 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$s.$allocate();
+        o1 = o0;
+        o2 = arg4;
+        o3 = arg3;
+        o4 = arg5;
+        o5 = arg6;
+        o6 = arg2;
+        o7 = self;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$s) o1).$init(o2, o3, o4, o5, o6, o7);
+        ((api.com.adguard.android.ui.view.ConstructTTTS) arg1).setOnItemSelectedListener(o0);
+        return;
+    }
+
+    /** N(LC5/b;)LN4/Q; */
+    public static Object N(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).n;
+                    i1 = 0;
+                    o1 = null;
+                    if (o0 != null) { block = 2; continue; }
+                case 1:
+                    o0 = "recycler";
+                    api.kotlin.jvm.internal.p.x(o0);
+                    o0 = o1;
+                case 2:
+                    o2 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$t.$allocate();
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$t) o2).$init(arg1, self);
+                    iA1 = 2;
+                    arg1 = api.N4.K.d(o0, o1, o2, iA1, o1);
+                    return arg1;
+            }
+        }
+    }
+
+    /** x(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;)Ljava/lang/String; */
+    public static Object x(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).q;
+        return arg1;
+    }
+
+    /** y(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;)Lx5/n; */
+    public static Object y(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).J();
+        return arg1;
+    }
+
+    /** z(Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment;)LF5/f; */
+    public static Object z(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) arg1).K();
+        return arg1;
+    }
+
+    /** L()LV2/j; */
+    public static Object L(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).k;
+        o0 = ((api.e7.g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.V2.j.class);
+        return o0;
+    }
+
+    /** O(Lcom/adguard/android/storage/DatePeriod;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;)V */
+    public static void O(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
+        int i2 = 0, i5 = 0, i6 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.androidx.fragment.app.Fragment) self).getActivity();
+                    if (o0 != null) { block = 2; continue; }
+                case 1:
+                    return;
+                case 2:
+                    o4 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$u.$allocate();
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$u) o4).$init(arg1, self, arg2, arg3);
+                    i5 = 4;
+                    i6 = 0;
+                    o6 = null;
+                    o1 = "Select the date period on the \'Domain statistics\' screen";
+                    i2 = 0;
+                    o2 = null;
+                    o3 = arg4;
+                    api.C4.l.b(o0, o1, o2, o3, o4, i5, o6);
+                    return;
+            }
+        }
+    }
+
+    /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
+    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA3 = 0;
+        arg3 = "inflater";
+        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        iA3 = api.e.g.G0;
+        i0 = 0;
+        o0 = null;
+        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
+        return arg1;
+    }
+
+    /** onDestroyView()V */
+    public static void onDestroyView(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
+        i0 = 0;
+        o0 = null;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).r = o0;
+        return;
+    }
+
+    /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
+    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0, i2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "view";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    ((api.Z4.m) self).$parent$onViewCreated(arg1, arg2);
+                    arg2 = ((api.androidx.fragment.app.Fragment) self).getArguments();
+                    i0 = 3;
+                    i1 = 0;
+                    o1 = null;
+                    i2 = 0;
+                    o2 = null;
+                    if (arg2 == null) { block = 10; continue; }
+                case 1:
+                    o3 = "domain";
+                    arg2 = ((api.android.os.BaseBundle) arg2).getString(o3);
+                    if (arg2 != null) { block = 3; continue; }
+                case 2:
+                    block = 10; continue;
+                case 3:
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).p = arg2;
+                    arg2 = ((api.androidx.fragment.app.Fragment) self).getArguments();
+                    if (arg2 == null) { block = 9; continue; }
+                case 4:
+                    o3 = "company name";
+                    arg2 = ((api.android.os.BaseBundle) arg2).getString(o3);
+                    if (arg2 != null) { block = 6; continue; }
+                case 5:
+                    block = 9; continue;
+                case 6:
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).q = arg2;
+                    o3 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).p;
+                    if (o3 != null) { block = 8; continue; }
+                case 7:
+                    api.com.adguard.mobile.multikit.common.ui.extension.i.b(self, i1, o2, i0, o2);
+                    return;
+                case 8:
+                    i0 = api.e.f.U7;
+                    o0 = ((api.android.view.View) arg1).findViewById(i0);
+                    o1 = "findViewById(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = bridge.Runtime.cast(o0, api.androidx.recyclerview.widget.RecyclerView.class);
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).n = o0;
+                    i0 = api.e.f.x7;
+                    arg1 = ((api.android.view.View) arg1).findViewById(i0);
+                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.AnimationView.class);
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).o = arg1;
+                    arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).L();
+                    arg1 = ((api.V2.j) arg1).f();
+                    o0 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
+                    o1 = "getViewLifecycleOwner(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o1 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$q.$allocate();
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$q) o1).$init(self);
+                    o2 = api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$r.$allocate();
+                    ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$r) o2).$init(o1);
+                    ((api.g5.l) arg1).observe(o0, o2);
+                    arg1 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment) self).L();
+                    ((api.V2.j) arg1).h(arg2, o3);
+                    return;
+                case 9:
+                    api.com.adguard.mobile.multikit.common.ui.extension.i.b(self, i1, o2, i0, o2);
+                    return;
+                case 10:
+                    api.com.adguard.mobile.multikit.common.ui.extension.i.b(self, i1, o2, i0, o2);
+                    return;
+            }
+        }
+    }
+}

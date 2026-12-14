@@ -1,0 +1,232 @@
+package lowered.com.squareup.wire;
+
+/** com.squareup.wire.v */
+public final class v {
+    /** Lcom/squareup/wire/q; */
+    public Object a;
+
+    /** <init>(Lcom/squareup/wire/q;)V */
+    public static void initialize(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
+        int i4 = 0;
+        o0 = "originalAdapter";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o2 = ((api.com.squareup.wire.q) arg1).getFieldEncoding$wire_runtime();
+        o0 = api.java.util.List.class;
+        o3 = api.kotlin.jvm.internal.H.b(o0);
+        o5 = ((api.com.squareup.wire.q) arg1).getSyntax();
+        o6 = api.f7.q.m();
+        i4 = 0;
+        o4 = null;
+        o1 = self;
+        ((api.com.squareup.wire.q) o1).$init(o2, o3, o4, o5, o6);
+        ((api.com.squareup.wire.v) self).a = arg1;
+        return;
+    }
+
+    /** a(Lcom/squareup/wire/t;)Ljava/util/List; */
+    public static Object a(Object self, Object arg1) throws Throwable {
+        Object o0 = null;
+        o0 = "reader";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = ((api.com.squareup.wire.v) self).a;
+        arg1 = ((api.com.squareup.wire.q) o0).decode(arg1);
+        arg1 = api.f7.q.e(arg1);
+        return arg1;
+    }
+
+    /** b(Lcom/squareup/wire/u;Ljava/util/List;)V */
+    public static void b(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "writer";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        arg1 = "value";
+        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
+        arg2 = "Repeated values can only be encoded with a tag.";
+        ((api.java.lang.UnsupportedOperationException) arg1).$init(arg2);
+        throw (Throwable) arg1;
+    }
+
+    /** c(Lcom/squareup/wire/w;Ljava/util/List;)V */
+    public static void c(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "writer";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        arg1 = "value";
+        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
+        arg2 = "Repeated values can only be encoded with a tag.";
+        ((api.java.lang.UnsupportedOperationException) arg1).$init(arg2);
+        throw (Throwable) arg1;
+    }
+
+    /** d(Lcom/squareup/wire/u;ILjava/util/List;)V */
+    public static void d(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "writer";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    if (arg3 != null) { block = 2; continue; }
+                case 1:
+                    return;
+                case 2:
+                    i0 = ((api.java.util.List) arg3).size();
+                    i1 = 0;
+                    o1 = null;
+                case 3:
+                    if (i1 >= i0) { block = 5; continue; }
+                case 4:
+                    o2 = ((api.com.squareup.wire.v) self).a;
+                    o3 = ((api.java.util.List) arg3).get(i1);
+                    ((api.com.squareup.wire.q) o2).encodeWithTag(arg1, arg2, o3);
+                    i1 = i1 + 1;
+                    block = 3; continue;
+                case 5:
+                    return;
+            }
+        }
+    }
+
+    /** decode(Lcom/squareup/wire/t;)Ljava/lang/Object; */
+    public static Object decode(Object self, Object arg1) throws Throwable {
+        arg1 = ((api.com.squareup.wire.v) self).a(arg1);
+        return arg1;
+    }
+
+    /** e(Lcom/squareup/wire/w;ILjava/util/List;)V */
+    public static void e(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "writer";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    if (arg3 != null) { block = 2; continue; }
+                case 1:
+                    return;
+                case 2:
+                    i0 = ((api.java.util.List) arg3).size();
+                    i0 = i0 + -1;
+                case 3:
+                    i1 = -1;
+                    if (i1 >= i0) { block = 5; continue; }
+                case 4:
+                    o1 = ((api.com.squareup.wire.v) self).a;
+                    o2 = ((api.java.util.List) arg3).get(i0);
+                    ((api.com.squareup.wire.q) o1).encodeWithTag$2(arg1, arg2, o2);
+                    i0 = i0 + -1;
+                    block = 3; continue;
+                case 5:
+                    return;
+            }
+        }
+    }
+
+    /** encode(Lcom/squareup/wire/u;Ljava/lang/Object;)V */
+    public static void encode(Object self, Object arg1, Object arg2) throws Throwable {
+        arg2 = bridge.Runtime.cast(arg2, api.java.util.List.class);
+        ((api.com.squareup.wire.v) self).b(arg1, arg2);
+        return;
+    }
+
+    /** encode(Lcom/squareup/wire/w;Ljava/lang/Object;)V */
+    public static void encode$2(Object self, Object arg1, Object arg2) throws Throwable {
+        arg2 = bridge.Runtime.cast(arg2, api.java.util.List.class);
+        ((api.com.squareup.wire.v) self).c(arg1, arg2);
+        return;
+    }
+
+    /** encodeWithTag(Lcom/squareup/wire/u;ILjava/lang/Object;)V */
+    public static void encodeWithTag(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+        arg3 = bridge.Runtime.cast(arg3, api.java.util.List.class);
+        ((api.com.squareup.wire.v) self).d(arg1, arg2, arg3);
+        return;
+    }
+
+    /** encodeWithTag(Lcom/squareup/wire/w;ILjava/lang/Object;)V */
+    public static void encodeWithTag$2(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+        arg3 = bridge.Runtime.cast(arg3, api.java.util.List.class);
+        ((api.com.squareup.wire.v) self).e(arg1, arg2, arg3);
+        return;
+    }
+
+    /** encodedSize(Ljava/lang/Object;)I */
+    public static int encodedSize(Object self, Object arg1) throws Throwable {
+        int iA1 = 0;
+        arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
+        iA1 = ((api.com.squareup.wire.v) self).f(arg1);
+        return iA1;
+    }
+
+    /** encodedSizeWithTag(ILjava/lang/Object;)I */
+    public static int encodedSizeWithTag(Object self, int arg1, Object arg2) throws Throwable {
+        arg2 = bridge.Runtime.cast(arg2, api.java.util.List.class);
+        arg1 = ((api.com.squareup.wire.v) self).g(arg1, arg2);
+        return arg1;
+    }
+
+    /** f(Ljava/util/List;)I */
+    public static int f(Object self, Object arg1) throws Throwable {
+        Object o0 = null;
+        o0 = "value";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
+        o0 = "Repeated values can only be sized with a tag.";
+        ((api.java.lang.UnsupportedOperationException) arg1).$init(o0);
+        throw (Throwable) arg1;
+    }
+
+    /** g(ILjava/util/List;)I */
+    public static int g(Object self, int arg1, Object arg2) throws Throwable {
+        Object o0 = null, o3 = null, o4 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = 0;
+                    o0 = null;
+                    if (arg2 != null) { block = 2; continue; }
+                case 1:
+                    return i0;
+                case 2:
+                    i1 = ((api.java.util.List) arg2).size();
+                    i2 = i0;
+                case 3:
+                    if (i0 >= i1) { block = 5; continue; }
+                case 4:
+                    o3 = ((api.com.squareup.wire.v) self).a;
+                    o4 = ((api.java.util.List) arg2).get(i0);
+                    i3 = ((api.com.squareup.wire.q) o3).encodedSizeWithTag(arg1, o4);
+                    i2 = i2 + i3;
+                    i0 = i0 + 1;
+                    block = 3; continue;
+                case 5:
+                    return i2;
+            }
+        }
+    }
+
+    /** h(Ljava/util/List;)Ljava/util/List; */
+    public static Object h(Object self, Object arg1) throws Throwable {
+        Object o0 = null;
+        o0 = "value";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        arg1 = api.f7.q.m();
+        return arg1;
+    }
+
+    /** redact(Ljava/lang/Object;)Ljava/lang/Object; */
+    public static Object redact(Object self, Object arg1) throws Throwable {
+        arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
+        arg1 = ((api.com.squareup.wire.v) self).h(arg1);
+        return arg1;
+    }
+}

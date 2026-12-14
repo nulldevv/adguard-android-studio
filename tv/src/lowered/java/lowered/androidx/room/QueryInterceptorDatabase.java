@@ -1,0 +1,711 @@
+package lowered.androidx.room;
+
+/** androidx.room.QueryInterceptorDatabase */
+public final class QueryInterceptorDatabase {
+    /** Landroidx/sqlite/db/SupportSQLiteDatabase; */
+    public Object delegate;
+    /** Landroidx/room/RoomDatabase$QueryCallback; */
+    public Object queryCallback;
+    /** Ljava/util/concurrent/Executor; */
+    public Object queryCallbackExecutor;
+
+    /** <init>(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/util/concurrent/Executor;Landroidx/room/RoomDatabase$QueryCallback;)V */
+    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        o0 = "delegate";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "queryCallbackExecutor";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = "queryCallback";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        ((api.java.lang.Object) self).$init();
+        ((api.androidx.room.QueryInterceptorDatabase) self).delegate = arg1;
+        ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor = arg2;
+        ((api.androidx.room.QueryInterceptorDatabase) self).queryCallback = arg3;
+        return;
+    }
+
+    /** B(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void B(Object arg1) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.beginTransactionNonExclusive$lambda$1(arg1);
+        return;
+    }
+
+    /** J(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;[Ljava/lang/Object;)V */
+    public static void J(Object arg1, Object arg2, Object arg3) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.query$lambda$7(arg1, arg2, arg3);
+        return;
+    }
+
+    /** N(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void N(Object arg1) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.beginTransactionWithListener$lambda$2(arg1);
+        return;
+    }
+
+    /** S(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;)V */
+    public static void S(Object arg1, Object arg2) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.query$lambda$6(arg1, arg2);
+        return;
+    }
+
+    /** T(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void T(Object arg1) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.beginTransactionWithListenerNonExclusive$lambda$3(arg1);
+        return;
+    }
+
+    /** W(Landroidx/room/QueryInterceptorDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;Landroidx/room/QueryInterceptorProgram;)V */
+    public static void W(Object arg1, Object arg2, Object arg3) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.query$lambda$8(arg1, arg2, arg3);
+        return;
+    }
+
+    /** beginTransaction$lambda$0(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void beginTransaction$lambda$0(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = "BEGIN EXCLUSIVE TRANSACTION";
+        o1 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(o0, o1);
+        return;
+    }
+
+    /** beginTransactionNonExclusive$lambda$1(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void beginTransactionNonExclusive$lambda$1(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = "BEGIN DEFERRED TRANSACTION";
+        o1 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(o0, o1);
+        return;
+    }
+
+    /** beginTransactionWithListener$lambda$2(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void beginTransactionWithListener$lambda$2(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = "BEGIN EXCLUSIVE TRANSACTION";
+        o1 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(o0, o1);
+        return;
+    }
+
+    /** beginTransactionWithListenerNonExclusive$lambda$3(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void beginTransactionWithListenerNonExclusive$lambda$3(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = "BEGIN DEFERRED TRANSACTION";
+        o1 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(o0, o1);
+        return;
+    }
+
+    /** endTransaction$lambda$4(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void endTransaction$lambda$4(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = "END TRANSACTION";
+        o1 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(o0, o1);
+        return;
+    }
+
+    /** execSQL$lambda$10(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;)V */
+    public static void execSQL$lambda$10(Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "$sql";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(arg2, o0);
+        return;
+    }
+
+    /** execSQL$lambda$11(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;Ljava/util/List;)V */
+    public static void execSQL$lambda$11(Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "$sql";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = "$inputArguments";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(arg2, arg3);
+        return;
+    }
+
+    /** f(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;Ljava/util/List;)V */
+    public static void f(Object arg1, Object arg2, Object arg3) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.execSQL$lambda$11(arg1, arg2, arg3);
+        return;
+    }
+
+    /** g0(Landroidx/room/QueryInterceptorDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;Landroidx/room/QueryInterceptorProgram;)V */
+    public static void g0(Object arg1, Object arg2, Object arg3) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.query$lambda$9(arg1, arg2, arg3);
+        return;
+    }
+
+    /** i(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;)V */
+    public static void i(Object arg1, Object arg2) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.execSQL$lambda$10(arg1, arg2);
+        return;
+    }
+
+    /** m(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void m(Object arg1) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.endTransaction$lambda$4(arg1);
+        return;
+    }
+
+    /** o(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void o(Object arg1) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.setTransactionSuccessful$lambda$5(arg1);
+        return;
+    }
+
+    /** query$lambda$6(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;)V */
+    public static void query$lambda$6(Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "$query";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(arg2, o0);
+        return;
+    }
+
+    /** query$lambda$7(Landroidx/room/QueryInterceptorDatabase;Ljava/lang/String;[Ljava/lang/Object;)V */
+    public static void query$lambda$7(Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "$query";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = "$bindArgs";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        arg3 = api.n6.i.u0(arg3);
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(arg2, arg3);
+        return;
+    }
+
+    /** query$lambda$8(Landroidx/room/QueryInterceptorDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;Landroidx/room/QueryInterceptorProgram;)V */
+    public static void query$lambda$8(Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "$query";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = "$queryInterceptorProgram";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        arg2 = ((api.androidx.sqlite.db.SupportSQLiteQuery) arg2).getSql();
+        arg3 = ((api.androidx.room.QueryInterceptorProgram) arg3).getBindArgsCache$room_runtime_release();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(arg2, arg3);
+        return;
+    }
+
+    /** query$lambda$9(Landroidx/room/QueryInterceptorDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;Landroidx/room/QueryInterceptorProgram;)V */
+    public static void query$lambda$9(Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "$query";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = "$queryInterceptorProgram";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        arg2 = ((api.androidx.sqlite.db.SupportSQLiteQuery) arg2).getSql();
+        arg3 = ((api.androidx.room.QueryInterceptorProgram) arg3).getBindArgsCache$room_runtime_release();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(arg2, arg3);
+        return;
+    }
+
+    /** setTransactionSuccessful$lambda$5(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void setTransactionSuccessful$lambda$5(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "this$0";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        arg1 = ((api.androidx.room.QueryInterceptorDatabase) arg1).queryCallback;
+        o0 = "TRANSACTION SUCCESSFUL";
+        o1 = api.n6.q.m();
+        ((api.androidx.room.RoomDatabase$QueryCallback) arg1).onQuery(o0, o1);
+        return;
+    }
+
+    /** u(Landroidx/room/QueryInterceptorDatabase;)V */
+    public static void u(Object arg1) throws Throwable {
+        api.androidx.room.QueryInterceptorDatabase.beginTransaction$lambda$0(arg1);
+        return;
+    }
+
+    /** beginTransaction()V */
+    public static void beginTransaction(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.l.$allocate();
+        ((api.androidx.room.l) o1).$init(self);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransaction();
+        return;
+    }
+
+    /** beginTransactionNonExclusive()V */
+    public static void beginTransactionNonExclusive(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.n.$allocate();
+        ((api.androidx.room.n) o1).$init(self);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransactionNonExclusive();
+        return;
+    }
+
+    /** beginTransactionWithListener(Landroid/database/sqlite/SQLiteTransactionListener;)V */
+    public static void beginTransactionWithListener(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "transactionListener";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.q.$allocate();
+        ((api.androidx.room.q) o1).$init(self);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransactionWithListener(arg1);
+        return;
+    }
+
+    /** beginTransactionWithListenerNonExclusive(Landroid/database/sqlite/SQLiteTransactionListener;)V */
+    public static void beginTransactionWithListenerNonExclusive(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "transactionListener";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.h.$allocate();
+        ((api.androidx.room.h) o1).$init(self);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransactionWithListenerNonExclusive(arg1);
+        return;
+    }
+
+    /** close()V */
+    public static void close(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.java.io.Closeable) o0).close();
+        return;
+    }
+
+    /** compileStatement(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteStatement; */
+    public static Object compileStatement(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        o0 = "sql";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = api.androidx.room.QueryInterceptorStatement.$allocate();
+        o1 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        o1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o1).compileStatement(arg1);
+        o2 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o3 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallback;
+        ((api.androidx.room.QueryInterceptorStatement) o0).$init(o1, arg1, o2, o3);
+        return o0;
+    }
+
+    /** delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)I */
+    public static int delete(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        int iA1 = 0;
+        o0 = "table";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        iA1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).delete(arg1, arg2, arg3);
+        return iA1;
+    }
+
+    /** disableWriteAheadLogging()V */
+    public static void disableWriteAheadLogging(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).disableWriteAheadLogging();
+        return;
+    }
+
+    /** enableWriteAheadLogging()Z */
+    public static int enableWriteAheadLogging(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).enableWriteAheadLogging();
+        return i0;
+    }
+
+    /** endTransaction()V */
+    public static void endTransaction(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.g.$allocate();
+        ((api.androidx.room.g) o1).$init(self);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).endTransaction();
+        return;
+    }
+
+    /** execPerConnectionSQL(Ljava/lang/String;[Ljava/lang/Object;)V */
+    public static void execPerConnectionSQL(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "sql";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).execPerConnectionSQL(arg1, arg2);
+        return;
+    }
+
+    /** execSQL(Ljava/lang/String;)V */
+    public static void execSQL(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "sql";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.k.$allocate();
+        ((api.androidx.room.k) o1).$init(self, arg1);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).execSQL(arg1);
+        return;
+    }
+
+    /** execSQL(Ljava/lang/String;[Ljava/lang/Object;)V */
+    public static void execSQL$2(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0, i2 = 0;
+        o0 = "sql";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "bindArgs";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) o0).$init();
+        arg2 = api.n6.q.e(arg2);
+        ((api.java.util.List) o0).addAll(arg2);
+        arg2 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.o.$allocate();
+        ((api.androidx.room.o) o1).$init(self, arg1, o0);
+        ((api.java.util.concurrent.Executor) arg2).execute(o1);
+        arg2 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i1 = 1;
+        o1 = new api.java.util.List[i1];
+        i2 = 0;
+        o2 = null;
+        ((Object[]) o1)[i2] = o0;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg2).execSQL(arg1, o1);
+        return;
+    }
+
+    /** getAttachedDbs()Ljava/util/List; */
+    public static Object getAttachedDbs(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        o0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).getAttachedDbs();
+        return o0;
+    }
+
+    /** getMaximumSize()J */
+    public static long getMaximumSize(Object self) throws Throwable {
+        Object o0 = null;
+        long l0 = 0L;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        l0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).getMaximumSize();
+        return l0;
+    }
+
+    /** getPageSize()J */
+    public static long getPageSize(Object self) throws Throwable {
+        Object o0 = null;
+        long l0 = 0L;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        l0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).getPageSize();
+        return l0;
+    }
+
+    /** getPath()Ljava/lang/String; */
+    public static Object getPath(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        o0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).getPath();
+        return o0;
+    }
+
+    /** getVersion()I */
+    public static int getVersion(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).getVersion();
+        return i0;
+    }
+
+    /** inTransaction()Z */
+    public static int inTransaction(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).inTransaction();
+        return i0;
+    }
+
+    /** insert(Ljava/lang/String;ILandroid/content/ContentValues;)J */
+    public static long insert(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        long lA1 = 0L;
+        o0 = "table";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "values";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        lA1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).insert(arg1, arg2, arg3);
+        return lA1;
+    }
+
+    /** isDatabaseIntegrityOk()Z */
+    public static int isDatabaseIntegrityOk(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).isDatabaseIntegrityOk();
+        return i0;
+    }
+
+    /** isDbLockedByCurrentThread()Z */
+    public static int isDbLockedByCurrentThread(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).isDbLockedByCurrentThread();
+        return i0;
+    }
+
+    /** isExecPerConnectionSQLSupported()Z */
+    public static int isExecPerConnectionSQLSupported(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).isExecPerConnectionSQLSupported();
+        return i0;
+    }
+
+    /** isOpen()Z */
+    public static int isOpen(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).isOpen();
+        return i0;
+    }
+
+    /** isReadOnly()Z */
+    public static int isReadOnly(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).isReadOnly();
+        return i0;
+    }
+
+    /** isWriteAheadLoggingEnabled()Z */
+    public static int isWriteAheadLoggingEnabled(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).isWriteAheadLoggingEnabled();
+        return i0;
+    }
+
+    /** needUpgrade(I)Z */
+    public static int needUpgrade(Object self, int arg1) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).needUpgrade(arg1);
+        return arg1;
+    }
+
+    /** query(Landroidx/sqlite/db/SupportSQLiteQuery;)Landroid/database/Cursor; */
+    public static Object query(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        o0 = "query";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = api.androidx.room.QueryInterceptorProgram.$allocate();
+        ((api.androidx.room.QueryInterceptorProgram) o0).$init();
+        ((api.androidx.sqlite.db.SupportSQLiteQuery) arg1).bindTo(o0);
+        o1 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o2 = api.androidx.room.p.$allocate();
+        ((api.androidx.room.p) o2).$init(self, arg1, o0);
+        ((api.java.util.concurrent.Executor) o1).execute(o2);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(arg1);
+        return arg1;
+    }
+
+    /** query(Landroidx/sqlite/db/SupportSQLiteQuery;Landroid/os/CancellationSignal;)Landroid/database/Cursor; */
+    public static Object query$2(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        arg2 = "query";
+        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        arg2 = api.androidx.room.QueryInterceptorProgram.$allocate();
+        ((api.androidx.room.QueryInterceptorProgram) arg2).$init();
+        ((api.androidx.sqlite.db.SupportSQLiteQuery) arg1).bindTo(arg2);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.r.$allocate();
+        ((api.androidx.room.r) o1).$init(self, arg1, arg2);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        arg2 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg2).query(arg1);
+        return arg1;
+    }
+
+    /** query(Ljava/lang/String;)Landroid/database/Cursor; */
+    public static Object query$3(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "query";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.i.$allocate();
+        ((api.androidx.room.i) o1).$init(self, arg1);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query$2(arg1);
+        return arg1;
+    }
+
+    /** query(Ljava/lang/String;[Ljava/lang/Object;)Landroid/database/Cursor; */
+    public static Object query$4(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "query";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "bindArgs";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.j.$allocate();
+        ((api.androidx.room.j) o1).$init(self, arg1, arg2);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query$2(arg1, arg2);
+        return arg1;
+    }
+
+    /** setForeignKeyConstraintsEnabled(Z)V */
+    public static void setForeignKeyConstraintsEnabled(Object self, int arg1) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setForeignKeyConstraintsEnabled(arg1);
+        return;
+    }
+
+    /** setLocale(Ljava/util/Locale;)V */
+    public static void setLocale(Object self, Object arg1) throws Throwable {
+        Object o0 = null;
+        o0 = "locale";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setLocale(arg1);
+        return;
+    }
+
+    /** setMaxSqlCacheSize(I)V */
+    public static void setMaxSqlCacheSize(Object self, int arg1) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setMaxSqlCacheSize(arg1);
+        return;
+    }
+
+    /** setMaximumSize(J)J */
+    public static long setMaximumSize(Object self, long arg1) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setMaximumSize(arg1);
+        return arg1;
+    }
+
+    /** setPageSize(J)V */
+    public static void setPageSize(Object self, long arg1) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setPageSize(arg1);
+        return;
+    }
+
+    /** setTransactionSuccessful()V */
+    public static void setTransactionSuccessful(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).queryCallbackExecutor;
+        o1 = api.androidx.room.m.$allocate();
+        ((api.androidx.room.m) o1).$init(self);
+        ((api.java.util.concurrent.Executor) o0).execute(o1);
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setTransactionSuccessful();
+        return;
+    }
+
+    /** setVersion(I)V */
+    public static void setVersion(Object self, int arg1) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setVersion(arg1);
+        return;
+    }
+
+    /** update(Ljava/lang/String;ILandroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/Object;)I */
+    public static int update(Object self, Object arg1, int arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o4 = null, o5 = null, o6 = null;
+        int i3 = 0, iA1 = 0;
+        o0 = "table";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "values";
+        api.kotlin.jvm.internal.p.f(arg3, o0);
+        o1 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        o2 = arg1;
+        i3 = arg2;
+        o4 = arg3;
+        o5 = arg4;
+        o6 = arg5;
+        iA1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o1).update(o2, i3, o4, o5, o6);
+        return iA1;
+    }
+
+    /** yieldIfContendedSafely()Z */
+    public static int yieldIfContendedSafely(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        i0 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).yieldIfContendedSafely();
+        return i0;
+    }
+
+    /** yieldIfContendedSafely(J)Z */
+    public static int yieldIfContendedSafely$2(Object self, long arg1) throws Throwable {
+        Object o0 = null;
+        int iA1 = 0;
+        o0 = ((api.androidx.room.QueryInterceptorDatabase) self).delegate;
+        iA1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).yieldIfContendedSafely(arg1);
+        return iA1;
+    }
+}

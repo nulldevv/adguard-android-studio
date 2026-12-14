@@ -94,61 +94,72 @@ def check_inputs():
         for filename in files:
             file = path / filename
             suffix = file.suffix.lower()
-            require(suffix not in {'.dex', '.apk', '.class', '.aar'}, f'Compiled input: {file}')
+            require(suffix not in {'.dex', '.apk', '.class', '.aar', '.smali'}, f'Compiled input: {file}')
             if suffix == '.jar':
                 require(file.relative_to(ROOT).as_posix() in {
-                    'tools/apktool.jar', 'gradle/wrapper/gradle-wrapper.jar'
+                    'gradle/wrapper/gradle-wrapper.jar'
                 }, f'Unexpected JAR: {file}')
                 with ZipFile(file) as jar:
                     require(not any(n.lower().endswith(('.dex', '.apk')) for n in jar.namelist()),
                             f'Embedded Android binary: {file}')
 
 
+def jar_types(path):
+    with ZipFile(path) as jar:
+        return {('L' + n[:-6] + ';').encode() for n in jar.namelist() if n.endswith('.class')}
+
+
 def check(tag):
     module = ROOT / tag
     rows = (module / 'sources.tsv').read_text(encoding='utf8').splitlines()[1:]
-    owned, assembly, java_files = set(), set(), set()
+    names = {}
+    for line in (module / 'functions.tsv').read_text(encoding='utf8').splitlines():
+        name, java_name, *_ = line.split('\t')
+        require(name not in names, f'Duplicate Java name binding {name}')
+        names[name] = java_name
+    owned, ported, lowered, java_files = set(), set(), set(), set()
     for row in rows:
         name, _, source = row.split('\t')
         typ = descriptor(name)
-        require(typ not in owned and typ not in assembly, f'Duplicate source mapping: {name}')
-        if source.endswith('.java'):
-            owned.add(typ)
-            java_files.add(source)
-            # A nested 'a' inside 'a' is illegal in Java. Its binary name can be a top-level class.
-            binary = name.replace('.', '/')
-            candidates = {binary.split('$', 1)[0] + '.java', binary + '.java'}
-            if source.startswith('src/ported'):
-                require(source.split('/java/', 1)[1] == binary + '.java', f'Invalid ported mapping: {name}')
-            else:
-                require(source.split('main/java/')[1] in candidates, f'Invalid Java mapping: {name}')
+        require(typ not in owned, f'Duplicate source mapping {name}')
+        require(source.endswith('.java'), f'Expected Java for {name}')
+        owned.add(typ)
+        java_files.add(source)
+        binary = name.replace('.', '/')
+        if source.startswith('src/lowered'):
+            lowered.add(typ)
+            expected = names[name] + '.java'
+            require(source.split('/java/', 1)[1] == expected, f'Invalid translated path for {name}')
+        elif source.startswith('src/ported'):
+            ported.add(typ)
+            require(source.split('/java/', 1)[1] == binary + '.java', f'Invalid ported mapping for {name}')
         else:
-            require(source.endswith('.smali'), f'Invalid Smali mapping: {name}')
-            assembly.add(typ)
-    expected_java = {f.relative_to(module).as_posix() for f in (module / 'src/main/java').rglob('*.java')}
-    expected_java.update(f.relative_to(module).as_posix()
-                         for f in (module / 'src').glob('ported*/java/**/*.java'))
+            candidates = {binary.split('$', 1)[0] + '.java', binary + '.java'}
+            require(source.split('main/java/')[1] in candidates, f'Invalid Java mapping for {name}')
+
+    expected_java = {f.relative_to(module).as_posix() for f in (module / 'src').rglob('*.java')}
     expected_java.update('../' + f.relative_to(ROOT).as_posix()
                          for f in (ROOT / 'shared/src/main/java').rglob('*.java'))
-    require(expected_java == java_files, f'Java source list mismatch: {expected_java ^ java_files}')
-    expected_smali = {f.relative_to(module).as_posix() for f in (module / 'src/main').glob('smali*/**/*.smali')}
-    listed_smali = {row.split('\t')[2] for row in rows if row.endswith('.smali')}
-    require(expected_smali == listed_smali and len(expected_smali) == len(assembly),
-            f'Smali source list mismatch: {expected_smali ^ listed_smali}')
-    files = sorted((module / 'build/generated/smali').glob('classes*.dex'))
-    require(len(files) == 3, 'Build the three Smali partitions with assembleDebug first')
-    blobs = {hashlib.sha256(f.read_bytes()).digest() for f in files}
-    ported = {descriptor(r.split('\t')[0]) for r in rows if '\tsrc/ported' in r}
-    port_dir = module / 'build/generated/ported/Debug'
-    with ZipFile(port_dir / 'classes.jar') as jar:
-        types = {('L' + n[:-6] + ';').encode() for n in jar.namelist() if n.endswith('.class')}
-        require(types == ported, f'Ported Java class list mismatch: {types ^ ported}')
-    port_blobs = {hashlib.sha256(f.read_bytes()).digest() for f in (port_dir / 'dex').glob('classes*.dex')}
-    require(port_blobs, 'Missing D8 output for ported classes')
+    require(expected_java == java_files, f'Java source list mismatch {sorted(expected_java ^ java_files)[:5]}')
+    require(set(map(descriptor, names)) == lowered, 'Incorrect class bindings')
+    generated = module / 'build/generated'
+    raw = jar_types(generated / 'lowered/Debug/raw.jar')
+    require(raw == set(map(descriptor, names.values())), 'Missing javac output before linking')
+    blobs = {}
+    for group, expected in [('ported', ported), ('lowered', lowered)]:
+        path = generated / group / 'Debug'
+        require(jar_types(path / 'classes.jar') == expected, f'Incorrect Java output in {group}')
+        files = list((path / 'dex').glob('classes*.dex'))
+        require(files, f'Missing D8 output for {group}')
+        for file in files:
+            digest = hashlib.sha256(file.read_bytes()).digest()
+            require(digest not in blobs, 'Repeated DEX output')
+            blobs[digest] = group
+
     apk = module / 'build/outputs/apk/debug' / (tag + '-debug.apk')
-    seen, compiled, assembled, declared, refs = set(), set(), set(), set(), set()
+    seen, translated, compiled, declared, refs = set(), set(), set(), set(), set()
     with ZipFile(apk) as z:
-        require(z.testzip() is None, f'Bad APK checksum: {apk}')
+        require(z.testzip() is None, f'Bad APK checksum {apk}')
         for name in z.namelist():
             if not re.fullmatch(r'classes[0-9]*\.dex', name):
                 continue
@@ -156,22 +167,22 @@ def check(tag):
             dex = Dex(data)
             require(seen.isdisjoint(dex.classes), 'Duplicate class in ' + name)
             seen.update(dex.classes)
-            digest = hashlib.sha256(data).digest()
-            if digest in blobs:
-                blobs.remove(digest)
-                assembled.update(dex.classes)
-                refs.update(dex.references(owned))
+            group = blobs.pop(hashlib.sha256(data).digest(), None)
+            if group == 'lowered':
+                translated.update(dex.classes)
+                refs.update(dex.references(owned - lowered))
             else:
-                if digest in port_blobs:
-                    port_blobs.remove(digest)
-                compiled.update(dex.classes)
-                declared.update(dex.declarations(owned))
-    require(not port_blobs, 'D8 output missing from APK')
-    require(not blobs, 'Smali partition missing from APK')
-    require(assembled == assembly, f'Incorrect assembly output: {assembled ^ assembly}')
-    require(owned <= compiled, f'Missing Java types: {owned - compiled}')
-    require(refs <= declared, f'Missing members: {refs - declared}')
-    print(f'{tag}: {len(java_files)} Java files, {len(owned)} Java types, {len(assembly)} Smali types, '
+                if group == 'ported':
+                    compiled.update(dex.classes)
+                declared.update(dex.declarations(owned - lowered))
+            require(not any(t.lstrip(b'[').startswith((b'Lapi/', b'Lbridge/', b'Lcaught/', b'Llowered/'))
+                            for t in dex.types), 'Compile-only symbols leaked into ' + name)
+    require(not blobs, 'Java DEX partition missing from APK')
+    require(translated == lowered, 'Incorrect set of translated types in APK')
+    require(ported <= compiled, 'Incorrect set of ported types in APK')
+    require(owned <= seen, f'Missing Java types {sorted(owned - seen)[:5]}')
+    require(refs <= declared, f'Missing direct members {sorted(refs - declared)[:5]}')
+    print(f'{tag}: {len(java_files)} Java files, {len(owned)} original Java types, '
           f'{len(refs)} cross-references, {len(seen)} total types')
 
 

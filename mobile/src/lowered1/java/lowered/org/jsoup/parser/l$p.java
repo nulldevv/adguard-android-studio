@@ -1,0 +1,70 @@
+package lowered.org.jsoup.parser;
+
+/** org.jsoup.parser.l$p */
+public final class l$p {
+
+    /** <init>(Ljava/lang/String;I)V */
+    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        i0 = 0;
+        o0 = null;
+        ((api.org.jsoup.parser.l) self).$init(arg1, arg2, o0);
+        return;
+    }
+
+    /** read(Lorg/jsoup/parser/k;Lorg/jsoup/parser/a;)V */
+    public static void read(Object self, Object arg1, Object arg2) throws Throwable {
+        int i0 = 0, iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = ((api.org.jsoup.parser.a) arg2).t();
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    ((api.org.jsoup.parser.k) arg1).q(self);
+                    arg2 = api.org.jsoup.parser.l.Data;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                    return;
+                case 2:
+                    iA2 = ((api.org.jsoup.parser.a) arg2).e();
+                    if (iA2 == 0) { block = 10; continue; }
+                case 3:
+                    i0 = 45;
+                    if (iA2 == i0) { block = 9; continue; }
+                case 4:
+                    i0 = 60;
+                    if (iA2 == i0) { block = 8; continue; }
+                case 5:
+                    i0 = 62;
+                    if (iA2 == i0) { block = 7; continue; }
+                case 6:
+                    ((api.org.jsoup.parser.k) arg1).j(iA2);
+                    arg2 = api.org.jsoup.parser.l.ScriptDataEscaped;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                    block = 11; continue;
+                case 7:
+                    ((api.org.jsoup.parser.k) arg1).j(iA2);
+                    arg2 = api.org.jsoup.parser.l.ScriptData;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                    block = 11; continue;
+                case 8:
+                    arg2 = api.org.jsoup.parser.l.ScriptDataEscapedLessthanSign;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                    block = 11; continue;
+                case 9:
+                    ((api.org.jsoup.parser.k) arg1).j(iA2);
+                    block = 11; continue;
+                case 10:
+                    ((api.org.jsoup.parser.k) arg1).s(self);
+                    iA2 = 65533;
+                    ((api.org.jsoup.parser.k) arg1).j(iA2);
+                    arg2 = api.org.jsoup.parser.l.ScriptDataEscaped;
+                    ((api.org.jsoup.parser.k) arg1).v(arg2);
+                case 11:
+                    return;
+            }
+        }
+    }
+}

@@ -1,0 +1,129 @@
+package lowered.com.adguard.kit.integration;
+
+/** com.adguard.kit.integration.b$d */
+public final class b$d {
+    /** Landroid/os/IBinder; */
+    public Object e;
+    /** Lcom/adguard/kit/integration/b; */
+    public Object i;
+
+    /** <init>(Landroid/os/IBinder;Lcom/adguard/kit/integration/b;)V */
+    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+        int iA1 = 0;
+        ((api.com.adguard.kit.integration.b$d) self).e = arg1;
+        ((api.com.adguard.kit.integration.b$d) self).i = arg2;
+        iA1 = 0;
+        arg1 = null;
+        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        return;
+    }
+
+    /** invoke()Ljava/lang/Object; */
+    public static Object invoke(Object self) throws Throwable {
+        Object o0 = null;
+        ((api.com.adguard.kit.integration.b$d) self).invoke();
+        o0 = api.m6.E.a;
+        return o0;
+    }
+
+    /** invoke()V */
+    public static void invoke$2(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0;
+        Throwable caughtError = null;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.com.adguard.kit.integration.b.e();
+                    o1 = "Request \'react to service connected\' is starting to process...";
+                    ((api.F2.a) o0).info(o1);
+                case 1:
+                    try {
+                        o0 = ((api.com.adguard.kit.integration.b$d) self).e;
+                        o0 = api.com.adguard.kit.integration.Megazord$a.n0(o0);
+                        o1 = ((api.com.adguard.kit.integration.b$d) self).i;
+                        api.com.adguard.kit.integration.b.j(o1, o0);
+                        o1 = ((api.com.adguard.kit.integration.b$d) self).i;
+                        o1 = api.com.adguard.kit.integration.b.f(o1);
+                        if (o1 != null) { block = 6; continue; }
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 4; continue;
+                    }
+                case 2:
+                    try {
+                        o1 = api.com.adguard.kit.integration.b.e();
+                        o2 = "Megazord listener hasn\'t been created yet, let\'s create it and register";
+                        ((api.F2.a) o1).info(o2);
+                        o1 = ((api.com.adguard.kit.integration.b$d) self).i;
+                        o1 = api.com.adguard.kit.integration.b.d(o1);
+                        o1 = ((api.B6.a) o1).invoke();
+                        o1 = bridge.Runtime.cast(o1, api.com.adguard.kit.integration.c.class);
+                        o2 = ((api.com.adguard.kit.integration.b$d) self).i;
+                        api.com.adguard.kit.integration.b.i(o2, o1);
+                        i1 = ((api.com.adguard.kit.integration.Megazord) o0).W(o1);
+                        if (i1 == 0) { block = 5; continue; }
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 4; continue;
+                    }
+                case 3:
+                    try {
+                        o1 = api.com.adguard.kit.integration.b.e();
+                        o2 = "Megazord listener has been created and registered";
+                        ((api.F2.a) o1).info(o2);
+                        block = 6; continue;
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 4; continue;
+                    }
+                case 4:
+                    try {
+                        o0 = caughtError;
+                        block = 8; continue;
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 4; continue;
+                    }
+                case 5:
+                    try {
+                        o1 = api.com.adguard.kit.integration.b.e();
+                        o2 = "Megazord listener hasn\'t been registered, something is wrong";
+                        ((api.F2.a) o1).warn(o2);
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 4; continue;
+                    }
+                case 6:
+                    try {
+                        o1 = ((api.com.adguard.kit.integration.b$d) self).i;
+                        o1 = api.com.adguard.kit.integration.b.c(o1);
+                        o2 = api.com.adguard.kit.integration.b$c.$allocate();
+                        api.kotlin.jvm.internal.p.c(o0);
+                        ((api.com.adguard.kit.integration.b$c) o2).$init(o0);
+                        o0 = api.com.adguard.kit.integration.b$c.class;
+                        o0 = api.kotlin.jvm.internal.G.b(o0);
+                        ((api.p2.e) o1).b(o0, o2);
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 4; continue;
+                    }
+                case 7:
+                    block = 9; continue;
+                case 8:
+                    o1 = api.com.adguard.kit.integration.b.e();
+                    o2 = "The error occurred while processing the \'react to service connected\' request";
+                    ((api.F2.a) o1).error(o2, o0);
+                    o0 = ((api.com.adguard.kit.integration.b$d) self).i;
+                    i1 = 0;
+                    o1 = null;
+                    api.com.adguard.kit.integration.b.i(o0, o1);
+                    o0 = ((api.com.adguard.kit.integration.b$d) self).i;
+                    api.com.adguard.kit.integration.b.j(o0, o1);
+                case 9:
+                    return;
+            }
+        }
+    }
+}

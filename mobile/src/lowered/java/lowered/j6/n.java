@@ -1,0 +1,159 @@
+package lowered.j6;
+
+/** j6.n */
+public final class n {
+    /** Ljava/util/Map; */
+    public Object a;
+    /** Ljava/util/Map; */
+    public Object b;
+
+    /** <init>(Lj6/n$b;)V */
+    public static void initialize(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        ((api.java.lang.Object) self).$init();
+        o0 = api.java.util.HashMap.$allocate();
+        o1 = api.j6.n$b.a(arg1);
+        ((api.java.util.HashMap) o0).$init(o1);
+        ((api.j6.n) self).a = o0;
+        o0 = api.java.util.HashMap.$allocate();
+        arg1 = api.j6.n$b.b(arg1);
+        ((api.java.util.HashMap) o0).$init(arg1);
+        ((api.j6.n) self).b = o0;
+        return;
+    }
+
+    /** <init>(Lj6/n$b;Lj6/n$a;)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+        ((api.j6.n) self).$init(arg1);
+        return;
+    }
+
+    /** a(Lj6/n;)Ljava/util/Map; */
+    public static Object a(Object arg1) throws Throwable {
+        arg1 = ((api.j6.n) arg1).a;
+        return arg1;
+    }
+
+    /** b(Lj6/n;)Ljava/util/Map; */
+    public static Object b(Object arg1) throws Throwable {
+        arg1 = ((api.j6.n) arg1).b;
+        return arg1;
+    }
+
+    /** c(Ljava/lang/Class;)Ljava/lang/Class; */
+    public static Object c(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.j6.n) self).b;
+                    i0 = ((api.java.util.Map) o0).containsKey(arg1);
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    o0 = ((api.j6.n) self).b;
+                    arg1 = ((api.java.util.Map) o0).get(arg1);
+                    arg1 = bridge.Runtime.cast(arg1, api.b6.w.class);
+                    arg1 = ((api.b6.w) arg1).a();
+                    return arg1;
+                case 2:
+                    o0 = api.java.security.GeneralSecurityException.$allocate();
+                    o1 = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) o1).$init();
+                    o2 = "No input primitive class for ";
+                    ((api.java.lang.StringBuilder) o1).append(o2);
+                    ((api.java.lang.StringBuilder) o1).append$2(arg1);
+                    arg1 = " available";
+                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.java.security.GeneralSecurityException) o0).$init(arg1);
+                    throw (Throwable) o0;
+            }
+        }
+    }
+
+    /** d(Lb6/g;Ljava/lang/Class;)Ljava/lang/Object; */
+    public static Object d(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i2 = 0, iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.j6.n$c.$allocate();
+                    o1 = ((api.java.lang.Object) arg1).$getClass();
+                    i2 = 0;
+                    o2 = null;
+                    ((api.j6.n$c) o0).$init(o1, arg2, o2);
+                    arg2 = ((api.j6.n) self).a;
+                    iA2 = ((api.java.util.Map) arg2).containsKey(o0);
+                    if (iA2 == 0) { block = 2; continue; }
+                case 1:
+                    arg2 = ((api.j6.n) self).a;
+                    arg2 = ((api.java.util.Map) arg2).get(o0);
+                    arg2 = bridge.Runtime.cast(arg2, api.j6.l.class);
+                    arg1 = ((api.j6.l) arg2).a(arg1);
+                    return arg1;
+                case 2:
+                    arg1 = api.java.security.GeneralSecurityException.$allocate();
+                    arg2 = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) arg2).$init();
+                    o1 = "No PrimitiveConstructor for ";
+                    ((api.java.lang.StringBuilder) arg2).append(o1);
+                    ((api.java.lang.StringBuilder) arg2).append$2(o0);
+                    o0 = " available";
+                    ((api.java.lang.StringBuilder) arg2).append(o0);
+                    arg2 = ((api.java.lang.StringBuilder) arg2).$toString();
+                    ((api.java.security.GeneralSecurityException) arg1).$init(arg2);
+                    throw (Throwable) arg1;
+            }
+        }
+    }
+
+    /** e(Lb6/v;Ljava/lang/Class;)Ljava/lang/Object; */
+    public static Object e(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.j6.n) self).b;
+                    i0 = ((api.java.util.Map) o0).containsKey(arg2);
+                    if (i0 == 0) { block = 5; continue; }
+                case 1:
+                    o0 = ((api.j6.n) self).b;
+                    arg2 = ((api.java.util.Map) o0).get(arg2);
+                    arg2 = bridge.Runtime.cast(arg2, api.b6.w.class);
+                    o0 = ((api.b6.v) arg1).g();
+                    o1 = ((api.b6.w) arg2).a();
+                    i0 = ((api.java.lang.Object) o0).$equals(o1);
+                    if (i0 == 0) { block = 4; continue; }
+                case 2:
+                    o0 = ((api.b6.w) arg2).a();
+                    o1 = ((api.b6.v) arg1).g();
+                    i0 = ((api.java.lang.Object) o0).$equals(o1);
+                    if (i0 == 0) { block = 4; continue; }
+                case 3:
+                    arg1 = ((api.b6.w) arg2).b(arg1);
+                    return arg1;
+                case 4:
+                    arg1 = api.java.security.GeneralSecurityException.$allocate();
+                    arg2 = "Input primitive type of the wrapper doesn\'t match the type of primitives in the provided PrimitiveSet";
+                    ((api.java.security.GeneralSecurityException) arg1).$init(arg2);
+                    throw (Throwable) arg1;
+                case 5:
+                    arg1 = api.java.security.GeneralSecurityException.$allocate();
+                    o0 = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) o0).$init();
+                    o1 = "No wrapper found for ";
+                    ((api.java.lang.StringBuilder) o0).append(o1);
+                    ((api.java.lang.StringBuilder) o0).append$2(arg2);
+                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.security.GeneralSecurityException) arg1).$init(arg2);
+                    throw (Throwable) arg1;
+            }
+        }
+    }
+}

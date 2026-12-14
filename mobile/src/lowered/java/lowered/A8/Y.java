@@ -1,0 +1,577 @@
+package lowered.A8;
+
+/** A8.Y */
+public final class Y {
+    /** LA8/Y$a; */
+    public static Object c;
+    /** LA8/Y; */
+    public static Object d;
+    /** LA8/a0; */
+    public Object a;
+    public boolean b;
+
+    /** <clinit>()V */
+    public static void initializeClass() throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0, i2 = 0;
+        o0 = api.A8.Y$a.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.A8.Y$a) o0).$init(o1);
+        api.A8.Y.c = o0;
+        o0 = api.A8.Y.$allocate();
+        o1 = api.A8.a0$a.a;
+        i2 = 0;
+        o2 = null;
+        ((api.A8.Y) o0).$init(o1, i2);
+        api.A8.Y.d = o0;
+        return;
+    }
+
+    /** <init>(LA8/a0;Z)V */
+    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "reportStrategy";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        ((api.java.lang.Object) self).$init();
+        ((api.A8.Y) self).a = arg1;
+        ((api.A8.Y) self).b = arg2;
+        return;
+    }
+
+    /** a(LK7/g;LK7/g;)V */
+    public static void a(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0, iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.java.util.HashSet.$allocate();
+                    ((api.java.util.HashSet) o0).$init();
+                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                case 1:
+                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    if (i1 == 0) { block = 3; continue; }
+                case 2:
+                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = bridge.Runtime.cast(o1, api.K7.c.class);
+                    o1 = ((api.K7.c) o1).d();
+                    ((api.java.util.Collection) o0).add(o1);
+                    block = 1; continue;
+                case 3:
+                    arg1 = ((api.java.lang.Iterable) arg2).iterator();
+                case 4:
+                    iA2 = ((api.java.util.Iterator) arg1).hasNext();
+                    if (iA2 == 0) { block = 7; continue; }
+                case 5:
+                    arg2 = ((api.java.util.Iterator) arg1).next();
+                    arg2 = bridge.Runtime.cast(arg2, api.K7.c.class);
+                    o1 = ((api.K7.c) arg2).d();
+                    i1 = ((api.java.util.HashSet) o0).contains(o1);
+                    if (i1 == 0) { block = 4; continue; }
+                case 6:
+                    o1 = ((api.A8.Y) self).a;
+                    ((api.A8.a0) o1).c(arg2);
+                    block = 4; continue;
+                case 7:
+                    return;
+            }
+        }
+    }
+
+    /** b(LA8/G;LA8/G;)V */
+    public static void b(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o4 = null, o5 = null, o6 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i6 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.A8.q0.f(arg2);
+                    o1 = "create(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    arg2 = ((api.A8.G) arg2).H0();
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                    i1 = 0;
+                    o1 = null;
+                case 1:
+                    i2 = ((api.java.util.Iterator) arg2).hasNext();
+                    if (i2 == 0) { block = 9; continue; }
+                case 2:
+                    o2 = ((api.java.util.Iterator) arg2).next();
+                    i3 = i1 + 1;
+                    if (i1 >= 0) { block = 4; continue; }
+                case 3:
+                    api.f7.q.w();
+                case 4:
+                    o2 = bridge.Runtime.cast(o2, api.A8.l0.class);
+                    i4 = ((api.A8.l0) o2).b();
+                    if (i4 != 0) { block = 8; continue; }
+                case 5:
+                    o4 = ((api.A8.l0) o2).getType();
+                    o5 = "getType(...)";
+                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    i4 = api.F8.a.d(o4);
+                    if (i4 != 0) { block = 8; continue; }
+                case 6:
+                    o4 = ((api.A8.G) arg1).H0();
+                    o4 = ((api.java.util.List) o4).get(i1);
+                    o4 = bridge.Runtime.cast(o4, api.A8.l0.class);
+                    o6 = ((api.A8.G) arg1).J0();
+                    o6 = ((api.A8.h0) o6).getParameters();
+                    o1 = ((api.java.util.List) o6).get(i1);
+                    o1 = bridge.Runtime.cast(o1, api.J7.g0.class);
+                    i6 = ((api.A8.Y) self).b;
+                    if (i6 == 0) { block = 8; continue; }
+                case 7:
+                    o6 = ((api.A8.Y) self).a;
+                    o4 = ((api.A8.l0) o4).getType();
+                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    o2 = ((api.A8.l0) o2).getType();
+                    api.kotlin.jvm.internal.p.f(o2, o5);
+                    api.kotlin.jvm.internal.p.d(o1);
+                    ((api.A8.a0) o6).b(o0, o4, o2, o1);
+                case 8:
+                    i1 = i3;
+                    block = 1; continue;
+                case 9:
+                    return;
+            }
+        }
+    }
+
+    /** c(LA8/v;LA8/d0;)LA8/v; */
+    public static Object c(Object self, Object arg1, Object arg2) throws Throwable {
+        arg2 = ((api.A8.Y) self).h(arg1, arg2);
+        arg1 = ((api.A8.v) arg1).W0(arg2);
+        return arg1;
+    }
+
+    /** d(LA8/O;LA8/d0;)LA8/O; */
+    public static Object d(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o1 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = api.A8.I.a(arg1);
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    block = 3; continue;
+                case 2:
+                    arg2 = ((api.A8.Y) self).h(arg1, arg2);
+                    i0 = 1;
+                    i1 = 0;
+                    o1 = null;
+                    arg1 = api.A8.p0.f(arg1, o1, arg2, i0, o1);
+                case 3:
+                    return arg1;
+            }
+        }
+    }
+
+    /** e(LA8/O;LA8/G;)LA8/O; */
+    public static Object e(Object self, Object arg1, Object arg2) throws Throwable {
+        int iA2 = 0;
+        iA2 = ((api.A8.G) arg2).K0();
+        arg1 = api.A8.t0.r(arg1, iA2);
+        arg2 = "makeNullableIfNeeded(...)";
+        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        return arg1;
+    }
+
+    /** f(LA8/O;LA8/G;)LA8/O; */
+    public static Object f(Object self, Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.A8.Y) self).e(arg1, arg2);
+        arg2 = ((api.A8.G) arg2).I0();
+        arg1 = ((api.A8.Y) self).d(arg1, arg2);
+        return arg1;
+    }
+
+    /** g(LA8/Z;LA8/d0;Z)LA8/O; */
+    public static Object g(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = ((api.A8.Z) arg1).b();
+        o0 = ((api.J7.h) o0).h();
+        o1 = "getTypeConstructor(...)";
+        api.kotlin.jvm.internal.p.f(o0, o1);
+        arg1 = ((api.A8.Z) arg1).a();
+        o1 = api.t8.h$b.b;
+        arg1 = api.A8.H.k(arg2, o0, arg1, arg3, o1);
+        return arg1;
+    }
+
+    /** h(LA8/G;LA8/d0;)LA8/d0; */
+    public static Object h(Object self, Object arg1, Object arg2) throws Throwable {
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = api.A8.I.a(arg1);
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    arg1 = ((api.A8.G) arg1).I0();
+                    return arg1;
+                case 2:
+                    arg1 = ((api.A8.G) arg1).I0();
+                    arg1 = ((api.A8.d0) arg2).g(arg1);
+                    return arg1;
+            }
+        }
+    }
+
+    /** i(LA8/Z;LA8/d0;)LA8/O; */
+    public static Object i(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
+        int i4 = 0, i5 = 0, i6 = 0;
+        o0 = "typeAliasExpansion";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = "attributes";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        i5 = 0;
+        o5 = null;
+        i6 = 1;
+        i4 = 0;
+        o4 = null;
+        o1 = self;
+        o2 = arg1;
+        o3 = arg2;
+        arg1 = ((api.A8.Y) o1).k(o2, o3, i4, i5, i6);
+        return arg1;
+    }
+
+    /** j(LA8/l0;LA8/Z;I)LA8/l0; */
+    public static Object j(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o10 = null, oA3 = null;
+        int i1 = 0, i3 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.A8.l0) arg1).getType();
+                    o0 = ((api.A8.G) o0).M0();
+                    i1 = api.A8.w.a(o0);
+                    if (i1 == 0) { block = 2; continue; }
+                case 1:
+                    return arg1;
+                case 2:
+                    o0 = api.A8.p0.a(o0);
+                    i1 = api.A8.I.a(o0);
+                    if (i1 != 0) { block = 20; continue; }
+                case 3:
+                    i1 = api.F8.a.z(o0);
+                    if (i1 != 0) { block = 5; continue; }
+                case 4:
+                    block = 20; continue;
+                case 5:
+                    o1 = ((api.A8.G) o0).J0();
+                    o2 = ((api.A8.h0) o1).r();
+                    o3 = ((api.A8.h0) o1).getParameters();
+                    ((api.java.util.List) o3).size();
+                    o3 = ((api.A8.G) o0).H0();
+                    ((api.java.util.List) o3).size();
+                    i3 = (o2 instanceof api.J7.g0 ? 1 : 0);
+                    if (i3 == 0) { block = 7; continue; }
+                case 6:
+                    block = 20; continue;
+                case 7:
+                    i3 = (o2 instanceof api.J7.f0 ? 1 : 0);
+                    if (i3 == 0) { block = 19; continue; }
+                case 8:
+                    o2 = bridge.Runtime.cast(o2, api.J7.f0.class);
+                    i3 = ((api.A8.Z) arg2).d(o2);
+                    if (i3 == 0) { block = 10; continue; }
+                case 9:
+                    arg1 = ((api.A8.Y) self).a;
+                    ((api.A8.a0) arg1).a(o2);
+                    arg1 = api.A8.n0.$allocate();
+                    arg2 = api.A8.x0.INVARIANT;
+                    oA3 = api.C8.j.RECURSIVE_TYPE_ALIAS;
+                    o0 = ((api.J7.J) o2).getName();
+                    o0 = ((api.i8.f) o0).$toString();
+                    o1 = "toString(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = new api.java.lang.String[] {(api.java.lang.String) o0};
+                    oA3 = api.C8.k.d(oA3, o0);
+                    ((api.A8.n0) arg1).$init(arg2, oA3);
+                    return arg1;
+                case 10:
+                    o3 = ((api.A8.G) o0).H0();
+                    o4 = api.java.util.ArrayList.$allocate();
+                    i5 = 10;
+                    i5 = api.f7.q.x(o3, i5);
+                    ((api.java.util.ArrayList) o4).$init(i5);
+                    o3 = ((api.java.lang.Iterable) o3).iterator();
+                    i5 = 0;
+                    o5 = null;
+                case 11:
+                    i6 = ((api.java.util.Iterator) o3).hasNext();
+                    if (i6 == 0) { block = 15; continue; }
+                case 12:
+                    o6 = ((api.java.util.Iterator) o3).next();
+                    i7 = i5 + 1;
+                    if (i5 >= 0) { block = 14; continue; }
+                case 13:
+                    api.f7.q.w();
+                case 14:
+                    o6 = bridge.Runtime.cast(o6, api.A8.l0.class);
+                    o8 = ((api.A8.h0) o1).getParameters();
+                    o5 = ((api.java.util.List) o8).get(i5);
+                    o5 = bridge.Runtime.cast(o5, api.J7.g0.class);
+                    i8 = arg3 + 1;
+                    o5 = ((api.A8.Y) self).l(o6, arg2, o5, i8);
+                    ((api.java.util.Collection) o4).add(o5);
+                    i5 = i7;
+                    block = 11; continue;
+                case 15:
+                    o1 = api.A8.Z.e;
+                    o6 = ((api.A8.Z$a) o1).a(arg2, o2, o4);
+                    o7 = ((api.A8.G) o0).I0();
+                    i8 = ((api.A8.G) o0).K0();
+                    i9 = arg3 + 1;
+                    i10 = 0;
+                    o10 = null;
+                    o5 = self;
+                    o1 = ((api.A8.Y) o5).k(o6, o7, i8, i9, i10);
+                    arg2 = ((api.A8.Y) self).m(o0, arg2, arg3);
+                    arg3 = api.A8.w.a(o1);
+                    if (arg3 == 0) { block = 17; continue; }
+                case 16:
+                    block = 18; continue;
+                case 17:
+                    o1 = api.A8.T.j(o1, arg2);
+                case 18:
+                    arg2 = api.A8.n0.$allocate();
+                    arg1 = ((api.A8.l0) arg1).a();
+                    ((api.A8.n0) arg2).$init(arg1, o1);
+                    arg1 = arg2;
+                    block = 20; continue;
+                case 19:
+                    arg2 = ((api.A8.Y) self).m(o0, arg2, arg3);
+                    ((api.A8.Y) self).b(o0, arg2);
+                    oA3 = api.A8.n0.$allocate();
+                    arg1 = ((api.A8.l0) arg1).a();
+                    ((api.A8.n0) oA3).$init(arg1, arg2);
+                    arg1 = oA3;
+                case 20:
+                    return arg1;
+            }
+        }
+    }
+
+    /** k(LA8/Z;LA8/d0;ZIZ)LA8/O; */
+    public static Object k(Object self, Object arg1, Object arg2, int arg3, int arg4, int arg5) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, oA4 = null;
+        int i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.A8.n0.$allocate();
+                    o1 = api.A8.x0.INVARIANT;
+                    o2 = ((api.A8.Z) arg1).b();
+                    o2 = ((api.J7.f0) o2).a0();
+                    ((api.A8.n0) o0).$init(o1, o2);
+                    i1 = 0;
+                    o1 = null;
+                    oA4 = ((api.A8.Y) self).l(o0, arg1, o1, arg4);
+                    o0 = ((api.A8.l0) oA4).getType();
+                    o1 = "getType(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = api.A8.p0.a(o0);
+                    i1 = api.A8.I.a(o0);
+                    if (i1 == 0) { block = 2; continue; }
+                case 1:
+                    return o0;
+                case 2:
+                    ((api.A8.l0) oA4).a();
+                    oA4 = ((api.A8.G) o0).getAnnotations();
+                    o1 = api.A8.k.a(arg2);
+                    ((api.A8.Y) self).a(oA4, o1);
+                    oA4 = ((api.A8.Y) self).d(o0, arg2);
+                    oA4 = api.A8.t0.r(oA4, arg3);
+                    o0 = "let(...)";
+                    api.kotlin.jvm.internal.p.f(oA4, o0);
+                    if (arg5 == 0) { block = 4; continue; }
+                case 3:
+                    arg1 = ((api.A8.Y) self).g(arg1, arg2, arg3);
+                    oA4 = api.A8.T.j(oA4, arg1);
+                case 4:
+                    return oA4;
+            }
+        }
+    }
+
+    /** l(LA8/l0;LA8/Z;LJ7/g0;I)LA8/l0; */
+    public static Object l(Object self, Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, oA4 = null;
+        int i0 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.A8.Y.c;
+                    o1 = ((api.A8.Z) arg2).b();
+                    api.A8.Y$a.a(o0, arg4, o1);
+                    i0 = ((api.A8.l0) arg1).b();
+                    o1 = "makeStarProjection(...)";
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    api.kotlin.jvm.internal.p.d(arg3);
+                    arg1 = api.A8.t0.s(arg3);
+                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    return arg1;
+                case 2:
+                    o0 = ((api.A8.l0) arg1).getType();
+                    o2 = "getType(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    o2 = ((api.A8.G) o0).J0();
+                    o2 = ((api.A8.Z) arg2).c(o2);
+                    if (o2 != null) { block = 4; continue; }
+                case 3:
+                    arg1 = ((api.A8.Y) self).j(arg1, arg2, arg4);
+                    return arg1;
+                case 4:
+                    arg4 = ((api.A8.l0) o2).b();
+                    if (arg4 == 0) { block = 6; continue; }
+                case 5:
+                    api.kotlin.jvm.internal.p.d(arg3);
+                    arg1 = api.A8.t0.s(arg3);
+                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    return arg1;
+                case 6:
+                    oA4 = ((api.A8.l0) o2).getType();
+                    oA4 = ((api.A8.G) oA4).M0();
+                    o1 = ((api.A8.l0) o2).a();
+                    o2 = "getProjectionKind(...)";
+                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    arg1 = ((api.A8.l0) arg1).a();
+                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    if (arg1 != o1) { block = 8; continue; }
+                case 7:
+                    block = 13; continue;
+                case 8:
+                    o2 = api.A8.x0.INVARIANT;
+                    if (arg1 != o2) { block = 10; continue; }
+                case 9:
+                    block = 13; continue;
+                case 10:
+                    if (o1 != o2) { block = 12; continue; }
+                case 11:
+                    o1 = arg1;
+                    block = 13; continue;
+                case 12:
+                    arg1 = ((api.A8.Y) self).a;
+                    o2 = ((api.A8.Z) arg2).b();
+                    ((api.A8.a0) arg1).d(o2, arg3, oA4);
+                case 13:
+                    if (arg3 == null) { block = 15; continue; }
+                case 14:
+                    arg1 = ((api.J7.g0) arg3).n();
+                    if (arg1 != null) { block = 16; continue; }
+                case 15:
+                    arg1 = api.A8.x0.INVARIANT;
+                case 16:
+                    api.kotlin.jvm.internal.p.d(arg1);
+                    if (arg1 != o1) { block = 18; continue; }
+                case 17:
+                    block = 23; continue;
+                case 18:
+                    o2 = api.A8.x0.INVARIANT;
+                    if (arg1 != o2) { block = 20; continue; }
+                case 19:
+                    block = 23; continue;
+                case 20:
+                    if (o1 != o2) { block = 22; continue; }
+                case 21:
+                    o1 = o2;
+                    block = 23; continue;
+                case 22:
+                    arg1 = ((api.A8.Y) self).a;
+                    arg2 = ((api.A8.Z) arg2).b();
+                    ((api.A8.a0) arg1).d(arg2, arg3, oA4);
+                case 23:
+                    arg1 = ((api.A8.G) o0).getAnnotations();
+                    arg2 = ((api.A8.G) oA4).getAnnotations();
+                    ((api.A8.Y) self).a(arg1, arg2);
+                    iA1 = (oA4 instanceof api.A8.v ? 1 : 0);
+                    if (iA1 == 0) { block = 25; continue; }
+                case 24:
+                    oA4 = bridge.Runtime.cast(oA4, api.A8.v.class);
+                    arg1 = ((api.A8.G) o0).I0();
+                    arg1 = ((api.A8.Y) self).c(oA4, arg1);
+                    block = 26; continue;
+                case 25:
+                    arg1 = api.A8.p0.a(oA4);
+                    arg1 = ((api.A8.Y) self).f(arg1, o0);
+                case 26:
+                    arg2 = api.A8.n0.$allocate();
+                    ((api.A8.n0) arg2).$init(o1, arg1);
+                    return arg2;
+            }
+        }
+    }
+
+    /** m(LA8/O;LA8/Z;I)LA8/O; */
+    public static Object m(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null, o7 = null, oA3 = null;
+        int i3 = 0, i4 = 0, i5 = 0, i6 = 0, iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.A8.G) arg1).J0();
+                    o1 = ((api.A8.G) arg1).H0();
+                    o2 = api.java.util.ArrayList.$allocate();
+                    i3 = 10;
+                    i3 = api.f7.q.x(o1, i3);
+                    ((api.java.util.ArrayList) o2).$init(i3);
+                    o1 = ((api.java.lang.Iterable) o1).iterator();
+                    i3 = 0;
+                    o3 = null;
+                case 1:
+                    i4 = ((api.java.util.Iterator) o1).hasNext();
+                    if (i4 == 0) { block = 8; continue; }
+                case 2:
+                    o4 = ((api.java.util.Iterator) o1).next();
+                    i5 = i3 + 1;
+                    if (i3 >= 0) { block = 4; continue; }
+                case 3:
+                    api.f7.q.w();
+                case 4:
+                    o4 = bridge.Runtime.cast(o4, api.A8.l0.class);
+                    o6 = ((api.A8.h0) o0).getParameters();
+                    o3 = ((api.java.util.List) o6).get(i3);
+                    o3 = bridge.Runtime.cast(o3, api.J7.g0.class);
+                    i6 = arg3 + 1;
+                    o3 = ((api.A8.Y) self).l(o4, arg2, o3, i6);
+                    i6 = ((api.A8.l0) o3).b();
+                    if (i6 == 0) { block = 6; continue; }
+                case 5:
+                    block = 7; continue;
+                case 6:
+                    o6 = api.A8.n0.$allocate();
+                    o7 = ((api.A8.l0) o3).a();
+                    o3 = ((api.A8.l0) o3).getType();
+                    o4 = ((api.A8.l0) o4).getType();
+                    i4 = ((api.A8.G) o4).K0();
+                    o3 = api.A8.t0.q(o3, i4);
+                    ((api.A8.n0) o6).$init(o7, o3);
+                    o3 = o6;
+                case 7:
+                    ((api.java.util.Collection) o2).add(o3);
+                    i3 = i5;
+                    block = 1; continue;
+                case 8:
+                    iA2 = 2;
+                    arg3 = 0;
+                    oA3 = null;
+                    arg1 = api.A8.p0.f(arg1, o2, oA3, iA2, oA3);
+                    return arg1;
+            }
+        }
+    }
+}

@@ -1,60 +1,148 @@
 android.sourceSets.main.java.srcDir(rootProject.file('shared/src/main/java'))
 
-configurations { headerGenerator }
-def headers = layout.buildDirectory.file('generated/compileOnly/headers.jar')
-def sourceIndex = file('sources.tsv')
-def headerTool = rootProject.file('tools/Headers.java')
-def headerTask = tasks.register('generateSmaliHeaders', Exec) {
-    group = 'build'
-    inputs.files(headerTool, sourceIndex, file('headers.txt'), configurations.headerGenerator)
-    inputs.files(fileTree('src/main') { include 'smali*/**/*.smali' })
+// Build-time dependencies only. The DEX reader/writer restores annotations
+// and flags after D8. It never supplies application implementations.
+configurations { recoveryCompiler }
+dependencies {
+    recoveryCompiler 'org.ow2.asm:asm-tree:9.9'
+    recoveryCompiler 'org.ow2.asm:asm-analysis:9.9'
+    recoveryCompiler 'com.google.code.gson:gson:2.11.0'
+    recoveryCompiler('org.smali:dexlib2:2.5.2') { transitive = false }
+    recoveryCompiler('com.google.guava:guava:33.4.0-jre') { transitive = false }
+}
+
+def javaCommand = new File(System.getProperty('java.home'), 'bin/java')
+def sdk = androidComponents.sdkComponents.sdkDirectory
+def index = file('sources.tsv')
+def symbols = file('bindings.tsv')
+def functions = file('functions.tsv')
+def definitions = file('definitions.jsonl')
+def classes = layout.buildDirectory.dir('compiler/classes')
+def headers = layout.buildDirectory.file('generated/ported/headers.jar')
+def views = layout.buildDirectory.file('generated/lowered/views.jar')
+def tools = tasks.register('compileRecoveryTools', JavaCompile) {
+    source rootProject.fileTree('tools/java') { include '*.java' }
+    destinationDirectory.set(classes)
+    classpath = configurations.recoveryCompiler
+    options.encoding = 'UTF-8'
+    options.release.set(21)
+    options.incremental = false
+}
+def toolPath = project.files(classes, configurations.recoveryCompiler)
+def toolCommand = { String memory, String tool ->
+    [javaCommand, "-Xmx${memory}m", '-XX:ActiveProcessorCount=3', '-Dfile.encoding=UTF-8',
+     '-cp', toolPath.asPath, tool]
+}
+def headerTask = tasks.register('generatePortedHeaders', Exec) {
+    dependsOn tools
+    inputs.files(toolPath, symbols, functions, definitions)
     outputs.file(headers)
     doFirst {
-        commandLine new File(System.getProperty('java.home'), 'bin/java'), '-Dfile.encoding=UTF-8',
-            '-cp', configurations.headerGenerator.asPath, headerTool, projectDir, headers.get().asFile
+        commandLine(toolCommand('840','AndroidLinker') +
+                [projectDir, '-', headers.get().asFile, '--headers'])
+    }
+}
+def viewsTask = tasks.register('generateSymbolViews', Exec) {
+    dependsOn tools
+    inputs.files(toolPath, symbols)
+    outputs.file(views)
+    doFirst {
+        commandLine(toolCommand('680','Views') + [symbols, views.get().asFile])
     }
 }
 dependencies {
-    headerGenerator 'org.ow2.asm:asm:9.9'
     compileOnly files(headers).builtBy(headerTask)
+    compileOnly files(views).builtBy(viewsTask)
 }
 
-def jarFile = rootProject.file('tools/apktool.jar')
-def assembler = rootProject.file('tools/AssembleSmali.java')
-def dexDir = layout.buildDirectory.dir('generated/smali')
-def builds = ['', '2', '3'].collect { suffix ->
-    def folder = file('src/main/smali' + (suffix ? '_classes' + suffix : ''))
-    def dex = dexDir.get().file("classes${suffix}.dex").asFile
-    tasks.register("compileSmali${suffix ?: '1'}", Exec) {
-        group = 'build'
-        inputs.dir(folder)
-        inputs.files(jarFile, assembler)
-        outputs.file(dex)
-        commandLine new File(System.getProperty('java.home'), 'bin/java'), '-Xmx1100m', '-XX:ActiveProcessorCount=3', '-Dfile.encoding=UTF-8',
-            '-cp', jarFile, assembler, folder, dex, '28'
-    }
+def loweredRoots = file('src').listFiles().findAll { it.name ==~ /lowered[0-9]*/ }
+        .collect { new File(it,'java') }.findAll { it.isDirectory() }
+loweredRoots.each { android.sourceSets.main.java.srcDir(it) }
+tasks.withType(JavaCompile).configureEach {
+    exclude { entry -> loweredRoots.any { entry.file.toPath().startsWith(it.toPath()) } }
 }
 
-// Register after AGP has added its normal DEX inputs. The recovered code already
-// contains the compatibility classes it uses, so D8 global stubs would collide.
 afterEvaluate {
-    ['Debug', 'Release'].each { variant ->
+    ['Debug','Release'].each { variant ->
+        def javaSources = fileTree('src') { include 'lowered*/java/**/*.java' }
+        def platform = sdk.map { it.file('platforms/android-36/android.jar') }
+        def d8 = sdk.map { it.file('build-tools/36.0.0/lib/d8.jar') }
+        def rawJar = layout.buildDirectory.file("generated/lowered/${variant}/raw.jar")
+        def appJar = layout.buildDirectory.file("generated/lowered/${variant}/classes.jar")
+        def rawDex = layout.buildDirectory.dir("generated/lowered/${variant}/d8")
+        def dex = layout.buildDirectory.dir("generated/lowered/${variant}/dex")
+        def compile = tasks.register("compile${variant}LoweredJava", Exec) {
+            group = 'build'
+            dependsOn viewsTask
+            inputs.files(toolPath, views, javaSources, index)
+            outputs.file(rawJar)
+            doFirst {
+                commandLine(toolCommand('1750','LoweredJava') +
+                        [projectDir, views.get().asFile, rawJar.get().asFile])
+            }
+        }
+        def link = tasks.register("link${variant}Java", Exec) {
+            group = 'build'
+            dependsOn compile
+            inputs.files(toolPath, rawJar, symbols, definitions, functions)
+            outputs.file(appJar)
+            doFirst {
+                commandLine(toolCommand('1050','AndroidLinker') +
+                        [projectDir, rawJar.get().asFile, appJar.get().asFile])
+            }
+        }
+        def compileDex = tasks.register("dex${variant}LoweredJava", Exec) {
+            group = 'build'
+            dependsOn link
+            inputs.files(appJar, platform, d8)
+            outputs.dir(rawDex)
+            doFirst {
+                def output = rawDex.get().asFile
+                output.mkdirs()
+                project.delete(project.fileTree(output) { include 'classes*.dex' })
+                commandLine javaCommand, '-Xmx2000m', '-XX:ActiveProcessorCount=3', '-Dfile.encoding=UTF-8',
+                        '-cp', d8.get().asFile, 'com.android.tools.r8.D8', '--min-api', '28', '--no-desugaring',
+                        '--lib', platform.get().asFile, '--output', output, appJar.get().asFile
+            }
+        }
+        def finish = tasks.register("restore${variant}JavaMetadata", Exec) {
+            group = 'build'
+            dependsOn compileDex
+            inputs.files(toolPath, rawDex, definitions)
+            outputs.dir(dex)
+            doFirst {
+                def output = dex.get().asFile
+                output.mkdirs()
+                project.delete(project.fileTree(output) { include 'classes*.dex' })
+                commandLine(toolCommand('1400','DexMetadata') + [rawDex.get().asFile, output, definitions])
+            }
+        }
         tasks.named("package${variant}").configure {
-            dependsOn builds
+            dependsOn finish
             def agpDex = project.files(dexFolders.from.toList())
-            dexFolders.setFrom(dexDir, agpDex.filter { !it.absolutePath.contains('global_synthetics_dex') })
+            dexFolders.setFrom(dex, agpDex.filter { !it.absolutePath.contains('global_synthetics_dex') })
         }
     }
-}
-
-afterEvaluate {
+    def verify = tasks.register('verifyLinkedClasses', Exec) {
+        group = 'verification'
+        dependsOn 'linkDebugJava'
+        def jar = layout.buildDirectory.file('generated/lowered/Debug/classes.jar')
+        doFirst { commandLine(toolCommand('720','VerifyLinked') + [jar.get().asFile]) }
+    }
+    def checks = tasks.register('checkLoweredJava', Exec) {
+        group = 'verification'
+        dependsOn 'linkDebugJava', 'compileDebugPortedJava'
+        def jars = project.files(layout.buildDirectory.file('generated/lowered/Debug/classes.jar'),
+                layout.buildDirectory.file('generated/ported/Debug/classes.jar'))
+        commandLine javaCommand, '-cp', jars.asPath, rootProject.file('tools/LoweredChecks.java')
+    }
     def compiler = tasks.named('compileDebugJavaWithJavac', JavaCompile)
     tasks.register('checkSource', Exec) {
         group = 'verification'
         description = 'Exercise recovered Java implementations on the desktop JVM.'
-        dependsOn compiler
-        commandLine new File(System.getProperty('java.home'), 'bin/java'), '-cp',
-            compiler.get().destinationDirectory.get().asFile, rootProject.file('tools/SourceChecks.java'), project.name
+        dependsOn compiler, checks, verify
+        commandLine javaCommand, '-cp', compiler.get().destinationDirectory.get().asFile,
+                rootProject.file('tools/SourceChecks.java'), project.name
     }
 }
 

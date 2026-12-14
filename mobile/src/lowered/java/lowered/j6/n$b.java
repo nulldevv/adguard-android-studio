@@ -1,0 +1,163 @@
+package lowered.j6;
+
+/** j6.n$b */
+public final class n$b {
+    /** Ljava/util/Map; */
+    public Object a;
+    /** Ljava/util/Map; */
+    public Object b;
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null;
+        ((api.java.lang.Object) self).$init();
+        o0 = api.java.util.HashMap.$allocate();
+        ((api.java.util.HashMap) o0).$init();
+        ((api.j6.n$b) self).a = o0;
+        o0 = api.java.util.HashMap.$allocate();
+        ((api.java.util.HashMap) o0).$init();
+        ((api.j6.n$b) self).b = o0;
+        return;
+    }
+
+    /** <init>(Lj6/n;)V */
+    public static void initialize$2(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        ((api.java.lang.Object) self).$init();
+        o0 = api.java.util.HashMap.$allocate();
+        o1 = api.j6.n.a(arg1);
+        ((api.java.util.HashMap) o0).$init(o1);
+        ((api.j6.n$b) self).a = o0;
+        o0 = api.java.util.HashMap.$allocate();
+        arg1 = api.j6.n.b(arg1);
+        ((api.java.util.HashMap) o0).$init(arg1);
+        ((api.j6.n$b) self).b = o0;
+        return;
+    }
+
+    /** a(Lj6/n$b;)Ljava/util/Map; */
+    public static Object a(Object arg1) throws Throwable {
+        arg1 = ((api.j6.n$b) arg1).a;
+        return arg1;
+    }
+
+    /** b(Lj6/n$b;)Ljava/util/Map; */
+    public static Object b(Object arg1) throws Throwable {
+        arg1 = ((api.j6.n$b) arg1).b;
+        return arg1;
+    }
+
+    /** c()Lj6/n; */
+    public static Object c(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0;
+        o0 = api.j6.n.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.j6.n) o0).$init(self, o1);
+        return o0;
+    }
+
+    /** d(Lj6/l;)Lj6/n$b; */
+    public static Object d(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    if (arg1 == null) { block = 8; continue; }
+                case 1:
+                    o0 = api.j6.n$c.$allocate();
+                    o1 = ((api.j6.l) arg1).c();
+                    o2 = ((api.j6.l) arg1).d();
+                    i3 = 0;
+                    o3 = null;
+                    ((api.j6.n$c) o0).$init(o1, o2, o3);
+                    o1 = ((api.j6.n$b) self).a;
+                    i1 = ((api.java.util.Map) o1).containsKey(o0);
+                    if (i1 == 0) { block = 6; continue; }
+                case 2:
+                    o1 = ((api.j6.n$b) self).a;
+                    o1 = ((api.java.util.Map) o1).get(o0);
+                    o1 = bridge.Runtime.cast(o1, api.j6.l.class);
+                    i2 = ((api.java.lang.Object) o1).$equals(arg1);
+                    if (i2 == 0) { block = 5; continue; }
+                case 3:
+                    iA1 = ((api.java.lang.Object) arg1).$equals(o1);
+                    if (iA1 == 0) { block = 5; continue; }
+                case 4:
+                    block = 7; continue;
+                case 5:
+                    arg1 = api.java.security.GeneralSecurityException.$allocate();
+                    o1 = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) o1).$init();
+                    o2 = "Attempt to register non-equal PrimitiveConstructor object for already existing object of type: ";
+                    ((api.java.lang.StringBuilder) o1).append(o2);
+                    ((api.java.lang.StringBuilder) o1).append$2(o0);
+                    o0 = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.java.security.GeneralSecurityException) arg1).$init(o0);
+                    throw (Throwable) arg1;
+                case 6:
+                    o1 = ((api.j6.n$b) self).a;
+                    ((api.java.util.Map) o1).put(o0, arg1);
+                case 7:
+                    return self;
+                case 8:
+                    arg1 = api.java.lang.NullPointerException.$allocate();
+                    o0 = "primitive constructor must be non-null";
+                    ((api.java.lang.NullPointerException) arg1).$init(o0);
+                    throw (Throwable) arg1;
+            }
+        }
+    }
+
+    /** e(Lb6/w;)Lj6/n$b; */
+    public static Object e(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0, i2 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    if (arg1 == null) { block = 8; continue; }
+                case 1:
+                    o0 = ((api.b6.w) arg1).c();
+                    o1 = ((api.j6.n$b) self).b;
+                    i1 = ((api.java.util.Map) o1).containsKey(o0);
+                    if (i1 == 0) { block = 6; continue; }
+                case 2:
+                    o1 = ((api.j6.n$b) self).b;
+                    o1 = ((api.java.util.Map) o1).get(o0);
+                    o1 = bridge.Runtime.cast(o1, api.b6.w.class);
+                    i2 = ((api.java.lang.Object) o1).$equals(arg1);
+                    if (i2 == 0) { block = 5; continue; }
+                case 3:
+                    iA1 = ((api.java.lang.Object) arg1).$equals(o1);
+                    if (iA1 == 0) { block = 5; continue; }
+                case 4:
+                    block = 7; continue;
+                case 5:
+                    arg1 = api.java.security.GeneralSecurityException.$allocate();
+                    o1 = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) o1).$init();
+                    o2 = "Attempt to register non-equal PrimitiveWrapper object or input class object for already existing object of type";
+                    ((api.java.lang.StringBuilder) o1).append(o2);
+                    ((api.java.lang.StringBuilder) o1).append$2(o0);
+                    o0 = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.java.security.GeneralSecurityException) arg1).$init(o0);
+                    throw (Throwable) arg1;
+                case 6:
+                    o1 = ((api.j6.n$b) self).b;
+                    ((api.java.util.Map) o1).put(o0, arg1);
+                case 7:
+                    return self;
+                case 8:
+                    arg1 = api.java.lang.NullPointerException.$allocate();
+                    o0 = "wrapper must be non-null";
+                    ((api.java.lang.NullPointerException) arg1).$init(o0);
+                    throw (Throwable) arg1;
+            }
+        }
+    }
+}

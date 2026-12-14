@@ -1,0 +1,51 @@
+package lowered.H8;
+
+/** H8.t$b */
+public final class t$b {
+    public int b;
+
+    /** <init>(I)V */
+    public static void initialize(Object self, int arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0;
+        o0 = api.java.lang.StringBuilder.$allocate();
+        ((api.java.lang.StringBuilder) o0).$init();
+        o1 = "must have exactly ";
+        ((api.java.lang.StringBuilder) o0).append(o1);
+        ((api.java.lang.StringBuilder) o0).append(arg1);
+        o1 = " value parameters";
+        ((api.java.lang.StringBuilder) o0).append(o1);
+        o0 = ((api.java.lang.StringBuilder) o0).$toString();
+        i1 = 0;
+        o1 = null;
+        ((api.H8.t) self).$init(o0, o1);
+        ((api.H8.t$b) self).b = arg1;
+        return;
+    }
+
+    /** b(LJ7/y;)Z */
+    public static int b(Object self, Object arg1) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "functionDescriptor";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    arg1 = ((api.J7.a) arg1).i();
+                    iA1 = ((api.java.util.List) arg1).size();
+                    i0 = ((api.H8.t$b) self).b;
+                    if (iA1 != i0) { block = 2; continue; }
+                case 1:
+                    iA1 = 1;
+                    block = 3; continue;
+                case 2:
+                    iA1 = 0;
+                    arg1 = null;
+                case 3:
+                    return iA1;
+            }
+        }
+    }
+}

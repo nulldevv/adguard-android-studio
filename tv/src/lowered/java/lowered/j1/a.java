@@ -1,0 +1,145 @@
+package lowered.j1;
+
+/** j1.a */
+public final class a {
+    /** Lj1/a$c; */
+    public static Object j;
+    /** La3/a; */
+    public static Object k;
+    /** La3/a; */
+    public static Object l;
+    /** Ljava/util/Map; */
+    public Object e;
+    /** Ljava/util/Map; */
+    public Object i;
+
+    /** <clinit>()V */
+    public static void initializeClass() throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0;
+        o0 = api.j1.a$c.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.j1.a$c) o0).$init(o1);
+        api.j1.a.j = o0;
+        o0 = api.e3.b.$allocate();
+        o1 = api.j1.a$b.e;
+        ((api.e3.b) o0).$init(o1);
+        api.j1.a.k = o0;
+        o0 = api.e3.a.$allocate();
+        o1 = api.j1.a$a.e;
+        ((api.e3.a) o0).$init(o1);
+        api.j1.a.l = o0;
+        return;
+    }
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, i1 = 0;
+        i0 = 0;
+        o0 = null;
+        i1 = 3;
+        ((api.j1.a) self).$init(o0, o0, i1, o0);
+        return;
+    }
+
+    /** <init>(Ljava/util/Map;Ljava/util/Map;)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "filters";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = "tags";
+        api.kotlin.jvm.internal.p.f(arg2, o0);
+        ((api.java.lang.Object) self).$init();
+        ((api.j1.a) self).e = arg1;
+        ((api.j1.a) self).i = arg2;
+        return;
+    }
+
+    /** <init>(Ljava/util/Map;Ljava/util/Map;ILkotlin/jvm/internal/h;)V */
+    public static void initialize$3(Object self, Object arg1, Object arg2, int arg3, Object arg4) throws Throwable {
+        int iA4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    iA4 = arg3 & 1;
+                    if (iA4 == 0) { block = 2; continue; }
+                case 1:
+                    arg1 = api.n6.L.h();
+                case 2:
+                    arg3 = arg3 & 2;
+                    if (arg3 == 0) { block = 4; continue; }
+                case 3:
+                    arg2 = api.n6.L.h();
+                case 4:
+                    ((api.j1.a) self).$init(arg1, arg2);
+                    return;
+            }
+        }
+    }
+
+    /** a()La3/a; */
+    public static Object a() throws Throwable {
+        Object o0 = null;
+        o0 = api.j1.a.l;
+        return o0;
+    }
+
+    /** b()La3/a; */
+    public static Object b() throws Throwable {
+        Object o0 = null;
+        o0 = api.j1.a.k;
+        return o0;
+    }
+
+    /** c()Ljava/util/Map; */
+    public static Object c(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.j1.a) self).e;
+        return o0;
+    }
+
+    /** d()Ljava/util/Map; */
+    public static Object d(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.j1.a) self).i;
+        return o0;
+    }
+
+    /** serialize(Lf3/b;)V */
+    public static void serialize(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "view";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o0 = api.j1.a$d.$allocate();
+        ((api.j1.a$d) o0).$init(self);
+        o1 = "filters";
+        ((api.f3.b) arg1).a(o1, o0);
+        o0 = api.j1.a$e.$allocate();
+        ((api.j1.a$e) o0).$init(self);
+        o1 = "tags";
+        ((api.f3.b) arg1).a(o1, o0);
+        return;
+    }
+
+    /** toString()Ljava/lang/String; */
+    public static Object $toString(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        o0 = ((api.j1.a) self).e;
+        o1 = ((api.j1.a) self).i;
+        o2 = api.java.lang.StringBuilder.$allocate();
+        ((api.java.lang.StringBuilder) o2).$init();
+        o3 = "FilterLocalizationsJson(filters=";
+        ((api.java.lang.StringBuilder) o2).append(o3);
+        ((api.java.lang.StringBuilder) o2).append$2(o0);
+        o0 = ", tags=";
+        ((api.java.lang.StringBuilder) o2).append(o0);
+        ((api.java.lang.StringBuilder) o2).append$2(o1);
+        o0 = ")";
+        ((api.java.lang.StringBuilder) o2).append(o0);
+        o0 = ((api.java.lang.StringBuilder) o2).$toString();
+        return o0;
+    }
+}

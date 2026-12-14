@@ -1,0 +1,404 @@
+package lowered.G;
+
+/** G.h$g */
+public final class h$g {
+    /** LG/h$g$a; */
+    public static Object l;
+    /** Ljava/util/EnumSet; */
+    public static Object m;
+    /** LG/p; */
+    public Object i;
+    /** Ljava/util/EnumSet; */
+    public Object j;
+    public boolean k;
+
+    /** <clinit>()V */
+    public static void initializeClass() throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0;
+        o0 = api.G.h$g$a.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.G.h$g$a) o0).$init(o1);
+        api.G.h$g.l = o0;
+        o0 = api.com.adguard.corelibs.proxy.RequestBlockedReason.HTTP3_DISABLED;
+        o1 = api.com.adguard.corelibs.proxy.RequestBlockedReason.ESTABLISHED_QUIC;
+        o2 = api.com.adguard.corelibs.proxy.RequestBlockedReason.APP_REJECTED;
+        o0 = api.java.util.EnumSet.of(o0, o1, o2);
+        o1 = "of(...)";
+        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.G.h$g.m = o0;
+        return;
+    }
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
+        i4 = 7;
+        i5 = 0;
+        o5 = null;
+        i1 = 0;
+        o1 = null;
+        i2 = 0;
+        o2 = null;
+        i3 = 0;
+        o3 = null;
+        o0 = self;
+        ((api.G.h$g) o0).$init(o1, o2, i3, i4, o5);
+        return;
+    }
+
+    /** <init>(LG/p;Ljava/util/EnumSet;Z)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        o0 = "request";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        i0 = 0;
+        o0 = null;
+        ((api.G.h$o) self).$init(o0);
+        ((api.G.h$g) self).i = arg1;
+        ((api.G.h$g) self).j = arg2;
+        ((api.G.h$g) self).k = arg3;
+        return;
+    }
+
+    /** <init>(LG/p;Ljava/util/EnumSet;ZILkotlin/jvm/internal/h;)V */
+    public static void initialize$3(Object self, Object arg1, Object arg2, int arg3, int arg4, Object arg5) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o31 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0;
+        long l4 = 0L, l15 = 0L, l17 = 0L, l19 = 0L, l21 = 0L;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = arg4 & 1;
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    o0 = api.G.p.$allocate();
+                    o1 = o0;
+                    i30 = 0x7fffff;
+                    i31 = 0;
+                    o31 = null;
+                    i2 = 0;
+                    o2 = null;
+                    i3 = 0;
+                    o3 = null;
+                    l4 = 0L;
+                    i6 = 0;
+                    o6 = null;
+                    i7 = 0;
+                    o7 = null;
+                    i8 = 0;
+                    o8 = null;
+                    i9 = 0;
+                    o9 = null;
+                    i10 = 0;
+                    o10 = null;
+                    i11 = 0;
+                    o11 = null;
+                    i12 = 0;
+                    o12 = null;
+                    i13 = 0;
+                    o13 = null;
+                    i14 = 0;
+                    o14 = null;
+                    l15 = 0L;
+                    l17 = 0L;
+                    l19 = 0L;
+                    l21 = 0L;
+                    i23 = 0;
+                    o23 = null;
+                    i24 = 0;
+                    o24 = null;
+                    i25 = 0;
+                    o25 = null;
+                    i26 = 0;
+                    o26 = null;
+                    i27 = 0;
+                    o27 = null;
+                    i28 = 0;
+                    o28 = null;
+                    i29 = 0;
+                    o29 = null;
+                    ((api.G.p) o1).$init(o2, o3, l4, o6, o7, o8, o9, o10, o11, i12, o13, o14, l15, l17, l19, l21, o23, o24, o25, o26, o27, o28, o29, i30, o31);
+                    block = 3; continue;
+                case 2:
+                    o0 = arg1;
+                case 3:
+                    i1 = arg4 & 2;
+                    if (i1 == 0) { block = 5; continue; }
+                case 4:
+                    i1 = 0;
+                    o1 = null;
+                    block = 6; continue;
+                case 5:
+                    o1 = arg2;
+                case 6:
+                    i2 = arg4 & 4;
+                    if (i2 == 0) { block = 8; continue; }
+                case 7:
+                    i2 = 0;
+                    o2 = null;
+                    o3 = self;
+                    block = 9; continue;
+                case 8:
+                    o3 = self;
+                    i2 = arg3;
+                case 9:
+                    ((api.G.h$g) o3).$init(o0, o1, i2);
+                    return;
+            }
+        }
+    }
+
+    /** e(LG/h$g;LG/p;Ljava/util/EnumSet;ZILjava/lang/Object;)LG/h$g; */
+    public static Object e(Object arg1, Object arg2, Object arg3, int arg4, int arg5, Object arg6) throws Throwable {
+        int iA5 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    iA5 = arg5 & 1;
+                    if (iA5 == 0) { block = 2; continue; }
+                case 1:
+                    arg2 = ((api.G.h$g) arg1).i;
+                case 2:
+                    iA5 = arg5 & 2;
+                    if (iA5 == 0) { block = 4; continue; }
+                case 3:
+                    arg3 = ((api.G.h$g) arg1).j;
+                case 4:
+                    arg5 = arg5 & 4;
+                    if (arg5 == 0) { block = 6; continue; }
+                case 5:
+                    arg4 = ((api.G.h$g) arg1).k;
+                case 6:
+                    arg1 = ((api.G.h$g) arg1).d(arg2, arg3, arg4);
+                    return arg1;
+            }
+        }
+    }
+
+    /** a()Lcom/adguard/corelibs/proxy/RequestStatus; */
+    public static Object a(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = api.com.adguard.corelibs.proxy.RequestStatus.BLOCKED;
+        return o0;
+    }
+
+    /** b()LG/p; */
+    public static Object b(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.G.h$g) self).i;
+        return o0;
+    }
+
+    /** c(LG/p;)LG/h$o; */
+    public static Object c(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
+        int i3 = 0, i4 = 0, i5 = 0, i6 = 0;
+        o0 = "request";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        i5 = 6;
+        i6 = 0;
+        o6 = null;
+        i3 = 0;
+        o3 = null;
+        i4 = 0;
+        o4 = null;
+        o1 = self;
+        o2 = arg1;
+        arg1 = api.G.h$g.e(o1, o2, o3, i4, i5, o6);
+        return arg1;
+    }
+
+    /** d(LG/p;Ljava/util/EnumSet;Z)LG/h$g; */
+    public static Object d(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+        Object o0 = null;
+        o0 = "request";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = api.G.h$g.$allocate();
+        ((api.G.h$g) o0).$init(arg1, arg2, arg3);
+        return o0;
+    }
+
+    /** equals(Ljava/lang/Object;)Z */
+    public static int $equals(Object self, Object arg1) throws Throwable {
+        Object o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = 1;
+                    if (self != arg1) { block = 2; continue; }
+                case 1:
+                    return i0;
+                case 2:
+                    i1 = (arg1 instanceof api.G.h$g ? 1 : 0);
+                    i2 = 0;
+                    o2 = null;
+                    if (i1 != 0) { block = 4; continue; }
+                case 3:
+                    return i2;
+                case 4:
+                    arg1 = bridge.Runtime.cast(arg1, api.G.h$g.class);
+                    o1 = ((api.G.h$g) self).i;
+                    o3 = ((api.G.h$g) arg1).i;
+                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    if (i1 != 0) { block = 6; continue; }
+                case 5:
+                    return i2;
+                case 6:
+                    o1 = ((api.G.h$g) self).j;
+                    o3 = ((api.G.h$g) arg1).j;
+                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    if (i1 != 0) { block = 8; continue; }
+                case 7:
+                    return i2;
+                case 8:
+                    i1 = ((api.G.h$g) self).k;
+                    iA1 = ((api.G.h$g) arg1).k;
+                    if (i1 == iA1) { block = 10; continue; }
+                case 9:
+                    return i2;
+                case 10:
+                    return i0;
+            }
+        }
+    }
+
+    /** f()Z */
+    public static int f(Object self) throws Throwable {
+        int i0 = 0;
+        i0 = ((api.G.h$g) self).k;
+        return i0;
+    }
+
+    /** g()Z */
+    public static int g(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.G.h$g) self).i();
+                    if (o0 != null) { block = 8; continue; }
+                case 1:
+                    o0 = ((api.G.h$g) self).j;
+                    if (o0 == null) { block = 8; continue; }
+                case 2:
+                    i1 = ((api.java.util.Collection) o0).isEmpty();
+                    if (i1 == 0) { block = 4; continue; }
+                case 3:
+                    block = 8; continue;
+                case 4:
+                    o0 = ((api.java.lang.Iterable) o0).iterator();
+                case 5:
+                    i1 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i1 == 0) { block = 8; continue; }
+                case 6:
+                    o1 = ((api.java.util.Iterator) o0).next();
+                    o1 = bridge.Runtime.cast(o1, api.com.adguard.corelibs.proxy.RequestBlockedReason.class);
+                    o2 = api.G.h$g.m;
+                    i1 = ((api.java.util.AbstractCollection) o2).contains(o1);
+                    if (i1 == 0) { block = 5; continue; }
+                case 7:
+                    i0 = 1;
+                    block = 9; continue;
+                case 8:
+                    i0 = 0;
+                    o0 = null;
+                case 9:
+                    return i0;
+            }
+        }
+    }
+
+    /** h()Ljava/util/EnumSet; */
+    public static Object h(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.G.h$g) self).j;
+        return o0;
+    }
+
+    /** hashCode()I */
+    public static int $hashCode(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.G.h$g) self).i;
+                    i0 = ((api.G.p) o0).$hashCode();
+                    i0 = i0 * 31;
+                    o1 = ((api.G.h$g) self).j;
+                    if (o1 != null) { block = 2; continue; }
+                case 1:
+                    i1 = 0;
+                    o1 = null;
+                    block = 3; continue;
+                case 2:
+                    i1 = ((api.java.lang.Object) o1).$hashCode();
+                case 3:
+                    i0 = i0 + i1;
+                    i0 = i0 * 31;
+                    i1 = ((api.G.h$g) self).k;
+                    i1 = api.java.lang.Boolean.$hashCode(i1);
+                    i0 = i0 + i1;
+                    return i0;
+            }
+        }
+    }
+
+    /** i()Lcom/adguard/filter/NativeFilterRule; */
+    public static Object i(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.G.h$g) self).b();
+                    o0 = ((api.G.p) o0).c();
+                    if (o0 == null) { block = 2; continue; }
+                case 1:
+                    o0 = ((api.com.adguard.corelibs.proxy.RequestProcessedEvent$AppliedRules) o0).url;
+                    block = 3; continue;
+                case 2:
+                    i0 = 0;
+                    o0 = null;
+                case 3:
+                    return o0;
+            }
+        }
+    }
+
+    /** toString()Ljava/lang/String; */
+    public static Object $toString(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o3 = null, o4 = null;
+        int i2 = 0;
+        o0 = ((api.G.h$g) self).i;
+        o1 = ((api.G.h$g) self).j;
+        i2 = ((api.G.h$g) self).k;
+        o3 = api.java.lang.StringBuilder.$allocate();
+        ((api.java.lang.StringBuilder) o3).$init();
+        o4 = "BlockedProxyRequest(request=";
+        ((api.java.lang.StringBuilder) o3).append(o4);
+        ((api.java.lang.StringBuilder) o3).append$2(o0);
+        o0 = ", blockedReasons=";
+        ((api.java.lang.StringBuilder) o3).append(o0);
+        ((api.java.lang.StringBuilder) o3).append$2(o1);
+        o0 = ", blockedByBrowsingSecurity=";
+        ((api.java.lang.StringBuilder) o3).append(o0);
+        ((api.java.lang.StringBuilder) o3).append$2(i2);
+        o0 = ")";
+        ((api.java.lang.StringBuilder) o3).append(o0);
+        o0 = ((api.java.lang.StringBuilder) o3).$toString();
+        return o0;
+    }
+}

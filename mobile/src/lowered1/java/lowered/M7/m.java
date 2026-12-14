@@ -1,0 +1,30 @@
+package lowered.M7;
+
+/** M7.m */
+public final class m {
+
+    /** <init>(LJ7/H;Li8/c;)V */
+    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "module";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = "fqName";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        ((api.M7.z) self).$init(arg1, arg2);
+        return;
+    }
+
+    /** G0()Lt8/h$b; */
+    public static Object G0(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = api.t8.h$b.b;
+        return o0;
+    }
+
+    /** p()Lt8/h; */
+    public static Object p(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.M7.m) self).G0();
+        return o0;
+    }
+}

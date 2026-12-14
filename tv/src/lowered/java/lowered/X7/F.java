@@ -1,0 +1,65 @@
+package lowered.X7;
+
+/** X7.F */
+public final class F {
+
+    /** a(Lr6/g;Ljava/lang/Throwable;)V */
+    public static void a(Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        Throwable caughtError = null;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    try {
+                        o0 = api.X7.E.c;
+                        o0 = ((api.r6.g) arg1).get(o0);
+                        o0 = bridge.Runtime.cast(o0, api.X7.E.class);
+                        if (o0 == null) { block = 4; continue; }
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 3; continue;
+                    }
+                case 1:
+                    try {
+                        ((api.X7.E) o0).J(arg1, arg2);
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 3; continue;
+                    }
+                case 2:
+                    return;
+                case 3:
+                    o0 = caughtError;
+                    block = 5; continue;
+                case 4:
+                    api.c8.h.a(arg1, arg2);
+                    return;
+                case 5:
+                    arg2 = api.X7.F.b(arg2, o0);
+                    api.c8.h.a(arg1, arg2);
+                    return;
+            }
+        }
+    }
+
+    /** b(Ljava/lang/Throwable;Ljava/lang/Throwable;)Ljava/lang/Throwable; */
+    public static Object b(Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    if (arg1 != arg2) { block = 2; continue; }
+                case 1:
+                    return arg1;
+                case 2:
+                    o0 = api.java.lang.RuntimeException.$allocate();
+                    o1 = "Exception while trying to handle coroutine exception";
+                    ((api.java.lang.RuntimeException) o0).$init(o1, arg2);
+                    api.m6.a.a(o0, arg1);
+                    return o0;
+            }
+        }
+    }
+}

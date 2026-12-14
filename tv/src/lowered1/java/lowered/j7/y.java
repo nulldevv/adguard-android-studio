@@ -1,0 +1,327 @@
+package lowered.j7;
+
+/** j7.y */
+public final class y {
+
+    /** a(Ljava/lang/StringBuilder;LI7/G;)V */
+    public static void a(Object arg1, Object arg2) throws Throwable {
+        arg2 = api.j7.y.g(arg2);
+        ((api.java.lang.StringBuilder) arg1).append$2(arg2);
+        return;
+    }
+
+    /** b(LR6/y;ZZ)Ljava/lang/String; */
+    public static Object b(Object arg1, int arg2, int arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, oA1 = null, oA2 = null;
+        int i2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "<this>";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    o0 = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) o0).$init();
+                    if (arg3 == 0) { block = 5; continue; }
+                case 1:
+                    arg3 = (arg1 instanceof api.R6.l ? 1 : 0);
+                    if (arg3 == 0) { block = 3; continue; }
+                case 2:
+                    oA2 = "<init>";
+                    block = 4; continue;
+                case 3:
+                    oA2 = ((api.R6.J) arg1).getName();
+                    oA2 = ((api.q7.f) oA2).e();
+                    o1 = "asString(...)";
+                    api.kotlin.jvm.internal.p.e(oA2, o1);
+                case 4:
+                    ((api.java.lang.StringBuilder) o0).append(oA2);
+                case 5:
+                    oA2 = "(";
+                    ((api.java.lang.StringBuilder) o0).append(oA2);
+                    oA2 = ((api.R6.a) arg1).h0();
+                    o1 = "getType(...)";
+                    if (oA2 == null) { block = 7; continue; }
+                case 6:
+                    oA2 = ((api.R6.j0) oA2).getType();
+                    api.kotlin.jvm.internal.p.e(oA2, o1);
+                    api.j7.y.a(o0, oA2);
+                case 7:
+                    oA2 = ((api.R6.a) arg1).i();
+                    oA2 = ((api.java.util.List) oA2).iterator();
+                case 8:
+                    i2 = ((api.java.util.Iterator) oA2).hasNext();
+                    if (i2 == 0) { block = 10; continue; }
+                case 9:
+                    o2 = ((api.java.util.Iterator) oA2).next();
+                    o2 = bridge.Runtime.cast(o2, api.R6.k0.class);
+                    o2 = ((api.R6.j0) o2).getType();
+                    api.kotlin.jvm.internal.p.e(o2, o1);
+                    api.j7.y.a(o0, o2);
+                    block = 8; continue;
+                case 10:
+                    oA2 = ")";
+                    ((api.java.lang.StringBuilder) o0).append(oA2);
+                    if (arg2 == 0) { block = 14; continue; }
+                case 11:
+                    arg2 = api.j7.g.c(arg1);
+                    if (arg2 == 0) { block = 13; continue; }
+                case 12:
+                    arg1 = "V";
+                    ((api.java.lang.StringBuilder) o0).append(arg1);
+                    block = 14; continue;
+                case 13:
+                    arg1 = ((api.R6.a) arg1).getReturnType();
+                    api.kotlin.jvm.internal.p.c(arg1);
+                    api.j7.y.a(o0, arg1);
+                case 14:
+                    arg1 = ((api.java.lang.StringBuilder) o0).$toString();
+                    oA1 = "toString(...)";
+                    api.kotlin.jvm.internal.p.e(arg1, oA1);
+                    return arg1;
+            }
+        }
+    }
+
+    /** c(LR6/y;ZZILjava/lang/Object;)Ljava/lang/String; */
+    public static Object c(Object arg1, int arg2, int arg3, int arg4, Object arg5) throws Throwable {
+        int i0 = 0, iA4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    iA4 = arg4 & 1;
+                    i0 = 1;
+                    if (iA4 == 0) { block = 2; continue; }
+                case 1:
+                    arg2 = i0;
+                case 2:
+                    arg4 = arg4 & 2;
+                    if (arg4 == 0) { block = 4; continue; }
+                case 3:
+                    arg3 = i0;
+                case 4:
+                    arg1 = api.j7.y.b(arg1, arg2, arg3);
+                    return arg1;
+            }
+        }
+    }
+
+    /** d(LR6/a;)Ljava/lang/String; */
+    public static Object d(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "<this>";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    o0 = api.j7.A.a;
+                    i1 = api.u7.f.E(arg1);
+                    i2 = 0;
+                    o2 = null;
+                    if (i1 == 0) { block = 2; continue; }
+                case 1:
+                    return o2;
+                case 2:
+                    o1 = ((api.R6.n) arg1).b();
+                    i3 = (o1 instanceof api.R6.e ? 1 : 0);
+                    if (i3 == 0) { block = 4; continue; }
+                case 3:
+                    o1 = bridge.Runtime.cast(o1, api.R6.e.class);
+                    block = 5; continue;
+                case 4:
+                    o1 = o2;
+                case 5:
+                    if (o1 != null) { block = 7; continue; }
+                case 6:
+                    return o2;
+                case 7:
+                    o3 = ((api.R6.J) o1).getName();
+                    i3 = ((api.q7.f) o3).k();
+                    if (i3 == 0) { block = 9; continue; }
+                case 8:
+                    return o2;
+                case 9:
+                    arg1 = ((api.R6.a) arg1).a();
+                    i3 = (arg1 instanceof api.R6.a0 ? 1 : 0);
+                    if (i3 == 0) { block = 11; continue; }
+                case 10:
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.a0.class);
+                    block = 12; continue;
+                case 11:
+                    arg1 = o2;
+                case 12:
+                    if (arg1 != null) { block = 14; continue; }
+                case 13:
+                    return o2;
+                case 14:
+                    i3 = 3;
+                    i4 = 0;
+                    o4 = null;
+                    arg1 = api.j7.y.c(arg1, i4, i4, i3, o2);
+                    arg1 = api.j7.x.a(o0, o1, arg1);
+                    return arg1;
+            }
+        }
+    }
+
+    /** e(LR6/a;)Z */
+    public static int e(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i5 = 0, i6 = 0, iA0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "f";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    i0 = (arg1 instanceof api.R6.y ? 1 : 0);
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 != 0) { block = 2; continue; }
+                case 1:
+                    return i1;
+                case 2:
+                    o0 = arg1;
+                    o0 = bridge.Runtime.cast(o0, api.R6.y.class);
+                    o2 = ((api.R6.J) o0).getName();
+                    o2 = ((api.q7.f) o2).e();
+                    o3 = "remove";
+                    i2 = api.kotlin.jvm.internal.p.a(o2, o3);
+                    if (i2 == 0) { block = 19; continue; }
+                case 3:
+                    o2 = ((api.R6.a) o0).i();
+                    i2 = ((api.java.util.List) o2).size();
+                    i3 = 1;
+                    if (i2 != i3) { block = 19; continue; }
+                case 4:
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.b.class);
+                    iA0 = api.a7.H.h(arg1);
+                    if (iA0 == 0) { block = 6; continue; }
+                case 5:
+                    block = 19; continue;
+                case 6:
+                    arg1 = ((api.R6.y) o0).a();
+                    arg1 = ((api.R6.a) arg1).i();
+                    o2 = "getValueParameters(...)";
+                    api.kotlin.jvm.internal.p.e(arg1, o2);
+                    arg1 = api.n6.q.M0(arg1);
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.k0.class);
+                    arg1 = ((api.R6.j0) arg1).getType();
+                    o4 = "getType(...)";
+                    api.kotlin.jvm.internal.p.e(arg1, o4);
+                    arg1 = api.j7.y.g(arg1);
+                    i5 = (arg1 instanceof api.j7.o$d ? 1 : 0);
+                    i6 = 0;
+                    o6 = null;
+                    if (i5 == 0) { block = 8; continue; }
+                case 7:
+                    arg1 = bridge.Runtime.cast(arg1, api.j7.o$d.class);
+                    block = 9; continue;
+                case 8:
+                    arg1 = o6;
+                case 9:
+                    if (arg1 == null) { block = 11; continue; }
+                case 10:
+                    o6 = ((api.j7.o$d) arg1).i();
+                case 11:
+                    arg1 = api.z7.e.INT;
+                    if (o6 == arg1) { block = 13; continue; }
+                case 12:
+                    return i1;
+                case 13:
+                    arg1 = api.a7.f.k(o0);
+                    if (arg1 != null) { block = 15; continue; }
+                case 14:
+                    return i1;
+                case 15:
+                    o0 = ((api.R6.y) arg1).a();
+                    o0 = ((api.R6.a) o0).i();
+                    api.kotlin.jvm.internal.p.e(o0, o2);
+                    o0 = api.n6.q.M0(o0);
+                    o0 = bridge.Runtime.cast(o0, api.R6.k0.class);
+                    o0 = ((api.R6.j0) o0).getType();
+                    api.kotlin.jvm.internal.p.e(o0, o4);
+                    o0 = api.j7.y.g(o0);
+                    arg1 = ((api.R6.y) arg1).b();
+                    o2 = "getContainingDeclaration(...)";
+                    api.kotlin.jvm.internal.p.e(arg1, o2);
+                    arg1 = api.y7.c.m(arg1);
+                    o2 = api.O6.k$a.d0;
+                    o2 = ((api.q7.c) o2).j();
+                    iA0 = api.kotlin.jvm.internal.p.a(arg1, o2);
+                    if (iA0 == 0) { block = 19; continue; }
+                case 16:
+                    iA0 = (o0 instanceof api.j7.o$c ? 1 : 0);
+                    if (iA0 == 0) { block = 19; continue; }
+                case 17:
+                    o0 = bridge.Runtime.cast(o0, api.j7.o$c.class);
+                    arg1 = ((api.j7.o$c) o0).i();
+                    o0 = "java/lang/Object";
+                    iA0 = api.kotlin.jvm.internal.p.a(arg1, o0);
+                    if (iA0 == 0) { block = 19; continue; }
+                case 18:
+                    i1 = i3;
+                case 19:
+                    return i1;
+            }
+        }
+    }
+
+    /** f(LR6/e;)Ljava/lang/String; */
+    public static Object f(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "<this>";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    o0 = api.Q6.c.a;
+                    o1 = api.y7.c.l(arg1);
+                    o1 = ((api.q7.c) o1).j();
+                    o2 = "toUnsafe(...)";
+                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    o0 = ((api.Q6.c) o0).n(o1);
+                    if (o0 == null) { block = 2; continue; }
+                case 1:
+                    arg1 = api.z7.d.b(o0);
+                    arg1 = ((api.z7.d) arg1).f();
+                    o0 = "getInternalName(...)";
+                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    return arg1;
+                case 2:
+                    i0 = 2;
+                    i1 = 0;
+                    o1 = null;
+                    arg1 = api.j7.g.b(arg1, o1, i0, o1);
+                    return arg1;
+            }
+        }
+    }
+
+    /** g(LI7/G;)Lj7/o; */
+    public static Object g(Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
+        int i5 = 0, i6 = 0, i7 = 0, i8 = 0;
+        o0 = "<this>";
+        api.kotlin.jvm.internal.p.f(arg1, o0);
+        o2 = api.j7.q.a;
+        o3 = api.j7.D.o;
+        o4 = api.j7.C.a;
+        i7 = 32;
+        i8 = 0;
+        o8 = null;
+        i5 = 0;
+        o5 = null;
+        i6 = 0;
+        o6 = null;
+        o1 = arg1;
+        arg1 = api.j7.g.e(o1, o2, o3, o4, o5, o6, i7, o8);
+        arg1 = bridge.Runtime.cast(arg1, api.j7.o.class);
+        return arg1;
+    }
+}

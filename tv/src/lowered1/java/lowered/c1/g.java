@@ -1,0 +1,134 @@
+package lowered.c1;
+
+/** c1.g */
+public final class g {
+    /** Lu6/a; */
+    public static Object $ENTRIES;
+    /** [Lc1/g; */
+    public static Object[] $VALUES;
+    /** Lc1/g; */
+    public static Object DisableRouting;
+    /** Lc1/g; */
+    public static Object DoNothing;
+    /** Lc1/g; */
+    public static Object RouteUsingNatTable;
+    /** Lc1/g; */
+    public static Object RouteUsingTransparentProxy;
+
+    /** $values()[Lc1/g; */
+    public static Object $values() throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        o0 = api.c1.g.DisableRouting;
+        o1 = api.c1.g.DoNothing;
+        o2 = api.c1.g.RouteUsingTransparentProxy;
+        o3 = api.c1.g.RouteUsingNatTable;
+        o0 = new api.c1.g[] {(api.c1.g) o0, (api.c1.g) o1, (api.c1.g) o2, (api.c1.g) o3};
+        return o0;
+    }
+
+    /** <clinit>()V */
+    public static void initializeClass() throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i2 = 0;
+        o0 = api.c1.g.$allocate();
+        o1 = "DisableRouting";
+        i2 = 0;
+        o2 = null;
+        ((api.c1.g) o0).$init(o1, i2);
+        api.c1.g.DisableRouting = o0;
+        o0 = api.c1.g.$allocate();
+        o1 = "DoNothing";
+        i2 = 1;
+        ((api.c1.g) o0).$init(o1, i2);
+        api.c1.g.DoNothing = o0;
+        o0 = api.c1.g.$allocate();
+        o1 = "RouteUsingTransparentProxy";
+        i2 = 2;
+        ((api.c1.g) o0).$init(o1, i2);
+        api.c1.g.RouteUsingTransparentProxy = o0;
+        o0 = api.c1.g.$allocate();
+        o1 = "RouteUsingNatTable";
+        i2 = 3;
+        ((api.c1.g) o0).$init(o1, i2);
+        api.c1.g.RouteUsingNatTable = o0;
+        o0 = api.c1.g.$values();
+        api.c1.g.$VALUES = o0;
+        o0 = api.u6.b.a(o0);
+        api.c1.g.$ENTRIES = o0;
+        return;
+    }
+
+    /** <init>(Ljava/lang/String;I)V */
+    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+        ((api.java.lang.Enum) self).$init(arg1, arg2);
+        return;
+    }
+
+    /** getEntries()Lu6/a; */
+    public static Object getEntries() throws Throwable {
+        Object o0 = null;
+        o0 = api.c1.g.$ENTRIES;
+        return o0;
+    }
+
+    /** valueOf(Ljava/lang/String;)Lc1/g; */
+    public static Object valueOf(Object arg1) throws Throwable {
+        Object o0 = null;
+        o0 = api.c1.g.class;
+        arg1 = api.java.lang.Enum.valueOf(o0, arg1);
+        arg1 = bridge.Runtime.cast(arg1, api.c1.g.class);
+        return arg1;
+    }
+
+    /** values()[Lc1/g; */
+    public static Object values() throws Throwable {
+        Object o0 = null;
+        o0 = api.c1.g.$VALUES;
+        o0 = ((api.arrays.api_java_lang_Object$1) o0).$clone();
+        o0 = bridge.Runtime.cast(o0, api.c1.g[].class);
+        return o0;
+    }
+
+    /** getExplanation()Ljava/lang/String; */
+    public static Object getExplanation(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.c1.g$a.a;
+                    i1 = ((api.java.lang.Enum) self).ordinal();
+                    i0 = ((int[]) o0)[i1];
+                    i1 = 1;
+                    if (i0 == i1) { block = 8; continue; }
+                case 1:
+                    i1 = 2;
+                    if (i0 == i1) { block = 7; continue; }
+                case 2:
+                    i1 = 3;
+                    if (i0 == i1) { block = 6; continue; }
+                case 3:
+                    i1 = 4;
+                    if (i0 != i1) { block = 5; continue; }
+                case 4:
+                    o0 = "Route using a nat table";
+                    block = 9; continue;
+                case 5:
+                    o0 = api.m6.l.$allocate();
+                    ((api.m6.l) o0).$init();
+                    throw (Throwable) o0;
+                case 6:
+                    o0 = "Route using transparent proxy";
+                    block = 9; continue;
+                case 7:
+                    o0 = "Do nothing";
+                    block = 9; continue;
+                case 8:
+                    o0 = "Disable routing";
+                case 9:
+                    return o0;
+            }
+        }
+    }
+}

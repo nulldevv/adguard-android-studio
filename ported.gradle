@@ -10,7 +10,6 @@ def sdk = androidComponents.sdkComponents.sdkDirectory
 def sourceIndex = file('sources.tsv')
 def attributes = file('attributes.jsonl')
 def headers = layout.buildDirectory.file('generated/ported/headers.jar')
-def headerTool = rootProject.file('tools/Headers.java')
 def compilerTool = rootProject.file('tools/CompilePorted.java')
 def javaSources = fileTree('src') { include 'ported*/java/**/*.java' }
 
@@ -23,15 +22,7 @@ tasks.withType(JavaCompile).configureEach {
     exclude { entry -> portRoots.any { entry.file.toPath().startsWith(it.toPath()) } }
 }
 
-def headerTask = tasks.register('generatePortedHeaders', Exec) {
-    inputs.files(headerTool, sourceIndex, configurations.portCompiler)
-    inputs.files(fileTree('src/main') { include 'smali*/**/*.smali' })
-    outputs.file(headers)
-    doFirst {
-        commandLine javaCommand, '-Xmx680m', '-XX:ActiveProcessorCount=3', '-Dfile.encoding=UTF-8',
-                '-cp', configurations.portCompiler.asPath, headerTool, projectDir, headers.get().asFile, '--all'
-    }
-}
+def headerTask = tasks.named('generatePortedHeaders')
 
 afterEvaluate {
     ['Debug', 'Release'].each { variant ->

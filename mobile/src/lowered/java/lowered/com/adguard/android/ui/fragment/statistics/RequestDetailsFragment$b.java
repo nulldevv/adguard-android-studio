@@ -1,0 +1,60 @@
+package lowered.com.adguard.android.ui.fragment.statistics;
+
+/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b */
+public final class RequestDetailsFragment$b {
+    public String g;
+    public String h;
+    /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
+    public Object i;
+
+    /** <init>(Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment;ILjava/lang/String;)V */
+    public static void initialize(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o3 = null, o4 = null, o6 = null, oA2 = null;
+        int i0 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0;
+        o0 = "value";
+        api.kotlin.jvm.internal.p.g(arg3, o0);
+        i0 = 0;
+        o0 = null;
+        o3 = new api.java.lang.Object[i0];
+        i5 = 4;
+        i6 = 0;
+        o6 = null;
+        i4 = 0;
+        o4 = null;
+        o1 = arg1;
+        i2 = arg2;
+        oA2 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o1, i2, o3, o4, i5, o6);
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).$init(arg1, oA2, arg3);
+        return;
+    }
+
+    /** <init>(Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment;Ljava/lang/String;Ljava/lang/String;)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
+        int i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
+        o0 = "name";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        o0 = "value";
+        api.kotlin.jvm.internal.p.g(arg3, o0);
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).i = arg1;
+        i2 = api.e.g.f4;
+        o3 = api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b$a.$allocate();
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b$a) o3).$init(arg2, arg3);
+        i8 = 60;
+        i9 = 0;
+        o9 = null;
+        i4 = 0;
+        o4 = null;
+        i5 = 0;
+        o5 = null;
+        i6 = 0;
+        o6 = null;
+        i7 = 0;
+        o7 = null;
+        o1 = self;
+        ((api.N4.A) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).g = arg2;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).h = arg3;
+        return;
+    }
+}

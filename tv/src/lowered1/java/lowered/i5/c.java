@@ -1,0 +1,95 @@
+package lowered.i5;
+
+/** i5.c */
+public final class c {
+    /** Li5/a; */
+    public Object a;
+    /** Ljava/util/List; */
+    public Object b;
+    /** Ljava/lang/Integer; */
+    public Object c;
+
+    /** <init>(Li5/a;Ljava/util/List;Ljava/lang/Integer;)V */
+    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        ((api.java.lang.Object) self).$init();
+        ((api.i5.c) self).a = arg1;
+        ((api.i5.c) self).b = arg2;
+        ((api.i5.c) self).c = arg3;
+        return;
+    }
+
+    /** <init>(Li5/a;Ljava/util/List;Ljava/lang/Integer;Li5/c$a;)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+        ((api.i5.c) self).$init(arg1, arg2, arg3);
+        return;
+    }
+
+    /** a()Li5/c$b; */
+    public static Object a() throws Throwable {
+        Object o0 = null;
+        o0 = api.i5.c$b.$allocate();
+        ((api.i5.c$b) o0).$init();
+        return o0;
+    }
+
+    /** equals(Ljava/lang/Object;)Z */
+    public static int $equals(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = (arg1 instanceof api.i5.c ? 1 : 0);
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 != 0) { block = 2; continue; }
+                case 1:
+                    return i1;
+                case 2:
+                    arg1 = bridge.Runtime.cast(arg1, api.i5.c.class);
+                    o0 = ((api.i5.c) self).a;
+                    o2 = ((api.i5.c) arg1).a;
+                    i0 = ((api.i5.a) o0).$equals(o2);
+                    if (i0 == 0) { block = 6; continue; }
+                case 3:
+                    o0 = ((api.i5.c) self).b;
+                    o2 = ((api.i5.c) arg1).b;
+                    i0 = ((api.java.util.List) o0).$equals(o2);
+                    if (i0 == 0) { block = 6; continue; }
+                case 4:
+                    o0 = ((api.i5.c) self).c;
+                    arg1 = ((api.i5.c) arg1).c;
+                    iA1 = api.java.util.Objects.$equals(o0, arg1);
+                    if (iA1 == 0) { block = 6; continue; }
+                case 5:
+                    i1 = 1;
+                case 6:
+                    return i1;
+            }
+        }
+    }
+
+    /** hashCode()I */
+    public static int $hashCode(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0;
+        o0 = ((api.i5.c) self).a;
+        o1 = ((api.i5.c) self).b;
+        o0 = new api.java.lang.Object[] {(api.java.lang.Object) o0, (api.java.lang.Object) o1};
+        i0 = api.java.util.Objects.hash(o0);
+        return i0;
+    }
+
+    /** toString()Ljava/lang/String; */
+    public static Object $toString(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        o0 = ((api.i5.c) self).a;
+        o1 = ((api.i5.c) self).b;
+        o2 = ((api.i5.c) self).c;
+        o0 = new api.java.lang.Object[] {(api.java.lang.Object) o0, (api.java.lang.Object) o1, (api.java.lang.Object) o2};
+        o1 = "(annotations=%s, entries=%s, primaryKeyId=%s)";
+        o0 = api.java.lang.String.format(o1, o0);
+        return o0;
+    }
+}

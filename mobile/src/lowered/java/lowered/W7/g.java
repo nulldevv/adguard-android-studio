@@ -1,0 +1,2547 @@
+package lowered.W7;
+
+/** W7.g */
+public final class g {
+    /** LJ7/e; */
+    public Object n;
+    /** LZ7/g; */
+    public Object o;
+    public boolean p;
+    /** Lz8/i; */
+    public Object q;
+    /** Lz8/i; */
+    public Object r;
+    /** Lz8/i; */
+    public Object s;
+    /** Lz8/i; */
+    public Object t;
+    /** Lz8/h; */
+    public Object u;
+
+    /** <init>(LV7/g;LJ7/e;LZ7/g;ZLW7/g;)V */
+    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, int arg4, Object arg5) throws Throwable {
+        Object o0 = null;
+        o0 = "c";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = "ownerDescriptor";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        o0 = "jClass";
+        api.kotlin.jvm.internal.p.g(arg3, o0);
+        ((api.W7.j) self).$init(arg1, arg5);
+        ((api.W7.g) self).n = arg2;
+        ((api.W7.g) self).o = arg3;
+        ((api.W7.g) self).p = arg4;
+        arg2 = ((api.V7.g) arg1).e();
+        arg3 = api.W7.g$f.$allocate();
+        ((api.W7.g$f) arg3).$init(self, arg1);
+        arg2 = ((api.z8.n) arg2).f(arg3);
+        ((api.W7.g) self).q = arg2;
+        arg2 = ((api.V7.g) arg1).e();
+        arg3 = api.W7.g$j.$allocate();
+        ((api.W7.g$j) arg3).$init(self);
+        arg2 = ((api.z8.n) arg2).f(arg3);
+        ((api.W7.g) self).r = arg2;
+        arg2 = ((api.V7.g) arg1).e();
+        arg3 = api.W7.g$h.$allocate();
+        ((api.W7.g$h) arg3).$init(arg1, self);
+        arg2 = ((api.z8.n) arg2).f(arg3);
+        ((api.W7.g) self).s = arg2;
+        arg2 = ((api.V7.g) arg1).e();
+        arg3 = api.W7.g$g.$allocate();
+        ((api.W7.g$g) arg3).$init(self);
+        arg2 = ((api.z8.n) arg2).f(arg3);
+        ((api.W7.g) self).t = arg2;
+        arg2 = ((api.V7.g) arg1).e();
+        arg3 = api.W7.g$k.$allocate();
+        ((api.W7.g$k) arg3).$init(self, arg1);
+        arg1 = ((api.z8.n) arg2).i(arg3);
+        ((api.W7.g) self).u = arg1;
+        return;
+    }
+
+    /** <init>(LV7/g;LJ7/e;LZ7/g;ZLW7/g;ILkotlin/jvm/internal/h;)V */
+    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, int arg4, Object arg5, int arg6, Object arg7) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null;
+        int i4 = 0, iA5 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg6 = arg6 & 16;
+                    if (arg6 == 0) { block = 2; continue; }
+                case 1:
+                    iA5 = 0;
+                    arg5 = null;
+                case 2:
+                    o5 = arg5;
+                    o0 = self;
+                    o1 = arg1;
+                    o2 = arg2;
+                    o3 = arg3;
+                    i4 = arg4;
+                    ((api.W7.g) o0).$init(o1, o2, o3, i4, o5);
+                    return;
+            }
+        }
+    }
+
+    /** M(LW7/g;)LJ7/d; */
+    public static Object M(Object arg1) throws Throwable {
+        arg1 = ((api.W7.g) arg1).e0();
+        return arg1;
+    }
+
+    /** N(LW7/g;)LJ7/d; */
+    public static Object N(Object arg1) throws Throwable {
+        arg1 = ((api.W7.g) arg1).f0();
+        return arg1;
+    }
+
+    /** O(LW7/g;)Lz8/i; */
+    public static Object O(Object arg1) throws Throwable {
+        arg1 = ((api.W7.g) arg1).t;
+        return arg1;
+    }
+
+    /** P(LW7/g;)Lz8/i; */
+    public static Object P(Object arg1) throws Throwable {
+        arg1 = ((api.W7.g) arg1).s;
+        return arg1;
+    }
+
+    /** Q(LW7/g;)LZ7/g; */
+    public static Object Q(Object arg1) throws Throwable {
+        arg1 = ((api.W7.g) arg1).o;
+        return arg1;
+    }
+
+    /** R(LW7/g;)Lz8/i; */
+    public static Object R(Object arg1) throws Throwable {
+        arg1 = ((api.W7.g) arg1).r;
+        return arg1;
+    }
+
+    /** S(LW7/g;LZ7/k;)LU7/b; */
+    public static Object S(Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.W7.g) arg1).H0(arg2);
+        return arg1;
+    }
+
+    /** T(LW7/g;Li8/f;)Ljava/util/Collection; */
+    public static Object T(Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.W7.g) arg1).J0(arg2);
+        return arg1;
+    }
+
+    /** U(LW7/g;Li8/f;)Ljava/util/Collection; */
+    public static Object U(Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.W7.g) arg1).K0(arg2);
+        return arg1;
+    }
+
+    /** k0(LW7/g;LZ7/r;LA8/G;LJ7/E;ILjava/lang/Object;)LU7/f; */
+    public static Object k0(Object arg1, Object arg2, Object arg3, Object arg4, int arg5, Object arg6) throws Throwable {
+        int iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg5 = arg5 & 2;
+                    if (arg5 == 0) { block = 2; continue; }
+                case 1:
+                    iA2 = 0;
+                    arg3 = null;
+                case 2:
+                    arg1 = ((api.W7.g) arg1).j0(arg2, arg3, arg4);
+                    return arg1;
+            }
+        }
+    }
+
+    /** A0(Li8/f;)Ljava/util/Set; */
+    public static Object A0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i2 = 0, i4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.g) self).c0();
+                    o1 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o1).$init();
+                    o0 = ((api.java.lang.Iterable) o0).iterator();
+                case 1:
+                    i2 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i2 == 0) { block = 6; continue; }
+                case 2:
+                    o2 = ((api.java.util.Iterator) o0).next();
+                    o2 = bridge.Runtime.cast(o2, api.A8.G.class);
+                    o2 = ((api.A8.G) o2).p();
+                    o3 = api.R7.d.WHEN_GET_SUPER_MEMBERS;
+                    o2 = ((api.t8.h) o2).a(arg1, o3);
+                    o3 = api.java.util.ArrayList.$allocate();
+                    i4 = 10;
+                    i4 = api.f7.q.x(o2, i4);
+                    ((api.java.util.ArrayList) o3).$init(i4);
+                    o2 = ((api.java.lang.Iterable) o2).iterator();
+                case 3:
+                    i4 = ((api.java.util.Iterator) o2).hasNext();
+                    if (i4 == 0) { block = 5; continue; }
+                case 4:
+                    o4 = ((api.java.util.Iterator) o2).next();
+                    o4 = bridge.Runtime.cast(o4, api.J7.V.class);
+                    ((api.java.util.Collection) o3).add(o4);
+                    block = 3; continue;
+                case 5:
+                    api.f7.q.C(o1, o3);
+                    block = 1; continue;
+                case 6:
+                    arg1 = api.f7.q.d1(o1);
+                    return arg1;
+            }
+        }
+    }
+
+    /** B0(LJ7/a0;LJ7/y;)Z */
+    public static int B0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
+        int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = 0;
+                    o0 = null;
+                    i1 = 2;
+                    i2 = 0;
+                    o2 = null;
+                    o3 = api.b8.y.c(arg1, i0, i0, i1, o2);
+                    o4 = ((api.J7.y) arg2).a();
+                    o5 = "getOriginal(...)";
+                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    o1 = api.b8.y.c(o4, i0, i0, i1, o2);
+                    i1 = api.kotlin.jvm.internal.p.b(o3, o1);
+                    if (i1 == 0) { block = 3; continue; }
+                case 1:
+                    iA1 = ((api.W7.g) self).p0(arg1, arg2);
+                    if (iA1 != 0) { block = 3; continue; }
+                case 2:
+                    i0 = 1;
+                case 3:
+                    return i0;
+            }
+        }
+    }
+
+    /** C()LJ7/m; */
+    public static Object C(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.W7.g) self).z0();
+        return o0;
+    }
+
+    /** C0(LJ7/a0;)Z */
+    public static int C0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.J7.J) arg1).getName();
+                    o1 = "getName(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = api.S7.F.a(o0);
+                    i1 = (o0 instanceof api.java.util.Collection ? 1 : 0);
+                    i2 = 0;
+                    o2 = null;
+                    if (i1 == 0) { block = 3; continue; }
+                case 1:
+                    i1 = ((api.java.util.Collection) o0).isEmpty();
+                    if (i1 == 0) { block = 3; continue; }
+                case 2:
+                    block = 14; continue;
+                case 3:
+                    o0 = ((api.java.lang.Iterable) o0).iterator();
+                case 4:
+                    i1 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i1 == 0) { block = 14; continue; }
+                case 5:
+                    o1 = ((api.java.util.Iterator) o0).next();
+                    o1 = bridge.Runtime.cast(o1, api.i8.f.class);
+                    o1 = ((api.W7.g) self).A0(o1);
+                    i3 = (o1 instanceof api.java.util.Collection ? 1 : 0);
+                    if (i3 == 0) { block = 8; continue; }
+                case 6:
+                    i3 = ((api.java.util.Collection) o1).isEmpty();
+                    if (i3 == 0) { block = 8; continue; }
+                case 7:
+                    block = 4; continue;
+                case 8:
+                    o1 = ((api.java.lang.Iterable) o1).iterator();
+                case 9:
+                    i3 = ((api.java.util.Iterator) o1).hasNext();
+                    if (i3 == 0) { block = 4; continue; }
+                case 10:
+                    o3 = ((api.java.util.Iterator) o1).next();
+                    o3 = bridge.Runtime.cast(o3, api.J7.V.class);
+                    o4 = api.W7.g$i.$allocate();
+                    ((api.W7.g$i) o4).$init(arg1, self);
+                    i4 = ((api.W7.g) self).o0(o3, o4);
+                    if (i4 == 0) { block = 9; continue; }
+                case 11:
+                    i3 = ((api.J7.l0) o3).c0();
+                    if (i3 != 0) { block = 13; continue; }
+                case 12:
+                    o3 = ((api.J7.J) arg1).getName();
+                    o3 = ((api.i8.f) o3).d();
+                    o4 = "asString(...)";
+                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    i3 = api.S7.A.d(o3);
+                    if (i3 != 0) { block = 9; continue; }
+                case 13:
+                    return i2;
+                case 14:
+                    i0 = ((api.W7.g) self).q0(arg1);
+                    if (i0 != 0) { block = 18; continue; }
+                case 15:
+                    i0 = ((api.W7.g) self).L0(arg1);
+                    if (i0 != 0) { block = 18; continue; }
+                case 16:
+                    iA1 = ((api.W7.g) self).s0(arg1);
+                    if (iA1 != 0) { block = 18; continue; }
+                case 17:
+                    i2 = 1;
+                case 18:
+                    return i2;
+            }
+        }
+    }
+
+    /** D0(LJ7/a0;Lkotlin/jvm/functions/Function1;Ljava/util/Collection;)LJ7/a0; */
+    public static Object D0(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg1 = api.S7.f.k(arg1);
+                    i0 = 0;
+                    o0 = null;
+                    if (arg1 != null) { block = 2; continue; }
+                case 1:
+                    return o0;
+                case 2:
+                    arg2 = ((api.W7.g) self).h0(arg1, arg2);
+                    if (arg2 == null) { block = 8; continue; }
+                case 3:
+                    i1 = ((api.W7.g) self).C0(arg2);
+                    if (i1 == 0) { block = 5; continue; }
+                case 4:
+                    block = 6; continue;
+                case 5:
+                    arg2 = o0;
+                case 6:
+                    if (arg2 == null) { block = 8; continue; }
+                case 7:
+                    o0 = ((api.W7.g) self).g0(arg2, arg1, arg3);
+                case 8:
+                    return o0;
+            }
+        }
+    }
+
+    /** E0(LJ7/a0;Lkotlin/jvm/functions/Function1;Li8/f;Ljava/util/Collection;)LJ7/a0; */
+    public static Object E0(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0, i2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg1 = api.S7.H.d(arg1);
+                    arg1 = bridge.Runtime.cast(arg1, api.J7.a0.class);
+                    i0 = 0;
+                    o0 = null;
+                    if (arg1 != null) { block = 2; continue; }
+                case 1:
+                    return o0;
+                case 2:
+                    o1 = api.S7.H.b(arg1);
+                    api.kotlin.jvm.internal.p.d(o1);
+                    o1 = api.i8.f.j(o1);
+                    o2 = "identifier(...)";
+                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    arg2 = ((api.kotlin.jvm.functions.Function1) arg2).invoke(o1);
+                    arg2 = bridge.Runtime.cast(arg2, api.java.util.Collection.class);
+                    arg2 = ((api.java.util.Collection) arg2).iterator();
+                case 3:
+                    i1 = ((api.java.util.Iterator) arg2).hasNext();
+                    if (i1 == 0) { block = 6; continue; }
+                case 4:
+                    o1 = ((api.java.util.Iterator) arg2).next();
+                    o1 = bridge.Runtime.cast(o1, api.J7.a0.class);
+                    o1 = ((api.W7.g) self).m0(o1, arg3);
+                    i2 = ((api.W7.g) self).r0(arg1, o1);
+                    if (i2 == 0) { block = 3; continue; }
+                case 5:
+                    arg1 = ((api.W7.g) self).g0(o1, arg1, arg4);
+                    return arg1;
+                case 6:
+                    return o0;
+            }
+        }
+    }
+
+    /** F0(LJ7/a0;Lkotlin/jvm/functions/Function1;)LJ7/a0; */
+    public static Object F0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0, i2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = ((api.J7.y) arg1).isSuspend();
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 != 0) { block = 2; continue; }
+                case 1:
+                    return o1;
+                case 2:
+                    o0 = ((api.J7.J) arg1).getName();
+                    o2 = "getName(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    arg2 = ((api.kotlin.jvm.functions.Function1) arg2).invoke(o0);
+                    arg2 = bridge.Runtime.cast(arg2, api.java.lang.Iterable.class);
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                case 3:
+                    i0 = ((api.java.util.Iterator) arg2).hasNext();
+                    if (i0 == 0) { block = 10; continue; }
+                case 4:
+                    o0 = ((api.java.util.Iterator) arg2).next();
+                    o0 = bridge.Runtime.cast(o0, api.J7.a0.class);
+                    o0 = ((api.W7.g) self).n0(o0);
+                    if (o0 == null) { block = 7; continue; }
+                case 5:
+                    i2 = ((api.W7.g) self).p0(o0, arg1);
+                    if (i2 == 0) { block = 7; continue; }
+                case 6:
+                    block = 8; continue;
+                case 7:
+                    o0 = o1;
+                case 8:
+                    if (o0 == null) { block = 3; continue; }
+                case 9:
+                    o1 = o0;
+                case 10:
+                    return o1;
+            }
+        }
+    }
+
+    /** G(LU7/e;)Z */
+    public static int G(Object self, Object arg1) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "<this>";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    o0 = ((api.W7.g) self).o;
+                    i0 = ((api.Z7.g) o0).t();
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    iA1 = 0;
+                    arg1 = null;
+                    return iA1;
+                case 2:
+                    iA1 = ((api.W7.g) self).C0(arg1);
+                    return iA1;
+            }
+        }
+    }
+
+    /** G0(Li8/f;LR7/b;)V */
+    public static void G0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = "name";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = "location";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        o0 = ((api.W7.j) self).w();
+        o0 = ((api.V7.g) o0).a();
+        o0 = ((api.V7.b) o0).l();
+        o1 = ((api.W7.g) self).z0();
+        api.Q7.a.a(o0, arg2, o1, arg1);
+        return;
+    }
+
+    /** H(LZ7/r;Ljava/util/List;LA8/G;Ljava/util/List;)LW7/j$a; */
+    public static Object H(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
+        int i5 = 0;
+        o0 = "method";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = "methodTypeParameters";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        o0 = "returnType";
+        api.kotlin.jvm.internal.p.g(arg3, o0);
+        o0 = "valueParameters";
+        api.kotlin.jvm.internal.p.g(arg4, o0);
+        o0 = ((api.W7.j) self).w();
+        o0 = ((api.V7.g) o0).a();
+        o1 = ((api.V7.b) o0).s();
+        o3 = ((api.W7.g) self).z0();
+        i5 = 0;
+        o5 = null;
+        o2 = arg1;
+        o4 = arg3;
+        o6 = arg4;
+        o7 = arg2;
+        arg1 = ((api.T7.j) o1).b(o2, o3, o4, o5, o6, o7);
+        arg2 = "resolvePropagatedSignature(...)";
+        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        arg2 = api.W7.j$a.$allocate();
+        o1 = ((api.T7.j$b) arg1).d();
+        arg3 = "getReturnType(...)";
+        api.kotlin.jvm.internal.p.f(o1, arg3);
+        o2 = ((api.T7.j$b) arg1).c();
+        o3 = ((api.T7.j$b) arg1).f();
+        arg3 = "getValueParameters(...)";
+        api.kotlin.jvm.internal.p.f(o3, arg3);
+        o4 = ((api.T7.j$b) arg1).e();
+        arg3 = "getTypeParameters(...)";
+        api.kotlin.jvm.internal.p.f(o4, arg3);
+        i5 = ((api.T7.j$b) arg1).g();
+        o6 = ((api.T7.j$b) arg1).b();
+        arg1 = "getErrors(...)";
+        api.kotlin.jvm.internal.p.f(o6, arg1);
+        o0 = arg2;
+        ((api.W7.j$a) o0).$init(o1, o2, o3, o4, i5, o6);
+        return arg2;
+    }
+
+    /** H0(LZ7/k;)LU7/b; */
+    public static Object H0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
+        int i3 = 0, i4 = 0, i8 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.g) self).z0();
+                    o1 = ((api.W7.j) self).w();
+                    o1 = api.V7.e.a(o1, arg1);
+                    o2 = ((api.W7.j) self).w();
+                    o2 = ((api.V7.g) o2).a();
+                    o2 = ((api.V7.b) o2).t();
+                    o2 = ((api.Y7.b) o2).a(arg1);
+                    i3 = 0;
+                    o3 = null;
+                    o1 = api.U7.b.q1(o0, o1, i3, o2);
+                    o2 = "createJavaConstructor(...)";
+                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    o2 = ((api.W7.j) self).w();
+                    o4 = ((api.J7.e) o0).t();
+                    i4 = ((api.java.util.List) o4).size();
+                    o2 = api.V7.a.e(o2, o1, arg1, i4);
+                    o4 = ((api.Z7.k) arg1).i();
+                    o4 = ((api.W7.j) self).K(o2, o1, o4);
+                    o5 = ((api.J7.e) o0).t();
+                    o6 = "getDeclaredTypeParameters(...)";
+                    api.kotlin.jvm.internal.p.f(o5, o6);
+                    o6 = ((api.Z7.z) arg1).getTypeParameters();
+                    o7 = api.java.util.ArrayList.$allocate();
+                    i8 = 10;
+                    i8 = api.f7.q.x(o6, i8);
+                    ((api.java.util.ArrayList) o7).$init(i8);
+                    o6 = ((api.java.lang.Iterable) o6).iterator();
+                case 1:
+                    i8 = ((api.java.util.Iterator) o6).hasNext();
+                    if (i8 == 0) { block = 3; continue; }
+                case 2:
+                    o8 = ((api.java.util.Iterator) o6).next();
+                    o8 = bridge.Runtime.cast(o8, api.Z7.y.class);
+                    o9 = ((api.V7.g) o2).f();
+                    o8 = ((api.V7.k) o9).a(o8);
+                    api.kotlin.jvm.internal.p.d(o8);
+                    ((api.java.util.Collection) o7).add(o8);
+                    block = 1; continue;
+                case 3:
+                    o5 = api.f7.q.H0(o5, o7);
+                    o6 = ((api.W7.j$b) o4).a();
+                    o7 = ((api.Z7.s) arg1).getVisibility();
+                    o7 = api.S7.J.d(o7);
+                    ((api.M7.f) o1).o1(o6, o7, o5);
+                    ((api.U7.b) o1).V0(i3);
+                    i3 = ((api.W7.j$b) o4).b();
+                    ((api.U7.b) o1).W0(i3);
+                    o0 = ((api.J7.e) o0).r();
+                    ((api.M7.p) o1).d1(o0);
+                    o0 = ((api.V7.g) o2).a();
+                    o0 = ((api.V7.b) o0).h();
+                    ((api.T7.g) o0).a(arg1, o1);
+                    return o1;
+            }
+        }
+    }
+
+    /** I0(LZ7/w;)LU7/e; */
+    public static Object I0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null;
+        int i3 = 0, i5 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i15 = 0;
+        o0 = arg1;
+        o1 = ((api.W7.j) self).w();
+        o1 = api.V7.e.a(o1, o0);
+        o2 = ((api.W7.g) self).z0();
+        o3 = ((api.Z7.t) arg1).getName();
+        o4 = ((api.W7.j) self).w();
+        o4 = ((api.V7.g) o4).a();
+        o4 = ((api.V7.b) o4).t();
+        o4 = ((api.Y7.b) o4).a(o0);
+        i5 = 1;
+        o1 = api.U7.e.m1(o2, o1, o3, o4, i5);
+        o2 = "createJavaMethod(...)";
+        api.kotlin.jvm.internal.p.f(o1, o2);
+        o6 = api.A8.s0.COMMON;
+        i10 = 6;
+        i11 = 0;
+        o11 = null;
+        i7 = 0;
+        o7 = null;
+        i8 = 0;
+        o8 = null;
+        i9 = 0;
+        o9 = null;
+        o2 = api.X7.b.b(o6, i7, i8, o9, i10, o11);
+        o3 = ((api.W7.j) self).w();
+        o3 = ((api.V7.g) o3).g();
+        o4 = ((api.Z7.w) arg1).getType();
+        o12 = ((api.X7.d) o3).o(o4, o2);
+        o8 = ((api.W7.g) self).z();
+        o9 = api.f7.q.m();
+        o10 = api.f7.q.m();
+        o11 = api.f7.q.m();
+        o2 = api.J7.E.Companion;
+        i3 = 0;
+        o3 = null;
+        o13 = ((api.J7.E$a) o2).a(i3, i3, i5);
+        o14 = api.J7.t.e;
+        i15 = 0;
+        o15 = null;
+        i7 = 0;
+        o7 = null;
+        o6 = o1;
+        ((api.U7.e) o6).l1(o7, o8, o9, o10, o11, o12, o13, o14, o15);
+        ((api.U7.e) o1).p1(i3, i3);
+        o2 = ((api.W7.j) self).w();
+        o2 = ((api.V7.g) o2).a();
+        o2 = ((api.V7.b) o2).h();
+        ((api.T7.g) o2).d(o0, o1);
+        return o1;
+    }
+
+    /** J0(Li8/f;)Ljava/util/Collection; */
+    public static Object J0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.j) self).y();
+                    o0 = ((api.t7.a) o0).invoke();
+                    o0 = bridge.Runtime.cast(o0, api.W7.b.class);
+                    arg1 = ((api.W7.b) o0).c(arg1);
+                    o0 = api.java.util.ArrayList.$allocate();
+                    i1 = 10;
+                    i1 = api.f7.q.x(arg1, i1);
+                    ((api.java.util.ArrayList) o0).$init(i1);
+                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                case 1:
+                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    if (i1 == 0) { block = 3; continue; }
+                case 2:
+                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = bridge.Runtime.cast(o1, api.Z7.r.class);
+                    o1 = ((api.W7.j) self).I(o1);
+                    ((api.java.util.Collection) o0).add(o1);
+                    block = 1; continue;
+                case 3:
+                    return o0;
+            }
+        }
+    }
+
+    /** K0(Li8/f;)Ljava/util/Collection; */
+    public static Object K0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0, i3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg1 = ((api.W7.g) self).y0(arg1);
+                    o0 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o0).$init();
+                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                case 1:
+                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    if (i1 == 0) { block = 6; continue; }
+                case 2:
+                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o2 = o1;
+                    o2 = bridge.Runtime.cast(o2, api.J7.a0.class);
+                    i3 = api.S7.H.a(o2);
+                    if (i3 != 0) { block = 1; continue; }
+                case 3:
+                    o2 = api.S7.f.k(o2);
+                    if (o2 == null) { block = 5; continue; }
+                case 4:
+                    block = 1; continue;
+                case 5:
+                    ((api.java.util.Collection) o0).add(o1);
+                    block = 1; continue;
+                case 6:
+                    return o0;
+            }
+        }
+    }
+
+    /** L0(LJ7/a0;)Z */
+    public static int L0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.S7.f.o;
+                    o1 = ((api.J7.J) arg1).getName();
+                    o2 = "getName(...)";
+                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    i0 = ((api.S7.f) o0).l(o1);
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 != 0) { block = 2; continue; }
+                case 1:
+                    return i1;
+                case 2:
+                    o0 = ((api.J7.J) arg1).getName();
+                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    o0 = ((api.W7.g) self).y0(o0);
+                    o2 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o2).$init();
+                    o0 = ((api.java.lang.Iterable) o0).iterator();
+                case 3:
+                    i3 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i3 == 0) { block = 6; continue; }
+                case 4:
+                    o3 = ((api.java.util.Iterator) o0).next();
+                    o3 = bridge.Runtime.cast(o3, api.J7.a0.class);
+                    o3 = api.S7.f.k(o3);
+                    if (o3 == null) { block = 3; continue; }
+                case 5:
+                    ((api.java.util.Collection) o2).add(o3);
+                    block = 3; continue;
+                case 6:
+                    i0 = ((api.java.util.Collection) o2).isEmpty();
+                    if (i0 == 0) { block = 8; continue; }
+                case 7:
+                    block = 12; continue;
+                case 8:
+                    o0 = ((api.java.lang.Iterable) o2).iterator();
+                case 9:
+                    i2 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i2 == 0) { block = 12; continue; }
+                case 10:
+                    o2 = ((api.java.util.Iterator) o0).next();
+                    o2 = bridge.Runtime.cast(o2, api.J7.y.class);
+                    i2 = ((api.W7.g) self).B0(arg1, o2);
+                    if (i2 == 0) { block = 9; continue; }
+                case 11:
+                    i1 = 1;
+                case 12:
+                    return i1;
+            }
+        }
+    }
+
+    /** V(Ljava/util/List;LJ7/l;ILZ7/r;LA8/G;LA8/G;)V */
+    public static void V(Object self, Object arg1, Object arg2, int arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null, o6 = null, o7 = null, o9 = null, o10 = null, o11 = null, o12 = null;
+        int i0 = 0, i3 = 0, i4 = 0, i8 = 0, i9 = 0, i10 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.K7.g.a;
+                    o5 = ((api.K7.g$a) o0).b();
+                    o6 = ((api.Z7.t) arg4).getName();
+                    o7 = api.A8.t0.n(arg5);
+                    o0 = "makeNotNullable(...)";
+                    api.kotlin.jvm.internal.p.f(o7, o0);
+                    i8 = ((api.Z7.r) arg4).L();
+                    if (arg6 == null) { block = 3; continue; }
+                case 1:
+                    o0 = api.A8.t0.n(arg6);
+                case 2:
+                    o11 = o0;
+                    block = 4; continue;
+                case 3:
+                    i0 = 0;
+                    o0 = null;
+                    block = 2; continue;
+                case 4:
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o0 = ((api.V7.b) o0).t();
+                    o1 = arg4;
+                    o12 = ((api.Y7.b) o0).a(o1);
+                    o0 = api.M7.L.$allocate();
+                    i3 = 0;
+                    o3 = null;
+                    i9 = 0;
+                    o9 = null;
+                    i10 = 0;
+                    o10 = null;
+                    o1 = o0;
+                    o2 = arg2;
+                    i4 = arg3;
+                    ((api.M7.L) o1).$init(o2, o3, i4, o5, o6, o7, i8, i9, i10, o11, o12);
+                    o1 = arg1;
+                    ((api.java.util.List) arg1).add(o0);
+                    return;
+            }
+        }
+    }
+
+    /** W(Ljava/util/Collection;Li8/f;Ljava/util/Collection;Z)V */
+    public static void W(Object self, Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, oA4 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o3 = ((api.W7.g) self).z0();
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o4 = ((api.V7.b) o0).c();
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o0 = ((api.V7.b) o0).k();
+                    o5 = ((api.B8.l) o0).a();
+                    o0 = arg2;
+                    o1 = arg3;
+                    o2 = arg1;
+                    arg2 = api.T7.a.d(o0, o1, o2, o3, o4, o5);
+                    arg3 = "resolveOverridesForNonStaticMembers(...)";
+                    api.kotlin.jvm.internal.p.f(arg2, arg3);
+                    if (arg4 != 0) { block = 2; continue; }
+                case 1:
+                    ((api.java.util.Collection) arg1).addAll(arg2);
+                    block = 9; continue;
+                case 2:
+                    arg3 = api.f7.q.H0(arg1, arg2);
+                    oA4 = api.java.util.ArrayList.$allocate();
+                    i0 = 10;
+                    i0 = api.f7.q.x(arg2, i0);
+                    ((api.java.util.ArrayList) oA4).$init(i0);
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                case 3:
+                    i0 = ((api.java.util.Iterator) arg2).hasNext();
+                    if (i0 == 0) { block = 8; continue; }
+                case 4:
+                    o0 = ((api.java.util.Iterator) arg2).next();
+                    o0 = bridge.Runtime.cast(o0, api.J7.a0.class);
+                    o1 = api.S7.H.e(o0);
+                    o1 = bridge.Runtime.cast(o1, api.J7.a0.class);
+                    if (o1 != null) { block = 6; continue; }
+                case 5:
+                    api.kotlin.jvm.internal.p.d(o0);
+                    block = 7; continue;
+                case 6:
+                    api.kotlin.jvm.internal.p.d(o0);
+                    o0 = ((api.W7.g) self).g0(o0, o1, arg3);
+                case 7:
+                    ((api.java.util.Collection) oA4).add(o0);
+                    block = 3; continue;
+                case 8:
+                    ((api.java.util.Collection) arg1).addAll(oA4);
+                case 9:
+                    return;
+            }
+        }
+    }
+
+    /** X(Li8/f;Ljava/util/Collection;Ljava/util/Collection;Ljava/util/Collection;Lkotlin/jvm/functions/Function1;)V */
+    public static void X(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg3 = ((api.java.util.Collection) arg3).iterator();
+                case 1:
+                    i0 = ((api.java.util.Iterator) arg3).hasNext();
+                    if (i0 == 0) { block = 3; continue; }
+                case 2:
+                    o0 = ((api.java.util.Iterator) arg3).next();
+                    o0 = bridge.Runtime.cast(o0, api.J7.a0.class);
+                    o1 = ((api.W7.g) self).E0(o0, arg5, arg1, arg2);
+                    api.K8.a.a(arg4, o1);
+                    o1 = ((api.W7.g) self).D0(o0, arg5, arg2);
+                    api.K8.a.a(arg4, o1);
+                    o0 = ((api.W7.g) self).F0(o0, arg5);
+                    api.K8.a.a(arg4, o0);
+                    block = 1; continue;
+                case 3:
+                    return;
+            }
+        }
+    }
+
+    /** Y(Ljava/util/Set;Ljava/util/Collection;Ljava/util/Set;Lkotlin/jvm/functions/Function1;)V */
+    public static void Y(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg1 = ((api.java.util.Set) arg1).iterator();
+                case 1:
+                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    if (i0 == 0) { block = 5; continue; }
+                case 2:
+                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = bridge.Runtime.cast(o0, api.J7.V.class);
+                    o1 = ((api.W7.g) self).i0(o0, arg4);
+                    if (o1 == null) { block = 1; continue; }
+                case 3:
+                    ((api.java.util.Collection) arg2).add(o1);
+                    if (arg3 == null) { block = 5; continue; }
+                case 4:
+                    ((api.java.util.Set) arg3).add(o0);
+                case 5:
+                    return;
+            }
+        }
+    }
+
+    /** Z(Li8/f;Ljava/util/Collection;)V */
+    public static void Z(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null;
+        int i2 = 0, i4 = 0, i5 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.j) self).y();
+                    o0 = ((api.t7.a) o0).invoke();
+                    o0 = bridge.Runtime.cast(o0, api.W7.b.class);
+                    arg1 = ((api.W7.b) o0).c(arg1);
+                    arg1 = api.f7.q.N0(arg1);
+                    o1 = arg1;
+                    o1 = bridge.Runtime.cast(o1, api.Z7.r.class);
+                    if (o1 != null) { block = 2; continue; }
+                case 1:
+                    return;
+                case 2:
+                    o3 = api.J7.E.FINAL;
+                    i4 = 2;
+                    i5 = 0;
+                    o5 = null;
+                    i2 = 0;
+                    o2 = null;
+                    o0 = self;
+                    arg1 = api.W7.g.k0(o0, o1, o2, o3, i4, o5);
+                    ((api.java.util.Collection) arg2).add(arg1);
+                    return;
+            }
+        }
+    }
+
+    /** a(Li8/f;LR7/b;)Ljava/util/Collection; */
+    public static Object a(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "name";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = "location";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        ((api.W7.g) self).G0(arg1, arg2);
+        arg1 = ((api.W7.j) self).$parent$a(arg1, arg2);
+        return arg1;
+    }
+
+    /** a0(Lt8/d;Lkotlin/jvm/functions/Function1;)Ljava/util/LinkedHashSet; */
+    public static Object a0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "kindFilter";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    o0 = ((api.W7.g) self).z0();
+                    o0 = ((api.J7.h) o0).h();
+                    o0 = ((api.A8.h0) o0).p();
+                    o1 = "getSupertypes(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o1 = api.java.util.LinkedHashSet.$allocate();
+                    ((api.java.util.LinkedHashSet) o1).$init();
+                    o0 = ((api.java.lang.Iterable) o0).iterator();
+                case 1:
+                    i2 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i2 == 0) { block = 3; continue; }
+                case 2:
+                    o2 = ((api.java.util.Iterator) o0).next();
+                    o2 = bridge.Runtime.cast(o2, api.A8.G.class);
+                    o2 = ((api.A8.G) o2).p();
+                    o2 = ((api.t8.h) o2).b();
+                    api.f7.q.C(o1, o2);
+                    block = 1; continue;
+                case 3:
+                    o0 = ((api.W7.j) self).y();
+                    o0 = ((api.t7.a) o0).invoke();
+                    o0 = bridge.Runtime.cast(o0, api.W7.b.class);
+                    o0 = ((api.W7.b) o0).a();
+                    ((api.java.util.AbstractCollection) o1).addAll(o0);
+                    o0 = ((api.W7.j) self).y();
+                    o0 = ((api.t7.a) o0).invoke();
+                    o0 = bridge.Runtime.cast(o0, api.W7.b.class);
+                    o0 = ((api.W7.b) o0).e();
+                    ((api.java.util.AbstractCollection) o1).addAll(o0);
+                    arg1 = ((api.W7.g) self).l(arg1, arg2);
+                    ((api.java.util.AbstractCollection) o1).addAll(arg1);
+                    arg1 = ((api.W7.j) self).w();
+                    arg2 = ((api.W7.j) self).w();
+                    arg2 = ((api.V7.g) arg2).a();
+                    arg2 = ((api.V7.b) arg2).w();
+                    o0 = ((api.W7.g) self).z0();
+                    arg1 = ((api.r8.f) arg2).d(arg1, o0);
+                    ((api.java.util.AbstractCollection) o1).addAll(arg1);
+                    return o1;
+            }
+        }
+    }
+
+    /** b0()LW7/a; */
+    public static Object b0(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        o0 = api.W7.a.$allocate();
+        o1 = ((api.W7.g) self).o;
+        o2 = api.W7.g$a.e;
+        ((api.W7.a) o0).$init(o1, o2);
+        return o0;
+    }
+
+    /** c(Li8/f;LR7/b;)Ljava/util/Collection; */
+    public static Object c(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        o0 = "name";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o0 = "location";
+        api.kotlin.jvm.internal.p.g(arg2, o0);
+        ((api.W7.g) self).G0(arg1, arg2);
+        arg1 = ((api.W7.j) self).$parent$c(arg1, arg2);
+        return arg1;
+    }
+
+    /** c0()Ljava/util/Collection; */
+    public static Object c0(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = ((api.W7.g) self).p;
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    o0 = ((api.W7.g) self).z0();
+                    o0 = ((api.J7.h) o0).h();
+                    o0 = ((api.A8.h0) o0).p();
+                    o1 = "getSupertypes(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    return o0;
+                case 2:
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o0 = ((api.V7.b) o0).k();
+                    o0 = ((api.B8.l) o0).d();
+                    o1 = ((api.W7.g) self).z0();
+                    o0 = ((api.B8.g) o0).g(o1);
+                    return o0;
+            }
+        }
+    }
+
+    /** d0(LM7/f;)Ljava/util/List; */
+    public static Object d0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i10 = 0, i11 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.g) self).o;
+                    o0 = ((api.Z7.g) o0).M();
+                    o8 = api.java.util.ArrayList.$allocate();
+                    i1 = ((api.java.util.Collection) o0).size();
+                    ((api.java.util.ArrayList) o8).$init(i1);
+                    o2 = api.A8.s0.COMMON;
+                    i6 = 6;
+                    i7 = 0;
+                    o7 = null;
+                    i3 = 1;
+                    i4 = 0;
+                    o4 = null;
+                    i5 = 0;
+                    o5 = null;
+                    o9 = api.X7.b.b(o2, i3, i4, o5, i6, o7);
+                    o1 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o1).$init();
+                    o2 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o2).$init();
+                    o0 = ((api.java.lang.Iterable) o0).iterator();
+                case 1:
+                    i3 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i3 == 0) { block = 5; continue; }
+                case 2:
+                    o3 = ((api.java.util.Iterator) o0).next();
+                    o4 = o3;
+                    o4 = bridge.Runtime.cast(o4, api.Z7.r.class);
+                    o4 = ((api.Z7.t) o4).getName();
+                    o5 = api.S7.B.c;
+                    i4 = api.kotlin.jvm.internal.p.b(o4, o5);
+                    if (i4 == 0) { block = 4; continue; }
+                case 3:
+                    ((api.java.util.ArrayList) o1).add(o3);
+                    block = 1; continue;
+                case 4:
+                    ((api.java.util.ArrayList) o2).add(o3);
+                    block = 1; continue;
+                case 5:
+                    o0 = api.e7.n.$allocate();
+                    ((api.e7.n) o0).$init(o1, o2);
+                    o1 = ((api.e7.n) o0).a();
+                    o1 = bridge.Runtime.cast(o1, api.java.util.List.class);
+                    o0 = ((api.e7.n) o0).b();
+                    o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
+                    ((api.java.util.List) o1).size();
+                    o1 = api.f7.q.n0(o1);
+                    o10 = o1;
+                    o10 = bridge.Runtime.cast(o10, api.Z7.r.class);
+                    i11 = 1;
+                    if (o10 == null) { block = 10; continue; }
+                case 6:
+                    o1 = ((api.Z7.r) o10).getReturnType();
+                    i2 = (o1 instanceof api.Z7.f ? 1 : 0);
+                    if (i2 == 0) { block = 8; continue; }
+                case 7:
+                    o2 = api.e7.n.$allocate();
+                    o3 = ((api.W7.j) self).w();
+                    o3 = ((api.V7.g) o3).g();
+                    o1 = bridge.Runtime.cast(o1, api.Z7.f.class);
+                    o3 = ((api.X7.d) o3).k(o1, o9, i11);
+                    o4 = ((api.W7.j) self).w();
+                    o4 = ((api.V7.g) o4).g();
+                    o1 = ((api.Z7.f) o1).q();
+                    o1 = ((api.X7.d) o4).o(o1, o9);
+                    ((api.e7.n) o2).$init(o3, o1);
+                    block = 9; continue;
+                case 8:
+                    o2 = api.e7.n.$allocate();
+                    o3 = ((api.W7.j) self).w();
+                    o3 = ((api.V7.g) o3).g();
+                    o1 = ((api.X7.d) o3).o(o1, o9);
+                    i3 = 0;
+                    o3 = null;
+                    ((api.e7.n) o2).$init(o1, o3);
+                case 9:
+                    o1 = ((api.e7.n) o2).a();
+                    o6 = o1;
+                    o6 = bridge.Runtime.cast(o6, api.A8.G.class);
+                    o1 = ((api.e7.n) o2).b();
+                    o7 = o1;
+                    o7 = bridge.Runtime.cast(o7, api.A8.G.class);
+                    i4 = 0;
+                    o4 = null;
+                    o1 = self;
+                    o2 = o8;
+                    o3 = arg1;
+                    o5 = o10;
+                    ((api.W7.g) o1).V(o2, o3, i4, o5, o6, o7);
+                case 10:
+                    i1 = 0;
+                    o1 = null;
+                    if (o10 == null) { block = 12; continue; }
+                case 11:
+                    block = 13; continue;
+                case 12:
+                    i11 = i1;
+                case 13:
+                    o0 = ((api.java.util.List) o0).iterator();
+                case 14:
+                    i2 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i2 == 0) { block = 16; continue; }
+                case 15:
+                    i10 = i1 + 1;
+                    o2 = ((api.java.util.Iterator) o0).next();
+                    o5 = o2;
+                    o5 = bridge.Runtime.cast(o5, api.Z7.r.class);
+                    o2 = ((api.W7.j) self).w();
+                    o2 = ((api.V7.g) o2).g();
+                    o3 = ((api.Z7.r) o5).getReturnType();
+                    o6 = ((api.X7.d) o2).o(o3, o9);
+                    i4 = i1 + i11;
+                    i7 = 0;
+                    o7 = null;
+                    o1 = self;
+                    o2 = o8;
+                    o3 = arg1;
+                    ((api.W7.g) o1).V(o2, o3, i4, o5, o6, o7);
+                    i1 = i10;
+                    block = 14; continue;
+                case 16:
+                    return o8;
+            }
+        }
+    }
+
+    /** e(Li8/f;LR7/b;)LJ7/h; */
+    public static Object e(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "name";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    o0 = "location";
+                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    ((api.W7.g) self).G0(arg1, arg2);
+                    arg2 = ((api.W7.j) self).B();
+                    arg2 = bridge.Runtime.cast(arg2, api.W7.g.class);
+                    if (arg2 == null) { block = 4; continue; }
+                case 1:
+                    arg2 = ((api.W7.g) arg2).u;
+                    if (arg2 == null) { block = 4; continue; }
+                case 2:
+                    arg2 = ((api.kotlin.jvm.functions.Function1) arg2).invoke(arg1);
+                    arg2 = bridge.Runtime.cast(arg2, api.J7.e.class);
+                    if (arg2 == null) { block = 4; continue; }
+                case 3:
+                    block = 5; continue;
+                case 4:
+                    arg2 = ((api.W7.g) self).u;
+                    arg1 = ((api.kotlin.jvm.functions.Function1) arg2).invoke(arg1);
+                    arg2 = arg1;
+                    arg2 = bridge.Runtime.cast(arg2, api.J7.h.class);
+                case 5:
+                    return arg2;
+            }
+        }
+    }
+
+    /** e0()LJ7/d; */
+    public static Object e0(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i0 = 0, i1 = 0, i3 = 0, i4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.g) self).o;
+                    i0 = ((api.Z7.g) o0).t();
+                    o1 = ((api.W7.g) self).o;
+                    i1 = ((api.Z7.g) o1).H();
+                    if (i1 != 0) { block = 2; continue; }
+                case 1:
+                    o1 = ((api.W7.g) self).o;
+                    i1 = ((api.Z7.g) o1).w();
+                    if (i1 != 0) { block = 4; continue; }
+                case 2:
+                    if (i0 != 0) { block = 4; continue; }
+                case 3:
+                    i0 = 0;
+                    o0 = null;
+                    return o0;
+                case 4:
+                    o1 = ((api.W7.g) self).z0();
+                    o2 = api.K7.g.a;
+                    o2 = ((api.K7.g$a) o2).b();
+                    o3 = ((api.W7.j) self).w();
+                    o3 = ((api.V7.g) o3).a();
+                    o3 = ((api.V7.b) o3).t();
+                    o4 = ((api.W7.g) self).o;
+                    o3 = ((api.Y7.b) o3).a(o4);
+                    i4 = 1;
+                    o2 = api.U7.b.q1(o1, o2, i4, o3);
+                    o3 = "createJavaConstructor(...)";
+                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    if (i0 == 0) { block = 6; continue; }
+                case 5:
+                    o0 = ((api.W7.g) self).d0(o2);
+                    block = 7; continue;
+                case 6:
+                    o0 = api.java.util.Collections.emptyList();
+                case 7:
+                    i3 = 0;
+                    o3 = null;
+                    ((api.U7.b) o2).W0(i3);
+                    o3 = ((api.W7.g) self).w0(o1);
+                    ((api.M7.f) o2).n1(o0, o3);
+                    ((api.U7.b) o2).V0(i4);
+                    o0 = ((api.J7.e) o1).r();
+                    ((api.M7.p) o2).d1(o0);
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o0 = ((api.V7.b) o0).h();
+                    o1 = ((api.W7.g) self).o;
+                    ((api.T7.g) o0).a(o1, o2);
+                    return o2;
+            }
+        }
+    }
+
+    /** f0()LJ7/d; */
+    public static Object f0(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i3 = 0;
+        o0 = ((api.W7.g) self).z0();
+        o1 = api.K7.g.a;
+        o1 = ((api.K7.g$a) o1).b();
+        o2 = ((api.W7.j) self).w();
+        o2 = ((api.V7.g) o2).a();
+        o2 = ((api.V7.b) o2).t();
+        o3 = ((api.W7.g) self).o;
+        o2 = ((api.Y7.b) o2).a(o3);
+        i3 = 1;
+        o1 = api.U7.b.q1(o0, o1, i3, o2);
+        o2 = "createJavaConstructor(...)";
+        api.kotlin.jvm.internal.p.f(o1, o2);
+        o2 = ((api.W7.g) self).l0(o1);
+        i3 = 0;
+        o3 = null;
+        ((api.U7.b) o1).W0(i3);
+        o4 = ((api.W7.g) self).w0(o0);
+        ((api.M7.f) o1).n1(o2, o4);
+        ((api.U7.b) o1).V0(i3);
+        o0 = ((api.J7.e) o0).r();
+        ((api.M7.p) o1).d1(o0);
+        return o1;
+    }
+
+    /** g0(LJ7/a0;LJ7/a;Ljava/util/Collection;)LJ7/a0; */
+    public static Object g0(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = (arg3 instanceof api.java.util.Collection ? 1 : 0);
+                    if (i0 == 0) { block = 3; continue; }
+                case 1:
+                    i0 = ((api.java.util.Collection) arg3).isEmpty();
+                    if (i0 == 0) { block = 3; continue; }
+                case 2:
+                    block = 9; continue;
+                case 3:
+                    arg3 = ((api.java.lang.Iterable) arg3).iterator();
+                case 4:
+                    i0 = ((api.java.util.Iterator) arg3).hasNext();
+                    if (i0 == 0) { block = 9; continue; }
+                case 5:
+                    o0 = ((api.java.util.Iterator) arg3).next();
+                    o0 = bridge.Runtime.cast(o0, api.J7.a0.class);
+                    i1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    if (i1 != 0) { block = 4; continue; }
+                case 6:
+                    o1 = ((api.J7.y) o0).Y();
+                    if (o1 != null) { block = 4; continue; }
+                case 7:
+                    i0 = ((api.W7.g) self).p0(o0, arg2);
+                    if (i0 == 0) { block = 4; continue; }
+                case 8:
+                    arg1 = ((api.J7.a0) arg1).s();
+                    arg1 = ((api.J7.y$a) arg1).o();
+                    arg1 = ((api.J7.y$a) arg1).build();
+                    api.kotlin.jvm.internal.p.d(arg1);
+                    arg1 = bridge.Runtime.cast(arg1, api.J7.a0.class);
+                case 9:
+                    return arg1;
+            }
+        }
+    }
+
+    /** h0(LJ7/y;Lkotlin/jvm/functions/Function1;)LJ7/a0; */
+    public static Object h0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.J7.J) arg1).getName();
+                    o1 = "getName(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    arg2 = ((api.kotlin.jvm.functions.Function1) arg2).invoke(o0);
+                    arg2 = bridge.Runtime.cast(arg2, api.java.lang.Iterable.class);
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                case 1:
+                    i0 = ((api.java.util.Iterator) arg2).hasNext();
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 == 0) { block = 4; continue; }
+                case 2:
+                    o0 = ((api.java.util.Iterator) arg2).next();
+                    o2 = o0;
+                    o2 = bridge.Runtime.cast(o2, api.J7.a0.class);
+                    i2 = ((api.W7.g) self).B0(o2, arg1);
+                    if (i2 == 0) { block = 1; continue; }
+                case 3:
+                    block = 5; continue;
+                case 4:
+                    o0 = o1;
+                case 5:
+                    o0 = bridge.Runtime.cast(o0, api.J7.a0.class);
+                    if (o0 == null) { block = 10; continue; }
+                case 6:
+                    arg2 = ((api.J7.a0) o0).s();
+                    o1 = ((api.J7.a) arg1).i();
+                    o2 = "getValueParameters(...)";
+                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    o3 = api.java.util.ArrayList.$allocate();
+                    i4 = 10;
+                    i4 = api.f7.q.x(o1, i4);
+                    ((api.java.util.ArrayList) o3).$init(i4);
+                    o1 = ((api.java.lang.Iterable) o1).iterator();
+                case 7:
+                    i4 = ((api.java.util.Iterator) o1).hasNext();
+                    if (i4 == 0) { block = 9; continue; }
+                case 8:
+                    o4 = ((api.java.util.Iterator) o1).next();
+                    o4 = bridge.Runtime.cast(o4, api.J7.k0.class);
+                    o4 = ((api.J7.j0) o4).getType();
+                    ((api.java.util.Collection) o3).add(o4);
+                    block = 7; continue;
+                case 9:
+                    o0 = ((api.J7.a) o0).i();
+                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    arg1 = api.U7.h.a(o3, o0, arg1);
+                    ((api.J7.y$a) arg2).c(arg1);
+                    ((api.J7.y$a) arg2).t();
+                    ((api.J7.y$a) arg2).e();
+                    arg1 = api.U7.e.O;
+                    o0 = api.java.lang.Boolean.TRUE;
+                    ((api.J7.y$a) arg2).f(arg1, o0);
+                    arg1 = ((api.J7.y$a) arg2).build();
+                    o1 = arg1;
+                    o1 = bridge.Runtime.cast(o1, api.J7.a0.class);
+                case 10:
+                    return o1;
+            }
+        }
+    }
+
+    /** i0(LJ7/V;Lkotlin/jvm/functions/Function1;)LU7/f; */
+    public static Object i0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = ((api.W7.g) self).o0(arg1, arg2);
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 != 0) { block = 2; continue; }
+                case 1:
+                    return o1;
+                case 2:
+                    o0 = ((api.W7.g) self).u0(arg1, arg2);
+                    api.kotlin.jvm.internal.p.d(o0);
+                    i2 = ((api.J7.l0) arg1).c0();
+                    if (i2 == 0) { block = 4; continue; }
+                case 3:
+                    arg2 = ((api.W7.g) self).v0(arg1, arg2);
+                    api.kotlin.jvm.internal.p.d(arg2);
+                    block = 5; continue;
+                case 4:
+                    arg2 = o1;
+                case 5:
+                    if (arg2 == null) { block = 7; continue; }
+                case 6:
+                    ((api.J7.D) arg2).k();
+                    ((api.J7.D) o0).k();
+                case 7:
+                    o10 = api.U7.d.$allocate();
+                    o2 = ((api.W7.g) self).z0();
+                    ((api.U7.d) o10).$init(o2, o0, arg2, arg1);
+                    o3 = ((api.J7.a) o0).getReturnType();
+                    api.kotlin.jvm.internal.p.d(o3);
+                    o4 = api.f7.q.m();
+                    o5 = ((api.W7.g) self).z();
+                    i6 = 0;
+                    o6 = null;
+                    o7 = api.f7.q.m();
+                    o2 = o10;
+                    ((api.M7.C) o2).Y0(o3, o4, o5, o6, o7);
+                    o3 = ((api.K7.a) o0).getAnnotations();
+                    i6 = 0;
+                    o6 = null;
+                    o7 = ((api.J7.p) o0).getSource();
+                    i4 = 0;
+                    o4 = null;
+                    i5 = 0;
+                    o5 = null;
+                    arg1 = api.m8.e.k(o2, o3, i4, i5, i6, o7);
+                    ((api.M7.B) arg1).K0(o0);
+                    o0 = ((api.M7.M) o10).getType();
+                    ((api.M7.D) arg1).N0(o0);
+                    o0 = "apply(...)";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    if (arg2 == null) { block = 11; continue; }
+                case 8:
+                    o0 = ((api.J7.a) arg2).i();
+                    o1 = "getValueParameters(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = api.f7.q.n0(o0);
+                    o0 = bridge.Runtime.cast(o0, api.J7.k0.class);
+                    if (o0 == null) { block = 10; continue; }
+                case 9:
+                    o3 = ((api.K7.a) arg2).getAnnotations();
+                    o4 = ((api.K7.a) o0).getAnnotations();
+                    o8 = ((api.J7.D) arg2).getVisibility();
+                    o9 = ((api.J7.p) arg2).getSource();
+                    i5 = 0;
+                    o5 = null;
+                    i6 = 0;
+                    o6 = null;
+                    i7 = 0;
+                    o7 = null;
+                    o2 = o10;
+                    o1 = api.m8.e.m(o2, o3, o4, i5, i6, i7, o8, o9);
+                    ((api.M7.B) o1).K0(arg2);
+                    block = 11; continue;
+                case 10:
+                    arg1 = api.java.lang.AssertionError.$allocate();
+                    o0 = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) o0).$init();
+                    o1 = "No parameter found for ";
+                    ((api.java.lang.StringBuilder) o0).append(o1);
+                    ((api.java.lang.StringBuilder) o0).append$2(arg2);
+                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.lang.AssertionError) arg1).$init(arg2);
+                    throw (Throwable) arg1;
+                case 11:
+                    ((api.M7.C) o10).R0(arg1, o1);
+                    return o10;
+            }
+        }
+    }
+
+    /** j0(LZ7/r;LA8/G;LJ7/E;)LU7/f; */
+    public static Object j0(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null;
+        int i0 = 0, i3 = 0, i4 = 0, i5 = 0, i11 = 0, i14 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o6 = arg1;
+                    o0 = ((api.W7.j) self).w();
+                    o8 = api.V7.e.a(o0, o6);
+                    o7 = ((api.W7.g) self).z0();
+                    o0 = ((api.Z7.s) arg1).getVisibility();
+                    o10 = api.S7.J.d(o0);
+                    o12 = ((api.Z7.t) arg1).getName();
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o0 = ((api.V7.b) o0).t();
+                    o13 = ((api.Y7.b) o0).a(o6);
+                    i14 = 0;
+                    o14 = null;
+                    i11 = 0;
+                    o11 = null;
+                    o9 = arg3;
+                    o7 = api.U7.f.c1(o7, o8, o9, o10, i11, o12, o13, i14);
+                    o0 = "create(...)";
+                    api.kotlin.jvm.internal.p.f(o7, o0);
+                    o0 = api.K7.g.a;
+                    o0 = ((api.K7.g$a) o0).b();
+                    o8 = api.m8.e.d(o7, o0);
+                    o0 = "createDefaultGetter(...)";
+                    api.kotlin.jvm.internal.p.f(o8, o0);
+                    i0 = 0;
+                    o0 = null;
+                    ((api.M7.C) o7).R0(o8, o0);
+                    if (arg2 != null) { block = 2; continue; }
+                case 1:
+                    o0 = ((api.W7.j) self).w();
+                    i4 = 4;
+                    i5 = 0;
+                    o5 = null;
+                    i3 = 0;
+                    o3 = null;
+                    o1 = o7;
+                    o2 = arg1;
+                    o0 = api.V7.a.f(o0, o1, o2, i3, i4, o5);
+                    o9 = self;
+                    o0 = ((api.W7.j) self).q(o6, o0);
+                    o6 = o0;
+                    block = 3; continue;
+                case 2:
+                    o9 = self;
+                    o6 = arg2;
+                case 3:
+                    o2 = api.f7.q.m();
+                    o3 = ((api.W7.g) self).z();
+                    i4 = 0;
+                    o4 = null;
+                    o5 = api.f7.q.m();
+                    o0 = o7;
+                    o1 = o6;
+                    ((api.M7.C) o0).Y0(o1, o2, o3, o4, o5);
+                    ((api.M7.D) o8).N0(o6);
+                    return o7;
+            }
+        }
+    }
+
+    /** l(Lt8/d;Lkotlin/jvm/functions/Function1;)Ljava/util/Set; */
+    public static Object l(Object self, Object arg1, Object arg2) throws Throwable {
+        arg2 = "kindFilter";
+        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        arg1 = ((api.W7.g) self).r;
+        arg1 = ((api.t7.a) arg1).invoke();
+        arg1 = bridge.Runtime.cast(arg1, api.java.util.Set.class);
+        arg2 = ((api.W7.g) self).t;
+        arg2 = ((api.t7.a) arg2).invoke();
+        arg2 = bridge.Runtime.cast(arg2, api.java.util.Map.class);
+        arg2 = ((api.java.util.Map) arg2).keySet();
+        arg1 = api.f7.V.l(arg1, arg2);
+        return arg1;
+    }
+
+    /** l0(LM7/f;)Ljava/util/List; */
+    public static Object l0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null;
+        int i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i12 = 0, i13 = 0, i14 = 0, i17 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = self;
+                    o1 = ((api.W7.g) o0).o;
+                    o1 = ((api.Z7.g) o1).n();
+                    o2 = api.java.util.ArrayList.$allocate();
+                    i3 = ((api.java.util.Collection) o1).size();
+                    ((api.java.util.ArrayList) o2).$init(i3);
+                    o4 = api.A8.s0.COMMON;
+                    i8 = 6;
+                    i9 = 0;
+                    o9 = null;
+                    i5 = 0;
+                    o5 = null;
+                    i6 = 0;
+                    o6 = null;
+                    i7 = 0;
+                    o7 = null;
+                    o3 = api.X7.b.b(o4, i5, i6, o7, i8, o9);
+                    o1 = ((api.java.util.Collection) o1).iterator();
+                    i4 = 0;
+                    o4 = null;
+                case 1:
+                    i8 = i4;
+                    i4 = ((api.java.util.Iterator) o1).hasNext();
+                    if (i4 == 0) { block = 7; continue; }
+                case 2:
+                    i4 = i8 + 1;
+                    o5 = ((api.java.util.Iterator) o1).next();
+                    o5 = bridge.Runtime.cast(o5, api.Z7.w.class);
+                    o6 = ((api.W7.j) self).w();
+                    o6 = ((api.V7.g) o6).g();
+                    o7 = ((api.Z7.w) o5).getType();
+                    o11 = ((api.X7.d) o6).o(o7, o3);
+                    i6 = ((api.Z7.w) o5).h();
+                    if (i6 == 0) { block = 5; continue; }
+                case 3:
+                    o6 = ((api.W7.j) self).w();
+                    o6 = ((api.V7.g) o6).a();
+                    o6 = ((api.V7.b) o6).m();
+                    o6 = ((api.J7.H) o6).o();
+                    o6 = ((api.G7.h) o6).k(o11);
+                case 4:
+                    o15 = o6;
+                    block = 6; continue;
+                case 5:
+                    i6 = 0;
+                    o6 = null;
+                    block = 4; continue;
+                case 6:
+                    o14 = api.M7.L.$allocate();
+                    o6 = api.K7.g.a;
+                    o9 = ((api.K7.g$a) o6).b();
+                    o10 = ((api.Z7.t) o5).getName();
+                    o6 = ((api.W7.j) self).w();
+                    o6 = ((api.V7.g) o6).a();
+                    o6 = ((api.V7.b) o6).t();
+                    o16 = ((api.Y7.b) o6).a(o5);
+                    i7 = 0;
+                    o7 = null;
+                    i12 = 0;
+                    o12 = null;
+                    i13 = 0;
+                    o13 = null;
+                    i17 = 0;
+                    o17 = null;
+                    o5 = o14;
+                    o6 = arg1;
+                    o18 = o14;
+                    i14 = i17;
+                    ((api.M7.L) o5).$init(o6, o7, i8, o9, o10, o11, i12, i13, i14, o15, o16);
+                    o5 = o18;
+                    ((api.java.util.ArrayList) o2).add(o5);
+                    block = 1; continue;
+                case 7:
+                    return o2;
+            }
+        }
+    }
+
+    /** m0(LJ7/a0;Li8/f;)LJ7/a0; */
+    public static Object m0(Object self, Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.J7.a0) arg1).s();
+        ((api.J7.y$a) arg1).p(arg2);
+        ((api.J7.y$a) arg1).t();
+        ((api.J7.y$a) arg1).e();
+        arg1 = ((api.J7.y$a) arg1).build();
+        api.kotlin.jvm.internal.p.d(arg1);
+        arg1 = bridge.Runtime.cast(arg1, api.J7.a0.class);
+        return arg1;
+    }
+
+    /** n(Lt8/d;Lkotlin/jvm/functions/Function1;)Ljava/util/Set; */
+    public static Object n(Object self, Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.W7.g) self).a0(arg1, arg2);
+        return arg1;
+    }
+
+    /** n0(LJ7/a0;)LJ7/a0; */
+    public static Object n0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.J7.a) arg1).i();
+                    o1 = "getValueParameters(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = api.f7.q.y0(o0);
+                    o0 = bridge.Runtime.cast(o0, api.J7.k0.class);
+                    i2 = 0;
+                    o2 = null;
+                    if (o0 == null) { block = 18; continue; }
+                case 1:
+                    o3 = ((api.J7.j0) o0).getType();
+                    o3 = ((api.A8.G) o3).J0();
+                    o3 = ((api.A8.h0) o3).r();
+                    if (o3 == null) { block = 8; continue; }
+                case 2:
+                    o3 = api.q8.c.m(o3);
+                    if (o3 == null) { block = 8; continue; }
+                case 3:
+                    i4 = ((api.i8.d) o3).f();
+                    if (i4 == 0) { block = 5; continue; }
+                case 4:
+                    block = 6; continue;
+                case 5:
+                    o3 = o2;
+                case 6:
+                    if (o3 == null) { block = 8; continue; }
+                case 7:
+                    o3 = ((api.i8.d) o3).l();
+                    block = 9; continue;
+                case 8:
+                    o3 = o2;
+                case 9:
+                    o4 = api.G7.k.t;
+                    i3 = api.kotlin.jvm.internal.p.b(o3, o4);
+                    if (i3 == 0) { block = 11; continue; }
+                case 10:
+                    block = 12; continue;
+                case 11:
+                    o0 = o2;
+                case 12:
+                    if (o0 != null) { block = 14; continue; }
+                case 13:
+                    block = 18; continue;
+                case 14:
+                    o2 = ((api.J7.a0) arg1).s();
+                    arg1 = ((api.J7.a) arg1).i();
+                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    i1 = 1;
+                    arg1 = api.f7.q.e0(arg1, i1);
+                    arg1 = ((api.J7.y$a) o2).c(arg1);
+                    o0 = ((api.J7.j0) o0).getType();
+                    o0 = ((api.A8.G) o0).H0();
+                    i2 = 0;
+                    o2 = null;
+                    o0 = ((api.java.util.List) o0).get(i2);
+                    o0 = bridge.Runtime.cast(o0, api.A8.l0.class);
+                    o0 = ((api.A8.l0) o0).getType();
+                    arg1 = ((api.J7.y$a) arg1).s(o0);
+                    arg1 = ((api.J7.y$a) arg1).build();
+                    arg1 = bridge.Runtime.cast(arg1, api.J7.a0.class);
+                    o0 = arg1;
+                    o0 = bridge.Runtime.cast(o0, api.M7.G.class);
+                    if (o0 != null) { block = 16; continue; }
+                case 15:
+                    block = 17; continue;
+                case 16:
+                    ((api.M7.p) o0).e1(i1);
+                case 17:
+                    return arg1;
+                case 18:
+                    return o2;
+            }
+        }
+    }
+
+    /** o(Ljava/util/Collection;Li8/f;)V */
+    public static void o(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "result";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    o0 = "name";
+                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    o0 = ((api.W7.g) self).o;
+                    i0 = ((api.Z7.g) o0).v();
+                    if (i0 == 0) { block = 9; continue; }
+                case 1:
+                    o0 = ((api.W7.j) self).y();
+                    o0 = ((api.t7.a) o0).invoke();
+                    o0 = bridge.Runtime.cast(o0, api.W7.b.class);
+                    o0 = ((api.W7.b) o0).d(arg2);
+                    if (o0 == null) { block = 9; continue; }
+                case 2:
+                    i0 = ((api.java.util.Collection) arg1).isEmpty();
+                    if (i0 == 0) { block = 4; continue; }
+                case 3:
+                    block = 8; continue;
+                case 4:
+                    o0 = ((api.java.lang.Iterable) arg1).iterator();
+                case 5:
+                    i1 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i1 == 0) { block = 8; continue; }
+                case 6:
+                    o1 = ((api.java.util.Iterator) o0).next();
+                    o1 = bridge.Runtime.cast(o1, api.J7.a0.class);
+                    o1 = ((api.J7.a) o1).i();
+                    i1 = ((api.java.util.List) o1).isEmpty();
+                    if (i1 == 0) { block = 5; continue; }
+                case 7:
+                    block = 9; continue;
+                case 8:
+                    o0 = ((api.W7.j) self).y();
+                    o0 = ((api.t7.a) o0).invoke();
+                    o0 = bridge.Runtime.cast(o0, api.W7.b.class);
+                    o0 = ((api.W7.b) o0).d(arg2);
+                    api.kotlin.jvm.internal.p.d(o0);
+                    o0 = ((api.W7.g) self).I0(o0);
+                    ((api.java.util.Collection) arg1).add(o0);
+                case 9:
+                    o0 = ((api.W7.j) self).w();
+                    o1 = ((api.W7.j) self).w();
+                    o1 = ((api.V7.g) o1).a();
+                    o1 = ((api.V7.b) o1).w();
+                    o2 = ((api.W7.g) self).z0();
+                    ((api.r8.f) o1).c(o0, o2, arg2, arg1);
+                    return;
+            }
+        }
+    }
+
+    /** o0(LJ7/V;Lkotlin/jvm/functions/Function1;)Z */
+    public static int o0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = api.W7.c.a(arg1);
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    return i1;
+                case 2:
+                    o0 = ((api.W7.g) self).u0(arg1, arg2);
+                    arg2 = ((api.W7.g) self).v0(arg1, arg2);
+                    if (o0 != null) { block = 4; continue; }
+                case 3:
+                    return i1;
+                case 4:
+                    iA1 = ((api.J7.l0) arg1).c0();
+                    i2 = 1;
+                    if (iA1 != 0) { block = 6; continue; }
+                case 5:
+                    return i2;
+                case 6:
+                    if (arg2 == null) { block = 9; continue; }
+                case 7:
+                    arg1 = ((api.J7.D) arg2).k();
+                    arg2 = ((api.J7.D) o0).k();
+                    if (arg1 != arg2) { block = 9; continue; }
+                case 8:
+                    i1 = i2;
+                case 9:
+                    return i1;
+            }
+        }
+    }
+
+    /** p()LW7/b; */
+    public static Object p(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.W7.g) self).b0();
+        return o0;
+    }
+
+    /** p0(LJ7/a;LJ7/a;)Z */
+    public static int p0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.m8.l.f;
+                    i1 = 1;
+                    o0 = ((api.m8.l) o0).F(arg2, arg1, i1);
+                    o0 = ((api.m8.l$i) o0).c();
+                    o2 = "getResult(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    o2 = api.m8.l$i$a.OVERRIDABLE;
+                    if (o0 != o2) { block = 3; continue; }
+                case 1:
+                    o0 = api.S7.t.a;
+                    iA1 = ((api.S7.t$a) o0).a(arg2, arg1);
+                    if (iA1 != 0) { block = 3; continue; }
+                case 2:
+                    block = 4; continue;
+                case 3:
+                    i1 = 0;
+                    o1 = null;
+                case 4:
+                    return i1;
+            }
+        }
+    }
+
+    /** q0(LJ7/a0;)Z */
+    public static int q0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.S7.I.a;
+                    o1 = ((api.J7.J) arg1).getName();
+                    o2 = "getName(...)";
+                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    o0 = ((api.S7.I$a) o0).b(o1);
+                    i1 = 0;
+                    o1 = null;
+                    if (o0 != null) { block = 2; continue; }
+                case 1:
+                    return i1;
+                case 2:
+                    o2 = ((api.W7.g) self).y0(o0);
+                    o3 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o3).$init();
+                    o2 = ((api.java.lang.Iterable) o2).iterator();
+                case 3:
+                    i4 = ((api.java.util.Iterator) o2).hasNext();
+                    if (i4 == 0) { block = 6; continue; }
+                case 4:
+                    o4 = ((api.java.util.Iterator) o2).next();
+                    o5 = o4;
+                    o5 = bridge.Runtime.cast(o5, api.J7.a0.class);
+                    i5 = api.S7.H.a(o5);
+                    if (i5 == 0) { block = 3; continue; }
+                case 5:
+                    ((api.java.util.Collection) o3).add(o4);
+                    block = 3; continue;
+                case 6:
+                    i2 = ((api.java.util.List) o3).isEmpty();
+                    if (i2 == 0) { block = 8; continue; }
+                case 7:
+                    return i1;
+                case 8:
+                    arg1 = ((api.W7.g) self).m0(arg1, o0);
+                    i0 = ((api.java.util.Collection) o3).isEmpty();
+                    if (i0 == 0) { block = 10; continue; }
+                case 9:
+                    block = 14; continue;
+                case 10:
+                    o0 = ((api.java.lang.Iterable) o3).iterator();
+                case 11:
+                    i2 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i2 == 0) { block = 14; continue; }
+                case 12:
+                    o2 = ((api.java.util.Iterator) o0).next();
+                    o2 = bridge.Runtime.cast(o2, api.J7.a0.class);
+                    i2 = ((api.W7.g) self).r0(o2, arg1);
+                    if (i2 == 0) { block = 11; continue; }
+                case 13:
+                    i1 = 1;
+                case 14:
+                    return i1;
+            }
+        }
+    }
+
+    /** r(Ljava/util/Collection;Li8/f;)V */
+    public static void r(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "result";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    o0 = "name";
+                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    o6 = ((api.W7.g) self).y0(arg2);
+                    o0 = api.S7.I.a;
+                    i0 = ((api.S7.I$a) o0).k(arg2);
+                    if (i0 != 0) { block = 14; continue; }
+                case 1:
+                    o0 = api.S7.f.o;
+                    i0 = ((api.S7.f) o0).l(arg2);
+                    if (i0 != 0) { block = 14; continue; }
+                case 2:
+                    i0 = (o6 instanceof api.java.util.Collection ? 1 : 0);
+                    if (i0 == 0) { block = 5; continue; }
+                case 3:
+                    i0 = ((api.java.util.Collection) o6).isEmpty();
+                    if (i0 == 0) { block = 5; continue; }
+                case 4:
+                    block = 9; continue;
+                case 5:
+                    o0 = ((api.java.lang.Iterable) o6).iterator();
+                case 6:
+                    i1 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i1 == 0) { block = 9; continue; }
+                case 7:
+                    o1 = ((api.java.util.Iterator) o0).next();
+                    o1 = bridge.Runtime.cast(o1, api.J7.y.class);
+                    i1 = ((api.J7.y) o1).isSuspend();
+                    if (i1 == 0) { block = 6; continue; }
+                case 8:
+                    block = 14; continue;
+                case 9:
+                    o0 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o0).$init();
+                    o1 = ((api.java.lang.Iterable) o6).iterator();
+                case 10:
+                    i2 = ((api.java.util.Iterator) o1).hasNext();
+                    if (i2 == 0) { block = 13; continue; }
+                case 11:
+                    o2 = ((api.java.util.Iterator) o1).next();
+                    o3 = o2;
+                    o3 = bridge.Runtime.cast(o3, api.J7.a0.class);
+                    i3 = ((api.W7.g) self).C0(o3);
+                    if (i3 == 0) { block = 10; continue; }
+                case 12:
+                    ((api.java.util.Collection) o0).add(o2);
+                    block = 10; continue;
+                case 13:
+                    i1 = 0;
+                    o1 = null;
+                    ((api.W7.g) self).W(arg1, arg2, o0, i1);
+                    return;
+                case 14:
+                    o0 = api.K8.g.j;
+                    o7 = ((api.K8.g$b) o0).a();
+                    o2 = api.f7.q.m();
+                    o3 = ((api.W7.g) self).z0();
+                    o4 = api.w8.r.a;
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o0 = ((api.V7.b) o0).k();
+                    o5 = ((api.B8.l) o0).a();
+                    o0 = arg2;
+                    o1 = o6;
+                    o8 = api.T7.a.d(o0, o1, o2, o3, o4, o5);
+                    o0 = "resolveOverridesForNonStaticMembers(...)";
+                    api.kotlin.jvm.internal.p.f(o8, o0);
+                    o5 = api.W7.g$b.$allocate();
+                    ((api.W7.g$b) o5).$init(self);
+                    o0 = self;
+                    o1 = arg2;
+                    o2 = arg1;
+                    o3 = o8;
+                    o4 = arg1;
+                    ((api.W7.g) o0).X(o1, o2, o3, o4, o5);
+                    o5 = api.W7.g$c.$allocate();
+                    ((api.W7.g$c) o5).$init(self);
+                    o4 = o7;
+                    ((api.W7.g) o0).X(o1, o2, o3, o4, o5);
+                    o0 = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) o0).$init();
+                    o1 = ((api.java.lang.Iterable) o6).iterator();
+                case 15:
+                    i2 = ((api.java.util.Iterator) o1).hasNext();
+                    if (i2 == 0) { block = 18; continue; }
+                case 16:
+                    o2 = ((api.java.util.Iterator) o1).next();
+                    o3 = o2;
+                    o3 = bridge.Runtime.cast(o3, api.J7.a0.class);
+                    i3 = ((api.W7.g) self).C0(o3);
+                    if (i3 == 0) { block = 15; continue; }
+                case 17:
+                    ((api.java.util.Collection) o0).add(o2);
+                    block = 15; continue;
+                case 18:
+                    o0 = api.f7.q.H0(o0, o7);
+                    i1 = 1;
+                    ((api.W7.g) self).W(arg1, arg2, o0, i1);
+                    return;
+            }
+        }
+    }
+
+    /** r0(LJ7/a0;LJ7/y;)Z */
+    public static int r0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = api.S7.e.o;
+                    i0 = ((api.S7.e) o0).k(arg1);
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    arg2 = ((api.J7.y) arg2).a();
+                case 2:
+                    api.kotlin.jvm.internal.p.d(arg2);
+                    iA1 = ((api.W7.g) self).p0(arg2, arg1);
+                    return iA1;
+            }
+        }
+    }
+
+    /** s(Li8/f;Ljava/util/Collection;)V */
+    public static void s(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null;
+        int i0 = 0, i1 = 0, i4 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "name";
+                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    o0 = "result";
+                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    o0 = ((api.W7.g) self).o;
+                    i0 = ((api.Z7.g) o0).t();
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    ((api.W7.g) self).Z(arg1, arg2);
+                case 2:
+                    o0 = ((api.W7.g) self).A0(arg1);
+                    i1 = ((api.java.util.Set) o0).isEmpty();
+                    if (i1 == 0) { block = 4; continue; }
+                case 3:
+                    return;
+                case 4:
+                    o1 = api.K8.g.j;
+                    o2 = ((api.K8.g$b) o1).a();
+                    o1 = ((api.K8.g$b) o1).a();
+                    o3 = api.W7.g$d.$allocate();
+                    ((api.W7.g$d) o3).$init(self);
+                    ((api.W7.g) self).Y(o0, arg2, o2, o3);
+                    o2 = api.f7.V.j(o0, o2);
+                    o3 = api.W7.g$e.$allocate();
+                    ((api.W7.g$e) o3).$init(self);
+                    i4 = 0;
+                    o4 = null;
+                    ((api.W7.g) self).Y(o2, o1, o4, o3);
+                    o6 = api.f7.V.l(o0, o1);
+                    o8 = ((api.W7.g) self).z0();
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o9 = ((api.V7.b) o0).c();
+                    o0 = ((api.W7.j) self).w();
+                    o0 = ((api.V7.g) o0).a();
+                    o0 = ((api.V7.b) o0).k();
+                    o10 = ((api.B8.l) o0).a();
+                    o5 = arg1;
+                    o7 = arg2;
+                    arg1 = api.T7.a.d(o5, o6, o7, o8, o9, o10);
+                    o0 = "resolveOverridesForNonStaticMembers(...)";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    ((api.java.util.Collection) arg2).addAll(arg1);
+                    return;
+            }
+        }
+    }
+
+    /** s0(LJ7/a0;)Z */
+    public static int s0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i1 = 0, i2 = 0, i3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.g) self).n0(arg1);
+                    i1 = 0;
+                    o1 = null;
+                    if (o0 != null) { block = 2; continue; }
+                case 1:
+                    return i1;
+                case 2:
+                    arg1 = ((api.J7.J) arg1).getName();
+                    o2 = "getName(...)";
+                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    arg1 = ((api.W7.g) self).y0(arg1);
+                    i2 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
+                    if (i2 == 0) { block = 5; continue; }
+                case 3:
+                    i2 = ((api.java.util.Collection) arg1).isEmpty();
+                    if (i2 == 0) { block = 5; continue; }
+                case 4:
+                    block = 10; continue;
+                case 5:
+                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                case 6:
+                    i2 = ((api.java.util.Iterator) arg1).hasNext();
+                    if (i2 == 0) { block = 10; continue; }
+                case 7:
+                    o2 = ((api.java.util.Iterator) arg1).next();
+                    o2 = bridge.Runtime.cast(o2, api.J7.a0.class);
+                    i3 = ((api.J7.y) o2).isSuspend();
+                    if (i3 == 0) { block = 6; continue; }
+                case 8:
+                    i2 = ((api.W7.g) self).p0(o0, o2);
+                    if (i2 == 0) { block = 6; continue; }
+                case 9:
+                    i1 = 1;
+                case 10:
+                    return i1;
+            }
+        }
+    }
+
+    /** t(Lt8/d;Lkotlin/jvm/functions/Function1;)Ljava/util/Set; */
+    public static Object t(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg2 = "kindFilter";
+                    api.kotlin.jvm.internal.p.g(arg1, arg2);
+                    arg1 = ((api.W7.g) self).o;
+                    iA1 = ((api.Z7.g) arg1).t();
+                    if (iA1 == 0) { block = 2; continue; }
+                case 1:
+                    arg1 = ((api.W7.j) self).b();
+                    return arg1;
+                case 2:
+                    arg1 = api.java.util.LinkedHashSet.$allocate();
+                    arg2 = ((api.W7.j) self).y();
+                    arg2 = ((api.t7.a) arg2).invoke();
+                    arg2 = bridge.Runtime.cast(arg2, api.W7.b.class);
+                    arg2 = ((api.W7.b) arg2).f();
+                    ((api.java.util.LinkedHashSet) arg1).$init(arg2);
+                    arg2 = ((api.W7.g) self).z0();
+                    arg2 = ((api.J7.h) arg2).h();
+                    arg2 = ((api.A8.h0) arg2).p();
+                    o0 = "getSupertypes(...)";
+                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                case 3:
+                    i0 = ((api.java.util.Iterator) arg2).hasNext();
+                    if (i0 == 0) { block = 5; continue; }
+                case 4:
+                    o0 = ((api.java.util.Iterator) arg2).next();
+                    o0 = bridge.Runtime.cast(o0, api.A8.G.class);
+                    o0 = ((api.A8.G) o0).p();
+                    o0 = ((api.t8.h) o0).d();
+                    api.f7.q.C(arg1, o0);
+                    block = 3; continue;
+                case 5:
+                    return arg1;
+            }
+        }
+    }
+
+    /** t0(LJ7/V;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)LJ7/a0; */
+    public static Object t0(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i1 = 0, iA3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg2 = api.i8.f.j(arg2);
+                    o0 = "identifier(...)";
+                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    arg2 = ((api.kotlin.jvm.functions.Function1) arg3).invoke(arg2);
+                    arg2 = bridge.Runtime.cast(arg2, api.java.lang.Iterable.class);
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                case 1:
+                    iA3 = ((api.java.util.Iterator) arg2).hasNext();
+                    i0 = 0;
+                    o0 = null;
+                    if (iA3 == 0) { block = 9; continue; }
+                case 2:
+                    arg3 = ((api.java.util.Iterator) arg2).next();
+                    arg3 = bridge.Runtime.cast(arg3, api.J7.a0.class);
+                    o1 = ((api.J7.a) arg3).i();
+                    i1 = ((api.java.util.List) o1).size();
+                    if (i1 == 0) { block = 4; continue; }
+                case 3:
+                    block = 8; continue;
+                case 4:
+                    o1 = api.B8.e.a;
+                    o2 = ((api.J7.a) arg3).getReturnType();
+                    if (o2 != null) { block = 6; continue; }
+                case 5:
+                    block = 8; continue;
+                case 6:
+                    o3 = ((api.J7.j0) arg1).getType();
+                    i1 = ((api.B8.e) o1).b(o2, o3);
+                    if (i1 == 0) { block = 8; continue; }
+                case 7:
+                    o0 = arg3;
+                case 8:
+                    if (o0 == null) { block = 1; continue; }
+                case 9:
+                    return o0;
+            }
+        }
+    }
+
+    /** toString()Ljava/lang/String; */
+    public static Object $toString(Object self) throws Throwable {
+        Object o0 = null, o1 = null;
+        o0 = api.java.lang.StringBuilder.$allocate();
+        ((api.java.lang.StringBuilder) o0).$init();
+        o1 = "Lazy Java member scope for ";
+        ((api.java.lang.StringBuilder) o0).append(o1);
+        o1 = ((api.W7.g) self).o;
+        o1 = ((api.Z7.g) o1).d();
+        ((api.java.lang.StringBuilder) o0).append$2(o1);
+        o0 = ((api.java.lang.StringBuilder) o0).$toString();
+        return o0;
+    }
+
+    /** u0(LJ7/V;Lkotlin/jvm/functions/Function1;)LJ7/a0; */
+    public static Object u0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i0 = 0, i1 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.J7.V) arg1).getGetter();
+                    i1 = 0;
+                    o1 = null;
+                    if (o0 == null) { block = 2; continue; }
+                case 1:
+                    o0 = api.S7.H.d(o0);
+                    o0 = bridge.Runtime.cast(o0, api.J7.W.class);
+                    block = 3; continue;
+                case 2:
+                    o0 = o1;
+                case 3:
+                    if (o0 == null) { block = 5; continue; }
+                case 4:
+                    o1 = api.S7.i.a;
+                    o1 = ((api.S7.i) o1).a(o0);
+                case 5:
+                    if (o1 == null) { block = 8; continue; }
+                case 6:
+                    o2 = ((api.W7.g) self).z0();
+                    i0 = api.S7.H.f(o2, o0);
+                    if (i0 != 0) { block = 8; continue; }
+                case 7:
+                    arg1 = ((api.W7.g) self).t0(arg1, o1, arg2);
+                    return arg1;
+                case 8:
+                    o0 = ((api.J7.J) arg1).getName();
+                    o0 = ((api.i8.f) o0).d();
+                    o1 = "asString(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = api.S7.A.b(o0);
+                    arg1 = ((api.W7.g) self).t0(arg1, o0, arg2);
+                    return arg1;
+            }
+        }
+    }
+
+    /** v0(LJ7/V;Lkotlin/jvm/functions/Function1;)LJ7/a0; */
+    public static Object v0(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
+        int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.J7.J) arg1).getName();
+                    o0 = ((api.i8.f) o0).d();
+                    o1 = "asString(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    o0 = api.S7.A.e(o0);
+                    o0 = api.i8.f.j(o0);
+                    o1 = "identifier(...)";
+                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    arg2 = ((api.kotlin.jvm.functions.Function1) arg2).invoke(o0);
+                    arg2 = bridge.Runtime.cast(arg2, api.java.lang.Iterable.class);
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                case 1:
+                    i0 = ((api.java.util.Iterator) arg2).hasNext();
+                    i1 = 0;
+                    o1 = null;
+                    if (i0 == 0) { block = 11; continue; }
+                case 2:
+                    o0 = ((api.java.util.Iterator) arg2).next();
+                    o0 = bridge.Runtime.cast(o0, api.J7.a0.class);
+                    o2 = ((api.J7.a) o0).i();
+                    i2 = ((api.java.util.List) o2).size();
+                    i3 = 1;
+                    if (i2 == i3) { block = 4; continue; }
+                case 3:
+                    block = 10; continue;
+                case 4:
+                    o2 = ((api.J7.a) o0).getReturnType();
+                    if (o2 != null) { block = 6; continue; }
+                case 5:
+                    block = 10; continue;
+                case 6:
+                    i2 = api.G7.h.C0(o2);
+                    if (i2 != 0) { block = 8; continue; }
+                case 7:
+                    block = 10; continue;
+                case 8:
+                    o2 = api.B8.e.a;
+                    o3 = ((api.J7.a) o0).i();
+                    o4 = "getValueParameters(...)";
+                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    o3 = api.f7.q.M0(o3);
+                    o3 = bridge.Runtime.cast(o3, api.J7.k0.class);
+                    o3 = ((api.J7.j0) o3).getType();
+                    o4 = ((api.J7.j0) arg1).getType();
+                    i2 = ((api.B8.e) o2).c(o3, o4);
+                    if (i2 == 0) { block = 10; continue; }
+                case 9:
+                    o1 = o0;
+                case 10:
+                    if (o1 == null) { block = 1; continue; }
+                case 11:
+                    return o1;
+            }
+        }
+    }
+
+    /** w0(LJ7/e;)LJ7/u; */
+    public static Object w0(Object self, Object arg1) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    arg1 = ((api.J7.e) arg1).getVisibility();
+                    o0 = "getVisibility(...)";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    o0 = api.S7.s.b;
+                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    if (i0 == 0) { block = 2; continue; }
+                case 1:
+                    arg1 = api.S7.s.c;
+                    o0 = "PROTECTED_AND_PACKAGE";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                case 2:
+                    return arg1;
+            }
+        }
+    }
+
+    /** x0()Lz8/i; */
+    public static Object x0(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.W7.g) self).q;
+        return o0;
+    }
+
+    /** y0(Li8/f;)Ljava/util/Set; */
+    public static Object y0(Object self, Object arg1) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.W7.g) self).c0();
+                    o1 = api.java.util.LinkedHashSet.$allocate();
+                    ((api.java.util.LinkedHashSet) o1).$init();
+                    o0 = ((api.java.lang.Iterable) o0).iterator();
+                case 1:
+                    i2 = ((api.java.util.Iterator) o0).hasNext();
+                    if (i2 == 0) { block = 3; continue; }
+                case 2:
+                    o2 = ((api.java.util.Iterator) o0).next();
+                    o2 = bridge.Runtime.cast(o2, api.A8.G.class);
+                    o2 = ((api.A8.G) o2).p();
+                    o3 = api.R7.d.WHEN_GET_SUPER_MEMBERS;
+                    o2 = ((api.t8.h) o2).c(arg1, o3);
+                    api.f7.q.C(o1, o2);
+                    block = 1; continue;
+                case 3:
+                    return o1;
+            }
+        }
+    }
+
+    /** z()LJ7/Y; */
+    public static Object z(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.W7.g) self).z0();
+        o0 = api.m8.f.l(o0);
+        return o0;
+    }
+
+    /** z0()LJ7/e; */
+    public static Object z0(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.W7.g) self).n;
+        return o0;
+    }
+}

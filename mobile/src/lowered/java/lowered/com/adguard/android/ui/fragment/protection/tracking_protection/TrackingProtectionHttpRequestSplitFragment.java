@@ -1,0 +1,290 @@
+package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
+
+/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment */
+public final class TrackingProtectionHttpRequestSplitFragment {
+    /** Le7/g; */
+    public Object m;
+    /** LN4/Q; */
+    public Object n;
+    /** LA2/b; */
+    public Object o;
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
+        int i1 = 0;
+        ((api.P1.j) self).$init();
+        o0 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$l.$allocate();
+        i1 = 0;
+        o1 = null;
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$l) o0).$init(o1);
+        o2 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$m.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$m) o2).$init(self);
+        o3 = api.e7.k.NONE;
+        o4 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$n.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$n) o4).$init(o2);
+        o2 = api.e7.h.a(o3, o4);
+        o3 = api.I2.a0.class;
+        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o4 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$o.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$o) o4).$init(o2);
+        o5 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$p.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$p) o5).$init(o1, o2);
+        o0 = api.androidx.fragment.app.FragmentViewModelLazyKt.createViewModelLazy(self, o3, o4, o5, o0);
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).m = o0;
+        return;
+    }
+
+    /** B(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionHttpRequestSplitFragment;)LN4/Q; */
+    public static Object B(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) arg1).n;
+        return arg1;
+    }
+
+    /** C(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionHttpRequestSplitFragment;)LA2/b; */
+    public static Object C(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) arg1).o;
+        return arg1;
+    }
+
+    /** D(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionHttpRequestSplitFragment;)LI2/a0; */
+    public static Object D(Object arg1) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) arg1).H();
+        return arg1;
+    }
+
+    /** E(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionHttpRequestSplitFragment;LN4/Q;)V */
+    public static void E(Object arg1, Object arg2) throws Throwable {
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) arg1).n = arg2;
+        return;
+    }
+
+    /** F(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionHttpRequestSplitFragment;Landroidx/recyclerview/widget/RecyclerView;LC5/b;)LN4/Q; */
+    public static Object F(Object arg1, Object arg2, Object arg3) throws Throwable {
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) arg1).I(arg2, arg3);
+        return arg1;
+    }
+
+    /** G(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionHttpRequestSplitFragment;Landroid/view/View;LC5/b;)V */
+    public static void G(Object arg1, Object arg2, Object arg3) throws Throwable {
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) arg1).J(arg2, arg3);
+        return;
+    }
+
+    /** I(Landroidx/recyclerview/widget/RecyclerView;LC5/b;)LN4/Q; */
+    public static Object I(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0, iA2 = 0;
+        o0 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$e.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$e) o0).$init(arg2, self);
+        iA2 = 2;
+        i1 = 0;
+        o1 = null;
+        arg1 = api.N4.K.d(arg1, o1, o0, iA2, o1);
+        return arg1;
+    }
+
+    /** J(Landroid/view/View;LC5/b;)V */
+    public static void J(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o34 = null;
+        int i5 = 0, i6 = 0, i7 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i34 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = self;
+                    o1 = arg1;
+                    o2 = arg2;
+                    o3 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) o0).o;
+                    if (o3 == null) { block = 2; continue; }
+                case 1:
+                    return;
+                case 2:
+                    o3 = api.A2.a.$allocate();
+                    o4 = ((api.android.view.View) arg1).getContext();
+                    o15 = "getContext(...)";
+                    api.kotlin.jvm.internal.p.f(o4, o15);
+                    i5 = api.e.l.UB;
+                    i14 = 0;
+                    o14 = null;
+                    o6 = new api.java.lang.Object[i14];
+                    i13 = 63;
+                    i17 = 0;
+                    o17 = null;
+                    if (i5 != 0) { block = 4; continue; }
+                case 3:
+                    o5 = o17;
+                    block = 5; continue;
+                case 4:
+                    o6 = api.java.util.Arrays.copyOf(o6, i14);
+                    o4 = ((api.android.content.Context) o4).getString(i5, o6);
+                    o4 = api.androidx.core.text.HtmlCompat.fromHtml(o4, i13);
+                    o5 = o4;
+                case 5:
+                    o4 = ((api.android.view.View) arg1).getContext();
+                    i6 = api.e.l.zC;
+                    o6 = ((api.android.content.Context) o4).getText(i6);
+                    o7 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$f.$allocate();
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$f) o7).$init(o2, o0, o1);
+                    o8 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$g.$allocate();
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$g) o8).$init(o0);
+                    o9 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$h.$allocate();
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$h) o9).$init(o2);
+                    i16 = 992;
+                    i18 = 0;
+                    o18 = null;
+                    i10 = 0;
+                    o10 = null;
+                    i11 = 0;
+                    o11 = null;
+                    i12 = 0;
+                    o12 = null;
+                    i19 = 0;
+                    o19 = null;
+                    i20 = 0;
+                    o20 = null;
+                    o4 = o3;
+                    i13 = i19;
+                    i14 = i20;
+                    o21 = o15;
+                    i15 = i16;
+                    o16 = o18;
+                    ((api.A2.a) o4).$init(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
+                    o4 = api.A2.a.$allocate();
+                    o5 = ((api.android.view.View) arg1).getContext();
+                    o6 = o21;
+                    api.kotlin.jvm.internal.p.f(o5, o6);
+                    i6 = api.e.l.dC;
+                    i7 = 0;
+                    o7 = null;
+                    o8 = new api.java.lang.Object[i7];
+                    if (i6 != 0) { block = 7; continue; }
+                case 6:
+                    o23 = o17;
+                    block = 8; continue;
+                case 7:
+                    o7 = api.java.util.Arrays.copyOf(o8, i7);
+                    o5 = ((api.android.content.Context) o5).getString(i6, o7);
+                    i6 = 63;
+                    o17 = api.androidx.core.text.HtmlCompat.fromHtml(o5, i6);
+                    block = 6; continue;
+                case 8:
+                    o5 = ((api.android.view.View) arg1).getContext();
+                    i6 = api.e.l.zC;
+                    o24 = ((api.android.content.Context) o5).getText(i6);
+                    o5 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$i.$allocate();
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$i) o5).$init(o2, o0, o1);
+                    o6 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$j.$allocate();
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$j) o6).$init(o0);
+                    o7 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$k.$allocate();
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$k) o7).$init(o2);
+                    i33 = 992;
+                    i34 = 0;
+                    o34 = null;
+                    i28 = 0;
+                    o28 = null;
+                    i29 = 0;
+                    o29 = null;
+                    i30 = 0;
+                    o30 = null;
+                    i31 = 0;
+                    o31 = null;
+                    i32 = 0;
+                    o32 = null;
+                    o22 = o4;
+                    o25 = o5;
+                    o26 = o6;
+                    o27 = o7;
+                    ((api.A2.a) o22).$init(o23, o24, o25, o26, o27, o28, o29, i30, i31, i32, i33, o34);
+                    o2 = new api.A2.a[] {(api.A2.a) o3, (api.A2.a) o4};
+                    o2 = api.f7.q.p(o2);
+                    o3 = api.A2.b.$allocate();
+                    ((api.A2.b) o3).$init(o1, o2);
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) o0).o = o3;
+                    return;
+            }
+        }
+    }
+
+    /** H()LI2/a0; */
+    public static Object H(Object self) throws Throwable {
+        Object o0 = null;
+        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).m;
+        o0 = ((api.e7.g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.I2.a0.class);
+        return o0;
+    }
+
+    /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
+    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null;
+        int i0 = 0, iA3 = 0;
+        arg3 = "inflater";
+        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        iA3 = api.e.g.m2;
+        i0 = 0;
+        o0 = null;
+        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
+        return arg1;
+    }
+
+    /** onDestroyView()V */
+    public static void onDestroyView(Object self) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
+                    o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).H();
+                    ((api.I2.a0) o0).e();
+                    o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).o;
+                    if (o0 == null) { block = 2; continue; }
+                case 1:
+                    ((api.A2.b) o0).b();
+                case 2:
+                    i0 = 0;
+                    o0 = null;
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).o = o0;
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).n = o0;
+                    return;
+            }
+        }
+    }
+
+    /** onResume()V */
+    public static void onResume(Object self) throws Throwable {
+        Object o0 = null;
+        ((api.androidx.fragment.app.Fragment) self).$parent$onResume();
+        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).H();
+        ((api.I2.a0) o0).g();
+        return;
+    }
+
+    /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
+    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i0 = 0, iA2 = 0;
+        o0 = "view";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        ((api.P1.j) self).$parent$onViewCreated(arg1, arg2);
+        iA2 = api.e.f.U7;
+        arg2 = ((api.android.view.View) arg1).findViewById(iA2);
+        arg2 = bridge.Runtime.cast(arg2, api.androidx.recyclerview.widget.RecyclerView.class);
+        i0 = api.e.f.u7;
+        o0 = ((api.android.view.View) arg1).findViewById(i0);
+        o0 = bridge.Runtime.cast(o0, api.com.adguard.mobile.multikit.common.ui.view.AnimationView.class);
+        o1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment) self).H();
+        o1 = ((api.I2.a0) o1).f();
+        o2 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
+        o3 = "getViewLifecycleOwner(...)";
+        api.kotlin.jvm.internal.p.f(o2, o3);
+        o3 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$c.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$c) o3).$init(self, arg1, arg2, o0);
+        arg1 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$d.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionHttpRequestSplitFragment$d) arg1).$init(o3);
+        ((api.g5.l) o1).observe(o2, arg1);
+        return;
+    }
+}

@@ -1,0 +1,60 @@
+package lowered.io.sentry.protocol;
+
+/** io.sentry.protocol.z$a */
+public final class z$a {
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        ((api.java.lang.Object) self).$init();
+        return;
+    }
+
+    /** a(Lio/sentry/M0;Lio/sentry/ILogger;)Ljava/lang/Object; */
+    public static Object a(Object self, Object arg1, Object arg2) throws Throwable {
+        arg1 = ((api.io.sentry.protocol.z$a) self).b(arg1, arg2);
+        return arg1;
+    }
+
+    /** b(Lio/sentry/M0;Lio/sentry/ILogger;)Lio/sentry/protocol/z; */
+    public static Object b(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null;
+        int i0 = 0, i3 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    ((api.io.sentry.M0) arg1).l();
+                    i0 = 0;
+                    o0 = null;
+                    o1 = o0;
+                case 1:
+                    o2 = ((api.io.sentry.M0) arg1).peek();
+                    o3 = api.io.sentry.vendor.gson.stream.b.NAME;
+                    if (o2 != o3) { block = 7; continue; }
+                case 2:
+                    o2 = ((api.io.sentry.M0) arg1).Z();
+                    ((api.java.lang.String) o2).$hashCode();
+                    o3 = "source";
+                    i3 = ((api.java.lang.String) o2).$equals(o3);
+                    if (i3 != 0) { block = 6; continue; }
+                case 3:
+                    if (o1 != null) { block = 5; continue; }
+                case 4:
+                    o1 = api.java.util.concurrent.ConcurrentHashMap.$allocate();
+                    ((api.java.util.concurrent.ConcurrentHashMap) o1).$init();
+                case 5:
+                    ((api.io.sentry.M0) arg1).V(arg2, o1, o2);
+                    block = 1; continue;
+                case 6:
+                    o0 = ((api.io.sentry.M0) arg1).P();
+                    block = 1; continue;
+                case 7:
+                    arg2 = api.io.sentry.protocol.z.$allocate();
+                    ((api.io.sentry.protocol.z) arg2).$init(o0);
+                    ((api.io.sentry.protocol.z) arg2).a(o1);
+                    ((api.io.sentry.M0) arg1).j();
+                    return arg2;
+            }
+        }
+    }
+}

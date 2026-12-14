@@ -1,0 +1,62 @@
+package lowered.B7;
+
+/** B7.n$a */
+public final class n$a {
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        ((api.java.lang.Object) self).$init();
+        return;
+    }
+
+    /** <init>(Lkotlin/jvm/internal/h;)V */
+    public static void initialize$2(Object self, Object arg1) throws Throwable {
+        ((api.B7.n$a) self).$init();
+        return;
+    }
+
+    /** a(Ljava/lang/String;Ljava/util/Collection;)LB7/h; */
+    public static Object a(Object self, Object arg1, Object arg2) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0, iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = "message";
+                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    o0 = "types";
+                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    o0 = api.java.util.ArrayList.$allocate();
+                    i1 = 10;
+                    i1 = api.n6.q.x(arg2, i1);
+                    ((api.java.util.ArrayList) o0).$init(i1);
+                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                case 1:
+                    i1 = ((api.java.util.Iterator) arg2).hasNext();
+                    if (i1 == 0) { block = 3; continue; }
+                case 2:
+                    o1 = ((api.java.util.Iterator) arg2).next();
+                    o1 = bridge.Runtime.cast(o1, api.I7.G.class);
+                    o1 = ((api.I7.G) o1).o();
+                    ((api.java.util.Collection) o0).add(o1);
+                    block = 1; continue;
+                case 3:
+                    arg2 = api.R7.a.b(o0);
+                    o0 = api.B7.b.d;
+                    o0 = ((api.B7.b$a) o0).b(arg1, arg2);
+                    iA2 = ((api.S7.f) arg2).size();
+                    i1 = 1;
+                    if (iA2 > i1) { block = 5; continue; }
+                case 4:
+                    return o0;
+                case 5:
+                    arg2 = api.B7.n.$allocate();
+                    i1 = 0;
+                    o1 = null;
+                    ((api.B7.n) arg2).$init(arg1, o0, o1);
+                    return arg2;
+            }
+        }
+    }
+}

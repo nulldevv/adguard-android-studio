@@ -1,0 +1,79 @@
+package lowered.com.adguard.android.ui.fragment.statistics;
+
+/** com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$n$a */
+public final class ApplicationStatisticsFragment$n$a {
+    /** Lcom/adguard/android/ui/fragment/statistics/ApplicationStatisticsFragment; */
+    public Object e;
+    public String i;
+
+    /** <init>(Lcom/adguard/android/ui/fragment/statistics/ApplicationStatisticsFragment;Ljava/lang/String;)V */
+    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+        int iA1 = 0;
+        ((api.com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$n$a) self).e = arg1;
+        ((api.com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$n$a) self).i = arg2;
+        iA1 = 3;
+        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        return;
+    }
+
+    /** a(Lcom/adguard/android/ui/fragment/statistics/ApplicationStatisticsFragment;Ljava/lang/String;Landroid/view/View;)V */
+    public static void a(Object arg1, Object arg2, Object arg3) throws Throwable {
+        api.com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$n$a.c(arg1, arg2, arg3);
+        return;
+    }
+
+    /** c(Lcom/adguard/android/ui/fragment/statistics/ApplicationStatisticsFragment;Ljava/lang/String;Landroid/view/View;)V */
+    public static void c(Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null;
+        int iA2 = 0;
+        arg3 = "this$0";
+        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        arg3 = "$packageName";
+        api.kotlin.jvm.internal.p.g(arg2, arg3);
+        iA2 = api.e.f.e;
+        o0 = api.android.os.Bundle.$allocate();
+        ((api.android.os.Bundle) o0).$init();
+        o1 = "package_name";
+        ((api.android.os.BaseBundle) o0).putString(o1, arg2);
+        arg2 = api.e7.E.a;
+        api.com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment.I(arg1, iA2, o0);
+        return;
+    }
+
+    /** b(LN4/e0$a;Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructITI;LN4/P$b;)V */
+    public static void b(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i0 = 0, i1 = 0, iA1 = 0, iA3 = 0;
+        o0 = "$this$null";
+        api.kotlin.jvm.internal.p.g(arg1, o0);
+        arg1 = "view";
+        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        arg1 = "<anonymous parameter 1>";
+        api.kotlin.jvm.internal.p.g(arg3, arg1);
+        iA1 = api.e.l.uA;
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg2).setMiddleTitle(iA1);
+        iA1 = api.e.e.j0;
+        iA3 = 2;
+        i0 = 0;
+        o0 = null;
+        i1 = 0;
+        o1 = null;
+        api.p5.d$a.a(arg2, iA1, i1, iA3, o0);
+        arg1 = ((api.com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$n$a) self).e;
+        arg3 = ((api.com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$n$a) self).i;
+        o0 = api.l2.t.$allocate();
+        ((api.l2.t) o0).$init(arg1, arg3);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(o0);
+        return;
+    }
+
+    /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
+    public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        ((api.com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$n$a) self).b(arg1, arg2, arg3);
+        arg1 = api.e7.E.a;
+        return arg1;
+    }
+}

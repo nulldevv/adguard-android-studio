@@ -1,0 +1,43 @@
+package lowered.com.adguard.android.ui.fragment.preferences.filters;
+
+/** com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$j */
+public final class FiltersGroupFragment$i$j {
+    /** Lcom/adguard/android/ui/fragment/preferences/filters/FiltersGroupFragment; */
+    public Object e;
+
+    /** <init>(Lcom/adguard/android/ui/fragment/preferences/filters/FiltersGroupFragment;)V */
+    public static void initialize(Object self, Object arg1) throws Throwable {
+        int iA1 = 0;
+        ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$j) self).e = arg1;
+        iA1 = 0;
+        arg1 = null;
+        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        return;
+    }
+
+    /** invoke()Ljava/lang/Object; */
+    public static Object invoke(Object self) throws Throwable {
+        Object o0 = null;
+        ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$j) self).invoke();
+        o0 = api.e7.E.a;
+        return o0;
+    }
+
+    /** invoke()V */
+    public static void invoke$2(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o3 = null, o5 = null;
+        int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$j) self).e;
+        i1 = api.e.f.k5;
+        i2 = api.e.f.b4;
+        o1 = new int[] {i1, i2};
+        i2 = api.e.f.n5;
+        i4 = 4;
+        i5 = 0;
+        o5 = null;
+        i3 = 0;
+        o3 = null;
+        api.Z4.k.t(o0, o1, i2, o3, i4, o5);
+        return;
+    }
+}
