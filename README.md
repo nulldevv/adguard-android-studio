@@ -2,12 +2,12 @@
 
 Неофициальная реконструкция двух приложений для Android Studio. Оба APK собираются **без готовых DEX**. Gradle компилирует Java через javac и D8, остальные классы собирает из текстовых файлов Smali. Исходные APK для сборки не нужны.
 
-Перенос на Java продолжается. В проекте 201 Java-файлов приложения, из них 80 общих. Большая часть кода пока представлена на Smali. Нативное ядро и другие библиотеки `.so` сохранены в двоичном виде для четырёх архитектур. Оригинальные исходники Kotlin и C++ полностью не восстановлены.
+Перенос на Java продолжается. В проекте 408 Java-файлов приложения, из них 91 общий. Большая часть кода пока представлена на Smali. Нативное ядро и другие библиотеки `.so` сохранены в двоичном виде для четырёх архитектур. Оригинальные исходники Kotlin и C++ полностью не восстановлены.
 
 | Модуль | Файлы Java, включая общие | Классы из Java с вложенными | Классы из Smali | Всего исходных классов |
 | --- | ---: | ---: | ---: | ---: |
-| [Телефон](mobile/sources.tsv) | 146 | 293 | 28 455 | 28 748 |
-| [Android TV](tv/sources.tsv) | 135 | 280 | 19 832 | 20 112 |
+| [Телефон](mobile/sources.tsv) | 255 | 661 | 28 087 | 28 748 |
+| [Android TV](tv/sources.tsv) | 244 | 647 | 19 465 | 20 112 |
 
 В каждом модуле файл `sources.tsv` связывает имя класса в APK, исходное имя файла из отладочных данных и путь в проекте. В таблице учтены и сторонние зависимости. При сборке Android Gradle Plugin дополнительно создаёт классы ресурсов.
 
@@ -42,6 +42,10 @@ python3 tools/check_apk.py
 Обе сборки используют имя пакета `com.adguard.android` и локальную отладочную подпись. Установить их одновременно в один профиль нельзя. Для тестов подойдут отдельные эмуляторы с Android 9 или новее. Отладочный ключ не позволяет обновить официальную установку.
 
 ## Где менять код
+
+В обоих модулях все 354 исходных типа пакета `com.adguard.flm` собираются из Java. [FlmAdapter](shared/src/main/java/com/adguard/flm/FlmAdapter.java) описывает 33 операции менеджера фильтров. [Реализация](shared/src/main/java/com/adguard/flm/FlmAdapterImpl.java) передаёт сообщения Protobuf в [драйвер JNI](shared/src/main/java/com/adguard/flm/driver/FilterListManagerDriver.java) и обрабатывает результаты. Модели сообщений используют разные классы зависимости Okio в [версии для телефона](mobile/src/main/java/com/adguard/flm/protobuf) и [версии для ТВ](tv/src/main/java/com/adguard/flm/protobuf).
+
+Для SQLite и ZIP общие типы находятся в [shared](shared/src/main/java/com/adguard/mobile/multikit/common/storage). Драйверы и обработчики нативных вызовов вынесены в соответствующие модули [mobile](mobile/src/main/java/com/adguard/mobile/multikit/common/storage) и [tv](tv/src/main/java/com/adguard/mobile/multikit/common/storage).
 
 - Запуск приложения, настройка WorkManager и события жизненного цикла находятся в [AdguardApplication для телефона](mobile/src/main/java/com/adguard/android/AdguardApplication.java) и [для ТВ](tv/src/main/java/com/adguard/android/AdguardApplication.java).
 - [Экраны телефона](mobile/src/main/java/com/adguard/android/ui/activity) включают запуск приватного браузера из ярлыка и начальную настройку браузера. В [экранах ТВ](tv/src/main/java/com/adguard/android/ui/activity/tv) можно менять навигацию при знакомстве с приложением, входе и отправке журналов.

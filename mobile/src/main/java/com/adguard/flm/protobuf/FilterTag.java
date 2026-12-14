@@ -1,0 +1,200 @@
+package com.adguard.flm.protobuf;
+
+import Z8.e;
+import com.squareup.wire.A;
+import com.squareup.wire.d;
+import com.squareup.wire.m;
+import com.squareup.wire.m$a;
+import com.squareup.wire.q;
+import com.squareup.wire.t;
+import com.squareup.wire.u;
+import com.squareup.wire.w;
+import com.squareup.wire.y;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Objects;
+import kotlin.jvm.internal.h;
+import kotlin.reflect.KClass;
+
+public final class FilterTag extends m {
+    private static final long serialVersionUID = 0L;
+    public static final Companion Companion = new Companion(null);
+    public static final q ADAPTER = new Companion$ADAPTER$1(
+            d.LENGTH_DELIMITED, kotlin.jvm.internal.H.b(FilterTag.class), y.PROTO_3);
+
+    @A(adapter = "com.squareup.wire.ProtoAdapter#INT32",
+            label = A.a.OMIT_IDENTITY,
+            schemaIndex = 0, tag = 1)
+    private final int id;
+
+    @A(adapter = "com.squareup.wire.ProtoAdapter#STRING",
+            label = A.a.OMIT_IDENTITY,
+            schemaIndex = 1, tag = 2)
+    private final String keyword;
+
+    public FilterTag() {
+        this(0, "", e.l);
+    }
+
+    public FilterTag(int id, String keyword, e unknownFields) {
+        super(ADAPTER, Objects.requireNonNull(unknownFields, "unknownFields"));
+        this.id = id;
+        this.keyword = Objects.requireNonNull(keyword, "keyword");
+    }
+
+    // Kotlin callers select omitted arguments with this bit mask.
+    public FilterTag(int id, String keyword, e unknownFields, int mask, h marker) {
+        this(
+                (mask & 1) != 0 ? 0 : id,
+                (mask & 2) != 0 ? "" : keyword,
+                (mask & 4) != 0 ? e.l : unknownFields);
+    }
+
+    public final int getId() {
+        return id;
+    }
+
+    public final String getKeyword() {
+        return keyword;
+    }
+
+    public final FilterTag copy(int id, String keyword, e unknownFields) {
+        return new FilterTag(id, keyword, unknownFields);
+    }
+
+    public static FilterTag copy$default(
+            FilterTag source,
+            int id,
+            String keyword,
+            e unknownFields,
+            int mask,
+            Object marker) {
+        return source.copy(
+                (mask & 1) != 0 ? source.id : id,
+                (mask & 2) != 0 ? source.keyword : keyword,
+                (mask & 4) != 0 ? source.unknownFields() : unknownFields);
+    }
+
+    @Override
+    public boolean equals(Object other) {
+        if (this == other) return true;
+        if (!(other instanceof FilterTag)) return false;
+        FilterTag that = (FilterTag) other;
+        return unknownFields().equals(that.unknownFields())
+                && this.id == that.id
+                && Objects.equals(this.keyword, that.keyword);
+    }
+
+    @Override
+    public int hashCode() {
+        if (hashCode != 0) return hashCode;
+        int hash = unknownFields().hashCode();
+        hash = 37 * hash + Integer.hashCode(this.id);
+        hash = 37 * hash + Objects.hashCode(this.keyword);
+        hashCode = hash;
+        return hash;
+    }
+
+    @Override
+    public String toString() {
+        List<String> parts = new ArrayList<>();
+        parts.add("id=" + this.id);
+        parts.add("keyword=" + E6.d.f(this.keyword));
+        return "FilterTag{" + String.join(", ", parts) + "}";
+    }
+
+    @Override
+    public m$a newBuilder() {
+        throw new AssertionError("Builders are deprecated and only available in a javaInterop build; see https://square.github.io/wire/wire_compiler/#kotlin");
+    }
+
+    public static final class Companion {
+        private Companion() {}
+
+        public Companion(h marker) {
+            this();
+        }
+    }
+
+    public static final class Companion$ADAPTER$1 extends q {
+        public Companion$ADAPTER$1(d encoding, KClass type, y syntax) {
+            super(encoding, type, "type.googleapis.com/filter_list_manager.FilterTag",
+                    syntax, null, "filters.proto");
+        }
+
+        @Override
+        public FilterTag decode(t reader) {
+            long token = reader.e();
+            int id = 0;
+            String keyword = "";
+            for (int tag = reader.j(); tag != -1; tag = reader.j()) {
+                switch (tag) {
+                    case 1:
+                        id = (Integer) q.INT32.decode(reader);
+                        break;
+                    case 2:
+                        keyword = (String) q.STRING.decode(reader);
+                        break;
+                    default:
+                        reader.p(tag);
+                }
+            }
+            return new FilterTag(id, keyword, reader.f(token));
+        }
+
+        @Override
+        public int encodedSize(Object value) {
+            return encodedSize((FilterTag) value);
+        }
+
+        public int encodedSize(FilterTag value) {
+            int size = value.unknownFields().u();
+            if (value.id != 0) {
+                size += q.INT32.encodedSizeWithTag(1, value.id);
+            }
+            if (!value.keyword.isEmpty()) {
+                size += q.STRING.encodedSizeWithTag(2, value.keyword);
+            }
+            return size;
+        }
+
+        @Override
+        public void encode(u writer, Object value) {
+            encode(writer, (FilterTag) value);
+        }
+
+        public void encode(u writer, FilterTag value) {
+            if (value.id != 0) {
+                q.INT32.encodeWithTag(writer, 1, value.id);
+            }
+            if (!value.keyword.isEmpty()) {
+                q.STRING.encodeWithTag(writer, 2, value.keyword);
+            }
+            writer.a(value.unknownFields());
+        }
+
+        @Override
+        public void encode(w writer, Object value) {
+            encode(writer, (FilterTag) value);
+        }
+
+        public void encode(w writer, FilterTag value) {
+            writer.g(value.unknownFields());
+            if (!value.keyword.isEmpty()) {
+                q.STRING.encodeWithTag(writer, 2, value.keyword);
+            }
+            if (value.id != 0) {
+                q.INT32.encodeWithTag(writer, 1, value.id);
+            }
+        }
+
+        @Override
+        public Object redact(Object value) {
+            return redact((FilterTag) value);
+        }
+
+        public FilterTag redact(FilterTag value) {
+            return value.copy(value.id, value.keyword, e.l);
+        }
+    }
+}
