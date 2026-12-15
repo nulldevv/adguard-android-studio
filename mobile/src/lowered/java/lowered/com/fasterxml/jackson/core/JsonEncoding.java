@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonEncoding */
+/** JsonEncoding.java (com.fasterxml.jackson.core.JsonEncoding) */
 public final class JsonEncoding {
     /** [Lcom/fasterxml/jackson/core/JsonEncoding; */
     public static Object[] $VALUES;

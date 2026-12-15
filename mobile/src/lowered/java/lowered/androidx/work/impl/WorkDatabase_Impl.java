@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkDatabase_Impl */
+/** WorkDatabase_Impl.java (androidx.work.impl.WorkDatabase_Impl) */
 public final class WorkDatabase_Impl {
     /** Landroidx/work/impl/model/DependencyDao; */
     public volatile Object _dependencyDao;
@@ -102,12 +102,12 @@ public final class WorkDatabase_Impl {
                 case 0:
                     o0 = "VACUUM";
                     o1 = "PRAGMA wal_checkpoint(FULL)";
-                    ((api.androidx.room.RoomDatabase) self).$parent$assertNotMainThread();
-                    o2 = ((api.androidx.room.RoomDatabase) self).$parent$getOpenHelper();
+                    ((api.androidx.room.RoomDatabase) self).assertNotMainThread2();
+                    o2 = ((api.androidx.room.RoomDatabase) self).getOpenHelper2();
                     o2 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o2).getWritableDatabase();
                 case 1:
                     try {
-                        ((api.androidx.room.RoomDatabase) self).$parent$beginTransaction();
+                        ((api.androidx.room.RoomDatabase) self).beginTransaction2();
                         o3 = "PRAGMA defer_foreign_keys = TRUE";
                         ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).execSQL(o3);
                         o3 = "DELETE FROM `Dependency`";
@@ -124,13 +124,13 @@ public final class WorkDatabase_Impl {
                         ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).execSQL(o3);
                         o3 = "DELETE FROM `Preference`";
                         ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).execSQL(o3);
-                        ((api.androidx.room.RoomDatabase) self).$parent$setTransactionSuccessful();
+                        ((api.androidx.room.RoomDatabase) self).setTransactionSuccessful2();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
                     }
                 case 2:
-                    ((api.androidx.room.RoomDatabase) self).$parent$endTransaction();
+                    ((api.androidx.room.RoomDatabase) self).endTransaction2();
                     o1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).query$2(o1);
                     ((api.android.database.Cursor) o1).close();
                     i1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).inTransaction();
@@ -141,7 +141,7 @@ public final class WorkDatabase_Impl {
                     return;
                 case 5:
                     o3 = caughtError;
-                    ((api.androidx.room.RoomDatabase) self).$parent$endTransaction();
+                    ((api.androidx.room.RoomDatabase) self).endTransaction2();
                     o1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).query$2(o1);
                     ((api.android.database.Cursor) o1).close();
                     i1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).inTransaction();

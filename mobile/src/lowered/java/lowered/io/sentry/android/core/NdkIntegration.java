@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.NdkIntegration */
+/** NdkIntegration.java (io.sentry.android.core.NdkIntegration) */
 public final class NdkIntegration {
     /** Ljava/lang/Class; */
     public Object e;
@@ -39,8 +39,8 @@ public final class NdkIntegration {
                         o0 = ((api.java.lang.Class) o0).getMethod(o1, o2);
                         ((api.java.lang.reflect.Method) o0).invoke(o2, o2);
                         o0 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                        o0 = ((api.io.sentry.q2) o0).getLogger();
-                        o1 = api.io.sentry.h2.DEBUG;
+                        o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                        o1 = api.io.sentry.SentryLevel.DEBUG;
                         o2 = "NdkIntegration removed.";
                         i3 = 0;
                         o3 = null;
@@ -66,8 +66,8 @@ public final class NdkIntegration {
                 case 7:
                     try {
                         o1 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                        o1 = ((api.io.sentry.q2) o1).getLogger();
-                        o2 = api.io.sentry.h2.ERROR;
+                        o1 = ((api.io.sentry.SentryOptions) o1).getLogger();
+                        o2 = api.io.sentry.SentryLevel.ERROR;
                         o3 = "Failed to close SentryNdk.";
                         ((api.io.sentry.ILogger) o1).b(o2, o3, o0);
                         block = 4; continue;
@@ -86,8 +86,8 @@ public final class NdkIntegration {
                 case 9:
                     try {
                         o1 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                        o1 = ((api.io.sentry.q2) o1).getLogger();
-                        o2 = api.io.sentry.h2.ERROR;
+                        o1 = ((api.io.sentry.SentryOptions) o1).getLogger();
+                        o2 = api.io.sentry.SentryLevel.ERROR;
                         o3 = "Failed to invoke the SentryNdk.close method.";
                         ((api.io.sentry.ILogger) o1).b(o2, o3, o0);
                     } catch (Throwable error) {
@@ -127,7 +127,7 @@ public final class NdkIntegration {
             switch (block) {
                 case 0:
                     o0 = "Hub is required";
-                    api.io.sentry.util.p.c(arg1, o0);
+                    api.io.sentry.util.Objects.c(arg1, o0);
                     iA1 = (arg2 instanceof api.io.sentry.android.core.SentryAndroidOptions ? 1 : 0);
                     i0 = 0;
                     o0 = null;
@@ -139,13 +139,13 @@ public final class NdkIntegration {
                     arg2 = o0;
                 case 3:
                     arg1 = "SentryAndroidOptions is required";
-                    arg1 = api.io.sentry.util.p.c(arg2, arg1);
+                    arg1 = api.io.sentry.util.Objects.c(arg2, arg1);
                     arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.SentryAndroidOptions.class);
                     ((api.io.sentry.android.core.NdkIntegration) self).i = arg1;
                     iA1 = ((api.io.sentry.android.core.SentryAndroidOptions) arg1).isEnableNdk();
                     arg2 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o2 = api.java.lang.Boolean.valueOf(iA1);
                     o2 = new api.java.lang.Object[] {(api.java.lang.Object) o2};
                     o3 = "NdkIntegration enabled: %s";
@@ -156,14 +156,14 @@ public final class NdkIntegration {
                     if (arg1 == null) { block = 13; continue; }
                 case 5:
                     arg1 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                    arg1 = ((api.io.sentry.q2) arg1).getCacheDirPath();
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getCacheDirPath();
                     iA2 = 0;
                     arg2 = null;
                     if (arg1 != null) { block = 7; continue; }
                 case 6:
                     arg1 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    o0 = api.io.sentry.h2.ERROR;
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    o0 = api.io.sentry.SentryLevel.ERROR;
                     o1 = "No cache dir path is defined in options.";
                     arg2 = new api.java.lang.Object[iA2];
                     ((api.io.sentry.ILogger) arg1).c(o0, o1, arg2);
@@ -181,12 +181,12 @@ public final class NdkIntegration {
                         o2 = new api.java.lang.Object[] {(api.java.lang.Object) o2};
                         ((api.java.lang.reflect.Method) arg1).invoke(o0, o2);
                         arg1 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                        arg1 = ((api.io.sentry.q2) arg1).getLogger();
+                        arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
                         o0 = "NdkIntegration installed.";
                         arg2 = new api.java.lang.Object[iA2];
                         ((api.io.sentry.ILogger) arg1).c(o1, o0, arg2);
                         arg1 = "Ndk";
-                        api.io.sentry.util.k.a(arg1);
+                        api.io.sentry.util.IntegrationUtils.a(arg1);
                     } catch (caught.api.java.lang.NoSuchMethodException error) {
                         caughtError = error;
                         block = 10; continue;
@@ -206,8 +206,8 @@ public final class NdkIntegration {
                     arg2 = ((api.io.sentry.android.core.NdkIntegration) self).i;
                     ((api.io.sentry.android.core.NdkIntegration) self).f(arg2);
                     arg2 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.ERROR;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.ERROR;
                     o1 = "Failed to initialize SentryNdk.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                     block = 14; continue;
@@ -215,8 +215,8 @@ public final class NdkIntegration {
                     arg2 = ((api.io.sentry.android.core.NdkIntegration) self).i;
                     ((api.io.sentry.android.core.NdkIntegration) self).f(arg2);
                     arg2 = ((api.io.sentry.android.core.NdkIntegration) self).i;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.ERROR;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.ERROR;
                     o1 = "Failed to invoke the SentryNdk.init method.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                     block = 14; continue;

@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.SavedStateHandlesProvider */
+/** SavedStateHandleSupport.kt (androidx.lifecycle.SavedStateHandlesProvider) */
 public final class SavedStateHandlesProvider {
     public boolean restored;
     /** Landroid/os/Bundle; */
@@ -8,35 +8,35 @@ public final class SavedStateHandlesProvider {
     /** Landroidx/savedstate/SavedStateRegistry; */
     public Object savedStateRegistry;
     /** Le7/g; */
-    public Object viewModel$delegate;
+    public Object viewModel;
 
     /** <init>(Landroidx/savedstate/SavedStateRegistry;Landroidx/lifecycle/ViewModelStoreOwner;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object savedStateRegistry, Object viewModelStoreOwner) throws Throwable {
         Object o0 = null;
         o0 = "savedStateRegistry";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(savedStateRegistry, o0);
         o0 = "viewModelStoreOwner";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(viewModelStoreOwner, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.lifecycle.SavedStateHandlesProvider) self).savedStateRegistry = arg1;
-        arg1 = api.androidx.lifecycle.SavedStateHandlesProvider$viewModel$2.$allocate();
-        ((api.androidx.lifecycle.SavedStateHandlesProvider$viewModel$2) arg1).$init(arg2);
-        arg1 = api.e7.h.b(arg1);
-        ((api.androidx.lifecycle.SavedStateHandlesProvider) self).viewModel$delegate = arg1;
+        ((api.androidx.lifecycle.SavedStateHandlesProvider) self).savedStateRegistry = savedStateRegistry;
+        savedStateRegistry = api.androidx.lifecycle.SavedStateHandlesProvider$viewModel$2.$allocate();
+        ((api.androidx.lifecycle.SavedStateHandlesProvider$viewModel$2) savedStateRegistry).$init(viewModelStoreOwner);
+        savedStateRegistry = api.e7.h.b(savedStateRegistry);
+        ((api.androidx.lifecycle.SavedStateHandlesProvider) self).viewModel = savedStateRegistry;
         return;
     }
 
     /** getViewModel()Landroidx/lifecycle/SavedStateHandlesVM; */
     public static Object getViewModel(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.lifecycle.SavedStateHandlesProvider) self).viewModel$delegate;
-        o0 = ((api.e7.g) o0).getValue();
+        o0 = ((api.androidx.lifecycle.SavedStateHandlesProvider) self).viewModel;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.SavedStateHandlesVM.class);
         return o0;
     }
 
     /** consumeRestoredStateForKey(Ljava/lang/String;)Landroid/os/Bundle; */
-    public static Object consumeRestoredStateForKey(Object self, Object arg1) throws Throwable {
+    public static Object consumeRestoredStateForKey(Object self, Object key) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -44,14 +44,14 @@ public final class SavedStateHandlesProvider {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(key, o0);
                     ((api.androidx.lifecycle.SavedStateHandlesProvider) self).performRestore();
                     o0 = ((api.androidx.lifecycle.SavedStateHandlesProvider) self).restoredState;
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.android.os.Bundle) o0).getBundle(arg1);
+                    o0 = ((api.android.os.Bundle) o0).getBundle(key);
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -59,12 +59,12 @@ public final class SavedStateHandlesProvider {
                     o2 = ((api.androidx.lifecycle.SavedStateHandlesProvider) self).restoredState;
                     if (o2 == null) { block = 5; continue; }
                 case 4:
-                    ((api.android.os.Bundle) o2).remove(arg1);
+                    ((api.android.os.Bundle) o2).remove(key);
                 case 5:
-                    arg1 = ((api.androidx.lifecycle.SavedStateHandlesProvider) self).restoredState;
-                    if (arg1 == null) { block = 8; continue; }
+                    key = ((api.androidx.lifecycle.SavedStateHandlesProvider) self).restoredState;
+                    if (key == null) { block = 8; continue; }
                 case 6:
-                    iA1 = ((api.android.os.BaseBundle) arg1).isEmpty();
+                    iA1 = ((api.android.os.BaseBundle) key).isEmpty();
                     i2 = 1;
                     if (iA1 != i2) { block = 8; continue; }
                 case 7:
@@ -142,7 +142,7 @@ public final class SavedStateHandlesProvider {
                     o2 = ((api.androidx.lifecycle.SavedStateHandle) o2).savedStateProvider();
                     o2 = ((api.androidx.savedstate.SavedStateRegistry$SavedStateProvider) o2).saveState();
                     o4 = api.android.os.Bundle.EMPTY;
-                    i4 = api.kotlin.jvm.internal.p.b(o2, o4);
+                    i4 = api.kotlin.jvm.internal.Intrinsics.b(o2, o4);
                     if (i4 != 0) { block = 3; continue; }
                 case 5:
                     ((api.android.os.Bundle) o0).putBundle(o3, o2);

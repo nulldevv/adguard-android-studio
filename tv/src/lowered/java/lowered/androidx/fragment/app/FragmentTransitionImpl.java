@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentTransitionImpl */
+/** FragmentTransitionImpl.java (androidx.fragment.app.FragmentTransitionImpl) */
 public abstract class FragmentTransitionImpl {
 
     /** addTarget(Ljava/lang/Object;Landroid/view/View;)V */

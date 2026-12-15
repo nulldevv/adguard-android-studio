@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.button;
 
-/** com.google.android.material.button.MaterialButton */
+/** MaterialButton.java (com.google.android.material.button.MaterialButton) */
 public final class MaterialButton {
     /** [I */
     public static int[] CHECKABLE_STATE_SET;
@@ -1209,7 +1209,7 @@ public final class MaterialButton {
                 case 2:
                     o0 = "MaterialButton";
                     o1 = "MaterialButton manages its own background to control elevation, shape, color and states. Consider using backgroundTint, shapeAppearance and other attributes where available. A custom background will ignore these attributes and you should consider handling interaction states such as pressed, focused and disabled";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     o0 = ((api.com.google.android.material.button.MaterialButton) self).materialButtonHelper;
                     ((api.com.google.android.material.button.MaterialButtonHelper) o0).setBackgroundOverwritten();
                     ((api.androidx.appcompat.widget.AppCompatButton) self).$parent$setBackgroundDrawable(arg1);

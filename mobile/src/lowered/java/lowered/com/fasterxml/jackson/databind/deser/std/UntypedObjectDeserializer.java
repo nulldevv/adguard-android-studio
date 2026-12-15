@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.UntypedObjectDeserializer */
+/** UntypedObjectDeserializer.java (com.fasterxml.jackson.databind.deser.std.UntypedObjectDeserializer) */
 public final class UntypedObjectDeserializer {
     /** [Ljava/lang/Object; */
     public static Object[] NO_OBJECTS;

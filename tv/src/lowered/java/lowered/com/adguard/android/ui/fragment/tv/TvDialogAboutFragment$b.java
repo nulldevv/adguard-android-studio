@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvDialogAboutFragment$b */
+/** TvDialogAboutFragment.kt (com.adguard.android.ui.fragment.tv.TvDialogAboutFragment$b) */
 public final class TvDialogAboutFragment$b {
     /** Lu6/a; */
     public static Object $ENTRIES;
@@ -43,7 +43,7 @@ public final class TvDialogAboutFragment$b {
         api.com.adguard.android.ui.fragment.tv.TvDialogAboutFragment$b.PrivacyPolicy = o0;
         o0 = api.com.adguard.android.ui.fragment.tv.TvDialogAboutFragment$b.$values();
         api.com.adguard.android.ui.fragment.tv.TvDialogAboutFragment$b.$VALUES = o0;
-        o0 = api.u6.b.a(o0);
+        o0 = api.u6.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.tv.TvDialogAboutFragment$b.$ENTRIES = o0;
         return;
     }

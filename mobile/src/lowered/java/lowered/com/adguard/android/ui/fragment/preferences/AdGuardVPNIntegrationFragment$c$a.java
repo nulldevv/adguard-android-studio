@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$c$a */
+/** AdGuardVPNIntegrationFragment.kt (com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$c$a) */
 public final class AdGuardVPNIntegrationFragment$c$a {
     public boolean e;
     /** Lcom/adguard/android/ui/fragment/preferences/AdGuardVPNIntegrationFragment; */
@@ -11,7 +11,7 @@ public final class AdGuardVPNIntegrationFragment$c$a {
         ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$c$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$c$a) self).i = arg2;
         arg1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -24,8 +24,8 @@ public final class AdGuardVPNIntegrationFragment$c$a {
     /** c(Lcom/adguard/android/ui/fragment/preferences/AdGuardVPNIntegrationFragment;Landroid/view/View;)V */
     public static void c(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        api.com.adguard.mobile.multikit.common.ui.extension.i.h(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.h(arg1);
         return;
     }
 
@@ -38,11 +38,11 @@ public final class AdGuardVPNIntegrationFragment$c$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     iA1 = api.e.f.V5;
                     arg1 = ((api.android.view.View) arg2).findViewById(iA1);
                     arg1 = bridge.Runtime.cast(arg1, api.android.widget.ImageView.class);
@@ -91,11 +91,11 @@ public final class AdGuardVPNIntegrationFragment$c$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$c$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AbsActionBarView */
+/** AbsActionBarView.java (androidx.appcompat.widget.AbsActionBarView) */
 public final class AbsActionBarView {
     public static final int FADE_DURATION = 200;
     /** Landroidx/appcompat/widget/ActionMenuPresenter; */

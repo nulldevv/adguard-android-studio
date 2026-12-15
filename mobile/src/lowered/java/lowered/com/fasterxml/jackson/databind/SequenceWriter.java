@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.SequenceWriter */
+/** SequenceWriter.java (com.fasterxml.jackson.databind.SequenceWriter) */
 public final class SequenceWriter {
     public boolean _cfgCloseCloseable;
     public boolean _cfgFlush;

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.storage;
 
-/** com.adguard.android.storage.FilteringQuality */
+/** FilteringQuality.kt (com.adguard.android.storage.FilteringQuality) */
 public final class FilteringQuality {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -41,7 +41,7 @@ public final class FilteringQuality {
         api.com.adguard.android.storage.FilteringQuality.Full = o0;
         o0 = api.com.adguard.android.storage.FilteringQuality.$values();
         api.com.adguard.android.storage.FilteringQuality.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.storage.FilteringQuality.$ENTRIES = o0;
         o0 = api.com.adguard.android.storage.FilteringQuality$Companion.$allocate();
         i1 = 0;
@@ -110,8 +110,8 @@ public final class FilteringQuality {
                     o0 = "High-quality";
                     block = 5; continue;
                 case 3:
-                    o0 = api.e7.l.$allocate();
-                    ((api.e7.l) o0).$init();
+                    o0 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o0).$init();
                     throw (Throwable) o0;
                 case 4:
                     o0 = "Simplified";

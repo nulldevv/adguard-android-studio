@@ -1,6 +1,6 @@
 package lowered.androidx.core.database.sqlite;
 
-/** androidx.core.database.sqlite.SQLiteDatabaseKt */
+/** SQLiteDatabase.kt (androidx.core.database.sqlite.SQLiteDatabaseKt) */
 public final class SQLiteDatabaseKt {
 
     /** transaction(Landroid/database/sqlite/SQLiteDatabase;ZLkotlin/jvm/functions/Function1;)Ljava/lang/Object; */

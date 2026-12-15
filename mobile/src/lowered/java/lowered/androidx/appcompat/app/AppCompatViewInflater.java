@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatViewInflater */
+/** AppCompatViewInflater.java (androidx.appcompat.app.AppCompatViewInflater) */
 public final class AppCompatViewInflater {
     public static final String LOG_TAG = "AppCompatViewInflater";
     /** [I */

@@ -1,13 +1,13 @@
 package lowered.androidx.fragment.app.strictmode;
 
-/** androidx.fragment.app.strictmode.GetRetainInstanceUsageViolation */
+/** GetRetainInstanceUsageViolation.kt (androidx.fragment.app.strictmode.GetRetainInstanceUsageViolation) */
 public final class GetRetainInstanceUsageViolation {
 
     /** <init>(Landroidx/fragment/app/Fragment;)V */
     public static void initialize(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "fragment";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         o1 = "Attempting to get retain instance for fragment ";

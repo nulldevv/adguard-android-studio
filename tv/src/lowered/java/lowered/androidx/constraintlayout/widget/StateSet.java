@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.StateSet */
+/** StateSet.java (androidx.constraintlayout.widget.StateSet) */
 public final class StateSet {
     public static final boolean DEBUG = false;
     public static final String TAG = "ConstraintLayoutStates";

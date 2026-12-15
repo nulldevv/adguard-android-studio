@@ -1,21 +1,21 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.TraceKt */
+/** Trace.kt (androidx.core.os.TraceKt) */
 public final class TraceKt {
 
     /** trace(Ljava/lang/String;Lt7/a;)Ljava/lang/Object; */
-    public static Object trace(Object arg1, Object arg2) throws Throwable {
+    public static Object trace(Object sectionName, Object arg2) throws Throwable {
         int iA0 = 0;
         Throwable caughtError = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    api.android.os.Trace.beginSection(arg1);
+                    api.android.os.Trace.beginSection(sectionName);
                     iA0 = 1;
                 case 1:
                     try {
-                        arg2 = ((api.t7.a) arg2).invoke();
+                        arg2 = ((api.t7.Functions$a) arg2).invoke();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;

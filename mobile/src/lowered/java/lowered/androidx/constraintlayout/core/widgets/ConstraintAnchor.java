@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets;
 
-/** androidx.constraintlayout.core.widgets.ConstraintAnchor */
+/** ConstraintAnchor.java (androidx.constraintlayout.core.widgets.ConstraintAnchor) */
 public final class ConstraintAnchor {
     public static final boolean ALLOW_BINARY = false;
     public static final int UNSET_GONE_MARGIN = -2147483648;

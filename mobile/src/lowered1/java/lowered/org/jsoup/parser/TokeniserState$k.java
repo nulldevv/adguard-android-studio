@@ -1,0 +1,60 @@
+package lowered.org.jsoup.parser;
+
+/** TokeniserState.java (org.jsoup.parser.l$k) */
+public final class TokeniserState$k {
+
+    /** <init>(Ljava/lang/String;I)V */
+    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+        Object o0 = null;
+        int i0 = 0;
+        i0 = 0;
+        o0 = null;
+        ((api.org.jsoup.parser.TokeniserState) self).$init(arg1, arg2, o0);
+        return;
+    }
+
+    /** read(Lorg/jsoup/parser/k;Lorg/jsoup/parser/a;)V */
+    public static void read(Object self, Object arg1, Object arg2) throws Throwable {
+        int i0 = 0, i1 = 0, iA2 = 0;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    i0 = ((api.org.jsoup.parser.CharacterReader) arg2).s();
+                    if (i0 == 0) { block = 8; continue; }
+                case 1:
+                    i1 = 38;
+                    if (i0 == i1) { block = 7; continue; }
+                case 2:
+                    i1 = 60;
+                    if (i0 == i1) { block = 6; continue; }
+                case 3:
+                    i1 = 65535;
+                    if (i0 == i1) { block = 5; continue; }
+                case 4:
+                    arg2 = ((api.org.jsoup.parser.CharacterReader) arg2).f();
+                    ((api.org.jsoup.parser.Tokeniser) arg1).k(arg2);
+                    block = 9; continue;
+                case 5:
+                    arg2 = api.org.jsoup.parser.Token$f.$allocate();
+                    ((api.org.jsoup.parser.Token$f) arg2).$init();
+                    ((api.org.jsoup.parser.Tokeniser) arg1).l(arg2);
+                    block = 9; continue;
+                case 6:
+                    arg2 = api.org.jsoup.parser.TokeniserState.TagOpen;
+                    ((api.org.jsoup.parser.Tokeniser) arg1).a(arg2);
+                    block = 9; continue;
+                case 7:
+                    arg2 = api.org.jsoup.parser.TokeniserState.CharacterReferenceInData;
+                    ((api.org.jsoup.parser.Tokeniser) arg1).a(arg2);
+                    block = 9; continue;
+                case 8:
+                    ((api.org.jsoup.parser.Tokeniser) arg1).s(self);
+                    iA2 = ((api.org.jsoup.parser.CharacterReader) arg2).e();
+                    ((api.org.jsoup.parser.Tokeniser) arg1).j(iA2);
+                case 9:
+                    return;
+            }
+        }
+    }
+}

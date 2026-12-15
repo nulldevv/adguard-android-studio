@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format.parser;
 
-/** kotlinx.datetime.internal.format.parser.ParseResult$Companion */
+/** ParseResult.kt (kotlinx.datetime.internal.format.parser.ParseResult$Companion) */
 public final class ParseResult$Companion {
 
     /** <init>()V */
@@ -16,20 +16,20 @@ public final class ParseResult$Companion {
     }
 
     /** Error-Rg3Co2E(ILt7/a;)Ljava/lang/Object; */
-    public static Object Error$u002dRg3Co2E(Object self, int arg1, Object arg2) throws Throwable {
+    public static Object Error(Object self, int position, Object message) throws Throwable {
         Object o0 = null, oA1 = null;
         o0 = "message";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(message, o0);
         o0 = api.kotlinx.datetime.internal.format.parser.ParseError.$allocate();
-        ((api.kotlinx.datetime.internal.format.parser.ParseError) o0).$init(arg1, arg2);
+        ((api.kotlinx.datetime.internal.format.parser.ParseError) o0).$init(position, message);
         oA1 = api.kotlinx.datetime.internal.format.parser.ParseResult.access$constructor$u002dimpl(o0);
         return oA1;
     }
 
     /** Ok-Qi1bsqg(I)Ljava/lang/Object; */
-    public static Object Ok$u002dQi1bsqg(Object self, int arg1) throws Throwable {
+    public static Object Ok$u002dQi1bsqg(Object self, int indexOfNextUnparsed) throws Throwable {
         Object oA1 = null;
-        oA1 = api.java.lang.Integer.valueOf(arg1);
+        oA1 = api.java.lang.Integer.valueOf(indexOfNextUnparsed);
         oA1 = api.kotlinx.datetime.internal.format.parser.ParseResult.access$constructor$u002dimpl(oA1);
         return oA1;
     }

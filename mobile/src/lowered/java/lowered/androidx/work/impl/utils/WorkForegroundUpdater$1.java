@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.WorkForegroundUpdater$1 */
+/** WorkForegroundUpdater.java (androidx.work.impl.utils.WorkForegroundUpdater$1) */
 public final class WorkForegroundUpdater$1 {
     /** Landroidx/work/impl/utils/WorkForegroundUpdater; */
     public Object this$0;

@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.AppendableFormatStructure */
+/** Builder.kt (kotlinx.datetime.internal.format.AppendableFormatStructure) */
 public final class AppendableFormatStructure {
     /** Ljava/util/List; */
     public Object list;
@@ -16,7 +16,7 @@ public final class AppendableFormatStructure {
     }
 
     /** add(Lkotlinx/datetime/internal/format/FormatStructure;)V */
-    public static void add(Object self, Object arg1) throws Throwable {
+    public static void add(Object self, Object format) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -24,25 +24,25 @@ public final class AppendableFormatStructure {
             switch (block) {
                 case 0:
                     o0 = "format";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = (arg1 instanceof api.kotlinx.datetime.internal.format.NonConcatenatedFormatStructure ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.g(format, o0);
+                    i0 = (format instanceof api.kotlinx.datetime.internal.format.NonConcatenatedFormatStructure ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.internal.format.AppendableFormatStructure) self).list;
-                    ((api.java.util.List) o0).add(arg1);
+                    ((api.java.util.List) o0).add(format);
                     block = 6; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure ? 1 : 0);
+                    i0 = (format instanceof api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure ? 1 : 0);
                     if (i0 == 0) { block = 6; continue; }
                 case 3:
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure.class);
-                    arg1 = ((api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure) arg1).getFormats();
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    format = bridge.Runtime.cast(format, api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure.class);
+                    format = ((api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure) format).getFormats();
+                    format = ((api.java.lang.Iterable) format).iterator();
                 case 4:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) format).hasNext();
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) format).next();
                     o0 = bridge.Runtime.cast(o0, api.kotlinx.datetime.internal.format.NonConcatenatedFormatStructure.class);
                     o1 = ((api.kotlinx.datetime.internal.format.AppendableFormatStructure) self).list;
                     ((api.java.util.List) o1).add(o0);

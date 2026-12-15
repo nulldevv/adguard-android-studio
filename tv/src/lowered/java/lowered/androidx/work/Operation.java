@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.Operation */
+/** Operation.java (androidx.work.Operation) */
 public abstract class Operation {
     /** Landroidx/work/Operation$State$IN_PROGRESS; */
     public static Object IN_PROGRESS;

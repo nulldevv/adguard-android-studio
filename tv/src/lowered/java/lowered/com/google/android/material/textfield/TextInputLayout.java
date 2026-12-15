@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.TextInputLayout */
+/** TextInputLayout.java (com.google.android.material.textfield.TextInputLayout) */
 public final class TextInputLayout {
     public static final int BOX_BACKGROUND_FILLED = 1;
     public static final int BOX_BACKGROUND_NONE = 0;

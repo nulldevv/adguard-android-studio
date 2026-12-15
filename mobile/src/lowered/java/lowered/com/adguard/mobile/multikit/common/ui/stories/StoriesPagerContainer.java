@@ -1,41 +1,41 @@
 package lowered.com.adguard.mobile.multikit.common.ui.stories;
 
-/** com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer */
+/** StoriesPagerContainer.kt (com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) */
 public final class StoriesPagerContainer {
     /** Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer$a; */
     public static Object G;
     /** Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer$b; */
-    public Object A;
-    public long B;
-    public boolean C;
-    public boolean D;
-    public int E;
-    public int F;
+    public Object interaction;
+    public long interactionGeneration;
+    public boolean hasPrev;
+    public boolean hasNext;
+    public int sysLeftEdgePx;
+    public int sysRightEdgePx;
     /** Landroid/widget/FrameLayout; */
-    public Object e;
+    public Object currentPage;
     /** Landroid/widget/FrameLayout; */
-    public Object i;
+    public Object adjacentPage;
     /** Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer$c; */
-    public Object j;
-    public boolean k;
-    public int l;
+    public Object listener;
+    public boolean disposed;
+    public int touchSlop;
     /** Landroid/view/VelocityTracker; */
-    public Object m;
-    public float n;
-    public float o;
-    public float p;
-    public float q;
-    public boolean r;
-    public boolean s;
-    public boolean t;
-    public int u;
-    public int v;
-    public int w;
-    public float x;
+    public Object velocityTracker;
+    public float downX;
+    public float downY;
+    public float lastX;
+    public float dragStartY;
+    public boolean isDragging;
+    public boolean isVerticalDragging;
+    public boolean isBoundaryDragging;
+    public int dragDirection;
+    public int boundaryDirection;
+    public int activePointerId;
+    public float lastVerticalTranslation;
     /** Landroid/animation/ValueAnimator; */
-    public Object y;
+    public Object settleAnimator;
     /** Landroid/animation/ValueAnimator; */
-    public Object z;
+    public Object verticalSettleAnimator;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -54,7 +54,7 @@ public final class StoriesPagerContainer {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -68,34 +68,34 @@ public final class StoriesPagerContainer {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null;
         int iA1 = 0, iA2 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.widget.FrameLayout) self).$init(arg1, arg2, arg3);
-        arg1 = api.android.view.ViewConfiguration.get(arg1);
-        iA1 = ((api.android.view.ViewConfiguration) arg1).getScaledTouchSlop();
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).l = iA1;
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.widget.FrameLayout) self).$init(context, attrs, defStyleAttr);
+        context = api.android.view.ViewConfiguration.get(context);
+        iA1 = ((api.android.view.ViewConfiguration) context).getScaledTouchSlop();
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).touchSlop = iA1;
         iA1 = -1;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).w = iA1;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).activePointerId = iA1;
         iA1 = 24;
         iA1 = Float.floatToRawIntBits((float) iA1);
-        arg2 = ((api.android.view.View) self).getResources();
-        arg2 = ((api.android.content.res.Resources) arg2).getDisplayMetrics();
-        iA2 = Float.floatToRawIntBits(((api.android.util.DisplayMetrics) arg2).density);
+        attrs = ((api.android.view.View) self).getResources();
+        attrs = ((api.android.content.res.Resources) attrs).getDisplayMetrics();
+        iA2 = Float.floatToRawIntBits(((api.android.util.DisplayMetrics) attrs).density);
         iA2 = Float.floatToRawIntBits(Float.intBitsToFloat(iA2) * Float.intBitsToFloat(iA1));
         iA2 = (int) Float.intBitsToFloat(iA2);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).E = iA2;
-        arg2 = ((api.android.view.View) self).getResources();
-        arg2 = ((api.android.content.res.Resources) arg2).getDisplayMetrics();
-        iA2 = Float.floatToRawIntBits(((api.android.util.DisplayMetrics) arg2).density);
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).sysLeftEdgePx = iA2;
+        attrs = ((api.android.view.View) self).getResources();
+        attrs = ((api.android.content.res.Resources) attrs).getDisplayMetrics();
+        iA2 = Float.floatToRawIntBits(((api.android.util.DisplayMetrics) attrs).density);
         iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) * Float.intBitsToFloat(iA2));
         iA1 = (int) Float.intBitsToFloat(iA1);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).F = iA1;
-        arg1 = api.c5.d.$allocate();
-        ((api.c5.d) arg1).$init(self);
-        api.androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(self, arg1);
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).sysRightEdgePx = iA1;
+        context = api.c5.d.$allocate();
+        ((api.c5.d) context).$init(self);
+        api.androidx.core.view.ViewCompat.setOnApplyWindowInsetsListener(self, context);
         return;
     }
 
@@ -138,12 +138,12 @@ public final class StoriesPagerContainer {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "$curr";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "animator";
-                    api.kotlin.jvm.internal.p.g(arg7, o0);
-                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg2).B;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg7, o0);
+                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg2).interactionGeneration;
                     iA0 = Long.compare(arg1, l0);
                     if (iA0 == 0) { block = 2; continue; }
                 case 1:
@@ -151,7 +151,7 @@ public final class StoriesPagerContainer {
                 case 2:
                     oA0 = ((api.android.animation.ValueAnimator) arg7).getAnimatedValue();
                     oA1 = "null cannot be cast to non-null type kotlin.Float";
-                    api.kotlin.jvm.internal.p.e(oA0, oA1);
+                    api.kotlin.jvm.internal.Intrinsics.e(oA0, oA1);
                     oA0 = bridge.Runtime.cast(oA0, api.java.lang.Float.class);
                     iA0 = Float.floatToRawIntBits(((api.java.lang.Float) oA0).floatValue());
                     bits4 = Float.floatToRawIntBits(Float.intBitsToFloat(bits4) - Float.intBitsToFloat(bits3));
@@ -180,14 +180,14 @@ public final class StoriesPagerContainer {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "$curr";
-                    api.kotlin.jvm.internal.p.g(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
                     o0 = "$adj";
-                    api.kotlin.jvm.internal.p.g(arg6, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg6, o0);
                     o0 = "animator";
-                    api.kotlin.jvm.internal.p.g(arg8, o0);
-                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg2).B;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg8, o0);
+                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg2).interactionGeneration;
                     iA0 = Long.compare(arg1, l0);
                     if (iA0 == 0) { block = 2; continue; }
                 case 1:
@@ -195,7 +195,7 @@ public final class StoriesPagerContainer {
                 case 2:
                     oA0 = ((api.android.animation.ValueAnimator) arg8).getAnimatedValue();
                     oA1 = "null cannot be cast to non-null type kotlin.Float";
-                    api.kotlin.jvm.internal.p.e(oA0, oA1);
+                    api.kotlin.jvm.internal.Intrinsics.e(oA0, oA1);
                     oA0 = bridge.Runtime.cast(oA0, api.java.lang.Float.class);
                     iA0 = Float.floatToRawIntBits(((api.java.lang.Float) oA0).floatValue());
                     bits3 = Float.floatToRawIntBits(Float.intBitsToFloat(bits3) - Float.intBitsToFloat(bits2));
@@ -234,10 +234,10 @@ public final class StoriesPagerContainer {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "animator";
-                    api.kotlin.jvm.internal.p.g(arg7, o0);
-                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg2).B;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg7, o0);
+                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg2).interactionGeneration;
                     iA0 = Long.compare(arg1, l0);
                     if (iA0 == 0) { block = 2; continue; }
                 case 1:
@@ -245,7 +245,7 @@ public final class StoriesPagerContainer {
                 case 2:
                     oA0 = ((api.android.animation.ValueAnimator) arg7).getAnimatedValue();
                     oA1 = "null cannot be cast to non-null type kotlin.Float";
-                    api.kotlin.jvm.internal.p.e(oA0, oA1);
+                    api.kotlin.jvm.internal.Intrinsics.e(oA0, oA1);
                     oA0 = bridge.Runtime.cast(oA0, api.java.lang.Float.class);
                     iA0 = Float.floatToRawIntBits(((api.java.lang.Float) oA0).floatValue());
                     bits3 = Float.floatToRawIntBits(Float.intBitsToFloat(bits3) - Float.intBitsToFloat(bits2));
@@ -299,19 +299,19 @@ public final class StoriesPagerContainer {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "<anonymous parameter 0>";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         arg2 = "insets";
-        api.kotlin.jvm.internal.p.g(arg3, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg2);
         iA1 = api.androidx.core.view.WindowInsetsCompat$Type.systemGestures();
         arg2 = ((api.androidx.core.view.WindowInsetsCompat) arg3).getInsets(iA1);
         o0 = "getInsets(...)";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         i0 = ((api.androidx.core.graphics.Insets) arg2).left;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).E = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).sysLeftEdgePx = i0;
         iA1 = ((api.androidx.core.graphics.Insets) arg2).right;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).F = iA1;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).sysRightEdgePx = iA1;
         return arg3;
     }
 
@@ -336,37 +336,37 @@ public final class StoriesPagerContainer {
     /** i(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer;)J */
     public static long i(Object arg1) throws Throwable {
         long l0 = 0L;
-        l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).B;
+        l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).interactionGeneration;
         return l0;
     }
 
     /** j(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer;)Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer$c; */
     public static Object j(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).j;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).listener;
         return arg1;
     }
 
     /** k(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer;I)V */
     public static void k(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).v = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).boundaryDirection = arg2;
         return;
     }
 
     /** l(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer;Landroid/animation/ValueAnimator;)V */
     public static void l(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).y = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).settleAnimator = arg2;
         return;
     }
 
     /** m(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer;Landroid/animation/ValueAnimator;)V */
     public static void m(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).z = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) arg1).verticalSettleAnimator = arg2;
         return;
     }
 
     /** settleBoundaryToPosition(F)V */
-    public static void settleBoundaryToPosition(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void settleBoundaryToPosition(Object self, float targetX) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(targetX);
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o8 = null, o11 = null, o12 = null, oA1 = null;
         int i0 = 0, i5 = 0, i6 = 0, i7 = 0;
         long l0 = 0L, l1 = 0L, l2 = 0L, l9 = 0L;
@@ -374,14 +374,14 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    o8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     if (o8 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     i5 = Float.floatToRawIntBits(((api.android.view.View) o8).getTranslationX());
                     i7 = Float.floatToRawIntBits(((api.android.view.View) o8).getAlpha());
-                    l9 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+                    l9 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
                     i0 = 2;
                     o0 = new float[i0];
                     ((float[]) o0)[0] = Float.intBitsToFloat(0);
@@ -400,8 +400,8 @@ public final class StoriesPagerContainer {
                     i6 = bits1;
                     ((api.c5.f) o0).$init(l1, o3, o4, Float.intBitsToFloat(i5), Float.intBitsToFloat(i6), Float.intBitsToFloat(i7));
                     ((api.android.animation.ValueAnimator) o11).addUpdateListener(o12);
-                    o1 = api.kotlin.jvm.internal.D.$allocate();
-                    ((api.kotlin.jvm.internal.D) o1).$init();
+                    o1 = api.kotlin.jvm.internal.Ref$D.$allocate();
+                    ((api.kotlin.jvm.internal.Ref$D) o1).$init();
                     oA1 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$j.$allocate();
                     o0 = oA1;
                     l2 = l9;
@@ -410,22 +410,22 @@ public final class StoriesPagerContainer {
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$j) o0).$init(o1, l2, o4, o5);
                     ((api.android.animation.Animator) o11).addListener(oA1);
                     ((api.android.animation.ValueAnimator) o11).start();
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).y = o11;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).settleAnimator = o11;
                     return;
             }
         }
     }
 
     /** A(FZ)V */
-    public static void A(Object self, float arg1, int arg2) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void A(Object self, float velocityX, int cancelled) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(velocityX);
         Object o0 = null, oA1 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -435,28 +435,28 @@ public final class StoriesPagerContainer {
                     i1 = Float.floatToRawIntBits((float) i1);
                     i2 = 0x3e99999a;
                     i1 = Float.floatToRawIntBits(Float.intBitsToFloat(i1) * Float.intBitsToFloat(i2));
-                    if (arg2 != 0) { block = 12; continue; }
+                    if (cancelled != 0) { block = 12; continue; }
                 case 3:
-                    arg2 = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(i0)));
-                    arg2 = bridge.Runtime.cmpl(Float.intBitsToFloat(arg2), Float.intBitsToFloat(i1));
+                    cancelled = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(i0)));
+                    cancelled = bridge.Runtime.cmpl(Float.intBitsToFloat(cancelled), Float.intBitsToFloat(i1));
                     i0 = -1;
-                    if (arg2 > 0) { block = 8; continue; }
+                    if (cancelled > 0) { block = 8; continue; }
                 case 4:
-                    arg2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u;
-                    if (arg2 != i0) { block = 6; continue; }
+                    cancelled = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection;
+                    if (cancelled != i0) { block = 6; continue; }
                 case 5:
                     i1 = -1010302976;
                     i1 = bridge.Runtime.cmpg(Float.intBitsToFloat(bits1), Float.intBitsToFloat(i1));
                     if (i1 < 0) { block = 8; continue; }
                 case 6:
                     i1 = 1;
-                    if (arg2 != i1) { block = 12; continue; }
+                    if (cancelled != i1) { block = 12; continue; }
                 case 7:
-                    arg2 = 0x43c80000;
-                    bits1 = bridge.Runtime.cmpl(Float.intBitsToFloat(bits1), Float.intBitsToFloat(arg2));
+                    cancelled = 0x43c80000;
+                    bits1 = bridge.Runtime.cmpl(Float.intBitsToFloat(bits1), Float.intBitsToFloat(cancelled));
                     if (bits1 <= 0) { block = 12; continue; }
                 case 8:
-                    bits1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u;
+                    bits1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection;
                     if (bits1 != i0) { block = 10; continue; }
                 case 9:
                     bits1 = ((api.android.view.View) self).getWidth();
@@ -474,9 +474,9 @@ public final class StoriesPagerContainer {
                 case 12:
                     oA1 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$g.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$g) oA1).$init(self);
-                    arg2 = 0;
+                    cancelled = 0;
                     oA2 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).G(Float.intBitsToFloat(arg2), oA1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).G(Float.intBitsToFloat(cancelled), oA1);
                 case 13:
                     return;
             }
@@ -490,21 +490,21 @@ public final class StoriesPagerContainer {
         long l0 = 0L, l2 = 0L;
         i0 = 0;
         o0 = null;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).A = o0;
-        l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interaction = o0;
+        l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
         l2 = 1L;
         l0 = l0 + l2;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B = l0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration = l0;
         i0 = 0;
         o0 = null;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).r = i0;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t = i0;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isDragging = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isBoundaryDragging = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isVerticalDragging = i0;
         return;
     }
 
     /** C(Z)V */
-    public static void C(Object self, int arg1) throws Throwable {
+    public static void C(Object self, int cancelled) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -524,17 +524,17 @@ public final class StoriesPagerContainer {
                 case 2:
                     i0 = i1;
                 case 3:
-                    if (arg1 != 0) { block = 6; continue; }
+                    if (cancelled != 0) { block = 6; continue; }
                 case 4:
-                    arg1 = 0x3e19999a;
-                    arg1 = bridge.Runtime.cmpl(Float.intBitsToFloat(i0), Float.intBitsToFloat(arg1));
-                    if (arg1 <= 0) { block = 6; continue; }
+                    cancelled = 0x3e19999a;
+                    cancelled = bridge.Runtime.cmpl(Float.intBitsToFloat(i0), Float.intBitsToFloat(cancelled));
+                    if (cancelled <= 0) { block = 6; continue; }
                 case 5:
-                    arg1 = ((api.android.view.View) self).getHeight();
-                    arg1 = Float.floatToRawIntBits((float) arg1);
+                    cancelled = ((api.android.view.View) self).getHeight();
+                    cancelled = Float.floatToRawIntBits((float) cancelled);
                     o0 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$h.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$h) o0).$init(self);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).I(Float.intBitsToFloat(arg1), o0);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).I(Float.intBitsToFloat(cancelled), o0);
                     block = 7; continue;
                 case 6:
                     oA1 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$i.$allocate();
@@ -547,31 +547,31 @@ public final class StoriesPagerContainer {
     }
 
     /** D(I)V */
-    public static void D(Object self, int arg1) throws Throwable {
+    public static void D(Object self, int direction) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage;
                     if (o0 == null) { block = 5; continue; }
                 case 1:
                     i1 = 0;
                     o1 = null;
                     ((api.android.view.View) o0).setVisibility(i1);
                     i1 = -1;
-                    if (arg1 != i1) { block = 3; continue; }
+                    if (direction != i1) { block = 3; continue; }
                 case 2:
-                    arg1 = ((api.android.view.View) self).getWidth();
-                    arg1 = Float.floatToRawIntBits((float) arg1);
+                    direction = ((api.android.view.View) self).getWidth();
+                    direction = Float.floatToRawIntBits((float) direction);
                     block = 4; continue;
                 case 3:
-                    arg1 = ((api.android.view.View) self).getWidth();
-                    arg1 = Float.floatToRawIntBits((float) arg1);
-                    arg1 = Float.floatToRawIntBits(-Float.intBitsToFloat(arg1));
+                    direction = ((api.android.view.View) self).getWidth();
+                    direction = Float.floatToRawIntBits((float) direction);
+                    direction = Float.floatToRawIntBits(-Float.intBitsToFloat(direction));
                 case 4:
-                    ((api.android.view.View) o0).setTranslationX(Float.intBitsToFloat(arg1));
+                    ((api.android.view.View) o0).setTranslationX(Float.intBitsToFloat(direction));
                 case 5:
                     return;
             }
@@ -586,7 +586,7 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
@@ -595,7 +595,7 @@ public final class StoriesPagerContainer {
                 case 2:
                     ((api.android.view.View) o0).setTranslationX(Float.intBitsToFloat(i1));
                 case 3:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage;
                     if (o0 == null) { block = 5; continue; }
                 case 4:
                     i2 = 4;
@@ -604,15 +604,15 @@ public final class StoriesPagerContainer {
                 case 5:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection = i0;
                     return;
             }
         }
     }
 
     /** G(FLt7/a;)V */
-    public static void G(Object self, float arg1, Object arg2) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void G(Object self, float targetX, Object onEnd) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(targetX);
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null, o12 = null, o13 = null;
         int i0 = 0, i4 = 0, i5 = 0, i8 = 0;
         long l0 = 0L, l1 = 0L, l2 = 0L, l10 = 0L;
@@ -621,19 +621,19 @@ public final class StoriesPagerContainer {
             switch (block) {
                 case 0:
                     o9 = self;
-                    o6 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).e;
+                    o6 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).currentPage;
                     if (o6 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).i;
+                    o7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).adjacentPage;
                     if (o7 != null) { block = 4; continue; }
                 case 3:
                     return;
                 case 4:
                     i4 = Float.floatToRawIntBits(((api.android.view.View) o6).getTranslationX());
-                    l10 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).B;
-                    i8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).u;
+                    l10 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).interactionGeneration;
+                    i8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).dragDirection;
                     i0 = 2;
                     o0 = new float[i0];
                     ((float[]) o0)[0] = Float.intBitsToFloat(0);
@@ -651,25 +651,25 @@ public final class StoriesPagerContainer {
                     i5 = bits1;
                     ((api.c5.g) o0).$init(l1, o3, Float.intBitsToFloat(i4), Float.intBitsToFloat(i5), o6, o7, i8);
                     ((api.android.animation.ValueAnimator) o12).addUpdateListener(o13);
-                    o1 = api.kotlin.jvm.internal.D.$allocate();
-                    ((api.kotlin.jvm.internal.D) o1).$init();
+                    o1 = api.kotlin.jvm.internal.Ref$D.$allocate();
+                    ((api.kotlin.jvm.internal.Ref$D) o1).$init();
                     o6 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$k.$allocate();
                     o0 = o6;
                     l2 = l10;
                     o4 = self;
-                    o5 = arg2;
+                    o5 = onEnd;
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$k) o0).$init(o1, l2, o4, o5);
                     ((api.android.animation.Animator) o12).addListener(o6);
                     ((api.android.animation.ValueAnimator) o12).start();
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).y = o12;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) o9).settleAnimator = o12;
                     return;
             }
         }
     }
 
     /** I(FLt7/a;)V */
-    public static void I(Object self, float arg1, Object arg2) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void I(Object self, float targetY, Object onEnd) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(targetY);
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o10 = null, o11 = null;
         int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         long l0 = 0L, l1 = 0L, l2 = 0L, l8 = 0L;
@@ -690,7 +690,7 @@ public final class StoriesPagerContainer {
                 case 2:
                     i7 = i2;
                 case 3:
-                    l8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+                    l8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
                     i0 = 2;
                     o0 = new float[i0];
                     ((float[]) o0)[0] = Float.intBitsToFloat(0);
@@ -708,17 +708,17 @@ public final class StoriesPagerContainer {
                     i5 = bits1;
                     ((api.c5.e) o0).$init(l1, o3, Float.intBitsToFloat(i4), Float.intBitsToFloat(i5), Float.intBitsToFloat(i6), Float.intBitsToFloat(i7));
                     ((api.android.animation.ValueAnimator) o10).addUpdateListener(o11);
-                    o1 = api.kotlin.jvm.internal.D.$allocate();
-                    ((api.kotlin.jvm.internal.D) o1).$init();
+                    o1 = api.kotlin.jvm.internal.Ref$D.$allocate();
+                    ((api.kotlin.jvm.internal.Ref$D) o1).$init();
                     o6 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$l.$allocate();
                     o0 = o6;
                     l2 = l8;
                     o4 = self;
-                    o5 = arg2;
+                    o5 = onEnd;
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$l) o0).$init(o1, l2, o4, o5);
                     ((api.android.animation.Animator) o10).addListener(o6);
                     ((api.android.animation.ValueAnimator) o10).start();
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).z = o10;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).verticalSettleAnimator = o10;
                     return;
             }
         }
@@ -732,19 +732,19 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     if (o1 != null) { block = 4; continue; }
                 case 3:
                     return;
                 case 4:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e = o0;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i = o1;
-                    api.W4.r.c(o0);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage = o1;
+                    api.W4.VisibilityExtensions.c(o0);
                     i2 = 0;
                     o2 = null;
                     ((api.android.view.View) o0).setTranslationX(Float.intBitsToFloat(i2));
@@ -754,7 +754,7 @@ public final class StoriesPagerContainer {
                     o3 = null;
                     i4 = 0;
                     o4 = null;
-                    api.W4.r.b(o1, i4, i0, o3);
+                    api.W4.VisibilityExtensions.b(o1, i4, i0, o3);
                     ((api.android.view.View) o1).setTranslationX(Float.intBitsToFloat(i2));
                     return;
             }
@@ -764,19 +764,19 @@ public final class StoriesPagerContainer {
     /** getAdjacentPageContainer()Landroid/widget/FrameLayout; */
     public static Object getAdjacentPageContainer(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage;
         return o0;
     }
 
     /** getCurrentPageContainer()Landroid/widget/FrameLayout; */
     public static Object getCurrentPageContainer(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
         return o0;
     }
 
     /** n(I)V */
-    public static void n(Object self, int arg1) throws Throwable {
+    public static void n(Object self, int direction) throws Throwable {
         Object o0 = null, o2 = null, oA1 = null;
         int i0 = 0;
         long l0 = 0L, l2 = 0L;
@@ -784,52 +784,52 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).k;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).disposed;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     if (o0 == null) { block = 13; continue; }
                 case 3:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage;
                     if (o0 != null) { block = 5; continue; }
                 case 4:
                     block = 13; continue;
                 case 5:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t();
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u = arg1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection = direction;
                     o0 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$b.Horizontal;
                     l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s(o0);
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (o2 == null) { block = 7; continue; }
                 case 6:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o2).f(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o2).f(direction);
                 case 7:
-                    l2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+                    l2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
                     i0 = Long.compare(l0, l2);
                     if (i0 == 0) { block = 9; continue; }
                 case 8:
                     return;
                 case 9:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).D(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).D(direction);
                     i0 = -1;
-                    if (arg1 != i0) { block = 11; continue; }
+                    if (direction != i0) { block = 11; continue; }
                 case 10:
-                    arg1 = ((api.android.view.View) self).getWidth();
-                    arg1 = Float.floatToRawIntBits((float) arg1);
-                    arg1 = Float.floatToRawIntBits(-Float.intBitsToFloat(arg1));
+                    direction = ((api.android.view.View) self).getWidth();
+                    direction = Float.floatToRawIntBits((float) direction);
+                    direction = Float.floatToRawIntBits(-Float.intBitsToFloat(direction));
                     block = 12; continue;
                 case 11:
-                    arg1 = ((api.android.view.View) self).getWidth();
-                    arg1 = Float.floatToRawIntBits((float) arg1);
+                    direction = ((api.android.view.View) self).getWidth();
+                    direction = Float.floatToRawIntBits((float) direction);
                 case 12:
                     o0 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$e.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$e) o0).$init(self);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).G(Float.intBitsToFloat(arg1), o0);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).G(Float.intBitsToFloat(direction), o0);
                     return;
                 case 13:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (oA1 == null) { block = 15; continue; }
                 case 14:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) oA1).e();
@@ -840,15 +840,15 @@ public final class StoriesPagerContainer {
     }
 
     /** o(F)V */
-    public static void o(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void o(Object self, float deltaX) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(deltaX);
         Object o0 = null, o4 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -861,7 +861,7 @@ public final class StoriesPagerContainer {
                     bits1 = Float.floatToRawIntBits((float) bits1);
                     i2 = 0x3e99999a;
                     bits1 = Float.floatToRawIntBits(Float.intBitsToFloat(bits1) * Float.intBitsToFloat(i2));
-                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).v;
+                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).boundaryDirection;
                     i3 = -1;
                     i4 = 0;
                     o4 = null;
@@ -919,7 +919,7 @@ public final class StoriesPagerContainer {
         i2 = -1;
         ((api.android.widget.FrameLayout$LayoutParams) o1).$init(i2, i2);
         ((api.android.view.View) o0).setLayoutParams(o1);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage = o0;
         o0 = api.android.widget.FrameLayout.$allocate();
         o1 = ((api.android.view.View) self).getContext();
         ((api.android.widget.FrameLayout) o0).$init(o1);
@@ -930,15 +930,15 @@ public final class StoriesPagerContainer {
         ((api.android.view.View) o0).setLayoutParams(o1);
         i1 = 4;
         ((api.android.view.View) o0).setVisibility(i1);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage = o0;
         ((api.android.view.ViewGroup) self).addView(o0);
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
         ((api.android.view.ViewGroup) self).addView(o0);
         return;
     }
 
     /** onInterceptTouchEvent(Landroid/view/MotionEvent;)Z */
-    public static int onInterceptTouchEvent(Object self, Object arg1) throws Throwable {
+    public static int onInterceptTouchEvent(Object self, Object ev) throws Throwable {
         Object o0 = null, o1 = null, o9 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, iA1 = 0;
         long l0 = 0L, l3 = 0L;
@@ -947,15 +947,15 @@ public final class StoriesPagerContainer {
             switch (block) {
                 case 0:
                     o0 = "ev";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).k;
+                    api.kotlin.jvm.internal.Intrinsics.g(ev, o0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).disposed;
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    i0 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    i0 = ((api.android.view.MotionEvent) ev).getActionMasked();
                     if (i0 == 0) { block = 42; continue; }
                 case 3:
                     i2 = 1;
@@ -969,27 +969,27 @@ public final class StoriesPagerContainer {
                 case 6:
                     block = 41; continue;
                 case 7:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o0 == null) { block = 9; continue; }
                 case 8:
-                    ((api.android.view.VelocityTracker) o0).addMovement(arg1);
+                    ((api.android.view.VelocityTracker) o0).addMovement(ev);
                 case 9:
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    i3 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).n);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getX());
+                    i3 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).downX);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) - Float.intBitsToFloat(i3));
-                    i3 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
-                    i4 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).o);
+                    i3 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getY());
+                    i4 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).downY);
                     i3 = Float.floatToRawIntBits(Float.intBitsToFloat(i3) - Float.intBitsToFloat(i4));
                     i4 = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(i0)));
                     i5 = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(i3)));
-                    i6 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).n);
-                    i7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).E;
+                    i6 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).downX);
+                    i7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).sysLeftEdgePx;
                     i7 = Float.floatToRawIntBits((float) i7);
                     i7 = bridge.Runtime.cmpg(Float.intBitsToFloat(i6), Float.intBitsToFloat(i7));
                     if (i7 < 0) { block = 13; continue; }
                 case 10:
                     i7 = ((api.android.view.View) self).getWidth();
-                    i8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).F;
+                    i8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).sysRightEdgePx;
                     i7 = i7 - i8;
                     i7 = Float.floatToRawIntBits((float) i7);
                     i6 = bridge.Runtime.cmpl(Float.intBitsToFloat(i6), Float.intBitsToFloat(i7));
@@ -1002,7 +1002,7 @@ public final class StoriesPagerContainer {
                 case 13:
                     i6 = i2;
                 case 14:
-                    i7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).l;
+                    i7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).touchSlop;
                     i8 = Float.floatToRawIntBits((float) i7);
                     i8 = bridge.Runtime.cmpl(Float.intBitsToFloat(i4), Float.intBitsToFloat(i8));
                     i9 = 0;
@@ -1029,17 +1029,17 @@ public final class StoriesPagerContainer {
                 case 21:
                     if (i0 != i3) { block = 23; continue; }
                 case 22:
-                    i3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).D;
+                    i3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).hasNext;
                     if (i3 != 0) { block = 25; continue; }
                 case 23:
                     if (i0 != i2) { block = 26; continue; }
                 case 24:
-                    i3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).C;
+                    i3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).hasPrev;
                     if (i3 == 0) { block = 26; continue; }
                 case 25:
                     i1 = i2;
                 case 26:
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getX());
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).r(i0, Float.intBitsToFloat(iA1), i1);
                     return i2;
                 case 27:
@@ -1051,73 +1051,73 @@ public final class StoriesPagerContainer {
                     i0 = bridge.Runtime.cmpl(Float.intBitsToFloat(i5), Float.intBitsToFloat(i4));
                     if (i0 <= 0) { block = 41; continue; }
                 case 29:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).w;
-                    i0 = ((api.android.view.MotionEvent) arg1).findPointerIndex(i0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).activePointerId;
+                    i0 = ((api.android.view.MotionEvent) ev).findPointerIndex(i0);
                     if (i0 >= 0) { block = 31; continue; }
                 case 30:
                     return i1;
                 case 31:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s = i2;
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY(i0));
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).q = Float.intBitsToFloat(iA1);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).x = Float.intBitsToFloat(i9);
-                    arg1 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$b.Vertical;
-                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s(arg1);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
-                    if (arg1 == null) { block = 33; continue; }
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isVerticalDragging = i2;
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getY(i0));
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragStartY = Float.intBitsToFloat(iA1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastVerticalTranslation = Float.intBitsToFloat(i9);
+                    ev = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$b.Vertical;
+                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s(ev);
+                    ev = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
+                    if (ev == null) { block = 33; continue; }
                 case 32:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) arg1).b();
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) ev).b();
                 case 33:
-                    l3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+                    l3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
                     iA1 = Long.compare(l0, l3);
                     if (iA1 == 0) { block = 35; continue; }
                 case 34:
                     return i2;
                 case 35:
-                    arg1 = ((api.android.view.View) self).getParent();
-                    if (arg1 == null) { block = 37; continue; }
+                    ev = ((api.android.view.View) self).getParent();
+                    if (ev == null) { block = 37; continue; }
                 case 36:
-                    ((api.android.view.ViewParent) arg1).requestDisallowInterceptTouchEvent(i2);
+                    ((api.android.view.ViewParent) ev).requestDisallowInterceptTouchEvent(i2);
                 case 37:
                     return i2;
                 case 38:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
-                    if (arg1 == null) { block = 40; continue; }
+                    ev = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
+                    if (ev == null) { block = 40; continue; }
                 case 39:
-                    ((api.android.view.VelocityTracker) arg1).recycle();
+                    ((api.android.view.VelocityTracker) ev).recycle();
                 case 40:
                     iA1 = 0;
-                    arg1 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m = arg1;
+                    ev = null;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker = ev;
                 case 41:
                     return i1;
                 case 42:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u();
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).w();
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t();
-                    i0 = ((api.android.view.MotionEvent) arg1).getPointerId(i1);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).w = i0;
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).n = Float.intBitsToFloat(i0);
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).o = Float.intBitsToFloat(i0);
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).p = Float.intBitsToFloat(i0);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).r = i1;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s = i1;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t = i1;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u = i1;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).v = i1;
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    i0 = ((api.android.view.MotionEvent) ev).getPointerId(i1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).activePointerId = i0;
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getX());
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).downX = Float.intBitsToFloat(i0);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getY());
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).downY = Float.intBitsToFloat(i0);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getX());
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastX = Float.intBitsToFloat(i0);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isDragging = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isVerticalDragging = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isBoundaryDragging = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).boundaryDirection = i1;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o0 == null) { block = 44; continue; }
                 case 43:
                     ((api.android.view.VelocityTracker) o0).recycle();
                 case 44:
                     o0 = api.android.view.VelocityTracker.obtain();
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker = o0;
                     if (o0 == null) { block = 46; continue; }
                 case 45:
-                    ((api.android.view.VelocityTracker) o0).addMovement(arg1);
+                    ((api.android.view.VelocityTracker) o0).addMovement(ev);
                 case 46:
                     return i1;
             }
@@ -1125,7 +1125,7 @@ public final class StoriesPagerContainer {
     }
 
     /** onTouchEvent(Landroid/view/MotionEvent;)Z */
-    public static int onTouchEvent(Object self, Object arg1) throws Throwable {
+    public static int onTouchEvent(Object self, Object event) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
         int block = 0;
@@ -1133,20 +1133,20 @@ public final class StoriesPagerContainer {
             switch (block) {
                 case 0:
                     o0 = "event";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).k;
+                    api.kotlin.jvm.internal.Intrinsics.g(event, o0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).disposed;
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    ((api.android.view.VelocityTracker) o0).addMovement(arg1);
+                    ((api.android.view.VelocityTracker) o0).addMovement(event);
                 case 4:
-                    i0 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    i0 = ((api.android.view.MotionEvent) event).getActionMasked();
                     i2 = 0;
                     o2 = null;
                     i3 = 3;
@@ -1160,66 +1160,66 @@ public final class StoriesPagerContainer {
                 case 7:
                     block = 43; continue;
                 case 8:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).r;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isDragging;
                     if (i0 == 0) { block = 10; continue; }
                 case 9:
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    i1 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).p);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getX());
+                    i1 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastX);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) - Float.intBitsToFloat(i1));
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).p = Float.intBitsToFloat(iA1);
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getX());
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastX = Float.intBitsToFloat(iA1);
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).p(Float.intBitsToFloat(i0));
                     block = 43; continue;
                 case 10:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isBoundaryDragging;
                     if (i0 == 0) { block = 12; continue; }
                 case 11:
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    i1 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).p);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getX());
+                    i1 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastX);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) - Float.intBitsToFloat(i1));
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).p = Float.intBitsToFloat(iA1);
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getX());
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastX = Float.intBitsToFloat(iA1);
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).o(Float.intBitsToFloat(i0));
                     block = 43; continue;
                 case 12:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isVerticalDragging;
                     if (i0 == 0) { block = 43; continue; }
                 case 13:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).w;
-                    i0 = ((api.android.view.MotionEvent) arg1).findPointerIndex(i0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).activePointerId;
+                    i0 = ((api.android.view.MotionEvent) event).findPointerIndex(i0);
                     if (i0 >= 0) { block = 15; continue; }
                 case 14:
                     return i4;
                 case 15:
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY(i0));
-                    i0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).q);
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getY(i0));
+                    i0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragStartY);
                     iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) - Float.intBitsToFloat(i0));
                     iA1 = Float.floatToRawIntBits(api.z7.l.b(Float.intBitsToFloat(iA1), Float.intBitsToFloat(i2)));
-                    i0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).x);
+                    i0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastVerticalTranslation);
                     i1 = 0x3e99999a;
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) * Float.intBitsToFloat(i1));
                     i1 = 0x3f333333;
                     iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) * Float.intBitsToFloat(i1));
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) + Float.intBitsToFloat(iA1));
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).x = Float.intBitsToFloat(i0);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastVerticalTranslation = Float.intBitsToFloat(i0);
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).q(Float.intBitsToFloat(i0));
                     block = 43; continue;
                 case 16:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).r;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isDragging;
                     i5 = 1000;
                     if (i0 == 0) { block = 25; continue; }
                 case 17:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o0 == null) { block = 19; continue; }
                 case 18:
                     ((api.android.view.VelocityTracker) o0).computeCurrentVelocity(i5);
                 case 19:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o0 == null) { block = 21; continue; }
                 case 20:
                     i2 = Float.floatToRawIntBits(((api.android.view.VelocityTracker) o0).getXVelocity());
                 case 21:
-                    iA1 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    iA1 = ((api.android.view.MotionEvent) event).getActionMasked();
                     if (iA1 != i3) { block = 23; continue; }
                 case 22:
                     iA1 = i4;
@@ -1228,23 +1228,23 @@ public final class StoriesPagerContainer {
                     iA1 = i1;
                 case 24:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).A(Float.intBitsToFloat(i2), iA1);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).r = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isDragging = i1;
                     block = 39; continue;
                 case 25:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isBoundaryDragging;
                     if (i0 == 0) { block = 34; continue; }
                 case 26:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o0 == null) { block = 28; continue; }
                 case 27:
                     ((api.android.view.VelocityTracker) o0).computeCurrentVelocity(i5);
                 case 28:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o0 == null) { block = 30; continue; }
                 case 29:
                     i2 = Float.floatToRawIntBits(((api.android.view.VelocityTracker) o0).getXVelocity());
                 case 30:
-                    iA1 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    iA1 = ((api.android.view.MotionEvent) event).getActionMasked();
                     if (iA1 != i3) { block = 32; continue; }
                 case 31:
                     iA1 = i4;
@@ -1253,13 +1253,13 @@ public final class StoriesPagerContainer {
                     iA1 = i1;
                 case 33:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).z(Float.intBitsToFloat(i2), iA1);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isBoundaryDragging = i1;
                     block = 39; continue;
                 case 34:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isVerticalDragging;
                     if (i0 == 0) { block = 39; continue; }
                 case 35:
-                    iA1 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    iA1 = ((api.android.view.MotionEvent) event).getActionMasked();
                     if (iA1 != i3) { block = 37; continue; }
                 case 36:
                     iA1 = i4;
@@ -1268,20 +1268,20 @@ public final class StoriesPagerContainer {
                     iA1 = i1;
                 case 38:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).C(iA1);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isVerticalDragging = i1;
                 case 39:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
-                    if (arg1 == null) { block = 41; continue; }
+                    event = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
+                    if (event == null) { block = 41; continue; }
                 case 40:
-                    ((api.android.view.VelocityTracker) arg1).recycle();
+                    ((api.android.view.VelocityTracker) event).recycle();
                 case 41:
                     iA1 = 0;
-                    arg1 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m = arg1;
-                    arg1 = ((api.android.view.View) self).getParent();
-                    if (arg1 == null) { block = 43; continue; }
+                    event = null;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker = event;
+                    event = ((api.android.view.View) self).getParent();
+                    if (event == null) { block = 43; continue; }
                 case 42:
-                    ((api.android.view.ViewParent) arg1).requestDisallowInterceptTouchEvent(i1);
+                    ((api.android.view.ViewParent) event).requestDisallowInterceptTouchEvent(i1);
                 case 43:
                     return i4;
             }
@@ -1289,27 +1289,27 @@ public final class StoriesPagerContainer {
     }
 
     /** p(F)V */
-    public static void p(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void p(Object self, float deltaX) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(deltaX);
         Object o0 = null, o1 = null, o3 = null;
         int i0 = 0, i2 = 0, i3 = 0, i4 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).i;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).adjacentPage;
                     if (o1 != null) { block = 4; continue; }
                 case 3:
                     return;
                 case 4:
                     i2 = Float.floatToRawIntBits(((api.android.view.View) o0).getTranslationX());
                     i2 = Float.floatToRawIntBits(Float.intBitsToFloat(i2) + Float.intBitsToFloat(bits1));
-                    bits1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u;
+                    bits1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection;
                     i3 = 0;
                     o3 = null;
                     i4 = -1;
@@ -1326,7 +1326,7 @@ public final class StoriesPagerContainer {
                     bits1 = Float.floatToRawIntBits(api.z7.l.i(Float.intBitsToFloat(i2), Float.intBitsToFloat(i3), Float.intBitsToFloat(bits1)));
                 case 7:
                     ((api.android.view.View) o0).setTranslationX(Float.intBitsToFloat(bits1));
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection;
                     if (i0 != i4) { block = 9; continue; }
                 case 8:
                     i0 = ((api.android.view.View) self).getWidth();
@@ -1345,8 +1345,8 @@ public final class StoriesPagerContainer {
     }
 
     /** q(F)V */
-    public static void q(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void q(Object self, float translationY) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(translationY);
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -1372,7 +1372,7 @@ public final class StoriesPagerContainer {
                     i3 = 0x3e99999a;
                     i1 = Float.floatToRawIntBits(api.z7.l.i(Float.intBitsToFloat(i1), Float.intBitsToFloat(i3), Float.intBitsToFloat(i2)));
                     ((api.android.view.View) self).setAlpha(Float.intBitsToFloat(i1));
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (o1 == null) { block = 5; continue; }
                 case 4:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o1).g(Float.intBitsToFloat(bits1), Float.intBitsToFloat(i0));
@@ -1383,7 +1383,7 @@ public final class StoriesPagerContainer {
     }
 
     /** r(IFZ)V */
-    public static void r(Object self, int arg1, float arg2, int arg3) throws Throwable {
+    public static void r(Object self, int direction, float arg2, int canDrag) throws Throwable {
         int bits2 = Float.floatToRawIntBits(arg2);
         Object o0 = null, oA1 = null, oA2 = null;
         int i0 = 0, i1 = 0;
@@ -1392,28 +1392,28 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).r = arg3;
-                    i0 = arg3 ^ 1;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isDragging = canDrag;
+                    i0 = canDrag ^ 1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).isBoundaryDragging = i0;
                     i0 = 0;
                     o0 = null;
-                    if (arg3 == 0) { block = 2; continue; }
+                    if (canDrag == 0) { block = 2; continue; }
                 case 1:
-                    i1 = arg1;
+                    i1 = direction;
                     block = 3; continue;
                 case 2:
                     i1 = i0;
                 case 3:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u = i1;
-                    if (arg3 == 0) { block = 5; continue; }
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection = i1;
+                    if (canDrag == 0) { block = 5; continue; }
                 case 4:
                     block = 6; continue;
                 case 5:
-                    i0 = arg1;
+                    i0 = direction;
                 case 6:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).v = i0;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).p = Float.intBitsToFloat(bits2);
-                    if (arg3 == 0) { block = 8; continue; }
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).boundaryDirection = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastX = Float.intBitsToFloat(bits2);
+                    if (canDrag == 0) { block = 8; continue; }
                 case 7:
                     oA2 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$b.Horizontal;
                     block = 9; continue;
@@ -1421,20 +1421,20 @@ public final class StoriesPagerContainer {
                     oA2 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$b.Boundary;
                 case 9:
                     l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).s(oA2);
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (oA2 == null) { block = 11; continue; }
                 case 10:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) oA2).f(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) oA2).f(direction);
                 case 11:
-                    l2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+                    l2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
                     bits2 = Long.compare(l0, l2);
                     if (bits2 == 0) { block = 13; continue; }
                 case 12:
                     return;
                 case 13:
-                    if (arg3 == 0) { block = 15; continue; }
+                    if (canDrag == 0) { block = 15; continue; }
                 case 14:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).D(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).D(direction);
                 case 15:
                     oA1 = ((api.android.view.View) self).getParent();
                     if (oA1 == null) { block = 17; continue; }
@@ -1448,38 +1448,38 @@ public final class StoriesPagerContainer {
     }
 
     /** s(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer$b;)J */
-    public static long s(Object self, Object arg1) throws Throwable {
+    public static long s(Object self, Object type) throws Throwable {
         long l0 = 0L, l2 = 0L;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).A = arg1;
-        l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interaction = type;
+        l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
         l2 = 1L;
         l0 = l0 + l2;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B = l0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration = l0;
         return l0;
     }
 
     /** setHasNext(Z)V */
-    public static void setHasNext(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).D = arg1;
+    public static void setHasNext(Object self, int has) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).hasNext = has;
         return;
     }
 
     /** setHasPrev(Z)V */
-    public static void setHasPrev(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).C = arg1;
+    public static void setHasPrev(Object self, int has) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).hasPrev = has;
         return;
     }
 
     /** setListener(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesPagerContainer$c;)V */
-    public static void setListener(Object self, Object arg1) throws Throwable {
+    public static void setListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
         i0 = 0;
         o0 = null;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).k = i0;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j = arg1;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).disposed = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener = listener;
         return;
     }
 
@@ -1491,14 +1491,14 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).A;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interaction;
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B();
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).y;
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).z;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).settleAnimator;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).verticalSettleAnimator;
                     i3 = 0;
                     o3 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).y = o3;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).z = o3;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).settleAnimator = o3;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).verticalSettleAnimator = o3;
                     if (o1 == null) { block = 2; continue; }
                 case 1:
                     ((api.android.animation.ValueAnimator) o1).cancel();
@@ -1523,22 +1523,22 @@ public final class StoriesPagerContainer {
                 case 11:
                     ((api.android.animation.Animator) o2).removeAllListeners();
                 case 12:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker;
                     if (o1 == null) { block = 14; continue; }
                 case 13:
                     ((api.android.view.VelocityTracker) o1).recycle();
                 case 14:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).m = o3;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).velocityTracker = o3;
                     i1 = -1;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).w = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).activePointerId = i1;
                     i2 = 0;
                     o2 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).v = i2;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).boundaryDirection = i2;
                     i3 = 0;
                     o3 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).x = Float.intBitsToFloat(i3);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).lastVerticalTranslation = Float.intBitsToFloat(i3);
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).E();
-                    o4 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).e;
+                    o4 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).currentPage;
                     i5 = 0x3f800000;
                     if (o4 != null) { block = 16; continue; }
                 case 15:
@@ -1572,13 +1572,13 @@ public final class StoriesPagerContainer {
                 case 25:
                     block = 30; continue;
                 case 26:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (o0 == null) { block = 30; continue; }
                 case 27:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o0).d(i2);
                     block = 30; continue;
                 case 28:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (o0 == null) { block = 30; continue; }
                 case 29:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o0).e();
@@ -1596,14 +1596,14 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).y;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).settleAnimator;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     ((api.android.animation.ValueAnimator) o0).cancel();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).y = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).settleAnimator = o0;
                     return;
             }
         }
@@ -1618,7 +1618,7 @@ public final class StoriesPagerContainer {
                 case 0:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B();
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).E();
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o0).e();
@@ -1636,14 +1636,14 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).z;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).verticalSettleAnimator;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     ((api.android.animation.ValueAnimator) o0).cancel();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).z = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).verticalSettleAnimator = o0;
                     return;
             }
         }
@@ -1657,10 +1657,10 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).u;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).dragDirection;
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B();
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).E();
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (o1 == null) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o1).a(i0);
@@ -1675,17 +1675,17 @@ public final class StoriesPagerContainer {
         Object o0 = null;
         int i0 = 0;
         i0 = 1;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).k = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).disposed = i0;
         ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).t();
         i0 = 0;
         o0 = null;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener = o0;
         return;
     }
 
     /** z(FZ)V */
-    public static void z(Object self, float arg1, int arg2) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void z(Object self, float velocityX, int cancelled) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(velocityX);
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0, i1 = 0;
         long l0 = 0L, lA1 = 0L;
@@ -1693,21 +1693,21 @@ public final class StoriesPagerContainer {
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg2 != 0) { block = 6; continue; }
+                    if (cancelled != 0) { block = 6; continue; }
                 case 1:
-                    arg2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).v;
+                    cancelled = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).boundaryDirection;
                     i0 = -1;
                     i1 = 1;
-                    if (arg2 != i0) { block = 3; continue; }
+                    if (cancelled != i0) { block = 3; continue; }
                 case 2:
                     i0 = -1001914368;
                     i0 = bridge.Runtime.cmpg(Float.intBitsToFloat(bits1), Float.intBitsToFloat(i0));
                     if (i0 < 0) { block = 7; continue; }
                 case 3:
-                    if (arg2 != i1) { block = 6; continue; }
+                    if (cancelled != i1) { block = 6; continue; }
                 case 4:
-                    arg2 = 0x44480000;
-                    bits1 = bridge.Runtime.cmpl(Float.intBitsToFloat(bits1), Float.intBitsToFloat(arg2));
+                    cancelled = 0x44480000;
+                    bits1 = bridge.Runtime.cmpl(Float.intBitsToFloat(bits1), Float.intBitsToFloat(cancelled));
                     if (bits1 <= 0) { block = 6; continue; }
                 case 5:
                     block = 7; continue;
@@ -1715,16 +1715,16 @@ public final class StoriesPagerContainer {
                     i1 = 0;
                     o1 = null;
                 case 7:
-                    lA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+                    lA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
                     if (i1 == 0) { block = 10; continue; }
                 case 8:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).j;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).listener;
                     if (o0 == null) { block = 10; continue; }
                 case 9:
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).v;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).boundaryDirection;
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer$c) o0).c(i1);
                 case 10:
-                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).B;
+                    l0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesPagerContainer) self).interactionGeneration;
                     bits1 = Long.compare(lA1, l0);
                     if (bits1 == 0) { block = 12; continue; }
                 case 11:

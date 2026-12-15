@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.AppLocalesStorageHelper */
+/** AppLocalesStorageHelper.java (androidx.core.app.AppLocalesStorageHelper) */
 public final class AppLocalesStorageHelper {
     public static final String APPLICATION_LOCALES_RECORD_FILE = "androidx.appcompat.app.AppCompatDelegate.application_locales_record_file";
     public static final boolean DEBUG = false;
@@ -125,7 +125,7 @@ public final class AppLocalesStorageHelper {
                     try {
                         o1 = "AppLocalesStorageHelper";
                         o2 = "Storing App Locales : Failed to persist app-locales in storage ";
-                        api.io.sentry.android.core.w0.g(o1, o2, arg2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.g(o1, o2, arg2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
@@ -169,7 +169,7 @@ public final class AppLocalesStorageHelper {
                         o1 = "androidx.appcompat.app.AppCompatDelegate.application_locales_record_file";
                         o1 = new api.java.lang.Object[] {(api.java.lang.Object) o1};
                         arg2 = api.java.lang.String.format(arg2, o1);
-                        api.io.sentry.android.core.w0.f(arg1, arg2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, arg2);
                         bridge.Runtime.unlock(o0);
                         return;
                     } catch (Throwable error) {
@@ -397,7 +397,7 @@ public final class AppLocalesStorageHelper {
                     try {
                         o3 = "AppLocalesStorageHelper";
                         o4 = "Reading app Locales : Unable to parse through file :androidx.appcompat.app.AppCompatDelegate.application_locales_record_file";
-                        api.io.sentry.android.core.w0.f(o3, o4);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o4);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;

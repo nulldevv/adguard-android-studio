@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.FloatingActionButtonImpl$3 */
+/** FloatingActionButtonImpl.java (com.google.android.material.floatingactionbutton.FloatingActionButtonImpl$3) */
 public final class FloatingActionButtonImpl$3 {
     /** Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl; */
     public Object this$0;

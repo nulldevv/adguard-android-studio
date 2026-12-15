@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b */
+/** HttpsExclusionsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b) */
 public final class HttpsExclusionsFragment$k$b {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class HttpsExclusionsFragment$k$b {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class HttpsExclusionsFragment$k$b {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -34,10 +34,10 @@ public final class HttpsExclusionsFragment$k$b {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b) self).e;
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.S2.a$a.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.S2.HttpsExclusionsViewModel$a.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -46,15 +46,15 @@ public final class HttpsExclusionsFragment$k$b {
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment.J(o1);
                     if (o1 == null) { block = 4; continue; }
                 case 3:
-                    ((api.A2.b) o1).c();
+                    ((api.A2.TransitiveWarningHandler) o1).c();
                 case 4:
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a.$allocate();
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b) self).i;
-                    o3 = ((api.S2.a$a) o0).c();
+                    o3 = ((api.S2.HttpsExclusionsViewModel$a) o0).getExclusionsMode();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a) o1).$init(o2, o3);
                     ((api.java.util.List) arg1).add(o1);
-                    o1 = ((api.S2.a$a) o0).b();
-                    o2 = ((api.S2.a$a) o0).f();
+                    o1 = ((api.S2.HttpsExclusionsViewModel$a) o0).getCustomRulesList();
+                    o2 = ((api.S2.HttpsExclusionsViewModel$a) o0).getRulesList();
                     o1 = api.f7.q.H0(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$k$b) self).i;
                     o3 = api.java.util.ArrayList.$allocate();
@@ -67,10 +67,10 @@ public final class HttpsExclusionsFragment$k$b {
                     if (i4 == 0) { block = 7; continue; }
                 case 6:
                     o4 = ((api.java.util.Iterator) o1).next();
-                    o4 = bridge.Runtime.cast(o4, api.S2.a$b.class);
-                    o5 = ((api.S2.a$b) o4).b();
-                    i6 = ((api.S2.a$b) o4).a();
-                    i4 = ((api.S2.a$b) o4).c();
+                    o4 = bridge.Runtime.cast(o4, api.S2.HttpsExclusionsViewModel$b.class);
+                    o5 = ((api.S2.HttpsExclusionsViewModel$b) o4).b();
+                    i6 = ((api.S2.HttpsExclusionsViewModel$b) o4).a();
+                    i4 = ((api.S2.HttpsExclusionsViewModel$b) o4).c();
                     o4 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment.D(o2, o0, o5, i6, i4);
                     ((api.java.util.Collection) o3).add(o4);
                     block = 5; continue;

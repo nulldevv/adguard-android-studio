@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationChannelGroupCompat */
+/** NotificationChannelGroupCompat.java (androidx.core.app.NotificationChannelGroupCompat) */
 public final class NotificationChannelGroupCompat {
     public boolean mBlocked;
     /** Ljava/util/List; */

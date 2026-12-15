@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.KeyPositionBase */
+/** KeyPositionBase.java (androidx.constraintlayout.motion.widget.KeyPositionBase) */
 public abstract class KeyPositionBase {
     public static final float SELECTION_SLOPE = 0x1.4000000000000p+4f;
     public int mCurveFit;

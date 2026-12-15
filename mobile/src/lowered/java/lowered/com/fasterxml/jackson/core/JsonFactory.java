@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonFactory */
+/** JsonFactory.java (com.fasterxml.jackson.core.JsonFactory) */
 public final class JsonFactory {
     public static final int DEFAULT_FACTORY_FEATURE_FLAGS = 0;
     public static final int DEFAULT_GENERATOR_FEATURE_FLAGS = 0;
@@ -759,7 +759,7 @@ public final class JsonFactory {
                 case 0:
                     o0 = api.java.io.FileOutputStream.$allocate();
                     ((api.java.io.FileOutputStream) o0).$init(arg1);
-                    arg1 = api.io.sentry.instrumentation.file.l$b.a(o0, arg1);
+                    arg1 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.a(o0, arg1);
                     i0 = 1;
                     o0 = ((api.com.fasterxml.jackson.core.JsonFactory) self)._createContext(arg1, i0);
                     ((api.com.fasterxml.jackson.core.io.IOContext) o0).setEncoding(arg2);
@@ -925,7 +925,7 @@ public final class JsonFactory {
         o0 = ((api.com.fasterxml.jackson.core.JsonFactory) self)._createContext(arg1, i0);
         o1 = api.java.io.FileInputStream.$allocate();
         ((api.java.io.FileInputStream) o1).$init(arg1);
-        arg1 = api.io.sentry.instrumentation.file.h$b.a(o1, arg1);
+        arg1 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o1, arg1);
         arg1 = ((api.com.fasterxml.jackson.core.JsonFactory) self)._decorate$4(arg1, o0);
         arg1 = ((api.com.fasterxml.jackson.core.JsonFactory) self)._createParser$2(arg1, o0);
         return arg1;

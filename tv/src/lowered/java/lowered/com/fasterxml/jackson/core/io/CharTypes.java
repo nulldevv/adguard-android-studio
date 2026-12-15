@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.io;
 
-/** com.fasterxml.jackson.core.io.CharTypes */
+/** CharTypes.java (com.fasterxml.jackson.core.io.CharTypes) */
 public final class CharTypes {
     /** [B */
     public static byte[] HB;

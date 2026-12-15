@@ -1,33 +1,33 @@
 package lowered.com.adguard.android.ui.fragment.low_level;
 
-/** com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment */
+/** LowLevelPreferencesBlockingModeDetailsFragment.kt (com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) */
 public final class LowLevelPreferencesBlockingModeDetailsFragment {
     /** Le7/g; */
     public Object m;
     /** LN4/Q; */
-    public Object n;
-    public String o;
-    public String p;
+    public Object recyclerAssistant;
+    public String ipv4InputText;
+    public String ipv6InputText;
     /** LA2/b; */
-    public Object q;
+    public Object transitiveWarningHandler;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.P1.j) self).$init();
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$p.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$p) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$q.$allocate();
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$q) o2).$init(self);
-        o3 = api.e7.k.NONE;
+        o3 = api.e7.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$r.$allocate();
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$r) o4).$init(o2);
         o2 = api.e7.h.a(o3, o4);
-        o3 = api.P2.a.class;
-        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o3 = api.P2.LowLevelPreferencesBlockingModeViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$s.$allocate();
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$s) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$t.$allocate();
@@ -53,19 +53,19 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
 
     /** D(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;)Ljava/lang/String; */
     public static Object D(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).o;
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).ipv4InputText;
         return arg1;
     }
 
     /** E(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;)Ljava/lang/String; */
     public static Object E(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).p;
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).ipv6InputText;
         return arg1;
     }
 
     /** F(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;)LN4/Q; */
     public static Object F(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).n;
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).recyclerAssistant;
         return arg1;
     }
 
@@ -77,31 +77,31 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
 
     /** H(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;)LA2/b; */
     public static Object H(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).q;
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).transitiveWarningHandler;
         return arg1;
     }
 
     /** I(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;)LP2/a; */
     public static Object I(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).S();
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).getVm();
         return arg1;
     }
 
     /** J(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;Ljava/lang/String;)V */
     public static void J(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).o = arg2;
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).ipv4InputText = arg2;
         return;
     }
 
     /** K(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;Ljava/lang/String;)V */
     public static void K(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).p = arg2;
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).ipv6InputText = arg2;
         return;
     }
 
     /** L(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBlockingModeDetailsFragment;LN4/Q;)V */
     public static void L(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).n = arg2;
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) arg1).recyclerAssistant = arg2;
         return;
     }
 
@@ -130,8 +130,8 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                 case 1:
                     o1 = "blocking_mode_type";
                     i0 = ((api.android.os.BaseBundle) o0).getInt(o1);
-                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).S();
-                    o0 = ((api.P2.a) o1).l(i0);
+                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).getVm();
+                    o0 = ((api.P2.LowLevelPreferencesBlockingModeViewModel) o1).l(i0);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -162,8 +162,8 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     iA1 = api.e.l.Cn;
                     block = 5; continue;
                 case 3:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 4:
                     iA1 = api.e.l.xn;
@@ -193,8 +193,8 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     iA1 = api.e.l.Dn;
                     block = 5; continue;
                 case 3:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 4:
                     iA1 = api.e.l.yn;
@@ -230,26 +230,26 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                 case 4:
                     iA1 = api.e.l.Im;
                     arg1 = ((api.android.content.Context) arg2).getString(iA1);
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
                     block = 9; continue;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 6:
                     iA1 = api.e.l.Om;
                     arg1 = ((api.android.content.Context) arg2).getString(iA1);
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
                     block = 9; continue;
                 case 7:
                     iA1 = api.e.l.Km;
                     arg1 = ((api.android.content.Context) arg2).getString(iA1);
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
                     block = 9; continue;
                 case 8:
                     iA1 = api.e.l.Lm;
                     arg1 = ((api.android.content.Context) arg2).getString(iA1);
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
                 case 9:
                     return arg1;
             }
@@ -257,29 +257,29 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
     }
 
     /** S()LP2/a; */
-    public static Object S(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).m;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.P2.a.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.P2.LowLevelPreferencesBlockingModeViewModel.class);
         return o0;
     }
 
     /** T(Landroid/view/View;LC5/b;)LN4/Q; */
-    public static Object T(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object T(Object self, Object view, Object configurationHolder) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, o5 = null;
         int i1 = 0, i2 = 0, i4 = 0, i5 = 0;
         i1 = api.e.f.U7;
         o3 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$g.$allocate();
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$g) o3).$init(arg2, self, arg1);
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$g) o3).$init(configurationHolder, self, view);
         i4 = 4;
         i5 = 0;
         o5 = null;
         i2 = 0;
         o2 = null;
-        o0 = arg1;
-        arg1 = api.N4.K.c(o0, i1, o2, o3, i4, o5);
-        return arg1;
+        o0 = view;
+        view = api.N4.LinearRecyclerPackager$K.c(o0, i1, o2, o3, i4, o5);
+        return view;
     }
 
     /** U(Landroid/view/View;LC5/b;)V */
@@ -293,7 +293,7 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     o0 = self;
                     o1 = arg1;
                     o2 = arg2;
-                    o3 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) o0).q;
+                    o3 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) o0).transitiveWarningHandler;
                     if (o3 == null) { block = 2; continue; }
                 case 1:
                     return;
@@ -306,15 +306,15 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     if (o3 != null) { block = 4; continue; }
                 case 3:
                     i1 = 3;
-                    api.com.adguard.mobile.multikit.common.ui.extension.i.b(o0, i4, o5, i1, o5);
+                    api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.b(o0, i4, o5, i1, o5);
                     return;
                 case 4:
                     o10 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$h.$allocate();
                     ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$h) o10).$init(o1);
-                    o9 = api.A2.a.$allocate();
+                    o9 = api.A2.TransitiveWarningBundle.$allocate();
                     o6 = ((api.android.view.View) arg1).getContext();
                     o7 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
                     i8 = api.e.l.ym;
                     o11 = new api.java.lang.Object[i4];
                     i15 = 63;
@@ -354,10 +354,10 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     i8 = i15;
                     o15 = o3;
                     o16 = o6;
-                    ((api.A2.a) o11).$init(o12, o13, o14, o15, o16, o17, o18, i19, i20, i21, i22, o23);
-                    o3 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o11).$init(o12, o13, o14, o15, o16, o17, o18, i19, i20, i21, i22, o23);
+                    o3 = api.A2.TransitiveWarningBundle.$allocate();
                     o6 = ((api.android.view.View) arg1).getContext();
-                    api.kotlin.jvm.internal.p.f(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
                     i11 = api.e.l.Em;
                     o12 = new api.java.lang.Object[i4];
                     if (i11 != 0) { block = 9; continue; }
@@ -396,10 +396,10 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     o27 = o6;
                     o28 = o11;
                     o29 = o12;
-                    ((api.A2.a) o24).$init(o25, o26, o27, o28, o29, o30, o31, i32, i33, i34, i35, o36);
-                    o15 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o24).$init(o25, o26, o27, o28, o29, o30, o31, i32, i33, i34, i35, o36);
+                    o15 = api.A2.TransitiveWarningBundle.$allocate();
                     o6 = ((api.android.view.View) arg1).getContext();
-                    api.kotlin.jvm.internal.p.f(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
                     i7 = api.e.l.Cm;
                     o11 = new api.java.lang.Object[i4];
                     if (i7 != 0) { block = 12; continue; }
@@ -435,28 +435,28 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     o9 = o10;
                     o5 = o15;
                     i15 = i2;
-                    ((api.A2.a) o6).$init(o7, o8, o9, o10, o11, o12, o13, i14, i15, i16, i17, o18);
-                    o2 = new api.A2.a[] {(api.A2.a) o4, (api.A2.a) o3, (api.A2.a) o5};
+                    ((api.A2.TransitiveWarningBundle) o6).$init(o7, o8, o9, o10, o11, o12, o13, i14, i15, i16, i17, o18);
+                    o2 = new api.A2.TransitiveWarningBundle[] {(api.A2.TransitiveWarningBundle) o4, (api.A2.TransitiveWarningBundle) o3, (api.A2.TransitiveWarningBundle) o5};
                     o2 = api.f7.q.p(o2);
-                    o3 = api.A2.b.$allocate();
-                    ((api.A2.b) o3).$init(o1, o2);
-                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) o0).q = o3;
+                    o3 = api.A2.TransitiveWarningHandler.$allocate();
+                    ((api.A2.TransitiveWarningHandler) o3).$init(o1, o2);
+                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) o0).transitiveWarningHandler = o3;
                     return;
             }
         }
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.D1;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onDestroyView()V */
@@ -468,26 +468,26 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
             switch (block) {
                 case 0:
                     ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
-                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).q;
+                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).transitiveWarningHandler;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.A2.b) o0).b();
+                    ((api.A2.TransitiveWarningHandler) o0).b();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).q = o0;
-                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).n = o0;
-                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).o;
+                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).transitiveWarningHandler = o0;
+                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).recyclerAssistant = o0;
+                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).ipv4InputText;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).S();
-                    ((api.P2.a) o1).n(o0);
+                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).getVm();
+                    ((api.P2.LowLevelPreferencesBlockingModeViewModel) o1).n(o0);
                 case 4:
-                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).p;
+                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).ipv6InputText;
                     if (o0 == null) { block = 6; continue; }
                 case 5:
-                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).S();
-                    ((api.P2.a) o1).o(o0);
+                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).getVm();
+                    ((api.P2.LowLevelPreferencesBlockingModeViewModel) o1).o(o0);
                 case 6:
                     return;
             }
@@ -511,32 +511,32 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment {
                     i1 = 3;
                     i2 = 0;
                     o2 = null;
-                    api.com.adguard.mobile.multikit.common.ui.extension.i.b(self, i0, o2, i1, o2);
+                    api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.b(self, i0, o2, i1, o2);
                     return;
                 case 2:
-                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).S();
-                    ((api.P2.a) o1).i(o0);
+                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).getVm();
+                    ((api.P2.LowLevelPreferencesBlockingModeViewModel) o1).i(o0);
                     return;
             }
         }
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.P1.j) self).$parent$onViewCreated(arg1, arg2);
-        arg2 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).S();
-        arg2 = ((api.P2.a) arg2).g();
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
+        savedInstanceState = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment) self).getVm();
+        savedInstanceState = ((api.P2.LowLevelPreferencesBlockingModeViewModel) savedInstanceState).getConfigurationLiveData();
         o0 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o1 = "getViewLifecycleOwner(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o1 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$e.$allocate();
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$e) o1).$init(self, arg1);
-        arg1 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$f.$allocate();
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$f) arg1).$init(o1);
-        ((api.g5.l) arg2).observe(o0, arg1);
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$e) o1).$init(self, view);
+        view = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$f.$allocate();
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$f) view).$init(o1);
+        ((api.g5.RealTimeLiveData) savedInstanceState).observe(o0, view);
         return;
     }
 }

@@ -1,79 +1,79 @@
 package lowered.com.adguard.android.ui.fragment.low_level;
 
-/** com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment */
+/** LowLevelPreferencesBootstrapUpstreamsDetailsFragment.kt (com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) */
 public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
     /** Le7/g; */
     public Object m;
     /** LN4/Q; */
-    public Object n;
-    public String o;
+    public Object recyclerAssistant;
+    public String inputText;
     /** LA2/b; */
-    public Object p;
+    public Object transitiveWarningHandler;
     /** Lg5/q; */
-    public Object q;
+    public Object softInputModeAssistant;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.P1.j) self).$init();
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$o.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$o) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$p.$allocate();
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$p) o2).$init(self);
-        o3 = api.e7.k.NONE;
+        o3 = api.e7.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$q.$allocate();
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$q) o4).$init(o2);
         o2 = api.e7.h.a(o3, o4);
-        o3 = api.P2.b.class;
-        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o3 = api.P2.LowLevelPreferencesBootstrapUpstreamsViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$r.$allocate();
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$r) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$s.$allocate();
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$s) o5).$init(o1, o2);
         o0 = api.androidx.fragment.app.FragmentViewModelLazyKt.createViewModelLazy(self, o3, o4, o5, o0);
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).m = o0;
-        o0 = api.g5.q.$allocate();
-        ((api.g5.q) o0).$init(self);
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).q = o0;
+        o0 = api.g5.SoftInputModeAssistant.$allocate();
+        ((api.g5.SoftInputModeAssistant) o0).$init(self);
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).softInputModeAssistant = o0;
         return;
     }
 
     /** B(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBootstrapUpstreamsDetailsFragment;)Ljava/lang/String; */
     public static Object B(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).o;
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).inputText;
         return arg1;
     }
 
     /** C(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBootstrapUpstreamsDetailsFragment;)LN4/Q; */
     public static Object C(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).n;
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).recyclerAssistant;
         return arg1;
     }
 
     /** D(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBootstrapUpstreamsDetailsFragment;)LA2/b; */
     public static Object D(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).p;
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).transitiveWarningHandler;
         return arg1;
     }
 
     /** E(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBootstrapUpstreamsDetailsFragment;)LP2/b; */
     public static Object E(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).J();
+        arg1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).getVm();
         return arg1;
     }
 
     /** F(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBootstrapUpstreamsDetailsFragment;Ljava/lang/String;)V */
     public static void F(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).o = arg2;
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).inputText = arg2;
         return;
     }
 
     /** G(Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBootstrapUpstreamsDetailsFragment;LN4/Q;)V */
     public static void G(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).n = arg2;
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) arg1).recyclerAssistant = arg2;
         return;
     }
 
@@ -90,20 +90,20 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
     }
 
     /** K(Landroid/view/View;LC5/b;)LN4/Q; */
-    public static Object K(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object K(Object self, Object view, Object configurationHolder) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, o5 = null;
         int i1 = 0, i2 = 0, i4 = 0, i5 = 0;
         i1 = api.e.f.U7;
         o3 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$f.$allocate();
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$f) o3).$init(arg2, self);
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$f) o3).$init(configurationHolder, self);
         i4 = 4;
         i5 = 0;
         o5 = null;
         i2 = 0;
         o2 = null;
-        o0 = arg1;
-        arg1 = api.N4.K.c(o0, i1, o2, o3, i4, o5);
-        return arg1;
+        o0 = view;
+        view = api.N4.LinearRecyclerPackager$K.c(o0, i1, o2, o3, i4, o5);
+        return view;
     }
 
     /** L(Landroid/view/View;LC5/b;)V */
@@ -117,17 +117,17 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
                     o0 = self;
                     o1 = arg1;
                     o2 = arg2;
-                    o3 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) o0).p;
+                    o3 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) o0).transitiveWarningHandler;
                     if (o3 == null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     o8 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$g.$allocate();
                     ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$g) o8).$init(o1);
-                    o3 = api.A2.a.$allocate();
+                    o3 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.android.view.View) arg1).getContext();
                     o5 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     i6 = api.e.l.ym;
                     i7 = 0;
                     o7 = null;
@@ -170,10 +170,10 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
                     o9 = o3;
                     i6 = i15;
                     o15 = o4;
-                    ((api.A2.a) o9).$init(o10, o11, o12, o13, o14, o15, o16, i17, i18, i19, i20, o21);
-                    o15 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o9).$init(o10, o11, o12, o13, o14, o15, o16, i17, i18, i19, i20, o21);
+                    o15 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.android.view.View) arg1).getContext();
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     i9 = api.e.l.Em;
                     o10 = new api.java.lang.Object[i7];
                     if (i9 != 0) { block = 7; continue; }
@@ -212,10 +212,10 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
                     o26 = o4;
                     o27 = o9;
                     o28 = o10;
-                    ((api.A2.a) o23).$init(o24, o25, o26, o27, o28, o29, o30, i31, i32, i33, i34, o35);
-                    o14 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o23).$init(o24, o25, o26, o27, o28, o29, o30, i31, i32, i33, i34, o35);
+                    o14 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.android.view.View) arg1).getContext();
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     i5 = api.e.l.Cm;
                     o9 = new api.java.lang.Object[i7];
                     if (i5 != 0) { block = 10; continue; }
@@ -252,39 +252,39 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
                     i14 = i17;
                     o37 = o15;
                     i15 = i2;
-                    ((api.A2.a) o4).$init(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
+                    ((api.A2.TransitiveWarningBundle) o4).$init(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
                     o4 = o36;
                     o2 = o37;
-                    o2 = new api.A2.a[] {(api.A2.a) o3, (api.A2.a) o2, (api.A2.a) o4};
+                    o2 = new api.A2.TransitiveWarningBundle[] {(api.A2.TransitiveWarningBundle) o3, (api.A2.TransitiveWarningBundle) o2, (api.A2.TransitiveWarningBundle) o4};
                     o2 = api.f7.q.p(o2);
-                    o3 = api.A2.b.$allocate();
-                    ((api.A2.b) o3).$init(o1, o2);
-                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) o0).p = o3;
+                    o3 = api.A2.TransitiveWarningHandler.$allocate();
+                    ((api.A2.TransitiveWarningHandler) o3).$init(o1, o2);
+                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) o0).transitiveWarningHandler = o3;
                     return;
             }
         }
     }
 
     /** J()LP2/b; */
-    public static Object J(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).m;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.P2.b.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.P2.LowLevelPreferencesBootstrapUpstreamsViewModel.class);
         return o0;
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.E1;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onDestroyView()V */
@@ -296,18 +296,18 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
             switch (block) {
                 case 0:
                     ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
-                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).p;
+                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).transitiveWarningHandler;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.A2.b) o0).b();
+                    ((api.A2.TransitiveWarningHandler) o0).b();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).p = o0;
-                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).n = o0;
-                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).J();
-                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).o;
-                    ((api.P2.b) o0).j(o1);
+                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).transitiveWarningHandler = o0;
+                    ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).recyclerAssistant = o0;
+                    o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).getVm();
+                    o1 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).inputText;
+                    ((api.P2.LowLevelPreferencesBootstrapUpstreamsViewModel) o0).j(o1);
                     return;
             }
         }
@@ -317,8 +317,8 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
     public static void onPause(Object self) throws Throwable {
         Object o0 = null;
         ((api.androidx.fragment.app.Fragment) self).$parent$onPause();
-        o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).q;
-        ((api.g5.q) o0).p();
+        o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).softInputModeAssistant;
+        ((api.g5.SoftInputModeAssistant) o0).p();
         return;
     }
 
@@ -326,34 +326,34 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment {
     public static void onResume(Object self) throws Throwable {
         Object o0 = null;
         ((api.androidx.fragment.app.Fragment) self).$parent$onResume();
-        o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).J();
-        ((api.P2.b) o0).g();
-        o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).q;
-        ((api.g5.q) o0).k();
+        o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).getVm();
+        ((api.P2.LowLevelPreferencesBootstrapUpstreamsViewModel) o0).g();
+        o0 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).softInputModeAssistant;
+        ((api.g5.SoftInputModeAssistant) o0).k();
         return;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.P1.j) self).$parent$onViewCreated(arg1, arg2);
-        arg2 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).q;
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
+        savedInstanceState = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).softInputModeAssistant;
         i0 = api.e.f.U7;
-        o0 = ((api.android.view.View) arg1).findViewById(i0);
-        ((api.g5.q) arg2).q(o0);
-        arg2 = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).J();
-        arg2 = ((api.P2.b) arg2).e();
+        o0 = ((api.android.view.View) view).findViewById(i0);
+        ((api.g5.SoftInputModeAssistant) savedInstanceState).q(o0);
+        savedInstanceState = ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment) self).getVm();
+        savedInstanceState = ((api.P2.LowLevelPreferencesBootstrapUpstreamsViewModel) savedInstanceState).getConfigurationLiveData();
         o0 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o1 = "getViewLifecycleOwner(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o1 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$d.$allocate();
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$d) o1).$init(self, arg1);
-        arg1 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$e.$allocate();
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$e) arg1).$init(o1);
-        ((api.g5.l) arg2).observe(o0, arg1);
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$d) o1).$init(self, view);
+        view = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$e.$allocate();
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$e) view).$init(o1);
+        ((api.g5.RealTimeLiveData) savedInstanceState).observe(o0, view);
         return;
     }
 }

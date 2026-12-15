@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomnavigation;
 
-/** com.google.android.material.bottomnavigation.BottomNavigationView */
+/** BottomNavigationView.java (com.google.android.material.bottomnavigation.BottomNavigationView) */
 public final class BottomNavigationView {
     public static final int MAX_ITEM_COUNT = 5;
 

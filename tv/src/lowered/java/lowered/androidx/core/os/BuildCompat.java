@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.BuildCompat */
+/** BuildCompat.kt (androidx.core.os.BuildCompat) */
 public final class BuildCompat {
     public static int AD_SERVICES_EXTENSION_INT;
     /** Landroidx/core/os/BuildCompat; */
@@ -107,7 +107,7 @@ public final class BuildCompat {
     }
 
     /** isAtLeastPreReleaseCodename(Ljava/lang/String;Ljava/lang/String;)Z */
-    public static int isAtLeastPreReleaseCodename(Object arg1, Object arg2) throws Throwable {
+    public static int isAtLeastPreReleaseCodename(Object codename, Object buildCodename) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA0 = 0;
         int block = 0;
@@ -115,11 +115,11 @@ public final class BuildCompat {
             switch (block) {
                 case 0:
                     o0 = "codename";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(codename, o0);
                     o0 = "buildCodename";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(buildCodename, o0);
                     o0 = "REL";
-                    i0 = api.kotlin.jvm.internal.p.a(o0, arg2);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, buildCodename);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 2; continue; }
@@ -127,12 +127,12 @@ public final class BuildCompat {
                     return i1;
                 case 2:
                     o0 = api.java.util.Locale.ROOT;
-                    arg2 = ((api.java.lang.String) arg2).toUpperCase(o0);
+                    buildCodename = ((api.java.lang.String) buildCodename).toUpperCase(o0);
                     o2 = "this as java.lang.String).toUpperCase(Locale.ROOT)";
-                    api.kotlin.jvm.internal.p.e(arg2, o2);
-                    arg1 = ((api.java.lang.String) arg1).toUpperCase(o0);
-                    api.kotlin.jvm.internal.p.e(arg1, o2);
-                    iA0 = ((api.java.lang.String) arg2).compareTo(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.e(buildCodename, o2);
+                    codename = ((api.java.lang.String) codename).toUpperCase(o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(codename, o2);
+                    iA0 = ((api.java.lang.String) buildCodename).compareTo(codename);
                     if (iA0 < 0) { block = 4; continue; }
                 case 3:
                     i1 = 1;
@@ -205,7 +205,7 @@ public final class BuildCompat {
                 case 2:
                     o0 = api.android.os.Build$VERSION.CODENAME;
                     o1 = "CODENAME";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o1 = "S";
                     i0 = api.androidx.core.os.BuildCompat.isAtLeastPreReleaseCodename(o1, o0);
                     if (i0 == 0) { block = 4; continue; }
@@ -240,7 +240,7 @@ public final class BuildCompat {
                 case 2:
                     o0 = api.android.os.Build$VERSION.CODENAME;
                     o1 = "CODENAME";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o1 = "Sv2";
                     i0 = api.androidx.core.os.BuildCompat.isAtLeastPreReleaseCodename(o1, o0);
                     if (i0 == 0) { block = 4; continue; }
@@ -275,7 +275,7 @@ public final class BuildCompat {
                 case 2:
                     o0 = api.android.os.Build$VERSION.CODENAME;
                     o1 = "CODENAME";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o1 = "Tiramisu";
                     i0 = api.androidx.core.os.BuildCompat.isAtLeastPreReleaseCodename(o1, o0);
                     if (i0 == 0) { block = 4; continue; }
@@ -310,7 +310,7 @@ public final class BuildCompat {
                 case 2:
                     o0 = api.android.os.Build$VERSION.CODENAME;
                     o1 = "CODENAME";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o1 = "UpsideDownCake";
                     i0 = api.androidx.core.os.BuildCompat.isAtLeastPreReleaseCodename(o1, o0);
                     if (i0 == 0) { block = 4; continue; }
@@ -342,7 +342,7 @@ public final class BuildCompat {
                 case 1:
                     o0 = api.android.os.Build$VERSION.CODENAME;
                     o1 = "CODENAME";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o1 = "VanillaIceCream";
                     i0 = api.androidx.core.os.BuildCompat.isAtLeastPreReleaseCodename(o1, o0);
                     if (i0 == 0) { block = 3; continue; }

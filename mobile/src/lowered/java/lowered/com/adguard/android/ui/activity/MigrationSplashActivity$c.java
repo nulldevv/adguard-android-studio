@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.MigrationSplashActivity$c */
+/** MigrationSplashActivity.kt (com.adguard.android.ui.activity.MigrationSplashActivity$c) */
 public final class MigrationSplashActivity$c {
     /** Lcom/adguard/android/ui/activity/MigrationSplashActivity; */
     public Object e;
@@ -10,14 +10,14 @@ public final class MigrationSplashActivity$c {
         int iA1 = 0;
         ((api.com.adguard.android.ui.activity.MigrationSplashActivity$c) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.activity.MigrationSplashActivity$c) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -33,7 +33,7 @@ public final class MigrationSplashActivity$c {
                     i1 = 0;
                     o1 = null;
                     o2 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o2);
                     arg1 = ((api.com.adguard.android.ui.activity.MigrationSplashActivity$c) self).e;
                     arg1 = api.com.adguard.android.ui.activity.MigrationSplashActivity.u(arg1);
                     if (arg1 == null) { block = 2; continue; }
@@ -54,8 +54,8 @@ public final class MigrationSplashActivity$c {
                 case 5:
                     arg1 = ((api.com.adguard.android.ui.activity.MigrationSplashActivity$c) self).e;
                     i2 = api.e.b.E;
-                    iA1 = api.y3.c.a(arg1, i2);
-                    arg1 = api.y3.c.c(iA1, i1);
+                    iA1 = api.y3.ColorExtensions.a(arg1, i2);
+                    arg1 = api.y3.ColorExtensions.c(iA1, i1);
                     o2 = ((api.com.adguard.android.ui.activity.MigrationSplashActivity$c) self).e;
                     o2 = api.com.adguard.android.ui.activity.MigrationSplashActivity.z(o2);
                     if (o2 != null) { block = 7; continue; }
@@ -78,7 +78,7 @@ public final class MigrationSplashActivity$c {
                 case 10:
                     ((api.android.widget.TextView) o2).setText(arg1);
                 case 11:
-                    o3 = api.h5.a.a;
+                    o3 = api.h5.Animation.a;
                     arg1 = ((api.com.adguard.android.ui.activity.MigrationSplashActivity$c) self).e;
                     arg1 = api.com.adguard.android.ui.activity.MigrationSplashActivity.x(arg1);
                     o4 = new api.android.view.View[i0];
@@ -97,7 +97,7 @@ public final class MigrationSplashActivity$c {
                     o5 = null;
                     i7 = 0;
                     o7 = null;
-                    api.h5.a.r(o3, o4, i5, o6, i7, o8, i9, o10);
+                    api.h5.Animation.r(o3, o4, i5, o6, i7, o8, i9, o10);
                     return;
             }
         }

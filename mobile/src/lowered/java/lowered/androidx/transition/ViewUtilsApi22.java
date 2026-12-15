@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ViewUtilsApi22 */
+/** ViewUtilsApi22.java (androidx.transition.ViewUtilsApi22) */
 public final class ViewUtilsApi22 {
     public static boolean sTryHiddenSetLeftTopRightBottom;
 

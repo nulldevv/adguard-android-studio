@@ -1,12 +1,12 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.WindowInfoTracker */
+/** WindowInfoTracker.kt (androidx.window.layout.WindowInfoTracker) */
 public abstract class WindowInfoTracker {
     /** Landroidx/window/layout/WindowInfoTracker$Companion; */
     public static Object Companion;
 
     /** windowLayoutInfo(Landroid/app/Activity;)La8/e; */
-    public abstract Object windowLayoutInfo(Object arg1);
+    public abstract Object windowLayoutInfo(Object activity);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {

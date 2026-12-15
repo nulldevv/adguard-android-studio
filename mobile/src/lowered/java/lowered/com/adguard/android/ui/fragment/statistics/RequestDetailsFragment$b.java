@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) */
 public final class RequestDetailsFragment$b {
-    public String g;
-    public String h;
+    public String name;
+    public String value;
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object i;
 
@@ -12,7 +12,7 @@ public final class RequestDetailsFragment$b {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o6 = null, oA2 = null;
         int i0 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0;
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         i0 = 0;
         o0 = null;
         o3 = new api.java.lang.Object[i0];
@@ -23,7 +23,7 @@ public final class RequestDetailsFragment$b {
         o4 = null;
         o1 = arg1;
         i2 = arg2;
-        oA2 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o1, i2, o3, o4, i5, o6);
+        oA2 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o1, i2, o3, o4, i5, o6);
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).$init(arg1, oA2, arg3);
         return;
     }
@@ -33,9 +33,9 @@ public final class RequestDetailsFragment$b {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "name";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).i = arg1;
         i2 = api.e.g.f4;
         o3 = api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b$a.$allocate();
@@ -52,9 +52,9 @@ public final class RequestDetailsFragment$b {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.A) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).h = arg3;
+        ((api.N4.RecyclerEntities$A) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).name = arg2;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$b) self).value = arg3;
         return;
     }
 }

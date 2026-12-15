@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.BeanSerializerBase */
+/** BeanSerializerBase.java (com.fasterxml.jackson.databind.ser.std.BeanSerializerBase) */
 public abstract class BeanSerializerBase {
     /** Lcom/fasterxml/jackson/databind/PropertyName; */
     public static Object NAME_FOR_OBJECT_REF;

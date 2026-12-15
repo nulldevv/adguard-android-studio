@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.navigation;
 
-/** com.google.android.material.navigation.NavigationBarMenuView */
+/** NavigationBarMenuView.java (com.google.android.material.navigation.NavigationBarMenuView) */
 public abstract class NavigationBarMenuView {
     /** [I */
     public static int[] CHECKED_STATE_SET;

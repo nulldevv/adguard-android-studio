@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.ManagedReferenceProperty */
+/** ManagedReferenceProperty.java (com.fasterxml.jackson.databind.deser.impl.ManagedReferenceProperty) */
 public final class ManagedReferenceProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/deser/SettableBeanProperty; */

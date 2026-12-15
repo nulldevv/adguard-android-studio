@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity;
 
-/** com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity */
+/** SceneDialogActivity.kt (com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity) */
 public final class SceneDialogActivity {
     /** LC3/a; */
     public static Object A;
@@ -16,12 +16,12 @@ public final class SceneDialogActivity {
         o1 = null;
         ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity$b) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity.z = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity.A = o0;
         return;
     }
@@ -30,7 +30,7 @@ public final class SceneDialogActivity {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null;
         o0 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity$a.e;
-        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).$init(o0);
+        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).$init(o0);
         return;
     }
 
@@ -44,32 +44,32 @@ public final class SceneDialogActivity {
     /** X()V */
     public static void X(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-        o0 = bridge.Runtime.cast(o0, api.I4.k.class);
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).U();
-        ((api.I4.k) o0).x(o1, self);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+        o0 = bridge.Runtime.cast(o0, api.I4.SceneDialogViewModel$k.class);
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getDialogLayout();
+        ((api.I4.SceneDialogViewModel$k) o0).x(o1, self);
         return;
     }
 
     /** a()V */
     public static void a(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-        o0 = bridge.Runtime.cast(o0, api.I4.k.class);
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).U();
-        ((api.I4.k) o0).x(o1, self);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+        o0 = bridge.Runtime.cast(o0, api.I4.SceneDialogViewModel$k.class);
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getDialogLayout();
+        ((api.I4.SceneDialogViewModel$k) o0).x(o1, self);
         return;
     }
 
     /** a0()V */
     public static void a0(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-        o0 = bridge.Runtime.cast(o0, api.I4.k.class);
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).U();
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+        o0 = bridge.Runtime.cast(o0, api.I4.SceneDialogViewModel$k.class);
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getDialogLayout();
         o2 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity$d.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity$d) o2).$init(self);
-        ((api.I4.k) o0).C(o1, self, o2);
+        ((api.I4.SceneDialogViewModel$k) o0).C(o1, self, o2);
         return;
     }
 
@@ -85,30 +85,30 @@ public final class SceneDialogActivity {
         o5 = null;
         l1 = 0L;
         o0 = self;
-        api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a.P(o0, l1, o3, i4, o5);
+        api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity.P(o0, l1, o3, i4, o5);
         return;
     }
 
     /** e(I)V */
-    public static void e(Object self, int arg1) throws Throwable {
+    public static void e(Object self, int id) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-        o0 = bridge.Runtime.cast(o0, api.I4.k.class);
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).U();
-        ((api.I4.k) o0).A(o1, self, arg1);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+        o0 = bridge.Runtime.cast(o0, api.I4.SceneDialogViewModel$k.class);
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getDialogLayout();
+        ((api.I4.SceneDialogViewModel$k) o0).A(o1, self, id);
         return;
     }
 
     /** h(I)V */
-    public static void h(Object self, int arg1) throws Throwable {
+    public static void h(Object self, int requestCode) throws Throwable {
         Object o0 = null;
-        o0 = api.g5.b.a;
-        ((api.g5.b) o0).g(self, arg1);
+        o0 = api.g5.FileManagerWrapper.a;
+        ((api.g5.FileManagerWrapper) o0).g(self, requestCode);
         return;
     }
 
     /** h0(Landroid/content/Intent;)Z */
-    public static int h0(Object self, Object arg1) throws Throwable {
+    public static int h0(Object self, Object intent) throws Throwable {
         Object o0 = null, o1 = null, o5 = null, o6 = null, o7 = null;
         int i0 = 0, i6 = 0, i7 = 0, iA1 = 0;
         long l1 = 0L, l3 = 0L;
@@ -117,15 +117,15 @@ public final class SceneDialogActivity {
             switch (block) {
                 case 0:
                     o0 = "intent";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-                    o0 = bridge.Runtime.cast(o0, api.I4.k.class);
+                    api.kotlin.jvm.internal.Intrinsics.g(intent, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    o0 = bridge.Runtime.cast(o0, api.I4.SceneDialogViewModel$k.class);
                     o1 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity$e.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity$e) o1).$init(self);
-                    ((api.I4.k) o0).F(o1);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-                    o0 = bridge.Runtime.cast(o0, api.I4.k.class);
-                    i0 = ((api.I4.k) o0).i();
+                    ((api.I4.SceneDialogViewModel$k) o0).F(o1);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    o0 = bridge.Runtime.cast(o0, api.I4.SceneDialogViewModel$k.class);
+                    i0 = ((api.I4.SceneDialogViewModel$k) o0).i();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
@@ -133,7 +133,7 @@ public final class SceneDialogActivity {
                 case 2:
                     o0 = "timestamp";
                     l1 = -1L;
-                    l3 = ((api.android.content.Intent) arg1).getLongExtra(o0, l1);
+                    l3 = ((api.android.content.Intent) intent).getLongExtra(o0, l1);
                     o0 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.SceneDialogActivity.A;
                     o5 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o5).$init();
@@ -141,9 +141,9 @@ public final class SceneDialogActivity {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append(l3);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o0).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o5);
                     o5 = "scenes";
-                    o5 = ((api.android.content.Intent) arg1).getSerializableExtra(o5);
+                    o5 = ((api.android.content.Intent) intent).getSerializableExtra(o5);
                     i6 = (o5 instanceof api.java.util.ArrayList ? 1 : 0);
                     i7 = 0;
                     o7 = null;
@@ -156,33 +156,33 @@ public final class SceneDialogActivity {
                 case 5:
                     if (o5 == null) { block = 7; continue; }
                 case 6:
-                    o7 = api.D4.b.$allocate();
-                    ((api.D4.b) o7).$init(o5);
+                    o7 = api.D4.Acts$b.$allocate();
+                    ((api.D4.Acts$b) o7).$init(o5);
                     o5 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o5).$init();
                     o6 = "Requested dialog scenes are ";
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append$2(o7);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o0).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o5);
                 case 7:
                     i0 = Long.compare(l3, l1);
                     if (i0 == 0) { block = 10; continue; }
                 case 8:
                     if (o7 == null) { block = 10; continue; }
                 case 9:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-                    o0 = bridge.Runtime.cast(o0, api.I4.k.class);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    o0 = bridge.Runtime.cast(o0, api.I4.SceneDialogViewModel$k.class);
                     o1 = "dialog_name";
-                    arg1 = ((api.android.content.Intent) arg1).getStringExtra(o1);
-                    ((api.I4.a) o0).j(arg1);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-                    arg1 = bridge.Runtime.cast(arg1, api.I4.k.class);
-                    ((api.I4.k) arg1).E(l3, o7, self);
+                    intent = ((api.android.content.Intent) intent).getStringExtra(o1);
+                    ((api.I4.AbstractDialogViewModel) o0).j(intent);
+                    intent = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    intent = bridge.Runtime.cast(intent, api.I4.SceneDialogViewModel$k.class);
+                    ((api.I4.SceneDialogViewModel$k) intent).E(l3, o7, self);
                 case 10:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).W();
-                    arg1 = bridge.Runtime.cast(arg1, api.I4.k.class);
-                    iA1 = ((api.I4.k) arg1).i();
+                    intent = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    intent = bridge.Runtime.cast(intent, api.I4.SceneDialogViewModel$k.class);
+                    iA1 = ((api.I4.SceneDialogViewModel$k) intent).i();
                     return iA1;
             }
         }

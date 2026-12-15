@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.WatchdogFragment$b */
+/** WatchdogFragment.kt (com.adguard.android.ui.fragment.preferences.WatchdogFragment$b) */
 public final class WatchdogFragment$b {
     /** Landroid/view/View; */
     public Object e;
@@ -11,7 +11,7 @@ public final class WatchdogFragment$b {
         ((api.com.adguard.android.ui.fragment.preferences.WatchdogFragment$b) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class WatchdogFragment$b {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.WatchdogFragment$b) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -27,11 +27,11 @@ public final class WatchdogFragment$b {
     public static void invoke$2(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
-        o0 = api.a5.h.$allocate();
+        o0 = api.a5.Snack$h.$allocate();
         o1 = ((api.com.adguard.android.ui.fragment.preferences.WatchdogFragment$b) self).e;
-        ((api.a5.h) o0).$init(o1);
+        ((api.a5.Snack$h) o0).$init(o1);
         i1 = api.e.l.Gs;
-        ((api.a5.b) o0).r(i1);
+        ((api.a5.AbstractSnackBuilder) o0).r(i1);
         return;
     }
 }

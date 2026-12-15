@@ -1,6 +1,6 @@
 package lowered.androidx.core.provider;
 
-/** androidx.core.provider.FontProvider */
+/** FontProvider.java (androidx.core.provider.FontProvider) */
 public final class FontProvider {
     /** Ljava/util/Comparator; */
     public static Object sByteArrayComparator;

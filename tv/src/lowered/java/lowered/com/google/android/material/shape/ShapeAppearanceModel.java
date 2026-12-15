@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.shape;
 
-/** com.google.android.material.shape.ShapeAppearanceModel */
+/** ShapeAppearanceModel.java (com.google.android.material.shape.ShapeAppearanceModel) */
 public final class ShapeAppearanceModel {
     /** Lcom/google/android/material/shape/CornerSize; */
     public static Object PILL;

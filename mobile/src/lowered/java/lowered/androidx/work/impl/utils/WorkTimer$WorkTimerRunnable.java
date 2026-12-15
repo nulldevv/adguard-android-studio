@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.WorkTimer$WorkTimerRunnable */
+/** WorkTimer.java (androidx.work.impl.utils.WorkTimer$WorkTimerRunnable) */
 public final class WorkTimer$WorkTimerRunnable {
     public static final String TAG = "WrkTimerRunnable";
     /** Landroidx/work/impl/model/WorkGenerationalId; */

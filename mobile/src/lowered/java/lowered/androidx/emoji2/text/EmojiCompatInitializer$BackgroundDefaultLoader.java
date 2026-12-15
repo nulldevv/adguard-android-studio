@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.EmojiCompatInitializer$BackgroundDefaultLoader */
+/** EmojiCompatInitializer.java (androidx.emoji2.text.EmojiCompatInitializer$BackgroundDefaultLoader) */
 public final class EmojiCompatInitializer$BackgroundDefaultLoader {
     /** Landroid/content/Context; */
     public Object mContext;

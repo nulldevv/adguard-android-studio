@@ -1,6 +1,6 @@
 package lowered.S7;
 
-/** S7.f */
+/** specialBuiltinMembers.kt (S7.f) */
 public final class f {
     /** LS7/f; */
     public static Object o;
@@ -16,7 +16,7 @@ public final class f {
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
-        ((api.S7.I) self).$init();
+        ((api.S7.SpecialGenericSignatures) self).$init();
         return;
     }
 
@@ -36,11 +36,11 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.S7.f.o;
-                    o1 = ((api.J7.J) arg1).getName();
+                    o1 = ((api.J7.Named) arg1).getName();
                     o2 = "getName(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     i0 = ((api.S7.f) o0).l(o1);
                     i1 = 0;
                     o1 = null;
@@ -52,8 +52,8 @@ public final class f {
                     i2 = 1;
                     i3 = 0;
                     o3 = null;
-                    arg1 = api.q8.c.f(arg1, i3, o0, i2, o1);
-                    arg1 = bridge.Runtime.cast(arg1, api.J7.y.class);
+                    arg1 = api.q8.DescriptorUtils.f(arg1, i3, o0, i2, o1);
+                    arg1 = bridge.Runtime.cast(arg1, api.J7.FunctionDescriptor.class);
                     return arg1;
             }
         }
@@ -68,10 +68,10 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = api.S7.I.a;
-                    o1 = ((api.S7.I$a) o0).d();
-                    o2 = ((api.J7.J) arg1).getName();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    o0 = api.S7.SpecialGenericSignatures.a;
+                    o1 = ((api.S7.SpecialGenericSignatures$a) o0).d();
+                    o2 = ((api.J7.Named) arg1).getName();
                     i1 = ((api.java.util.Set) o1).contains(o2);
                     i2 = 0;
                     o2 = null;
@@ -83,7 +83,7 @@ public final class f {
                     i3 = 1;
                     i4 = 0;
                     o4 = null;
-                    arg1 = api.q8.c.f(arg1, i4, o1, i3, o2);
+                    arg1 = api.q8.DescriptorUtils.f(arg1, i4, o1, i3, o2);
                     if (arg1 == null) { block = 6; continue; }
                 case 3:
                     arg1 = api.b8.y.d(arg1);
@@ -91,7 +91,7 @@ public final class f {
                 case 4:
                     block = 6; continue;
                 case 5:
-                    arg1 = ((api.S7.I$a) o0).l(arg1);
+                    arg1 = ((api.S7.SpecialGenericSignatures$a) o0).l(arg1);
                     return arg1;
                 case 6:
                     return o2;
@@ -103,8 +103,8 @@ public final class f {
     public static int j(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
-        o0 = api.S7.I.a;
-        o0 = ((api.S7.I$a) o0).e();
+        o0 = api.S7.SpecialGenericSignatures.a;
+        o0 = ((api.S7.SpecialGenericSignatures$a) o0).e();
         arg1 = api.b8.y.d(arg1);
         iA1 = api.f7.q.b0(o0, arg1);
         return iA1;
@@ -115,9 +115,9 @@ public final class f {
         Object o0 = null;
         int iA1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.S7.I.a;
-        o0 = ((api.S7.I$a) o0).d();
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+        o0 = api.S7.SpecialGenericSignatures.a;
+        o0 = ((api.S7.SpecialGenericSignatures$a) o0).d();
         iA1 = ((api.java.util.Set) o0).contains(arg1);
         return iA1;
     }

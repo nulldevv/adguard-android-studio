@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ResourceManagerInternal */
+/** ResourceManagerInternal.java (androidx.appcompat.widget.ResourceManagerInternal) */
 public final class ResourceManagerInternal {
     /** Landroidx/appcompat/widget/ResourceManagerInternal$ColorFilterLruCache; */
     public static Object COLOR_FILTER_CACHE;
@@ -691,7 +691,7 @@ public final class ResourceManagerInternal {
                 case 25:
                     o0 = "ResourceManagerInternal";
                     o1 = "Exception while inflating drawable";
-                    api.io.sentry.android.core.w0.e(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, o1, arg1);
                 case 26:
                     if (o6 != null) { block = 28; continue; }
                 case 27:

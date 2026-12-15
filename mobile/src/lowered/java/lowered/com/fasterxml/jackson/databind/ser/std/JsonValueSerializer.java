@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.JsonValueSerializer */
+/** JsonValueSerializer.java (com.fasterxml.jackson.databind.ser.std.JsonValueSerializer) */
 public final class JsonValueSerializer {
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedMember; */
     public Object _accessor;

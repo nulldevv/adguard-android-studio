@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$a */
+/** DnsFiltersFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$a) */
 public final class DnsFiltersFragment$a {
     /** Lcom/adguard/android/ui/fragment/protection/dns/DnsFiltersFragment; */
     public Object g;
@@ -23,7 +23,7 @@ public final class DnsFiltersFragment$a {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.A) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$A) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         return;
     }
 }

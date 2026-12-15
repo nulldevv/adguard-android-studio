@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.NetworkBreadcrumbsIntegration$a */
+/** NetworkBreadcrumbsIntegration.java (io.sentry.android.core.NetworkBreadcrumbsIntegration$a) */
 public final class NetworkBreadcrumbsIntegration$a {
     /** Lio/sentry/O; */
     public Object e;
@@ -44,7 +44,7 @@ public final class NetworkBreadcrumbsIntegration$a {
                         o4 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a) self).j;
                         o4 = api.io.sentry.android.core.NetworkBreadcrumbsIntegration.p(o4);
                         o5 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a) self).i;
-                        o5 = ((api.io.sentry.q2) o5).getDateProvider();
+                        o5 = ((api.io.sentry.SentryOptions) o5).getDateProvider();
                         ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$c) o2).$init(o3, o4, o5);
                         ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) o1).n = o2;
                         o1 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a) self).j;
@@ -55,7 +55,7 @@ public final class NetworkBreadcrumbsIntegration$a {
                         o3 = api.io.sentry.android.core.NetworkBreadcrumbsIntegration.p(o3);
                         o4 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a) self).j;
                         o4 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) o4).n;
-                        i1 = api.io.sentry.android.core.internal.util.a.i(o1, o2, o3, o4);
+                        i1 = api.io.sentry.android.core.internal.util.AndroidConnectionStatusProvider.i(o1, o2, o3, o4);
                         i2 = 0;
                         o2 = null;
                         if (i1 == 0) { block = 6; continue; }
@@ -67,12 +67,12 @@ public final class NetworkBreadcrumbsIntegration$a {
                     try {
                         o1 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a) self).j;
                         o1 = api.io.sentry.android.core.NetworkBreadcrumbsIntegration.K(o1);
-                        o3 = api.io.sentry.h2.DEBUG;
+                        o3 = api.io.sentry.SentryLevel.DEBUG;
                         o4 = "NetworkBreadcrumbsIntegration installed.";
                         o2 = new api.java.lang.Object[i2];
                         ((api.io.sentry.ILogger) o1).c(o3, o4, o2);
                         o1 = "NetworkBreadcrumbs";
-                        api.io.sentry.util.k.a(o1);
+                        api.io.sentry.util.IntegrationUtils.a(o1);
                         block = 7; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -90,7 +90,7 @@ public final class NetworkBreadcrumbsIntegration$a {
                     try {
                         o1 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a) self).j;
                         o1 = api.io.sentry.android.core.NetworkBreadcrumbsIntegration.K(o1);
-                        o3 = api.io.sentry.h2.DEBUG;
+                        o3 = api.io.sentry.SentryLevel.DEBUG;
                         o4 = "NetworkBreadcrumbsIntegration not installed.";
                         o2 = new api.java.lang.Object[i2];
                         ((api.io.sentry.ILogger) o1).c(o3, o4, o2);

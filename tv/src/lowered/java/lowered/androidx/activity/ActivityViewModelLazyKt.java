@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.ActivityViewModelLazyKt */
+/** ActivityViewModelLazy.kt (androidx.activity.ActivityViewModelLazyKt) */
 public final class ActivityViewModelLazyKt {
 
     /** viewModels(Landroidx/activity/ComponentActivity;LB6/a;)Lm6/g; */
@@ -19,9 +19,9 @@ public final class ActivityViewModelLazyKt {
                     o0 = api.androidx.lifecycle.ViewModelLazy.$allocate();
                     i1 = 4;
                     o2 = "VM";
-                    api.kotlin.jvm.internal.p.l(i1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.l(i1, o2);
                     o1 = api.androidx.lifecycle.ViewModel.class;
-                    o1 = api.kotlin.jvm.internal.G.b(o1);
+                    o1 = api.kotlin.jvm.internal.Reflection.b(o1);
                     o2 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$1.$allocate();
                     ((api.androidx.activity.ActivityViewModelLazyKt$viewModels$1) o2).$init(arg1);
                     o3 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$2.$allocate();
@@ -33,7 +33,7 @@ public final class ActivityViewModelLazyKt {
     }
 
     /** viewModels(Landroidx/activity/ComponentActivity;LB6/a;LB6/a;)Lm6/g; */
-    public static Object viewModels$2(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object viewModels2(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0;
         int block = 0;
@@ -48,9 +48,9 @@ public final class ActivityViewModelLazyKt {
                     o0 = api.androidx.lifecycle.ViewModelLazy.$allocate();
                     i1 = 4;
                     o2 = "VM";
-                    api.kotlin.jvm.internal.p.l(i1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.l(i1, o2);
                     o1 = api.androidx.lifecycle.ViewModel.class;
-                    o1 = api.kotlin.jvm.internal.G.b(o1);
+                    o1 = api.kotlin.jvm.internal.Reflection.b(o1);
                     o2 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$3.$allocate();
                     ((api.androidx.activity.ActivityViewModelLazyKt$viewModels$3) o2).$init(arg1);
                     o3 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$4.$allocate();
@@ -83,9 +83,9 @@ public final class ActivityViewModelLazyKt {
                     oA2 = api.androidx.lifecycle.ViewModelLazy.$allocate();
                     iA3 = 4;
                     o0 = "VM";
-                    api.kotlin.jvm.internal.p.l(iA3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.l(iA3, o0);
                     arg4 = api.androidx.lifecycle.ViewModel.class;
-                    arg4 = api.kotlin.jvm.internal.G.b(arg4);
+                    arg4 = api.kotlin.jvm.internal.Reflection.b(arg4);
                     o0 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$1.$allocate();
                     ((api.androidx.activity.ActivityViewModelLazyKt$viewModels$1) o0).$init(arg1);
                     o1 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$2.$allocate();
@@ -124,9 +124,9 @@ public final class ActivityViewModelLazyKt {
                     oA3 = api.androidx.lifecycle.ViewModelLazy.$allocate();
                     iA4 = 4;
                     o0 = "VM";
-                    api.kotlin.jvm.internal.p.l(iA4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.l(iA4, o0);
                     arg5 = api.androidx.lifecycle.ViewModel.class;
-                    arg5 = api.kotlin.jvm.internal.G.b(arg5);
+                    arg5 = api.kotlin.jvm.internal.Reflection.b(arg5);
                     o0 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$3.$allocate();
                     ((api.androidx.activity.ActivityViewModelLazyKt$viewModels$3) o0).$init(arg1);
                     o1 = api.androidx.activity.ActivityViewModelLazyKt$viewModels$4.$allocate();

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonToken */
+/** JsonToken.java (com.fasterxml.jackson.core.JsonToken) */
 public final class JsonToken {
     /** [Lcom/fasterxml/jackson/core/JsonToken; */
     public static Object[] $VALUES;

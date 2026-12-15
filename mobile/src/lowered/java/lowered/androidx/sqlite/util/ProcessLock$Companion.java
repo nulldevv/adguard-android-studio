@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.util;
 
-/** androidx.sqlite.util.ProcessLock$Companion */
+/** ProcessLock.kt (androidx.sqlite.util.ProcessLock$Companion) */
 public final class ProcessLock$Companion {
 
     /** <init>()V */
@@ -22,7 +22,7 @@ public final class ProcessLock$Companion {
     }
 
     /** getThreadLock(Ljava/lang/String;)Ljava/util/concurrent/locks/Lock; */
-    public static Object getThreadLock(Object self, Object arg1) throws Throwable {
+    public static Object getThreadLock(Object self, Object key) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -34,7 +34,7 @@ public final class ProcessLock$Companion {
                 case 1:
                     try {
                         o1 = api.androidx.sqlite.util.ProcessLock.access$getThreadLocksMap$cp();
-                        o2 = ((api.java.util.Map) o1).get(arg1);
+                        o2 = ((api.java.util.Map) o1).get(key);
                         if (o2 != null) { block = 4; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -44,7 +44,7 @@ public final class ProcessLock$Companion {
                     try {
                         o2 = api.java.util.concurrent.locks.ReentrantLock.$allocate();
                         ((api.java.util.concurrent.locks.ReentrantLock) o2).$init();
-                        ((api.java.util.Map) o1).put(arg1, o2);
+                        ((api.java.util.Map) o1).put(key, o2);
                         block = 4; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -52,7 +52,7 @@ public final class ProcessLock$Companion {
                     }
                 case 3:
                     try {
-                        arg1 = caughtError;
+                        key = caughtError;
                         block = 6; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -70,7 +70,7 @@ public final class ProcessLock$Companion {
                     return o2;
                 case 6:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) key;
             }
         }
     }

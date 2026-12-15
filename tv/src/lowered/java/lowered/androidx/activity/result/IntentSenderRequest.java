@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result;
 
-/** androidx.activity.result.IntentSenderRequest */
+/** IntentSenderRequest.kt (androidx.activity.result.IntentSenderRequest) */
 public final class IntentSenderRequest {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;
@@ -29,15 +29,15 @@ public final class IntentSenderRequest {
     }
 
     /** <init>(Landroid/content/IntentSender;Landroid/content/Intent;II)V */
-    public static void initialize(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize(Object self, Object intentSender, Object fillInIntent, int flagsMask, int flagsValues) throws Throwable {
         Object o0 = null;
         o0 = "intentSender";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(intentSender, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.activity.result.IntentSenderRequest) self).intentSender = arg1;
-        ((api.androidx.activity.result.IntentSenderRequest) self).fillInIntent = arg2;
-        ((api.androidx.activity.result.IntentSenderRequest) self).flagsMask = arg3;
-        ((api.androidx.activity.result.IntentSenderRequest) self).flagsValues = arg4;
+        ((api.androidx.activity.result.IntentSenderRequest) self).intentSender = intentSender;
+        ((api.androidx.activity.result.IntentSenderRequest) self).fillInIntent = fillInIntent;
+        ((api.androidx.activity.result.IntentSenderRequest) self).flagsMask = flagsMask;
+        ((api.androidx.activity.result.IntentSenderRequest) self).flagsValues = flagsValues;
         return;
     }
 
@@ -74,22 +74,22 @@ public final class IntentSenderRequest {
     }
 
     /** <init>(Landroid/os/Parcel;)V */
-    public static void initialize$3(Object self, Object arg1) throws Throwable {
+    public static void initialize$3(Object self, Object parcel) throws Throwable {
         Object o0 = null, o1 = null;
         int i2 = 0, iA1 = 0;
         o0 = "parcel";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(parcel, o0);
         o0 = api.android.content.IntentSender.class;
         o0 = ((api.java.lang.Class) o0).getClassLoader();
-        o0 = ((api.android.os.Parcel) arg1).readParcelable(o0);
-        api.kotlin.jvm.internal.p.c(o0);
+        o0 = ((api.android.os.Parcel) parcel).readParcelable(o0);
+        api.kotlin.jvm.internal.Intrinsics.c(o0);
         o0 = bridge.Runtime.cast(o0, api.android.content.IntentSender.class);
         o1 = api.android.content.Intent.class;
         o1 = ((api.java.lang.Class) o1).getClassLoader();
-        o1 = ((api.android.os.Parcel) arg1).readParcelable(o1);
+        o1 = ((api.android.os.Parcel) parcel).readParcelable(o1);
         o1 = bridge.Runtime.cast(o1, api.android.content.Intent.class);
-        i2 = ((api.android.os.Parcel) arg1).readInt();
-        iA1 = ((api.android.os.Parcel) arg1).readInt();
+        i2 = ((api.android.os.Parcel) parcel).readInt();
+        iA1 = ((api.android.os.Parcel) parcel).readInt();
         ((api.androidx.activity.result.IntentSenderRequest) self).$init(o0, o1, i2, iA1);
         return;
     }
@@ -132,18 +132,18 @@ public final class IntentSenderRequest {
     }
 
     /** writeToParcel(Landroid/os/Parcel;I)V */
-    public static void writeToParcel(Object self, Object arg1, int arg2) throws Throwable {
+    public static void writeToParcel(Object self, Object dest, int flags) throws Throwable {
         Object o0 = null;
         o0 = "dest";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(dest, o0);
         o0 = ((api.androidx.activity.result.IntentSenderRequest) self).intentSender;
-        ((api.android.os.Parcel) arg1).writeParcelable(o0, arg2);
+        ((api.android.os.Parcel) dest).writeParcelable(o0, flags);
         o0 = ((api.androidx.activity.result.IntentSenderRequest) self).fillInIntent;
-        ((api.android.os.Parcel) arg1).writeParcelable(o0, arg2);
-        arg2 = ((api.androidx.activity.result.IntentSenderRequest) self).flagsMask;
-        ((api.android.os.Parcel) arg1).writeInt(arg2);
-        arg2 = ((api.androidx.activity.result.IntentSenderRequest) self).flagsValues;
-        ((api.android.os.Parcel) arg1).writeInt(arg2);
+        ((api.android.os.Parcel) dest).writeParcelable(o0, flags);
+        flags = ((api.androidx.activity.result.IntentSenderRequest) self).flagsMask;
+        ((api.android.os.Parcel) dest).writeInt(flags);
+        flags = ((api.androidx.activity.result.IntentSenderRequest) self).flagsValues;
+        ((api.android.os.Parcel) dest).writeInt(flags);
         return;
     }
 }

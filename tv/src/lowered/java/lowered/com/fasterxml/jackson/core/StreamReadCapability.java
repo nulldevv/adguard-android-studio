@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.StreamReadCapability */
+/** StreamReadCapability.java (com.fasterxml.jackson.core.StreamReadCapability) */
 public final class StreamReadCapability {
     /** [Lcom/fasterxml/jackson/core/StreamReadCapability; */
     public static Object[] $VALUES;

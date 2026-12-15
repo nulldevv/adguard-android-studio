@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.foreground;
 
-/** androidx.work.impl.foreground.SystemForegroundDispatcher$1 */
+/** SystemForegroundDispatcher.java (androidx.work.impl.foreground.SystemForegroundDispatcher$1) */
 public final class SystemForegroundDispatcher$1 {
     /** Landroidx/work/impl/foreground/SystemForegroundDispatcher; */
     public Object this$0;

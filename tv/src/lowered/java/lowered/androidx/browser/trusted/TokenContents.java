@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.TokenContents */
+/** TokenContents.java (androidx.browser.trusted.TokenContents) */
 public final class TokenContents {
     /** [B */
     public byte[] mContents;

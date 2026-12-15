@@ -1,6 +1,6 @@
 package lowered.androidx.print;
 
-/** androidx.print.PrintHelper$PrintUriAdapter */
+/** PrintHelper.java (androidx.print.PrintHelper$PrintUriAdapter) */
 public final class PrintHelper$PrintUriAdapter {
     /** Landroid/print/PrintAttributes; */
     public Object mAttributes;

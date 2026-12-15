@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.MenuItemImpl */
+/** MenuItemImpl.java (androidx.appcompat.view.menu.MenuItemImpl) */
 public final class MenuItemImpl {
     public static final int CHECKABLE = 1;
     public static final int CHECKED = 2;
@@ -683,7 +683,7 @@ public final class MenuItemImpl {
                     o0 = caughtError;
                     o2 = "MenuItemImpl";
                     o3 = "Can\'t find activity to handle intent; ignoring";
-                    api.io.sentry.android.core.w0.e(o2, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o3, o0);
                 case 11:
                     o0 = ((api.androidx.appcompat.view.menu.MenuItemImpl) self).mActionProvider;
                     if (o0 == null) { block = 14; continue; }

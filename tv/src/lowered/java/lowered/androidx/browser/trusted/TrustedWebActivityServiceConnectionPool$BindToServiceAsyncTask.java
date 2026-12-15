@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.TrustedWebActivityServiceConnectionPool$BindToServiceAsyncTask */
+/** TrustedWebActivityServiceConnectionPool.java (androidx.browser.trusted.TrustedWebActivityServiceConnectionPool$BindToServiceAsyncTask) */
 public final class TrustedWebActivityServiceConnectionPool$BindToServiceAsyncTask {
     /** Landroid/content/Context; */
     public Object mAppContext;
@@ -66,7 +66,7 @@ public final class TrustedWebActivityServiceConnectionPool$BindToServiceAsyncTas
                     arg1 = caughtError;
                     o0 = "TWAConnectionPool";
                     o1 = "SecurityException while binding.";
-                    api.io.sentry.android.core.w0.g(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, o1, arg1);
                     return arg1;
             }
         }

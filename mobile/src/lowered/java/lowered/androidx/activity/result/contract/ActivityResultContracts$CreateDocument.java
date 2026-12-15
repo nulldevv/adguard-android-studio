@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result.contract;
 
-/** androidx.activity.result.contract.ActivityResultContracts$CreateDocument */
+/** ActivityResultContracts.kt (androidx.activity.result.contract.ActivityResultContracts$CreateDocument) */
 public final class ActivityResultContracts$CreateDocument {
     public String mimeType;
 
@@ -13,12 +13,12 @@ public final class ActivityResultContracts$CreateDocument {
     }
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object mimeType) throws Throwable {
         Object o0 = null;
         o0 = "mimeType";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(mimeType, o0);
         ((api.androidx.activity.result.contract.ActivityResultContract) self).$init();
-        ((api.androidx.activity.result.contract.ActivityResultContracts$CreateDocument) self).mimeType = arg1;
+        ((api.androidx.activity.result.contract.ActivityResultContracts$CreateDocument) self).mimeType = mimeType;
         return;
     }
 
@@ -30,22 +30,22 @@ public final class ActivityResultContracts$CreateDocument {
     }
 
     /** createIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/content/Intent; */
-    public static Object createIntent$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createIntent2(Object self, Object context, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = "input";
-        api.kotlin.jvm.internal.p.g(arg2, arg1);
-        arg1 = api.android.content.Intent.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        context = "input";
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, context);
+        context = api.android.content.Intent.$allocate();
         o0 = "android.intent.action.CREATE_DOCUMENT";
-        ((api.android.content.Intent) arg1).$init(o0);
+        ((api.android.content.Intent) context).$init(o0);
         o0 = ((api.androidx.activity.result.contract.ActivityResultContracts$CreateDocument) self).mimeType;
-        arg1 = ((api.android.content.Intent) arg1).setType(o0);
+        context = ((api.android.content.Intent) context).setType(o0);
         o0 = "android.intent.extra.TITLE";
-        arg1 = ((api.android.content.Intent) arg1).putExtra$2(o0, arg2);
+        context = ((api.android.content.Intent) context).putExtra$2(o0, arg2);
         arg2 = "Intent(Intent.ACTION_CRE\u2026ntent.EXTRA_TITLE, input)";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(context, arg2);
+        return context;
     }
 
     /** getSynchronousResult(Landroid/content/Context;Ljava/lang/Object;)Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult; */
@@ -56,20 +56,20 @@ public final class ActivityResultContracts$CreateDocument {
     }
 
     /** getSynchronousResult(Landroid/content/Context;Ljava/lang/String;)Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult; */
-    public static Object getSynchronousResult$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object getSynchronousResult2(Object self, Object context, Object input) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = "input";
-        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        context = "input";
+        api.kotlin.jvm.internal.Intrinsics.g(input, context);
         iA1 = 0;
-        arg1 = null;
-        return arg1;
+        context = null;
+        return context;
     }
 
     /** parseResult(ILandroid/content/Intent;)Landroid/net/Uri; */
-    public static Object parseResult(Object self, int arg1, Object arg2) throws Throwable {
+    public static Object parseResult(Object self, int resultCode, Object intent) throws Throwable {
         Object o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -79,15 +79,15 @@ public final class ActivityResultContracts$CreateDocument {
                     i0 = -1;
                     i1 = 0;
                     o1 = null;
-                    if (arg1 != i0) { block = 2; continue; }
+                    if (resultCode != i0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
-                    arg2 = o1;
+                    intent = o1;
                 case 3:
-                    if (arg2 == null) { block = 5; continue; }
+                    if (intent == null) { block = 5; continue; }
                 case 4:
-                    o1 = ((api.android.content.Intent) arg2).getData();
+                    o1 = ((api.android.content.Intent) intent).getData();
                 case 5:
                     return o1;
             }

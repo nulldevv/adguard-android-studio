@@ -1,6 +1,6 @@
 package lowered.androidx.loader.app;
 
-/** androidx.loader.app.LoaderManagerImpl$LoaderInfo */
+/** LoaderManagerImpl.java (androidx.loader.app.LoaderManagerImpl$LoaderInfo) */
 public final class LoaderManagerImpl$LoaderInfo {
     /** Landroid/os/Bundle; */
     public Object mArgs;
@@ -281,7 +281,7 @@ public final class LoaderManagerImpl$LoaderInfo {
                     if (iA1 == 0) { block = 6; continue; }
                 case 5:
                     arg1 = "onLoadComplete was incorrectly called on a background thread";
-                    api.io.sentry.android.core.w0.f(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, arg1);
                 case 6:
                     ((api.androidx.lifecycle.MutableLiveData) self).postValue(arg2);
                 case 7:

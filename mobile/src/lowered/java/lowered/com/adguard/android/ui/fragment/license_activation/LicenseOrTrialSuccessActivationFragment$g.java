@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.license_activation;
 
-/** com.adguard.android.ui.fragment.license_activation.LicenseOrTrialSuccessActivationFragment$g */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.license_activation.LicenseOrTrialSuccessActivationFragment$g) */
 public final class LicenseOrTrialSuccessActivationFragment$g {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class LicenseOrTrialSuccessActivationFragment$g {
         ((api.com.adguard.android.ui.fragment.license_activation.LicenseOrTrialSuccessActivationFragment$g) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

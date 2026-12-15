@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.updates;
 
-/** com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$a */
+/** PermissionsForAutoUpdateFragment.kt (com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$a) */
 public final class PermissionsForAutoUpdateFragment$a {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -43,7 +43,7 @@ public final class PermissionsForAutoUpdateFragment$a {
         api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$a.Battery = o0;
         o0 = api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$a.$values();
         api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$a.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$a.$ENTRIES = o0;
         return;
     }

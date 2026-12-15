@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core;
 
-/** androidx.constraintlayout.core.ArrayLinkedVariables */
+/** ArrayLinkedVariables.java (androidx.constraintlayout.core.ArrayLinkedVariables) */
 public final class ArrayLinkedVariables {
     public static final boolean DEBUG = false;
     public static final boolean FULL_NEW_CHECK = false;

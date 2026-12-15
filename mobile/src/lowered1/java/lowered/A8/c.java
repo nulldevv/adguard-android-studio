@@ -1,6 +1,6 @@
 package lowered.A8;
 
-/** A8.c */
+/** AbstractTypeChecker.kt (A8.c) */
 public final class c {
     /** LA8/c; */
     public static Object a;
@@ -29,29 +29,29 @@ public final class c {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "type";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "supertypesPolicy";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
-                    o0 = ((api.A8.g0) arg1).j();
-                    i1 = ((api.E8.o) o0).u0(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
+                    o0 = ((api.A8.AbstractTypeChecker$g0) arg1).j();
+                    i1 = ((api.E8.TypeSystemContext$o) o0).u0(arg2);
                     i2 = 1;
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
-                    i1 = ((api.E8.o) o0).n(arg2);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).n(arg2);
                     if (i1 == 0) { block = 25; continue; }
                 case 2:
-                    i1 = ((api.E8.o) o0).e0(arg2);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).e0(arg2);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     block = 25; continue;
                 case 4:
-                    ((api.A8.g0) arg1).k();
-                    o1 = ((api.A8.g0) arg1).h();
-                    api.kotlin.jvm.internal.p.d(o1);
-                    o3 = ((api.A8.g0) arg1).i();
-                    api.kotlin.jvm.internal.p.d(o3);
+                    ((api.A8.AbstractTypeChecker$g0) arg1).k();
+                    o1 = ((api.A8.AbstractTypeChecker$g0) arg1).h();
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
+                    o3 = ((api.A8.AbstractTypeChecker$g0) arg1).i();
+                    api.kotlin.jvm.internal.Intrinsics.d(o3);
                     ((api.java.util.ArrayDeque) o1).push(arg2);
                 case 5:
                     i4 = ((api.java.util.Collection) o1).isEmpty();
@@ -63,21 +63,21 @@ public final class c {
                     if (i4 > i5) { block = 23; continue; }
                 case 7:
                     o4 = ((api.java.util.ArrayDeque) o1).pop();
-                    o4 = bridge.Runtime.cast(o4, api.E8.j.class);
-                    api.kotlin.jvm.internal.p.d(o4);
+                    o4 = bridge.Runtime.cast(o4, api.E8.TypeSystemContext$j.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(o4);
                     i5 = ((api.java.util.Set) o3).add(o4);
                     if (i5 == 0) { block = 5; continue; }
                 case 8:
-                    i5 = ((api.E8.o) o0).n(o4);
+                    i5 = ((api.E8.TypeSystemContext$o) o0).n(o4);
                     if (i5 == 0) { block = 10; continue; }
                 case 9:
-                    o5 = api.A8.g0$c$c.a;
+                    o5 = api.A8.AbstractTypeChecker$c$c.a;
                     block = 11; continue;
                 case 10:
                     o5 = arg3;
                 case 11:
-                    o6 = api.A8.g0$c$c.a;
-                    i6 = api.kotlin.jvm.internal.p.b(o5, o6);
+                    o6 = api.A8.AbstractTypeChecker$c$c.a;
+                    i6 = api.kotlin.jvm.internal.Intrinsics.b(o5, o6);
                     i6 = i6 ^ i2;
                     if (i6 == 0) { block = 13; continue; }
                 case 12:
@@ -90,27 +90,27 @@ public final class c {
                 case 15:
                     block = 5; continue;
                 case 16:
-                    o6 = ((api.A8.g0) arg1).j();
-                    o4 = ((api.E8.o) o6).c(o4);
-                    o4 = ((api.E8.o) o6).D(o4);
+                    o6 = ((api.A8.AbstractTypeChecker$g0) arg1).j();
+                    o4 = ((api.E8.TypeSystemContext$o) o6).c(o4);
+                    o4 = ((api.E8.TypeSystemContext$o) o6).D(o4);
                     o4 = ((api.java.util.Collection) o4).iterator();
                 case 17:
                     i6 = ((api.java.util.Iterator) o4).hasNext();
                     if (i6 == 0) { block = 5; continue; }
                 case 18:
                     o6 = ((api.java.util.Iterator) o4).next();
-                    o6 = bridge.Runtime.cast(o6, api.E8.i.class);
-                    o6 = ((api.A8.g0$c) o5).a(arg1, o6);
-                    i7 = ((api.E8.o) o0).u0(o6);
+                    o6 = bridge.Runtime.cast(o6, api.E8.TypeSystemContext$i.class);
+                    o6 = ((api.A8.AbstractTypeChecker$c) o5).a(arg1, o6);
+                    i7 = ((api.E8.TypeSystemContext$o) o0).u0(o6);
                     if (i7 == 0) { block = 20; continue; }
                 case 19:
-                    i7 = ((api.E8.o) o0).n(o6);
+                    i7 = ((api.E8.TypeSystemContext$o) o0).n(o6);
                     if (i7 == 0) { block = 21; continue; }
                 case 20:
-                    i7 = ((api.E8.o) o0).e0(o6);
+                    i7 = ((api.E8.TypeSystemContext$o) o0).e0(o6);
                     if (i7 == 0) { block = 22; continue; }
                 case 21:
-                    ((api.A8.g0) arg1).e();
+                    ((api.A8.AbstractTypeChecker$g0) arg1).e();
                     block = 25; continue;
                 case 22:
                     ((api.java.util.ArrayDeque) o1).add(o6);
@@ -146,7 +146,7 @@ public final class c {
                     ((api.java.lang.IllegalStateException) arg1).$init(arg2);
                     throw (Throwable) arg1;
                 case 24:
-                    ((api.A8.g0) arg1).e();
+                    ((api.A8.AbstractTypeChecker$g0) arg1).e();
                     i2 = 0;
                     o2 = null;
                 case 25:
@@ -164,12 +164,12 @@ public final class c {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "start";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "end";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
-                    o0 = ((api.A8.g0) arg1).j();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
+                    o0 = ((api.A8.AbstractTypeChecker$g0) arg1).j();
                     o1 = api.A8.c.a;
                     i1 = ((api.A8.c) o1).c(arg1, arg2, arg3);
                     i2 = 1;
@@ -177,11 +177,11 @@ public final class c {
                 case 1:
                     block = 21; continue;
                 case 2:
-                    ((api.A8.g0) arg1).k();
-                    o1 = ((api.A8.g0) arg1).h();
-                    api.kotlin.jvm.internal.p.d(o1);
-                    o3 = ((api.A8.g0) arg1).i();
-                    api.kotlin.jvm.internal.p.d(o3);
+                    ((api.A8.AbstractTypeChecker$g0) arg1).k();
+                    o1 = ((api.A8.AbstractTypeChecker$g0) arg1).h();
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
+                    o3 = ((api.A8.AbstractTypeChecker$g0) arg1).i();
+                    api.kotlin.jvm.internal.Intrinsics.d(o3);
                     ((api.java.util.ArrayDeque) o1).push(arg2);
                 case 3:
                     i4 = ((api.java.util.Collection) o1).isEmpty();
@@ -193,21 +193,21 @@ public final class c {
                     if (i4 > i5) { block = 19; continue; }
                 case 5:
                     o4 = ((api.java.util.ArrayDeque) o1).pop();
-                    o4 = bridge.Runtime.cast(o4, api.E8.j.class);
-                    api.kotlin.jvm.internal.p.d(o4);
+                    o4 = bridge.Runtime.cast(o4, api.E8.TypeSystemContext$j.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(o4);
                     i5 = ((api.java.util.Set) o3).add(o4);
                     if (i5 == 0) { block = 3; continue; }
                 case 6:
-                    i5 = ((api.E8.o) o0).n(o4);
+                    i5 = ((api.E8.TypeSystemContext$o) o0).n(o4);
                     if (i5 == 0) { block = 8; continue; }
                 case 7:
-                    o5 = api.A8.g0$c$c.a;
+                    o5 = api.A8.AbstractTypeChecker$c$c.a;
                     block = 9; continue;
                 case 8:
-                    o5 = api.A8.g0$c$b.a;
+                    o5 = api.A8.AbstractTypeChecker$c$b.a;
                 case 9:
-                    o6 = api.A8.g0$c$c.a;
-                    i6 = api.kotlin.jvm.internal.p.b(o5, o6);
+                    o6 = api.A8.AbstractTypeChecker$c$c.a;
+                    i6 = api.kotlin.jvm.internal.Intrinsics.b(o5, o6);
                     i6 = i6 ^ i2;
                     if (i6 == 0) { block = 11; continue; }
                 case 10:
@@ -220,22 +220,22 @@ public final class c {
                 case 13:
                     block = 3; continue;
                 case 14:
-                    o6 = ((api.A8.g0) arg1).j();
-                    o4 = ((api.E8.o) o6).c(o4);
-                    o4 = ((api.E8.o) o6).D(o4);
+                    o6 = ((api.A8.AbstractTypeChecker$g0) arg1).j();
+                    o4 = ((api.E8.TypeSystemContext$o) o6).c(o4);
+                    o4 = ((api.E8.TypeSystemContext$o) o6).D(o4);
                     o4 = ((api.java.util.Collection) o4).iterator();
                 case 15:
                     i6 = ((api.java.util.Iterator) o4).hasNext();
                     if (i6 == 0) { block = 3; continue; }
                 case 16:
                     o6 = ((api.java.util.Iterator) o4).next();
-                    o6 = bridge.Runtime.cast(o6, api.E8.i.class);
-                    o6 = ((api.A8.g0$c) o5).a(arg1, o6);
+                    o6 = bridge.Runtime.cast(o6, api.E8.TypeSystemContext$i.class);
+                    o6 = ((api.A8.AbstractTypeChecker$c) o5).a(arg1, o6);
                     o7 = api.A8.c.a;
                     i7 = ((api.A8.c) o7).c(arg1, o6, arg3);
                     if (i7 == 0) { block = 18; continue; }
                 case 17:
-                    ((api.A8.g0) arg1).e();
+                    ((api.A8.AbstractTypeChecker$g0) arg1).e();
                     block = 21; continue;
                 case 18:
                     ((api.java.util.ArrayDeque) o1).add(o6);
@@ -271,7 +271,7 @@ public final class c {
                     ((api.java.lang.IllegalStateException) arg1).$init(arg2);
                     throw (Throwable) arg1;
                 case 20:
-                    ((api.A8.g0) arg1).e();
+                    ((api.A8.AbstractTypeChecker$g0) arg1).e();
                     i2 = 0;
                     o2 = null;
                 case 21:
@@ -288,30 +288,30 @@ public final class c {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.A8.g0) arg1).j();
-                    i1 = ((api.E8.o) o0).G(arg2);
+                    o0 = ((api.A8.AbstractTypeChecker$g0) arg1).j();
+                    i1 = ((api.E8.TypeSystemContext$o) o0).G(arg2);
                     i2 = 1;
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     return i2;
                 case 2:
-                    i1 = ((api.E8.o) o0).n(arg2);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).n(arg2);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
                 case 4:
-                    iA1 = ((api.A8.g0) arg1).n();
+                    iA1 = ((api.A8.AbstractTypeChecker$g0) arg1).n();
                     if (iA1 == 0) { block = 7; continue; }
                 case 5:
-                    iA1 = ((api.E8.o) o0).H(arg2);
+                    iA1 = ((api.E8.TypeSystemContext$o) o0).H(arg2);
                     if (iA1 == 0) { block = 7; continue; }
                 case 6:
                     return i2;
                 case 7:
-                    arg1 = ((api.E8.o) o0).c(arg2);
-                    iA1 = ((api.E8.o) o0).m(arg1, arg3);
+                    arg1 = ((api.E8.TypeSystemContext$o) o0).c(arg2);
+                    iA1 = ((api.E8.TypeSystemContext$o) o0).m(arg1, arg3);
                     return iA1;
             }
         }
@@ -322,11 +322,11 @@ public final class c {
         Object o0 = null;
         int iA1 = 0;
         o0 = "state";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "subType";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "superType";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         iA1 = ((api.A8.c) self).e(arg1, arg2, arg3);
         return iA1;
     }
@@ -339,74 +339,74 @@ public final class c {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.A8.g0) arg1).j();
-                    i1 = api.A8.f.b;
+                    o0 = ((api.A8.AbstractTypeChecker$g0) arg1).j();
+                    i1 = api.A8.AbstractTypeChecker$f.b;
                     if (i1 == 0) { block = 6; continue; }
                 case 1:
-                    i1 = ((api.E8.o) o0).d(arg2);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).d(arg2);
                     if (i1 != 0) { block = 4; continue; }
                 case 2:
-                    o1 = ((api.E8.o) o0).c(arg2);
-                    i1 = ((api.E8.o) o0).P(o1);
+                    o1 = ((api.E8.TypeSystemContext$o) o0).c(arg2);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).P(o1);
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
-                    i1 = ((api.A8.g0) arg1).l(arg2);
+                    i1 = ((api.A8.AbstractTypeChecker$g0) arg1).l(arg2);
                 case 4:
-                    i1 = ((api.E8.o) o0).d(arg3);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).d(arg3);
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
-                    i1 = ((api.A8.g0) arg1).l(arg3);
+                    i1 = ((api.A8.AbstractTypeChecker$g0) arg1).l(arg3);
                 case 6:
-                    i1 = ((api.E8.o) o0).n(arg3);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).n(arg3);
                     i2 = 1;
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
-                    i1 = ((api.E8.o) o0).e0(arg2);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).e0(arg2);
                     if (i1 != 0) { block = 23; continue; }
                 case 9:
-                    i1 = ((api.E8.o) o0).J(arg2);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).J(arg2);
                     if (i1 == 0) { block = 11; continue; }
                 case 10:
                     block = 23; continue;
                 case 11:
-                    i1 = (arg2 instanceof api.E8.d ? 1 : 0);
+                    i1 = (arg2 instanceof api.E8.TypeSystemContext$d ? 1 : 0);
                     if (i1 == 0) { block = 14; continue; }
                 case 12:
                     o1 = arg2;
-                    o1 = bridge.Runtime.cast(o1, api.E8.d.class);
-                    i1 = ((api.E8.o) o0).D0(o1);
+                    o1 = bridge.Runtime.cast(o1, api.E8.TypeSystemContext$d.class);
+                    i1 = ((api.E8.TypeSystemContext$o) o0).D0(o1);
                     if (i1 == 0) { block = 14; continue; }
                 case 13:
                     return i2;
                 case 14:
                     o1 = api.A8.c.a;
-                    o3 = api.A8.g0$c$b.a;
+                    o3 = api.A8.AbstractTypeChecker$c$b.a;
                     i3 = ((api.A8.c) o1).a(arg1, arg2, o3);
                     if (i3 == 0) { block = 16; continue; }
                 case 15:
                     return i2;
                 case 16:
-                    i2 = ((api.E8.o) o0).e0(arg3);
+                    i2 = ((api.E8.TypeSystemContext$o) o0).e0(arg3);
                     i3 = 0;
                     o3 = null;
                     if (i2 == 0) { block = 18; continue; }
                 case 17:
                     return i3;
                 case 18:
-                    o2 = api.A8.g0$c$d.a;
+                    o2 = api.A8.AbstractTypeChecker$c$d.a;
                     i2 = ((api.A8.c) o1).a(arg1, arg3, o2);
                     if (i2 == 0) { block = 20; continue; }
                 case 19:
                     return i3;
                 case 20:
-                    i2 = ((api.E8.o) o0).u0(arg2);
+                    i2 = ((api.E8.TypeSystemContext$o) o0).u0(arg2);
                     if (i2 == 0) { block = 22; continue; }
                 case 21:
                     return i3;
                 case 22:
-                    arg3 = ((api.E8.o) o0).c(arg3);
+                    arg3 = ((api.E8.TypeSystemContext$o) o0).c(arg3);
                     iA1 = ((api.A8.c) o1).b(arg1, arg2, arg3);
                     return iA1;
                 case 23:

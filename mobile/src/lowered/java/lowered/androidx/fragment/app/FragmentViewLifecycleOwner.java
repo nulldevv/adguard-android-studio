@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentViewLifecycleOwner */
+/** FragmentViewLifecycleOwner.java (androidx.fragment.app.FragmentViewLifecycleOwner) */
 public final class FragmentViewLifecycleOwner {
     /** Landroidx/lifecycle/ViewModelProvider$Factory; */
     public Object mDefaultFactory;

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets;
 
-/** androidx.constraintlayout.core.widgets.ConstraintWidget */
+/** ConstraintWidget.java (androidx.constraintlayout.core.widgets.ConstraintWidget) */
 public final class ConstraintWidget {
     public static final int ANCHOR_BASELINE = 4;
     public static final int ANCHOR_BOTTOM = 3;

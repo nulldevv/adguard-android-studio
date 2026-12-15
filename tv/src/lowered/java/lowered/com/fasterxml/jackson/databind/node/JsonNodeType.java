@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.JsonNodeType */
+/** JsonNodeType.java (com.fasterxml.jackson.databind.node.JsonNodeType) */
 public final class JsonNodeType {
     /** [Lcom/fasterxml/jackson/databind/node/JsonNodeType; */
     public static Object[] $VALUES;

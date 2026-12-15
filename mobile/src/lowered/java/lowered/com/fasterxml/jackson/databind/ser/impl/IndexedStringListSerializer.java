@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.IndexedStringListSerializer */
+/** IndexedStringListSerializer.java (com.fasterxml.jackson.databind.ser.impl.IndexedStringListSerializer) */
 public final class IndexedStringListSerializer {
     /** Lcom/fasterxml/jackson/databind/ser/impl/IndexedStringListSerializer; */
     public static Object instance;

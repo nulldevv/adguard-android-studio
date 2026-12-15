@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.CancelWorkRunnable$4 */
+/** CancelWorkRunnable.java (androidx.work.impl.utils.CancelWorkRunnable$4) */
 public final class CancelWorkRunnable$4 {
     /** Landroidx/work/impl/WorkManagerImpl; */
     public Object val$workManagerImpl;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.VisibilityAwareImageButton */
+/** VisibilityAwareImageButton.java (com.google.android.material.internal.VisibilityAwareImageButton) */
 public final class VisibilityAwareImageButton {
     public int userSetVisibility;
 

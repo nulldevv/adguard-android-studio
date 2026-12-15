@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.FrameMetricsAggregator$FrameMetricsApi24Impl */
+/** FrameMetricsAggregator.java (androidx.core.app.FrameMetricsAggregator$FrameMetricsApi24Impl) */
 public final class FrameMetricsAggregator$FrameMetricsApi24Impl {
     public static final int NANOS_PER_MS = 1000000;
     public static final int NANOS_ROUNDING_VALUE = 500000;

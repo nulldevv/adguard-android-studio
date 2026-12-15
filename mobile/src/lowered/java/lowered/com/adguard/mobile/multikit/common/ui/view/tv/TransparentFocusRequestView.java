@@ -1,16 +1,16 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.tv;
 
-/** com.adguard.mobile.multikit.common.ui.view.tv.TransparentFocusRequestView */
+/** TransparentFocusRequestView.kt (com.adguard.mobile.multikit.common.ui.view.tv.TransparentFocusRequestView) */
 public final class TransparentFocusRequestView {
     /** Ljava/util/ArrayList; */
-    public Object e;
+    public Object dispatchFocusListeners;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -26,14 +26,14 @@ public final class TransparentFocusRequestView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.widget.LinearLayout) self).$init(arg1, arg2, arg3, arg4);
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TransparentFocusRequestView) self).e = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.widget.LinearLayout) self).$init(context, attrs, defStyleAttr, defStyleRes);
+        context = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) context).$init();
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TransparentFocusRequestView) self).dispatchFocusListeners = context;
         return;
     }
 
@@ -79,26 +79,26 @@ public final class TransparentFocusRequestView {
     }
 
     /** onFocusChanged(ZILandroid/graphics/Rect;)V */
-    public static void onFocusChanged(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static void onFocusChanged(Object self, int gainFocus, int direction, Object previouslyFocusedRect) throws Throwable {
         Object o0 = null, o1 = null, oA2 = null;
         int i1 = 0, iA3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.view.View) self).$parent$onFocusChanged(arg1, arg2, arg3);
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TransparentFocusRequestView) self).e;
+                    ((api.android.view.View) self).$parent$onFocusChanged(gainFocus, direction, previouslyFocusedRect);
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TransparentFocusRequestView) self).dispatchFocusListeners;
                     oA2 = ((api.java.lang.Iterable) oA2).iterator();
                 case 1:
                     iA3 = ((api.java.util.Iterator) oA2).hasNext();
                     if (iA3 == 0) { block = 3; continue; }
                 case 2:
-                    arg3 = ((api.java.util.Iterator) oA2).next();
-                    arg3 = bridge.Runtime.cast(arg3, api.kotlin.jvm.functions.Function2.class);
-                    o0 = api.java.lang.Boolean.valueOf(arg1);
+                    previouslyFocusedRect = ((api.java.util.Iterator) oA2).next();
+                    previouslyFocusedRect = bridge.Runtime.cast(previouslyFocusedRect, api.kotlin.jvm.functions.Function2.class);
+                    o0 = api.java.lang.Boolean.valueOf(gainFocus);
                     i1 = ((api.android.view.View) self).isEnabled();
                     o1 = api.java.lang.Boolean.valueOf(i1);
-                    ((api.kotlin.jvm.functions.Function2) arg3).invoke(o0, o1);
+                    ((api.kotlin.jvm.functions.Function2) previouslyFocusedRect).invoke(o0, o1);
                     block = 1; continue;
                 case 3:
                     return;
@@ -107,9 +107,9 @@ public final class TransparentFocusRequestView {
     }
 
     /** requestFocus(ILandroid/graphics/Rect;)Z */
-    public static int requestFocus(Object self, int arg1, Object arg2) throws Throwable {
-        arg1 = ((api.android.view.View) self).$parent$requestFocus(arg1, arg2);
-        return arg1;
+    public static int requestFocus(Object self, int direction, Object previouslyFocusedRect) throws Throwable {
+        direction = ((api.android.view.View) self).$parent$requestFocus(direction, previouslyFocusedRect);
+        return direction;
     }
 
     /** setTabFocusHandler(Lw5/a;)V */

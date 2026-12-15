@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.MessageThreadUtil$MessageQueue */
+/** MessageThreadUtil.java (androidx.recyclerview.widget.MessageThreadUtil$MessageQueue) */
 public final class MessageThreadUtil$MessageQueue {
     /** Landroidx/recyclerview/widget/MessageThreadUtil$SyncQueueItem; */
     public Object mRoot;

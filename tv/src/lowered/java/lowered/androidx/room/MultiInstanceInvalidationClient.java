@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.MultiInstanceInvalidationClient */
+/** MultiInstanceInvalidationClient.kt (androidx.room.MultiInstanceInvalidationClient) */
 public final class MultiInstanceInvalidationClient {
     /** Landroid/content/Context; */
     public Object appContext;
@@ -26,54 +26,54 @@ public final class MultiInstanceInvalidationClient {
     public Object stopped;
 
     /** <init>(Landroid/content/Context;Ljava/lang/String;Landroid/content/Intent;Landroidx/room/InvalidationTracker;Ljava/util/concurrent/Executor;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+    public static void initialize(Object self, Object context, Object name, Object serviceIntent, Object invalidationTracker, Object executor) throws Throwable {
         Object o0 = null;
         int iA4 = 0, iA5 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(name, o0);
         o0 = "serviceIntent";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(serviceIntent, o0);
         o0 = "invalidationTracker";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(invalidationTracker, o0);
         o0 = "executor";
-        api.kotlin.jvm.internal.p.f(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(executor, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).name = arg2;
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).invalidationTracker = arg4;
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).executor = arg5;
-        arg1 = ((api.android.content.Context) arg1).getApplicationContext();
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).appContext = arg1;
-        arg2 = api.androidx.room.MultiInstanceInvalidationClient$callback$1.$allocate();
-        ((api.androidx.room.MultiInstanceInvalidationClient$callback$1) arg2).$init(self);
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).callback = arg2;
-        arg2 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).name = name;
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).invalidationTracker = invalidationTracker;
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).executor = executor;
+        context = ((api.android.content.Context) context).getApplicationContext();
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).appContext = context;
+        name = api.androidx.room.MultiInstanceInvalidationClient$callback$1.$allocate();
+        ((api.androidx.room.MultiInstanceInvalidationClient$callback$1) name).$init(self);
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).callback = name;
+        name = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
         iA5 = 0;
-        arg5 = null;
-        ((api.java.util.concurrent.atomic.AtomicBoolean) arg2).$init(iA5);
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).stopped = arg2;
-        arg2 = api.androidx.room.MultiInstanceInvalidationClient$serviceConnection$1.$allocate();
-        ((api.androidx.room.MultiInstanceInvalidationClient$serviceConnection$1) arg2).$init(self);
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).serviceConnection = arg2;
+        executor = null;
+        ((api.java.util.concurrent.atomic.AtomicBoolean) name).$init(iA5);
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).stopped = name;
+        name = api.androidx.room.MultiInstanceInvalidationClient$serviceConnection$1.$allocate();
+        ((api.androidx.room.MultiInstanceInvalidationClient$serviceConnection$1) name).$init(self);
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).serviceConnection = name;
         o0 = api.androidx.room.d.$allocate();
         ((api.androidx.room.d) o0).$init(self);
         ((api.androidx.room.MultiInstanceInvalidationClient) self).setUpRunnable = o0;
         o0 = api.androidx.room.e.$allocate();
         ((api.androidx.room.e) o0).$init(self);
         ((api.androidx.room.MultiInstanceInvalidationClient) self).removeObserverRunnable = o0;
-        arg4 = ((api.androidx.room.InvalidationTracker) arg4).getTableIdLookup$room_runtime_release();
-        arg4 = ((api.java.util.Map) arg4).keySet();
-        arg5 = new api.java.lang.String[iA5];
-        arg4 = ((api.java.util.Collection) arg4).toArray(arg5);
-        arg5 = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
-        api.kotlin.jvm.internal.p.d(arg4, arg5);
-        arg4 = bridge.Runtime.cast(arg4, api.java.lang.String[].class);
-        arg5 = api.androidx.room.MultiInstanceInvalidationClient$1.$allocate();
-        ((api.androidx.room.MultiInstanceInvalidationClient$1) arg5).$init(self, arg4);
-        ((api.androidx.room.MultiInstanceInvalidationClient) self).setObserver(arg5);
+        invalidationTracker = ((api.androidx.room.InvalidationTracker) invalidationTracker).getTableIdLookup();
+        invalidationTracker = ((api.java.util.Map) invalidationTracker).keySet();
+        executor = new api.java.lang.String[iA5];
+        invalidationTracker = ((api.java.util.Collection) invalidationTracker).toArray(executor);
+        executor = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
+        api.kotlin.jvm.internal.Intrinsics.d(invalidationTracker, executor);
+        invalidationTracker = bridge.Runtime.cast(invalidationTracker, api.java.lang.String[].class);
+        executor = api.androidx.room.MultiInstanceInvalidationClient$1.$allocate();
+        ((api.androidx.room.MultiInstanceInvalidationClient$1) executor).$init(self, invalidationTracker);
+        ((api.androidx.room.MultiInstanceInvalidationClient) self).setObserver(executor);
         iA4 = 1;
-        ((api.android.content.Context) arg1).bindService(arg3, arg2, iA4);
+        ((api.android.content.Context) context).bindService(serviceIntent, name, iA4);
         return;
     }
 
@@ -93,7 +93,7 @@ public final class MultiInstanceInvalidationClient {
     public static void removeObserverRunnable$lambda$2(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = ((api.androidx.room.MultiInstanceInvalidationClient) arg1).invalidationTracker;
         arg1 = ((api.androidx.room.MultiInstanceInvalidationClient) arg1).getObserver();
         ((api.androidx.room.InvalidationTracker) o0).removeObserver(arg1);
@@ -110,7 +110,7 @@ public final class MultiInstanceInvalidationClient {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.room.MultiInstanceInvalidationClient) arg1).service;
@@ -138,7 +138,7 @@ public final class MultiInstanceInvalidationClient {
                     arg1 = caughtError;
                     o0 = "ROOM";
                     o1 = "Cannot register multi-instance invalidation callback";
-                    api.io.sentry.android.core.w0.g(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, o1, arg1);
                 case 5:
                     return;
             }
@@ -194,7 +194,7 @@ public final class MultiInstanceInvalidationClient {
                     return o0;
                 case 2:
                     o0 = "observer";
-                    api.kotlin.jvm.internal.p.w(o0);
+                    api.kotlin.jvm.internal.Intrinsics.w(o0);
                     i0 = 0;
                     o0 = null;
                     return o0;
@@ -247,7 +247,7 @@ public final class MultiInstanceInvalidationClient {
     public static void setObserver(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         ((api.androidx.room.MultiInstanceInvalidationClient) self).observer = arg1;
         return;
     }
@@ -300,7 +300,7 @@ public final class MultiInstanceInvalidationClient {
                     o0 = caughtError;
                     o1 = "ROOM";
                     o2 = "Cannot unregister multi-instance invalidation callback";
-                    api.io.sentry.android.core.w0.g(o1, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o1, o2, o0);
                 case 6:
                     o0 = ((api.androidx.room.MultiInstanceInvalidationClient) self).appContext;
                     o1 = ((api.androidx.room.MultiInstanceInvalidationClient) self).serviceConnection;

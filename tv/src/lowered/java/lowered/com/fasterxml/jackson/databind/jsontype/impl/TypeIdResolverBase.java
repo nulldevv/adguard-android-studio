@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.TypeIdResolverBase */
+/** TypeIdResolverBase.java (com.fasterxml.jackson.databind.jsontype.impl.TypeIdResolverBase) */
 public final class TypeIdResolverBase {
     /** Lcom/fasterxml/jackson/databind/JavaType; */
     public Object _baseType;

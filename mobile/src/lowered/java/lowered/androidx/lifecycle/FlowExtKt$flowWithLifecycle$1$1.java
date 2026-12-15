@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1 */
+/** FlowExt.kt (androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) */
 public final class FlowExtKt$flowWithLifecycle$1$1 {
     /** LR8/r; */
     public Object $$this$callbackFlow;
@@ -14,7 +14,7 @@ public final class FlowExtKt$flowWithLifecycle$1$1 {
         ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) self).$this_flowWithLifecycle = arg1;
         ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) self).$$this$callbackFlow = arg2;
         iA1 = 2;
-        ((api.l7.l) self).$init(iA1, arg3);
+        ((api.l7.ContinuationImpl$l) self).$init(iA1, arg3);
         return;
     }
 
@@ -32,15 +32,15 @@ public final class FlowExtKt$flowWithLifecycle$1$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1.class);
-        arg2 = api.e7.E.a;
+        arg2 = api.e7.Unit.a;
         arg1 = ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.P8.G.class);
-        arg2 = bridge.Runtime.cast(arg2, api.j7.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.P8.CoroutineScope$G.class);
+        arg2 = bridge.Runtime.cast(arg2, api.j7.Continuation$d.class);
         arg1 = ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -60,7 +60,7 @@ public final class FlowExtKt$flowWithLifecycle$1$1 {
                 case 1:
                     if (i1 != i2) { block = 3; continue; }
                 case 2:
-                    api.e7.p.b(arg1);
+                    api.e7.Result$p.b(arg1);
                     block = 6; continue;
                 case 3:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -68,18 +68,18 @@ public final class FlowExtKt$flowWithLifecycle$1$1 {
                     ((api.java.lang.IllegalStateException) arg1).$init(o0);
                     throw (Throwable) arg1;
                 case 4:
-                    api.e7.p.b(arg1);
+                    api.e7.Result$p.b(arg1);
                     arg1 = ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) self).$this_flowWithLifecycle;
                     o1 = api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1$1.$allocate();
                     o3 = ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) self).$$this$callbackFlow;
                     ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1$1) o1).$init(o3);
                     ((api.androidx.lifecycle.FlowExtKt$flowWithLifecycle$1$1) self).label = i2;
-                    arg1 = ((api.S8.e) arg1).collect(o1, self);
+                    arg1 = ((api.S8.Flow$e) arg1).collect(o1, self);
                     if (arg1 != o0) { block = 6; continue; }
                 case 5:
                     return o0;
                 case 6:
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.navigation;
 
-/** com.google.android.material.navigation.NavigationBarItemView */
+/** NavigationBarItemView.java (com.google.android.material.navigation.NavigationBarItemView) */
 public abstract class NavigationBarItemView {
     /** Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorTransform; */
     public static Object ACTIVE_INDICATOR_LABELED_TRANSFORM;
@@ -1161,7 +1161,7 @@ public abstract class NavigationBarItemView {
                 case 4:
                     o0 = "NavigationBar";
                     o1 = "Multiple badges shouldn\'t be attached to one item.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     o0 = ((api.com.google.android.material.navigation.NavigationBarItemView) self).icon;
                     ((api.com.google.android.material.navigation.NavigationBarItemView) self).tryRemoveBadgeFromAnchor(o0);
                 case 5:

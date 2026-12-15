@@ -1,6 +1,6 @@
 package lowered.androidx.browser.browseractions;
 
-/** androidx.browser.browseractions.BrowserActionsFallbackMenuDialog */
+/** BrowserActionsFallbackMenuDialog.java (androidx.browser.browseractions.BrowserActionsFallbackMenuDialog) */
 public final class BrowserActionsFallbackMenuDialog {
     public static final long ENTER_ANIMATION_DURATION_MS = 250L;
     public static final long EXIT_ANIMATION_DURATION_MS = 150L;

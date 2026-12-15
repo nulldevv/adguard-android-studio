@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.MotionScene */
+/** MotionScene.java (androidx.constraintlayout.motion.widget.MotionScene) */
 public final class MotionScene {
     public static final int ANTICIPATE = 6;
     public static final int BOUNCE = 4;
@@ -237,7 +237,7 @@ public final class MotionScene {
                 case 7:
                     arg2 = "MotionScene";
                     o0 = "error in parsing id";
-                    api.io.sentry.android.core.w0.d(arg2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg2, o0);
                 case 8:
                     return iA1;
             }
@@ -1449,7 +1449,7 @@ public final class MotionScene {
                     ((api.java.lang.StringBuilder) arg2).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) arg2).$toString();
                     arg2 = "MotionScene";
-                    api.io.sentry.android.core.w0.d(arg2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg2, oA1);
                     return;
                 case 3:
                     oA1 = api.java.lang.StringBuilder.$allocate();
@@ -2012,7 +2012,7 @@ public final class MotionScene {
                     ((api.java.lang.StringBuilder) oA2).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = "MotionScene";
-                    api.io.sentry.android.core.w0.d(oA2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA2, oA1);
                     oA1 = ((api.androidx.constraintlayout.motion.widget.MotionScene) self).mConstraintSetMap;
                     arg2 = 0;
                     oA2 = null;
@@ -3100,7 +3100,7 @@ public final class MotionScene {
                 case 3:
                     arg1 = "MotionScene";
                     o0 = "Cannot be derived from yourself";
-                    api.io.sentry.android.core.w0.d(arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, o0);
                     return;
                 case 4:
                     ((api.androidx.constraintlayout.motion.widget.MotionScene) self).readConstraintChain(i1, arg1);

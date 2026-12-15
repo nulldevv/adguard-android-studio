@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$k$c$c */
+/** HttpsFilteredAppsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$k$c$c) */
 public final class HttpsFilteredAppsFragment$k$c$c {
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/HttpsFilteredAppsFragment$k$c$c; */
     public static Object e;
@@ -18,7 +18,7 @@ public final class HttpsFilteredAppsFragment$k$c$c {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 2;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -31,9 +31,9 @@ public final class HttpsFilteredAppsFragment$k$c$c {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$b) arg1).n();
                     i1 = 1;
                     i0 = api.N8.o.N(o0, arg2, i1);

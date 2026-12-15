@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatBackgroundHelper */
+/** AppCompatBackgroundHelper.java (androidx.appcompat.widget.AppCompatBackgroundHelper) */
 public final class AppCompatBackgroundHelper {
     public int mBackgroundResId;
     /** Landroidx/appcompat/widget/TintInfo; */

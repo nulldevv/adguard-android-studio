@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotationMap */
+/** AnnotationMap.java (com.fasterxml.jackson.databind.introspect.AnnotationMap) */
 public final class AnnotationMap {
     /** Ljava/util/HashMap; */
     public Object _annotations;

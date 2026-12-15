@@ -1,17 +1,17 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j */
+/** DomainStatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) */
 public final class DomainStatisticsFragment$j {
     /** LV2/j$d; */
-    public Object g;
+    public Object bundleForRequests;
     /** LV2/j$e; */
-    public Object h;
+    public Object bundleForRequestsCharts;
     /** Lcom/adguard/android/storage/DatePeriod; */
-    public Object i;
+    public Object selectedDatePeriod;
     /** LC5/a; */
-    public Object j;
+    public Object openedHolder;
     /** LC5/b; */
-    public Object k;
+    public Object selectedHolder;
     /** Lcom/adguard/android/ui/fragment/statistics/DomainStatisticsFragment; */
     public Object l;
 
@@ -26,15 +26,15 @@ public final class DomainStatisticsFragment$j {
         o12 = arg5;
         o13 = arg6;
         o0 = "bundleForRequests";
-        api.kotlin.jvm.internal.p.g(o9, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o0);
         o0 = "bundleForRequestsCharts";
-        api.kotlin.jvm.internal.p.g(o10, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o0);
         o0 = "selectedDatePeriod";
-        api.kotlin.jvm.internal.p.g(o11, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o11, o0);
         o0 = "openedHolder";
-        api.kotlin.jvm.internal.p.g(o12, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o0);
         o0 = "selectedHolder";
-        api.kotlin.jvm.internal.p.g(o13, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o0);
         o3 = arg1;
         ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).l = o3;
         i7 = api.e.g.l3;
@@ -67,47 +67,47 @@ public final class DomainStatisticsFragment$j {
         o5 = o15;
         i6 = i16;
         o7 = o17;
-        ((api.r2.b) o0).$init(i1, o2, o3, o4, o5, i6, o7);
-        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).g = o9;
-        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).h = o10;
-        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).i = o11;
-        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).j = o12;
-        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).k = o13;
+        ((api.r2.RecyclerEntities$b) o0).$init(i1, o2, o3, o4, o5, i6, o7);
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).bundleForRequests = o9;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).bundleForRequestsCharts = o10;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).selectedDatePeriod = o11;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).openedHolder = o12;
+        ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) o8).selectedHolder = o13;
         return;
     }
 
     /** i()LV2/j$d; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getBundleForRequests(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).g;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).bundleForRequests;
         return o0;
     }
 
     /** j()LV2/j$e; */
-    public static Object j(Object self) throws Throwable {
+    public static Object getBundleForRequestsCharts(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).h;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).bundleForRequestsCharts;
         return o0;
     }
 
     /** k()LC5/a; */
-    public static Object k(Object self) throws Throwable {
+    public static Object getOpenedHolder(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).j;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).openedHolder;
         return o0;
     }
 
     /** l()Lcom/adguard/android/storage/DatePeriod; */
-    public static Object l(Object self) throws Throwable {
+    public static Object getSelectedDatePeriod(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).i;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).selectedDatePeriod;
         return o0;
     }
 
     /** m()LC5/b; */
-    public static Object m(Object self) throws Throwable {
+    public static Object getSelectedHolder(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).k;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.DomainStatisticsFragment$j) self).selectedHolder;
         return o0;
     }
 }

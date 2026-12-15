@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatRadioButton$InspectionCompanion */
+/** AppCompatRadioButton$InspectionCompanion.java (androidx.appcompat.widget.AppCompatRadioButton$InspectionCompanion) */
 public final class AppCompatRadioButton$InspectionCompanion {
     public int mBackgroundTintId;
     public int mBackgroundTintModeId;

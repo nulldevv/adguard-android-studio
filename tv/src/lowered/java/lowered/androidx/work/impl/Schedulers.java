@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.Schedulers */
+/** Schedulers.java (androidx.work.impl.Schedulers) */
 public final class Schedulers {
     public static final String GCM_SCHEDULER = "androidx.work.impl.background.gcm.GcmScheduler";
     public static String TAG;

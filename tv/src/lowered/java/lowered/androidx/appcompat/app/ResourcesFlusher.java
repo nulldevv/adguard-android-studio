@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.ResourcesFlusher */
+/** ResourcesFlusher.java (androidx.appcompat.app.ResourcesFlusher) */
 public final class ResourcesFlusher {
     public static final String TAG = "ResourcesFlusher";
     /** Ljava/lang/reflect/Field; */
@@ -57,7 +57,7 @@ public final class ResourcesFlusher {
                 case 4:
                     o2 = caughtError;
                     o3 = "Could not retrieve Resources#mDrawableCache field";
-                    api.io.sentry.android.core.w0.e(o1, o3, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o3, o2);
                 case 5:
                     api.androidx.appcompat.app.ResourcesFlusher.sDrawableCacheFieldFetched = i0;
                 case 6:
@@ -76,7 +76,7 @@ public final class ResourcesFlusher {
                 case 9:
                     arg1 = caughtError;
                     o0 = "Could not retrieve value from Resources#mDrawableCache";
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                     iA0 = 0;
                     arg1 = null;
                 case 10:
@@ -119,7 +119,7 @@ public final class ResourcesFlusher {
                 case 4:
                     o2 = caughtError;
                     o3 = "Could not retrieve Resources#mDrawableCache field";
-                    api.io.sentry.android.core.w0.e(o1, o3, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o3, o2);
                 case 5:
                     api.androidx.appcompat.app.ResourcesFlusher.sDrawableCacheFieldFetched = i0;
                 case 6:
@@ -137,7 +137,7 @@ public final class ResourcesFlusher {
                 case 9:
                     arg1 = caughtError;
                     o0 = "Could not retrieve value from Resources#mDrawableCache";
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                 case 10:
                     iA0 = 0;
                     arg1 = null;
@@ -181,7 +181,7 @@ public final class ResourcesFlusher {
                 case 3:
                     o0 = caughtError;
                     o3 = "Could not retrieve Resources#mResourcesImpl field";
-                    api.io.sentry.android.core.w0.e(o1, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o3, o0);
                 case 4:
                     api.androidx.appcompat.app.ResourcesFlusher.sResourcesImplFieldFetched = i2;
                 case 5:
@@ -204,7 +204,7 @@ public final class ResourcesFlusher {
                 case 10:
                     arg1 = caughtError;
                     o0 = "Could not retrieve value from Resources#mResourcesImpl";
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                     arg1 = o3;
                 case 11:
                     if (arg1 != null) { block = 13; continue; }
@@ -229,7 +229,7 @@ public final class ResourcesFlusher {
                 case 16:
                     o0 = caughtError;
                     o4 = "Could not retrieve ResourcesImpl#mDrawableCache field";
-                    api.io.sentry.android.core.w0.e(o1, o4, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o4, o0);
                 case 17:
                     api.androidx.appcompat.app.ResourcesFlusher.sDrawableCacheFieldFetched = i2;
                 case 18:
@@ -247,7 +247,7 @@ public final class ResourcesFlusher {
                 case 21:
                     arg1 = caughtError;
                     o0 = "Could not retrieve value from ResourcesImpl#mDrawableCache";
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                 case 22:
                     if (o3 == null) { block = 24; continue; }
                 case 23:
@@ -285,7 +285,7 @@ public final class ResourcesFlusher {
                 case 3:
                     o0 = caughtError;
                     o3 = "Could not find ThemedResourceCache class";
-                    api.io.sentry.android.core.w0.e(o2, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o3, o0);
                 case 4:
                     api.androidx.appcompat.app.ResourcesFlusher.sThemedResourceCacheClazzFetched = i1;
                 case 5:
@@ -311,7 +311,7 @@ public final class ResourcesFlusher {
                 case 10:
                     o0 = caughtError;
                     o3 = "Could not retrieve ThemedResourceCache#mUnthemedEntries field";
-                    api.io.sentry.android.core.w0.e(o2, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o3, o0);
                 case 11:
                     api.androidx.appcompat.app.ResourcesFlusher.sThemedResourceCache_mUnthemedEntriesFieldFetched = i1;
                 case 12:
@@ -332,7 +332,7 @@ public final class ResourcesFlusher {
                 case 16:
                     arg1 = caughtError;
                     o0 = "Could not retrieve value from ThemedResourceCache#mUnthemedEntries";
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                     iA0 = 0;
                     arg1 = null;
                 case 17:

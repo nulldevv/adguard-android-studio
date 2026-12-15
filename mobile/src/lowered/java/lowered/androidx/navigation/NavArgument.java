@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavArgument */
+/** NavArgument.kt (androidx.navigation.NavArgument) */
 public final class NavArgument {
     /** Ljava/lang/Object; */
     public Object defaultValue;
@@ -10,7 +10,7 @@ public final class NavArgument {
     public Object type;
 
     /** <init>(Landroidx/navigation/NavType;ZLjava/lang/Object;Z)V */
-    public static void initialize(Object self, Object arg1, int arg2, Object arg3, int arg4) throws Throwable {
+    public static void initialize(Object self, Object arg1, int isNullable, Object defaultValue, int defaultValuePresent) throws Throwable {
         Object o0 = null, oA2 = null;
         int i0 = 0;
         int block = 0;
@@ -18,12 +18,12 @@ public final class NavArgument {
             switch (block) {
                 case 0:
                     o0 = "type";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     ((api.java.lang.Object) self).$init();
                     i0 = ((api.androidx.navigation.NavType) arg1).isNullableAllowed();
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
-                    if (arg2 != 0) { block = 3; continue; }
+                    if (isNullable != 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
                 case 3:
@@ -39,18 +39,18 @@ public final class NavArgument {
                     ((api.java.lang.IllegalArgumentException) oA2).$init(arg1);
                     throw (Throwable) oA2;
                 case 4:
-                    if (arg2 != 0) { block = 9; continue; }
+                    if (isNullable != 0) { block = 9; continue; }
                 case 5:
-                    if (arg4 == 0) { block = 9; continue; }
+                    if (defaultValuePresent == 0) { block = 9; continue; }
                 case 6:
-                    if (arg3 == null) { block = 8; continue; }
+                    if (defaultValue == null) { block = 8; continue; }
                 case 7:
                     block = 9; continue;
                 case 8:
                     oA2 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) oA2).$init();
-                    arg3 = "Argument with type ";
-                    ((api.java.lang.StringBuilder) oA2).append(arg3);
+                    defaultValue = "Argument with type ";
+                    ((api.java.lang.StringBuilder) oA2).append(defaultValue);
                     arg1 = ((api.androidx.navigation.NavType) arg1).getName();
                     ((api.java.lang.StringBuilder) oA2).append(arg1);
                     arg1 = " has null value but is not nullable.";
@@ -62,16 +62,16 @@ public final class NavArgument {
                     throw (Throwable) oA2;
                 case 9:
                     ((api.androidx.navigation.NavArgument) self).type = arg1;
-                    ((api.androidx.navigation.NavArgument) self).isNullable = arg2;
-                    ((api.androidx.navigation.NavArgument) self).defaultValue = arg3;
-                    ((api.androidx.navigation.NavArgument) self).isDefaultValuePresent = arg4;
+                    ((api.androidx.navigation.NavArgument) self).isNullable = isNullable;
+                    ((api.androidx.navigation.NavArgument) self).defaultValue = defaultValue;
+                    ((api.androidx.navigation.NavArgument) self).isDefaultValuePresent = defaultValuePresent;
                     return;
             }
         }
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -79,37 +79,37 @@ public final class NavArgument {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
                     i1 = 0;
                     o1 = null;
-                    if (arg1 == null) { block = 17; continue; }
+                    if (other == null) { block = 17; continue; }
                 case 3:
-                    o2 = ((api.java.lang.Object) arg1).$getClass();
+                    o2 = ((api.java.lang.Object) other).$getClass();
                     o3 = api.androidx.navigation.NavArgument.class;
-                    i2 = api.kotlin.jvm.internal.p.b(o3, o2);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o3, o2);
                     if (i2 != 0) { block = 5; continue; }
                 case 4:
                     block = 17; continue;
                 case 5:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavArgument.class);
+                    other = bridge.Runtime.cast(other, api.androidx.navigation.NavArgument.class);
                     i2 = ((api.androidx.navigation.NavArgument) self).isNullable;
-                    i3 = ((api.androidx.navigation.NavArgument) arg1).isNullable;
+                    i3 = ((api.androidx.navigation.NavArgument) other).isNullable;
                     if (i2 == i3) { block = 7; continue; }
                 case 6:
                     return i1;
                 case 7:
                     i2 = ((api.androidx.navigation.NavArgument) self).isDefaultValuePresent;
-                    i3 = ((api.androidx.navigation.NavArgument) arg1).isDefaultValuePresent;
+                    i3 = ((api.androidx.navigation.NavArgument) other).isDefaultValuePresent;
                     if (i2 == i3) { block = 9; continue; }
                 case 8:
                     return i1;
                 case 9:
                     o2 = ((api.androidx.navigation.NavArgument) self).type;
-                    o3 = ((api.androidx.navigation.NavArgument) arg1).type;
-                    i2 = api.kotlin.jvm.internal.p.b(o2, o3);
+                    o3 = ((api.androidx.navigation.NavArgument) other).type;
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, o3);
                     if (i2 != 0) { block = 11; continue; }
                 case 10:
                     return i1;
@@ -117,12 +117,12 @@ public final class NavArgument {
                     o2 = ((api.androidx.navigation.NavArgument) self).defaultValue;
                     if (o2 == null) { block = 13; continue; }
                 case 12:
-                    arg1 = ((api.androidx.navigation.NavArgument) arg1).defaultValue;
-                    i0 = api.kotlin.jvm.internal.p.b(o2, arg1);
+                    other = ((api.androidx.navigation.NavArgument) other).defaultValue;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o2, other);
                     block = 16; continue;
                 case 13:
-                    arg1 = ((api.androidx.navigation.NavArgument) arg1).defaultValue;
-                    if (arg1 != null) { block = 15; continue; }
+                    other = ((api.androidx.navigation.NavArgument) other).defaultValue;
+                    if (other != null) { block = 15; continue; }
                 case 14:
                     block = 16; continue;
                 case 15:
@@ -196,7 +196,7 @@ public final class NavArgument {
     }
 
     /** putDefaultValue(Ljava/lang/String;Landroid/os/Bundle;)V */
-    public static void putDefaultValue(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void putDefaultValue(Object self, Object name, Object bundle) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -204,15 +204,15 @@ public final class NavArgument {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(name, o0);
                     o0 = "bundle";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(bundle, o0);
                     i0 = ((api.androidx.navigation.NavArgument) self).isDefaultValuePresent;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavArgument) self).type;
                     o1 = ((api.androidx.navigation.NavArgument) self).defaultValue;
-                    ((api.androidx.navigation.NavType) o0).put(arg2, arg1, o1);
+                    ((api.androidx.navigation.NavType) o0).put(bundle, name, o1);
                 case 2:
                     return;
             }
@@ -262,14 +262,14 @@ public final class NavArgument {
                 case 2:
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "sb.toString()";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     return o0;
             }
         }
     }
 
     /** verify(Ljava/lang/String;Landroid/os/Bundle;)Z */
-    public static int verify(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int verify(Object self, Object name, Object bundle) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -278,25 +278,25 @@ public final class NavArgument {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(name, o0);
                     o0 = "bundle";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(bundle, o0);
                     i0 = ((api.androidx.navigation.NavArgument) self).isNullable;
                     i1 = 0;
                     o1 = null;
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
-                    i0 = ((api.android.os.BaseBundle) arg2).containsKey(arg1);
+                    i0 = ((api.android.os.BaseBundle) bundle).containsKey(name);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
-                    o0 = ((api.android.os.BaseBundle) arg2).get(arg1);
+                    o0 = ((api.android.os.BaseBundle) bundle).get(name);
                     if (o0 != null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
                     try {
                         o0 = ((api.androidx.navigation.NavArgument) self).type;
-                        ((api.androidx.navigation.NavType) o0).get(arg2, arg1);
+                        ((api.androidx.navigation.NavType) o0).get(bundle, name);
                     } catch (caught.api.java.lang.ClassCastException error) {
                         caughtError = error;
                         block = 6; continue;

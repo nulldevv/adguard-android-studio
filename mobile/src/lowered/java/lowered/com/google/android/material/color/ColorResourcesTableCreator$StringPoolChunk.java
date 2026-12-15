@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.ColorResourcesTableCreator$StringPoolChunk */
+/** ColorResourcesTableCreator.java (com.google.android.material.color.ColorResourcesTableCreator$StringPoolChunk) */
 public final class ColorResourcesTableCreator$StringPoolChunk {
     public static final int FLAG_UTF8 = 256;
     public static final short HEADER_SIZE = 28;

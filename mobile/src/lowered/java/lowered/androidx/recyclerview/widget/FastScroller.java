@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.FastScroller */
+/** FastScroller.java (androidx.recyclerview.widget.FastScroller) */
 public final class FastScroller {
     public static final int ANIMATION_STATE_FADING_IN = 1;
     public static final int ANIMATION_STATE_FADING_OUT = 3;

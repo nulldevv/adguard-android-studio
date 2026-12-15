@@ -1,19 +1,19 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$h */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$h) */
 public final class HomeFragment$h {
     /** Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
-    public Object a;
+    public Object ads;
     /** Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
-    public Object b;
+    public Object stealth;
     /** Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
-    public Object c;
+    public Object annoyances;
     /** Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
-    public Object d;
+    public Object dns;
     /** Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
-    public Object e;
+    public Object firewall;
     /** Landroid/widget/ImageView; */
-    public Object f;
+    public Object integrationView;
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object g;
 
@@ -22,40 +22,40 @@ public final class HomeFragment$h {
         Object o0 = null;
         int iA1 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g = arg1;
         ((api.java.lang.Object) self).$init();
         iA1 = api.e.f.I0;
         arg1 = ((api.android.view.View) arg2).findViewById(iA1);
         o0 = "findViewById(...)";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox.class);
-        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).a = arg1;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).ads = arg1;
         iA1 = api.e.f.d9;
         arg1 = ((api.android.view.View) arg2).findViewById(iA1);
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox.class);
-        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).b = arg1;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).stealth = arg1;
         iA1 = api.e.f.L6;
         arg1 = ((api.android.view.View) arg2).findViewById(iA1);
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox.class);
-        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).c = arg1;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).annoyances = arg1;
         iA1 = api.e.f.g3;
         arg1 = ((api.android.view.View) arg2).findViewById(iA1);
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox.class);
-        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).d = arg1;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).dns = arg1;
         iA1 = api.e.f.V3;
         arg1 = ((api.android.view.View) arg2).findViewById(iA1);
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox.class);
-        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).e = arg1;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).firewall = arg1;
         iA1 = api.e.f.f6;
         arg1 = ((api.android.view.View) arg2).findViewById(iA1);
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.android.widget.ImageView.class);
-        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).f = arg1;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).integrationView = arg1;
         return;
     }
 
@@ -87,37 +87,37 @@ public final class HomeFragment$h {
 
     /** e(Lcom/adguard/android/ui/fragment/HomeFragment$h;)Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
     public static Object e(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).a;
+        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).ads;
         return arg1;
     }
 
     /** f(Lcom/adguard/android/ui/fragment/HomeFragment$h;)Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
     public static Object f(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).c;
+        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).annoyances;
         return arg1;
     }
 
     /** g(Lcom/adguard/android/ui/fragment/HomeFragment$h;)Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
     public static Object g(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).d;
+        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).dns;
         return arg1;
     }
 
     /** h(Lcom/adguard/android/ui/fragment/HomeFragment$h;)Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
     public static Object h(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).e;
+        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).firewall;
         return arg1;
     }
 
     /** i(Lcom/adguard/android/ui/fragment/HomeFragment$h;)Landroid/widget/ImageView; */
     public static Object i(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).f;
+        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).integrationView;
         return arg1;
     }
 
     /** j(Lcom/adguard/android/ui/fragment/HomeFragment$h;)Lcom/adguard/mobile/multikit/common/ui/view/ConstructCheckBox; */
     public static Object j(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).b;
+        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) arg1).stealth;
         return arg1;
     }
 
@@ -149,9 +149,9 @@ public final class HomeFragment$h {
     public static void s(Object arg1, Object arg2, int arg3) throws Throwable {
         Object o0 = null;
         o0 = "$onCheckChanged";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "<anonymous parameter 0>";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         arg2 = api.java.lang.Boolean.valueOf(arg3);
         ((api.kotlin.jvm.functions.Function1) arg1).invoke(arg2);
         return;
@@ -161,9 +161,9 @@ public final class HomeFragment$h {
     public static int t(Object arg1, int arg2, Object arg3, Object arg4) throws Throwable {
         int iA0 = 0, iA3 = 0;
         arg4 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg4);
         arg4 = "$bundle";
-        api.kotlin.jvm.internal.p.g(arg3, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg4);
         iA3 = api.e.f.k5;
         arg4 = new int[] {iA3};
         api.com.adguard.android.ui.fragment.HomeFragment.M(arg1, arg4, arg2, arg3);
@@ -176,14 +176,14 @@ public final class HomeFragment$h {
         Object o1 = null, o2 = null;
         int i0 = 0, iA0 = 0, iA1 = 0;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         iA1 = api.e.f.k5;
         arg2 = new int[] {iA1};
         i0 = api.e.f.c4;
         o1 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o1).$init();
         o2 = ((api.com.adguard.android.ui.fragment.HomeFragment) arg1).f0();
-        o1 = api.x3.c.i(o1, o2);
+        o1 = api.x3.BundleExtensions.i(o1, o2);
         api.com.adguard.android.ui.fragment.HomeFragment.M(arg1, arg2, i0, o1);
         iA0 = 1;
         return iA0;
@@ -192,13 +192,13 @@ public final class HomeFragment$h {
     /** x(Lt7/a;Landroid/view/View;)V */
     public static void x(Object arg1, Object arg2) throws Throwable {
         arg2 = "$onClickListener";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        ((api.t7.a) arg1).invoke();
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        ((api.t7.Functions$a) arg1).invoke();
         return;
     }
 
     /** A(Landroid/view/View;)V */
-    public static void A(Object self, Object arg1) throws Throwable {
+    public static void A(Object self, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int block = 0;
         for (;;) {
@@ -218,8 +218,8 @@ public final class HomeFragment$h {
                 case 4:
                     o2 = api.com.adguard.android.ui.fragment.HomeFragment$h$m.$allocate();
                     o3 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
-                    ((api.com.adguard.android.ui.fragment.HomeFragment$h$m) o2).$init(o3, o0, arg1);
-                    ((api.x5.t) o1).c(o2);
+                    ((api.com.adguard.android.ui.fragment.HomeFragment$h$m) o2).$init(o3, o0, sourceView);
+                    ((api.x5.TaskAutomaticQueue) o1).c(o2);
                     return;
             }
         }
@@ -249,7 +249,7 @@ public final class HomeFragment$h {
     }
 
     /** p(IILandroid/os/Bundle;)V */
-    public static void p(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static void p(Object self, int parentId, int id, Object bundle) throws Throwable {
         Object o0 = null, o3 = null, o5 = null, oA1 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
         int block = 0;
@@ -257,13 +257,13 @@ public final class HomeFragment$h {
             switch (block) {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
-                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.i.c(o0);
+                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.c(o0);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.androidx.navigation.NavController) o0).navigate(arg1);
+                    ((api.androidx.navigation.NavController) o0).navigate(parentId);
                 case 2:
                     oA1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
-                    oA1 = api.com.adguard.mobile.multikit.common.ui.extension.i.c(oA1);
+                    oA1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.c(oA1);
                     if (oA1 == null) { block = 4; continue; }
                 case 3:
                     o0 = api.androidx.navigation.NavOptions$Builder.$allocate();
@@ -274,10 +274,10 @@ public final class HomeFragment$h {
                     i2 = 1;
                     i3 = 0;
                     o3 = null;
-                    i1 = arg2;
+                    i1 = id;
                     o0 = api.androidx.navigation.NavOptions$Builder.setPopUpTo$default(o0, i1, i2, i3, i4, o5);
                     o0 = ((api.androidx.navigation.NavOptions$Builder) o0).build();
-                    ((api.androidx.navigation.NavController) oA1).navigate(arg2, arg3, o0);
+                    ((api.androidx.navigation.NavController) oA1).navigate(id, bundle, o0);
                 case 4:
                     return;
             }
@@ -285,38 +285,38 @@ public final class HomeFragment$h {
     }
 
     /** q(ZLI2/G$n;Landroid/view/View;)V */
-    public static void q(Object self, int arg1, Object arg2, Object arg3) throws Throwable {
+    public static void q(Object self, int isChecked, Object config, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null, o6 = null;
         int i4 = 0, iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o2 = ((api.I2.G$n) arg2).c();
-                    if (arg1 == 0) { block = 5; continue; }
+                    o2 = ((api.I2.HomeViewModel$n) config).c();
+                    if (isChecked == 0) { block = 5; continue; }
                 case 1:
                     iA2 = ((api.java.util.List) o2).isEmpty();
                     if (iA2 == 0) { block = 3; continue; }
                 case 2:
                     block = 5; continue;
                 case 3:
-                    arg2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
-                    arg2 = api.com.adguard.android.ui.fragment.HomeFragment.I(arg2);
-                    if (arg2 == null) { block = 6; continue; }
+                    config = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
+                    config = api.com.adguard.android.ui.fragment.HomeFragment.I(config);
+                    if (config == null) { block = 6; continue; }
                 case 4:
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o6 = api.com.adguard.android.ui.fragment.HomeFragment$h$b.$allocate();
                     o0 = o6;
-                    o3 = arg3;
-                    i4 = arg1;
+                    o3 = sourceView;
+                    i4 = isChecked;
                     o5 = self;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$b) o0).$init(o1, o2, o3, i4, o5);
-                    ((api.x5.t) arg2).c(o6);
+                    ((api.x5.TaskAutomaticQueue) config).c(o6);
                     block = 6; continue;
                 case 5:
-                    arg2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
-                    arg2 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg2);
-                    ((api.I2.G) arg2).z0(arg1);
+                    config = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
+                    config = api.com.adguard.android.ui.fragment.HomeFragment.K(config);
+                    ((api.I2.HomeViewModel) config).z0(isChecked);
                 case 6:
                     return;
             }
@@ -336,7 +336,7 @@ public final class HomeFragment$h {
         o2 = null;
         o0 = arg1;
         i1 = arg2;
-        api.com.adguard.mobile.multikit.common.ui.extension.d.c(o0, i1, i2, o3, i4, o5);
+        api.com.adguard.mobile.multikit.common.ui.extension.CompoundButtonExtensions.c(o0, i1, i2, o3, i4, o5);
         oA2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
         arg5 = api.P1.z.$allocate();
         ((api.P1.z) arg5).$init(oA2, arg3, arg4);
@@ -362,7 +362,7 @@ public final class HomeFragment$h {
     }
 
     /** w(LI2/G$l;)V */
-    public static void w(Object self, Object arg1) throws Throwable {
+    public static void w(Object self, Object integrationState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -370,66 +370,66 @@ public final class HomeFragment$h {
             switch (block) {
                 case 0:
                     o0 = "integrationState";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = api.I2.G$l$a.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(integrationState, o0);
+                    o0 = api.I2.HomeViewModel$l$a.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     block = 5; continue;
                 case 2:
-                    o0 = api.I2.G$l$b.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$b.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
-                    o0 = api.I2.G$l$c.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$c.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
-                    arg1 = api.com.adguard.android.ui.fragment.HomeFragment$a.Disabled;
+                    integrationState = api.com.adguard.android.ui.fragment.HomeFragment$a.Disabled;
                     block = 18; continue;
                 case 6:
-                    o0 = api.I2.G$l$f.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$f.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 8; continue; }
                 case 7:
                     block = 11; continue;
                 case 8:
-                    o0 = api.I2.G$l$g.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$g.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 10; continue; }
                 case 9:
                     block = 11; continue;
                 case 10:
-                    o0 = api.I2.G$l$d.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$d.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 12; continue; }
                 case 11:
-                    arg1 = api.com.adguard.android.ui.fragment.HomeFragment$a.EnabledWithCollectiveWorkOrOnlyAdGuardVpnWork;
+                    integrationState = api.com.adguard.android.ui.fragment.HomeFragment$a.EnabledWithCollectiveWorkOrOnlyAdGuardVpnWork;
                     block = 18; continue;
                 case 12:
-                    o0 = api.I2.G$l$e.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$e.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 14; continue; }
                 case 13:
                     block = 15; continue;
                 case 14:
-                    o0 = api.I2.G$l$h.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$h.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (i0 == 0) { block = 16; continue; }
                 case 15:
-                    arg1 = api.com.adguard.android.ui.fragment.HomeFragment$a.EnabledWithoutCollectiveWork;
+                    integrationState = api.com.adguard.android.ui.fragment.HomeFragment$a.EnabledWithoutCollectiveWork;
                     block = 18; continue;
                 case 16:
-                    o0 = api.I2.G$l$i.a;
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I2.HomeViewModel$l$i.a;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(integrationState, o0);
                     if (iA1 == 0) { block = 39; continue; }
                 case 17:
-                    arg1 = api.com.adguard.android.ui.fragment.HomeFragment$a.Hidden;
+                    integrationState = api.com.adguard.android.ui.fragment.HomeFragment$a.Hidden;
                 case 18:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$h$a.a;
-                    iA1 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA1 = ((api.java.lang.Enum) integrationState).ordinal();
                     iA1 = ((int[]) o0)[iA1];
                     i0 = 1;
                     i1 = 0;
@@ -446,96 +446,96 @@ public final class HomeFragment$h {
                     if (iA1 != i0) { block = 25; continue; }
                 case 22:
                     iA1 = 0;
-                    arg1 = null;
+                    integrationState = null;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$h$f.e;
-                    arg1 = api.e7.t.a(arg1, o0);
+                    integrationState = api.e7.Tuples$t.a(integrationState, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment.H(o0);
                     if (o0 != null) { block = 24; continue; }
                 case 23:
                     block = 35; continue;
                 case 24:
-                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o0).s(i1);
+                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o0).setCollectiveWorkWithAdGuardVpn(i1);
                     block = 35; continue;
                 case 25:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    integrationState = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) integrationState).$init();
+                    throw (Throwable) integrationState;
                 case 26:
                     iA1 = api.e.e.Q;
-                    arg1 = api.java.lang.Integer.valueOf(iA1);
+                    integrationState = api.java.lang.Integer.valueOf(iA1);
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$h$e.$allocate();
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$e) o0).$init(o2);
-                    arg1 = api.e7.t.a(arg1, o0);
+                    integrationState = api.e7.Tuples$t.a(integrationState, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment.H(o0);
                     if (o0 != null) { block = 28; continue; }
                 case 27:
                     block = 35; continue;
                 case 28:
-                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o0).s(i1);
+                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o0).setCollectiveWorkWithAdGuardVpn(i1);
                     block = 35; continue;
                 case 29:
                     iA1 = api.e.e.R;
-                    arg1 = api.java.lang.Integer.valueOf(iA1);
+                    integrationState = api.java.lang.Integer.valueOf(iA1);
                     o1 = api.com.adguard.android.ui.fragment.HomeFragment$h$d.$allocate();
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$d) o1).$init(o2);
-                    arg1 = api.e7.t.a(arg1, o1);
+                    integrationState = api.e7.Tuples$t.a(integrationState, o1);
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o1 = api.com.adguard.android.ui.fragment.HomeFragment.H(o1);
                     if (o1 != null) { block = 31; continue; }
                 case 30:
                     block = 35; continue;
                 case 31:
-                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o1).s(i0);
+                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o1).setCollectiveWorkWithAdGuardVpn(i0);
                     block = 35; continue;
                 case 32:
                     iA1 = api.e.e.Q;
-                    arg1 = api.java.lang.Integer.valueOf(iA1);
+                    integrationState = api.java.lang.Integer.valueOf(iA1);
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$h$c.$allocate();
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$c) o0).$init(self, o2);
-                    arg1 = api.e7.t.a(arg1, o0);
+                    integrationState = api.e7.Tuples$t.a(integrationState, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment.H(o0);
                     if (o0 != null) { block = 34; continue; }
                 case 33:
                     block = 35; continue;
                 case 34:
-                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o0).s(i1);
+                    ((api.com.adguard.android.ui.fragment.HomeFragment$i) o0).setCollectiveWorkWithAdGuardVpn(i1);
                 case 35:
-                    o0 = ((api.e7.n) arg1).a();
+                    o0 = ((api.e7.Tuples$n) integrationState).a();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Integer.class);
-                    arg1 = ((api.e7.n) arg1).b();
-                    arg1 = bridge.Runtime.cast(arg1, api.t7.a.class);
+                    integrationState = ((api.e7.Tuples$n) integrationState).b();
+                    integrationState = bridge.Runtime.cast(integrationState, api.t7.Functions$a.class);
                     if (o0 == null) { block = 37; continue; }
                 case 36:
                     i0 = ((api.java.lang.Number) o0).intValue();
-                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).f;
+                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).integrationView;
                     ((api.android.widget.ImageView) o1).setImageResource(i0);
                     block = 38; continue;
                 case 37:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).f;
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).integrationView;
                     i1 = 8;
                     ((api.android.widget.ImageView) o0).setVisibility(i1);
                 case 38:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).f;
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).integrationView;
                     o1 = api.P1.x.$allocate();
-                    ((api.P1.x) o1).$init(arg1);
+                    ((api.P1.x) o1).$init(integrationState);
                     ((api.android.view.View) o0).setOnClickListener(o1);
                     return;
                 case 39:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    integrationState = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) integrationState).$init();
+                    throw (Throwable) integrationState;
             }
         }
     }
 
     /** y(LI2/G$n;)V */
-    public static void y(Object self, Object arg1) throws Throwable {
+    public static void y(Object self, Object config) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null, o9 = null, o10 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, iA1 = 0;
         long l7 = 0L;
@@ -544,8 +544,8 @@ public final class HomeFragment$h {
             switch (block) {
                 case 0:
                     o0 = "config";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.I2.G$n) arg1).b();
+                    api.kotlin.jvm.internal.Intrinsics.g(config, o0);
+                    i0 = ((api.I2.HomeViewModel$n) config).b();
                     i1 = 0;
                     o1 = null;
                     i2 = 1;
@@ -553,14 +553,14 @@ public final class HomeFragment$h {
                     o3 = null;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).a;
-                    i6 = ((api.I2.G$n) arg1).a();
+                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).ads;
+                    i6 = ((api.I2.HomeViewModel$n) config).a();
                     i7 = api.e.f.b4;
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment) o4).f0();
-                    o8 = api.x3.c.i(o0, o4);
+                    o8 = api.x3.BundleExtensions.i(o0, o4);
                     o9 = api.com.adguard.android.ui.fragment.HomeFragment$h$g.$allocate();
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$g) o9).$init(o0);
@@ -568,20 +568,20 @@ public final class HomeFragment$h {
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h) o4).r(o5, i6, i7, o8, o9);
                     block = 3; continue;
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).a;
-                    api.W4.r.b(o0, i3, i2, o1);
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).ads;
+                    api.W4.VisibilityExtensions.b(o0, i3, i2, o1);
                 case 3:
-                    i0 = ((api.I2.G$n) arg1).h();
+                    i0 = ((api.I2.HomeViewModel$n) config).h();
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
-                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).d;
-                    i6 = ((api.I2.G$n) arg1).g();
+                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).dns;
+                    i6 = ((api.I2.HomeViewModel$n) config).g();
                     i7 = api.e.f.v4;
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment) o4).f0();
-                    o8 = api.x3.c.i(o0, o4);
+                    o8 = api.x3.BundleExtensions.i(o0, o4);
                     o9 = api.com.adguard.android.ui.fragment.HomeFragment$h$h.$allocate();
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$h) o9).$init(o0);
@@ -589,36 +589,36 @@ public final class HomeFragment$h {
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h) o4).r(o5, i6, i7, o8, o9);
                     block = 6; continue;
                 case 5:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).d;
-                    api.W4.r.b(o0, i3, i2, o1);
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).dns;
+                    api.W4.VisibilityExtensions.b(o0, i3, i2, o1);
                 case 6:
-                    i0 = ((api.I2.G$n) arg1).e();
+                    i0 = ((api.I2.HomeViewModel$n) config).e();
                     if (i0 == 0) { block = 8; continue; }
                 case 7:
-                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).c;
-                    i6 = ((api.I2.G$n) arg1).d();
+                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).annoyances;
+                    i6 = ((api.I2.HomeViewModel$n) config).d();
                     i7 = api.e.f.h4;
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment) o4).f0();
-                    o8 = api.x3.c.i(o0, o4);
+                    o8 = api.x3.BundleExtensions.i(o0, o4);
                     o9 = api.com.adguard.android.ui.fragment.HomeFragment$h$i.$allocate();
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
-                    ((api.com.adguard.android.ui.fragment.HomeFragment$h$i) o9).$init(self, arg1, o0);
+                    ((api.com.adguard.android.ui.fragment.HomeFragment$h$i) o9).$init(self, config, o0);
                     o4 = self;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h) o4).r(o5, i6, i7, o8, o9);
                     block = 9; continue;
                 case 8:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).c;
-                    api.W4.r.b(o0, i3, i2, o1);
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).annoyances;
+                    api.W4.VisibilityExtensions.b(o0, i3, i2, o1);
                 case 9:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).f;
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).integrationView;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).u(o0);
-                    o0 = ((api.I2.G$n) arg1).k();
+                    o0 = ((api.I2.HomeViewModel$n) config).k();
                     if (o0 == null) { block = 12; continue; }
                 case 10:
-                    i0 = ((api.L0.b) o0).a();
+                    i0 = ((api.L0.FullFunctionalityStrategy) o0).a();
                     if (i0 != i2) { block = 12; continue; }
                 case 11:
                     i0 = i2;
@@ -626,11 +626,11 @@ public final class HomeFragment$h {
                 case 12:
                     i0 = i3;
                 case 13:
-                    i4 = ((api.I2.G$n) arg1).n();
+                    i4 = ((api.I2.HomeViewModel$n) config).n();
                     if (i4 == 0) { block = 19; continue; }
                 case 14:
-                    o6 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).b;
-                    i4 = ((api.I2.G$n) arg1).m();
+                    o6 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).stealth;
+                    i4 = ((api.I2.HomeViewModel$n) config).m();
                     if (i4 == 0) { block = 17; continue; }
                 case 15:
                     if (i0 == 0) { block = 17; continue; }
@@ -645,28 +645,28 @@ public final class HomeFragment$h {
                     ((api.android.os.Bundle) o4).$init();
                     o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o5 = ((api.com.adguard.android.ui.fragment.HomeFragment) o5).f0();
-                    o9 = api.x3.c.i(o4, o5);
+                    o9 = api.x3.BundleExtensions.i(o4, o5);
                     o10 = api.com.adguard.android.ui.fragment.HomeFragment$h$j.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$j) o10).$init(o4, i0, self);
                     o5 = self;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h) o5).r(o6, i7, i8, o9, o10);
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).b;
-                    i4 = ((api.I2.G$n) arg1).o();
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).stealth;
+                    i4 = ((api.I2.HomeViewModel$n) config).o();
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).o(o0, i4);
                     block = 20; continue;
                 case 19:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).b;
-                    api.W4.r.b(o0, i3, i2, o1);
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).stealth;
+                    api.W4.VisibilityExtensions.b(o0, i3, i2, o1);
                 case 20:
-                    i0 = ((api.I2.G$n) arg1).j();
+                    i0 = ((api.I2.HomeViewModel$n) config).j();
                     if (i0 == 0) { block = 25; continue; }
                 case 21:
-                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).e;
-                    i0 = ((api.I2.G$n) arg1).p();
+                    o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).firewall;
+                    i0 = ((api.I2.HomeViewModel$n) config).p();
                     if (i0 == 0) { block = 23; continue; }
                 case 22:
-                    i0 = ((api.I2.G$n) arg1).i();
+                    i0 = ((api.I2.HomeViewModel$n) config).i();
                     i6 = i0;
                     block = 24; continue;
                 case 23:
@@ -677,73 +677,73 @@ public final class HomeFragment$h {
                     ((api.android.os.Bundle) o0).$init();
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment) o1).f0();
-                    o8 = api.x3.c.i(o0, o1);
+                    o8 = api.x3.BundleExtensions.i(o0, o1);
                     o9 = api.com.adguard.android.ui.fragment.HomeFragment$h$k.$allocate();
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
-                    ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) o9).$init(o0, arg1, self);
+                    ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) o9).$init(o0, config, self);
                     o4 = self;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h) o4).r(o5, i6, i7, o8, o9);
                     block = 26; continue;
                 case 25:
-                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).e;
-                    api.W4.r.b(o0, i3, i2, o1);
+                    o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).firewall;
+                    api.W4.VisibilityExtensions.b(o0, i3, i2, o1);
                 case 26:
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
-                    i1 = ((api.I2.G$n) arg1).b();
+                    i1 = ((api.I2.HomeViewModel$n) config).b();
                     if (i1 == 0) { block = 28; continue; }
                 case 27:
-                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).a;
+                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).ads;
                     ((api.java.util.List) o0).add(o1);
                 case 28:
-                    i1 = ((api.I2.G$n) arg1).n();
+                    i1 = ((api.I2.HomeViewModel$n) config).n();
                     if (i1 == 0) { block = 30; continue; }
                 case 29:
-                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).b;
+                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).stealth;
                     ((api.java.util.List) o0).add(o1);
                 case 30:
-                    i1 = ((api.I2.G$n) arg1).e();
+                    i1 = ((api.I2.HomeViewModel$n) config).e();
                     if (i1 == 0) { block = 32; continue; }
                 case 31:
-                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).c;
+                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).annoyances;
                     ((api.java.util.List) o0).add(o1);
                 case 32:
-                    i1 = ((api.I2.G$n) arg1).h();
+                    i1 = ((api.I2.HomeViewModel$n) config).h();
                     if (i1 == 0) { block = 34; continue; }
                 case 33:
-                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).d;
+                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).dns;
                     ((api.java.util.List) o0).add(o1);
                 case 34:
-                    i1 = ((api.I2.G$n) arg1).j();
+                    i1 = ((api.I2.HomeViewModel$n) config).j();
                     if (i1 == 0) { block = 36; continue; }
                 case 35:
-                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).e;
+                    o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).firewall;
                     ((api.java.util.List) o0).add(o1);
                 case 36:
-                    iA1 = ((api.I2.G$n) arg1).b();
+                    iA1 = ((api.I2.HomeViewModel$n) config).b();
                     if (iA1 == 0) { block = 38; continue; }
                 case 37:
-                    arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).f;
-                    ((api.java.util.List) o0).add(arg1);
+                    config = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).integrationView;
+                    ((api.java.util.List) o0).add(config);
                 case 38:
                     iA1 = ((api.java.util.Collection) o0).isEmpty();
                     iA1 = iA1 ^ i2;
                     if (iA1 == 0) { block = 40; continue; }
                 case 39:
-                    o4 = api.h5.a.a;
-                    arg1 = new api.android.view.View[i3];
-                    arg1 = ((api.java.util.Collection) o0).toArray(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.android.view.View[].class);
-                    i0 = java.lang.reflect.Array.getLength(arg1);
-                    arg1 = api.java.util.Arrays.copyOf(arg1, i0);
-                    o5 = arg1;
+                    o4 = api.h5.Animation.a;
+                    config = new api.android.view.View[i3];
+                    config = ((api.java.util.Collection) o0).toArray(config);
+                    config = bridge.Runtime.cast(config, api.android.view.View[].class);
+                    i0 = java.lang.reflect.Array.getLength(config);
+                    config = api.java.util.Arrays.copyOf(config, i0);
+                    o5 = config;
                     o5 = bridge.Runtime.cast(o5, api.android.view.View[].class);
                     i9 = 4;
                     i10 = 0;
                     o10 = null;
                     i6 = 1;
                     l7 = 0L;
-                    api.h5.a.h(o4, o5, i6, l7, i9, o10);
+                    api.h5.Animation.h(o4, o5, i6, l7, i9, o10);
                 case 40:
                     return;
             }
@@ -751,7 +751,7 @@ public final class HomeFragment$h {
     }
 
     /** z(Ljava/lang/String;Landroid/view/View;)V */
-    public static void z(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void z(Object self, Object privacyUrl, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int block = 0;
         for (;;) {
@@ -772,11 +772,11 @@ public final class HomeFragment$h {
                     o7 = api.com.adguard.android.ui.fragment.HomeFragment$h$l.$allocate();
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h) self).g;
                     o1 = o7;
-                    o4 = arg2;
-                    o5 = arg1;
+                    o4 = sourceView;
+                    o5 = privacyUrl;
                     o6 = self;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$h$l) o1).$init(o2, o3, o4, o5, o6);
-                    ((api.x5.t) o0).c(o7);
+                    ((api.x5.TaskAutomaticQueue) o0).c(o7);
                     return;
             }
         }

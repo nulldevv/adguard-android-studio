@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ChangeBounds */
+/** ChangeBounds.java (androidx.transition.ChangeBounds) */
 public final class ChangeBounds {
     /** Landroid/util/Property; */
     public static Object BOTTOM_RIGHT_ONLY_PROPERTY;

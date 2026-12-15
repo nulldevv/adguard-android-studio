@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.navigationrail;
 
-/** com.google.android.material.navigationrail.NavigationRailMenuView */
+/** NavigationRailMenuView.java (com.google.android.material.navigationrail.NavigationRailMenuView) */
 public final class NavigationRailMenuView {
     public int itemMinimumHeight;
     /** Landroid/widget/FrameLayout$LayoutParams; */

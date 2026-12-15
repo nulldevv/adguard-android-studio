@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.AnrIntegration */
+/** AnrIntegration.java (io.sentry.android.core.AnrIntegration) */
 public final class AnrIntegration {
     /** Lio/sentry/android/core/c; */
     public static Object l;
@@ -34,7 +34,7 @@ public final class AnrIntegration {
         o0 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) o0).$init();
         ((api.io.sentry.android.core.AnrIntegration) self).j = o0;
-        arg1 = api.io.sentry.android.core.W.a(arg1);
+        arg1 = api.io.sentry.android.core.ContextUtils.a(arg1);
         ((api.io.sentry.android.core.AnrIntegration) self).e = arg1;
         return;
     }
@@ -66,8 +66,8 @@ public final class AnrIntegration {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.io.sentry.q2) arg2).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     i2 = ((api.io.sentry.android.core.SentryAndroidOptions) arg2).isAnrEnabled();
                     o2 = api.java.lang.Boolean.valueOf(i2);
                     o2 = new api.java.lang.Object[] {(api.java.lang.Object) o2};
@@ -77,13 +77,13 @@ public final class AnrIntegration {
                     if (i0 == 0) { block = 5; continue; }
                 case 1:
                     o0 = "Anr";
-                    api.io.sentry.util.k.a(o0);
+                    api.io.sentry.util.IntegrationUtils.a(o0);
                 case 2:
                     try {
-                        o0 = ((api.io.sentry.q2) arg2).getExecutorService();
+                        o0 = ((api.io.sentry.SentryOptions) arg2).getExecutorService();
                         o1 = api.io.sentry.android.core.F.$allocate();
                         ((api.io.sentry.android.core.F) o1).$init(self, arg1, arg2);
-                        ((api.io.sentry.Y) o0).submit(o1);
+                        ((api.io.sentry.ISentryExecutorService) o0).submit(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -92,8 +92,8 @@ public final class AnrIntegration {
                     block = 5; continue;
                 case 4:
                     arg1 = caughtError;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.DEBUG;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.DEBUG;
                     o1 = "Failed to start AnrIntegration on executor thread.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                 case 5:
@@ -106,25 +106,25 @@ public final class AnrIntegration {
     public static void N(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0;
-        o0 = ((api.io.sentry.q2) arg2).getLogger();
-        o1 = api.io.sentry.h2.INFO;
+        o0 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+        o1 = api.io.sentry.SentryLevel.INFO;
         o2 = ((api.java.lang.Throwable) arg3).getMessage();
         o2 = new api.java.lang.Object[] {(api.java.lang.Object) o2};
         o3 = "ANR triggered with message: %s";
         ((api.io.sentry.ILogger) o0).c(o1, o3, o2);
         o0 = api.java.lang.Boolean.TRUE;
-        o1 = api.io.sentry.android.core.S.a();
-        o1 = ((api.io.sentry.android.core.S) o1).b();
+        o1 = api.io.sentry.android.core.AppState.a();
+        o1 = ((api.io.sentry.android.core.AppState) o1).b();
         i0 = ((api.java.lang.Boolean) o0).$equals(o1);
         arg2 = ((api.io.sentry.android.core.AnrIntegration) self).n(i0, arg2, arg3);
-        arg3 = api.io.sentry.a2.$allocate();
-        ((api.io.sentry.a2) arg3).$init(arg2);
-        arg2 = api.io.sentry.h2.ERROR;
-        ((api.io.sentry.a2) arg3).B0(arg2);
+        arg3 = api.io.sentry.SentryEvent.$allocate();
+        ((api.io.sentry.SentryEvent) arg3).$init(arg2);
+        arg2 = api.io.sentry.SentryLevel.ERROR;
+        ((api.io.sentry.SentryEvent) arg3).B0(arg2);
         arg2 = api.io.sentry.android.core.AnrIntegration$a.$allocate();
         ((api.io.sentry.android.core.AnrIntegration$a) arg2).$init(i0);
-        arg2 = api.io.sentry.util.j.e(arg2);
-        ((api.io.sentry.O) arg1).z(arg3, arg2);
+        arg2 = api.io.sentry.util.HintUtils.e(arg2);
+        ((api.io.sentry.IHub) arg1).z(arg3, arg2);
         return;
     }
 
@@ -150,25 +150,25 @@ public final class AnrIntegration {
                     }
                 case 2:
                     try {
-                        o1 = ((api.io.sentry.q2) arg2).getLogger();
-                        o2 = api.io.sentry.h2.DEBUG;
+                        o1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o2 = api.io.sentry.SentryLevel.DEBUG;
                         o3 = "ANR timeout in milliseconds: %d";
                         l4 = ((api.io.sentry.android.core.SentryAndroidOptions) arg2).getAnrTimeoutIntervalMillis();
                         o4 = api.java.lang.Long.valueOf(l4);
                         o4 = new api.java.lang.Object[] {(api.java.lang.Object) o4};
                         ((api.io.sentry.ILogger) o1).c(o2, o3, o4);
-                        o1 = api.io.sentry.android.core.c.$allocate();
+                        o1 = api.io.sentry.android.core.ANRWatchDog.$allocate();
                         l6 = ((api.io.sentry.android.core.SentryAndroidOptions) arg2).getAnrTimeoutIntervalMillis();
                         i8 = ((api.io.sentry.android.core.SentryAndroidOptions) arg2).isAnrReportInDebug();
                         o9 = api.io.sentry.android.core.G.$allocate();
                         ((api.io.sentry.android.core.G) o9).$init(self, arg1, arg2);
-                        o10 = ((api.io.sentry.q2) arg2).getLogger();
+                        o10 = ((api.io.sentry.SentryOptions) arg2).getLogger();
                         o11 = ((api.io.sentry.android.core.AnrIntegration) self).e;
                         o5 = o1;
-                        ((api.io.sentry.android.core.c) o5).$init(l6, i8, o9, o10, o11);
+                        ((api.io.sentry.android.core.ANRWatchDog) o5).$init(l6, i8, o9, o10, o11);
                         api.io.sentry.android.core.AnrIntegration.l = o1;
                         ((api.java.lang.Thread) o1).start();
-                        arg1 = ((api.io.sentry.q2) arg2).getLogger();
+                        arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
                         arg2 = "AnrIntegration installed.";
                         i1 = 0;
                         o1 = null;
@@ -253,8 +253,8 @@ public final class AnrIntegration {
                     }
                 case 5:
                     try {
-                        o0 = ((api.io.sentry.q2) o0).getLogger();
-                        o2 = api.io.sentry.h2.DEBUG;
+                        o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                        o2 = api.io.sentry.SentryLevel.DEBUG;
                         o3 = "AnrIntegration removed.";
                         i4 = 0;
                         o4 = null;
@@ -335,14 +335,14 @@ public final class AnrIntegration {
                     oA1 = api.io.sentry.android.core.ApplicationNotResponding.$allocate();
                     arg3 = ((api.io.sentry.android.core.ApplicationNotResponding) arg3).a();
                     ((api.io.sentry.android.core.ApplicationNotResponding) oA1).$init(arg2, arg3);
-                    arg2 = api.io.sentry.protocol.i.$allocate();
-                    ((api.io.sentry.protocol.i) arg2).$init();
+                    arg2 = api.io.sentry.protocol.Mechanism.$allocate();
+                    ((api.io.sentry.protocol.Mechanism) arg2).$init();
                     arg3 = "ANR";
-                    ((api.io.sentry.protocol.i) arg2).j(arg3);
-                    arg3 = api.io.sentry.exception.a.$allocate();
+                    ((api.io.sentry.protocol.Mechanism) arg2).j(arg3);
+                    arg3 = api.io.sentry.exception.ExceptionMechanismException.$allocate();
                     o0 = ((api.io.sentry.android.core.ApplicationNotResponding) oA1).a();
                     i1 = 1;
-                    ((api.io.sentry.exception.a) arg3).$init(arg2, oA1, o0, i1);
+                    ((api.io.sentry.exception.ExceptionMechanismException) arg3).$init(arg2, oA1, o0, i1);
                     return arg3;
             }
         }
@@ -408,8 +408,8 @@ public final class AnrIntegration {
     public static void v(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "SentryOptions is required";
-        o0 = api.io.sentry.util.p.c(arg2, o0);
-        o0 = bridge.Runtime.cast(o0, api.io.sentry.q2.class);
+        o0 = api.io.sentry.util.Objects.c(arg2, o0);
+        o0 = bridge.Runtime.cast(o0, api.io.sentry.SentryOptions.class);
         ((api.io.sentry.android.core.AnrIntegration) self).k = o0;
         arg2 = bridge.Runtime.cast(arg2, api.io.sentry.android.core.SentryAndroidOptions.class);
         ((api.io.sentry.android.core.AnrIntegration) self).K(arg1, arg2);

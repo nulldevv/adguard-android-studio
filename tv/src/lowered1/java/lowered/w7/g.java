@@ -1,6 +1,6 @@
 package lowered.w7;
 
-/** w7.g */
+/** constantValues.kt (w7.g) */
 public abstract class g {
     /** Ljava/lang/Object; */
     public Object a;
@@ -47,7 +47,7 @@ public abstract class g {
                 case 5:
                     o2 = ((api.w7.g) arg1).b();
                 case 6:
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, o2);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, o2);
                     if (iA1 == 0) { block = 8; continue; }
                 case 7:
                     block = 9; continue;

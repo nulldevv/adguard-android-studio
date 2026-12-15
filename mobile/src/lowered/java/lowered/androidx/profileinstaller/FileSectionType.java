@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.FileSectionType */
+/** FileSectionType.java (androidx.profileinstaller.FileSectionType) */
 public final class FileSectionType {
     /** [Landroidx/profileinstaller/FileSectionType; */
     public static Object[] $VALUES;

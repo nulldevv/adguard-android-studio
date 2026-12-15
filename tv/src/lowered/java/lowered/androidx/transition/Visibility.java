@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.Visibility */
+/** Visibility.java (androidx.transition.Visibility) */
 public final class Visibility {
     public static final int MODE_IN = 1;
     public static final int MODE_OUT = 2;

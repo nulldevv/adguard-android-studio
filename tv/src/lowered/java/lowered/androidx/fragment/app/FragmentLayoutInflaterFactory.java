@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentLayoutInflaterFactory */
+/** FragmentLayoutInflaterFactory.java (androidx.fragment.app.FragmentLayoutInflaterFactory) */
 public final class FragmentLayoutInflaterFactory {
     public static final String TAG = "FragmentManager";
     /** Landroidx/fragment/app/FragmentManager; */

@@ -1,6 +1,6 @@
 package lowered.androidx.core.view.accessibility;
 
-/** androidx.core.view.accessibility.AccessibilityNodeInfoCompat$AccessibilityActionCompat */
+/** AccessibilityNodeInfoCompat.java (androidx.core.view.accessibility.AccessibilityNodeInfoCompat$AccessibilityActionCompat) */
 public final class AccessibilityNodeInfoCompat$AccessibilityActionCompat {
     /** Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$AccessibilityActionCompat; */
     public static Object ACTION_ACCESSIBILITY_FOCUS;
@@ -791,7 +791,7 @@ public final class AccessibilityNodeInfoCompat$AccessibilityActionCompat {
                     ((api.java.lang.StringBuilder) o2).append(o0);
                     o0 = ((api.java.lang.StringBuilder) o2).$toString();
                     o2 = "A11yActionCompat";
-                    api.io.sentry.android.core.w0.e(o2, o0, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg2);
                 case 11:
                     arg2 = ((api.androidx.core.view.accessibility.AccessibilityNodeInfoCompat$AccessibilityActionCompat) self).mCommand;
                     iA1 = ((api.androidx.core.view.accessibility.AccessibilityViewCommand) arg2).perform(arg1, o1);

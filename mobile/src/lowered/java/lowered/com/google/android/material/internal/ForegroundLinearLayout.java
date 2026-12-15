@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.ForegroundLinearLayout */
+/** ForegroundLinearLayout.java (com.google.android.material.internal.ForegroundLinearLayout) */
 public final class ForegroundLinearLayout {
     /** Landroid/graphics/drawable/Drawable; */
     public Object foreground;

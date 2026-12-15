@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.PersistableBundleApi22ImplKt */
+/** PersistableBundle.kt (androidx.core.os.PersistableBundleApi22ImplKt) */
 public final class PersistableBundleApi22ImplKt {
     /** Landroidx/core/os/PersistableBundleApi22ImplKt; */
     public static Object INSTANCE;
@@ -21,14 +21,14 @@ public final class PersistableBundleApi22ImplKt {
     }
 
     /** putBoolean(Landroid/os/PersistableBundle;Ljava/lang/String;Z)V */
-    public static void putBoolean(Object arg1, Object arg2, int arg3) throws Throwable {
-        ((api.android.os.BaseBundle) arg1).putBoolean(arg2, arg3);
+    public static void putBoolean(Object persistableBundle, Object key, int value) throws Throwable {
+        ((api.android.os.BaseBundle) persistableBundle).putBoolean(key, value);
         return;
     }
 
     /** putBooleanArray(Landroid/os/PersistableBundle;Ljava/lang/String;[Z)V */
-    public static void putBooleanArray(Object arg1, Object arg2, Object arg3) throws Throwable {
-        ((api.android.os.BaseBundle) arg1).putBooleanArray(arg2, arg3);
+    public static void putBooleanArray(Object persistableBundle, Object key, Object value) throws Throwable {
+        ((api.android.os.BaseBundle) persistableBundle).putBooleanArray(key, value);
         return;
     }
 }

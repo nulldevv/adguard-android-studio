@@ -1,6 +1,6 @@
 package lowered.androidx.vectordrawable.graphics.drawable;
 
-/** androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath */
+/** VectorDrawableCompat.java (androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath) */
 public final class VectorDrawableCompat$VPath {
     public static int FILL_TYPE_WINDING;
     public int mChangingConfigurations;

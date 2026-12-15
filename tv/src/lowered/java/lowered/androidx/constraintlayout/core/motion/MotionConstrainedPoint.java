@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion;
 
-/** androidx.constraintlayout.core.motion.MotionConstrainedPoint */
+/** MotionConstrainedPoint.java (androidx.constraintlayout.core.motion.MotionConstrainedPoint) */
 public final class MotionConstrainedPoint {
     public static final int CARTESIAN = 2;
     public static final boolean DEBUG = false;

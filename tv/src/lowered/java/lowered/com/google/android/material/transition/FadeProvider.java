@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transition;
 
-/** com.google.android.material.transition.FadeProvider */
+/** FadeProvider.java (com.google.android.material.transition.FadeProvider) */
 public final class FadeProvider {
     public float incomingEndThreshold;
 

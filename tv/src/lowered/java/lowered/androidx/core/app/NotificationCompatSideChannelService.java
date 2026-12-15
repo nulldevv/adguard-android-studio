@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompatSideChannelService */
+/** NotificationCompatSideChannelService.java (androidx.core.app.NotificationCompatSideChannelService) */
 public abstract class NotificationCompatSideChannelService {
 
     /** cancel(Ljava/lang/String;ILjava/lang/String;)V */

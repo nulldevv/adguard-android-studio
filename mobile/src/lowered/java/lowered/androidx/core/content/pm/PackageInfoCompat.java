@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.pm;
 
-/** androidx.core.content.pm.PackageInfoCompat */
+/** PackageInfoCompat.java (androidx.core.content.pm.PackageInfoCompat) */
 public final class PackageInfoCompat {
 
     /** <init>()V */

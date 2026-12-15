@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDestinationBuilder */
+/** NavDestinationBuilder.kt (androidx.navigation.NavDestinationBuilder) */
 public final class NavDestinationBuilder {
     /** Ljava/util/Map; */
     public Object actions;
@@ -16,77 +16,77 @@ public final class NavDestinationBuilder {
     public String route;
 
     /** <init>(Landroidx/navigation/Navigator;I)V */
-    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+    public static void initialize(Object self, Object navigator, int id) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigator, o0);
         i0 = 0;
         o0 = null;
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(arg1, arg2, o0);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(navigator, id, o0);
         return;
     }
 
     /** <init>(Landroidx/navigation/Navigator;ILjava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void initialize$2(Object self, Object navigator, int id, Object route) throws Throwable {
         Object o0 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigator, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavDestinationBuilder) self).navigator = arg1;
-        ((api.androidx.navigation.NavDestinationBuilder) self).id = arg2;
-        ((api.androidx.navigation.NavDestinationBuilder) self).route = arg3;
-        arg1 = api.java.util.LinkedHashMap.$allocate();
-        ((api.java.util.LinkedHashMap) arg1).$init();
-        ((api.androidx.navigation.NavDestinationBuilder) self).arguments = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.navigation.NavDestinationBuilder) self).deepLinks = arg1;
-        arg1 = api.java.util.LinkedHashMap.$allocate();
-        ((api.java.util.LinkedHashMap) arg1).$init();
-        ((api.androidx.navigation.NavDestinationBuilder) self).actions = arg1;
+        ((api.androidx.navigation.NavDestinationBuilder) self).navigator = navigator;
+        ((api.androidx.navigation.NavDestinationBuilder) self).id = id;
+        ((api.androidx.navigation.NavDestinationBuilder) self).route = route;
+        navigator = api.java.util.LinkedHashMap.$allocate();
+        ((api.java.util.LinkedHashMap) navigator).$init();
+        ((api.androidx.navigation.NavDestinationBuilder) self).arguments = navigator;
+        navigator = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) navigator).$init();
+        ((api.androidx.navigation.NavDestinationBuilder) self).deepLinks = navigator;
+        navigator = api.java.util.LinkedHashMap.$allocate();
+        ((api.java.util.LinkedHashMap) navigator).$init();
+        ((api.androidx.navigation.NavDestinationBuilder) self).actions = navigator;
         return;
     }
 
     /** <init>(Landroidx/navigation/Navigator;Ljava/lang/String;)V */
-    public static void initialize$3(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$3(Object self, Object navigator, Object route) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigator, o0);
         i0 = -1;
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(arg1, i0, arg2);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(navigator, i0, route);
         return;
     }
 
     /** action(ILkotlin/jvm/functions/Function1;)V */
-    public static void action(Object self, int arg1, Object arg2) throws Throwable {
+    public static void action(Object self, int actionId, Object actionBuilder) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         o0 = "actionBuilder";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(actionBuilder, o0);
         o0 = ((api.androidx.navigation.NavDestinationBuilder) self).actions;
-        oA1 = api.java.lang.Integer.valueOf(arg1);
+        oA1 = api.java.lang.Integer.valueOf(actionId);
         o1 = api.androidx.navigation.NavActionBuilder.$allocate();
         ((api.androidx.navigation.NavActionBuilder) o1).$init();
-        ((api.kotlin.jvm.functions.Function1) arg2).invoke(o1);
-        arg2 = ((api.androidx.navigation.NavActionBuilder) o1).build$navigation_common_release();
-        ((api.java.util.Map) o0).put(oA1, arg2);
+        ((api.kotlin.jvm.functions.Function1) actionBuilder).invoke(o1);
+        actionBuilder = ((api.androidx.navigation.NavActionBuilder) o1).build();
+        ((api.java.util.Map) o0).put(oA1, actionBuilder);
         return;
     }
 
     /** argument(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V */
-    public static void argument(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void argument(Object self, Object name, Object argumentBuilder) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "name";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(name, o0);
         o0 = "argumentBuilder";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(argumentBuilder, o0);
         o0 = ((api.androidx.navigation.NavDestinationBuilder) self).arguments;
         o1 = api.androidx.navigation.NavArgumentBuilder.$allocate();
         ((api.androidx.navigation.NavArgumentBuilder) o1).$init();
-        ((api.kotlin.jvm.functions.Function1) arg2).invoke(o1);
-        arg2 = ((api.androidx.navigation.NavArgumentBuilder) o1).build();
-        ((api.java.util.Map) o0).put(arg1, arg2);
+        ((api.kotlin.jvm.functions.Function1) argumentBuilder).invoke(o1);
+        argumentBuilder = ((api.androidx.navigation.NavArgumentBuilder) o1).build();
+        ((api.java.util.Map) o0).put(name, argumentBuilder);
         return;
     }
 
@@ -163,28 +163,28 @@ public final class NavDestinationBuilder {
     }
 
     /** deepLink(Ljava/lang/String;)V */
-    public static void deepLink(Object self, Object arg1) throws Throwable {
+    public static void deepLink(Object self, Object uriPattern) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "uriPattern";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(uriPattern, o0);
         o0 = ((api.androidx.navigation.NavDestinationBuilder) self).deepLinks;
         o1 = api.androidx.navigation.NavDeepLink.$allocate();
-        ((api.androidx.navigation.NavDeepLink) o1).$init(arg1);
+        ((api.androidx.navigation.NavDeepLink) o1).$init(uriPattern);
         ((api.java.util.List) o0).add(o1);
         return;
     }
 
     /** deepLink(Lkotlin/jvm/functions/Function1;)V */
-    public static void deepLink$2(Object self, Object arg1) throws Throwable {
+    public static void deepLink2(Object self, Object navDeepLink) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "navDeepLink";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navDeepLink, o0);
         o0 = ((api.androidx.navigation.NavDestinationBuilder) self).deepLinks;
         o1 = api.androidx.navigation.NavDeepLinkDslBuilder.$allocate();
         ((api.androidx.navigation.NavDeepLinkDslBuilder) o1).$init();
-        ((api.kotlin.jvm.functions.Function1) arg1).invoke(o1);
-        arg1 = ((api.androidx.navigation.NavDeepLinkDslBuilder) o1).build$navigation_common_release();
-        ((api.java.util.List) o0).add(arg1);
+        ((api.kotlin.jvm.functions.Function1) navDeepLink).invoke(o1);
+        navDeepLink = ((api.androidx.navigation.NavDeepLinkDslBuilder) o1).build();
+        ((api.java.util.List) o0).add(navDeepLink);
         return;
     }
 

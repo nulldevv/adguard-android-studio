@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.QuantizerWu */
+/** QuantizerWu.java (com.google.android.material.color.utilities.QuantizerWu) */
 public final class QuantizerWu {
     public static final int INDEX_BITS = 5;
     public static final int INDEX_COUNT = 33;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.HarmonizedColors */
+/** HarmonizedColors.java (com.google.android.material.color.HarmonizedColors) */
 public final class HarmonizedColors {
     public static final String TAG = "HarmonizedColors";
 

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$i$r */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$i$r) */
 public final class HomeFragment$i$r {
     /** LC5/a; */
     public Object e;
@@ -19,7 +19,7 @@ public final class HomeFragment$i$r {
         ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j = arg3;
         ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).k = arg4;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -32,7 +32,7 @@ public final class HomeFragment$i$r {
     /** b(Lcom/adguard/android/ui/fragment/HomeFragment$i;Landroid/view/View;)V */
     public static void b(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         api.com.adguard.android.ui.fragment.HomeFragment$i.k(arg1);
         return;
     }
@@ -40,7 +40,7 @@ public final class HomeFragment$i$r {
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -56,15 +56,15 @@ public final class HomeFragment$i$r {
                     i0 = 0;
                     o0 = null;
                     o1 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o1);
                     arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).e;
-                    arg1 = ((api.C5.a) arg1).a();
-                    arg1 = bridge.Runtime.cast(arg1, api.I2.G$m.class);
-                    arg1 = ((api.I2.G$m) arg1).d();
-                    i1 = (arg1 instanceof api.I2.G$o$b ? 1 : 0);
+                    arg1 = ((api.C5.Holder) arg1).a();
+                    arg1 = bridge.Runtime.cast(arg1, api.I2.HomeViewModel$m.class);
+                    arg1 = ((api.I2.HomeViewModel$m) arg1).d();
+                    i1 = (arg1 instanceof api.I2.HomeViewModel$o$b ? 1 : 0);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.I2.G$o$b.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.I2.HomeViewModel$o$b.class);
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
@@ -72,17 +72,17 @@ public final class HomeFragment$i$r {
                 case 3:
                     if (arg1 == null) { block = 6; continue; }
                 case 4:
-                    arg1 = ((api.I2.G$o$b) arg1).a();
+                    arg1 = ((api.I2.HomeViewModel$o$b) arg1).a();
                     if (arg1 == null) { block = 6; continue; }
                 case 5:
                     i1 = ((api.java.lang.Integer) arg1).intValue();
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).i;
                     o2 = ((api.android.view.View) o2).getContext();
                     o3 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     i4 = api.e.b.t;
-                    i2 = api.y3.c.a(o2, i4);
-                    o2 = api.y3.c.c(i2, i0);
+                    i2 = api.y3.ColorExtensions.a(o2, i4);
+                    o2 = api.y3.ColorExtensions.c(i2, i0);
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$i) o4).w();
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
@@ -95,9 +95,9 @@ public final class HomeFragment$i$r {
                     o4 = api.com.adguard.android.ui.fragment.HomeFragment$i.f(o4);
                     i5 = api.e.e.Z1;
                     ((api.android.widget.ImageView) o4).setImageResource(i5);
-                    o6 = api.h5.a.a;
+                    o6 = api.h5.Animation.a;
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
-                    o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$i) o4).n();
+                    o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$i) o4).getMainSwitch();
                     o5 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
                     o5 = api.com.adguard.android.ui.fragment.HomeFragment$i.h(o5);
                     o7 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
@@ -121,7 +121,7 @@ public final class HomeFragment$i$r {
                     l4 = 0L;
                     o7 = o9;
                     l9 = l4;
-                    api.h5.a.h(o6, o7, i8, l9, i11, o12);
+                    api.h5.Animation.h(o6, o7, i8, l9, i11, o12);
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$i.h(o0);
                     i4 = api.e.l.Bc;
@@ -130,33 +130,33 @@ public final class HomeFragment$i$r {
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$i.g(o0);
                     o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).i;
                     o4 = ((api.android.view.View) o4).getContext();
-                    api.kotlin.jvm.internal.p.f(o4, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o3);
                     i3 = api.e.j.e;
                     i5 = api.e.l.Y3;
                     o6 = "showPromoActivity";
                     arg1 = new api.java.lang.Object[] {(api.java.lang.Object) arg1, (api.java.lang.Object) o2, (api.java.lang.Object) o6};
-                    arg1 = api.y3.k.d(o4, i3, i1, i5, arg1);
+                    arg1 = api.y3.StringExtensions.d(o4, i3, i1, i5, arg1);
                     ((api.android.widget.TextView) o0).setText(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
                     arg1 = api.com.adguard.android.ui.fragment.HomeFragment$i.g(arg1);
-                    o0 = api.j5.b.$allocate();
+                    o0 = api.j5.CustomizableLinkMovementMethod.$allocate();
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).i;
                     o2 = api.com.adguard.android.ui.fragment.HomeFragment$i$r$a.$allocate();
                     o3 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).k;
                     ((api.com.adguard.android.ui.fragment.HomeFragment$i$r$a) o2).$init(o3);
-                    o2 = api.e7.t.a(o6, o2);
-                    o2 = new api.e7.n[] {(api.e7.n) o2};
-                    ((api.j5.b) o0).$init(o1, o2);
+                    o2 = api.e7.Tuples$t.a(o6, o2);
+                    o2 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o2};
+                    ((api.j5.CustomizableLinkMovementMethod) o0).$init(o1, o2);
                     ((api.android.widget.TextView) arg1).setMovementMethod(o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
-                    arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i) arg1).n();
-                    o0 = api.l5.f$e.a;
+                    arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i) arg1).getMainSwitch();
+                    o0 = api.l5.SwitchState$e.a;
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).j;
                     o1 = api.com.adguard.android.ui.fragment.HomeFragment$i.d(o1);
                     ((api.com.adguard.mobile.multikit.common.ui.view.AnimatedSwitch) arg1).u(o0, o1);
                     arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$r) self).k;
                     arg1 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-                    ((api.I2.G) arg1).r0();
+                    ((api.I2.HomeViewModel) arg1).r0();
                 case 6:
                     return;
             }

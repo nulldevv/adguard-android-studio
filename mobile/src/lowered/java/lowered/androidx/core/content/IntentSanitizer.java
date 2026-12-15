@@ -1,6 +1,6 @@
 package lowered.androidx.core.content;
 
-/** androidx.core.content.IntentSanitizer */
+/** IntentSanitizer.java (androidx.core.content.IntentSanitizer) */
 public final class IntentSanitizer {
     public static final String TAG = "IntentSanitizer";
     public boolean mAllowAnyComponent;

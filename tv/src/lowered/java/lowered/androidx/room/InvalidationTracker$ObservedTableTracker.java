@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.InvalidationTracker$ObservedTableTracker */
+/** InvalidationTracker.kt (androidx.room.InvalidationTracker$ObservedTableTracker) */
 public final class InvalidationTracker$ObservedTableTracker {
     public static final int ADD = 1;
     /** Landroidx/room/InvalidationTracker$ObservedTableTracker$Companion; */
@@ -28,14 +28,14 @@ public final class InvalidationTracker$ObservedTableTracker {
     }
 
     /** <init>(I)V */
-    public static void initialize(Object self, int arg1) throws Throwable {
+    public static void initialize(Object self, int tableCount) throws Throwable {
         Object o0 = null, oA1 = null;
         ((api.java.lang.Object) self).$init();
-        o0 = new long[arg1];
+        o0 = new long[tableCount];
         ((api.androidx.room.InvalidationTracker$ObservedTableTracker) self).tableObservers = o0;
-        o0 = new boolean[arg1];
+        o0 = new boolean[tableCount];
         ((api.androidx.room.InvalidationTracker$ObservedTableTracker) self).triggerStates = o0;
-        oA1 = new int[arg1];
+        oA1 = new int[tableCount];
         ((api.androidx.room.InvalidationTracker$ObservedTableTracker) self).triggerStateChanges = oA1;
         return;
     }
@@ -211,7 +211,7 @@ public final class InvalidationTracker$ObservedTableTracker {
     }
 
     /** onAdded([I)Z */
-    public static int onAdded(Object self, Object arg1) throws Throwable {
+    public static int onAdded(Object self, Object tableIds) throws Throwable {
         Object o1 = null, o2 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
         long l4 = 0L, l6 = 0L, l8 = 0L;
@@ -222,11 +222,11 @@ public final class InvalidationTracker$ObservedTableTracker {
                 case 0:
                     i0 = 1;
                     o1 = "tableIds";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(tableIds, o1);
                     bridge.Runtime.lock(self);
                 case 1:
                     try {
-                        i1 = java.lang.reflect.Array.getLength(arg1);
+                        i1 = java.lang.reflect.Array.getLength(tableIds);
                         i2 = 0;
                         o2 = null;
                         i3 = i2;
@@ -243,7 +243,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                     }
                 case 3:
                     try {
-                        i4 = ((int[]) arg1)[i2];
+                        i4 = ((int[]) tableIds)[i2];
                         o5 = ((api.androidx.room.InvalidationTracker$ObservedTableTracker) self).tableObservers;
                         l6 = ((long[]) o5)[i4];
                         l8 = 1L;
@@ -267,7 +267,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                     }
                 case 5:
                     try {
-                        arg1 = caughtError;
+                        tableIds = caughtError;
                         block = 9; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -283,7 +283,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                     }
                 case 7:
                     try {
-                        arg1 = api.m6.E.a;
+                        tableIds = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -293,13 +293,13 @@ public final class InvalidationTracker$ObservedTableTracker {
                     return i3;
                 case 9:
                     bridge.Runtime.unlock(self);
-                    throw (Throwable) arg1;
+                    throw (Throwable) tableIds;
             }
         }
     }
 
     /** onRemoved([I)Z */
-    public static int onRemoved(Object self, Object arg1) throws Throwable {
+    public static int onRemoved(Object self, Object tableIds) throws Throwable {
         Object o1 = null, o2 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
         long l6 = 0L, l8 = 0L, l10 = 0L;
@@ -310,11 +310,11 @@ public final class InvalidationTracker$ObservedTableTracker {
                 case 0:
                     i0 = 1;
                     o1 = "tableIds";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(tableIds, o1);
                     bridge.Runtime.lock(self);
                 case 1:
                     try {
-                        i1 = java.lang.reflect.Array.getLength(arg1);
+                        i1 = java.lang.reflect.Array.getLength(tableIds);
                         i2 = 0;
                         o2 = null;
                         i3 = i2;
@@ -331,7 +331,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                     }
                 case 3:
                     try {
-                        i4 = ((int[]) arg1)[i2];
+                        i4 = ((int[]) tableIds)[i2];
                         o5 = ((api.androidx.room.InvalidationTracker$ObservedTableTracker) self).tableObservers;
                         l6 = ((long[]) o5)[i4];
                         l8 = 1L;
@@ -354,7 +354,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                     }
                 case 5:
                     try {
-                        arg1 = caughtError;
+                        tableIds = caughtError;
                         block = 9; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -370,7 +370,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                     }
                 case 7:
                     try {
-                        arg1 = api.m6.E.a;
+                        tableIds = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -380,7 +380,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                     return i3;
                 case 9:
                     bridge.Runtime.unlock(self);
-                    throw (Throwable) arg1;
+                    throw (Throwable) tableIds;
             }
         }
     }
@@ -403,7 +403,7 @@ public final class InvalidationTracker$ObservedTableTracker {
                         api.java.util.Arrays.fill$3(o0, i1);
                         i0 = 1;
                         ((api.androidx.room.InvalidationTracker$ObservedTableTracker) self).needsSync = i0;
-                        o0 = api.m6.E.a;
+                        o0 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;

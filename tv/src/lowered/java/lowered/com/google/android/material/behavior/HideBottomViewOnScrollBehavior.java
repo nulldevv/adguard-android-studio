@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.behavior;
 
-/** com.google.android.material.behavior.HideBottomViewOnScrollBehavior */
+/** HideBottomViewOnScrollBehavior.java (com.google.android.material.behavior.HideBottomViewOnScrollBehavior) */
 public final class HideBottomViewOnScrollBehavior {
     public static final int DEFAULT_ENTER_ANIMATION_DURATION_MS = 225;
     public static final int DEFAULT_EXIT_ANIMATION_DURATION_MS = 175;

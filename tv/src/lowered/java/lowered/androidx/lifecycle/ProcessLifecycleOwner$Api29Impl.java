@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ProcessLifecycleOwner$Api29Impl */
+/** ProcessLifecycleOwner.kt (androidx.lifecycle.ProcessLifecycleOwner$Api29Impl) */
 public final class ProcessLifecycleOwner$Api29Impl {
     /** Landroidx/lifecycle/ProcessLifecycleOwner$Api29Impl; */
     public static Object INSTANCE;
@@ -21,13 +21,13 @@ public final class ProcessLifecycleOwner$Api29Impl {
     }
 
     /** registerActivityLifecycleCallbacks(Landroid/app/Activity;Landroid/app/Application$ActivityLifecycleCallbacks;)V */
-    public static void registerActivityLifecycleCallbacks(Object arg1, Object arg2) throws Throwable {
+    public static void registerActivityLifecycleCallbacks(Object activity, Object callback) throws Throwable {
         Object o0 = null;
         o0 = "activity";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(activity, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.android.app.Activity) arg1).registerActivityLifecycleCallbacks(arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(callback, o0);
+        ((api.android.app.Activity) activity).registerActivityLifecycleCallbacks(callback);
         return;
     }
 }

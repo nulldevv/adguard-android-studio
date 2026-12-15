@@ -1,6 +1,6 @@
 package lowered.I7;
 
-/** I7.v */
+/** dynamicTypes.kt (I7.v) */
 public final class v {
     /** LI7/d0; */
     public Object k;
@@ -9,16 +9,16 @@ public final class v {
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "builtIns";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "attributes";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        o0 = ((api.O6.h) arg1).H();
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+        o0 = ((api.O6.KotlinBuiltIns) arg1).H();
         o1 = "getNothingType(...)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
-        arg1 = ((api.O6.h) arg1).I();
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+        arg1 = ((api.O6.KotlinBuiltIns) arg1).I();
         o1 = "getNullableAnyType(...)";
-        api.kotlin.jvm.internal.p.e(arg1, o1);
-        ((api.I7.A) self).$init(o0, arg1);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, o1);
+        ((api.I7.KotlinType$A) self).$init(o0, arg1);
         ((api.I7.v) self).k = arg2;
         return;
     }
@@ -67,7 +67,7 @@ public final class v {
     /** Q0()LI7/O; */
     public static Object Q0(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.I7.A) self).S0();
+        o0 = ((api.I7.KotlinType$A) self).S0();
         return o0;
     }
 
@@ -75,9 +75,9 @@ public final class v {
     public static Object T0(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "renderer";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = "options";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, arg1);
         arg1 = "dynamic";
         return arg1;
     }
@@ -91,7 +91,7 @@ public final class v {
     public static Object V0(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "kotlinTypeRefiner";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         return self;
     }
 
@@ -99,10 +99,10 @@ public final class v {
     public static Object W0(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "newAttributes";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.I7.v.$allocate();
         o1 = ((api.I7.v) self).Q0();
-        o1 = api.N7.a.i(o1);
+        o1 = api.N7.TypeUtils.i(o1);
         ((api.I7.v) o0).$init(o1, arg1);
         return o0;
     }

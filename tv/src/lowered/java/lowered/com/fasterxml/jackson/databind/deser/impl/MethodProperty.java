@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.MethodProperty */
+/** MethodProperty.java (com.fasterxml.jackson.databind.deser.impl.MethodProperty) */
 public final class MethodProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedMethod; */

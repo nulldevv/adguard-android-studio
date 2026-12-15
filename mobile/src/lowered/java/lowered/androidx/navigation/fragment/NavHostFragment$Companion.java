@@ -1,6 +1,6 @@
 package lowered.androidx.navigation.fragment;
 
-/** androidx.navigation.fragment.NavHostFragment$Companion */
+/** NavHostFragment.kt (androidx.navigation.fragment.NavHostFragment$Companion) */
 public final class NavHostFragment$Companion {
 
     /** <init>()V */
@@ -46,19 +46,19 @@ public final class NavHostFragment$Companion {
     }
 
     /** create(ILandroid/os/Bundle;)Landroidx/navigation/fragment/NavHostFragment; */
-    public static Object create$2(Object self, int arg1, Object arg2) throws Throwable {
+    public static Object create2(Object self, int graphResId, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == 0) { block = 2; continue; }
+                    if (graphResId == 0) { block = 2; continue; }
                 case 1:
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
                     o1 = "android-support-nav:fragment:graphId";
-                    ((api.android.os.BaseBundle) o0).putInt(o1, arg1);
+                    ((api.android.os.BaseBundle) o0).putInt(o1, graphResId);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -86,7 +86,7 @@ public final class NavHostFragment$Companion {
     }
 
     /** findNavController(Landroidx/fragment/app/Fragment;)Landroidx/navigation/NavController; */
-    public static Object findNavController(Object self, Object arg1) throws Throwable {
+    public static Object findNavController(Object self, Object fragment) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -94,8 +94,8 @@ public final class NavHostFragment$Companion {
             switch (block) {
                 case 0:
                     o0 = "fragment";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = arg1;
+                    api.kotlin.jvm.internal.Intrinsics.g(fragment, o0);
+                    o0 = fragment;
                 case 1:
                     if (o0 == null) { block = 7; continue; }
                 case 2:
@@ -103,8 +103,8 @@ public final class NavHostFragment$Companion {
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.fragment.NavHostFragment.class);
-                    arg1 = ((api.androidx.navigation.fragment.NavHostFragment) o0).getNavHostController$navigation_fragment_release();
-                    return arg1;
+                    fragment = ((api.androidx.navigation.fragment.NavHostFragment) o0).getNavHostController();
+                    return fragment;
                 case 4:
                     o1 = ((api.androidx.fragment.app.Fragment) o0).getParentFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).getPrimaryNavigationFragment();
@@ -112,24 +112,24 @@ public final class NavHostFragment$Companion {
                     if (i2 == 0) { block = 6; continue; }
                 case 5:
                     o1 = bridge.Runtime.cast(o1, api.androidx.navigation.fragment.NavHostFragment.class);
-                    arg1 = ((api.androidx.navigation.fragment.NavHostFragment) o1).getNavHostController$navigation_fragment_release();
-                    return arg1;
+                    fragment = ((api.androidx.navigation.fragment.NavHostFragment) o1).getNavHostController();
+                    return fragment;
                 case 6:
                     o0 = ((api.androidx.fragment.app.Fragment) o0).getParentFragment();
                     block = 1; continue;
                 case 7:
-                    o0 = ((api.androidx.fragment.app.Fragment) arg1).getView();
+                    o0 = ((api.androidx.fragment.app.Fragment) fragment).getView();
                     if (o0 == null) { block = 9; continue; }
                 case 8:
-                    arg1 = api.androidx.navigation.Navigation.findNavController(o0);
-                    return arg1;
+                    fragment = api.androidx.navigation.Navigation.findNavController(o0);
+                    return fragment;
                 case 9:
-                    i0 = (arg1 instanceof api.androidx.fragment.app.DialogFragment ? 1 : 0);
+                    i0 = (fragment instanceof api.androidx.fragment.app.DialogFragment ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 11; continue; }
                 case 10:
-                    o0 = arg1;
+                    o0 = fragment;
                     o0 = bridge.Runtime.cast(o0, api.androidx.fragment.app.DialogFragment.class);
                     block = 12; continue;
                 case 11:
@@ -147,19 +147,19 @@ public final class NavHostFragment$Companion {
                 case 16:
                     if (o1 == null) { block = 18; continue; }
                 case 17:
-                    arg1 = api.androidx.navigation.Navigation.findNavController(o1);
-                    return arg1;
+                    fragment = api.androidx.navigation.Navigation.findNavController(o1);
+                    return fragment;
                 case 18:
                     o0 = api.java.lang.IllegalStateException.$allocate();
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Fragment ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append$2(arg1);
-                    arg1 = " does not have a NavController set";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.java.lang.IllegalStateException) o0).$init(arg1);
+                    ((api.java.lang.StringBuilder) o1).append$2(fragment);
+                    fragment = " does not have a NavController set";
+                    ((api.java.lang.StringBuilder) o1).append(fragment);
+                    fragment = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.java.lang.IllegalStateException) o0).$init(fragment);
                     throw (Throwable) o0;
             }
         }

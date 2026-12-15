@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.PreferenceGroupAdapter */
+/** PreferenceGroupAdapter.java (androidx.preference.PreferenceGroupAdapter) */
 public final class PreferenceGroupAdapter {
     /** Landroid/os/Handler; */
     public Object mHandler;

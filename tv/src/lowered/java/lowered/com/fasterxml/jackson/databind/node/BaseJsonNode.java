@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.BaseJsonNode */
+/** BaseJsonNode.java (com.fasterxml.jackson.databind.node.BaseJsonNode) */
 public abstract class BaseJsonNode {
     public static final long serialVersionUID = 1L;
 

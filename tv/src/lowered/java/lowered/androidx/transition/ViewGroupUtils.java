@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ViewGroupUtils */
+/** ViewGroupUtils.java (androidx.transition.ViewGroupUtils) */
 public final class ViewGroupUtils {
     /** Ljava/lang/reflect/Method; */
     public static Object sGetChildDrawingOrderMethod;

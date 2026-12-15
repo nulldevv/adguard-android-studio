@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper */
+/** AppCompatTextViewAutoSizeHelper.java (androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper) */
 public final class AppCompatTextViewAutoSizeHelper {
     public static final int DEFAULT_AUTO_SIZE_GRANULARITY_IN_PX = 1;
     public static final int DEFAULT_AUTO_SIZE_MAX_TEXT_SIZE_IN_SP = 112;
@@ -261,7 +261,7 @@ public final class AppCompatTextViewAutoSizeHelper {
                     ((api.java.lang.StringBuilder) o2).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o2).$toString();
                     o2 = "ACTVAutoSizeHelper";
-                    api.io.sentry.android.core.w0.g(o2, arg1, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o2, arg1, o1);
                     return o0;
             }
         }
@@ -308,7 +308,7 @@ public final class AppCompatTextViewAutoSizeHelper {
                     arg2 = "() method";
                     ((api.java.lang.StringBuilder) o1).append(arg2);
                     arg2 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.g(o0, arg2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, arg2, arg1);
                 case 6:
                     return arg3;
             }
@@ -368,7 +368,7 @@ public final class AppCompatTextViewAutoSizeHelper {
                     o0 = caughtError;
                     o1 = "ACTVAutoSizeHelper";
                     o2 = "Failed to invoke TextView#nullLayouts() method";
-                    api.io.sentry.android.core.w0.g(o1, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o1, o2, o0);
                 case 7:
                     if (bits1 != 0) { block = 9; continue; }
                 case 8:

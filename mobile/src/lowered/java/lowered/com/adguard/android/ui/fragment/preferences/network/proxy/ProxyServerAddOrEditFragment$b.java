@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.proxy;
 
-/** com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b */
+/** ProxyServerAddOrEditFragment.kt (com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b) */
 public final class ProxyServerAddOrEditFragment$b {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -61,7 +61,7 @@ public final class ProxyServerAddOrEditFragment$b {
         api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b.SOCKS5 = o0;
         o0 = api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b.$values();
         api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b.$ENTRIES = o0;
         o0 = api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b$a.$allocate();
         i1 = 0;

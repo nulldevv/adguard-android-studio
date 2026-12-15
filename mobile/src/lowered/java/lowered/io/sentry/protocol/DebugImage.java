@@ -1,6 +1,6 @@
 package lowered.io.sentry.protocol;
 
-/** io.sentry.protocol.DebugImage */
+/** DebugImage.java (io.sentry.protocol.DebugImage) */
 public final class DebugImage {
     public static final String JVM = "jvm";
     public static final String PROGUARD = "proguard";
@@ -155,78 +155,78 @@ public final class DebugImage {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.io.sentry.N0) arg1).m();
+                    ((api.io.sentry.ObjectWriter) arg1).m();
                     o0 = ((api.io.sentry.protocol.DebugImage) self).uuid;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o0 = "uuid";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).uuid;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 2:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).type;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     o0 = "type";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).type;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 4:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).debugId;
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     o0 = "debug_id";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).debugId;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 6:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).debugFile;
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     o0 = "debug_file";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).debugFile;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 8:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).codeId;
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     o0 = "code_id";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).codeId;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 10:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).codeFile;
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     o0 = "code_file";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).codeFile;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 12:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).imageAddr;
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     o0 = "image_addr";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).imageAddr;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 14:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).imageSize;
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     o0 = "image_size";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).imageSize;
-                    ((api.io.sentry.N0) o0).f(o1);
+                    ((api.io.sentry.ObjectWriter) o0).f(o1);
                 case 16:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).arch;
                     if (o0 == null) { block = 18; continue; }
                 case 17:
                     o0 = "arch";
-                    o0 = ((api.io.sentry.N0) arg1).n(o0);
+                    o0 = ((api.io.sentry.ObjectWriter) arg1).n(o0);
                     o1 = ((api.io.sentry.protocol.DebugImage) self).arch;
-                    ((api.io.sentry.N0) o0).c(o1);
+                    ((api.io.sentry.ObjectWriter) o0).c(o1);
                 case 18:
                     o0 = ((api.io.sentry.protocol.DebugImage) self).unknown;
                     if (o0 == null) { block = 22; continue; }
@@ -241,11 +241,11 @@ public final class DebugImage {
                     o1 = bridge.Runtime.cast(o1, api.java.lang.String.class);
                     o2 = ((api.io.sentry.protocol.DebugImage) self).unknown;
                     o2 = ((api.java.util.Map) o2).get(o1);
-                    o1 = ((api.io.sentry.N0) arg1).n(o1);
-                    ((api.io.sentry.N0) o1).g(arg2, o2);
+                    o1 = ((api.io.sentry.ObjectWriter) arg1).n(o1);
+                    ((api.io.sentry.ObjectWriter) o1).g(arg2, o2);
                     block = 20; continue;
                 case 22:
-                    ((api.io.sentry.N0) arg1).k();
+                    ((api.io.sentry.ObjectWriter) arg1).k();
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.MonthDayDeserializer */
+/** MonthDayDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.MonthDayDeserializer) */
 public final class MonthDayDeserializer {
     /** Lcom/fasterxml/jackson/datatype/jsr310/deser/MonthDayDeserializer; */
     public static Object INSTANCE;

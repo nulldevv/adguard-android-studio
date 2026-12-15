@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ViewModelLazy */
+/** ViewModelLazy.kt (androidx.lifecycle.ViewModelLazy) */
 public final class ViewModelLazy {
     /** Landroidx/lifecycle/ViewModel; */
     public Object cached;
@@ -18,11 +18,11 @@ public final class ViewModelLazy {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i5 = 0, i6 = 0, i7 = 0;
         o0 = "viewModelClass";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "storeProducer";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "factoryProducer";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         i6 = 8;
         i7 = 0;
         o7 = null;
@@ -37,21 +37,21 @@ public final class ViewModelLazy {
     }
 
     /** <init>(Lkotlin/reflect/KClass;LB6/a;LB6/a;LB6/a;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize$2(Object self, Object viewModelClass, Object storeProducer, Object factoryProducer, Object extrasProducer) throws Throwable {
         Object o0 = null;
         o0 = "viewModelClass";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(viewModelClass, o0);
         o0 = "storeProducer";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(storeProducer, o0);
         o0 = "factoryProducer";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(factoryProducer, o0);
         o0 = "extrasProducer";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(extrasProducer, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.lifecycle.ViewModelLazy) self).viewModelClass = arg1;
-        ((api.androidx.lifecycle.ViewModelLazy) self).storeProducer = arg2;
-        ((api.androidx.lifecycle.ViewModelLazy) self).factoryProducer = arg3;
-        ((api.androidx.lifecycle.ViewModelLazy) self).extrasProducer = arg4;
+        ((api.androidx.lifecycle.ViewModelLazy) self).viewModelClass = viewModelClass;
+        ((api.androidx.lifecycle.ViewModelLazy) self).storeProducer = storeProducer;
+        ((api.androidx.lifecycle.ViewModelLazy) self).factoryProducer = factoryProducer;
+        ((api.androidx.lifecycle.ViewModelLazy) self).extrasProducer = extrasProducer;
         return;
     }
 
@@ -83,18 +83,18 @@ public final class ViewModelLazy {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.lifecycle.ViewModelLazy) self).factoryProducer;
-                    o0 = ((api.B6.a) o0).invoke();
+                    o0 = ((api.B6.Functions$a) o0).invoke();
                     o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.ViewModelProvider$Factory.class);
                     o1 = ((api.androidx.lifecycle.ViewModelLazy) self).storeProducer;
-                    o1 = ((api.B6.a) o1).invoke();
+                    o1 = ((api.B6.Functions$a) o1).invoke();
                     o1 = bridge.Runtime.cast(o1, api.androidx.lifecycle.ViewModelStore.class);
                     o2 = api.androidx.lifecycle.ViewModelProvider.$allocate();
                     o3 = ((api.androidx.lifecycle.ViewModelLazy) self).extrasProducer;
-                    o3 = ((api.B6.a) o3).invoke();
+                    o3 = ((api.B6.Functions$a) o3).invoke();
                     o3 = bridge.Runtime.cast(o3, api.androidx.lifecycle.viewmodel.CreationExtras.class);
                     ((api.androidx.lifecycle.ViewModelProvider) o2).$init(o1, o0, o3);
                     o0 = ((api.androidx.lifecycle.ViewModelLazy) self).viewModelClass;
-                    o0 = api.A6.a.b(o0);
+                    o0 = api.A6.JvmClassMapping.b(o0);
                     o0 = ((api.androidx.lifecycle.ViewModelProvider) o2).get(o0);
                     ((api.androidx.lifecycle.ViewModelLazy) self).cached = o0;
                 case 2:

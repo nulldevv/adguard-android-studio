@@ -1,6 +1,6 @@
 package lowered.androidx.concurrent.futures;
 
-/** androidx.concurrent.futures.CallbackToFutureAdapter$FutureGarbageCollectedException */
+/** CallbackToFutureAdapter.java (androidx.concurrent.futures.CallbackToFutureAdapter$FutureGarbageCollectedException) */
 public final class CallbackToFutureAdapter$FutureGarbageCollectedException {
 
     /** <init>(Ljava/lang/String;)V */

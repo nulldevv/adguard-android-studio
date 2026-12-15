@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ViewUtilsApi23 */
+/** ViewUtilsApi23.java (androidx.transition.ViewUtilsApi23) */
 public final class ViewUtilsApi23 {
     public static boolean sTryHiddenSetTransitionVisibility;
 

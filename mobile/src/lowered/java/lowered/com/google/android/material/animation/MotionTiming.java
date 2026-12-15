@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.animation;
 
-/** com.google.android.material.animation.MotionTiming */
+/** MotionTiming.java (com.google.android.material.animation.MotionTiming) */
 public final class MotionTiming {
     public long delay;
     public long duration;

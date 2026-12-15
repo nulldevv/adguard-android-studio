@@ -1,6 +1,6 @@
 package lowered.androidx.dynamicanimation.animation;
 
-/** androidx.dynamicanimation.animation.DynamicAnimation */
+/** DynamicAnimation.java (androidx.dynamicanimation.animation.DynamicAnimation) */
 public abstract class DynamicAnimation {
     /** Landroidx/dynamicanimation/animation/DynamicAnimation$ViewProperty; */
     public static Object ALPHA;

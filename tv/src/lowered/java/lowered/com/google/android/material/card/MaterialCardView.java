@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.card;
 
-/** com.google.android.material.card.MaterialCardView */
+/** MaterialCardView.java (com.google.android.material.card.MaterialCardView) */
 public final class MaterialCardView {
     public static final String ACCESSIBILITY_CLASS_NAME = "androidx.cardview.widget.CardView";
     /** [I */

@@ -1,14 +1,14 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d */
+/** SecurityCertificateFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) */
 public final class SecurityCertificateFragment$d {
-    public int g;
-    public int h;
-    public int i;
+    public int title;
+    public int summary;
+    public int buttonText;
     /** Lt7/a; */
-    public Object j;
+    public Object onButtonClick;
     /** [Le7/n; */
-    public Object[] k;
+    public Object[] summaryLinks;
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment; */
     public Object l;
 
@@ -23,9 +23,9 @@ public final class SecurityCertificateFragment$d {
         o13 = arg5;
         o14 = arg6;
         o0 = "onButtonClick";
-        api.kotlin.jvm.internal.p.g(o13, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o0);
         o0 = "summaryLinks";
-        api.kotlin.jvm.internal.p.g(o14, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o14, o0);
         o0 = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).l = o0;
         i6 = api.e.g.U2;
@@ -54,33 +54,33 @@ public final class SecurityCertificateFragment$d {
         i6 = i16;
         i7 = i8;
         o8 = o15;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).g = i10;
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).h = i11;
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).i = i12;
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).j = o13;
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).k = o14;
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).title = i10;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).summary = i11;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).buttonText = i12;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).onButtonClick = o13;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o9).summaryLinks = o14;
         return;
     }
 
     /** i()I */
-    public static int i(Object self) throws Throwable {
+    public static int getButtonText(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) self).i;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) self).buttonText;
         return i0;
     }
 
     /** j()I */
-    public static int j(Object self) throws Throwable {
+    public static int getSummary(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) self).h;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) self).summary;
         return i0;
     }
 
     /** k()I */
-    public static int k(Object self) throws Throwable {
+    public static int getTitle(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) self).g;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) self).title;
         return i0;
     }
 }

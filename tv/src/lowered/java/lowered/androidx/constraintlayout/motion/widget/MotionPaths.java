@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.MotionPaths */
+/** MotionPaths.java (androidx.constraintlayout.motion.widget.MotionPaths) */
 public final class MotionPaths {
     public static final int CARTESIAN = 0;
     public static final boolean DEBUG = false;

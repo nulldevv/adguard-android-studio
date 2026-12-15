@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$m */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$m) */
 public final class UpdatesFragment$m {
     /** Lcom/adguard/android/ui/fragment/UpdatesFragment; */
     public Object e;
@@ -10,7 +10,7 @@ public final class UpdatesFragment$m {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$m) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -23,9 +23,9 @@ public final class UpdatesFragment$m {
             switch (block) {
                 case 0:
                     o0 = "holder";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.C5.a) arg1).a();
-                    arg1 = bridge.Runtime.cast(arg1, api.I2.d0$b.class);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.C5.Holder) arg1).a();
+                    arg1 = bridge.Runtime.cast(arg1, api.I2.UpdatesViewModel$b.class);
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$m) self).e;
                     o0 = api.com.adguard.android.ui.fragment.UpdatesFragment.F(o0);
                     i1 = 0;
@@ -33,22 +33,22 @@ public final class UpdatesFragment$m {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "checkUpdatesButton";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     o0 = o1;
                 case 2:
-                    i2 = ((api.I2.d0$b) arg1).b();
+                    i2 = ((api.I2.UpdatesViewModel$b) arg1).b();
                     ((api.android.view.View) o0).setEnabled(i2);
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$m) self).e;
                     o0 = api.com.adguard.android.ui.fragment.UpdatesFragment.O(o0);
                     if (o0 != null) { block = 4; continue; }
                 case 3:
                     o0 = "updateAppButton";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     block = 5; continue;
                 case 4:
                     o1 = o0;
                 case 5:
-                    iA1 = ((api.I2.d0$b) arg1).c();
+                    iA1 = ((api.I2.UpdatesViewModel$b) arg1).c();
                     ((api.android.view.View) o1).setEnabled(iA1);
                     return;
             }
@@ -57,9 +57,9 @@ public final class UpdatesFragment$m {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.C5.a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.C5.Holder.class);
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$m) self).a(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

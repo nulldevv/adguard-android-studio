@@ -1,5 +1,6 @@
 """Check source coverage and direct references at the Java/DEX boundary. Python 3.10+."""
 import hashlib
+import json
 import re
 import struct
 from pathlib import Path
@@ -130,7 +131,7 @@ def check(tag):
             lowered.add(typ)
             expected = names[name] + '.java'
             require(source.split('/java/', 1)[1] == expected, f'Invalid translated path for {name}')
-        elif source.startswith('src/ported'):
+        elif source.startswith(('src/ported', 'src/readable')):
             ported.add(typ)
             require(source.split('/java/', 1)[1] == binary + '.java', f'Invalid ported mapping for {name}')
         else:
@@ -142,6 +143,14 @@ def check(tag):
                          for f in (ROOT / 'shared/src/main/java').rglob('*.java'))
     require(expected_java == java_files, f'Java source list mismatch {sorted(expected_java ^ java_files)[:5]}')
     require(set(map(descriptor, names)) == lowered, 'Incorrect class bindings')
+    definitions = {(json.loads(line)['type']).encode()
+                   for line in (module / 'definitions.jsonl').read_text(encoding='utf8').splitlines()}
+    require(definitions == lowered, 'Incorrect class definitions for linking')
+    direct = {row.split('\t')[0].replace('.', '/') for row in rows
+              if row.split('\t')[2].startswith('src/readable')}
+    restored = {json.loads(line)['name']
+                for line in (module / 'attributes.jsonl').read_text(encoding='utf8').splitlines()}
+    require(direct.isdisjoint(restored), 'Direct Java classes must have no metadata patches')
     generated = module / 'build/generated'
     raw = jar_types(generated / 'lowered/Debug/raw.jar')
     require(raw == set(map(descriptor, names.values())), 'Missing javac output before linking')
@@ -183,7 +192,7 @@ def check(tag):
     require(owned <= seen, f'Missing Java types {sorted(owned - seen)[:5]}')
     require(refs <= declared, f'Missing direct members {sorted(refs - declared)[:5]}')
     print(f'{tag}: {len(java_files)} Java files, {len(owned)} original Java types, '
-          f'{len(refs)} cross-references, {len(seen)} total types')
+          f'{len(direct)} direct in readable, {len(refs)} cross-references, {len(seen)} total types')
 
 
 if __name__ == '__main__':

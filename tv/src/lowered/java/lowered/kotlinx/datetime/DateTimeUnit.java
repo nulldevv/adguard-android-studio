@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.DateTimeUnit */
+/** DateTimeUnit.kt (kotlinx.datetime.DateTimeUnit) */
 public abstract class DateTimeUnit {
     /** Lkotlinx/datetime/DateTimeUnit$MonthBased; */
     public static Object CENTURY;
@@ -30,7 +30,7 @@ public abstract class DateTimeUnit {
     public static Object YEAR;
 
     /** times(I)Lkotlinx/datetime/DateTimeUnit; */
-    public abstract Object times(int arg1);
+    public abstract Object times(int scalar);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -177,7 +177,7 @@ public abstract class DateTimeUnit {
     }
 
     /** formatToString(ILjava/lang/String;)Ljava/lang/String; */
-    public static Object formatToString(Object self, int arg1, Object arg2) throws Throwable {
+    public static Object formatToString(Object self, int value, Object unit) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -185,27 +185,27 @@ public abstract class DateTimeUnit {
             switch (block) {
                 case 0:
                     o0 = "unit";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(unit, o0);
                     i0 = 1;
-                    if (arg1 != i0) { block = 2; continue; }
+                    if (value != i0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = 45;
-                    ((api.java.lang.StringBuilder) o0).append$2(arg1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
-                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.lang.StringBuilder) o0).append(value);
+                    value = 45;
+                    ((api.java.lang.StringBuilder) o0).append$2(value);
+                    ((api.java.lang.StringBuilder) o0).append(unit);
+                    unit = ((api.java.lang.StringBuilder) o0).$toString();
                 case 3:
-                    return arg2;
+                    return unit;
             }
         }
     }
 
     /** formatToString(JLjava/lang/String;)Ljava/lang/String; */
-    public static Object formatToString$2(Object self, long arg1, Object arg2) throws Throwable {
+    public static Object formatToString2(Object self, long value, Object unit) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         long l0 = 0L;
@@ -214,22 +214,22 @@ public abstract class DateTimeUnit {
             switch (block) {
                 case 0:
                     o0 = "unit";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(unit, o0);
                     l0 = 1L;
-                    i0 = Long.compare(arg1, l0);
+                    i0 = Long.compare(value, l0);
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
+                    ((api.java.lang.StringBuilder) o0).append(value);
                     iA1 = 45;
                     ((api.java.lang.StringBuilder) o0).append$2(iA1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
-                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.lang.StringBuilder) o0).append(unit);
+                    unit = ((api.java.lang.StringBuilder) o0).$toString();
                 case 3:
-                    return arg2;
+                    return unit;
             }
         }
     }

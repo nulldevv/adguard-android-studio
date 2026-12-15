@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network;
 
-/** com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b */
+/** RoutingModeFragment.kt (com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) */
 public final class RoutingModeFragment$b {
-    public boolean g;
-    public int h;
+    public boolean enabled;
+    public int value;
     /** Lcom/adguard/android/ui/fragment/preferences/network/RoutingModeFragment; */
     public Object i;
 
@@ -27,23 +27,23 @@ public final class RoutingModeFragment$b {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.A) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).h = arg3;
+        ((api.N4.RecyclerEntities$A) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).enabled = arg2;
+        ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).value = arg3;
         return;
     }
 
     /** i()Z */
-    public static int i(Object self) throws Throwable {
+    public static int getEnabled(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).g;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).enabled;
         return i0;
     }
 
     /** j()I */
-    public static int j(Object self) throws Throwable {
+    public static int getValue(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).h;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.RoutingModeFragment$b) self).value;
         return i0;
     }
 }

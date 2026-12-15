@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.chip;
 
-/** com.google.android.material.chip.Chip$ChipTouchHelper */
+/** Chip.java (com.google.android.material.chip.Chip$ChipTouchHelper) */
 public final class Chip$ChipTouchHelper {
     /** Lcom/google/android/material/chip/Chip; */
     public Object this$0;

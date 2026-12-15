@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text.flatbuffer;
 
-/** androidx.emoji2.text.flatbuffer.FlexBuffersBuilder */
+/** FlexBuffersBuilder.java (androidx.emoji2.text.flatbuffer.FlexBuffersBuilder) */
 public final class FlexBuffersBuilder {
     public static final boolean $assertionsDisabled = false;
     public static final int BUILDER_FLAG_NONE = 0;

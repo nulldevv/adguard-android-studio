@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ChangeTransform */
+/** ChangeTransform.java (androidx.transition.ChangeTransform) */
 public final class ChangeTransform {
     /** Landroid/util/Property; */
     public static Object NON_TRANSLATIONS_PROPERTY;

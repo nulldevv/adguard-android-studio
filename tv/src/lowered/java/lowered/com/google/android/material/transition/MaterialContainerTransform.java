@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transition;
 
-/** com.google.android.material.transition.MaterialContainerTransform */
+/** MaterialContainerTransform.java (com.google.android.material.transition.MaterialContainerTransform) */
 public final class MaterialContainerTransform {
     /** Lcom/google/android/material/transition/MaterialContainerTransform$ProgressThresholdsGroup; */
     public static Object DEFAULT_ENTER_THRESHOLDS;
@@ -719,12 +719,12 @@ public final class MaterialContainerTransform {
                 case 18:
                     o0 = api.com.google.android.material.transition.MaterialContainerTransform.TAG;
                     o1 = "Skipping due to null end bounds. Ensure end view is laid out and measured.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     return o2;
                 case 19:
                     o0 = api.com.google.android.material.transition.MaterialContainerTransform.TAG;
                     o1 = "Skipping due to null start bounds. Ensure start view is laid out and measured.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                 case 20:
                     return o2;
             }

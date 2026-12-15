@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.PostMessageServiceConnection */
+/** PostMessageServiceConnection.java (androidx.browser.customtabs.PostMessageServiceConnection) */
 public final class PostMessageServiceConnection {
     public static final String TAG = "PostMessageServConn";
     /** Ljava/lang/Object; */
@@ -26,7 +26,7 @@ public final class PostMessageServiceConnection {
                     arg1 = ((api.androidx.browser.customtabs.CustomTabsSessionToken) arg1).getCallbackBinder();
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.android.support.customtabs.a$a.asInterface(arg1);
+                    arg1 = api.android.support.customtabs.ICustomTabsCallback$a.asInterface(arg1);
                     ((api.androidx.browser.customtabs.PostMessageServiceConnection) self).mSessionBinder = arg1;
                     return;
                 case 2:
@@ -82,7 +82,7 @@ public final class PostMessageServiceConnection {
                     try {
                         o2 = ((api.androidx.browser.customtabs.PostMessageServiceConnection) self).mService;
                         o3 = ((api.androidx.browser.customtabs.PostMessageServiceConnection) self).mSessionBinder;
-                        ((api.android.support.customtabs.c) o2).onMessageChannelReady(o3, arg1);
+                        ((api.android.support.customtabs.IPostMessageService) o2).onMessageChannelReady(o3, arg1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 6; continue;
@@ -169,7 +169,7 @@ public final class PostMessageServiceConnection {
                 case 1:
                     arg2 = "PostMessageServConn";
                     o0 = "Could not bind to PostMessageService in client.";
-                    api.io.sentry.android.core.w0.f(arg2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg2, o0);
                 case 2:
                     return iA1;
             }
@@ -249,7 +249,7 @@ public final class PostMessageServiceConnection {
 
     /** onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V */
     public static void onServiceConnected(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = api.android.support.customtabs.c$a.asInterface(arg2);
+        arg1 = api.android.support.customtabs.IPostMessageService$a.asInterface(arg2);
         ((api.androidx.browser.customtabs.PostMessageServiceConnection) self).mService = arg1;
         ((api.androidx.browser.customtabs.PostMessageServiceConnection) self).onPostMessageServiceConnected();
         return;
@@ -287,7 +287,7 @@ public final class PostMessageServiceConnection {
                     try {
                         o2 = ((api.androidx.browser.customtabs.PostMessageServiceConnection) self).mService;
                         o3 = ((api.androidx.browser.customtabs.PostMessageServiceConnection) self).mSessionBinder;
-                        ((api.android.support.customtabs.c) o2).onPostMessage(o3, arg1, arg2);
+                        ((api.android.support.customtabs.IPostMessageService) o2).onPostMessage(o3, arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 6; continue;

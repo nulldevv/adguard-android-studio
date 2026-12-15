@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ReportFragment */
+/** ReportFragment.kt (androidx.lifecycle.ReportFragment) */
 public final class ReportFragment {
     /** Landroidx/lifecycle/ReportFragment$Companion; */
     public static Object Companion;
@@ -27,7 +27,7 @@ public final class ReportFragment {
     }
 
     /** dispatch(Landroidx/lifecycle/Lifecycle$Event;)V */
-    public static void dispatch(Object self, Object arg1) throws Throwable {
+    public static void dispatch(Object self, Object event) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -41,8 +41,8 @@ public final class ReportFragment {
                     o0 = api.androidx.lifecycle.ReportFragment.Companion;
                     o1 = ((api.android.app.Fragment) self).getActivity();
                     o2 = "activity";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
-                    ((api.androidx.lifecycle.ReportFragment$Companion) o0).dispatch$lifecycle_runtime_release(o1, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
+                    ((api.androidx.lifecycle.ReportFragment$Companion) o0).dispatch(o1, event);
                 case 2:
                     return;
             }
@@ -53,19 +53,19 @@ public final class ReportFragment {
     public static void dispatch$lifecycle_runtime_release(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.lifecycle.ReportFragment.Companion;
-        ((api.androidx.lifecycle.ReportFragment$Companion) o0).dispatch$lifecycle_runtime_release(arg1, arg2);
+        ((api.androidx.lifecycle.ReportFragment$Companion) o0).dispatch(arg1, arg2);
         return;
     }
 
     /** dispatchCreate(Landroidx/lifecycle/ReportFragment$ActivityInitializationListener;)V */
-    public static void dispatchCreate(Object self, Object arg1) throws Throwable {
+    public static void dispatchCreate(Object self, Object listener) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 2; continue; }
+                    if (listener == null) { block = 2; continue; }
                 case 1:
-                    ((api.androidx.lifecycle.ReportFragment$ActivityInitializationListener) arg1).onCreate();
+                    ((api.androidx.lifecycle.ReportFragment$ActivityInitializationListener) listener).onCreate();
                 case 2:
                     return;
             }
@@ -73,14 +73,14 @@ public final class ReportFragment {
     }
 
     /** dispatchResume(Landroidx/lifecycle/ReportFragment$ActivityInitializationListener;)V */
-    public static void dispatchResume(Object self, Object arg1) throws Throwable {
+    public static void dispatchResume(Object self, Object listener) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 2; continue; }
+                    if (listener == null) { block = 2; continue; }
                 case 1:
-                    ((api.androidx.lifecycle.ReportFragment$ActivityInitializationListener) arg1).onResume();
+                    ((api.androidx.lifecycle.ReportFragment$ActivityInitializationListener) listener).onResume();
                 case 2:
                     return;
             }
@@ -88,14 +88,14 @@ public final class ReportFragment {
     }
 
     /** dispatchStart(Landroidx/lifecycle/ReportFragment$ActivityInitializationListener;)V */
-    public static void dispatchStart(Object self, Object arg1) throws Throwable {
+    public static void dispatchStart(Object self, Object listener) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 2; continue; }
+                    if (listener == null) { block = 2; continue; }
                 case 1:
-                    ((api.androidx.lifecycle.ReportFragment$ActivityInitializationListener) arg1).onStart();
+                    ((api.androidx.lifecycle.ReportFragment$ActivityInitializationListener) listener).onStart();
                 case 2:
                     return;
             }
@@ -106,7 +106,7 @@ public final class ReportFragment {
     public static Object get(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.lifecycle.ReportFragment.Companion;
-        arg1 = ((api.androidx.lifecycle.ReportFragment$Companion) o0).get(arg1);
+        arg1 = ((api.androidx.lifecycle.ReportFragment$Companion) o0).getReportFragment(arg1);
         return arg1;
     }
 
@@ -119,12 +119,12 @@ public final class ReportFragment {
     }
 
     /** onActivityCreated(Landroid/os/Bundle;)V */
-    public static void onActivityCreated(Object self, Object arg1) throws Throwable {
-        ((api.android.app.Fragment) self).$parent$onActivityCreated(arg1);
-        arg1 = ((api.androidx.lifecycle.ReportFragment) self).processListener;
-        ((api.androidx.lifecycle.ReportFragment) self).dispatchCreate(arg1);
-        arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
-        ((api.androidx.lifecycle.ReportFragment) self).dispatch(arg1);
+    public static void onActivityCreated(Object self, Object savedInstanceState) throws Throwable {
+        ((api.android.app.Fragment) self).$parent$onActivityCreated(savedInstanceState);
+        savedInstanceState = ((api.androidx.lifecycle.ReportFragment) self).processListener;
+        ((api.androidx.lifecycle.ReportFragment) self).dispatchCreate(savedInstanceState);
+        savedInstanceState = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
+        ((api.androidx.lifecycle.ReportFragment) self).dispatch(savedInstanceState);
         return;
     }
 
@@ -182,8 +182,8 @@ public final class ReportFragment {
     }
 
     /** setProcessListener(Landroidx/lifecycle/ReportFragment$ActivityInitializationListener;)V */
-    public static void setProcessListener(Object self, Object arg1) throws Throwable {
-        ((api.androidx.lifecycle.ReportFragment) self).processListener = arg1;
+    public static void setProcessListener(Object self, Object processListener) throws Throwable {
+        ((api.androidx.lifecycle.ReportFragment) self).processListener = processListener;
         return;
     }
 }

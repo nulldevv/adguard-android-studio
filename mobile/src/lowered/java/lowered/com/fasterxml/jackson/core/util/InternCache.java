@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.InternCache */
+/** InternCache.java (com.fasterxml.jackson.core.util.InternCache) */
 public final class InternCache {
     public static final int MAX_ENTRIES = 180;
     /** Lcom/fasterxml/jackson/core/util/InternCache; */

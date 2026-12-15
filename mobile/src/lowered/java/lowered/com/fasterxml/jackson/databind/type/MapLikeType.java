@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.MapLikeType */
+/** MapLikeType.java (com.fasterxml.jackson.databind.type.MapLikeType) */
 public final class MapLikeType {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/JavaType; */

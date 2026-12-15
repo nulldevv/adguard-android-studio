@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j */
+/** TvAboutLicenseFragment.kt (com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j) */
 public final class TvAboutLicenseFragment$j {
     /** Lcom/adguard/android/ui/fragment/tv/TvAboutLicenseFragment; */
     public Object e;
@@ -10,7 +10,7 @@ public final class TvAboutLicenseFragment$j {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -23,12 +23,12 @@ public final class TvAboutLicenseFragment$j {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j) self).e;
                     api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment.M(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j) self).e;
                     arg1 = api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment.x(arg1);
-                    ((api.b2.a) arg1).k();
+                    ((api.b2.TvAboutLicenseViewModel) arg1).k();
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j) self).e;
                     o0 = api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment.r(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j) self).e;
@@ -65,7 +65,7 @@ public final class TvAboutLicenseFragment$j {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.android.view.View.class);
         ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$j) self).a(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 }

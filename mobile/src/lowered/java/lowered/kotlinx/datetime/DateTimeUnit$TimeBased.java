@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.DateTimeUnit$TimeBased */
+/** DateTimeUnit.kt (kotlinx.datetime.DateTimeUnit$TimeBased) */
 public final class DateTimeUnit$TimeBased {
     /** Lkotlinx/datetime/DateTimeUnit$TimeBased$Companion; */
     public static Object Companion;
@@ -21,7 +21,7 @@ public final class DateTimeUnit$TimeBased {
     }
 
     /** <init>(J)V */
-    public static void initialize(Object self, long arg1) throws Throwable {
+    public static void initialize(Object self, long nanoseconds) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null, oA2 = null;
         int i0 = 0, i2 = 0, i4 = 0;
         long l0 = 0L, l2 = 0L, l4 = 0L;
@@ -32,72 +32,72 @@ public final class DateTimeUnit$TimeBased {
                     i0 = 0;
                     o0 = null;
                     ((api.kotlinx.datetime.DateTimeUnit) self).$init(o0);
-                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).nanoseconds = arg1;
+                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).nanoseconds = nanoseconds;
                     l0 = 0L;
-                    i2 = Long.compare(arg1, l0);
+                    i2 = Long.compare(nanoseconds, l0);
                     if (i2 <= 0) { block = 13; continue; }
                 case 1:
                     l2 = 3600000000000L;
-                    l4 = arg1 % l2;
+                    l4 = nanoseconds % l2;
                     i4 = Long.compare(l4, l0);
                     if (i4 != 0) { block = 3; continue; }
                 case 2:
                     o0 = "HOUR";
                     ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitName = o0;
-                    arg1 = arg1 / l2;
-                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = arg1;
+                    nanoseconds = nanoseconds / l2;
+                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = nanoseconds;
                     block = 12; continue;
                 case 3:
                     l2 = 60000000000L;
-                    l4 = arg1 % l2;
+                    l4 = nanoseconds % l2;
                     i4 = Long.compare(l4, l0);
                     if (i4 != 0) { block = 5; continue; }
                 case 4:
                     o0 = "MINUTE";
                     ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitName = o0;
-                    arg1 = arg1 / l2;
-                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = arg1;
+                    nanoseconds = nanoseconds / l2;
+                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = nanoseconds;
                     block = 12; continue;
                 case 5:
                     i2 = 0x3b9aca00;
                     l2 = (long) i2;
-                    l4 = arg1 % l2;
+                    l4 = nanoseconds % l2;
                     i4 = Long.compare(l4, l0);
                     if (i4 != 0) { block = 7; continue; }
                 case 6:
                     o0 = "SECOND";
                     ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitName = o0;
-                    arg1 = arg1 / l2;
-                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = arg1;
+                    nanoseconds = nanoseconds / l2;
+                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = nanoseconds;
                     block = 12; continue;
                 case 7:
                     i2 = 0xf4240;
                     l2 = (long) i2;
-                    l4 = arg1 % l2;
+                    l4 = nanoseconds % l2;
                     i4 = Long.compare(l4, l0);
                     if (i4 != 0) { block = 9; continue; }
                 case 8:
                     o0 = "MILLISECOND";
                     ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitName = o0;
-                    arg1 = arg1 / l2;
-                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = arg1;
+                    nanoseconds = nanoseconds / l2;
+                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = nanoseconds;
                     block = 12; continue;
                 case 9:
                     i2 = 1000;
                     l2 = (long) i2;
-                    l4 = arg1 % l2;
+                    l4 = nanoseconds % l2;
                     i0 = Long.compare(l4, l0);
                     if (i0 != 0) { block = 11; continue; }
                 case 10:
                     o0 = "MICROSECOND";
                     ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitName = o0;
-                    arg1 = arg1 / l2;
-                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = arg1;
+                    nanoseconds = nanoseconds / l2;
+                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = nanoseconds;
                     block = 12; continue;
                 case 11:
                     o0 = "NANOSECOND";
                     ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitName = o0;
-                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = arg1;
+                    ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).unitScale = nanoseconds;
                 case 12:
                     return;
                 case 13:
@@ -105,7 +105,7 @@ public final class DateTimeUnit$TimeBased {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "Unit duration must be positive, but was ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
+                    ((api.java.lang.StringBuilder) o0).append(nanoseconds);
                     oA1 = " ns.";
                     ((api.java.lang.StringBuilder) o0).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) o0).$toString();
@@ -118,28 +118,28 @@ public final class DateTimeUnit$TimeBased {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         int i0 = 0, iA1 = 0;
         long l0 = 0L, l2 = 0L;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self == arg1) { block = 5; continue; }
+                    if (self == other) { block = 5; continue; }
                 case 1:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.DateTimeUnit$TimeBased ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.DateTimeUnit$TimeBased ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     l0 = ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).nanoseconds;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.DateTimeUnit$TimeBased.class);
-                    l2 = ((api.kotlinx.datetime.DateTimeUnit$TimeBased) arg1).nanoseconds;
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.DateTimeUnit$TimeBased.class);
+                    l2 = ((api.kotlinx.datetime.DateTimeUnit$TimeBased) other).nanoseconds;
                     iA1 = Long.compare(l0, l2);
                     if (iA1 != 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                     block = 6; continue;
                 case 5:
                     iA1 = 1;
@@ -150,13 +150,13 @@ public final class DateTimeUnit$TimeBased {
     }
 
     /** getDuration-UwyO8pc()J */
-    public static long getDuration$u002dUwyO8pc(Object self) throws Throwable {
+    public static long getDuration(Object self) throws Throwable {
         Object o0 = null, o2 = null;
         long l0 = 0L;
-        o0 = api.O8.b.e;
+        o0 = api.O8.Duration$b.e;
         l0 = ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).nanoseconds;
-        o2 = api.O8.e.NANOSECONDS;
-        l0 = api.O8.d.q(l0, o2);
+        o2 = api.O8.DurationUnitJvm$e.NANOSECONDS;
+        l0 = api.O8.Duration$d.q(l0, o2);
         return l0;
     }
 
@@ -181,12 +181,12 @@ public final class DateTimeUnit$TimeBased {
     }
 
     /** times(I)Lkotlinx/datetime/DateTimeUnit$TimeBased; */
-    public static Object times(Object self, int arg1) throws Throwable {
+    public static Object times(Object self, int scalar) throws Throwable {
         Object o0 = null;
         long l1 = 0L, l3 = 0L;
         o0 = api.kotlinx.datetime.DateTimeUnit$TimeBased.$allocate();
         l1 = ((api.kotlinx.datetime.DateTimeUnit$TimeBased) self).nanoseconds;
-        l3 = (long) arg1;
+        l3 = (long) scalar;
         l1 = api.kotlinx.datetime.internal.MathJvmKt.safeMultiply(l1, l3);
         ((api.kotlinx.datetime.DateTimeUnit$TimeBased) o0).$init(l1);
         return o0;

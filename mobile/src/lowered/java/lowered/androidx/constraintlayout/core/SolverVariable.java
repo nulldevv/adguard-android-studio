@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core;
 
-/** androidx.constraintlayout.core.SolverVariable */
+/** SolverVariable.java (androidx.constraintlayout.core.SolverVariable) */
 public final class SolverVariable {
     public static final boolean INTERNAL_DEBUG = false;
     public static final int MAX_STRENGTH = 9;

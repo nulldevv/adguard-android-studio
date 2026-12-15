@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.StdArraySerializers$FloatArraySerializer */
+/** StdArraySerializers.java (com.fasterxml.jackson.databind.ser.std.StdArraySerializers$FloatArraySerializer) */
 public final class StdArraySerializers$FloatArraySerializer {
     /** Lcom/fasterxml/jackson/databind/JavaType; */
     public static Object VALUE_TYPE;

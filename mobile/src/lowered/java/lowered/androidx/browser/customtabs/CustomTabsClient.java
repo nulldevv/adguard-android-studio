@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.CustomTabsClient */
+/** CustomTabsClient.java (androidx.browser.customtabs.CustomTabsClient) */
 public final class CustomTabsClient {
     public static final String TAG = "CustomTabsClient";
     /** Landroid/content/Context; */
@@ -196,7 +196,7 @@ public final class CustomTabsClient {
                 case 13:
                     arg1 = "CustomTabsClient";
                     arg2 = "Unable to find any Custom Tabs packages, you may need to add a <queries> element to your manifest. See the docs for CustomTabsClient#getPackageName.";
-                    api.io.sentry.android.core.w0.f(arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, arg2);
                 case 14:
                     iA0 = 0;
                     arg1 = null;
@@ -234,7 +234,7 @@ public final class CustomTabsClient {
                         o2 = "android.support.customtabs.extra.SESSION_ID";
                         ((api.android.os.Bundle) o1).putParcelable(o2, arg2);
                         o2 = ((api.androidx.browser.customtabs.CustomTabsClient) self).mService;
-                        i1 = ((api.android.support.customtabs.b) o2).newSessionWithExtras(arg1, o1);
+                        i1 = ((api.android.support.customtabs.ICustomTabsService) o2).newSessionWithExtras(arg1, o1);
                         block = 3; continue;
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
@@ -243,7 +243,7 @@ public final class CustomTabsClient {
                 case 2:
                     try {
                         o1 = ((api.androidx.browser.customtabs.CustomTabsClient) self).mService;
-                        i1 = ((api.android.support.customtabs.b) o1).newSession(arg1);
+                        i1 = ((api.android.support.customtabs.ICustomTabsService) o1).newSession(arg1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 6; continue;
@@ -283,7 +283,7 @@ public final class CustomTabsClient {
                 case 0:
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsClient) self).mService;
-                        arg1 = ((api.android.support.customtabs.b) o0).extraCommand(arg1, arg2);
+                        arg1 = ((api.android.support.customtabs.ICustomTabsService) o0).extraCommand(arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -328,7 +328,7 @@ public final class CustomTabsClient {
                 case 0:
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsClient) self).mService;
-                        iA1 = ((api.android.support.customtabs.b) o0).warmup(arg1);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) o0).warmup(arg1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;

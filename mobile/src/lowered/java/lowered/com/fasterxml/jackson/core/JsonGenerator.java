@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonGenerator */
+/** JsonGenerator.java (com.fasterxml.jackson.core.JsonGenerator) */
 public abstract class JsonGenerator {
     /** Lcom/fasterxml/jackson/core/util/JacksonFeatureSet; */
     public static Object DEFAULT_BINARY_WRITE_CAPABILITIES;

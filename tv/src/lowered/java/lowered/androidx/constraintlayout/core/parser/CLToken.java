@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.parser;
 
-/** androidx.constraintlayout.core.parser.CLToken */
+/** CLToken.java (androidx.constraintlayout.core.parser.CLToken) */
 public final class CLToken {
     public int index;
     /** [C */

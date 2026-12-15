@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.HttpsCaActivationActivity$a */
+/** HttpsCaActivationActivity.kt (com.adguard.android.ui.activity.HttpsCaActivationActivity$a) */
 public final class HttpsCaActivationActivity$a {
 
     /** <init>()V */
@@ -68,42 +68,42 @@ public final class HttpsCaActivationActivity$a {
     }
 
     /** a(Landroid/app/Activity;ZLJ/q;)V */
-    public static void a(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void a(Object self, Object activity, int curtailed, Object certificateType) throws Throwable {
         Object o0 = null, o1 = null, oA2 = null;
         o0 = "activity";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
         o0 = api.android.content.Intent.$allocate();
         o1 = api.com.adguard.android.ui.activity.HttpsCaActivationActivity.class;
-        ((api.android.content.Intent) o0).$init(arg1, o1);
+        ((api.android.content.Intent) o0).$init(activity, o1);
         o1 = "curtailed";
-        ((api.android.content.Intent) o0).putExtra$2(o1, arg2);
+        ((api.android.content.Intent) o0).putExtra$2(o1, curtailed);
         oA2 = "cert_type";
-        ((api.android.content.Intent) o0).putExtra(oA2, arg3);
-        arg2 = 123;
-        ((api.android.app.Activity) arg1).startActivityForResult(o0, arg2);
+        ((api.android.content.Intent) o0).putExtra(oA2, certificateType);
+        curtailed = 123;
+        ((api.android.app.Activity) activity).startActivityForResult(o0, curtailed);
         return;
     }
 
     /** b(Landroidx/fragment/app/Fragment;ZLJ/q;)V */
-    public static void b(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void b(Object self, Object fragment, int curtailed, Object certificateType) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA2 = null;
         o0 = "fragment";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fragment, o0);
         o0 = api.android.content.Intent.$allocate();
-        o1 = ((api.androidx.fragment.app.Fragment) arg1).getActivity();
+        o1 = ((api.androidx.fragment.app.Fragment) fragment).getActivity();
         o2 = api.com.adguard.android.ui.activity.HttpsCaActivationActivity.class;
         ((api.android.content.Intent) o0).$init(o1, o2);
         o1 = "curtailed";
-        ((api.android.content.Intent) o0).putExtra$2(o1, arg2);
-        oA2 = ((api.java.lang.Object) arg1).$getClass();
+        ((api.android.content.Intent) o0).putExtra$2(o1, curtailed);
+        oA2 = ((api.java.lang.Object) fragment).$getClass();
         o1 = api.com.adguard.android.ui.fragment.HomeFragment.class;
-        arg2 = api.kotlin.jvm.internal.p.b(oA2, o1);
+        curtailed = api.kotlin.jvm.internal.Intrinsics.b(oA2, o1);
         o1 = "started_from_main";
-        ((api.android.content.Intent) o0).putExtra$2(o1, arg2);
+        ((api.android.content.Intent) o0).putExtra$2(o1, curtailed);
         oA2 = "cert_type";
-        ((api.android.content.Intent) o0).putExtra(oA2, arg3);
-        arg2 = 123;
-        ((api.androidx.fragment.app.Fragment) arg1).startActivityForResult(o0, arg2);
+        ((api.android.content.Intent) o0).putExtra(oA2, certificateType);
+        curtailed = 123;
+        ((api.androidx.fragment.app.Fragment) fragment).startActivityForResult(o0, curtailed);
         return;
     }
 }

@@ -139,7 +139,7 @@ public final class Compressor {
                         o6 = api.java.io.BufferedInputStream.$allocate();
                         o7 = api.java.io.FileInputStream.$allocate();
                         ((api.java.io.FileInputStream) o7).$init$2(arg1);
-                        o7 = api.io.sentry.instrumentation.file.h$b.c(o7, arg1);
+                        o7 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.c(o7, arg1);
                         ((api.java.io.BufferedInputStream) o6).$init(o7);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -153,7 +153,7 @@ public final class Compressor {
                         o7 = api.java.util.zip.GZIPOutputStream.$allocate();
                         o8 = api.java.io.FileOutputStream.$allocate();
                         ((api.java.io.FileOutputStream) o8).$init$3(arg2);
-                        o8 = api.io.sentry.instrumentation.file.l$b.d(o8, arg2);
+                        o8 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.d(o8, arg2);
                         ((api.java.util.zip.GZIPOutputStream) o7).$init(o8);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -449,7 +449,7 @@ public final class Compressor {
                         o6 = api.java.io.BufferedInputStream.$allocate();
                         o7 = api.java.io.FileInputStream.$allocate();
                         ((api.java.io.FileInputStream) o7).$init$2(arg1);
-                        o7 = api.io.sentry.instrumentation.file.h$b.c(o7, arg1);
+                        o7 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.c(o7, arg1);
                         ((api.java.io.BufferedInputStream) o6).$init(o7);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -463,7 +463,7 @@ public final class Compressor {
                         o7 = api.java.util.zip.ZipOutputStream.$allocate();
                         o8 = api.java.io.FileOutputStream.$allocate();
                         ((api.java.io.FileOutputStream) o8).$init$3(arg2);
-                        o8 = api.io.sentry.instrumentation.file.l$b.d(o8, arg2);
+                        o8 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.d(o8, arg2);
                         ((api.java.util.zip.ZipOutputStream) o7).$init(o8);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;

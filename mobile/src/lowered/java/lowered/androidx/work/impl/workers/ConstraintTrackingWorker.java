@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.workers;
 
-/** androidx.work.impl.workers.ConstraintTrackingWorker */
+/** ConstraintTrackingWorker.kt (androidx.work.impl.workers.ConstraintTrackingWorker) */
 public final class ConstraintTrackingWorker {
     public volatile boolean areConstraintsUnmet;
     /** Landroidx/work/ListenableWorker; */
@@ -13,19 +13,19 @@ public final class ConstraintTrackingWorker {
     public Object workerParameters;
 
     /** <init>(Landroid/content/Context;Landroidx/work/WorkerParameters;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object appContext, Object workerParameters) throws Throwable {
         Object o0 = null;
         o0 = "appContext";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(appContext, o0);
         o0 = "workerParameters";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        ((api.androidx.work.ListenableWorker) self).$init(arg1, arg2);
-        ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).workerParameters = arg2;
-        arg1 = api.java.lang.Object.$allocate();
-        ((api.java.lang.Object) arg1).$init();
-        ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).lock = arg1;
-        arg1 = api.androidx.work.impl.utils.futures.SettableFuture.create();
-        ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(workerParameters, o0);
+        ((api.androidx.work.ListenableWorker) self).$init(appContext, workerParameters);
+        ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).workerParameters = workerParameters;
+        appContext = api.java.lang.Object.$allocate();
+        ((api.java.lang.Object) appContext).$init();
+        ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).lock = appContext;
+        appContext = api.androidx.work.impl.utils.futures.SettableFuture.create();
+        ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future = appContext;
         return;
     }
 
@@ -67,7 +67,7 @@ public final class ConstraintTrackingWorker {
                     o0 = ((api.androidx.work.Data) o0).getString(o1);
                     o1 = api.androidx.work.Logger.get();
                     o2 = "get()";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     if (o0 == null) { block = 22; continue; }
                 case 3:
                     i2 = ((api.java.lang.CharSequence) o0).length();
@@ -87,38 +87,38 @@ public final class ConstraintTrackingWorker {
                     ((api.androidx.work.Logger) o1).debug(o0, o2);
                     o0 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
                     o1 = "future";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$setFailed(o0);
                     return;
                 case 7:
                     o2 = ((api.androidx.work.ListenableWorker) self).getApplicationContext();
                     o2 = api.androidx.work.impl.WorkManagerImpl.getInstance(o2);
                     o3 = "getInstance(applicationContext)";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     o3 = ((api.androidx.work.impl.WorkManagerImpl) o2).getWorkDatabase();
                     o3 = ((api.androidx.work.impl.WorkDatabase) o3).workSpecDao();
                     o4 = ((api.androidx.work.ListenableWorker) self).getId();
                     o4 = ((api.java.util.UUID) o4).$toString();
                     o5 = "id.toString()";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     o3 = ((api.androidx.work.impl.model.WorkSpecDao) o3).getWorkSpec(o4);
                     if (o3 != null) { block = 9; continue; }
                 case 8:
                     o0 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
                     o1 = "future";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$setFailed(o0);
                     return;
                 case 9:
                     o4 = api.androidx.work.impl.constraints.WorkConstraintsTracker.$allocate();
                     o5 = ((api.androidx.work.impl.WorkManagerImpl) o2).getTrackers();
                     o6 = "workManagerImpl.trackers";
-                    api.kotlin.jvm.internal.p.f(o5, o6);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o6);
                     ((api.androidx.work.impl.constraints.WorkConstraintsTracker) o4).$init(o5);
                     o2 = ((api.androidx.work.impl.WorkManagerImpl) o2).getWorkTaskExecutor();
                     o2 = ((api.androidx.work.impl.utils.taskexecutor.TaskExecutor) o2).getTaskCoroutineDispatcher();
                     o5 = "workManagerImpl.workTask\u2026r.taskCoroutineDispatcher";
-                    api.kotlin.jvm.internal.p.f(o2, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o5);
                     o2 = api.androidx.work.impl.constraints.WorkConstraintsTrackerKt.listen(o4, o3, o2, self);
                     o5 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
                     o6 = api.d.b.$allocate();
@@ -140,14 +140,14 @@ public final class ConstraintTrackingWorker {
                 case 11:
                     try {
                         o2 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).delegate;
-                        api.kotlin.jvm.internal.p.d(o2);
+                        api.kotlin.jvm.internal.Intrinsics.d(o2);
                         o2 = ((api.androidx.work.ListenableWorker) o2).startWork();
                         o3 = "delegate!!.startWork()";
-                        api.kotlin.jvm.internal.p.f(o2, o3);
+                        api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                         o3 = api.d.c.$allocate();
                         ((api.d.c) o3).$init(self, o2);
                         o4 = ((api.androidx.work.ListenableWorker) self).getBackgroundExecutor();
-                        ((api.a6.a) o2).addListener(o3, o4);
+                        ((api.a6.ListenableFuture) o2).addListener(o3, o4);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 13; continue;
@@ -183,7 +183,7 @@ public final class ConstraintTrackingWorker {
                         ((api.androidx.work.Logger) o1).debug(o2, o3);
                         o1 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
                         o2 = "future";
-                        api.kotlin.jvm.internal.p.f(o1, o2);
+                        api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                         api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$setRetry(o1);
                         block = 18; continue;
                     } catch (Throwable error) {
@@ -202,7 +202,7 @@ public final class ConstraintTrackingWorker {
                     try {
                         o1 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
                         o2 = "future";
-                        api.kotlin.jvm.internal.p.f(o1, o2);
+                        api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                         api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$setFailed(o1);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -227,7 +227,7 @@ public final class ConstraintTrackingWorker {
                     ((api.androidx.work.Logger) o1).debug(o2, o0);
                     o0 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
                     o1 = "future";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$setRetry(o0);
                 case 21:
                     return;
@@ -237,7 +237,7 @@ public final class ConstraintTrackingWorker {
                     ((api.androidx.work.Logger) o1).error(o0, o2);
                     o0 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
                     o1 = "future";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$setFailed(o0);
                     return;
             }
@@ -249,10 +249,10 @@ public final class ConstraintTrackingWorker {
         Object o0 = null;
         int i0 = 0;
         o0 = "$job";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 0;
         o0 = null;
-        ((api.P8.n0) arg1).i(o0);
+        ((api.P8.Job$n0) arg1).i(o0);
         return;
     }
 
@@ -266,9 +266,9 @@ public final class ConstraintTrackingWorker {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$innerFuture";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) arg1).lock;
                     bridge.Runtime.lock(o0);
                 case 1:
@@ -283,7 +283,7 @@ public final class ConstraintTrackingWorker {
                     try {
                         arg1 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) arg1).future;
                         arg2 = "future";
-                        api.kotlin.jvm.internal.p.f(arg1, arg2);
+                        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
                         api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$setRetry(arg1);
                         block = 5; continue;
                     } catch (Throwable error) {
@@ -308,7 +308,7 @@ public final class ConstraintTrackingWorker {
                     }
                 case 5:
                     try {
-                        arg1 = api.e7.E.a;
+                        arg1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -327,7 +327,7 @@ public final class ConstraintTrackingWorker {
     public static void startWork$lambda$0(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.work.impl.workers.ConstraintTrackingWorker) arg1).setupAndRunConstraintTrackingWork();
         return;
     }
@@ -340,7 +340,7 @@ public final class ConstraintTrackingWorker {
     }
 
     /** onConstraintsStateChanged(Landroidx/work/impl/model/WorkSpec;Landroidx/work/impl/constraints/ConstraintsState;)V */
-    public static void onConstraintsStateChanged(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onConstraintsStateChanged(Object self, Object workSpec, Object state) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int iA1 = 0, iA2 = 0;
         Throwable caughtError = null;
@@ -349,39 +349,39 @@ public final class ConstraintTrackingWorker {
             switch (block) {
                 case 0:
                     o0 = "workSpec";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(workSpec, o0);
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(state, o0);
                     o0 = api.androidx.work.Logger.get();
                     o1 = api.androidx.work.impl.workers.ConstraintTrackingWorkerKt.access$getTAG$p();
                     o2 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o2).$init();
                     o3 = "Constraints changed for ";
                     ((api.java.lang.StringBuilder) o2).append(o3);
-                    ((api.java.lang.StringBuilder) o2).append$2(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.androidx.work.Logger) o0).debug(o1, arg1);
-                    iA1 = (arg2 instanceof api.androidx.work.impl.constraints.ConstraintsState$ConstraintsNotMet ? 1 : 0);
+                    ((api.java.lang.StringBuilder) o2).append$2(workSpec);
+                    workSpec = ((api.java.lang.StringBuilder) o2).$toString();
+                    ((api.androidx.work.Logger) o0).debug(o1, workSpec);
+                    iA1 = (state instanceof api.androidx.work.impl.constraints.ConstraintsState$ConstraintsNotMet ? 1 : 0);
                     if (iA1 == 0) { block = 5; continue; }
                 case 1:
-                    arg1 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).lock;
-                    bridge.Runtime.lock(arg1);
+                    workSpec = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).lock;
+                    bridge.Runtime.lock(workSpec);
                     iA2 = 1;
                 case 2:
                     try {
                         ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).areConstraintsUnmet = iA2;
-                        arg2 = api.e7.E.a;
+                        state = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
                     }
                 case 3:
-                    bridge.Runtime.unlock(arg1);
+                    bridge.Runtime.unlock(workSpec);
                     block = 5; continue;
                 case 4:
-                    arg2 = caughtError;
-                    bridge.Runtime.unlock(arg1);
-                    throw (Throwable) arg2;
+                    state = caughtError;
+                    bridge.Runtime.unlock(workSpec);
+                    throw (Throwable) state;
                 case 5:
                     return;
             }
@@ -429,7 +429,7 @@ public final class ConstraintTrackingWorker {
         ((api.java.util.concurrent.Executor) o0).execute(o1);
         o0 = ((api.androidx.work.impl.workers.ConstraintTrackingWorker) self).future;
         o1 = "future";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 }

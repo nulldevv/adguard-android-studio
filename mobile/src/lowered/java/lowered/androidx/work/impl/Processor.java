@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.Processor */
+/** Processor.java (androidx.work.impl.Processor) */
 public final class Processor {
     public static final String FOREGROUND_WAKELOCK_TAG = "ProcessorForegroundLck";
     public static String TAG;
@@ -1042,7 +1042,7 @@ public final class Processor {
                         ((api.androidx.work.impl.c) o3).$init(self, o2, arg2);
                         o4 = ((api.androidx.work.impl.Processor) self).mWorkTaskExecutor;
                         o4 = ((api.androidx.work.impl.utils.taskexecutor.TaskExecutor) o4).getMainThreadExecutor();
-                        ((api.a6.a) o2).addListener(o3, o4);
+                        ((api.a6.ListenableFuture) o2).addListener(o3, o4);
                         o2 = ((api.androidx.work.impl.Processor) self).mEnqueuedWorkMap;
                         ((api.java.util.Map) o2).put(o1, arg2);
                         o2 = api.java.util.HashSet.$allocate();

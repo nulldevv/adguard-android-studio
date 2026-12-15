@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.ser;
 
-/** com.fasterxml.jackson.datatype.jsr310.ser.InstantSerializerBase */
+/** InstantSerializerBase.java (com.fasterxml.jackson.datatype.jsr310.ser.InstantSerializerBase) */
 public abstract class InstantSerializerBase {
     /** Ljava/time/format/DateTimeFormatter; */
     public Object defaultFormat;

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b */
+/** TvUpdatesFragment.kt (com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b) */
 public final class TvUpdatesFragment$b {
     /** Lu6/a; */
     public static Object $ENTRIES;
@@ -93,7 +93,7 @@ public final class TvUpdatesFragment$b {
         api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b.SomeUpdatesNotInstalled = o0;
         o0 = api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b.$values();
         api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b.$VALUES = o0;
-        o0 = api.u6.b.a(o0);
+        o0 = api.u6.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b.$ENTRIES = o0;
         return;
     }

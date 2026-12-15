@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentStateManager */
+/** FragmentStateManager.java (androidx.fragment.app.FragmentStateManager) */
 public final class FragmentStateManager {
     public static final String ARGUMENTS_KEY = "arguments";
     public static final String CHILD_FRAGMENT_MANAGER_KEY = "childFragmentManager";

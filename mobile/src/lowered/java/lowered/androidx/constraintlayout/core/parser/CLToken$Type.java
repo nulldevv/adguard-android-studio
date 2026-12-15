@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.parser;
 
-/** androidx.constraintlayout.core.parser.CLToken$Type */
+/** CLToken.java (androidx.constraintlayout.core.parser.CLToken$Type) */
 public final class CLToken$Type {
     /** [Landroidx/constraintlayout/core/parser/CLToken$Type; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.CustomTabsClient$2 */
+/** CustomTabsClient.java (androidx.browser.customtabs.CustomTabsClient$2) */
 public final class CustomTabsClient$2 {
     /** Landroid/os/Handler; */
     public Object mHandler;
@@ -13,7 +13,7 @@ public final class CustomTabsClient$2 {
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         ((api.androidx.browser.customtabs.CustomTabsClient$2) self).this$0 = arg1;
         ((api.androidx.browser.customtabs.CustomTabsClient$2) self).val$callback = arg2;
-        ((api.android.support.customtabs.a$a) self).$init();
+        ((api.android.support.customtabs.ICustomTabsCallback$a) self).$init();
         arg1 = api.android.os.Handler.$allocate();
         arg2 = api.android.os.Looper.getMainLooper();
         ((api.android.os.Handler) arg1).$init(arg2);

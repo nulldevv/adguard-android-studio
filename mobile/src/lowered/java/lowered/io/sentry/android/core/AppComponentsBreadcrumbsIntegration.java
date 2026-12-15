@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.AppComponentsBreadcrumbsIntegration */
+/** AppComponentsBreadcrumbsIntegration.java (io.sentry.android.core.AppComponentsBreadcrumbsIntegration) */
 public final class AppComponentsBreadcrumbsIntegration {
     /** Landroid/content/Context; */
     public Object e;
@@ -13,9 +13,9 @@ public final class AppComponentsBreadcrumbsIntegration {
     public static void initialize(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         ((api.java.lang.Object) self).$init();
-        arg1 = api.io.sentry.android.core.W.a(arg1);
+        arg1 = api.io.sentry.android.core.ContextUtils.a(arg1);
         o0 = "Context is required";
-        arg1 = api.io.sentry.util.p.c(arg1, o0);
+        arg1 = api.io.sentry.util.Objects.c(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.android.content.Context.class);
         ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).e = arg1;
         return;
@@ -50,8 +50,8 @@ public final class AppComponentsBreadcrumbsIntegration {
                     o0 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).i;
                     if (o0 == null) { block = 6; continue; }
                 case 1:
-                    o0 = api.io.sentry.e.$allocate();
-                    ((api.io.sentry.e) o0).$init(arg1);
+                    o0 = api.io.sentry.Breadcrumb.$allocate();
+                    ((api.io.sentry.Breadcrumb) o0).$init(arg1);
                     if (arg2 == null) { block = 5; continue; }
                 case 2:
                     iA1 = ((api.java.lang.Integer) arg2).intValue();
@@ -61,21 +61,21 @@ public final class AppComponentsBreadcrumbsIntegration {
                     return;
                 case 4:
                     oA1 = "level";
-                    ((api.io.sentry.e) o0).n(oA1, arg2);
+                    ((api.io.sentry.Breadcrumb) o0).n(oA1, arg2);
                 case 5:
                     oA1 = "system";
-                    ((api.io.sentry.e) o0).q(oA1);
+                    ((api.io.sentry.Breadcrumb) o0).q(oA1);
                     oA1 = "device.event";
-                    ((api.io.sentry.e) o0).m(oA1);
+                    ((api.io.sentry.Breadcrumb) o0).m(oA1);
                     oA1 = "Low memory";
-                    ((api.io.sentry.e) o0).p(oA1);
+                    ((api.io.sentry.Breadcrumb) o0).p(oA1);
                     oA1 = "action";
                     oA2 = "LOW_MEMORY";
-                    ((api.io.sentry.e) o0).n(oA1, oA2);
-                    oA1 = api.io.sentry.h2.WARNING;
-                    ((api.io.sentry.e) o0).o(oA1);
+                    ((api.io.sentry.Breadcrumb) o0).n(oA1, oA2);
+                    oA1 = api.io.sentry.SentryLevel.WARNING;
+                    ((api.io.sentry.Breadcrumb) o0).o(oA1);
                     oA1 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).i;
-                    ((api.io.sentry.O) oA1).l(o0);
+                    ((api.io.sentry.IHub) oA1).l(o0);
                 case 6:
                     return;
             }
@@ -95,8 +95,8 @@ public final class AppComponentsBreadcrumbsIntegration {
                     if (o0 == null) { block = 4; continue; }
                 case 1:
                     try {
-                        o0 = ((api.io.sentry.q2) o0).getExecutorService();
-                        ((api.io.sentry.Y) o0).submit(arg1);
+                        o0 = ((api.io.sentry.SentryOptions) o0).getExecutorService();
+                        ((api.io.sentry.ISentryExecutorService) o0).submit(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -106,8 +106,8 @@ public final class AppComponentsBreadcrumbsIntegration {
                 case 3:
                     arg1 = caughtError;
                     o0 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).j;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.ERROR;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.ERROR;
                     i2 = 0;
                     o2 = null;
                     o2 = new api.java.lang.Object[i2];
@@ -169,8 +169,8 @@ public final class AppComponentsBreadcrumbsIntegration {
                     o2 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).j;
                     if (o2 == null) { block = 5; continue; }
                 case 4:
-                    o2 = ((api.io.sentry.q2) o2).getLogger();
-                    o3 = api.io.sentry.h2.DEBUG;
+                    o2 = ((api.io.sentry.SentryOptions) o2).getLogger();
+                    o3 = api.io.sentry.SentryLevel.DEBUG;
                     o4 = "It was not possible to unregisterComponentCallbacks";
                     o5 = new api.java.lang.Object[i0];
                     ((api.io.sentry.ILogger) o2).a(o3, o1, o4, o5);
@@ -178,8 +178,8 @@ public final class AppComponentsBreadcrumbsIntegration {
                     o1 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).j;
                     if (o1 == null) { block = 7; continue; }
                 case 6:
-                    o1 = ((api.io.sentry.q2) o1).getLogger();
-                    o2 = api.io.sentry.h2.DEBUG;
+                    o1 = ((api.io.sentry.SentryOptions) o1).getLogger();
+                    o2 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "AppComponentsBreadcrumbsIntegration removed.";
                     o0 = new api.java.lang.Object[i0];
                     ((api.io.sentry.ILogger) o1).c(o2, o3, o0);
@@ -237,7 +237,7 @@ public final class AppComponentsBreadcrumbsIntegration {
                     o0 = ((api.android.content.Context) o0).getResources();
                     o0 = ((api.android.content.res.Resources) o0).getConfiguration();
                     i0 = ((api.android.content.res.Configuration) o0).orientation;
-                    o0 = api.io.sentry.android.core.internal.util.h.a(i0);
+                    o0 = api.io.sentry.android.core.internal.util.DeviceOrientations.a(i0);
                     if (o0 == null) { block = 3; continue; }
                 case 2:
                     o0 = ((api.java.lang.Enum) o0).name();
@@ -247,22 +247,22 @@ public final class AppComponentsBreadcrumbsIntegration {
                 case 3:
                     o0 = "undefined";
                 case 4:
-                    o1 = api.io.sentry.e.$allocate();
-                    ((api.io.sentry.e) o1).$init(arg1);
+                    o1 = api.io.sentry.Breadcrumb.$allocate();
+                    ((api.io.sentry.Breadcrumb) o1).$init(arg1);
                     oA1 = "navigation";
-                    ((api.io.sentry.e) o1).q(oA1);
+                    ((api.io.sentry.Breadcrumb) o1).q(oA1);
                     oA1 = "device.orientation";
-                    ((api.io.sentry.e) o1).m(oA1);
+                    ((api.io.sentry.Breadcrumb) o1).m(oA1);
                     oA1 = "position";
-                    ((api.io.sentry.e) o1).n(oA1, o0);
-                    oA1 = api.io.sentry.h2.INFO;
-                    ((api.io.sentry.e) o1).o(oA1);
-                    oA1 = api.io.sentry.C.$allocate();
-                    ((api.io.sentry.C) oA1).$init();
+                    ((api.io.sentry.Breadcrumb) o1).n(oA1, o0);
+                    oA1 = api.io.sentry.SentryLevel.INFO;
+                    ((api.io.sentry.Breadcrumb) o1).o(oA1);
+                    oA1 = api.io.sentry.Hint.$allocate();
+                    ((api.io.sentry.Hint) oA1).$init();
                     oA2 = "android:configuration";
-                    ((api.io.sentry.C) oA1).k(oA2, arg2);
+                    ((api.io.sentry.Hint) oA1).k(oA2, arg2);
                     oA2 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).i;
-                    ((api.io.sentry.O) oA2).h(o1, oA1);
+                    ((api.io.sentry.IHub) oA2).h(o1, oA1);
                 case 5:
                     return;
             }
@@ -279,8 +279,8 @@ public final class AppComponentsBreadcrumbsIntegration {
             switch (block) {
                 case 0:
                     o0 = "Hub is required";
-                    arg1 = api.io.sentry.util.p.c(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.O.class);
+                    arg1 = api.io.sentry.util.Objects.c(arg1, o0);
+                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.IHub.class);
                     ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).i = arg1;
                     iA1 = (arg2 instanceof api.io.sentry.android.core.SentryAndroidOptions ? 1 : 0);
                     if (iA1 == 0) { block = 2; continue; }
@@ -293,11 +293,11 @@ public final class AppComponentsBreadcrumbsIntegration {
                     arg1 = null;
                 case 3:
                     o0 = "SentryAndroidOptions is required";
-                    arg1 = api.io.sentry.util.p.c(arg1, o0);
+                    arg1 = api.io.sentry.util.Objects.c(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.SentryAndroidOptions.class);
                     ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).j = arg1;
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    o0 = api.io.sentry.h2.DEBUG;
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    o0 = api.io.sentry.SentryLevel.DEBUG;
                     o1 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).j;
                     i1 = ((api.io.sentry.android.core.SentryAndroidOptions) o1).isEnableAppComponentBreadcrumbs();
                     o1 = api.java.lang.Boolean.valueOf(i1);
@@ -314,12 +314,12 @@ public final class AppComponentsBreadcrumbsIntegration {
                     try {
                         o1 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).e;
                         ((api.android.content.Context) o1).registerComponentCallbacks(self);
-                        o1 = ((api.io.sentry.q2) arg2).getLogger();
+                        o1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
                         o2 = "AppComponentsBreadcrumbsIntegration installed.";
                         o3 = new api.java.lang.Object[iA1];
                         ((api.io.sentry.ILogger) o1).c(o0, o2, o3);
                         o0 = "AppComponentsBreadcrumbs";
-                        api.io.sentry.util.k.a(o0);
+                        api.io.sentry.util.IntegrationUtils.a(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -330,8 +330,8 @@ public final class AppComponentsBreadcrumbsIntegration {
                     o0 = caughtError;
                     o1 = ((api.io.sentry.android.core.AppComponentsBreadcrumbsIntegration) self).j;
                     ((api.io.sentry.android.core.SentryAndroidOptions) o1).setEnableAppComponentBreadcrumbs(iA1);
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o1 = api.io.sentry.h2.INFO;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o1 = api.io.sentry.SentryLevel.INFO;
                     o2 = "ComponentCallbacks2 is not available.";
                     arg1 = new api.java.lang.Object[iA1];
                     ((api.io.sentry.ILogger) arg2).a(o1, o0, o2, arg1);

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.protection;
 
-/** com.adguard.android.ui.fragment.tv.protection.TvAdGuardVpnFragment$k */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.tv.protection.TvAdGuardVpnFragment$k) */
 public final class TvAdGuardVpnFragment$k {
     /** LB6/a; */
     public Object e;
@@ -14,7 +14,7 @@ public final class TvAdGuardVpnFragment$k {
         ((api.com.adguard.android.ui.fragment.tv.protection.TvAdGuardVpnFragment$k) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -29,7 +29,7 @@ public final class TvAdGuardVpnFragment$k {
                     o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvAdGuardVpnFragment$k) self).e;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.B6.a) o0).invoke();
+                    o0 = ((api.B6.Functions$a) o0).invoke();
                     o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.viewmodel.CreationExtras.class);
                     if (o0 != null) { block = 8; continue; }
                 case 2:

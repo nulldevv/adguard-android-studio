@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.widget;
 
-/** androidx.viewpager2.widget.ScrollEventAdapter */
+/** ScrollEventAdapter.java (androidx.viewpager2.widget.ScrollEventAdapter) */
 public final class ScrollEventAdapter {
     public static final int NO_POSITION = -1;
     public static final int STATE_IDLE = 0;

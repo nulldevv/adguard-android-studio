@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.FromStringDeserializer$Std */
+/** FromStringDeserializer.java (com.fasterxml.jackson.databind.deser.std.FromStringDeserializer$Std) */
 public final class FromStringDeserializer$Std {
     public static final int STD_CHARSET = 9;
     public static final int STD_CLASS = 4;

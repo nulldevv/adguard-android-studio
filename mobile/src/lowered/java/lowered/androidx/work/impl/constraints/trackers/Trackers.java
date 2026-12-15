@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.constraints.trackers;
 
-/** androidx.work.impl.constraints.trackers.Trackers */
+/** Trackers.kt (androidx.work.impl.constraints.trackers.Trackers) */
 public final class Trackers {
     /** Landroidx/work/impl/constraints/trackers/ConstraintTracker; */
     public Object batteryChargingTracker;
@@ -16,9 +16,9 @@ public final class Trackers {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "taskExecutor";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         i8 = 60;
         i9 = 0;
         o9 = null;
@@ -42,11 +42,11 @@ public final class Trackers {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "taskExecutor";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "batteryChargingTracker";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         i8 = 56;
         i9 = 0;
         o9 = null;
@@ -69,13 +69,13 @@ public final class Trackers {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "taskExecutor";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "batteryChargingTracker";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = "batteryNotLowTracker";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
         i8 = 48;
         i9 = 0;
         o9 = null;
@@ -97,15 +97,15 @@ public final class Trackers {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "taskExecutor";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "batteryChargingTracker";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = "batteryNotLowTracker";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
         o0 = "networkStateTracker";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
         i8 = 32;
         i9 = 0;
         o9 = null;
@@ -122,25 +122,25 @@ public final class Trackers {
     }
 
     /** <init>(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/BatteryNotLowTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;)V */
-    public static void initialize$5(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+    public static void initialize$5(Object self, Object context, Object taskExecutor, Object batteryChargingTracker, Object batteryNotLowTracker, Object networkStateTracker, Object storageNotLowTracker) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = "taskExecutor";
-        api.kotlin.jvm.internal.p.g(arg2, arg1);
-        arg1 = "batteryChargingTracker";
-        api.kotlin.jvm.internal.p.g(arg3, arg1);
-        arg1 = "batteryNotLowTracker";
-        api.kotlin.jvm.internal.p.g(arg4, arg1);
-        arg1 = "networkStateTracker";
-        api.kotlin.jvm.internal.p.g(arg5, arg1);
-        arg1 = "storageNotLowTracker";
-        api.kotlin.jvm.internal.p.g(arg6, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        context = "taskExecutor";
+        api.kotlin.jvm.internal.Intrinsics.g(taskExecutor, context);
+        context = "batteryChargingTracker";
+        api.kotlin.jvm.internal.Intrinsics.g(batteryChargingTracker, context);
+        context = "batteryNotLowTracker";
+        api.kotlin.jvm.internal.Intrinsics.g(batteryNotLowTracker, context);
+        context = "networkStateTracker";
+        api.kotlin.jvm.internal.Intrinsics.g(networkStateTracker, context);
+        context = "storageNotLowTracker";
+        api.kotlin.jvm.internal.Intrinsics.g(storageNotLowTracker, context);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.impl.constraints.trackers.Trackers) self).batteryChargingTracker = arg3;
-        ((api.androidx.work.impl.constraints.trackers.Trackers) self).batteryNotLowTracker = arg4;
-        ((api.androidx.work.impl.constraints.trackers.Trackers) self).networkStateTracker = arg5;
-        ((api.androidx.work.impl.constraints.trackers.Trackers) self).storageNotLowTracker = arg6;
+        ((api.androidx.work.impl.constraints.trackers.Trackers) self).batteryChargingTracker = batteryChargingTracker;
+        ((api.androidx.work.impl.constraints.trackers.Trackers) self).batteryNotLowTracker = batteryNotLowTracker;
+        ((api.androidx.work.impl.constraints.trackers.Trackers) self).networkStateTracker = networkStateTracker;
+        ((api.androidx.work.impl.constraints.trackers.Trackers) self).storageNotLowTracker = storageNotLowTracker;
         return;
     }
 
@@ -158,7 +158,7 @@ public final class Trackers {
                 case 1:
                     o0 = api.androidx.work.impl.constraints.trackers.BatteryChargingTracker.$allocate();
                     o3 = ((api.android.content.Context) arg1).getApplicationContext();
-                    api.kotlin.jvm.internal.p.f(o3, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o1);
                     ((api.androidx.work.impl.constraints.trackers.BatteryChargingTracker) o0).$init(o3, arg2);
                     o3 = o0;
                     block = 3; continue;
@@ -170,7 +170,7 @@ public final class Trackers {
                 case 4:
                     o0 = api.androidx.work.impl.constraints.trackers.BatteryNotLowTracker.$allocate();
                     o4 = ((api.android.content.Context) arg1).getApplicationContext();
-                    api.kotlin.jvm.internal.p.f(o4, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o1);
                     ((api.androidx.work.impl.constraints.trackers.BatteryNotLowTracker) o0).$init(o4, arg2);
                     o4 = o0;
                     block = 6; continue;
@@ -181,7 +181,7 @@ public final class Trackers {
                     if (i0 == 0) { block = 8; continue; }
                 case 7:
                     o0 = ((api.android.content.Context) arg1).getApplicationContext();
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o0 = api.androidx.work.impl.constraints.trackers.NetworkStateTrackerKt.NetworkStateTracker(o0, arg2);
                     o5 = o0;
                     block = 9; continue;
@@ -193,7 +193,7 @@ public final class Trackers {
                 case 10:
                     o0 = api.androidx.work.impl.constraints.trackers.StorageNotLowTracker.$allocate();
                     o6 = ((api.android.content.Context) arg1).getApplicationContext();
-                    api.kotlin.jvm.internal.p.f(o6, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o1);
                     ((api.androidx.work.impl.constraints.trackers.StorageNotLowTracker) o0).$init(o6, arg2);
                     o6 = o0;
                     block = 12; continue;

@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.TransitionManager */
+/** TransitionManager.java (androidx.transition.TransitionManager) */
 public final class TransitionManager {
     public static final String LOG_TAG = "TransitionManager";
     /** Landroidx/transition/Transition; */

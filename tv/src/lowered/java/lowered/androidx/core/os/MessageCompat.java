@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.MessageCompat */
+/** MessageCompat.java (androidx.core.os.MessageCompat) */
 public final class MessageCompat {
     public static boolean sTryIsAsynchronous;
     public static boolean sTrySetAsynchronous;

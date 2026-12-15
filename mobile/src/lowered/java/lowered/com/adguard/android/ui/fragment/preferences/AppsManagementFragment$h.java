@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h */
+/** AppsManagementFragment.kt (com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) */
 public final class AppsManagementFragment$h {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructITDSIIIII; */
     public Object e;
@@ -21,7 +21,7 @@ public final class AppsManagementFragment$h {
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).l = arg5;
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).m = arg6;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -41,7 +41,7 @@ public final class AppsManagementFragment$h {
                     i3 = 2;
                     i4 = 0;
                     o4 = null;
-                    api.p5.g$a.a(o0, i1, i2, i3, o4);
+                    api.p5.FirstBottomImage$a.a(o0, i1, i2, i3, o4);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).i;
                     i5 = 1;
@@ -56,7 +56,7 @@ public final class AppsManagementFragment$h {
                     i6 = i2;
                 case 4:
                     i1 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment.E(o1, i6);
-                    api.p5.k$a.a(o0, i1, i2, i3, o4);
+                    api.p5.SecondBottomImage$a.a(o0, i1, i2, i3, o4);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).i;
                     if (arg1 == 0) { block = 7; continue; }
@@ -70,7 +70,7 @@ public final class AppsManagementFragment$h {
                     i6 = i2;
                 case 8:
                     i1 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment.H(o1, i6);
-                    api.p5.n$a.a(o0, i1, i2, i3, o4);
+                    api.p5.ThirdBottomImage$a.a(o0, i1, i2, i3, o4);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).i;
                     if (arg1 == 0) { block = 11; continue; }
@@ -84,7 +84,7 @@ public final class AppsManagementFragment$h {
                     i6 = i2;
                 case 12:
                     i1 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment.I(o1, i6);
-                    api.p5.h$a.a(o0, i1, i2, i3, o4);
+                    api.p5.FourthBottomImage$a.a(o0, i1, i2, i3, o4);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).i;
                     if (arg1 == 0) { block = 15; continue; }
@@ -97,7 +97,7 @@ public final class AppsManagementFragment$h {
                     i5 = i2;
                 case 16:
                     arg1 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment.G(o1, i5);
-                    api.p5.f$a.a(o0, arg1, i2, i3, o4);
+                    api.p5.FifthBottomImage$a.a(o0, arg1, i2, i3, o4);
                     return;
             }
         }
@@ -109,7 +109,7 @@ public final class AppsManagementFragment$h {
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
         iA1 = ((api.java.lang.Boolean) arg1).booleanValue();
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$h) self).a(iA1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

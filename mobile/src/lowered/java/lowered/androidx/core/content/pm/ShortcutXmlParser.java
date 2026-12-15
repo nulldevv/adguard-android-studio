@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.pm;
 
-/** androidx.core.content.pm.ShortcutXmlParser */
+/** ShortcutXmlParser.java (androidx.core.content.pm.ShortcutXmlParser) */
 public final class ShortcutXmlParser {
     public static final String ATTR_SHORTCUT_ID = "shortcutId";
     /** Ljava/lang/Object; */
@@ -309,7 +309,7 @@ public final class ShortcutXmlParser {
                 case 19:
                     o1 = "ShortcutXmlParser";
                     o2 = "Failed to parse the Xml resource: ";
-                    api.io.sentry.android.core.w0.e(o1, o2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, arg1);
                 case 20:
                     return o0;
             }

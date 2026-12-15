@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$A$b */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$A$b) */
 public final class UpdatesFragment$A$b {
     /** Lcom/adguard/android/ui/fragment/UpdatesFragment; */
     public Object e;
@@ -13,7 +13,7 @@ public final class UpdatesFragment$A$b {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$A$b) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$A$b) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -49,7 +49,7 @@ public final class UpdatesFragment$A$b {
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$A$b) self).e;
                     o0 = ((api.androidx.fragment.app.Fragment) o0).getActivity();
                     i1 = api.e.b.H;
-                    oA1 = api.g.o.c(oA1, o0, i1);
+                    oA1 = api.g.StringExtenstions.c(oA1, o0, i1);
                     return oA1;
             }
         }

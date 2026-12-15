@@ -1,6 +1,6 @@
 package lowered.androidx.savedstate;
 
-/** androidx.savedstate.SavedStateRegistry */
+/** SavedStateRegistry.kt (androidx.savedstate.SavedStateRegistry) */
 public final class SavedStateRegistry {
     /** Landroidx/savedstate/SavedStateRegistry$Companion; */
     public static Object Companion;
@@ -55,11 +55,11 @@ public final class SavedStateRegistry {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "<anonymous parameter 0>";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg2 = "event";
-                    api.kotlin.jvm.internal.p.f(arg3, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, arg2);
                     arg2 = api.androidx.lifecycle.Lifecycle$Event.ON_START;
                     if (arg3 != arg2) { block = 2; continue; }
                 case 1:
@@ -80,7 +80,7 @@ public final class SavedStateRegistry {
     }
 
     /** consumeRestoredStateForKey(Ljava/lang/String;)Landroid/os/Bundle; */
-    public static Object consumeRestoredStateForKey(Object self, Object arg1) throws Throwable {
+    public static Object consumeRestoredStateForKey(Object self, Object key) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -88,7 +88,7 @@ public final class SavedStateRegistry {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
                     i0 = ((api.androidx.savedstate.SavedStateRegistry) self).isRestored;
                     if (i0 == 0) { block = 13; continue; }
                 case 1:
@@ -99,7 +99,7 @@ public final class SavedStateRegistry {
                 case 2:
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    o0 = ((api.android.os.Bundle) o0).getBundle(arg1);
+                    o0 = ((api.android.os.Bundle) o0).getBundle(key);
                     block = 5; continue;
                 case 4:
                     o0 = o1;
@@ -107,12 +107,12 @@ public final class SavedStateRegistry {
                     o2 = ((api.androidx.savedstate.SavedStateRegistry) self).restoredState;
                     if (o2 == null) { block = 7; continue; }
                 case 6:
-                    ((api.android.os.Bundle) o2).remove(arg1);
+                    ((api.android.os.Bundle) o2).remove(key);
                 case 7:
-                    arg1 = ((api.androidx.savedstate.SavedStateRegistry) self).restoredState;
-                    if (arg1 == null) { block = 10; continue; }
+                    key = ((api.androidx.savedstate.SavedStateRegistry) self).restoredState;
+                    if (key == null) { block = 10; continue; }
                 case 8:
-                    iA1 = ((api.android.os.BaseBundle) arg1).isEmpty();
+                    iA1 = ((api.android.os.BaseBundle) key).isEmpty();
                     if (iA1 != 0) { block = 10; continue; }
                 case 9:
                     block = 11; continue;
@@ -123,17 +123,17 @@ public final class SavedStateRegistry {
                 case 12:
                     return o1;
                 case 13:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    key = api.java.lang.IllegalStateException.$allocate();
                     o0 = "You can consumeRestoredStateForKey only after super.onCreate of corresponding component";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) key).$init(o0);
+                    throw (Throwable) key;
             }
         }
     }
 
     /** getSavedStateProvider(Ljava/lang/String;)Landroidx/savedstate/SavedStateRegistry$SavedStateProvider; */
-    public static Object getSavedStateProvider(Object self, Object arg1) throws Throwable {
+    public static Object getSavedStateProvider(Object self, Object key) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -141,7 +141,7 @@ public final class SavedStateRegistry {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
                     o0 = ((api.androidx.savedstate.SavedStateRegistry) self).components;
                     o0 = ((api.androidx.arch.core.internal.SafeIterableMap) o0).iterator();
                 case 1:
@@ -151,12 +151,12 @@ public final class SavedStateRegistry {
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.java.util.Map$Entry.class);
                     o2 = "components";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     o2 = ((api.java.util.Map$Entry) o1).getKey();
                     o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
                     o1 = ((api.java.util.Map$Entry) o1).getValue();
                     o1 = bridge.Runtime.cast(o1, api.androidx.savedstate.SavedStateRegistry$SavedStateProvider.class);
-                    i2 = api.kotlin.jvm.internal.p.a(o2, arg1);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, key);
                     if (i2 == 0) { block = 1; continue; }
                 case 3:
                     block = 5; continue;
@@ -170,7 +170,7 @@ public final class SavedStateRegistry {
     }
 
     /** isAllowingSavingState$savedstate_release()Z */
-    public static int isAllowingSavingState$savedstate_release(Object self) throws Throwable {
+    public static int isAllowingSavingState(Object self) throws Throwable {
         int i0 = 0;
         i0 = ((api.androidx.savedstate.SavedStateRegistry) self).isAllowingSavingState;
         return i0;
@@ -184,7 +184,7 @@ public final class SavedStateRegistry {
     }
 
     /** performAttach$savedstate_release(Landroidx/lifecycle/Lifecycle;)V */
-    public static void performAttach$savedstate_release(Object self, Object arg1) throws Throwable {
+    public static void performAttach(Object self, Object lifecycle) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -192,7 +192,7 @@ public final class SavedStateRegistry {
             switch (block) {
                 case 0:
                     o0 = "lifecycle";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(lifecycle, o0);
                     i0 = ((api.androidx.savedstate.SavedStateRegistry) self).attached;
                     i1 = 1;
                     i0 = i0 ^ i1;
@@ -200,21 +200,21 @@ public final class SavedStateRegistry {
                 case 1:
                     o0 = api.androidx.savedstate.a.$allocate();
                     ((api.androidx.savedstate.a) o0).$init(self);
-                    ((api.androidx.lifecycle.Lifecycle) arg1).addObserver(o0);
+                    ((api.androidx.lifecycle.Lifecycle) lifecycle).addObserver(o0);
                     ((api.androidx.savedstate.SavedStateRegistry) self).attached = i1;
                     return;
                 case 2:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    lifecycle = api.java.lang.IllegalStateException.$allocate();
                     o0 = "SavedStateRegistry was already attached.";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) lifecycle).$init(o0);
+                    throw (Throwable) lifecycle;
             }
         }
     }
 
     /** performRestore$savedstate_release(Landroid/os/Bundle;)V */
-    public static void performRestore$savedstate_release(Object self, Object arg1) throws Throwable {
+    public static void performRestore(Object self, Object savedState) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -229,36 +229,36 @@ public final class SavedStateRegistry {
                     i0 = i0 ^ i1;
                     if (i0 == 0) { block = 6; continue; }
                 case 2:
-                    if (arg1 == null) { block = 4; continue; }
+                    if (savedState == null) { block = 4; continue; }
                 case 3:
                     o0 = "androidx.lifecycle.BundlableSavedStateRegistry.key";
-                    arg1 = ((api.android.os.Bundle) arg1).getBundle(o0);
+                    savedState = ((api.android.os.Bundle) savedState).getBundle(o0);
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    savedState = null;
                 case 5:
-                    ((api.androidx.savedstate.SavedStateRegistry) self).restoredState = arg1;
+                    ((api.androidx.savedstate.SavedStateRegistry) self).restoredState = savedState;
                     ((api.androidx.savedstate.SavedStateRegistry) self).isRestored = i1;
                     return;
                 case 6:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    savedState = api.java.lang.IllegalStateException.$allocate();
                     o0 = "SavedStateRegistry was already restored.";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) savedState).$init(o0);
+                    throw (Throwable) savedState;
                 case 7:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    savedState = api.java.lang.IllegalStateException.$allocate();
                     o0 = "You must call performAttach() before calling performRestore(Bundle).";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) savedState).$init(o0);
+                    throw (Throwable) savedState;
             }
         }
     }
 
     /** performSave(Landroid/os/Bundle;)V */
-    public static void performSave(Object self, Object arg1) throws Throwable {
+    public static void performSave(Object self, Object outBundle) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -266,7 +266,7 @@ public final class SavedStateRegistry {
             switch (block) {
                 case 0:
                     o0 = "outBundle";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(outBundle, o0);
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
                     o1 = ((api.androidx.savedstate.SavedStateRegistry) self).restoredState;
@@ -277,7 +277,7 @@ public final class SavedStateRegistry {
                     o1 = ((api.androidx.savedstate.SavedStateRegistry) self).components;
                     o1 = ((api.androidx.arch.core.internal.SafeIterableMap) o1).iteratorWithAdditions();
                     o2 = "this.components.iteratorWithAdditions()";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                 case 3:
                     i2 = ((api.java.util.Iterator) o1).hasNext();
                     if (i2 == 0) { block = 5; continue; }
@@ -296,7 +296,7 @@ public final class SavedStateRegistry {
                     if (i1 != 0) { block = 7; continue; }
                 case 6:
                     o1 = "androidx.lifecycle.BundlableSavedStateRegistry.key";
-                    ((api.android.os.Bundle) arg1).putBundle(o1, o0);
+                    ((api.android.os.Bundle) outBundle).putBundle(o1, o0);
                 case 7:
                     return;
             }
@@ -304,27 +304,27 @@ public final class SavedStateRegistry {
     }
 
     /** registerSavedStateProvider(Ljava/lang/String;Landroidx/savedstate/SavedStateRegistry$SavedStateProvider;)V */
-    public static void registerSavedStateProvider(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void registerSavedStateProvider(Object self, Object arg1, Object provider) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "provider";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(provider, o0);
                     o0 = ((api.androidx.savedstate.SavedStateRegistry) self).components;
-                    arg1 = ((api.androidx.arch.core.internal.SafeIterableMap) o0).putIfAbsent(arg1, arg2);
+                    arg1 = ((api.androidx.arch.core.internal.SafeIterableMap) o0).putIfAbsent(arg1, provider);
                     arg1 = bridge.Runtime.cast(arg1, api.androidx.savedstate.SavedStateRegistry$SavedStateProvider.class);
                     if (arg1 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     arg1 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg2 = "SavedStateProvider with the given key is already registered";
-                    arg2 = ((api.java.lang.Object) arg2).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(arg2);
+                    provider = "SavedStateProvider with the given key is already registered";
+                    provider = ((api.java.lang.Object) provider).$toString();
+                    ((api.java.lang.IllegalArgumentException) arg1).$init(provider);
                     throw (Throwable) arg1;
             }
         }
@@ -340,7 +340,7 @@ public final class SavedStateRegistry {
             switch (block) {
                 case 0:
                     o0 = "clazz";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.androidx.savedstate.SavedStateRegistry) self).isAllowingSavingState;
                     if (i0 == 0) { block = 9; continue; }
                 case 1:
@@ -366,7 +366,7 @@ public final class SavedStateRegistry {
                 case 6:
                     arg1 = ((api.java.lang.Class) arg1).getName();
                     o1 = "clazz.name";
-                    api.kotlin.jvm.internal.p.e(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o1);
                     ((api.androidx.savedstate.Recreator$SavedStateProvider) o0).add(arg1);
                 case 7:
                     return;
@@ -395,18 +395,18 @@ public final class SavedStateRegistry {
     }
 
     /** setAllowingSavingState$savedstate_release(Z)V */
-    public static void setAllowingSavingState$savedstate_release(Object self, int arg1) throws Throwable {
+    public static void setIsAllowingSavingState(Object self, int arg1) throws Throwable {
         ((api.androidx.savedstate.SavedStateRegistry) self).isAllowingSavingState = arg1;
         return;
     }
 
     /** unregisterSavedStateProvider(Ljava/lang/String;)V */
-    public static void unregisterSavedStateProvider(Object self, Object arg1) throws Throwable {
+    public static void unregisterSavedStateProvider(Object self, Object key) throws Throwable {
         Object o0 = null;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         o0 = ((api.androidx.savedstate.SavedStateRegistry) self).components;
-        ((api.androidx.arch.core.internal.SafeIterableMap) o0).remove(arg1);
+        ((api.androidx.arch.core.internal.SafeIterableMap) o0).remove(key);
         return;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonFormat$Features */
+/** JsonFormat.java (com.fasterxml.jackson.annotation.JsonFormat$Features) */
 public final class JsonFormat$Features {
     /** Lcom/fasterxml/jackson/annotation/JsonFormat$Features; */
     public static Object EMPTY;

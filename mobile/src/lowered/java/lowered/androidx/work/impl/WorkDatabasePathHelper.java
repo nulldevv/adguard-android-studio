@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkDatabasePathHelper */
+/** WorkDatabasePathHelper.kt (androidx.work.impl.WorkDatabasePathHelper) */
 public final class WorkDatabasePathHelper {
     /** Landroidx/work/impl/WorkDatabasePathHelper; */
     public static Object INSTANCE;
@@ -21,18 +21,18 @@ public final class WorkDatabasePathHelper {
     }
 
     /** getNoBackupPath(Landroid/content/Context;)Ljava/io/File; */
-    public static Object getNoBackupPath(Object self, Object arg1) throws Throwable {
+    public static Object getNoBackupPath(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = api.java.io.File.$allocate();
         o1 = api.androidx.work.impl.Api21Impl.INSTANCE;
-        arg1 = ((api.androidx.work.impl.Api21Impl) o1).getNoBackupFilesDir(arg1);
+        context = ((api.androidx.work.impl.Api21Impl) o1).getNoBackupFilesDir(context);
         o1 = "androidx.work.workdb";
-        ((api.java.io.File) o0).$init(arg1, o1);
+        ((api.java.io.File) o0).$init(context, o1);
         return o0;
     }
 
     /** migrateDatabase(Landroid/content/Context;)V */
-    public static void migrateDatabase(Object arg1) throws Throwable {
+    public static void migrateDatabase(Object context) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -40,9 +40,9 @@ public final class WorkDatabasePathHelper {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
                     o0 = api.androidx.work.impl.WorkDatabasePathHelper.INSTANCE;
-                    o1 = ((api.androidx.work.impl.WorkDatabasePathHelper) o0).getDefaultDatabasePath(arg1);
+                    o1 = ((api.androidx.work.impl.WorkDatabasePathHelper) o0).getDefaultDatabasePath(context);
                     i1 = ((api.java.io.File) o1).exists();
                     if (i1 == 0) { block = 10; continue; }
                 case 1:
@@ -50,14 +50,14 @@ public final class WorkDatabasePathHelper {
                     o2 = api.androidx.work.impl.WorkDatabasePathHelperKt.access$getTAG$p();
                     o3 = "Migrating WorkDatabase to the no-backup directory";
                     ((api.androidx.work.Logger) o1).debug(o2, o3);
-                    arg1 = ((api.androidx.work.impl.WorkDatabasePathHelper) o0).migrationPaths(arg1);
-                    arg1 = ((api.java.util.Map) arg1).entrySet();
-                    arg1 = ((api.java.util.Set) arg1).iterator();
+                    context = ((api.androidx.work.impl.WorkDatabasePathHelper) o0).migrationPaths(context);
+                    context = ((api.java.util.Map) context).entrySet();
+                    context = ((api.java.util.Set) context).iterator();
                 case 2:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) context).hasNext();
                     if (i0 == 0) { block = 10; continue; }
                 case 3:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) context).next();
                     o0 = bridge.Runtime.cast(o0, api.java.util.Map$Entry.class);
                     o1 = ((api.java.util.Map$Entry) o0).getKey();
                     o1 = bridge.Runtime.cast(o1, api.java.io.File.class);
@@ -116,28 +116,28 @@ public final class WorkDatabasePathHelper {
     }
 
     /** getDatabasePath(Landroid/content/Context;)Ljava/io/File; */
-    public static Object getDatabasePath(Object self, Object arg1) throws Throwable {
+    public static Object getDatabasePath(Object self, Object context) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = ((api.androidx.work.impl.WorkDatabasePathHelper) self).getNoBackupPath(arg1);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        context = ((api.androidx.work.impl.WorkDatabasePathHelper) self).getNoBackupPath(context);
+        return context;
     }
 
     /** getDefaultDatabasePath(Landroid/content/Context;)Ljava/io/File; */
     public static Object getDefaultDatabasePath(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "androidx.work.workdb";
         arg1 = ((api.android.content.Context) arg1).getDatabasePath(o0);
         o0 = "context.getDatabasePath(WORK_DATABASE_NAME)";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         return arg1;
     }
 
     /** migrationPaths(Landroid/content/Context;)Ljava/util/Map; */
-    public static Object migrationPaths(Object self, Object arg1) throws Throwable {
+    public static Object migrationPaths(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
         int i2 = 0, i3 = 0, i4 = 0;
         int block = 0;
@@ -145,9 +145,9 @@ public final class WorkDatabasePathHelper {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.androidx.work.impl.WorkDatabasePathHelper) self).getDefaultDatabasePath(arg1);
-                    arg1 = ((api.androidx.work.impl.WorkDatabasePathHelper) self).getDatabasePath(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+                    o0 = ((api.androidx.work.impl.WorkDatabasePathHelper) self).getDefaultDatabasePath(context);
+                    context = ((api.androidx.work.impl.WorkDatabasePathHelper) self).getDatabasePath(context);
                     o1 = api.androidx.work.impl.WorkDatabasePathHelperKt.access$getDATABASE_EXTRA_FILES$p();
                     i2 = java.lang.reflect.Array.getLength(o1);
                     i2 = api.f7.L.d(i2);
@@ -173,21 +173,21 @@ public final class WorkDatabasePathHelper {
                     o7 = api.java.io.File.$allocate();
                     o8 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o8).$init();
-                    o9 = ((api.java.io.File) arg1).getPath();
+                    o9 = ((api.java.io.File) context).getPath();
                     ((api.java.lang.StringBuilder) o8).append(o9);
                     ((api.java.lang.StringBuilder) o8).append(o5);
                     o5 = ((api.java.lang.StringBuilder) o8).$toString();
                     ((api.java.io.File) o7).$init(o5);
-                    o5 = api.e7.t.a(o6, o7);
-                    o6 = ((api.e7.n) o5).c();
-                    o5 = ((api.e7.n) o5).d();
+                    o5 = api.e7.Tuples$t.a(o6, o7);
+                    o6 = ((api.e7.Tuples$n) o5).c();
+                    o5 = ((api.e7.Tuples$n) o5).d();
                     ((api.java.util.Map) o3).put(o6, o5);
                     i4 = i4 + 1;
                     block = 1; continue;
                 case 3:
-                    arg1 = api.e7.t.a(o0, arg1);
-                    arg1 = api.f7.L.n(o3, arg1);
-                    return arg1;
+                    context = api.e7.Tuples$t.a(o0, context);
+                    context = api.f7.L.n(o3, context);
+                    return context;
             }
         }
     }

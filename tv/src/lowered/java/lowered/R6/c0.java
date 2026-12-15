@@ -1,6 +1,6 @@
 package lowered.R6;
 
-/** R6.c0 */
+/** SourceFile.java (R6.c0) */
 public abstract class c0 {
     /** LR6/c0; */
     public static Object a;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$Builder */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$Builder) */
 public final class NotificationCompat$Builder {
     public static final int MAX_CHARSEQUENCE_LENGTH = 5120;
     /** Ljava/util/ArrayList; */

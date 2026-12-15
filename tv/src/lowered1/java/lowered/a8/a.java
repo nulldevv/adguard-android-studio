@@ -1,6 +1,6 @@
 package lowered.a8;
 
-/** a8.a */
+/** Flow.kt (a8.a) */
 public abstract class a {
 
     /** c(La8/f;Lr6/d;)Ljava/lang/Object; */
@@ -21,36 +21,36 @@ public abstract class a {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg2 instanceof api.a8.a$a ? 1 : 0);
+                    i0 = (arg2 instanceof api.a8.Flow$a ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = arg2;
-                    o0 = bridge.Runtime.cast(o0, api.a8.a$a.class);
-                    i1 = ((api.a8.a$a) o0).k;
+                    o0 = bridge.Runtime.cast(o0, api.a8.Flow$a.class);
+                    i1 = ((api.a8.Flow$a) o0).k;
                     i2 = -2147483648;
                     i3 = i1 & i2;
                     if (i3 == 0) { block = 3; continue; }
                 case 2:
                     i1 = i1 - i2;
-                    ((api.a8.a$a) o0).k = i1;
+                    ((api.a8.Flow$a) o0).k = i1;
                     block = 4; continue;
                 case 3:
-                    o0 = api.a8.a$a.$allocate();
-                    ((api.a8.a$a) o0).$init(self, arg2);
+                    o0 = api.a8.Flow$a.$allocate();
+                    ((api.a8.Flow$a) o0).$init(self, arg2);
                 case 4:
-                    arg2 = ((api.a8.a$a) o0).i;
+                    arg2 = ((api.a8.Flow$a) o0).i;
                     o1 = api.s6.b.d();
-                    i2 = ((api.a8.a$a) o0).k;
+                    i2 = ((api.a8.Flow$a) o0).k;
                     i3 = 1;
                     if (i2 == 0) { block = 11; continue; }
                 case 5:
                     if (i2 != i3) { block = 10; continue; }
                 case 6:
-                    arg1 = ((api.a8.a$a) o0).e;
-                    arg1 = bridge.Runtime.cast(arg1, api.b8.p.class);
+                    arg1 = ((api.a8.Flow$a) o0).e;
+                    arg1 = bridge.Runtime.cast(arg1, api.b8.SafeCollector$p.class);
                 case 7:
                     try {
-                        api.m6.p.b(arg2);
+                        api.m6.Result$p.b(arg2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
@@ -66,14 +66,14 @@ public abstract class a {
                     ((api.java.lang.IllegalStateException) arg1).$init(arg2);
                     throw (Throwable) arg1;
                 case 11:
-                    api.m6.p.b(arg2);
-                    arg2 = api.b8.p.$allocate();
-                    o2 = ((api.r6.d) o0).getContext();
-                    ((api.b8.p) arg2).$init(arg1, o2);
+                    api.m6.Result$p.b(arg2);
+                    arg2 = api.b8.SafeCollector$p.$allocate();
+                    o2 = ((api.r6.Continuation$d) o0).getContext();
+                    ((api.b8.SafeCollector$p) arg2).$init(arg1, o2);
                 case 12:
                     try {
-                        ((api.a8.a$a) o0).e = arg2;
-                        ((api.a8.a$a) o0).k = i3;
+                        ((api.a8.Flow$a) o0).e = arg2;
+                        ((api.a8.Flow$a) o0).k = i3;
                         arg1 = ((api.a8.a) self).c(arg2, o0);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -86,8 +86,8 @@ public abstract class a {
                 case 15:
                     arg1 = arg2;
                 case 16:
-                    ((api.b8.p) arg1).releaseIntercepted();
-                    arg1 = api.m6.E.a;
+                    ((api.b8.SafeCollector$p) arg1).releaseIntercepted();
+                    arg1 = api.m6.Unit.a;
                     return arg1;
                 case 17:
                     arg1 = caughtError;
@@ -95,7 +95,7 @@ public abstract class a {
                     arg2 = arg1;
                     arg1 = o4;
                 case 18:
-                    ((api.b8.p) arg1).releaseIntercepted();
+                    ((api.b8.SafeCollector$p) arg1).releaseIntercepted();
                     throw (Throwable) arg2;
             }
         }

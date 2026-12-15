@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.MessageThreadUtil$2$1 */
+/** MessageThreadUtil.java (androidx.recyclerview.widget.MessageThreadUtil$2$1) */
 public final class MessageThreadUtil$2$1 {
     /** Landroidx/recyclerview/widget/MessageThreadUtil$2; */
     public Object this$1;
@@ -53,7 +53,7 @@ public final class MessageThreadUtil$2$1 {
                     ((api.java.lang.StringBuilder) o1).append(i0);
                     o0 = ((api.java.lang.StringBuilder) o1).$toString();
                     o1 = "ThreadUtil";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                     block = 0; continue;
                 case 7:
                     o0 = ((api.androidx.recyclerview.widget.MessageThreadUtil$SyncQueueItem) o0).data;

@@ -1,6 +1,6 @@
 package lowered.H8;
 
-/** H8.t$a */
+/** modifierChecks.kt (H8.t$a) */
 public final class t$a {
     public int b;
 
@@ -47,8 +47,8 @@ public final class t$a {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.J7.a) arg1).i();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.J7.CallableDescriptor) arg1).i();
                     iA1 = ((api.java.util.List) arg1).size();
                     i0 = ((api.H8.t$a) self).b;
                     if (iA1 < i0) { block = 2; continue; }

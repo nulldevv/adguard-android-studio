@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.res;
 
-/** androidx.core.content.res.ResourcesCompat$ThemeCompat$Api23Impl */
+/** ResourcesCompat.java (androidx.core.content.res.ResourcesCompat$ThemeCompat$Api23Impl) */
 public final class ResourcesCompat$ThemeCompat$Api23Impl {
     /** Ljava/lang/reflect/Method; */
     public static Object sRebaseMethod;

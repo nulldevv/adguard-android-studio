@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.FloatArrayEvaluator */
+/** FloatArrayEvaluator.java (androidx.transition.FloatArrayEvaluator) */
 public final class FloatArrayEvaluator {
     /** [F */
     public float[] mArray;

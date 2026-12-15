@@ -1,6 +1,6 @@
 package lowered.androidx.customview.widget;
 
-/** androidx.customview.widget.ViewDragHelper */
+/** ViewDragHelper.java (androidx.customview.widget.ViewDragHelper) */
 public final class ViewDragHelper {
     public static final int BASE_SETTLE_DURATION = 256;
     public static final int DIRECTION_ALL = 3;
@@ -834,7 +834,7 @@ public final class ViewDragHelper {
                     ((api.java.lang.StringBuilder) o0).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "ViewDragHelper";
-                    api.io.sentry.android.core.w0.d(o0, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, oA1);
                     arg1 = 0;
                     oA1 = null;
                     return arg1;

@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavBackStackEntry */
+/** NavBackStackEntry.kt (androidx.navigation.NavBackStackEntry) */
 public final class NavBackStackEntry {
     /** Landroidx/navigation/NavBackStackEntry$Companion; */
     public static Object Companion;
@@ -9,7 +9,7 @@ public final class NavBackStackEntry {
     /** Landroid/content/Context; */
     public Object context;
     /** Le7/g; */
-    public Object defaultFactory$delegate;
+    public Object defaultFactory;
     /** Landroidx/lifecycle/ViewModelProvider$Factory; */
     public Object defaultViewModelProviderFactory;
     /** Landroidx/navigation/NavDestination; */
@@ -24,7 +24,7 @@ public final class NavBackStackEntry {
     /** Landroid/os/Bundle; */
     public Object savedState;
     /** Le7/g; */
-    public Object savedStateHandle$delegate;
+    public Object savedStateHandle;
     public boolean savedStateRegistryAttached;
     /** Landroidx/savedstate/SavedStateRegistryController; */
     public Object savedStateRegistryController;
@@ -44,33 +44,33 @@ public final class NavBackStackEntry {
     }
 
     /** <init>(Landroid/content/Context;Landroidx/navigation/NavDestination;Landroid/os/Bundle;Landroidx/lifecycle/Lifecycle$State;Landroidx/navigation/NavViewModelStoreProvider;Ljava/lang/String;Landroid/os/Bundle;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6, Object arg7) throws Throwable {
+    public static void initialize(Object self, Object context, Object destination, Object immutableArgs, Object hostLifecycleState, Object viewModelStoreProvider, Object id, Object savedState) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavBackStackEntry) self).context = arg1;
-        ((api.androidx.navigation.NavBackStackEntry) self).destination = arg2;
-        ((api.androidx.navigation.NavBackStackEntry) self).immutableArgs = arg3;
-        ((api.androidx.navigation.NavBackStackEntry) self).hostLifecycleState = arg4;
-        ((api.androidx.navigation.NavBackStackEntry) self).viewModelStoreProvider = arg5;
-        ((api.androidx.navigation.NavBackStackEntry) self).id = arg6;
-        ((api.androidx.navigation.NavBackStackEntry) self).savedState = arg7;
-        arg1 = api.androidx.lifecycle.LifecycleRegistry.$allocate();
-        ((api.androidx.lifecycle.LifecycleRegistry) arg1).$init(self);
-        ((api.androidx.navigation.NavBackStackEntry) self)._lifecycle = arg1;
-        arg1 = api.androidx.savedstate.SavedStateRegistryController.Companion;
-        arg1 = ((api.androidx.savedstate.SavedStateRegistryController$Companion) arg1).create(self);
-        ((api.androidx.navigation.NavBackStackEntry) self).savedStateRegistryController = arg1;
-        arg1 = api.androidx.navigation.NavBackStackEntry$defaultFactory$2.$allocate();
-        ((api.androidx.navigation.NavBackStackEntry$defaultFactory$2) arg1).$init(self);
-        arg1 = api.e7.h.b(arg1);
-        ((api.androidx.navigation.NavBackStackEntry) self).defaultFactory$delegate = arg1;
-        arg1 = api.androidx.navigation.NavBackStackEntry$savedStateHandle$2.$allocate();
-        ((api.androidx.navigation.NavBackStackEntry$savedStateHandle$2) arg1).$init(self);
-        arg1 = api.e7.h.b(arg1);
-        ((api.androidx.navigation.NavBackStackEntry) self).savedStateHandle$delegate = arg1;
-        arg1 = api.androidx.lifecycle.Lifecycle$State.INITIALIZED;
-        ((api.androidx.navigation.NavBackStackEntry) self).maxLifecycle = arg1;
-        arg1 = ((api.androidx.navigation.NavBackStackEntry) self).getDefaultFactory();
-        ((api.androidx.navigation.NavBackStackEntry) self).defaultViewModelProviderFactory = arg1;
+        ((api.androidx.navigation.NavBackStackEntry) self).context = context;
+        ((api.androidx.navigation.NavBackStackEntry) self).destination = destination;
+        ((api.androidx.navigation.NavBackStackEntry) self).immutableArgs = immutableArgs;
+        ((api.androidx.navigation.NavBackStackEntry) self).hostLifecycleState = hostLifecycleState;
+        ((api.androidx.navigation.NavBackStackEntry) self).viewModelStoreProvider = viewModelStoreProvider;
+        ((api.androidx.navigation.NavBackStackEntry) self).id = id;
+        ((api.androidx.navigation.NavBackStackEntry) self).savedState = savedState;
+        context = api.androidx.lifecycle.LifecycleRegistry.$allocate();
+        ((api.androidx.lifecycle.LifecycleRegistry) context).$init(self);
+        ((api.androidx.navigation.NavBackStackEntry) self)._lifecycle = context;
+        context = api.androidx.savedstate.SavedStateRegistryController.Companion;
+        context = ((api.androidx.savedstate.SavedStateRegistryController$Companion) context).create(self);
+        ((api.androidx.navigation.NavBackStackEntry) self).savedStateRegistryController = context;
+        context = api.androidx.navigation.NavBackStackEntry$defaultFactory$2.$allocate();
+        ((api.androidx.navigation.NavBackStackEntry$defaultFactory$2) context).$init(self);
+        context = api.e7.h.b(context);
+        ((api.androidx.navigation.NavBackStackEntry) self).defaultFactory = context;
+        context = api.androidx.navigation.NavBackStackEntry$savedStateHandle$2.$allocate();
+        ((api.androidx.navigation.NavBackStackEntry$savedStateHandle$2) context).$init(self);
+        context = api.e7.h.b(context);
+        ((api.androidx.navigation.NavBackStackEntry) self).savedStateHandle = context;
+        context = api.androidx.lifecycle.Lifecycle$State.INITIALIZED;
+        ((api.androidx.navigation.NavBackStackEntry) self).maxLifecycle = context;
+        context = ((api.androidx.navigation.NavBackStackEntry) self).getDefaultFactory();
+        ((api.androidx.navigation.NavBackStackEntry) self).defaultViewModelProviderFactory = context;
         return;
     }
 
@@ -115,7 +115,7 @@ public final class NavBackStackEntry {
                     o0 = api.java.util.UUID.randomUUID();
                     o0 = ((api.java.util.UUID) o0).$toString();
                     o2 = "randomUUID().toString()";
-                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o2);
                     o8 = o0;
                     block = 12; continue;
                 case 11:
@@ -145,23 +145,23 @@ public final class NavBackStackEntry {
     }
 
     /** <init>(Landroidx/navigation/NavBackStackEntry;Landroid/os/Bundle;)V */
-    public static void initialize$4(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$4(Object self, Object entry, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         o0 = "entry";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).context;
-        o3 = ((api.androidx.navigation.NavBackStackEntry) arg1).destination;
-        o5 = ((api.androidx.navigation.NavBackStackEntry) arg1).hostLifecycleState;
-        o6 = ((api.androidx.navigation.NavBackStackEntry) arg1).viewModelStoreProvider;
-        o7 = ((api.androidx.navigation.NavBackStackEntry) arg1).id;
-        o8 = ((api.androidx.navigation.NavBackStackEntry) arg1).savedState;
+        api.kotlin.jvm.internal.Intrinsics.g(entry, o0);
+        o2 = ((api.androidx.navigation.NavBackStackEntry) entry).context;
+        o3 = ((api.androidx.navigation.NavBackStackEntry) entry).destination;
+        o5 = ((api.androidx.navigation.NavBackStackEntry) entry).hostLifecycleState;
+        o6 = ((api.androidx.navigation.NavBackStackEntry) entry).viewModelStoreProvider;
+        o7 = ((api.androidx.navigation.NavBackStackEntry) entry).id;
+        o8 = ((api.androidx.navigation.NavBackStackEntry) entry).savedState;
         o1 = self;
-        o4 = arg2;
+        o4 = arguments;
         ((api.androidx.navigation.NavBackStackEntry) o1).$init(o2, o3, o4, o5, o6, o7, o8);
-        arg2 = ((api.androidx.navigation.NavBackStackEntry) arg1).hostLifecycleState;
-        ((api.androidx.navigation.NavBackStackEntry) self).hostLifecycleState = arg2;
-        arg1 = ((api.androidx.navigation.NavBackStackEntry) arg1).maxLifecycle;
-        ((api.androidx.navigation.NavBackStackEntry) self).setMaxLifecycle(arg1);
+        arguments = ((api.androidx.navigation.NavBackStackEntry) entry).hostLifecycleState;
+        ((api.androidx.navigation.NavBackStackEntry) self).hostLifecycleState = arguments;
+        entry = ((api.androidx.navigation.NavBackStackEntry) entry).maxLifecycle;
+        ((api.androidx.navigation.NavBackStackEntry) self).setMaxLifecycle(entry);
         return;
     }
 
@@ -198,14 +198,14 @@ public final class NavBackStackEntry {
     /** getDefaultFactory()Landroidx/lifecycle/SavedStateViewModelFactory; */
     public static Object getDefaultFactory(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavBackStackEntry) self).defaultFactory$delegate;
-        o0 = ((api.e7.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavBackStackEntry) self).defaultFactory;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.SavedStateViewModelFactory.class);
         return o0;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -214,37 +214,37 @@ public final class NavBackStackEntry {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 == null) { block = 20; continue; }
+                    if (other == null) { block = 20; continue; }
                 case 1:
-                    i1 = (arg1 instanceof api.androidx.navigation.NavBackStackEntry ? 1 : 0);
+                    i1 = (other instanceof api.androidx.navigation.NavBackStackEntry ? 1 : 0);
                     if (i1 != 0) { block = 3; continue; }
                 case 2:
                     block = 20; continue;
                 case 3:
                     o1 = ((api.androidx.navigation.NavBackStackEntry) self).id;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavBackStackEntry.class);
-                    o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).id;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    other = bridge.Runtime.cast(other, api.androidx.navigation.NavBackStackEntry.class);
+                    o2 = ((api.androidx.navigation.NavBackStackEntry) other).id;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 == 0) { block = 20; continue; }
                 case 4:
                     o1 = ((api.androidx.navigation.NavBackStackEntry) self).destination;
-                    o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).destination;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.navigation.NavBackStackEntry) other).destination;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 == 0) { block = 20; continue; }
                 case 5:
                     o1 = ((api.androidx.navigation.NavBackStackEntry) self).getLifecycle();
-                    o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).getLifecycle();
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.navigation.NavBackStackEntry) other).getLifecycle();
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 == 0) { block = 20; continue; }
                 case 6:
                     o1 = ((api.androidx.navigation.NavBackStackEntry) self).getSavedStateRegistry();
-                    o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).getSavedStateRegistry();
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.navigation.NavBackStackEntry) other).getSavedStateRegistry();
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 == 0) { block = 20; continue; }
                 case 7:
                     o1 = ((api.androidx.navigation.NavBackStackEntry) self).immutableArgs;
-                    o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).immutableArgs;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.navigation.NavBackStackEntry) other).immutableArgs;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 != 0) { block = 19; continue; }
                 case 8:
                     o1 = ((api.androidx.navigation.NavBackStackEntry) self).immutableArgs;
@@ -267,7 +267,7 @@ public final class NavBackStackEntry {
                     o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
                     o3 = ((api.androidx.navigation.NavBackStackEntry) self).immutableArgs;
                     o3 = ((api.android.os.BaseBundle) o3).get(o2);
-                    o4 = ((api.androidx.navigation.NavBackStackEntry) arg1).immutableArgs;
+                    o4 = ((api.androidx.navigation.NavBackStackEntry) other).immutableArgs;
                     if (o4 == null) { block = 16; continue; }
                 case 15:
                     o2 = ((api.android.os.BaseBundle) o4).get(o2);
@@ -276,7 +276,7 @@ public final class NavBackStackEntry {
                     i2 = 0;
                     o2 = null;
                 case 17:
-                    i2 = api.kotlin.jvm.internal.p.b(o3, o2);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o3, o2);
                     if (i2 != 0) { block = 13; continue; }
                 case 18:
                     block = 20; continue;
@@ -397,8 +397,8 @@ public final class NavBackStackEntry {
     /** getSavedStateHandle()Landroidx/lifecycle/SavedStateHandle; */
     public static Object getSavedStateHandle(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavBackStackEntry) self).savedStateHandle$delegate;
-        o0 = ((api.e7.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavBackStackEntry) self).savedStateHandle;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.SavedStateHandle.class);
         return o0;
     }
@@ -456,12 +456,12 @@ public final class NavBackStackEntry {
     }
 
     /** handleLifecycleEvent(Landroidx/lifecycle/Lifecycle$Event;)V */
-    public static void handleLifecycleEvent(Object self, Object arg1) throws Throwable {
+    public static void handleLifecycleEvent(Object self, Object event) throws Throwable {
         Object o0 = null;
         o0 = "event";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = ((api.androidx.lifecycle.Lifecycle$Event) arg1).getTargetState();
-        ((api.androidx.navigation.NavBackStackEntry) self).hostLifecycleState = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(event, o0);
+        event = ((api.androidx.lifecycle.Lifecycle$Event) event).getTargetState();
+        ((api.androidx.navigation.NavBackStackEntry) self).hostLifecycleState = event;
         ((api.androidx.navigation.NavBackStackEntry) self).updateState();
         return;
     }
@@ -521,12 +521,12 @@ public final class NavBackStackEntry {
     }
 
     /** saveState(Landroid/os/Bundle;)V */
-    public static void saveState(Object self, Object arg1) throws Throwable {
+    public static void saveState(Object self, Object outBundle) throws Throwable {
         Object o0 = null;
         o0 = "outBundle";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(outBundle, o0);
         o0 = ((api.androidx.navigation.NavBackStackEntry) self).savedStateRegistryController;
-        ((api.androidx.savedstate.SavedStateRegistryController) o0).performSave(arg1);
+        ((api.androidx.savedstate.SavedStateRegistryController) o0).performSave(outBundle);
         return;
     }
 
@@ -534,7 +534,7 @@ public final class NavBackStackEntry {
     public static void setDestination(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.navigation.NavBackStackEntry) self).destination = arg1;
         return;
     }
@@ -543,7 +543,7 @@ public final class NavBackStackEntry {
     public static void setMaxLifecycle(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "maxState";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.navigation.NavBackStackEntry) self).maxLifecycle = arg1;
         ((api.androidx.navigation.NavBackStackEntry) self).updateState();
         return;
@@ -574,7 +574,7 @@ public final class NavBackStackEntry {
         ((api.java.lang.StringBuilder) o0).append$2(o1);
         o0 = ((api.java.lang.StringBuilder) o0).$toString();
         o1 = "sb.toString()";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 

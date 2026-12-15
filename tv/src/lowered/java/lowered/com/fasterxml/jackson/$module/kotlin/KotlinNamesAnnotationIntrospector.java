@@ -1,27 +1,27 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.KotlinNamesAnnotationIntrospector */
+/** KotlinNamesAnnotationIntrospector.kt (com.fasterxml.jackson.module.kotlin.KotlinNamesAnnotationIntrospector) */
 public final class KotlinNamesAnnotationIntrospector {
     /** Lcom/fasterxml/jackson/module/kotlin/ReflectionCache; */
     public Object cache;
     /** Ljava/util/Set; */
     public Object ignoredClassesForImplyingJsonCreator;
     /** Lcom/fasterxml/jackson/module/kotlin/KotlinModule; */
-    public Object $module;
+    public Object module;
 
     /** <init>(Lcom/fasterxml/jackson/module/kotlin/KotlinModule;Lcom/fasterxml/jackson/module/kotlin/ReflectionCache;Ljava/util/Set;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object module, Object cache, Object ignoredClassesForImplyingJsonCreator) throws Throwable {
         Object o0 = null;
         o0 = "module";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(module, o0);
         o0 = "cache";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(cache, o0);
         o0 = "ignoredClassesForImplyingJsonCreator";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(ignoredClassesForImplyingJsonCreator, o0);
         ((api.com.fasterxml.jackson.databind.introspect.NopAnnotationIntrospector) self).$init();
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).$module = arg1;
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).cache = arg2;
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).ignoredClassesForImplyingJsonCreator = arg3;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).module = module;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).cache = cache;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).ignoredClassesForImplyingJsonCreator = ignoredClassesForImplyingJsonCreator;
         return;
     }
 
@@ -36,7 +36,7 @@ public final class KotlinNamesAnnotationIntrospector {
                 case 0:
                     o0 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter) arg1).getDeclaringClass();
                     o1 = "param.declaringClass";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     i0 = api.com.fasterxml.jackson.$module.kotlin.KotlinModuleKt.isKotlinClass(o0);
                     i1 = 0;
                     o1 = null;
@@ -44,7 +44,7 @@ public final class KotlinNamesAnnotationIntrospector {
                 case 1:
                     o0 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter) arg1).getOwner();
                     o2 = "param.owner";
-                    api.kotlin.jvm.internal.p.e(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o2);
                     o0 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedMember) o0).getMember();
                     i2 = (o0 instanceof api.java.lang.reflect.Constructor ? 1 : 0);
                     i3 = 0;
@@ -56,9 +56,9 @@ public final class KotlinNamesAnnotationIntrospector {
                     i2 = java.lang.reflect.Array.getLength(o2);
                 case 3:
                     try {
-                        o4 = api.K6.c.j(o0);
+                        o4 = api.K6.ReflectJvmMapping.getKotlinFunction2(o0);
                         if (o4 == null) { block = 6; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 6; continue;
                     } catch (caught.api.java.lang.UnsupportedOperationException error) {
@@ -67,9 +67,9 @@ public final class KotlinNamesAnnotationIntrospector {
                     }
                 case 4:
                     try {
-                        o4 = ((api.I6.c) o4).getParameters();
+                        o4 = ((api.I6.KCallable) o4).getParameters();
                         if (o4 == null) { block = 6; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 6; continue;
                     } catch (caught.api.java.lang.UnsupportedOperationException error) {
@@ -79,7 +79,7 @@ public final class KotlinNamesAnnotationIntrospector {
                 case 5:
                     try {
                         i3 = ((api.java.util.List) o4).size();
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 6; continue;
                     } catch (caught.api.java.lang.UnsupportedOperationException error) {
@@ -91,18 +91,18 @@ public final class KotlinNamesAnnotationIntrospector {
                 case 7:
                     if (i3 != i2) { block = 29; continue; }
                 case 8:
-                    o0 = api.K6.c.j(o0);
+                    o0 = api.K6.ReflectJvmMapping.getKotlinFunction2(o0);
                     if (o0 == null) { block = 29; continue; }
                 case 9:
-                    o0 = ((api.I6.c) o0).getParameters();
+                    o0 = ((api.I6.KCallable) o0).getParameters();
                     if (o0 == null) { block = 29; continue; }
                 case 10:
                     iA1 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter) arg1).getIndex();
                     arg1 = ((api.java.util.List) o0).get(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.I6.j.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.I6.KParameter.class);
                     if (arg1 == null) { block = 29; continue; }
                 case 11:
-                    o1 = ((api.I6.j) arg1).getName();
+                    o1 = ((api.I6.KParameter) arg1).getName();
                     block = 29; continue;
                 case 12:
                     i2 = (o0 instanceof api.java.lang.reflect.Method ? 1 : 0);
@@ -110,49 +110,49 @@ public final class KotlinNamesAnnotationIntrospector {
                 case 13:
                     try {
                         o0 = bridge.Runtime.cast(o0, api.java.lang.reflect.Method.class);
-                        o0 = api.K6.c.k(o0);
+                        o0 = api.K6.ReflectJvmMapping.getKotlinFunction(o0);
                         if (o0 == null) { block = 17; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 14:
                     try {
-                        o2 = ((api.I6.c) o0).getParameters();
+                        o2 = ((api.I6.KCallable) o0).getParameters();
                         if (o2 == null) { block = 17; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 15:
                     try {
                         o2 = api.n6.q.o0(o2);
-                        o2 = bridge.Runtime.cast(o2, api.I6.j.class);
+                        o2 = bridge.Runtime.cast(o2, api.I6.KParameter.class);
                         if (o2 == null) { block = 17; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 16:
                     try {
-                        o2 = ((api.I6.j) o2).j();
+                        o2 = ((api.I6.KParameter) o2).j();
                         block = 18; continue;
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 17:
                     try {
                         o2 = o1;
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 18:
                     try {
-                        o4 = api.I6.j$a.VALUE;
+                        o4 = api.I6.KParameter$a.VALUE;
                         if (o2 == o4) { block = 20; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
@@ -161,74 +161,74 @@ public final class KotlinNamesAnnotationIntrospector {
                         iA1 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter) arg1).getIndex();
                         iA1 = iA1 + 1;
                         block = 21; continue;
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 20:
                     try {
                         iA1 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter) arg1).getIndex();
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 21:
                     try {
                         if (o0 == null) { block = 24; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 22:
                     try {
-                        o2 = ((api.I6.c) o0).getParameters();
+                        o2 = ((api.I6.KCallable) o0).getParameters();
                         if (o2 == null) { block = 24; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 23:
                     try {
                         i3 = ((api.java.util.List) o2).size();
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 24:
                     try {
                         if (i3 <= iA1) { block = 29; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 25:
                     try {
                         if (o0 == null) { block = 29; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 26:
                     try {
-                        o0 = ((api.I6.c) o0).getParameters();
+                        o0 = ((api.I6.KCallable) o0).getParameters();
                         if (o0 == null) { block = 29; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 27:
                     try {
                         arg1 = ((api.java.util.List) o0).get(iA1);
-                        arg1 = bridge.Runtime.cast(arg1, api.I6.j.class);
+                        arg1 = bridge.Runtime.cast(arg1, api.I6.KParameter.class);
                         if (arg1 == null) { block = 29; continue; }
-                    } catch (caught.api.L6.F error) {
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
                 case 28:
                     try {
-                        o1 = ((api.I6.j) arg1).getName();
-                    } catch (caught.api.L6.F error) {
+                        o1 = ((api.I6.KParameter) arg1).getName();
+                    } catch (caught.L6.KotlinReflectionInternalError error) {
                         caughtError = error;
                         block = 29; continue;
                     }
@@ -239,7 +239,7 @@ public final class KotlinNamesAnnotationIntrospector {
     }
 
     /** findImplicitPropertyName(Lcom/fasterxml/jackson/databind/introspect/AnnotatedMember;)Ljava/lang/String; */
-    public static Object findImplicitPropertyName(Object self, Object arg1) throws Throwable {
+    public static Object findImplicitPropertyName(Object self, Object member) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -247,23 +247,23 @@ public final class KotlinNamesAnnotationIntrospector {
             switch (block) {
                 case 0:
                     o0 = "member";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(member, o0);
+                    i0 = (member instanceof api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter.class);
-                    arg1 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).findKotlinParameterName(arg1);
-                    return arg1;
+                    member = bridge.Runtime.cast(member, api.com.fasterxml.jackson.databind.introspect.AnnotatedParameter.class);
+                    member = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).findKotlinParameterName(member);
+                    return member;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
-                    return arg1;
+                    member = null;
+                    return member;
             }
         }
     }
 
     /** findRenameByField(Lcom/fasterxml/jackson/databind/cfg/MapperConfig;Lcom/fasterxml/jackson/databind/introspect/AnnotatedField;Lcom/fasterxml/jackson/databind/PropertyName;)Lcom/fasterxml/jackson/databind/PropertyName; */
-    public static Object findRenameByField(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object findRenameByField(Object self, Object config, Object arg2, Object implName) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA2 = 0, iA3 = 0;
         int block = 0;
@@ -271,39 +271,39 @@ public final class KotlinNamesAnnotationIntrospector {
             switch (block) {
                 case 0:
                     o0 = "config";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = "field";
-                    api.kotlin.jvm.internal.p.f(arg2, arg1);
-                    arg1 = "implName";
-                    api.kotlin.jvm.internal.p.f(arg3, arg1);
-                    arg1 = ((api.com.fasterxml.jackson.databind.PropertyName) arg3).getSimpleName();
+                    api.kotlin.jvm.internal.Intrinsics.f(config, o0);
+                    config = "field";
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, config);
+                    config = "implName";
+                    api.kotlin.jvm.internal.Intrinsics.f(implName, config);
+                    config = ((api.com.fasterxml.jackson.databind.PropertyName) implName).getSimpleName();
                     arg2 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedField) arg2).getDeclaringClass();
-                    arg3 = "field.declaringClass";
-                    api.kotlin.jvm.internal.p.e(arg2, arg3);
+                    implName = "field.declaringClass";
+                    api.kotlin.jvm.internal.Intrinsics.e(arg2, implName);
                     iA2 = api.com.fasterxml.jackson.$module.kotlin.KotlinModuleKt.isKotlinClass(arg2);
                     iA3 = 0;
-                    arg3 = null;
+                    implName = null;
                     if (iA2 == 0) { block = 5; continue; }
                 case 1:
                     arg2 = "origSimple";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.e(config, arg2);
                     arg2 = "is";
                     i0 = 0;
                     o0 = null;
                     i1 = 2;
-                    iA2 = api.V7.o.K(arg1, arg2, i0, i1, arg3);
+                    iA2 = api.V7.o.K(config, arg2, i0, i1, implName);
                     if (iA2 == 0) { block = 5; continue; }
                 case 2:
-                    arg2 = api.com.fasterxml.jackson.databind.util.BeanUtil.stdManglePropertyName(arg1, i1);
+                    arg2 = api.com.fasterxml.jackson.databind.util.BeanUtil.stdManglePropertyName(config, i1);
                     if (arg2 == null) { block = 5; continue; }
                 case 3:
-                    iA1 = ((api.java.lang.String) arg2).$equals(arg1);
+                    iA1 = ((api.java.lang.String) arg2).$equals(config);
                     if (iA1 != 0) { block = 5; continue; }
                 case 4:
-                    arg1 = api.com.fasterxml.jackson.databind.PropertyName.construct(arg2);
-                    return arg1;
+                    config = api.com.fasterxml.jackson.databind.PropertyName.construct(arg2);
+                    return config;
                 case 5:
-                    return arg3;
+                    return implName;
             }
         }
     }
@@ -325,7 +325,7 @@ public final class KotlinNamesAnnotationIntrospector {
     /** getModule()Lcom/fasterxml/jackson/module/kotlin/KotlinModule; */
     public static Object getModule(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).$module;
+        o0 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) self).module;
         return o0;
     }
 
@@ -338,7 +338,7 @@ public final class KotlinNamesAnnotationIntrospector {
             switch (block) {
                 case 0:
                     o0 = "member";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.com.fasterxml.jackson.databind.introspect.AnnotatedConstructor ? 1 : 0);
                     if (i0 == 0) { block = 5; continue; }
                 case 1:
@@ -346,7 +346,7 @@ public final class KotlinNamesAnnotationIntrospector {
                     o0 = bridge.Runtime.cast(o0, api.com.fasterxml.jackson.databind.introspect.AnnotatedConstructor.class);
                     o1 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedConstructor) o0).getDeclaringClass();
                     o2 = "member.declaringClass";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     i1 = ((api.java.lang.Class) o1).isEnum();
                     if (i1 != 0) { block = 5; continue; }
                 case 2:
@@ -354,7 +354,7 @@ public final class KotlinNamesAnnotationIntrospector {
                     if (i1 <= 0) { block = 5; continue; }
                 case 3:
                     o1 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedConstructor) o0).getDeclaringClass();
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     i1 = api.com.fasterxml.jackson.$module.kotlin.KotlinModuleKt.isKotlinClass(o1);
                     if (i1 == 0) { block = 5; continue; }
                 case 4:

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingSocialFragment$a */
+/** OnboardingSocialFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingSocialFragment$a) */
 public final class OnboardingSocialFragment$a {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingSocialFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class OnboardingSocialFragment$a {
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingSocialFragment$a) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class OnboardingSocialFragment$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingSocialFragment$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -33,7 +33,7 @@ public final class OnboardingSocialFragment$a {
         ((api.android.os.Bundle) o2).$init();
         o3 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingSocialFragment$a) self).e;
         o3 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingSocialFragment) o3).O();
-        o2 = api.x3.c.i(o2, o3);
+        o2 = api.x3.BundleExtensions.i(o2, o3);
         api.com.adguard.android.ui.fragment.onboarding.OnboardingSocialFragment.N(o0, i1, o2);
         return;
     }

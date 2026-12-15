@@ -1,6 +1,6 @@
 package lowered.androidx.loader.app;
 
-/** androidx.loader.app.LoaderManagerImpl$LoaderViewModel */
+/** LoaderManagerImpl.java (androidx.loader.app.LoaderManagerImpl$LoaderViewModel) */
 public final class LoaderManagerImpl$LoaderViewModel {
     /** Landroidx/lifecycle/ViewModelProvider$Factory; */
     public static Object FACTORY;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.annotation;
 
-/** com.fasterxml.jackson.databind.annotation.JsonSerialize$Typing */
+/** JsonSerialize.java (com.fasterxml.jackson.databind.annotation.JsonSerialize$Typing) */
 public final class JsonSerialize$Typing {
     /** [Lcom/fasterxml/jackson/databind/annotation/JsonSerialize$Typing; */
     public static Object[] $VALUES;

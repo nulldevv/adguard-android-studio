@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.PendingIntentCompat */
+/** PendingIntentCompat.java (androidx.core.app.PendingIntentCompat) */
 public final class PendingIntentCompat {
 
     /** <init>()V */

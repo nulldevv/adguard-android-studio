@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.IncompleteLocalDateTime */
+/** LocalDateTimeFormat.kt (kotlinx.datetime.format.IncompleteLocalDateTime) */
 public final class IncompleteLocalDateTime {
     /** Lkotlinx/datetime/format/IncompleteLocalDate; */
     public Object date;
@@ -19,15 +19,15 @@ public final class IncompleteLocalDateTime {
     }
 
     /** <init>(Lkotlinx/datetime/format/IncompleteLocalDate;Lkotlinx/datetime/format/IncompleteLocalTime;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$2(Object self, Object date, Object time) throws Throwable {
         Object o0 = null;
         o0 = "date";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(date, o0);
         o0 = "time";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(time, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.format.IncompleteLocalDateTime) self).date = arg1;
-        ((api.kotlinx.datetime.format.IncompleteLocalDateTime) self).time = arg2;
+        ((api.kotlinx.datetime.format.IncompleteLocalDateTime) self).date = date;
+        ((api.kotlinx.datetime.format.IncompleteLocalDateTime) self).time = time;
         return;
     }
 
@@ -95,7 +95,7 @@ public final class IncompleteLocalDateTime {
     }
 
     /** copy()Lkotlinx/datetime/format/IncompleteLocalDateTime; */
-    public static Object copy$2(Object self) throws Throwable {
+    public static Object copy2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         o0 = api.kotlinx.datetime.format.IncompleteLocalDateTime.$allocate();
         o1 = ((api.kotlinx.datetime.format.IncompleteLocalDateTime) self).date;
@@ -217,16 +217,16 @@ public final class IncompleteLocalDateTime {
     }
 
     /** populateFrom(Lkotlinx/datetime/LocalDateTime;)V */
-    public static void populateFrom(Object self, Object arg1) throws Throwable {
+    public static void populateFrom(Object self, Object dateTime) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "dateTime";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(dateTime, o0);
         o0 = ((api.kotlinx.datetime.format.IncompleteLocalDateTime) self).date;
-        o1 = ((api.kotlinx.datetime.LocalDateTime) arg1).getDate();
+        o1 = ((api.kotlinx.datetime.LocalDateTime) dateTime).getDate();
         ((api.kotlinx.datetime.format.IncompleteLocalDate) o0).populateFrom(o1);
         o0 = ((api.kotlinx.datetime.format.IncompleteLocalDateTime) self).time;
-        arg1 = ((api.kotlinx.datetime.LocalDateTime) arg1).getTime();
-        ((api.kotlinx.datetime.format.IncompleteLocalTime) o0).populateFrom(arg1);
+        dateTime = ((api.kotlinx.datetime.LocalDateTime) dateTime).getTime();
+        ((api.kotlinx.datetime.format.IncompleteLocalTime) o0).populateFrom(dateTime);
         return;
     }
 

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.viewmodel.onboarding;
 
-/** com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy */
+/** OnboardingDisplayStrategy.kt (com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy) */
 public abstract class OnboardingDisplayStrategy {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -50,7 +50,7 @@ public abstract class OnboardingDisplayStrategy {
         api.com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy.Full = o0;
         o0 = api.com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy.$values();
         api.com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy.$ENTRIES = o0;
         o0 = api.com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy$Companion.$allocate();
         i1 = 0;

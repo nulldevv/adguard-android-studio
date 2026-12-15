@@ -1,6 +1,6 @@
 package lowered.O6;
 
-/** O6.g */
+/** functionTypes.kt (O6.g) */
 public final class g {
 
     /** a(LI7/G;)I */
@@ -12,22 +12,22 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.I7.G) arg1).getAnnotations();
-                    o0 = api.O6.k$a.D;
-                    arg1 = ((api.S6.g) arg1).f(o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    arg1 = ((api.I7.KotlinType$G) arg1).getAnnotations();
+                    o0 = api.O6.StandardNames$a.D;
+                    arg1 = ((api.S6.Annotations$g) arg1).f(o0);
                     if (arg1 != null) { block = 2; continue; }
                 case 1:
                     iA0 = 0;
                     arg1 = null;
                     return iA0;
                 case 2:
-                    arg1 = ((api.S6.c) arg1).a();
-                    o0 = api.O6.k.o;
+                    arg1 = ((api.S6.AnnotationDescriptor) arg1).a();
+                    o0 = api.O6.StandardNames.o;
                     arg1 = api.n6.L.i(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.w7.g.class);
                     o0 = "null cannot be cast to non-null type org.jetbrains.kotlin.resolve.constants.IntValue";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.w7.m.class);
                     arg1 = ((api.w7.g) arg1).b();
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Number.class);
@@ -46,15 +46,15 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "builtIns";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "annotations";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "contextReceiverTypes";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                     o0 = "parameterTypes";
-                    api.kotlin.jvm.internal.p.f(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg5, o0);
                     o0 = "returnType";
-                    api.kotlin.jvm.internal.p.f(arg7, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg7, o0);
                     o0 = arg3;
                     o1 = arg4;
                     o2 = arg5;
@@ -87,8 +87,8 @@ public final class g {
                     iA2 = ((api.java.util.List) arg4).size();
                     arg2 = api.O6.g.t(arg2, arg1, iA2);
                 case 7:
-                    arg1 = api.I7.e0.b(arg2);
-                    arg1 = api.I7.H.g(arg1, arg5, arg6);
+                    arg1 = api.I7.TypeAttributes$e0.b(arg2);
+                    arg1 = api.I7.KotlinTypeFactory$H.g(arg1, arg5, arg6);
                     return arg1;
             }
         }
@@ -135,17 +135,17 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.I7.G) arg1).getAnnotations();
-                    o0 = api.O6.k$a.E;
-                    arg1 = ((api.S6.g) arg1).f(o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    arg1 = ((api.I7.KotlinType$G) arg1).getAnnotations();
+                    o0 = api.O6.StandardNames$a.E;
+                    arg1 = ((api.S6.Annotations$g) arg1).f(o0);
                     i0 = 0;
                     o0 = null;
                     if (arg1 != null) { block = 2; continue; }
                 case 1:
                     return o0;
                 case 2:
-                    arg1 = ((api.S6.c) arg1).a();
+                    arg1 = ((api.S6.AnnotationDescriptor) arg1).a();
                     arg1 = ((api.java.util.Map) arg1).values();
                     arg1 = api.n6.q.N0(arg1);
                     i1 = (arg1 instanceof api.w7.v ? 1 : 0);
@@ -162,7 +162,7 @@ public final class g {
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.String.class);
                     if (arg1 == null) { block = 12; continue; }
                 case 7:
-                    i1 = api.q7.f.l(arg1);
+                    i1 = api.q7.Name.l(arg1);
                     if (i1 == 0) { block = 9; continue; }
                 case 8:
                     block = 10; continue;
@@ -171,7 +171,7 @@ public final class g {
                 case 10:
                     if (arg1 == null) { block = 12; continue; }
                 case 11:
-                    arg1 = api.q7.f.j(arg1);
+                    arg1 = api.q7.Name.j(arg1);
                     return arg1;
                 case 12:
                     return o0;
@@ -188,7 +188,7 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     api.O6.g.p(arg1);
                     i0 = api.O6.g.a(arg1);
                     if (i0 != 0) { block = 2; continue; }
@@ -196,7 +196,7 @@ public final class g {
                     arg1 = api.n6.q.m();
                     block = 6; continue;
                 case 2:
-                    arg1 = ((api.I7.G) arg1).H0();
+                    arg1 = ((api.I7.KotlinType$G) arg1).H0();
                     i1 = 0;
                     o1 = null;
                     arg1 = ((api.java.util.List) arg1).subList(i1, i0);
@@ -210,10 +210,10 @@ public final class g {
                     if (i1 == 0) { block = 5; continue; }
                 case 4:
                     o1 = ((api.java.util.Iterator) arg1).next();
-                    o1 = bridge.Runtime.cast(o1, api.I7.l0.class);
-                    o1 = ((api.I7.l0) o1).getType();
+                    o1 = bridge.Runtime.cast(o1, api.I7.TypeProjection.class);
+                    o1 = ((api.I7.TypeProjection) o1).getType();
                     o2 = "getType(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 3; continue;
                 case 5:
@@ -232,15 +232,15 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "builtIns";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg3 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.O6.h) arg1).X(arg2);
+                    arg1 = ((api.O6.KotlinBuiltIns) arg1).X(arg2);
                     block = 3; continue;
                 case 2:
-                    arg1 = ((api.O6.h) arg1).C(arg2);
+                    arg1 = ((api.O6.KotlinBuiltIns) arg1).C(arg2);
                 case 3:
-                    api.kotlin.jvm.internal.p.c(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.c(arg1);
                     return arg1;
             }
         }
@@ -257,16 +257,16 @@ public final class g {
                     o0 = arg2;
                     o1 = arg4;
                     o2 = "contextReceiverTypes";
-                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o2);
                     o2 = "parameterTypes";
                     o3 = arg3;
-                    api.kotlin.jvm.internal.p.f(o3, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o2);
                     o2 = "returnType";
                     o4 = arg5;
-                    api.kotlin.jvm.internal.p.f(o4, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o2);
                     o2 = "builtIns";
                     o12 = arg6;
-                    api.kotlin.jvm.internal.p.f(o12, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o12, o2);
                     o2 = api.java.util.ArrayList.$allocate();
                     i5 = ((api.java.util.List) arg3).size();
                     i6 = ((api.java.util.List) arg2).size();
@@ -294,8 +294,8 @@ public final class g {
                     if (i7 == 0) { block = 6; continue; }
                 case 5:
                     o7 = ((api.java.util.Iterator) o0).next();
-                    o7 = bridge.Runtime.cast(o7, api.I7.G.class);
-                    o7 = api.N7.a.a(o7);
+                    o7 = bridge.Runtime.cast(o7, api.I7.KotlinType$G.class);
+                    o7 = api.N7.TypeUtils.a(o7);
                     ((api.java.util.Collection) o5).add(o7);
                     block = 4; continue;
                 case 6:
@@ -304,7 +304,7 @@ public final class g {
                     o0 = null;
                     if (arg1 == null) { block = 8; continue; }
                 case 7:
-                    o5 = api.N7.a.a(arg1);
+                    o5 = api.N7.TypeUtils.a(arg1);
                     block = 9; continue;
                 case 8:
                     o5 = o0;
@@ -322,14 +322,14 @@ public final class g {
                     api.n6.q.w();
                 case 13:
                     o14 = o5;
-                    o14 = bridge.Runtime.cast(o14, api.I7.G.class);
+                    o14 = bridge.Runtime.cast(o14, api.I7.KotlinType$G.class);
                     if (o1 == null) { block = 17; continue; }
                 case 14:
                     o5 = ((api.java.util.List) o1).get(i6);
-                    o5 = bridge.Runtime.cast(o5, api.q7.f.class);
+                    o5 = bridge.Runtime.cast(o5, api.q7.Name.class);
                     if (o5 == null) { block = 17; continue; }
                 case 15:
-                    i6 = ((api.q7.f) o5).k();
+                    i6 = ((api.q7.Name) o5).k();
                     if (i6 != 0) { block = 17; continue; }
                 case 16:
                     block = 18; continue;
@@ -338,15 +338,15 @@ public final class g {
                 case 18:
                     if (o5 == null) { block = 20; continue; }
                 case 19:
-                    o15 = api.S6.j.$allocate();
-                    o7 = api.O6.k$a.E;
-                    o6 = api.O6.k.k;
+                    o15 = api.S6.BuiltInAnnotationDescriptor.$allocate();
+                    o7 = api.O6.StandardNames$a.E;
+                    o6 = api.O6.StandardNames.k;
                     o8 = api.w7.v.$allocate();
-                    o5 = ((api.q7.f) o5).e();
+                    o5 = ((api.q7.Name) o5).e();
                     o9 = "asString(...)";
-                    api.kotlin.jvm.internal.p.e(o5, o9);
+                    api.kotlin.jvm.internal.Intrinsics.e(o5, o9);
                     ((api.w7.v) o8).$init(o5);
-                    o5 = api.m6.t.a(o6, o8);
+                    o5 = api.m6.Tuples$t.a(o6, o8);
                     o8 = api.n6.L.e(o5);
                     i10 = 8;
                     i11 = 0;
@@ -355,19 +355,19 @@ public final class g {
                     o9 = null;
                     o5 = o15;
                     o6 = arg6;
-                    ((api.S6.j) o5).$init(o6, o7, o8, i9, i10, o11);
-                    o5 = api.S6.g.b;
-                    o6 = ((api.I7.G) o14).getAnnotations();
+                    ((api.S6.BuiltInAnnotationDescriptor) o5).$init(o6, o7, o8, i9, i10, o11);
+                    o5 = api.S6.Annotations$g.b;
+                    o6 = ((api.I7.KotlinType$G) o14).getAnnotations();
                     o6 = api.n6.q.G0(o6, o15);
-                    o5 = ((api.S6.g$a) o5).a(o6);
-                    o14 = api.N7.a.x(o14, o5);
+                    o5 = ((api.S6.Annotations$a$g$a) o5).a(o6);
+                    o14 = api.N7.TypeUtils.x(o14, o5);
                 case 20:
-                    o5 = api.N7.a.a(o14);
+                    o5 = api.N7.TypeUtils.a(o14);
                     ((api.java.util.Collection) o2).add(o5);
                     i6 = i13;
                     block = 10; continue;
                 case 21:
-                    o0 = api.N7.a.a(arg5);
+                    o0 = api.N7.TypeUtils.a(arg5);
                     ((api.java.util.ArrayList) o2).add(o0);
                     return o2;
             }
@@ -383,9 +383,9 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.I7.G) arg1).J0();
-                    arg1 = ((api.I7.h0) arg1).q();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    arg1 = ((api.I7.KotlinType$G) arg1).J0();
+                    arg1 = ((api.I7.TypeConstructor) arg1).q();
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
                     arg1 = api.O6.g.i(arg1);
@@ -408,20 +408,20 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.R6.e ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    i0 = (arg1 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return o1;
                 case 2:
-                    i0 = api.O6.h.B0(arg1);
+                    i0 = api.O6.KotlinBuiltIns.B0(arg1);
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     return o1;
                 case 4:
-                    arg1 = api.y7.c.m(arg1);
+                    arg1 = api.y7.DescriptorUtils.m(arg1);
                     arg1 = api.O6.g.j(arg1);
                     return arg1;
             }
@@ -436,25 +436,25 @@ public final class g {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.q7.d) arg1).f();
+                    i0 = ((api.q7.FqNameUnsafe) arg1).f();
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
-                    i0 = ((api.q7.d) arg1).e();
+                    i0 = ((api.q7.FqNameUnsafe) arg1).e();
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
                 case 3:
-                    o0 = api.P6.g.c;
-                    o0 = ((api.P6.g$a) o0).a();
-                    o1 = ((api.q7.d) arg1).l();
-                    o1 = ((api.q7.c) o1).e();
+                    o0 = api.P6.FunctionTypeKindExtractor.c;
+                    o0 = ((api.P6.FunctionTypeKindExtractor$a) o0).a();
+                    o1 = ((api.q7.FqNameUnsafe) arg1).l();
+                    o1 = ((api.q7.FqName) o1).e();
                     o2 = "parent(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
-                    arg1 = ((api.q7.d) arg1).i();
-                    arg1 = ((api.q7.f) arg1).e();
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+                    arg1 = ((api.q7.FqNameUnsafe) arg1).i();
+                    arg1 = ((api.q7.Name) arg1).e();
                     o2 = "asString(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o2);
-                    arg1 = ((api.P6.g) o0).b(o1, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o2);
+                    arg1 = ((api.P6.FunctionTypeKindExtractor) o0).b(o1, arg1);
                     return arg1;
                 case 4:
                     iA0 = 0;
@@ -473,7 +473,7 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     api.O6.g.p(arg1);
                     i0 = api.O6.g.s(arg1);
                     if (i0 != 0) { block = 2; continue; }
@@ -483,10 +483,10 @@ public final class g {
                     return arg1;
                 case 2:
                     i0 = api.O6.g.a(arg1);
-                    arg1 = ((api.I7.G) arg1).H0();
+                    arg1 = ((api.I7.KotlinType$G) arg1).H0();
                     arg1 = ((api.java.util.List) arg1).get(i0);
-                    arg1 = bridge.Runtime.cast(arg1, api.I7.l0.class);
-                    arg1 = ((api.I7.l0) arg1).getType();
+                    arg1 = bridge.Runtime.cast(arg1, api.I7.TypeProjection.class);
+                    arg1 = ((api.I7.TypeProjection) arg1).getType();
                     return arg1;
             }
         }
@@ -496,14 +496,14 @@ public final class g {
     public static Object l(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         api.O6.g.p(arg1);
-        arg1 = ((api.I7.G) arg1).H0();
+        arg1 = ((api.I7.KotlinType$G) arg1).H0();
         arg1 = api.n6.q.x0(arg1);
-        arg1 = bridge.Runtime.cast(arg1, api.I7.l0.class);
-        arg1 = ((api.I7.l0) arg1).getType();
+        arg1 = bridge.Runtime.cast(arg1, api.I7.TypeProjection.class);
+        arg1 = ((api.I7.TypeProjection) arg1).getType();
         o0 = "getType(...)";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
         return arg1;
     }
 
@@ -512,9 +512,9 @@ public final class g {
         Object o0 = null;
         int i1 = 0, iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         api.O6.g.p(arg1);
-        o0 = ((api.I7.G) arg1).H0();
+        o0 = ((api.I7.KotlinType$G) arg1).H0();
         i1 = api.O6.g.a(arg1);
         iA0 = api.O6.g.n(arg1);
         i1 = i1 + iA0;
@@ -533,7 +533,7 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = api.O6.g.p(arg1);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
@@ -560,14 +560,14 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = api.O6.g.i(arg1);
-                    o0 = api.P6.f$a.e;
-                    i0 = api.kotlin.jvm.internal.p.a(arg1, o0);
+                    o0 = api.P6.FunctionTypeKind$a.e;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(arg1, o0);
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
-                    o0 = api.P6.f$d.e;
-                    iA0 = api.kotlin.jvm.internal.p.a(arg1, o0);
+                    o0 = api.P6.FunctionTypeKind$d.e;
+                    iA0 = api.kotlin.jvm.internal.Intrinsics.a(arg1, o0);
                     if (iA0 == 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
@@ -592,9 +592,9 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.I7.G) arg1).J0();
-                    arg1 = ((api.I7.h0) arg1).q();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    arg1 = ((api.I7.KotlinType$G) arg1).J0();
+                    arg1 = ((api.I7.TypeConstructor) arg1).q();
                     i0 = 0;
                     o0 = null;
                     if (arg1 == null) { block = 3; continue; }
@@ -615,10 +615,10 @@ public final class g {
         Object o0 = null;
         int iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = api.O6.g.h(arg1);
-        o0 = api.P6.f$a.e;
-        iA0 = api.kotlin.jvm.internal.p.a(arg1, o0);
+        o0 = api.P6.FunctionTypeKind$a.e;
+        iA0 = api.kotlin.jvm.internal.Intrinsics.a(arg1, o0);
         return iA0;
     }
 
@@ -627,10 +627,10 @@ public final class g {
         Object o0 = null;
         int iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = api.O6.g.h(arg1);
-        o0 = api.P6.f$d.e;
-        iA0 = api.kotlin.jvm.internal.p.a(arg1, o0);
+        o0 = api.P6.FunctionTypeKind$d.e;
+        iA0 = api.kotlin.jvm.internal.Intrinsics.a(arg1, o0);
         return iA0;
     }
 
@@ -642,9 +642,9 @@ public final class g {
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.I7.G) arg1).getAnnotations();
-                    o0 = api.O6.k$a.C;
-                    arg1 = ((api.S6.g) arg1).f(o0);
+                    arg1 = ((api.I7.KotlinType$G) arg1).getAnnotations();
+                    o0 = api.O6.StandardNames$a.C;
+                    arg1 = ((api.S6.Annotations$g) arg1).f(o0);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
                     iA0 = 1;
@@ -667,21 +667,21 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "builtIns";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o3 = api.O6.k$a.D;
-                    i0 = ((api.S6.g) arg1).T(o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o3 = api.O6.StandardNames$a.D;
+                    i0 = ((api.S6.Annotations$g) arg1).T(o3);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
-                    o0 = api.S6.g.b;
-                    o8 = api.S6.j.$allocate();
-                    o1 = api.O6.k.o;
+                    o0 = api.S6.Annotations$g.b;
+                    o8 = api.S6.BuiltInAnnotationDescriptor.$allocate();
+                    o1 = api.O6.StandardNames.o;
                     o2 = api.w7.m.$allocate();
                     ((api.w7.m) o2).$init(arg3);
-                    oA2 = api.m6.t.a(o1, o2);
+                    oA2 = api.m6.Tuples$t.a(o1, o2);
                     o4 = api.n6.L.e(oA2);
                     i6 = 8;
                     i7 = 0;
@@ -690,9 +690,9 @@ public final class g {
                     o5 = null;
                     o1 = o8;
                     o2 = arg2;
-                    ((api.S6.j) o1).$init(o2, o3, o4, i5, i6, o7);
+                    ((api.S6.BuiltInAnnotationDescriptor) o1).$init(o2, o3, o4, i5, i6, o7);
                     arg1 = api.n6.q.G0(arg1, o8);
-                    arg1 = ((api.S6.g$a) o0).a(arg1);
+                    arg1 = ((api.S6.Annotations$a$g$a) o0).a(arg1);
                 case 3:
                     return arg1;
             }
@@ -708,17 +708,17 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "builtIns";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o3 = api.O6.k$a.C;
-                    i0 = ((api.S6.g) arg1).T(o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o3 = api.O6.StandardNames$a.C;
+                    i0 = ((api.S6.Annotations$g) arg1).T(o3);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
-                    o0 = api.S6.g.b;
-                    o8 = api.S6.j.$allocate();
+                    o0 = api.S6.Annotations$g.b;
+                    o8 = api.S6.BuiltInAnnotationDescriptor.$allocate();
                     o4 = api.n6.L.h();
                     i6 = 8;
                     i7 = 0;
@@ -727,9 +727,9 @@ public final class g {
                     o5 = null;
                     o1 = o8;
                     o2 = arg2;
-                    ((api.S6.j) o1).$init(o2, o3, o4, i5, i6, o7);
+                    ((api.S6.BuiltInAnnotationDescriptor) o1).$init(o2, o3, o4, i5, i6, o7);
                     arg1 = api.n6.q.G0(arg1, o8);
-                    arg1 = ((api.S6.g$a) o0).a(arg1);
+                    arg1 = ((api.S6.Annotations$a$g$a) o0).a(arg1);
                 case 3:
                     return arg1;
             }

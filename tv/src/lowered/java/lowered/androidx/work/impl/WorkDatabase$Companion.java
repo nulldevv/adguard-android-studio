@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkDatabase$Companion */
+/** WorkDatabase.kt (androidx.work.impl.WorkDatabase$Companion) */
 public final class WorkDatabase$Companion {
 
     /** <init>()V */
@@ -26,9 +26,9 @@ public final class WorkDatabase$Companion {
         Object o0 = null;
         int i0 = 0;
         o0 = "$context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration.Companion;
         arg1 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration$Companion) o0).builder(arg1);
         o0 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) arg2).name;
@@ -46,7 +46,7 @@ public final class WorkDatabase$Companion {
     }
 
     /** create(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/work/Clock;Z)Landroidx/work/impl/WorkDatabase; */
-    public static Object create(Object self, Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+    public static Object create(Object self, Object context, Object queryExecutor, Object clock, int useTestDatabase) throws Throwable {
         Object o0 = null, o2 = null, oA4 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -57,98 +57,98 @@ public final class WorkDatabase$Companion {
                     o0 = null;
                     i1 = 1;
                     o2 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o2);
                     o2 = "queryExecutor";
-                    api.kotlin.jvm.internal.p.f(arg2, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(queryExecutor, o2);
                     o2 = "clock";
-                    api.kotlin.jvm.internal.p.f(arg3, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(clock, o2);
                     o2 = api.androidx.work.impl.WorkDatabase.class;
-                    if (arg4 == 0) { block = 2; continue; }
+                    if (useTestDatabase == 0) { block = 2; continue; }
                 case 1:
-                    oA4 = api.androidx.room.Room.inMemoryDatabaseBuilder(arg1, o2);
+                    oA4 = api.androidx.room.Room.inMemoryDatabaseBuilder(context, o2);
                     oA4 = ((api.androidx.room.RoomDatabase$Builder) oA4).allowMainThreadQueries();
                     block = 3; continue;
                 case 2:
                     oA4 = "androidx.work.workdb";
-                    oA4 = api.androidx.room.Room.databaseBuilder(arg1, o2, oA4);
+                    oA4 = api.androidx.room.Room.databaseBuilder(context, o2, oA4);
                     o2 = api.androidx.work.impl.f.$allocate();
-                    ((api.androidx.work.impl.f) o2).$init(arg1);
+                    ((api.androidx.work.impl.f) o2).$init(context);
                     oA4 = ((api.androidx.room.RoomDatabase$Builder) oA4).openHelperFactory(o2);
                 case 3:
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) oA4).setQueryExecutor(arg2);
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) oA4).setQueryExecutor(queryExecutor);
                     oA4 = api.androidx.work.impl.CleanupCallback.$allocate();
-                    ((api.androidx.work.impl.CleanupCallback) oA4).$init(arg3);
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addCallback(oA4);
-                    arg3 = new api.androidx.room.migration.Migration[i1];
+                    ((api.androidx.work.impl.CleanupCallback) oA4).$init(clock);
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addCallback(oA4);
+                    clock = new api.androidx.room.migration.Migration[i1];
                     oA4 = api.androidx.work.impl.Migration_1_2.INSTANCE;
-                    ((Object[]) arg3)[i0] = oA4;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(arg3);
-                    arg3 = api.androidx.work.impl.RescheduleMigration.$allocate();
-                    arg4 = 2;
+                    ((Object[]) clock)[i0] = oA4;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(clock);
+                    clock = api.androidx.work.impl.RescheduleMigration.$allocate();
+                    useTestDatabase = 2;
                     i2 = 3;
-                    ((api.androidx.work.impl.RescheduleMigration) arg3).$init(arg1, arg4, i2);
+                    ((api.androidx.work.impl.RescheduleMigration) clock).$init(context, useTestDatabase, i2);
                     oA4 = new api.androidx.room.migration.Migration[i1];
-                    ((Object[]) oA4)[i0] = arg3;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(oA4);
-                    arg3 = new api.androidx.room.migration.Migration[i1];
+                    ((Object[]) oA4)[i0] = clock;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(oA4);
+                    clock = new api.androidx.room.migration.Migration[i1];
                     oA4 = api.androidx.work.impl.Migration_3_4.INSTANCE;
-                    ((Object[]) arg3)[i0] = oA4;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(arg3);
-                    arg3 = new api.androidx.room.migration.Migration[i1];
+                    ((Object[]) clock)[i0] = oA4;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(clock);
+                    clock = new api.androidx.room.migration.Migration[i1];
                     oA4 = api.androidx.work.impl.Migration_4_5.INSTANCE;
-                    ((Object[]) arg3)[i0] = oA4;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(arg3);
-                    arg3 = api.androidx.work.impl.RescheduleMigration.$allocate();
-                    arg4 = 5;
+                    ((Object[]) clock)[i0] = oA4;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(clock);
+                    clock = api.androidx.work.impl.RescheduleMigration.$allocate();
+                    useTestDatabase = 5;
                     i2 = 6;
-                    ((api.androidx.work.impl.RescheduleMigration) arg3).$init(arg1, arg4, i2);
+                    ((api.androidx.work.impl.RescheduleMigration) clock).$init(context, useTestDatabase, i2);
                     oA4 = new api.androidx.room.migration.Migration[i1];
-                    ((Object[]) oA4)[i0] = arg3;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(oA4);
-                    arg3 = new api.androidx.room.migration.Migration[i1];
+                    ((Object[]) oA4)[i0] = clock;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(oA4);
+                    clock = new api.androidx.room.migration.Migration[i1];
                     oA4 = api.androidx.work.impl.Migration_6_7.INSTANCE;
-                    ((Object[]) arg3)[i0] = oA4;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(arg3);
-                    arg3 = new api.androidx.room.migration.Migration[i1];
+                    ((Object[]) clock)[i0] = oA4;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(clock);
+                    clock = new api.androidx.room.migration.Migration[i1];
                     oA4 = api.androidx.work.impl.Migration_7_8.INSTANCE;
-                    ((Object[]) arg3)[i0] = oA4;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(arg3);
-                    arg3 = new api.androidx.room.migration.Migration[i1];
+                    ((Object[]) clock)[i0] = oA4;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(clock);
+                    clock = new api.androidx.room.migration.Migration[i1];
                     oA4 = api.androidx.work.impl.Migration_8_9.INSTANCE;
-                    ((Object[]) arg3)[i0] = oA4;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(arg3);
-                    arg3 = api.androidx.work.impl.WorkMigration9To10.$allocate();
-                    ((api.androidx.work.impl.WorkMigration9To10) arg3).$init(arg1);
+                    ((Object[]) clock)[i0] = oA4;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(clock);
+                    clock = api.androidx.work.impl.WorkMigration9To10.$allocate();
+                    ((api.androidx.work.impl.WorkMigration9To10) clock).$init(context);
                     oA4 = new api.androidx.room.migration.Migration[i1];
-                    ((Object[]) oA4)[i0] = arg3;
-                    arg2 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(oA4);
-                    arg3 = api.androidx.work.impl.RescheduleMigration.$allocate();
-                    arg4 = 10;
+                    ((Object[]) oA4)[i0] = clock;
+                    queryExecutor = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(oA4);
+                    clock = api.androidx.work.impl.RescheduleMigration.$allocate();
+                    useTestDatabase = 10;
                     i2 = 11;
-                    ((api.androidx.work.impl.RescheduleMigration) arg3).$init(arg1, arg4, i2);
-                    arg1 = new api.androidx.room.migration.Migration[i1];
-                    ((Object[]) arg1)[i0] = arg3;
-                    arg1 = ((api.androidx.room.RoomDatabase$Builder) arg2).addMigrations(arg1);
-                    arg2 = new api.androidx.room.migration.Migration[i1];
-                    arg3 = api.androidx.work.impl.Migration_11_12.INSTANCE;
-                    ((Object[]) arg2)[i0] = arg3;
-                    arg1 = ((api.androidx.room.RoomDatabase$Builder) arg1).addMigrations(arg2);
-                    arg2 = new api.androidx.room.migration.Migration[i1];
-                    arg3 = api.androidx.work.impl.Migration_12_13.INSTANCE;
-                    ((Object[]) arg2)[i0] = arg3;
-                    arg1 = ((api.androidx.room.RoomDatabase$Builder) arg1).addMigrations(arg2);
-                    arg2 = new api.androidx.room.migration.Migration[i1];
-                    arg3 = api.androidx.work.impl.Migration_15_16.INSTANCE;
-                    ((Object[]) arg2)[i0] = arg3;
-                    arg1 = ((api.androidx.room.RoomDatabase$Builder) arg1).addMigrations(arg2);
-                    arg2 = new api.androidx.room.migration.Migration[i1];
-                    arg3 = api.androidx.work.impl.Migration_16_17.INSTANCE;
-                    ((Object[]) arg2)[i0] = arg3;
-                    arg1 = ((api.androidx.room.RoomDatabase$Builder) arg1).addMigrations(arg2);
-                    arg1 = ((api.androidx.room.RoomDatabase$Builder) arg1).fallbackToDestructiveMigration();
-                    arg1 = ((api.androidx.room.RoomDatabase$Builder) arg1).build();
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.work.impl.WorkDatabase.class);
-                    return arg1;
+                    ((api.androidx.work.impl.RescheduleMigration) clock).$init(context, useTestDatabase, i2);
+                    context = new api.androidx.room.migration.Migration[i1];
+                    ((Object[]) context)[i0] = clock;
+                    context = ((api.androidx.room.RoomDatabase$Builder) queryExecutor).addMigrations(context);
+                    queryExecutor = new api.androidx.room.migration.Migration[i1];
+                    clock = api.androidx.work.impl.Migration_11_12.INSTANCE;
+                    ((Object[]) queryExecutor)[i0] = clock;
+                    context = ((api.androidx.room.RoomDatabase$Builder) context).addMigrations(queryExecutor);
+                    queryExecutor = new api.androidx.room.migration.Migration[i1];
+                    clock = api.androidx.work.impl.Migration_12_13.INSTANCE;
+                    ((Object[]) queryExecutor)[i0] = clock;
+                    context = ((api.androidx.room.RoomDatabase$Builder) context).addMigrations(queryExecutor);
+                    queryExecutor = new api.androidx.room.migration.Migration[i1];
+                    clock = api.androidx.work.impl.Migration_15_16.INSTANCE;
+                    ((Object[]) queryExecutor)[i0] = clock;
+                    context = ((api.androidx.room.RoomDatabase$Builder) context).addMigrations(queryExecutor);
+                    queryExecutor = new api.androidx.room.migration.Migration[i1];
+                    clock = api.androidx.work.impl.Migration_16_17.INSTANCE;
+                    ((Object[]) queryExecutor)[i0] = clock;
+                    context = ((api.androidx.room.RoomDatabase$Builder) context).addMigrations(queryExecutor);
+                    context = ((api.androidx.room.RoomDatabase$Builder) context).fallbackToDestructiveMigration();
+                    context = ((api.androidx.room.RoomDatabase$Builder) context).build();
+                    context = bridge.Runtime.cast(context, api.androidx.work.impl.WorkDatabase.class);
+                    return context;
             }
         }
     }

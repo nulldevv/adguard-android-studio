@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RecentActivityFragment$j$a */
+/** RecentActivityFragment.kt (com.adguard.android.ui.fragment.statistics.RecentActivityFragment$j$a) */
 public final class RecentActivityFragment$j$a {
     /** LC5/c; */
     public Object e;
@@ -13,7 +13,7 @@ public final class RecentActivityFragment$j$a {
         ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$j$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$j$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class RecentActivityFragment$j$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$j$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -37,16 +37,16 @@ public final class RecentActivityFragment$j$a {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$j$a) o0).e;
-                    o2 = ((api.C5.c) o2).a();
-                    o2 = bridge.Runtime.cast(o2, api.V2.l$g.class);
+                    o2 = ((api.C5.WeakHolder) o2).a();
+                    o2 = bridge.Runtime.cast(o2, api.V2.RecentActivityViewModel$g.class);
                     if (o2 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o2 = ((api.V2.l$g) o2).c();
-                    o2 = api.x3.g.b(o2);
+                    o2 = ((api.V2.RecentActivityViewModel$g) o2).getEventsToShow();
+                    o2 = api.x3.CollectionExtensions.b(o2);
                     o2 = bridge.Runtime.cast(o2, api.java.util.List.class);
                     if (o2 == null) { block = 6; continue; }
                 case 3:
@@ -57,16 +57,16 @@ public final class RecentActivityFragment$j$a {
                     if (i3 == 0) { block = 7; continue; }
                 case 5:
                     o3 = ((api.java.util.Iterator) o2).next();
-                    o3 = bridge.Runtime.cast(o3, api.V2.l$i.class);
+                    o3 = bridge.Runtime.cast(o3, api.V2.RecentActivityViewModel$i.class);
                     o14 = api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b.$allocate();
-                    l5 = ((api.V2.l$i) o3).a();
-                    o7 = ((api.V2.l$i) o3).c();
-                    o8 = ((api.V2.l$i) o3).f();
-                    o9 = ((api.V2.l$i) o3).e();
-                    o10 = ((api.V2.l$i) o3).g();
-                    l11 = ((api.V2.l$i) o3).d();
-                    i13 = ((api.V2.l$i) o3).b();
-                    i16 = ((api.V2.l$i) o3).h();
+                    l5 = ((api.V2.RecentActivityViewModel$i) o3).getEventId();
+                    o7 = ((api.V2.RecentActivityViewModel$i) o3).getPackageName();
+                    o8 = ((api.V2.RecentActivityViewModel$i) o3).getTitle();
+                    o9 = ((api.V2.RecentActivityViewModel$i) o3).getSummary();
+                    o10 = ((api.V2.RecentActivityViewModel$i) o3).getViewState();
+                    l11 = ((api.V2.RecentActivityViewModel$i) o3).getStartedTime();
+                    i13 = ((api.V2.RecentActivityViewModel$i) o3).getHighContrastTheme();
+                    i16 = ((api.V2.RecentActivityViewModel$i) o3).isFailed2();
                     o3 = o14;
                     o4 = o15;
                     o17 = o2;

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$L */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$L) */
 public final class UpdatesFragment$L {
     /** Landroid/view/View; */
     public Object e;
@@ -13,7 +13,7 @@ public final class UpdatesFragment$L {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$L) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$L) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -37,7 +37,7 @@ public final class UpdatesFragment$L {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$L) self).e;
                     i1 = (o0 instanceof api.android.view.ViewGroup ? 1 : 0);
                     i2 = 0;
@@ -65,17 +65,17 @@ public final class UpdatesFragment$L {
                     o8 = null;
                     i6 = 0;
                     o6 = null;
-                    o1 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o3, i4, o5, o6, i7, o8);
+                    o1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o3, i4, o5, o6, i7, o8);
                     o3 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$L) self).i;
                     o3 = ((api.androidx.fragment.app.Fragment) o3).getActivity();
                     i4 = api.e.b.H;
-                    o1 = api.g.o.c(o1, o3, i4);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setMiddleSummary$2(o1);
+                    o1 = api.g.StringExtenstions.c(o1, o3, i4);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setMiddleSummary2(o1);
                     i1 = api.e.e.c1;
                     i3 = 2;
-                    api.p5.l$a.a(arg1, i1, i0, i3, o2);
+                    api.p5.StartImage$a.a(arg1, i1, i0, i3, o2);
                     i1 = api.e.e.b3;
-                    api.p5.d$a.a(arg1, i1, i0, i3, o2);
+                    api.p5.EndImage$a.a(arg1, i1, i0, i3, o2);
                     o0 = api.com.adguard.android.ui.fragment.UpdatesFragment$L$a.$allocate();
                     o1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$L) self).i;
                     ((api.com.adguard.android.ui.fragment.UpdatesFragment$L$a) o0).$init(o1);
@@ -92,7 +92,7 @@ public final class UpdatesFragment$L {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$L) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

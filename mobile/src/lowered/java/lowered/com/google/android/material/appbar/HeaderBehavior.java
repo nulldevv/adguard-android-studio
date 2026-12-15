@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.appbar;
 
-/** com.google.android.material.appbar.HeaderBehavior */
+/** HeaderBehavior.java (com.google.android.material.appbar.HeaderBehavior) */
 public final class HeaderBehavior {
     public static final int INVALID_POINTER = -1;
     public int activePointerId;

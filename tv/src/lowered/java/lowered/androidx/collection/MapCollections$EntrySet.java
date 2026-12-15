@@ -1,6 +1,6 @@
 package lowered.androidx.collection;
 
-/** androidx.collection.MapCollections$EntrySet */
+/** MapCollections.java (androidx.collection.MapCollections$EntrySet) */
 public final class MapCollections$EntrySet {
     /** Landroidx/collection/MapCollections; */
     public Object this$0;

@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1 */
+/** SafeWindowLayoutComponentProvider.kt (androidx.window.layout.SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1) */
 public final class SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1 {
     /** Ljava/lang/ClassLoader; */
     public Object $classLoader;
@@ -11,7 +11,7 @@ public final class SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1 {
         ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1) self).$classLoader = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -35,9 +35,9 @@ public final class SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1 {
                     o5 = "getState";
                     o1 = ((api.java.lang.Class) o1).getMethod(o5, o3);
                     o3 = "getBoundsMethod";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     o3 = api.android.graphics.Rect.class;
-                    o3 = api.kotlin.jvm.internal.H.b(o3);
+                    o3 = api.kotlin.jvm.internal.Reflection.b(o3);
                     i3 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$doesReturn(o0, o2, o3);
                     if (i3 == 0) { block = 7; continue; }
                 case 1:
@@ -45,9 +45,9 @@ public final class SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1 {
                     if (i2 == 0) { block = 7; continue; }
                 case 2:
                     o2 = "getTypeMethod";
-                    api.kotlin.jvm.internal.p.f(o4, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o2);
                     o2 = api.java.lang.Integer.TYPE;
-                    o3 = api.kotlin.jvm.internal.H.b(o2);
+                    o3 = api.kotlin.jvm.internal.Reflection.b(o2);
                     i3 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$doesReturn(o0, o4, o3);
                     if (i3 == 0) { block = 7; continue; }
                 case 3:
@@ -55,8 +55,8 @@ public final class SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1 {
                     if (i3 == 0) { block = 7; continue; }
                 case 4:
                     o3 = "getStateMethod";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
-                    o2 = api.kotlin.jvm.internal.H.b(o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
+                    o2 = api.kotlin.jvm.internal.Reflection.b(o2);
                     i2 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$doesReturn(o0, o1, o2);
                     if (i2 == 0) { block = 7; continue; }
                 case 5:

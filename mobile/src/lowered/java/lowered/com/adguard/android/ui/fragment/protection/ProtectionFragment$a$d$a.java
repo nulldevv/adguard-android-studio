@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.ProtectionFragment$a$d$a */
+/** ProtectionFragment.kt (com.adguard.android.ui.fragment.protection.ProtectionFragment$a$d$a) */
 public final class ProtectionFragment$a$d$a {
     /** Lkotlin/jvm/functions/Function2; */
     public Object e;
@@ -14,7 +14,7 @@ public final class ProtectionFragment$a$d$a {
         ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$d$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class ProtectionFragment$a$d$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$d$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -36,7 +36,7 @@ public final class ProtectionFragment$a$d$a {
         o2 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o2).$init();
         o3 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$d$a) self).i;
-        o2 = api.x3.c.i(o2, o3);
+        o2 = api.x3.BundleExtensions.i(o2, o3);
         ((api.kotlin.jvm.functions.Function2) o0).invoke(o1, o2);
         return;
     }

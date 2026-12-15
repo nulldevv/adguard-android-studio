@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.res;
 
-/** androidx.core.content.res.ResourcesCompat */
+/** ResourcesCompat.java (androidx.core.content.res.ResourcesCompat) */
 public final class ResourcesCompat {
     public static final int ID_NULL = 0;
     public static final String TAG = "ResourcesCompat";
@@ -593,7 +593,7 @@ public final class ResourcesCompat {
                     arg1 = caughtError;
                     oA1 = "ResourcesCompat";
                     arg3 = "Failed to inflate ColorStateList, leaving it to the framework";
-                    api.io.sentry.android.core.w0.g(oA1, arg3, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(oA1, arg3, arg1);
                     return o1;
             }
         }
@@ -748,7 +748,7 @@ public final class ResourcesCompat {
                 case 13:
                     try {
                         o0 = "Failed to find font-family tag";
-                        api.io.sentry.android.core.w0.d(o13, o0);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(o13, o0);
                         if (o11 == null) { block = 17; continue; }
                     } catch (caught.api.org.xmlpull.v1.XmlPullParserException error) {
                         caughtError = error;
@@ -913,7 +913,7 @@ public final class ResourcesCompat {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append(o14);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.e(o13, o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o13, o1, o0);
                     block = 30; continue;
                 case 29:
                     o1 = api.java.lang.StringBuilder.$allocate();
@@ -922,7 +922,7 @@ public final class ResourcesCompat {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append(o14);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.e(o13, o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o13, o1, o0);
                 case 30:
                     if (o11 == null) { block = 32; continue; }
                 case 31:

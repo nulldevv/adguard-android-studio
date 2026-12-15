@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.DependencyGraph */
+/** DependencyGraph.java (androidx.constraintlayout.core.widgets.analyzer.DependencyGraph) */
 public final class DependencyGraph {
     public static final boolean USE_GROUPS = true;
     /** Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer; */

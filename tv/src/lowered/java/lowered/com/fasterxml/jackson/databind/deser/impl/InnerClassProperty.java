@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.InnerClassProperty */
+/** InnerClassProperty.java (com.fasterxml.jackson.databind.deser.impl.InnerClassProperty) */
 public final class InnerClassProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedConstructor; */

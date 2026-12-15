@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.cfg;
 
-/** com.fasterxml.jackson.databind.cfg.ConstructorDetector$SingleArgConstructor */
+/** ConstructorDetector.java (com.fasterxml.jackson.databind.cfg.ConstructorDetector$SingleArgConstructor) */
 public final class ConstructorDetector$SingleArgConstructor {
     /** [Lcom/fasterxml/jackson/databind/cfg/ConstructorDetector$SingleArgConstructor; */
     public static Object[] $VALUES;

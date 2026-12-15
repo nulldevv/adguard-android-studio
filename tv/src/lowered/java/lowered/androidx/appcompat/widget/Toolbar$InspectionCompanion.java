@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.Toolbar$InspectionCompanion */
+/** Toolbar$InspectionCompanion.java (androidx.appcompat.widget.Toolbar$InspectionCompanion) */
 public final class Toolbar$InspectionCompanion {
     public int mCollapseContentDescriptionId;
     public int mCollapseIconId;

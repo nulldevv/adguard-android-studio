@@ -1,6 +1,6 @@
 package lowered.com.airbnb.lottie;
 
-/** com.airbnb.lottie.c */
+/** L.java (com.airbnb.lottie.c) */
 public final class c {
     public static boolean a;
     public static boolean b;
@@ -144,7 +144,7 @@ public final class c {
                     o0 = api.com.airbnb.lottie.c.j;
                     if (o0 != null) { block = 11; continue; }
                 case 1:
-                    o1 = api.V5.g.class;
+                    o1 = api.V5.NetworkCache.class;
                     bridge.Runtime.lock(o1);
                 case 2:
                     try {
@@ -156,7 +156,7 @@ public final class c {
                     }
                 case 3:
                     try {
-                        o0 = api.V5.g.$allocate();
+                        o0 = api.V5.NetworkCache.$allocate();
                         o2 = api.com.airbnb.lottie.c.h;
                         if (o2 == null) { block = 5; continue; }
                     } catch (Throwable error) {
@@ -180,7 +180,7 @@ public final class c {
                     }
                 case 6:
                     try {
-                        ((api.V5.g) o0).$init(o2);
+                        ((api.V5.NetworkCache) o0).$init(o2);
                         api.com.airbnb.lottie.c.j = o0;
                         block = 8; continue;
                     } catch (Throwable error) {
@@ -229,7 +229,7 @@ public final class c {
                     o0 = api.com.airbnb.lottie.c.i;
                     if (o0 != null) { block = 11; continue; }
                 case 1:
-                    o1 = api.V5.h.class;
+                    o1 = api.V5.NetworkFetcher.class;
                     bridge.Runtime.lock(o1);
                 case 2:
                     try {
@@ -241,7 +241,7 @@ public final class c {
                     }
                 case 3:
                     try {
-                        o0 = api.V5.h.$allocate();
+                        o0 = api.V5.NetworkFetcher.$allocate();
                         arg1 = api.com.airbnb.lottie.c.c(arg1);
                         o2 = api.com.airbnb.lottie.c.g;
                         if (o2 == null) { block = 5; continue; }
@@ -258,15 +258,15 @@ public final class c {
                     }
                 case 5:
                     try {
-                        o2 = api.V5.b.$allocate();
-                        ((api.V5.b) o2).$init();
+                        o2 = api.V5.DefaultLottieNetworkFetcher.$allocate();
+                        ((api.V5.DefaultLottieNetworkFetcher) o2).$init();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
                     }
                 case 6:
                     try {
-                        ((api.V5.h) o0).$init(arg1, o2);
+                        ((api.V5.NetworkFetcher) o0).$init(arg1, o2);
                         api.com.airbnb.lottie.c.i = o0;
                         block = 8; continue;
                     } catch (Throwable error) {

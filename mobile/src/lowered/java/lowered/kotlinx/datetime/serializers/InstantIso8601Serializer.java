@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.InstantIso8601Serializer */
+/** InstantSerializers.kt (kotlinx.datetime.serializers.InstantIso8601Serializer) */
 public final class InstantIso8601Serializer {
     /** Lkotlinx/datetime/serializers/InstantIso8601Serializer; */
     public static Object INSTANCE;
@@ -34,18 +34,18 @@ public final class InstantIso8601Serializer {
     }
 
     /** deserialize(Lkotlinx/serialization/encoding/Decoder;)Lkotlinx/datetime/Instant; */
-    public static Object deserialize$2(Object self, Object arg1) throws Throwable {
+    public static Object deserialize2(Object self, Object decoder) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, i2 = 0;
         o0 = "decoder";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(decoder, o0);
         o0 = api.kotlinx.datetime.Instant.Companion;
-        arg1 = ((api.kotlinx.serialization.encoding.Decoder) arg1).decodeString();
+        decoder = ((api.kotlinx.serialization.encoding.Decoder) decoder).decodeString();
         i1 = 0;
         o1 = null;
         i2 = 2;
-        arg1 = api.kotlinx.datetime.Instant$Companion.parse$default(o0, arg1, o1, i2, o1);
-        return arg1;
+        decoder = api.kotlinx.datetime.Instant$Companion.parse$default(o0, decoder, o1, i2, o1);
+        return decoder;
     }
 
     /** getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor; */
@@ -63,14 +63,14 @@ public final class InstantIso8601Serializer {
     }
 
     /** serialize(Lkotlinx/serialization/encoding/Encoder;Lkotlinx/datetime/Instant;)V */
-    public static void serialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void serialize2(Object self, Object encoder, Object value) throws Throwable {
         Object o0 = null;
         o0 = "encoder";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(encoder, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg2 = ((api.kotlinx.datetime.Instant) arg2).$toString();
-        ((api.kotlinx.serialization.encoding.Encoder) arg1).encodeString(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(value, o0);
+        value = ((api.kotlinx.datetime.Instant) value).$toString();
+        ((api.kotlinx.serialization.encoding.Encoder) encoder).encodeString(value);
         return;
     }
 }

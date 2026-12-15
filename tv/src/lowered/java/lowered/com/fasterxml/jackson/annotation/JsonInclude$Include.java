@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonInclude$Include */
+/** JsonInclude.java (com.fasterxml.jackson.annotation.JsonInclude$Include) */
 public final class JsonInclude$Include {
     /** [Lcom/fasterxml/jackson/annotation/JsonInclude$Include; */
     public static Object[] $VALUES;

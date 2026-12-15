@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.AnimBuilder */
+/** NavOptionsBuilder.kt (androidx.navigation.AnimBuilder) */
 public final class AnimBuilder {
     public int enter;
     public int exit;

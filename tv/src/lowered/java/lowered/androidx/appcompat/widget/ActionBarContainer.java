@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionBarContainer */
+/** ActionBarContainer.java (androidx.appcompat.widget.ActionBarContainer) */
 public final class ActionBarContainer {
     /** Landroid/view/View; */
     public Object mActionBarView;

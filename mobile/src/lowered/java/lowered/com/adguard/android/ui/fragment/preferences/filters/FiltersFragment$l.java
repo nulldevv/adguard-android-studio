@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$l */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$l) */
 public final class FiltersFragment$l {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class FiltersFragment$l {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$l) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

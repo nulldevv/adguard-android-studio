@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.MotionController */
+/** MotionController.java (androidx.constraintlayout.motion.widget.MotionController) */
 public final class MotionController {
     public static final int BOUNCE = 4;
     public static final boolean DEBUG = false;
@@ -469,7 +469,7 @@ public final class MotionController {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o2 = "MotionController";
-                    api.io.sentry.android.core.w0.d(o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o1);
                 case 2:
                     o1 = ((api.androidx.constraintlayout.motion.widget.MotionController) self).mMotionPaths;
                     i0 = -i0;

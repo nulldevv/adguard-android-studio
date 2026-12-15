@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.WorkSpec$WorkInfoPojo */
+/** WorkSpec.kt (androidx.work.impl.model.WorkSpec$WorkInfoPojo) */
 public final class WorkSpec$WorkInfoPojo {
     public long backoffDelayDuration;
     /** Landroidx/work/BackoffPolicy; */
@@ -27,57 +27,57 @@ public final class WorkSpec$WorkInfoPojo {
     public Object tags;
 
     /** <init>(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, long arg4, long arg5, long arg6, Object arg7, int arg8, Object arg9, long arg10, long arg11, int arg12, int arg13, long arg14, int arg15, Object arg16, Object arg17) throws Throwable {
+    public static void initialize(Object self, Object id, Object state, Object output, long initialDelay, long intervalDuration, long flexDuration, Object constraints, int runAttemptCount, Object backoffPolicy, long backoffDelayDuration, long lastEnqueueTime, int periodCount, int generation, long nextScheduleTimeOverride, int stopReason, Object tags, Object progress) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         int i1 = 0;
         long l1 = 0L;
         o0 = self;
-        o1 = arg1;
-        o2 = arg2;
-        o3 = arg3;
-        o4 = arg7;
-        o5 = arg9;
-        o6 = arg16;
-        o7 = arg17;
+        o1 = id;
+        o2 = state;
+        o3 = output;
+        o4 = constraints;
+        o5 = backoffPolicy;
+        o6 = tags;
+        o7 = progress;
         o8 = "id";
-        api.kotlin.jvm.internal.p.g(arg1, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(id, o8);
         o8 = "state";
-        api.kotlin.jvm.internal.p.g(arg2, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(state, o8);
         o8 = "output";
-        api.kotlin.jvm.internal.p.g(arg3, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(output, o8);
         o8 = "constraints";
-        api.kotlin.jvm.internal.p.g(o4, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o4, o8);
         o8 = "backoffPolicy";
-        api.kotlin.jvm.internal.p.g(o5, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o8);
         o8 = "tags";
-        api.kotlin.jvm.internal.p.g(o6, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o8);
         o8 = "progress";
-        api.kotlin.jvm.internal.p.g(o7, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o8);
         ((api.java.lang.Object) self).$init();
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).id = o1;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).state = o2;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).output = o3;
-        l1 = arg4;
+        l1 = initialDelay;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).initialDelay = l1;
-        l1 = arg5;
+        l1 = intervalDuration;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).intervalDuration = l1;
-        l1 = arg6;
+        l1 = flexDuration;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).flexDuration = l1;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).constraints = o4;
-        i1 = arg8;
+        i1 = runAttemptCount;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).runAttemptCount = i1;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).backoffPolicy = o5;
-        l1 = arg10;
+        l1 = backoffDelayDuration;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).backoffDelayDuration = l1;
-        l1 = arg11;
+        l1 = lastEnqueueTime;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).lastEnqueueTime = l1;
-        i1 = arg12;
+        i1 = periodCount;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).periodCount = i1;
-        i1 = arg13;
+        i1 = generation;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).generation = i1;
-        l1 = arg14;
+        l1 = nextScheduleTimeOverride;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).nextScheduleTimeOverride = l1;
-        i1 = arg15;
+        i1 = stopReason;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).stopReason = i1;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).tags = o6;
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).progress = o7;
@@ -530,48 +530,48 @@ public final class WorkSpec$WorkInfoPojo {
     }
 
     /** copy(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)Landroidx/work/impl/model/WorkSpec$WorkInfoPojo; */
-    public static Object copy(Object self, Object arg1, Object arg2, Object arg3, long arg4, long arg5, long arg6, Object arg7, int arg8, Object arg9, long arg10, long arg11, int arg12, int arg13, long arg14, int arg15, Object arg16, Object arg17) throws Throwable {
+    public static Object copy(Object self, Object id, Object state, Object output, long initialDelay, long intervalDuration, long flexDuration, Object constraints, int runAttemptCount, Object backoffPolicy, long backoffDelayDuration, long lastEnqueueTime, int periodCount, int generation, long nextScheduleTimeOverride, int stopReason, Object tags, Object progress) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o10 = null, o12 = null, o22 = null, o23 = null, o24 = null, o25 = null;
         int i11 = 0, i17 = 0, i18 = 0, i21 = 0;
         long l4 = 0L, l6 = 0L, l8 = 0L, l13 = 0L, l15 = 0L, l19 = 0L;
-        o1 = arg1;
-        o2 = arg2;
-        o3 = arg3;
-        l4 = arg4;
-        l6 = arg5;
-        l8 = arg6;
-        o10 = arg7;
-        i11 = arg8;
-        o12 = arg9;
-        l13 = arg10;
-        l15 = arg11;
-        i17 = arg12;
-        i18 = arg13;
-        l19 = arg14;
-        i21 = arg15;
-        o22 = arg16;
-        o23 = arg17;
+        o1 = id;
+        o2 = state;
+        o3 = output;
+        l4 = initialDelay;
+        l6 = intervalDuration;
+        l8 = flexDuration;
+        o10 = constraints;
+        i11 = runAttemptCount;
+        o12 = backoffPolicy;
+        l13 = backoffDelayDuration;
+        l15 = lastEnqueueTime;
+        i17 = periodCount;
+        i18 = generation;
+        l19 = nextScheduleTimeOverride;
+        i21 = stopReason;
+        o22 = tags;
+        o23 = progress;
         o0 = "id";
         o24 = o1;
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "state";
-        o1 = arg2;
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        o1 = state;
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "output";
-        o1 = arg3;
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        o1 = output;
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "constraints";
-        o1 = arg7;
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        o1 = constraints;
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "backoffPolicy";
-        o1 = arg9;
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        o1 = backoffPolicy;
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "tags";
-        o1 = arg16;
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        o1 = tags;
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "progress";
-        o1 = arg17;
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        o1 = progress;
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o25 = api.androidx.work.impl.model.WorkSpec$WorkInfoPojo.$allocate();
         o0 = o25;
         o1 = o24;
@@ -580,7 +580,7 @@ public final class WorkSpec$WorkInfoPojo {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         long l3 = 0L, l5 = 0L;
@@ -589,127 +589,127 @@ public final class WorkSpec$WorkInfoPojo {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.work.impl.model.WorkSpec$WorkInfoPojo ? 1 : 0);
+                    i1 = (other instanceof api.androidx.work.impl.model.WorkSpec$WorkInfoPojo ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     return i2;
                 case 4:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.work.impl.model.WorkSpec$WorkInfoPojo.class);
+                    other = bridge.Runtime.cast(other, api.androidx.work.impl.model.WorkSpec$WorkInfoPojo.class);
                     o1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).id;
-                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).id;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).id;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o3);
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
                     o1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).state;
-                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).state;
+                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).state;
                     if (o1 == o3) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
                     o1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).output;
-                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).output;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).output;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o3);
                     if (i1 != 0) { block = 10; continue; }
                 case 9:
                     return i2;
                 case 10:
                     l3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).initialDelay;
-                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).initialDelay;
+                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).initialDelay;
                     i1 = Long.compare(l3, l5);
                     if (i1 == 0) { block = 12; continue; }
                 case 11:
                     return i2;
                 case 12:
                     l3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).intervalDuration;
-                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).intervalDuration;
+                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).intervalDuration;
                     i1 = Long.compare(l3, l5);
                     if (i1 == 0) { block = 14; continue; }
                 case 13:
                     return i2;
                 case 14:
                     l3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).flexDuration;
-                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).flexDuration;
+                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).flexDuration;
                     i1 = Long.compare(l3, l5);
                     if (i1 == 0) { block = 16; continue; }
                 case 15:
                     return i2;
                 case 16:
                     o1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).constraints;
-                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).constraints;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).constraints;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o3);
                     if (i1 != 0) { block = 18; continue; }
                 case 17:
                     return i2;
                 case 18:
                     i1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).runAttemptCount;
-                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).runAttemptCount;
+                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).runAttemptCount;
                     if (i1 == i3) { block = 20; continue; }
                 case 19:
                     return i2;
                 case 20:
                     o1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).backoffPolicy;
-                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).backoffPolicy;
+                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).backoffPolicy;
                     if (o1 == o3) { block = 22; continue; }
                 case 21:
                     return i2;
                 case 22:
                     l3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).backoffDelayDuration;
-                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).backoffDelayDuration;
+                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).backoffDelayDuration;
                     i1 = Long.compare(l3, l5);
                     if (i1 == 0) { block = 24; continue; }
                 case 23:
                     return i2;
                 case 24:
                     l3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).lastEnqueueTime;
-                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).lastEnqueueTime;
+                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).lastEnqueueTime;
                     i1 = Long.compare(l3, l5);
                     if (i1 == 0) { block = 26; continue; }
                 case 25:
                     return i2;
                 case 26:
                     i1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).periodCount;
-                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).periodCount;
+                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).periodCount;
                     if (i1 == i3) { block = 28; continue; }
                 case 27:
                     return i2;
                 case 28:
                     i1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).generation;
-                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).generation;
+                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).generation;
                     if (i1 == i3) { block = 30; continue; }
                 case 29:
                     return i2;
                 case 30:
                     l3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).nextScheduleTimeOverride;
-                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).nextScheduleTimeOverride;
+                    l5 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).nextScheduleTimeOverride;
                     i1 = Long.compare(l3, l5);
                     if (i1 == 0) { block = 32; continue; }
                 case 31:
                     return i2;
                 case 32:
                     i1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).stopReason;
-                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).stopReason;
+                    i3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).stopReason;
                     if (i1 == i3) { block = 34; continue; }
                 case 33:
                     return i2;
                 case 34:
                     o1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).tags;
-                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).tags;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    o3 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).tags;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o3);
                     if (i1 != 0) { block = 36; continue; }
                 case 35:
                     return i2;
                 case 36:
                     o1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).progress;
-                    arg1 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) arg1).progress;
-                    iA1 = api.kotlin.jvm.internal.p.b(o1, arg1);
+                    other = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) other).progress;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o1, other);
                     if (iA1 != 0) { block = 38; continue; }
                 case 37:
                     return i2;
@@ -973,7 +973,7 @@ public final class WorkSpec$WorkInfoPojo {
     public static void setBackoffPolicy(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) self).backoffPolicy = arg1;
         return;
     }
@@ -1102,14 +1102,14 @@ public final class WorkSpec$WorkInfoPojo {
                     o2 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).id;
                     o3 = api.java.util.UUID.fromString(o2);
                     o2 = "fromString(id)";
-                    api.kotlin.jvm.internal.p.f(o3, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o2);
                     o4 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).state;
                     o5 = api.java.util.HashSet.$allocate();
                     o2 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).tags;
                     ((api.java.util.HashSet) o5).$init(o2);
                     o6 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).output;
                     o2 = "progress";
-                    api.kotlin.jvm.internal.p.f(o7, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o2);
                     i8 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).runAttemptCount;
                     i9 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).generation;
                     o10 = ((api.androidx.work.impl.model.WorkSpec$WorkInfoPojo) o0).constraints;

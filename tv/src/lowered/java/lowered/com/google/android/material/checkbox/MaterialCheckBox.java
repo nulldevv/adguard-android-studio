@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.checkbox;
 
-/** com.google.android.material.checkbox.MaterialCheckBox */
+/** MaterialCheckBox.java (com.google.android.material.checkbox.MaterialCheckBox) */
 public final class MaterialCheckBox {
     /** [[I */
     public static int[][] CHECKBOX_STATES;

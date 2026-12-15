@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.DatePeriodIso8601Serializer */
+/** DateTimePeriodSerializers.kt (kotlinx.datetime.serializers.DatePeriodIso8601Serializer) */
 public final class DatePeriodIso8601Serializer {
     /** Lkotlinx/datetime/serializers/DatePeriodIso8601Serializer; */
     public static Object INSTANCE;
@@ -34,7 +34,7 @@ public final class DatePeriodIso8601Serializer {
     }
 
     /** deserialize(Lkotlinx/serialization/encoding/Decoder;)Lkotlinx/datetime/DatePeriod; */
-    public static Object deserialize$2(Object self, Object arg1) throws Throwable {
+    public static Object deserialize2(Object self, Object decoder) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -42,24 +42,24 @@ public final class DatePeriodIso8601Serializer {
             switch (block) {
                 case 0:
                     o0 = "decoder";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(decoder, o0);
                     o0 = api.kotlinx.datetime.DateTimePeriod.Companion;
-                    arg1 = ((api.kotlinx.serialization.encoding.Decoder) arg1).decodeString();
-                    arg1 = ((api.kotlinx.datetime.DateTimePeriod$Companion) o0).parse(arg1);
-                    i0 = (arg1 instanceof api.kotlinx.datetime.DatePeriod ? 1 : 0);
+                    decoder = ((api.kotlinx.serialization.encoding.Decoder) decoder).decodeString();
+                    decoder = ((api.kotlinx.datetime.DateTimePeriod$Companion) o0).parse(decoder);
+                    i0 = (decoder instanceof api.kotlinx.datetime.DatePeriod ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.DatePeriod.class);
-                    return arg1;
+                    decoder = bridge.Runtime.cast(decoder, api.kotlinx.datetime.DatePeriod.class);
+                    return decoder;
                 case 2:
                     o0 = api.kotlinx.serialization.SerializationException.$allocate();
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
-                    ((api.java.lang.StringBuilder) o1).append$2(arg1);
-                    arg1 = " is not a date-based period";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.kotlinx.serialization.SerializationException) o0).$init(arg1);
+                    ((api.java.lang.StringBuilder) o1).append$2(decoder);
+                    decoder = " is not a date-based period";
+                    ((api.java.lang.StringBuilder) o1).append(decoder);
+                    decoder = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.kotlinx.serialization.SerializationException) o0).$init(decoder);
                     throw (Throwable) o0;
             }
         }
@@ -80,14 +80,14 @@ public final class DatePeriodIso8601Serializer {
     }
 
     /** serialize(Lkotlinx/serialization/encoding/Encoder;Lkotlinx/datetime/DatePeriod;)V */
-    public static void serialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void serialize2(Object self, Object encoder, Object value) throws Throwable {
         Object o0 = null;
         o0 = "encoder";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(encoder, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg2 = ((api.kotlinx.datetime.DateTimePeriod) arg2).$toString();
-        ((api.kotlinx.serialization.encoding.Encoder) arg1).encodeString(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(value, o0);
+        value = ((api.kotlinx.datetime.DateTimePeriod) value).$toString();
+        ((api.kotlinx.serialization.encoding.Encoder) encoder).encodeString(value);
         return;
     }
 }

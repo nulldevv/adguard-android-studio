@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.ActivityNavigator */
+/** ActivityNavigator.kt (androidx.navigation.ActivityNavigator) */
 public final class ActivityNavigator {
     /** Landroidx/navigation/ActivityNavigator$Companion; */
     public static Object Companion;
@@ -27,7 +27,7 @@ public final class ActivityNavigator {
     }
 
     /** <init>(Landroid/content/Context;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -35,17 +35,17 @@ public final class ActivityNavigator {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     ((api.androidx.navigation.Navigator) self).$init();
-                    ((api.androidx.navigation.ActivityNavigator) self).context = arg1;
+                    ((api.androidx.navigation.ActivityNavigator) self).context = context;
                     o0 = api.androidx.navigation.ActivityNavigator$hostActivity$1.INSTANCE;
-                    arg1 = api.U7.k.i(arg1, o0);
-                    arg1 = ((api.U7.h) arg1).iterator();
+                    context = api.U7.k.i(context, o0);
+                    context = ((api.U7.Sequence) context).iterator();
                 case 1:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) context).hasNext();
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) context).next();
                     o1 = o0;
                     o1 = bridge.Runtime.cast(o1, api.android.content.Context.class);
                     i1 = (o1 instanceof api.android.app.Activity ? 1 : 0);
@@ -94,7 +94,7 @@ public final class ActivityNavigator {
     }
 
     /** navigate(Landroidx/navigation/ActivityNavigator$Destination;Landroid/os/Bundle;Landroidx/navigation/NavOptions;Landroidx/navigation/Navigator$Extras;)Landroidx/navigation/NavDestination; */
-    public static Object navigate(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static Object navigate(Object self, Object destination, Object args, Object navOptions, Object navigatorExtras) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null, o8 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, iA1 = 0, iA2 = 0, iA3 = 0, iA4 = 0;
         int block = 0;
@@ -102,17 +102,17 @@ public final class ActivityNavigator {
             switch (block) {
                 case 0:
                     o0 = "destination";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.androidx.navigation.ActivityNavigator$Destination) arg1).getIntent();
+                    api.kotlin.jvm.internal.Intrinsics.f(destination, o0);
+                    o0 = ((api.androidx.navigation.ActivityNavigator$Destination) destination).getIntent();
                     if (o0 == null) { block = 45; continue; }
                 case 1:
                     o0 = api.android.content.Intent.$allocate();
-                    o1 = ((api.androidx.navigation.ActivityNavigator$Destination) arg1).getIntent();
+                    o1 = ((api.androidx.navigation.ActivityNavigator$Destination) destination).getIntent();
                     ((api.android.content.Intent) o0).$init$2(o1);
-                    if (arg2 == null) { block = 11; continue; }
+                    if (args == null) { block = 11; continue; }
                 case 2:
-                    ((api.android.content.Intent) o0).putExtras(arg2);
-                    o1 = ((api.androidx.navigation.ActivityNavigator$Destination) arg1).getDataPattern();
+                    ((api.android.content.Intent) o0).putExtras(args);
+                    o1 = ((api.androidx.navigation.ActivityNavigator$Destination) destination).getDataPattern();
                     if (o1 == null) { block = 11; continue; }
                 case 3:
                     i2 = ((api.java.lang.CharSequence) o1).length();
@@ -131,42 +131,42 @@ public final class ActivityNavigator {
                 case 7:
                     i4 = 1;
                     o4 = ((api.java.util.regex.Matcher) o3).group(i4);
-                    i5 = ((api.android.os.BaseBundle) arg2).containsKey(o4);
+                    i5 = ((api.android.os.BaseBundle) args).containsKey(o4);
                     if (i5 == 0) { block = 9; continue; }
                 case 8:
                     o5 = "";
                     ((api.java.util.regex.Matcher) o3).appendReplacement(o2, o5);
-                    o4 = ((api.android.os.BaseBundle) arg2).get(o4);
+                    o4 = ((api.android.os.BaseBundle) args).get(o4);
                     o4 = api.java.lang.String.valueOf(o4);
                     o4 = api.android.net.Uri.encode(o4);
                     ((api.java.lang.StringBuffer) o2).append(o4);
                     block = 6; continue;
                 case 9:
-                    arg1 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg3 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg3).$init();
-                    arg4 = "Could not find ";
-                    ((api.java.lang.StringBuilder) arg3).append(arg4);
-                    ((api.java.lang.StringBuilder) arg3).append(o4);
-                    arg4 = " in ";
-                    ((api.java.lang.StringBuilder) arg3).append(arg4);
-                    ((api.java.lang.StringBuilder) arg3).append$2(arg2);
-                    arg2 = " to fill data pattern ";
-                    ((api.java.lang.StringBuilder) arg3).append(arg2);
-                    ((api.java.lang.StringBuilder) arg3).append(o1);
-                    arg2 = ((api.java.lang.StringBuilder) arg3).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    destination = api.java.lang.IllegalArgumentException.$allocate();
+                    navOptions = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) navOptions).$init();
+                    navigatorExtras = "Could not find ";
+                    ((api.java.lang.StringBuilder) navOptions).append(navigatorExtras);
+                    ((api.java.lang.StringBuilder) navOptions).append(o4);
+                    navigatorExtras = " in ";
+                    ((api.java.lang.StringBuilder) navOptions).append(navigatorExtras);
+                    ((api.java.lang.StringBuilder) navOptions).append$2(args);
+                    args = " to fill data pattern ";
+                    ((api.java.lang.StringBuilder) navOptions).append(args);
+                    ((api.java.lang.StringBuilder) navOptions).append(o1);
+                    args = ((api.java.lang.StringBuilder) navOptions).$toString();
+                    ((api.java.lang.IllegalArgumentException) destination).$init(args);
+                    throw (Throwable) destination;
                 case 10:
                     ((api.java.util.regex.Matcher) o3).appendTail(o2);
-                    arg2 = ((api.java.lang.StringBuffer) o2).$toString();
-                    arg2 = api.android.net.Uri.parse(arg2);
-                    ((api.android.content.Intent) o0).setData(arg2);
+                    args = ((api.java.lang.StringBuffer) o2).$toString();
+                    args = api.android.net.Uri.parse(args);
+                    ((api.android.content.Intent) o0).setData(args);
                 case 11:
-                    iA2 = (arg4 instanceof api.androidx.navigation.ActivityNavigator$Extras ? 1 : 0);
+                    iA2 = (navigatorExtras instanceof api.androidx.navigation.ActivityNavigator$Extras ? 1 : 0);
                     if (iA2 == 0) { block = 13; continue; }
                 case 12:
-                    o1 = arg4;
+                    o1 = navigatorExtras;
                     o1 = bridge.Runtime.cast(o1, api.androidx.navigation.ActivityNavigator$Extras.class);
                     i1 = ((api.androidx.navigation.ActivityNavigator$Extras) o1).getFlags();
                     ((api.android.content.Intent) o0).addFlags(i1);
@@ -177,9 +177,9 @@ public final class ActivityNavigator {
                     i1 = 0x10000000;
                     ((api.android.content.Intent) o0).addFlags(i1);
                 case 15:
-                    if (arg3 == null) { block = 18; continue; }
+                    if (navOptions == null) { block = 18; continue; }
                 case 16:
-                    i1 = ((api.androidx.navigation.NavOptions) arg3).shouldLaunchSingleTop();
+                    i1 = ((api.androidx.navigation.NavOptions) navOptions).shouldLaunchSingleTop();
                     if (i1 == 0) { block = 18; continue; }
                 case 17:
                     i1 = 0x20000000;
@@ -200,26 +200,26 @@ public final class ActivityNavigator {
                     o4 = "android-support-navigation:ActivityNavigator:source";
                     ((api.android.content.Intent) o0).putExtra$2(o4, i1);
                 case 22:
-                    i1 = ((api.androidx.navigation.NavDestination) arg1).getId();
+                    i1 = ((api.androidx.navigation.NavDestination) destination).getId();
                     ((api.android.content.Intent) o0).putExtra$2(o2, i1);
                     o1 = ((api.androidx.navigation.ActivityNavigator) self).context;
                     o1 = ((api.android.content.Context) o1).getResources();
                     o2 = "ActivityNavigator";
                     o4 = "animator";
-                    if (arg3 == null) { block = 29; continue; }
+                    if (navOptions == null) { block = 29; continue; }
                 case 23:
-                    i5 = ((api.androidx.navigation.NavOptions) arg3).getPopEnterAnim();
-                    i6 = ((api.androidx.navigation.NavOptions) arg3).getPopExitAnim();
+                    i5 = ((api.androidx.navigation.NavOptions) navOptions).getPopEnterAnim();
+                    i6 = ((api.androidx.navigation.NavOptions) navOptions).getPopExitAnim();
                     if (i5 <= 0) { block = 25; continue; }
                 case 24:
                     o7 = ((api.android.content.res.Resources) o1).getResourceTypeName(i5);
-                    i7 = api.kotlin.jvm.internal.p.a(o7, o4);
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o7, o4);
                     if (i7 != 0) { block = 27; continue; }
                 case 25:
                     if (i6 <= 0) { block = 28; continue; }
                 case 26:
                     o7 = ((api.android.content.res.Resources) o1).getResourceTypeName(i6);
-                    i7 = api.kotlin.jvm.internal.p.a(o7, o4);
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o7, o4);
                     if (i7 == 0) { block = 28; continue; }
                 case 27:
                     o7 = api.java.lang.StringBuilder.$allocate();
@@ -234,9 +234,9 @@ public final class ActivityNavigator {
                     ((api.java.lang.StringBuilder) o7).append(o5);
                     o5 = " when launching ";
                     ((api.java.lang.StringBuilder) o7).append(o5);
-                    ((api.java.lang.StringBuilder) o7).append$2(arg1);
+                    ((api.java.lang.StringBuilder) o7).append$2(destination);
                     o5 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.f(o2, o5);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o2, o5);
                     block = 29; continue;
                 case 28:
                     o7 = "android-support-navigation:ActivityNavigator:popEnterAnim";
@@ -246,56 +246,56 @@ public final class ActivityNavigator {
                 case 29:
                     if (iA2 == 0) { block = 33; continue; }
                 case 30:
-                    arg4 = bridge.Runtime.cast(arg4, api.androidx.navigation.ActivityNavigator$Extras.class);
-                    arg2 = ((api.androidx.navigation.ActivityNavigator$Extras) arg4).getActivityOptions();
-                    if (arg2 == null) { block = 32; continue; }
+                    navigatorExtras = bridge.Runtime.cast(navigatorExtras, api.androidx.navigation.ActivityNavigator$Extras.class);
+                    args = ((api.androidx.navigation.ActivityNavigator$Extras) navigatorExtras).getActivityOptions();
+                    if (args == null) { block = 32; continue; }
                 case 31:
-                    arg4 = ((api.androidx.navigation.ActivityNavigator) self).context;
-                    arg2 = ((api.androidx.core.app.ActivityOptionsCompat) arg2).toBundle();
-                    api.androidx.core.content.ContextCompat.startActivity(arg4, o0, arg2);
+                    navigatorExtras = ((api.androidx.navigation.ActivityNavigator) self).context;
+                    args = ((api.androidx.core.app.ActivityOptionsCompat) args).toBundle();
+                    api.androidx.core.content.ContextCompat.startActivity(navigatorExtras, o0, args);
                     block = 34; continue;
                 case 32:
-                    arg2 = ((api.androidx.navigation.ActivityNavigator) self).context;
-                    ((api.android.content.Context) arg2).startActivity(o0);
+                    args = ((api.androidx.navigation.ActivityNavigator) self).context;
+                    ((api.android.content.Context) args).startActivity(o0);
                     block = 34; continue;
                 case 33:
-                    arg2 = ((api.androidx.navigation.ActivityNavigator) self).context;
-                    ((api.android.content.Context) arg2).startActivity(o0);
+                    args = ((api.androidx.navigation.ActivityNavigator) self).context;
+                    ((api.android.content.Context) args).startActivity(o0);
                 case 34:
-                    if (arg3 == null) { block = 44; continue; }
+                    if (navOptions == null) { block = 44; continue; }
                 case 35:
-                    arg2 = ((api.androidx.navigation.ActivityNavigator) self).hostActivity;
-                    if (arg2 == null) { block = 44; continue; }
+                    args = ((api.androidx.navigation.ActivityNavigator) self).hostActivity;
+                    if (args == null) { block = 44; continue; }
                 case 36:
-                    iA2 = ((api.androidx.navigation.NavOptions) arg3).getEnterAnim();
-                    iA3 = ((api.androidx.navigation.NavOptions) arg3).getExitAnim();
+                    iA2 = ((api.androidx.navigation.NavOptions) navOptions).getEnterAnim();
+                    iA3 = ((api.androidx.navigation.NavOptions) navOptions).getExitAnim();
                     if (iA2 <= 0) { block = 38; continue; }
                 case 37:
-                    arg4 = ((api.android.content.res.Resources) o1).getResourceTypeName(iA2);
-                    iA4 = api.kotlin.jvm.internal.p.a(arg4, o4);
+                    navigatorExtras = ((api.android.content.res.Resources) o1).getResourceTypeName(iA2);
+                    iA4 = api.kotlin.jvm.internal.Intrinsics.a(navigatorExtras, o4);
                     if (iA4 != 0) { block = 40; continue; }
                 case 38:
                     if (iA3 <= 0) { block = 41; continue; }
                 case 39:
-                    arg4 = ((api.android.content.res.Resources) o1).getResourceTypeName(iA3);
-                    iA4 = api.kotlin.jvm.internal.p.a(arg4, o4);
+                    navigatorExtras = ((api.android.content.res.Resources) o1).getResourceTypeName(iA3);
+                    iA4 = api.kotlin.jvm.internal.Intrinsics.a(navigatorExtras, o4);
                     if (iA4 == 0) { block = 41; continue; }
                 case 40:
-                    arg4 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg4).$init();
+                    navigatorExtras = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) navigatorExtras).$init();
                     o0 = "Activity destinations do not support Animator resource. Ignoring enter resource ";
-                    ((api.java.lang.StringBuilder) arg4).append(o0);
-                    arg2 = ((api.android.content.res.Resources) o1).getResourceName(iA2);
-                    ((api.java.lang.StringBuilder) arg4).append(arg2);
-                    arg2 = " and exit resource ";
-                    ((api.java.lang.StringBuilder) arg4).append(arg2);
-                    arg2 = ((api.android.content.res.Resources) o1).getResourceName(iA3);
-                    ((api.java.lang.StringBuilder) arg4).append(arg2);
-                    arg2 = "when launching ";
-                    ((api.java.lang.StringBuilder) arg4).append(arg2);
-                    ((api.java.lang.StringBuilder) arg4).append$2(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) arg4).$toString();
-                    api.io.sentry.android.core.w0.f(o2, arg1);
+                    ((api.java.lang.StringBuilder) navigatorExtras).append(o0);
+                    args = ((api.android.content.res.Resources) o1).getResourceName(iA2);
+                    ((api.java.lang.StringBuilder) navigatorExtras).append(args);
+                    args = " and exit resource ";
+                    ((api.java.lang.StringBuilder) navigatorExtras).append(args);
+                    args = ((api.android.content.res.Resources) o1).getResourceName(iA3);
+                    ((api.java.lang.StringBuilder) navigatorExtras).append(args);
+                    args = "when launching ";
+                    ((api.java.lang.StringBuilder) navigatorExtras).append(args);
+                    ((api.java.lang.StringBuilder) navigatorExtras).append$2(destination);
+                    destination = ((api.java.lang.StringBuilder) navigatorExtras).$toString();
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o2, destination);
                     block = 44; continue;
                 case 41:
                     if (iA2 >= 0) { block = 43; continue; }
@@ -304,26 +304,26 @@ public final class ActivityNavigator {
                 case 43:
                     iA1 = api.H6.l.c(iA2, i3);
                     iA2 = api.H6.l.c(iA3, i3);
-                    arg3 = ((api.androidx.navigation.ActivityNavigator) self).hostActivity;
-                    ((api.android.app.Activity) arg3).overridePendingTransition(iA1, iA2);
+                    navOptions = ((api.androidx.navigation.ActivityNavigator) self).hostActivity;
+                    ((api.android.app.Activity) navOptions).overridePendingTransition(iA1, iA2);
                 case 44:
                     iA1 = 0;
-                    arg1 = null;
-                    return arg1;
+                    destination = null;
+                    return destination;
                 case 45:
-                    arg2 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg2).$init();
-                    arg3 = "Destination ";
-                    ((api.java.lang.StringBuilder) arg2).append(arg3);
-                    iA1 = ((api.androidx.navigation.NavDestination) arg1).getId();
-                    ((api.java.lang.StringBuilder) arg2).append(iA1);
-                    arg1 = " does not have an Intent set.";
-                    ((api.java.lang.StringBuilder) arg2).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    arg2 = api.java.lang.IllegalStateException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalStateException) arg2).$init(arg1);
-                    throw (Throwable) arg2;
+                    args = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) args).$init();
+                    navOptions = "Destination ";
+                    ((api.java.lang.StringBuilder) args).append(navOptions);
+                    iA1 = ((api.androidx.navigation.NavDestination) destination).getId();
+                    ((api.java.lang.StringBuilder) args).append(iA1);
+                    destination = " does not have an Intent set.";
+                    ((api.java.lang.StringBuilder) args).append(destination);
+                    destination = ((api.java.lang.StringBuilder) args).$toString();
+                    args = api.java.lang.IllegalStateException.$allocate();
+                    destination = ((api.java.lang.Object) destination).$toString();
+                    ((api.java.lang.IllegalStateException) args).$init(destination);
+                    throw (Throwable) args;
             }
         }
     }

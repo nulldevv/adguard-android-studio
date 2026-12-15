@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.TypefaceCompatApi28Impl */
+/** TypefaceCompatApi28Impl.java (androidx.core.graphics.TypefaceCompatApi28Impl) */
 public final class TypefaceCompatApi28Impl {
     public static final String CREATE_FROM_FAMILIES_WITH_DEFAULT_METHOD = "createFromFamiliesWithDefault";
     public static final String DEFAULT_FAMILY = "sans-serif";

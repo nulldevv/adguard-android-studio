@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatProgressBarHelper */
+/** AppCompatProgressBarHelper.java (androidx.appcompat.widget.AppCompatProgressBarHelper) */
 public final class AppCompatProgressBarHelper {
     /** [I */
     public static int[] TINT_ATTRS;

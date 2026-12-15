@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2 */
+/** KotlinNamesAnnotationIntrospector.kt (com.fasterxml.jackson.module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2) */
 public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2 {
     /** Lcom/fasterxml/jackson/module/kotlin/KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$1; */
     public Object $isPossibleSingleString$1;
@@ -10,7 +10,7 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2 {
         int iA1 = 0;
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2) self).$isPossibleSingleString$1 = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -30,7 +30,7 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2 {
             switch (block) {
                 case 0:
                     o0 = "$this$filterOutSingleStringCallables";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
@@ -40,7 +40,7 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2 {
                 case 2:
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o2 = o1;
-                    o2 = bridge.Runtime.cast(o2, api.I6.f.class);
+                    o2 = bridge.Runtime.cast(o2, api.I6.KFunction.class);
                     o3 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2) self).$isPossibleSingleString$1;
                     i2 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$1) o3).invoke(o2);
                     i2 = i2 ^ 1;

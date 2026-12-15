@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.OneTimeWorkRequest$Companion */
+/** OneTimeWorkRequest.kt (androidx.work.OneTimeWorkRequest$Companion) */
 public final class OneTimeWorkRequest$Companion {
 
     /** <init>()V */
@@ -16,19 +16,19 @@ public final class OneTimeWorkRequest$Companion {
     }
 
     /** from(Ljava/lang/Class;)Landroidx/work/OneTimeWorkRequest; */
-    public static Object from(Object self, Object arg1) throws Throwable {
+    public static Object from(Object self, Object workerClass) throws Throwable {
         Object o0 = null;
         o0 = "workerClass";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(workerClass, o0);
         o0 = api.androidx.work.OneTimeWorkRequest$Builder.$allocate();
-        ((api.androidx.work.OneTimeWorkRequest$Builder) o0).$init(arg1);
-        arg1 = ((api.androidx.work.WorkRequest$Builder) o0).build();
-        arg1 = bridge.Runtime.cast(arg1, api.androidx.work.OneTimeWorkRequest.class);
-        return arg1;
+        ((api.androidx.work.OneTimeWorkRequest$Builder) o0).$init(workerClass);
+        workerClass = ((api.androidx.work.WorkRequest$Builder) o0).build();
+        workerClass = bridge.Runtime.cast(workerClass, api.androidx.work.OneTimeWorkRequest.class);
+        return workerClass;
     }
 
     /** from(Ljava/util/List;)Ljava/util/List; */
-    public static Object from$2(Object self, Object arg1) throws Throwable {
+    public static Object from2(Object self, Object workerClasses) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         int block = 0;
@@ -36,17 +36,17 @@ public final class OneTimeWorkRequest$Companion {
             switch (block) {
                 case 0:
                     o0 = "workerClasses";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(workerClasses, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
-                    i1 = api.n6.q.x(arg1, i1);
+                    i1 = api.n6.q.x(workerClasses, i1);
                     ((api.java.util.ArrayList) o0).$init(i1);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    workerClasses = ((api.java.lang.Iterable) workerClasses).iterator();
                 case 1:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) workerClasses).hasNext();
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) workerClasses).next();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Class.class);
                     o2 = api.androidx.work.OneTimeWorkRequest$Builder.$allocate();
                     ((api.androidx.work.OneTimeWorkRequest$Builder) o2).$init(o1);

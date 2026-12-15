@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.UUIDDeserializer */
+/** UUIDDeserializer.java (com.fasterxml.jackson.databind.deser.std.UUIDDeserializer) */
 public final class UUIDDeserializer {
     /** [I */
     public static int[] HEX_DIGITS;

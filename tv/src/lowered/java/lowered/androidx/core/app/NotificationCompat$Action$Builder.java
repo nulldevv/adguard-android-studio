@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$Action$Builder */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$Action$Builder) */
 public final class NotificationCompat$Action$Builder {
     public boolean mAllowGeneratedReplies;
     public boolean mAuthenticationRequired;

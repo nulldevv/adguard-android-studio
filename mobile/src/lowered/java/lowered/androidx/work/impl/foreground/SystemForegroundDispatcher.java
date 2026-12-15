@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.foreground;
 
-/** androidx.work.impl.foreground.SystemForegroundDispatcher */
+/** SystemForegroundDispatcher.java (androidx.work.impl.foreground.SystemForegroundDispatcher) */
 public final class SystemForegroundDispatcher {
     public static final String ACTION_CANCEL_WORK = "ACTION_CANCEL_WORK";
     public static final String ACTION_NOTIFY = "ACTION_NOTIFY";
@@ -441,8 +441,8 @@ public final class SystemForegroundDispatcher {
                 case 3:
                     try {
                         o3 = ((api.java.util.Iterator) o2).next();
-                        o3 = bridge.Runtime.cast(o3, api.P8.n0.class);
-                        ((api.P8.n0) o3).i(o0);
+                        o3 = bridge.Runtime.cast(o3, api.P8.Job$n0.class);
+                        ((api.P8.Job$n0) o3).i(o0);
                         block = 2; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -508,7 +508,7 @@ public final class SystemForegroundDispatcher {
                     try {
                         o0 = ((api.androidx.work.impl.foreground.SystemForegroundDispatcher) self).mTrackedWorkSpecs;
                         o0 = ((api.java.util.Map) o0).remove(arg1);
-                        o0 = bridge.Runtime.cast(o0, api.P8.n0.class);
+                        o0 = bridge.Runtime.cast(o0, api.P8.Job$n0.class);
                         block = 5; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -538,7 +538,7 @@ public final class SystemForegroundDispatcher {
                     }
                 case 6:
                     try {
-                        ((api.P8.n0) o0).i(o1);
+                        ((api.P8.Job$n0) o0).i(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;

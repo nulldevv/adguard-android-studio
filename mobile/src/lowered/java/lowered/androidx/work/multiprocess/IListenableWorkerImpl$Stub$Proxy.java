@@ -1,6 +1,6 @@
 package lowered.androidx.work.multiprocess;
 
-/** androidx.work.multiprocess.IListenableWorkerImpl$Stub$Proxy */
+/** IListenableWorkerImpl.java (androidx.work.multiprocess.IListenableWorkerImpl$Stub$Proxy) */
 public final class IListenableWorkerImpl$Stub$Proxy {
     /** Landroid/os/IBinder; */
     public Object mRemote;

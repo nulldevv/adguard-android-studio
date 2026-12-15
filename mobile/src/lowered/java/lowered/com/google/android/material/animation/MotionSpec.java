@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.animation;
 
-/** com.google.android.material.animation.MotionSpec */
+/** MotionSpec.java (com.google.android.material.animation.MotionSpec) */
 public final class MotionSpec {
     public static final String TAG = "MotionSpec";
     /** Landroidx/collection/SimpleArrayMap; */
@@ -175,7 +175,7 @@ public final class MotionSpec {
                     ((api.java.lang.StringBuilder) o1).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o1 = "MotionSpec";
-                    api.io.sentry.android.core.w0.g(o1, oA1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o1, oA1, arg1);
                     return o0;
             }
         }

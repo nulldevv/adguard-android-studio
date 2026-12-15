@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.JobIntentService$CommandProcessor */
+/** JobIntentService.java (androidx.core.app.JobIntentService$CommandProcessor) */
 public final class JobIntentService$CommandProcessor {
     /** Landroidx/core/app/JobIntentService; */
     public Object this$0;

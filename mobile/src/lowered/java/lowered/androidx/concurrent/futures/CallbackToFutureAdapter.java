@@ -1,6 +1,6 @@
 package lowered.androidx.concurrent.futures;
 
-/** androidx.concurrent.futures.CallbackToFutureAdapter */
+/** CallbackToFutureAdapter.java (androidx.concurrent.futures.CallbackToFutureAdapter) */
 public final class CallbackToFutureAdapter {
 
     /** <init>()V */

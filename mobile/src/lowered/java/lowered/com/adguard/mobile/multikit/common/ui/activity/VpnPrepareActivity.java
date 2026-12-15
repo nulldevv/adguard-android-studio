@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.activity;
 
-/** com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity */
+/** VpnPrepareActivity.kt (com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) */
 public final class VpnPrepareActivity {
     /** Lcom/adguard/mobile/multikit/common/ui/activity/VpnPrepareActivity$a; */
     public static Object k;
@@ -9,9 +9,9 @@ public final class VpnPrepareActivity {
     /** Le7/g; */
     public Object e;
     /** Le7/g; */
-    public Object i;
+    public Object bus;
     /** Landroidx/activity/result/ActivityResultLauncher; */
-    public Object j;
+    public Object activityLauncher;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -22,12 +22,12 @@ public final class VpnPrepareActivity {
         o1 = null;
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$a) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity.k = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity.l = o0;
         return;
     }
@@ -37,32 +37,32 @@ public final class VpnPrepareActivity {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
         ((api.androidx.activity.ComponentActivity) self).$init();
-        o0 = api.v3.c.$allocate();
+        o0 = api.v3.ActivityExtensions.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.v3.c) o0).$init(o1);
+        ((api.v3.ActivityExtensions) o0).$init(o1);
         o2 = api.androidx.lifecycle.ViewModelLazy.$allocate();
-        o3 = api.s4.c.class;
-        o3 = api.kotlin.jvm.internal.H.b(o3);
-        o4 = api.v3.a.$allocate();
-        ((api.v3.a) o4).$init(self);
-        o5 = api.v3.b.$allocate();
-        ((api.v3.b) o5).$init(o1, self);
+        o3 = api.s4.VpnPrepareViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
+        o4 = api.v3.ActivityViewModelLazy$a.$allocate();
+        ((api.v3.ActivityViewModelLazy$a) o4).$init(self);
+        o5 = api.v3.ActivityViewModelLazy$b.$allocate();
+        ((api.v3.ActivityViewModelLazy$b) o5).$init(o1, self);
         ((api.androidx.lifecycle.ViewModelLazy) o2).$init(o3, o4, o0, o5);
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).e = o2;
         o0 = api.v3.d.a;
         o0 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$d.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$d) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).i = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).bus = o0;
         o0 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$b.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$b) o0).$init();
         o1 = api.s4.b.$allocate();
         ((api.s4.b) o1).$init(self);
         o0 = ((api.androidx.activity.ComponentActivity) self).registerForActivityResult(o0, o1);
         o1 = "registerForActivityResult(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
-        ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).j = o0;
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
+        ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).activityLauncher = o0;
         return;
     }
 
@@ -83,20 +83,20 @@ public final class VpnPrepareActivity {
     public static void o(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$c.$allocate();
-        api.kotlin.jvm.internal.p.d(arg2);
+        api.kotlin.jvm.internal.Intrinsics.d(arg2);
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$c) o0).$init(arg2);
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) arg1).p(o0);
         return;
     }
 
     /** q()Lm3/e; */
-    public static Object q(Object self) throws Throwable {
+    public static Object getBus(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).i;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.m3.e.class);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).bus;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.m3.Bus$e.class);
         return o0;
     }
 
@@ -110,8 +110,8 @@ public final class VpnPrepareActivity {
             switch (block) {
                 case 0:
                     ((api.android.app.Activity) self).$parent$onStart();
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).r();
-                    i0 = ((api.s4.c) o0).a();
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).getVm();
+                    i0 = ((api.s4.VpnPrepareViewModel) o0).a();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return;
@@ -146,11 +146,11 @@ public final class VpnPrepareActivity {
                     try {
                         o1 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity.l;
                         o2 = "Showing the VPN preparation dialog";
-                        ((api.C3.a) o1).info(o2);
-                        o1 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).j;
+                        ((api.C3.AsyncLoggerDecorator) o1).info(o2);
+                        o1 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).activityLauncher;
                         ((api.androidx.activity.result.ActivityResultLauncher) o1).launch(o0);
-                        o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).r();
-                        ((api.s4.c) o0).b();
+                        o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).getVm();
+                        ((api.s4.VpnPrepareViewModel) o0).b();
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 4; continue;
@@ -160,7 +160,7 @@ public final class VpnPrepareActivity {
                 case 7:
                     o1 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity.l;
                     o2 = "Error while preparing the VpnService";
-                    ((api.C3.a) o1).error(o2, o0);
+                    ((api.C3.AsyncLoggerDecorator) o1).error(o2, o0);
                     o1 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$c.$allocate();
                     o2 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$c$a$a.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$c$a$a) o2).$init(o0);
@@ -180,10 +180,10 @@ public final class VpnPrepareActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).q();
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).getBus();
                     o1 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$c.class;
-                    o1 = api.kotlin.jvm.internal.H.b(o1);
-                    ((api.m3.e) o0).a(o1, arg1);
+                    o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+                    ((api.m3.Bus$e) o0).a(o1, arg1);
                     iA1 = ((api.android.app.Activity) self).isTaskRoot();
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
@@ -198,11 +198,11 @@ public final class VpnPrepareActivity {
     }
 
     /** r()Ls4/c; */
-    public static Object r(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity) self).e;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.s4.c.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.s4.VpnPrepareViewModel.class);
         return o0;
     }
 }

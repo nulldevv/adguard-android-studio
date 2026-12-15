@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.StdValueInstantiator */
+/** StdValueInstantiator.java (com.fasterxml.jackson.databind.deser.std.StdValueInstantiator) */
 public final class StdValueInstantiator {
     public static final long serialVersionUID = 1L;
     /** [Lcom/fasterxml/jackson/databind/deser/SettableBeanProperty; */

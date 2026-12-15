@@ -1,6 +1,6 @@
 package lowered.h7;
 
-/** h7.p */
+/** javaLoading.kt (h7.p) */
 public final class p {
 
     /** a(Lh7/r;)Z */
@@ -43,9 +43,9 @@ public final class p {
                     o0 = ((api.h7.g) o0).d();
                     if (o0 == null) { block = 11; continue; }
                 case 9:
-                    o0 = ((api.q7.c) o0).b();
+                    o0 = ((api.q7.FqName) o0).b();
                     o1 = "java.lang.Object";
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 11; continue; }
                 case 10:
                     iA0 = 1;
@@ -64,7 +64,7 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = ((api.h7.t) arg1).getName();
-                    o0 = ((api.q7.f) o0).e();
+                    o0 = ((api.q7.Name) o0).e();
                     i1 = ((api.java.lang.String) o0).$hashCode();
                     i2 = -1776922004;
                     if (i1 == i2) { block = 9; continue; }
@@ -117,7 +117,7 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.h7.q) arg1).P();
                     i0 = ((api.h7.g) o0).H();
                     if (i0 == 0) { block = 4; continue; }

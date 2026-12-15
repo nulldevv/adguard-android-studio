@@ -21,7 +21,7 @@ public final class SimpleSocketServer {
         int i0 = 0;
         ((api.java.lang.Thread) self).$init();
         o0 = api.ch.qos.logback.classic.net.SimpleSocketServer.class;
-        o0 = api.r8.d.i(o0);
+        o0 = api.r8.LoggerFactory.i(o0);
         ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger = o0;
         i0 = 0;
         o0 = null;
@@ -69,7 +69,7 @@ public final class SimpleSocketServer {
                 case 3:
                     i0 = 1;
                     arg2 = ((Object[]) arg2)[i0];
-                    o0 = api.r8.d.h();
+                    o0 = api.r8.LoggerFactory.h();
                     o0 = bridge.Runtime.cast(o0, api.ch.qos.logback.classic.LoggerContext.class);
                     api.ch.qos.logback.classic.net.SimpleSocketServer.configureLC(o0, arg2);
                     arg2 = api.ch.qos.logback.classic.net.SimpleSocketServer.$allocate();
@@ -183,7 +183,7 @@ public final class SimpleSocketServer {
                     try {
                         o2 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                         o3 = "Failed to close serverSocket";
-                        ((api.r8.c) o2).error(o3, o0);
+                        ((api.r8.Logger) o2).error(o3, o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -196,7 +196,7 @@ public final class SimpleSocketServer {
                 case 9:
                     o0 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                     o1 = "closing this server";
-                    ((api.r8.c) o0).info(o1);
+                    ((api.r8.Logger) o0).info(o1);
                     o0 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).socketNodeList;
                     bridge.Runtime.lock(o0);
                 case 10:
@@ -247,7 +247,7 @@ public final class SimpleSocketServer {
                 case 16:
                     o0 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                     o1 = "Was expecting a 0-sized socketNodeList after server shutdown";
-                    ((api.r8.c) o0).warn(o1);
+                    ((api.r8.Logger) o0).warn(o1);
                 case 17:
                     return;
                 case 18:
@@ -334,7 +334,7 @@ public final class SimpleSocketServer {
                         i3 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).port;
                         ((api.java.lang.StringBuilder) o2).append(i3);
                         o2 = ((api.java.lang.StringBuilder) o2).$toString();
-                        ((api.r8.c) o1).info(o2);
+                        ((api.r8.Logger) o1).info(o2);
                         o1 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).getServerSocketFactory();
                         i2 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).port;
                         o1 = ((api.javax.net.ServerSocketFactory) o1).createServerSocket(i2);
@@ -361,7 +361,7 @@ public final class SimpleSocketServer {
                     try {
                         o1 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                         o2 = "Waiting to accept a new client.";
-                        ((api.r8.c) o1).info(o2);
+                        ((api.r8.Logger) o1).info(o2);
                         ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).signalAlmostReadiness();
                         o1 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).serverSocket;
                         o1 = ((api.java.net.ServerSocket) o1).accept();
@@ -373,10 +373,10 @@ public final class SimpleSocketServer {
                         o4 = ((api.java.net.Socket) o1).getInetAddress();
                         ((api.java.lang.StringBuilder) o3).append$2(o4);
                         o3 = ((api.java.lang.StringBuilder) o3).$toString();
-                        ((api.r8.c) o2).info(o3);
+                        ((api.r8.Logger) o2).info(o3);
                         o2 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                         o3 = "Starting new socket node.";
-                        ((api.r8.c) o2).info(o3);
+                        ((api.r8.Logger) o2).info(o3);
                         o2 = api.ch.qos.logback.classic.net.SocketNode.$allocate();
                         o3 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).lc;
                         ((api.ch.qos.logback.classic.net.SocketNode) o2).$init(self, o1, o3);
@@ -454,7 +454,7 @@ public final class SimpleSocketServer {
                     try {
                         o1 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                         o2 = "Exception in run method for a closed server. This is normal.";
-                        ((api.r8.c) o1).info(o2);
+                        ((api.r8.Logger) o1).info(o2);
                         block = 12; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -464,7 +464,7 @@ public final class SimpleSocketServer {
                     try {
                         o2 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                         o3 = "Unexpected failure in run method";
-                        ((api.r8.c) o2).error(o3, o1);
+                        ((api.r8.Logger) o2).error(o3, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -522,7 +522,7 @@ public final class SimpleSocketServer {
                 case 0:
                     o0 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).logger;
                     o1 = "Removing {}";
-                    ((api.r8.c) o0).debug(o1, arg1);
+                    ((api.r8.Logger) o0).debug(o1, arg1);
                     o0 = ((api.ch.qos.logback.classic.net.SimpleSocketServer) self).socketNodeList;
                     bridge.Runtime.lock(o0);
                 case 1:

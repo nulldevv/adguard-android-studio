@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.QuantizerMap */
+/** QuantizerMap.java (com.google.android.material.color.utilities.QuantizerMap) */
 public final class QuantizerMap {
     /** Ljava/util/Map; */
     public Object colorToCount;

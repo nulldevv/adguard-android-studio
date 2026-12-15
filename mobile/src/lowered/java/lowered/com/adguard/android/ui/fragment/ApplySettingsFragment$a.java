@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.ApplySettingsFragment$a */
+/** ApplySettingsFragment.kt (com.adguard.android.ui.fragment.ApplySettingsFragment$a) */
 public final class ApplySettingsFragment$a {
     /** LI2/j$c; */
-    public Object g;
+    public Object settingKey;
     /** Lcom/adguard/android/ui/fragment/ApplySettingsFragment; */
     public Object h;
 
@@ -12,9 +12,9 @@ public final class ApplySettingsFragment$a {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i3 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         o0 = "settingKey";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "title";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.com.adguard.android.ui.fragment.ApplySettingsFragment$a) self).h = arg1;
         o2 = api.com.adguard.android.ui.fragment.ApplySettingsFragment$a$a.$allocate();
         ((api.com.adguard.android.ui.fragment.ApplySettingsFragment$a$a) o2).$init(arg3, arg4, arg1, arg2);
@@ -30,8 +30,8 @@ public final class ApplySettingsFragment$a {
         i6 = 0;
         o6 = null;
         o1 = self;
-        ((api.N4.o) o1).$init(o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.ApplySettingsFragment$a) self).g = arg2;
+        ((api.N4.RecyclerEntities$o) o1).$init(o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.ApplySettingsFragment$a) self).settingKey = arg2;
         return;
     }
 
@@ -55,9 +55,9 @@ public final class ApplySettingsFragment$a {
     }
 
     /** i()LI2/j$c; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getSettingKey(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.ApplySettingsFragment$a) self).g;
+        o0 = ((api.com.adguard.android.ui.fragment.ApplySettingsFragment$a) self).settingKey;
         return o0;
     }
 }

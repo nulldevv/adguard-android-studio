@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.management;
 
-/** com.adguard.android.management.SupportManager$c */
+/** SupportManager.kt (com.adguard.android.management.SupportManager$c) */
 public final class SupportManager$c {
     /** Lcom/adguard/android/management/SupportManager; */
     public Object e;
@@ -23,7 +23,7 @@ public final class SupportManager$c {
         ((api.com.adguard.android.management.SupportManager$c) self).m = arg6;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -31,7 +31,7 @@ public final class SupportManager$c {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.management.SupportManager$c) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -47,7 +47,7 @@ public final class SupportManager$c {
                     o0 = ((api.com.adguard.android.management.SupportManager$c) self).e;
                     o0 = api.com.adguard.android.management.SupportManager.g(o0);
                     o1 = ((api.com.adguard.android.management.SupportManager$c) self).e;
-                    o1 = ((api.com.adguard.android.management.SupportManager) o1).i();
+                    o1 = ((api.com.adguard.android.management.SupportManager) o1).getContext();
                     i2 = ((api.com.adguard.android.management.SupportManager$c) self).i;
                     if (i2 == 0) { block = 2; continue; }
                 case 1:
@@ -57,17 +57,17 @@ public final class SupportManager$c {
                     o2 = "settings";
                 case 3:
                     o3 = ((api.com.adguard.android.management.SupportManager$c) self).j;
-                    o0 = ((api.l0.a) o0).e(o1, o2, o3);
+                    o0 = ((api.l0.LogDataManager) o0).e(o1, o2, o3);
                 case 4:
                     try {
                         o1 = api.com.adguard.android.management.SupportManager.d();
                         o2 = "Sending support message";
-                        ((api.F2.n) o1).info(o2);
+                        ((api.F2.Logger) o1).info(o2);
                         o1 = ((api.com.adguard.android.management.SupportManager$c) self).e;
                         o1 = api.com.adguard.android.management.SupportManager.c(o1);
                         o2 = ((api.com.adguard.android.management.SupportManager$c) self).e;
                         o2 = api.com.adguard.android.management.SupportManager.e(o2);
-                        o2 = ((api.s1.h) o2).e();
+                        o2 = ((api.s1.Links) o2).e();
                         o3 = api.com.adguard.android.management.SupportManager$c$a.$allocate();
                         o5 = ((api.com.adguard.android.management.SupportManager$c) self).e;
                         o6 = ((api.com.adguard.android.management.SupportManager$c) self).k;
@@ -76,7 +76,7 @@ public final class SupportManager$c {
                         o4 = o3;
                         o9 = o0;
                         ((api.com.adguard.android.management.SupportManager$c$a) o4).$init(o5, o6, o7, o8, o9);
-                        o1 = ((api.T2.a) o1).b(o2, o3);
+                        o1 = ((api.T2.HttpClient) o1).b(o2, o3);
                         o2 = ((api.com.adguard.android.management.SupportManager$c) self).l;
                         o3 = ((api.com.adguard.android.management.SupportManager$c) self).e;
                         o4 = api.com.adguard.android.management.SupportManager$c$b.a;
@@ -116,7 +116,7 @@ public final class SupportManager$c {
                     }
                 case 7:
                     try {
-                        ((api.com.adguard.android.management.SupportManager) o3).k(o5);
+                        ((api.com.adguard.android.management.SupportManager) o3).setBugReport(o5);
                         block = 11; continue;
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -149,7 +149,7 @@ public final class SupportManager$c {
                     }
                 case 10:
                     try {
-                        ((api.com.adguard.android.management.SupportManager) o3).l(o5);
+                        ((api.com.adguard.android.management.SupportManager) o3).setFeatureRequest(o5);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 9; continue;
@@ -160,15 +160,15 @@ public final class SupportManager$c {
                 case 11:
                     try {
                         o2 = api.com.adguard.android.management.SupportManager.d();
-                        i4 = ((api.T2.l) o1).c();
+                        i4 = ((api.T2.HttpResponse) o1).c();
                         o5 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o5).$init();
                         o6 = "Response code of sending support message is: ";
                         ((api.java.lang.StringBuilder) o5).append(o6);
                         ((api.java.lang.StringBuilder) o5).append(i4);
                         o4 = ((api.java.lang.StringBuilder) o5).$toString();
-                        ((api.F2.n) o2).debug(o4);
-                        i1 = ((api.T2.l) o1).c();
+                        ((api.F2.Logger) o2).debug(o4);
+                        i1 = ((api.T2.HttpResponse) o1).c();
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 9; continue;
@@ -186,9 +186,9 @@ public final class SupportManager$c {
                 case 14:
                     try {
                         o1 = api.com.adguard.android.management.SupportManager.a(o3);
-                        o2 = api.kotlin.jvm.internal.G.b(o4);
+                        o2 = api.kotlin.jvm.internal.Reflection.b(o4);
                         o3 = api.com.adguard.android.management.SupportManager$b$b.a;
-                        ((api.p2.e) o1).b(o2, o3);
+                        ((api.p2.Bus) o1).b(o2, o3);
                         block = 17; continue;
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -200,9 +200,9 @@ public final class SupportManager$c {
                 case 15:
                     try {
                         o1 = api.com.adguard.android.management.SupportManager.a(o3);
-                        o2 = api.kotlin.jvm.internal.G.b(o4);
+                        o2 = api.kotlin.jvm.internal.Reflection.b(o4);
                         o3 = api.com.adguard.android.management.SupportManager$b$a.a;
-                        ((api.p2.e) o1).b(o2, o3);
+                        ((api.p2.Bus) o1).b(o2, o3);
                         block = 17; continue;
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -214,9 +214,9 @@ public final class SupportManager$c {
                 case 16:
                     try {
                         o1 = api.com.adguard.android.management.SupportManager.a(o3);
-                        o2 = api.kotlin.jvm.internal.G.b(o4);
+                        o2 = api.kotlin.jvm.internal.Reflection.b(o4);
                         o3 = api.com.adguard.android.management.SupportManager$b$c.a;
-                        ((api.p2.e) o1).b(o2, o3);
+                        ((api.p2.Bus) o1).b(o2, o3);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 9; continue;
@@ -233,13 +233,13 @@ public final class SupportManager$c {
                     try {
                         o2 = api.com.adguard.android.management.SupportManager.d();
                         o3 = "Error requesting login";
-                        ((api.F2.n) o2).error(o3, o1);
+                        ((api.F2.Logger) o2).error(o3, o1);
                         o1 = ((api.com.adguard.android.management.SupportManager$c) self).e;
                         o1 = api.com.adguard.android.management.SupportManager.a(o1);
                         o2 = api.com.adguard.android.management.SupportManager$b$b.a;
                         o3 = api.com.adguard.android.management.SupportManager$b$b.class;
-                        o3 = api.kotlin.jvm.internal.G.b(o3);
-                        ((api.p2.e) o1).b(o3, o2);
+                        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
+                        ((api.p2.Bus) o1).b(o3, o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;

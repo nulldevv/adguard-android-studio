@@ -1,6 +1,6 @@
 package lowered.G7;
 
-/** G7.l */
+/** suspendFunctionTypes.kt (G7.l) */
 public final class l {
     /** LM7/y; */
     public static Object a;
@@ -9,43 +9,43 @@ public final class l {
     public static void initializeClass() throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0;
-        o8 = api.M7.y.$allocate();
-        o1 = api.M7.m.$allocate();
-        o0 = api.C8.k.a;
-        o0 = ((api.C8.k) o0).i();
-        o2 = api.G7.k.q;
-        ((api.M7.m) o1).$init(o0, o2);
-        o2 = api.J7.f.INTERFACE;
-        o0 = api.G7.k.t;
-        o5 = ((api.i8.c) o0).g();
-        o6 = api.J7.b0.a;
-        o9 = api.z8.f.e;
+        o8 = api.M7.MutableClassDescriptor.$allocate();
+        o1 = api.M7.EmptyPackageFragmentDesciptor.$allocate();
+        o0 = api.C8.ErrorUtils.a;
+        o0 = ((api.C8.ErrorUtils) o0).i();
+        o2 = api.G7.StandardNames.q;
+        ((api.M7.EmptyPackageFragmentDesciptor) o1).$init(o0, o2);
+        o2 = api.J7.ClassKind.INTERFACE;
+        o0 = api.G7.StandardNames.t;
+        o5 = ((api.i8.FqName) o0).g();
+        o6 = api.J7.SourceElement.a;
+        o9 = api.z8.LockBasedStorageManager.e;
         i3 = 0;
         o3 = null;
         i4 = 0;
         o4 = null;
         o0 = o8;
         o7 = o9;
-        ((api.M7.y) o0).$init(o1, o2, i3, i4, o5, o6, o7);
-        o0 = api.J7.E.ABSTRACT;
-        ((api.M7.y) o8).J0(o0);
-        o0 = api.J7.t.e;
-        ((api.M7.y) o8).L0(o0);
-        o0 = api.K7.g.a;
-        o1 = ((api.K7.g$a) o0).b();
-        o3 = api.A8.x0.IN_VARIANCE;
+        ((api.M7.MutableClassDescriptor) o0).$init(o1, o2, i3, i4, o5, o6, o7);
+        o0 = api.J7.Modality.ABSTRACT;
+        ((api.M7.MutableClassDescriptor) o8).J0(o0);
+        o0 = api.J7.DescriptorVisibilities.e;
+        ((api.M7.MutableClassDescriptor) o8).L0(o0);
+        o0 = api.K7.Annotations$g.a;
+        o1 = ((api.K7.Annotations$a$g$a) o0).b();
+        o3 = api.A8.Variance.IN_VARIANCE;
         o0 = "T";
-        o4 = api.i8.f.j(o0);
+        o4 = api.i8.Name.j(o0);
         i5 = 0;
         o5 = null;
         i2 = 0;
         o2 = null;
         o0 = o8;
         o6 = o9;
-        o0 = api.M7.K.O0(o0, o1, i2, o3, o4, i5, o6);
+        o0 = api.M7.TypeParameterDescriptorImpl.O0(o0, o1, i2, o3, o4, i5, o6);
         o0 = api.f7.q.e(o0);
-        ((api.M7.y) o8).K0(o0);
-        ((api.M7.y) o8).H0();
+        ((api.M7.MutableClassDescriptor) o8).K0(o0);
+        ((api.M7.MutableClassDescriptor) o8).H0();
         api.G7.l.a = o8;
         return;
     }
@@ -59,10 +59,10 @@ public final class l {
             switch (block) {
                 case 0:
                     o0 = "suspendFunType";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     api.G7.g.r(arg1);
-                    o1 = api.F8.a.i(arg1);
-                    o2 = ((api.A8.G) arg1).getAnnotations();
+                    o1 = api.F8.TypeUtils.i(arg1);
+                    o2 = ((api.A8.KotlinType$G) arg1).getAnnotations();
                     o3 = api.G7.g.k(arg1);
                     o4 = api.G7.g.e(arg1);
                     o0 = api.G7.g.m(arg1);
@@ -76,19 +76,19 @@ public final class l {
                     if (i6 == 0) { block = 3; continue; }
                 case 2:
                     o6 = ((api.java.util.Iterator) o0).next();
-                    o6 = bridge.Runtime.cast(o6, api.A8.l0.class);
-                    o6 = ((api.A8.l0) o6).getType();
+                    o6 = bridge.Runtime.cast(o6, api.A8.TypeProjection.class);
+                    o6 = ((api.A8.TypeProjection) o6).getType();
                     ((api.java.util.Collection) o5).add(o6);
                     block = 1; continue;
                 case 3:
-                    o0 = api.A8.d0.i;
-                    o6 = ((api.A8.d0$a) o0).i();
+                    o0 = api.A8.TypeAttributes$d0.i;
+                    o6 = ((api.A8.TypeAttributes$a) o0).i();
                     o0 = api.G7.l.a;
-                    o7 = ((api.M7.y) o0).h();
+                    o7 = ((api.M7.MutableClassDescriptor) o0).h();
                     o0 = "getTypeConstructor(...)";
-                    api.kotlin.jvm.internal.p.f(o7, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o0);
                     o0 = api.G7.g.l(arg1);
-                    o0 = api.F8.a.a(o0);
+                    o0 = api.F8.TypeUtils.a(o0);
                     o8 = api.f7.q.e(o0);
                     i11 = 16;
                     i12 = 0;
@@ -97,20 +97,20 @@ public final class l {
                     o9 = null;
                     i10 = 0;
                     o10 = null;
-                    o0 = api.A8.H.j(o6, o7, o8, i9, o10, i11, o12);
+                    o0 = api.A8.KotlinTypeFactory$H.j(o6, o7, o8, i9, o10, i11, o12);
                     o5 = api.f7.q.I0(o5, o0);
-                    o0 = api.F8.a.i(arg1);
-                    o7 = ((api.G7.h) o0).I();
+                    o0 = api.F8.TypeUtils.i(arg1);
+                    o7 = ((api.G7.KotlinBuiltIns) o0).I();
                     o0 = "getNullableAnyType(...)";
-                    api.kotlin.jvm.internal.p.f(o7, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o0);
                     i9 = 128;
                     i6 = 0;
                     o6 = null;
                     i8 = 0;
                     o8 = null;
                     o0 = api.G7.g.c(o1, o2, o3, o4, o5, o6, o7, i8, i9, o10);
-                    iA0 = ((api.A8.G) arg1).K0();
-                    arg1 = ((api.A8.O) o0).Q0(iA0);
+                    iA0 = ((api.A8.KotlinType$G) arg1).K0();
+                    arg1 = ((api.A8.KotlinType$O) o0).Q0(iA0);
                     return arg1;
             }
         }

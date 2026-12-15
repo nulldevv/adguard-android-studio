@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.NodeCursor$ArrayCursor */
+/** NodeCursor.java (com.fasterxml.jackson.databind.node.NodeCursor$ArrayCursor) */
 public final class NodeCursor$ArrayCursor {
     /** Ljava/util/Iterator; */
     public Object _contents;

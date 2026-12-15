@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l */
+/** TvAboutLicenseFragment.kt (com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) */
 public final class TvAboutLicenseFragment$l {
     /** Lcom/adguard/android/ui/fragment/tv/TvAboutLicenseFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class TvAboutLicenseFragment$l {
         ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class TvAboutLicenseFragment$l {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -52,30 +52,30 @@ public final class TvAboutLicenseFragment$l {
                     o3 = null;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    api.T3.p.b(o0, i3, i2, o1);
+                    api.T3.VisibilityExtensions.b(o0, i3, i2, o1);
                 case 4:
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).e;
                     o0 = api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment.p(o0);
                     if (o0 == null) { block = 6; continue; }
                 case 5:
-                    api.T3.p.b(o0, i3, i2, o1);
+                    api.T3.VisibilityExtensions.b(o0, i3, i2, o1);
                 case 6:
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).e;
                     o0 = api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment.w(o0);
                     if (o0 == null) { block = 8; continue; }
                 case 7:
-                    api.T3.p.c(o0);
+                    api.T3.VisibilityExtensions.c(o0);
                 case 8:
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).i;
-                    o1 = ((api.b2.a$c$c$f) o1).f();
+                    o1 = ((api.b2.TvAboutLicenseViewModel$c$c$f) o1).f();
                     o2 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).i;
-                    o2 = ((api.b2.a$c$c$f) o2).a();
+                    o2 = ((api.b2.TvAboutLicenseViewModel$c$c$f) o2).a();
                     api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment.L(o0, o1, o2);
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).e;
                     api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment.Q(o0);
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).i;
-                    i0 = ((api.b2.a$c$c$f) o0).i();
+                    i0 = ((api.b2.TvAboutLicenseViewModel$c$c$f) o0).i();
                     if (i0 == 0) { block = 10; continue; }
                 case 9:
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$l) self).e;

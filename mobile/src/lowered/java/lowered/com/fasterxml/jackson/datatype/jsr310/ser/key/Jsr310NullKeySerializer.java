@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.ser.key;
 
-/** com.fasterxml.jackson.datatype.jsr310.ser.key.Jsr310NullKeySerializer */
+/** Jsr310NullKeySerializer.java (com.fasterxml.jackson.datatype.jsr310.ser.key.Jsr310NullKeySerializer) */
 public final class Jsr310NullKeySerializer {
     public static final String NULL_KEY = "";
 

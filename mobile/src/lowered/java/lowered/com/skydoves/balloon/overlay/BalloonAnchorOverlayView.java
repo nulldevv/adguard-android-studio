@@ -1,20 +1,20 @@
 package lowered.com.skydoves.balloon.overlay;
 
-/** com.skydoves.balloon.overlay.BalloonAnchorOverlayView */
+/** BalloonAnchorOverlayView.kt (com.skydoves.balloon.overlay.BalloonAnchorOverlayView) */
 public final class BalloonAnchorOverlayView {
     /** Landroid/view/View; */
-    public Object e;
-    public int i;
-    public float j;
+    public Object _anchorView;
+    public int _overlayColor;
+    public float _overlayPadding;
     /** Landroid/graphics/Point; */
-    public Object k;
+    public Object _overlayPosition;
     /** LC6/e; */
-    public Object l;
+    public Object _balloonOverlayShape;
     /** Landroid/graphics/Bitmap; */
-    public Object m;
+    public Object bitmap;
     /** Landroid/graphics/Paint; */
-    public Object n;
-    public boolean o;
+    public Object paint;
+    public boolean invalidated;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
@@ -33,21 +33,21 @@ public final class BalloonAnchorOverlayView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attr, int defStyle) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.view.View) self).$init(arg1, arg2, arg3);
-        arg1 = api.C6.c.a;
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).l = arg1;
-        arg1 = api.android.graphics.Paint.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.view.View) self).$init(context, attr, defStyle);
+        context = api.C6.BalloonOverlayShape$c.a;
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._balloonOverlayShape = context;
+        context = api.android.graphics.Paint.$allocate();
         iA2 = 1;
-        ((api.android.graphics.Paint) arg1).$init(iA2);
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n = arg1;
-        ((api.android.graphics.Paint) arg1).setAntiAlias(iA2);
-        ((api.android.graphics.Paint) arg1).setFilterBitmap(iA2);
-        ((api.android.graphics.Paint) arg1).setDither(iA2);
+        ((api.android.graphics.Paint) context).$init(iA2);
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint = context;
+        ((api.android.graphics.Paint) context).setAntiAlias(iA2);
+        ((api.android.graphics.Paint) context).setFilterBitmap(iA2);
+        ((api.android.graphics.Paint) context).setDither(iA2);
         return;
     }
 
@@ -94,7 +94,7 @@ public final class BalloonAnchorOverlayView {
                     o1 = bridge.Runtime.cast(o1, api.android.app.Activity.class);
                     o1 = ((api.android.app.Activity) o1).getWindow();
                     o2 = "context.window";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o1 = ((api.android.view.Window) o1).getDecorView();
                     ((api.android.view.View) o1).getWindowVisibleDisplayFrame(o0);
                     i0 = ((api.android.graphics.Rect) o0).top;
@@ -136,7 +136,7 @@ public final class BalloonAnchorOverlayView {
                 case 6:
                     block = 28; continue;
                 case 7:
-                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).m;
+                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).bitmap;
                     if (o0 == null) { block = 10; continue; }
                 case 8:
                     i1 = ((api.android.graphics.Bitmap) o0).isRecycled();
@@ -148,10 +148,10 @@ public final class BalloonAnchorOverlayView {
                     i1 = ((api.android.view.View) self).getHeight();
                     o2 = api.android.graphics.Bitmap$Config.ARGB_8888;
                     o0 = api.android.graphics.Bitmap.createBitmap(i0, i1, o2);
-                    ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).m = o0;
+                    ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).bitmap = o0;
                     o7 = api.android.graphics.Canvas.$allocate();
                     ((api.android.graphics.Canvas) o7).$init(o0);
-                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     o1 = api.android.graphics.PorterDuffXfermode.$allocate();
                     o2 = api.android.graphics.PorterDuff$Mode.SRC_OUT;
                     ((api.android.graphics.PorterDuffXfermode) o1).$init(o2);
@@ -162,14 +162,14 @@ public final class BalloonAnchorOverlayView {
                     i4 = Float.floatToRawIntBits((float) i0);
                     i0 = ((api.android.view.View) self).getHeight();
                     i5 = Float.floatToRawIntBits((float) i0);
-                    o6 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    o6 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     i2 = 0;
                     o2 = null;
                     i3 = 0;
                     o3 = null;
                     o1 = o7;
                     ((api.android.graphics.Canvas) o1).drawRect(Float.intBitsToFloat(i2), Float.intBitsToFloat(i3), Float.intBitsToFloat(i4), Float.intBitsToFloat(i5), o6);
-                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     o1 = api.android.graphics.PorterDuffXfermode.$allocate();
                     o2 = api.android.graphics.PorterDuff$Mode.CLEAR;
                     ((api.android.graphics.PorterDuffXfermode) o1).$init(o2);
@@ -237,80 +237,80 @@ public final class BalloonAnchorOverlayView {
                     o2 = o0;
                 case 14:
                     o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).getBalloonOverlayShape();
-                    i3 = (o0 instanceof api.C6.c ? 1 : 0);
+                    i3 = (o0 instanceof api.C6.BalloonOverlayShape$c ? 1 : 0);
                     if (i3 == 0) { block = 16; continue; }
                 case 15:
-                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     ((api.android.graphics.Canvas) o7).drawOval(o2, o0);
                     block = 27; continue;
                 case 16:
-                    i3 = (o0 instanceof api.C6.b ? 1 : 0);
+                    i3 = (o0 instanceof api.C6.BalloonOverlayShape$b ? 1 : 0);
                     o4 = "context";
                     if (i3 == 0) { block = 21; continue; }
                 case 17:
-                    o0 = bridge.Runtime.cast(o0, api.C6.b.class);
-                    o3 = ((api.C6.b) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.C6.BalloonOverlayShape$b.class);
+                    o3 = ((api.C6.BalloonOverlayShape$b) o0).getRadius();
                     if (o3 == null) { block = 19; continue; }
                 case 18:
                     i3 = Float.floatToRawIntBits(((api.java.lang.Number) o3).floatValue());
                     i5 = Float.floatToRawIntBits(((api.android.graphics.RectF) o2).centerX());
                     i6 = Float.floatToRawIntBits(((api.android.graphics.RectF) o2).centerY());
-                    o8 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    o8 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     ((api.android.graphics.Canvas) o7).drawCircle(Float.intBitsToFloat(i5), Float.intBitsToFloat(i6), Float.intBitsToFloat(i3), o8);
                 case 19:
-                    o0 = ((api.C6.b) o0).b();
+                    o0 = ((api.C6.BalloonOverlayShape$b) o0).getRadiusRes();
                     if (o0 == null) { block = 27; continue; }
                 case 20:
                     i0 = ((api.java.lang.Number) o0).intValue();
                     i3 = Float.floatToRawIntBits(((api.android.graphics.RectF) o2).centerX());
                     i2 = Float.floatToRawIntBits(((api.android.graphics.RectF) o2).centerY());
                     o5 = ((api.android.view.View) self).getContext();
-                    api.kotlin.jvm.internal.p.f(o5, o4);
-                    i0 = Float.floatToRawIntBits(api.B6.a.a(o5, i0));
-                    o4 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o4);
+                    i0 = Float.floatToRawIntBits(api.B6.ContextExtension.a(o5, i0));
+                    o4 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     ((api.android.graphics.Canvas) o7).drawCircle(Float.intBitsToFloat(i3), Float.intBitsToFloat(i2), Float.intBitsToFloat(i0), o4);
                     block = 27; continue;
                 case 21:
-                    i3 = (o0 instanceof api.C6.d ? 1 : 0);
+                    i3 = (o0 instanceof api.C6.BalloonOverlayShape$d ? 1 : 0);
                     if (i3 == 0) { block = 26; continue; }
                 case 22:
-                    o0 = bridge.Runtime.cast(o0, api.C6.d.class);
-                    o3 = ((api.C6.d) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.C6.BalloonOverlayShape$d.class);
+                    o3 = ((api.C6.BalloonOverlayShape$d) o0).getRadiusPair();
                     if (o3 == null) { block = 24; continue; }
                 case 23:
-                    o5 = ((api.e7.n) o3).c();
+                    o5 = ((api.e7.Tuples$n) o3).c();
                     o5 = bridge.Runtime.cast(o5, api.java.lang.Number.class);
                     i5 = Float.floatToRawIntBits(((api.java.lang.Number) o5).floatValue());
-                    o3 = ((api.e7.n) o3).d();
+                    o3 = ((api.e7.Tuples$n) o3).d();
                     o3 = bridge.Runtime.cast(o3, api.java.lang.Number.class);
                     i3 = Float.floatToRawIntBits(((api.java.lang.Number) o3).floatValue());
-                    o6 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    o6 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     ((api.android.graphics.Canvas) o7).drawRoundRect(o2, Float.intBitsToFloat(i5), Float.intBitsToFloat(i3), o6);
                 case 24:
-                    o0 = ((api.C6.d) o0).b();
+                    o0 = ((api.C6.BalloonOverlayShape$d) o0).getRadiusResPair();
                     if (o0 == null) { block = 27; continue; }
                 case 25:
                     o3 = ((api.android.view.View) self).getContext();
-                    api.kotlin.jvm.internal.p.f(o3, o4);
-                    o5 = ((api.e7.n) o0).c();
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o4);
+                    o5 = ((api.e7.Tuples$n) o0).c();
                     o5 = bridge.Runtime.cast(o5, api.java.lang.Number.class);
                     i5 = ((api.java.lang.Number) o5).intValue();
-                    i3 = Float.floatToRawIntBits(api.B6.a.a(o3, i5));
+                    i3 = Float.floatToRawIntBits(api.B6.ContextExtension.a(o3, i5));
                     o5 = ((api.android.view.View) self).getContext();
-                    api.kotlin.jvm.internal.p.f(o5, o4);
-                    o0 = ((api.e7.n) o0).d();
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o4);
+                    o0 = ((api.e7.Tuples$n) o0).d();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Number.class);
                     i0 = ((api.java.lang.Number) o0).intValue();
-                    i0 = Float.floatToRawIntBits(api.B6.a.a(o5, i0));
-                    o4 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).n;
+                    i0 = Float.floatToRawIntBits(api.B6.ContextExtension.a(o5, i0));
+                    o4 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).paint;
                     ((api.android.graphics.Canvas) o7).drawRoundRect(o2, Float.intBitsToFloat(i3), Float.intBitsToFloat(i0), o4);
                     block = 27; continue;
                 case 26:
-                    o0 = api.e7.l.$allocate();
-                    ((api.e7.l) o0).$init();
+                    o0 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o0).$init();
                     throw (Throwable) o0;
                 case 27:
-                    ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).o = i1;
+                    ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).invalidated = i1;
                 case 28:
                     return;
             }
@@ -318,17 +318,17 @@ public final class BalloonAnchorOverlayView {
     }
 
     /** dispatchDraw(Landroid/graphics/Canvas;)V */
-    public static void dispatchDraw(Object self, Object arg1) throws Throwable {
+    public static void dispatchDraw(Object self, Object canvas) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).o;
+                    i0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).invalidated;
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
-                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).m;
+                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).bitmap;
                     if (o0 == null) { block = 4; continue; }
                 case 2:
                     if (o0 == null) { block = 5; continue; }
@@ -339,19 +339,19 @@ public final class BalloonAnchorOverlayView {
                 case 4:
                     ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).a();
                 case 5:
-                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).m;
+                    o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).bitmap;
                     if (o0 == null) { block = 9; continue; }
                 case 6:
                     i1 = ((api.android.graphics.Bitmap) o0).isRecycled();
                     if (i1 != 0) { block = 9; continue; }
                 case 7:
-                    if (arg1 == null) { block = 9; continue; }
+                    if (canvas == null) { block = 9; continue; }
                 case 8:
                     i1 = 0;
                     o1 = null;
                     i2 = 0;
                     o2 = null;
-                    ((api.android.graphics.Canvas) arg1).drawBitmap(o0, Float.intBitsToFloat(i2), Float.intBitsToFloat(i2), o1);
+                    ((api.android.graphics.Canvas) canvas).drawBitmap(o0, Float.intBitsToFloat(i2), Float.intBitsToFloat(i2), o1);
                 case 9:
                     return;
             }
@@ -361,49 +361,49 @@ public final class BalloonAnchorOverlayView {
     /** getAnchorView()Landroid/view/View; */
     public static Object getAnchorView(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).e;
+        o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._anchorView;
         return o0;
     }
 
     /** getBalloonOverlayShape()LC6/e; */
     public static Object getBalloonOverlayShape(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).l;
+        o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._balloonOverlayShape;
         return o0;
     }
 
     /** getOverlayColor()I */
     public static int getOverlayColor(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).i;
+        i0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._overlayColor;
         return i0;
     }
 
     /** getOverlayPadding()F */
     public static float getOverlayPadding(Object self) throws Throwable {
         int i0 = 0;
-        i0 = Float.floatToRawIntBits(((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).j);
+        i0 = Float.floatToRawIntBits(((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._overlayPadding);
         return Float.intBitsToFloat(i0);
     }
 
     /** getOverlayPosition()Landroid/graphics/Point; */
     public static Object getOverlayPosition(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).k;
+        o0 = ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._overlayPosition;
         return o0;
     }
 
     /** onLayout(ZIIII)V */
-    public static void onLayout(Object self, int arg1, int arg2, int arg3, int arg4, int arg5) throws Throwable {
-        ((api.android.view.View) self).$parent$onLayout(arg1, arg2, arg3, arg4, arg5);
-        arg1 = 1;
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).o = arg1;
+    public static void onLayout(Object self, int changed, int left, int top, int right, int bottom) throws Throwable {
+        ((api.android.view.View) self).$parent$onLayout(changed, left, top, right, bottom);
+        changed = 1;
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).invalidated = changed;
         return;
     }
 
     /** setAnchorView(Landroid/view/View;)V */
     public static void setAnchorView(Object self, Object arg1) throws Throwable {
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).e = arg1;
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._anchorView = arg1;
         ((api.android.view.View) self).invalidate();
         return;
     }
@@ -412,15 +412,15 @@ public final class BalloonAnchorOverlayView {
     public static void setBalloonOverlayShape(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).l = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._balloonOverlayShape = arg1;
         ((api.android.view.View) self).invalidate();
         return;
     }
 
     /** setOverlayColor(I)V */
     public static void setOverlayColor(Object self, int arg1) throws Throwable {
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).i = arg1;
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._overlayColor = arg1;
         ((api.android.view.View) self).invalidate();
         return;
     }
@@ -432,18 +432,18 @@ public final class BalloonAnchorOverlayView {
         int i1 = 0;
         o0 = api.android.content.res.Resources.getSystem();
         o1 = "Resources.getSystem()";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o0 = ((api.android.content.res.Resources) o0).getDisplayMetrics();
         i1 = 1;
         bits1 = Float.floatToRawIntBits(api.android.util.TypedValue.applyDimension(i1, Float.intBitsToFloat(bits1), o0));
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).j = Float.intBitsToFloat(bits1);
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._overlayPadding = Float.intBitsToFloat(bits1);
         ((api.android.view.View) self).invalidate();
         return;
     }
 
     /** setOverlayPosition(Landroid/graphics/Point;)V */
     public static void setOverlayPosition(Object self, Object arg1) throws Throwable {
-        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self).k = arg1;
+        ((api.com.skydoves.balloon.overlay.BalloonAnchorOverlayView) self)._overlayPosition = arg1;
         ((api.android.view.View) self).invalidate();
         return;
     }

@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.Lifecycle$Event$Companion */
+/** Lifecycle.kt (androidx.lifecycle.Lifecycle$Event$Companion) */
 public final class Lifecycle$Event$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class Lifecycle$Event$Companion {
     }
 
     /** downFrom(Landroidx/lifecycle/Lifecycle$State;)Landroidx/lifecycle/Lifecycle$Event; */
-    public static Object downFrom(Object self, Object arg1) throws Throwable {
+    public static Object downFrom(Object self, Object state) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -24,9 +24,9 @@ public final class Lifecycle$Event$Companion {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(state, o0);
                     o0 = api.androidx.lifecycle.Lifecycle$Event$Companion$WhenMappings.$EnumSwitchMapping$0;
-                    iA1 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA1 = ((api.java.lang.Enum) state).ordinal();
                     iA1 = ((int[]) o0)[iA1];
                     i0 = 1;
                     if (iA1 == i0) { block = 6; continue; }
@@ -38,24 +38,24 @@ public final class Lifecycle$Event$Companion {
                     if (iA1 == i0) { block = 4; continue; }
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    state = null;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_PAUSE;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_PAUSE;
                     block = 7; continue;
                 case 5:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_STOP;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_STOP;
                     block = 7; continue;
                 case 6:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_DESTROY;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_DESTROY;
                 case 7:
-                    return arg1;
+                    return state;
             }
         }
     }
 
     /** downTo(Landroidx/lifecycle/Lifecycle$State;)Landroidx/lifecycle/Lifecycle$Event; */
-    public static Object downTo(Object self, Object arg1) throws Throwable {
+    public static Object downTo(Object self, Object state) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -63,9 +63,9 @@ public final class Lifecycle$Event$Companion {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(state, o0);
                     o0 = api.androidx.lifecycle.Lifecycle$Event$Companion$WhenMappings.$EnumSwitchMapping$0;
-                    iA1 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA1 = ((api.java.lang.Enum) state).ordinal();
                     iA1 = ((int[]) o0)[iA1];
                     i0 = 1;
                     if (iA1 == i0) { block = 6; continue; }
@@ -77,24 +77,24 @@ public final class Lifecycle$Event$Companion {
                     if (iA1 == i0) { block = 4; continue; }
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    state = null;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_DESTROY;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_DESTROY;
                     block = 7; continue;
                 case 5:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_PAUSE;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_PAUSE;
                     block = 7; continue;
                 case 6:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_STOP;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_STOP;
                 case 7:
-                    return arg1;
+                    return state;
             }
         }
     }
 
     /** upFrom(Landroidx/lifecycle/Lifecycle$State;)Landroidx/lifecycle/Lifecycle$Event; */
-    public static Object upFrom(Object self, Object arg1) throws Throwable {
+    public static Object upFrom(Object self, Object state) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -102,9 +102,9 @@ public final class Lifecycle$Event$Companion {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(state, o0);
                     o0 = api.androidx.lifecycle.Lifecycle$Event$Companion$WhenMappings.$EnumSwitchMapping$0;
-                    iA1 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA1 = ((api.java.lang.Enum) state).ordinal();
                     iA1 = ((int[]) o0)[iA1];
                     i0 = 1;
                     if (iA1 == i0) { block = 6; continue; }
@@ -116,24 +116,24 @@ public final class Lifecycle$Event$Companion {
                     if (iA1 == i0) { block = 4; continue; }
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    state = null;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
                     block = 7; continue;
                 case 5:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_RESUME;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_RESUME;
                     block = 7; continue;
                 case 6:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_START;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_START;
                 case 7:
-                    return arg1;
+                    return state;
             }
         }
     }
 
     /** upTo(Landroidx/lifecycle/Lifecycle$State;)Landroidx/lifecycle/Lifecycle$Event; */
-    public static Object upTo(Object self, Object arg1) throws Throwable {
+    public static Object upTo(Object self, Object state) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -141,9 +141,9 @@ public final class Lifecycle$Event$Companion {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(state, o0);
                     o0 = api.androidx.lifecycle.Lifecycle$Event$Companion$WhenMappings.$EnumSwitchMapping$0;
-                    iA1 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA1 = ((api.java.lang.Enum) state).ordinal();
                     iA1 = ((int[]) o0)[iA1];
                     i0 = 1;
                     if (iA1 == i0) { block = 6; continue; }
@@ -155,18 +155,18 @@ public final class Lifecycle$Event$Companion {
                     if (iA1 == i0) { block = 4; continue; }
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    state = null;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_RESUME;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_RESUME;
                     block = 7; continue;
                 case 5:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_START;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_START;
                     block = 7; continue;
                 case 6:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
+                    state = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
                 case 7:
-                    return arg1;
+                    return state;
             }
         }
     }

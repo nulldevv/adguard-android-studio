@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.slider;
 
-/** com.google.android.material.slider.BaseSlider */
+/** BaseSlider.java (com.google.android.material.slider.BaseSlider) */
 public final class BaseSlider {
     public static final int DEFAULT_LABEL_ANIMATION_ENTER_DURATION = 83;
     public static final int DEFAULT_LABEL_ANIMATION_EXIT_DURATION = 117;
@@ -2769,7 +2769,7 @@ public final class BaseSlider {
                     o3 = "stepSize";
                     o0 = new api.java.lang.Object[] {(api.java.lang.Object) o3, (api.java.lang.Object) o0};
                     o0 = api.java.lang.String.format(o2, o0);
-                    api.io.sentry.android.core.w0.f(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o0);
                 case 4:
                     i0 = Float.floatToRawIntBits(((api.com.google.android.material.slider.BaseSlider) self).valueFrom);
                     i1 = (int) Float.intBitsToFloat(i0);
@@ -2782,7 +2782,7 @@ public final class BaseSlider {
                     o3 = "valueFrom";
                     o0 = new api.java.lang.Object[] {(api.java.lang.Object) o3, (api.java.lang.Object) o0};
                     o0 = api.java.lang.String.format(o2, o0);
-                    api.io.sentry.android.core.w0.f(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o0);
                 case 6:
                     i0 = Float.floatToRawIntBits(((api.com.google.android.material.slider.BaseSlider) self).valueTo);
                     i1 = (int) Float.intBitsToFloat(i0);
@@ -2795,7 +2795,7 @@ public final class BaseSlider {
                     o3 = "valueTo";
                     o0 = new api.java.lang.Object[] {(api.java.lang.Object) o3, (api.java.lang.Object) o0};
                     o0 = api.java.lang.String.format(o2, o0);
-                    api.io.sentry.android.core.w0.f(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o0);
                 case 8:
                     return;
             }

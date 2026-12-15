@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsCustomServerDetailsFragment$s$a */
+/** DnsCustomServerDetailsFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsCustomServerDetailsFragment$s$a) */
 public final class DnsCustomServerDetailsFragment$s$a {
     /** LI3/b; */
     public Object e;
@@ -10,7 +10,7 @@ public final class DnsCustomServerDetailsFragment$s$a {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsCustomServerDetailsFragment$s$a) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -24,10 +24,10 @@ public final class DnsCustomServerDetailsFragment$s$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = api.e.l.g5;
                     o1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsCustomServerDetailsFragment$s$a) self).e;
-                    o1 = ((api.I3.b) o1).b();
+                    o1 = ((api.I3.DnsServer) o1).getName();
                     o1 = new api.java.lang.Object[] {(api.java.lang.Object) o1};
                     i2 = 0;
                     o2 = null;

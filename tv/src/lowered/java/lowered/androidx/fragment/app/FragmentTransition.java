@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentTransition */
+/** FragmentTransition.kt (androidx.fragment.app.FragmentTransition) */
 public final class FragmentTransition {
     /** Landroidx/fragment/app/FragmentTransition; */
     public static Object INSTANCE;
@@ -30,7 +30,7 @@ public final class FragmentTransition {
     }
 
     /** callSharedElementStartEnd(Landroidx/fragment/app/Fragment;Landroidx/fragment/app/Fragment;ZLandroidx/collection/ArrayMap;Z)V */
-    public static void callSharedElementStartEnd(Object arg1, Object arg2, int arg3, Object arg4, int arg5) throws Throwable {
+    public static void callSharedElementStartEnd(Object inFragment, Object outFragment, int isPop, Object sharedElements, int isStart) throws Throwable {
         Object o0 = null, oA2 = null;
         int i0 = 0, iA3 = 0;
         int block = 0;
@@ -38,24 +38,24 @@ public final class FragmentTransition {
             switch (block) {
                 case 0:
                     o0 = "inFragment";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(inFragment, o0);
                     o0 = "outFragment";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(outFragment, o0);
                     o0 = "sharedElements";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
-                    if (arg3 == 0) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(sharedElements, o0);
+                    if (isPop == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.androidx.fragment.app.Fragment) arg2).getEnterTransitionCallback();
+                    inFragment = ((api.androidx.fragment.app.Fragment) outFragment).getEnterTransitionCallback();
                     block = 3; continue;
                 case 2:
-                    arg1 = ((api.androidx.fragment.app.Fragment) arg1).getEnterTransitionCallback();
+                    inFragment = ((api.androidx.fragment.app.Fragment) inFragment).getEnterTransitionCallback();
                 case 3:
-                    if (arg1 == null) { block = 13; continue; }
+                    if (inFragment == null) { block = 13; continue; }
                 case 4:
-                    arg2 = api.java.util.ArrayList.$allocate();
-                    arg3 = ((api.java.util.Map) arg4).size();
-                    ((api.java.util.ArrayList) arg2).$init(arg3);
-                    oA2 = ((api.java.util.Map) arg4).entrySet();
+                    outFragment = api.java.util.ArrayList.$allocate();
+                    isPop = ((api.java.util.Map) sharedElements).size();
+                    ((api.java.util.ArrayList) outFragment).$init(isPop);
+                    oA2 = ((api.java.util.Map) sharedElements).entrySet();
                     oA2 = ((api.java.util.Set) oA2).iterator();
                 case 5:
                     i0 = ((api.java.util.Iterator) oA2).hasNext();
@@ -65,19 +65,19 @@ public final class FragmentTransition {
                     o0 = bridge.Runtime.cast(o0, api.java.util.Map$Entry.class);
                     o0 = ((api.java.util.Map$Entry) o0).getValue();
                     o0 = bridge.Runtime.cast(o0, api.android.view.View.class);
-                    ((api.java.util.Collection) arg2).add(o0);
+                    ((api.java.util.Collection) outFragment).add(o0);
                     block = 5; continue;
                 case 7:
                     oA2 = api.java.util.ArrayList.$allocate();
-                    i0 = ((api.java.util.Map) arg4).size();
+                    i0 = ((api.java.util.Map) sharedElements).size();
                     ((api.java.util.ArrayList) oA2).$init(i0);
-                    arg4 = ((api.java.util.Map) arg4).entrySet();
-                    arg4 = ((api.java.util.Set) arg4).iterator();
+                    sharedElements = ((api.java.util.Map) sharedElements).entrySet();
+                    sharedElements = ((api.java.util.Set) sharedElements).iterator();
                 case 8:
-                    i0 = ((api.java.util.Iterator) arg4).hasNext();
+                    i0 = ((api.java.util.Iterator) sharedElements).hasNext();
                     if (i0 == 0) { block = 10; continue; }
                 case 9:
-                    o0 = ((api.java.util.Iterator) arg4).next();
+                    o0 = ((api.java.util.Iterator) sharedElements).next();
                     o0 = bridge.Runtime.cast(o0, api.java.util.Map$Entry.class);
                     o0 = ((api.java.util.Map$Entry) o0).getKey();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.String.class);
@@ -85,13 +85,13 @@ public final class FragmentTransition {
                     block = 8; continue;
                 case 10:
                     iA3 = 0;
-                    arg4 = null;
-                    if (arg5 == 0) { block = 12; continue; }
+                    sharedElements = null;
+                    if (isStart == 0) { block = 12; continue; }
                 case 11:
-                    ((api.androidx.core.app.SharedElementCallback) arg1).onSharedElementStart(oA2, arg2, arg4);
+                    ((api.androidx.core.app.SharedElementCallback) inFragment).onSharedElementStart(oA2, outFragment, sharedElements);
                     block = 13; continue;
                 case 12:
-                    ((api.androidx.core.app.SharedElementCallback) arg1).onSharedElementEnd(oA2, arg2, arg4);
+                    ((api.androidx.core.app.SharedElementCallback) inFragment).onSharedElementEnd(oA2, outFragment, sharedElements);
                 case 13:
                     return;
             }
@@ -107,9 +107,9 @@ public final class FragmentTransition {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "value";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = api.java.util.LinkedHashMap.$allocate();
                     ((api.java.util.LinkedHashMap) o0).$init();
                     arg1 = ((api.java.util.Map) arg1).entrySet();
@@ -121,7 +121,7 @@ public final class FragmentTransition {
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o1 = bridge.Runtime.cast(o1, api.java.util.Map$Entry.class);
                     o2 = ((api.java.util.Map$Entry) o1).getValue();
-                    i2 = api.kotlin.jvm.internal.p.a(o2, arg2);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, arg2);
                     if (i2 == 0) { block = 1; continue; }
                 case 3:
                     o2 = ((api.java.util.Map$Entry) o1).getKey();
@@ -167,7 +167,7 @@ public final class FragmentTransition {
                     try {
                         o1 = api.androidx.transition.FragmentTransitionSupport.class;
                         o2 = "null cannot be cast to non-null type java.lang.Class<androidx.fragment.app.FragmentTransitionImpl>";
-                        api.kotlin.jvm.internal.p.d(o1, o2);
+                        api.kotlin.jvm.internal.Intrinsics.d(o1, o2);
                         o1 = ((api.java.lang.Class) o1).getDeclaredConstructor(o0);
                         o1 = ((api.java.lang.reflect.Constructor) o1).newInstance(o0);
                         o1 = bridge.Runtime.cast(o1, api.androidx.fragment.app.FragmentTransitionImpl.class);
@@ -192,9 +192,9 @@ public final class FragmentTransition {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "namedViews";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = ((api.androidx.collection.SimpleArrayMap) arg1).size();
                     i0 = i0 + -1;
                 case 1:
@@ -217,7 +217,7 @@ public final class FragmentTransition {
     }
 
     /** setViewVisibility(Ljava/util/List;I)V */
-    public static void setViewVisibility(Object arg1, int arg2) throws Throwable {
+    public static void setViewVisibility(Object views, int visibility) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -225,15 +225,15 @@ public final class FragmentTransition {
             switch (block) {
                 case 0:
                     o0 = "views";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.f(views, o0);
+                    views = ((api.java.lang.Iterable) views).iterator();
                 case 1:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) views).hasNext();
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) views).next();
                     o0 = bridge.Runtime.cast(o0, api.android.view.View.class);
-                    ((api.android.view.View) o0).setVisibility(arg2);
+                    ((api.android.view.View) o0).setVisibility(visibility);
                     block = 1; continue;
                 case 3:
                     return;

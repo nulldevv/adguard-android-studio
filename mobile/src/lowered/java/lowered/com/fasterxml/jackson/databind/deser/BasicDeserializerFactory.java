@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.BasicDeserializerFactory */
+/** BasicDeserializerFactory.java (com.fasterxml.jackson.databind.deser.BasicDeserializerFactory) */
 public abstract class BasicDeserializerFactory {
     /** Ljava/lang/Class; */
     public static Object CLASS_CHAR_SEQUENCE;

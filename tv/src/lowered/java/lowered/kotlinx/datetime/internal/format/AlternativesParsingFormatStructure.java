@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.AlternativesParsingFormatStructure */
+/** FormatStructure.kt (kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) */
 public final class AlternativesParsingFormatStructure {
     /** Ljava/util/List; */
     public Object formats;
@@ -8,45 +8,45 @@ public final class AlternativesParsingFormatStructure {
     public Object mainFormat;
 
     /** <init>(Lkotlinx/datetime/internal/format/FormatStructure;Ljava/util/List;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object mainFormat, Object formats) throws Throwable {
         Object o0 = null;
         o0 = "mainFormat";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(mainFormat, o0);
         o0 = "formats";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(formats, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) self).mainFormat = arg1;
-        ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) self).formats = arg2;
+        ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) self).mainFormat = mainFormat;
+        ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) self).formats = formats;
         return;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) self).mainFormat;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure.class);
-                    o1 = ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) arg1).mainFormat;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure.class);
+                    o1 = ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) other).mainFormat;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) self).formats;
-                    arg1 = ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) arg1).formats;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = ((api.kotlinx.datetime.internal.format.AlternativesParsingFormatStructure) other).formats;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     iA1 = 1;
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 5:
                     return iA1;
             }

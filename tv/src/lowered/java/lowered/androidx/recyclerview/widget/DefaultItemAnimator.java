@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.DefaultItemAnimator */
+/** DefaultItemAnimator.java (androidx.recyclerview.widget.DefaultItemAnimator) */
 public final class DefaultItemAnimator {
     public static boolean DEBUG;
     /** Landroid/animation/TimeInterpolator; */

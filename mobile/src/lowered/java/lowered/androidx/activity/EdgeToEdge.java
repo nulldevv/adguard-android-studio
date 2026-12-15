@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.EdgeToEdge */
+/** EdgeToEdge.kt (androidx.activity.EdgeToEdge) */
 public final class EdgeToEdge {
     public static int DefaultDarkScrim;
     public static int DefaultLightScrim;
@@ -26,7 +26,7 @@ public final class EdgeToEdge {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 0;
         o0 = null;
         i1 = 3;
@@ -39,9 +39,9 @@ public final class EdgeToEdge {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "statusBarStyle";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         i0 = 0;
         o0 = null;
         i1 = 2;
@@ -50,7 +50,7 @@ public final class EdgeToEdge {
     }
 
     /** enable(Landroidx/activity/ComponentActivity;Landroidx/activity/SystemBarStyle;Landroidx/activity/SystemBarStyle;)V */
-    public static void enable$3(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void enableEdgeToEdge(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i6 = 0, i7 = 0;
         int block = 0;
@@ -58,25 +58,25 @@ public final class EdgeToEdge {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "statusBarStyle";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "navigationBarStyle";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = ((api.android.app.Activity) arg1).getWindow();
                     o5 = ((api.android.view.Window) o0).getDecorView();
                     o0 = "window.decorView";
-                    api.kotlin.jvm.internal.p.f(o5, o0);
-                    o0 = ((api.androidx.activity.SystemBarStyle) arg2).getDetectDarkMode$activity_release();
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o0);
+                    o0 = ((api.androidx.activity.SystemBarStyle) arg2).getDetectDarkMode();
                     o1 = ((api.android.view.View) o5).getResources();
                     o2 = "view.resources";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o0 = ((api.kotlin.jvm.functions.Function1) o0).invoke(o1);
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
                     i6 = ((api.java.lang.Boolean) o0).booleanValue();
-                    o0 = ((api.androidx.activity.SystemBarStyle) arg3).getDetectDarkMode$activity_release();
+                    o0 = ((api.androidx.activity.SystemBarStyle) arg3).getDetectDarkMode();
                     o1 = ((api.android.view.View) o5).getResources();
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o0 = ((api.kotlin.jvm.functions.Function1) o0).invoke(o1);
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
                     i7 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -99,7 +99,7 @@ public final class EdgeToEdge {
                 case 5:
                     o4 = ((api.android.app.Activity) arg1).getWindow();
                     arg1 = "window";
-                    api.kotlin.jvm.internal.p.f(o4, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, arg1);
                     o2 = arg2;
                     o3 = arg3;
                     ((api.androidx.activity.EdgeToEdgeImpl) o1).setUp(o2, o3, o4, o5, i6, i7);
@@ -144,7 +144,7 @@ public final class EdgeToEdge {
                     o3 = null;
                     arg3 = api.androidx.activity.SystemBarStyle$Companion.auto$default(o0, i1, i2, o3, i4, o5);
                 case 4:
-                    api.androidx.activity.EdgeToEdge.enable(arg1, arg2, arg3);
+                    api.androidx.activity.EdgeToEdge.enableEdgeToEdge(arg1, arg2, arg3);
                     return;
             }
         }

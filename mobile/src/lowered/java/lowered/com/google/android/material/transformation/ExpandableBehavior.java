@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transformation;
 
-/** com.google.android.material.transformation.ExpandableBehavior */
+/** ExpandableBehavior.java (com.google.android.material.transformation.ExpandableBehavior) */
 public abstract class ExpandableBehavior {
     public static final int STATE_COLLAPSED = 2;
     public static final int STATE_EXPANDED = 1;

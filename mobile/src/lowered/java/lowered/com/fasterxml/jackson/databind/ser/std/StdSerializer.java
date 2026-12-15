@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.StdSerializer */
+/** StdSerializer.java (com.fasterxml.jackson.databind.ser.std.StdSerializer) */
 public abstract class StdSerializer {
     /** Ljava/lang/Object; */
     public static Object KEY_CONTENT_CONVERTER_LOCK;

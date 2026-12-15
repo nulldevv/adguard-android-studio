@@ -1,6 +1,6 @@
 package lowered.androidx.core.view.inputmethod;
 
-/** androidx.core.view.inputmethod.InputConnectionCompat */
+/** InputConnectionCompat.java (androidx.core.view.inputmethod.InputConnectionCompat) */
 public final class InputConnectionCompat {
     public static final String COMMIT_CONTENT_ACTION = "androidx.core.view.inputmethod.InputConnectionCompat.COMMIT_CONTENT";
     public static final String COMMIT_CONTENT_CONTENT_URI_INTEROP_KEY = "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_URI";
@@ -342,7 +342,7 @@ public final class InputConnectionCompat {
                     arg1 = caughtError;
                     arg2 = "InputConnectionCompat";
                     oA2 = "Can\'t insert content from IME; requestPermission() failed";
-                    api.io.sentry.android.core.w0.g(arg2, oA2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(arg2, oA2, arg1);
                     return i1;
                 case 7:
                     oA2 = api.android.content.ClipData.$allocate();

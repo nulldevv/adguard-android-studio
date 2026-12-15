@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.Lifecycle$State */
+/** Lifecycle.kt (androidx.lifecycle.Lifecycle$State) */
 public final class Lifecycle$State {
     /** [Landroidx/lifecycle/Lifecycle$State; */
     public static Object[] $VALUES;
@@ -87,7 +87,7 @@ public final class Lifecycle$State {
     }
 
     /** isAtLeast(Landroidx/lifecycle/Lifecycle$State;)Z */
-    public static int isAtLeast(Object self, Object arg1) throws Throwable {
+    public static int isAtLeast(Object self, Object state) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -95,15 +95,15 @@ public final class Lifecycle$State {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    iA1 = ((api.java.lang.Enum) self).compareTo(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(state, o0);
+                    iA1 = ((api.java.lang.Enum) self).compareTo(state);
                     if (iA1 < 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    state = null;
                 case 3:
                     return iA1;
             }

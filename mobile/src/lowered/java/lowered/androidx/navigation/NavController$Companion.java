@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavController$Companion */
+/** NavController.kt (androidx.navigation.NavController$Companion) */
 public final class NavController$Companion {
 
     /** <init>()V */
@@ -21,8 +21,8 @@ public final class NavController$Companion {
     }
 
     /** enableDeepLinkSaveState(Z)V */
-    public static void enableDeepLinkSaveState(Object self, int arg1) throws Throwable {
-        api.androidx.navigation.NavController.access$setDeepLinkSaveState$cp(arg1);
+    public static void enableDeepLinkSaveState(Object self, int saveState) throws Throwable {
+        api.androidx.navigation.NavController.access$setDeepLinkSaveState$cp(saveState);
         return;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ClassesInfoCache */
+/** ClassesInfoCache.java (androidx.lifecycle.ClassesInfoCache) */
 public final class ClassesInfoCache {
     public static final int CALL_TYPE_NO_ARG = 0;
     public static final int CALL_TYPE_PROVIDER = 1;

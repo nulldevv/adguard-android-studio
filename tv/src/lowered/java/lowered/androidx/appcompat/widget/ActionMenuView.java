@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionMenuView */
+/** ActionMenuView.java (androidx.appcompat.widget.ActionMenuView) */
 public final class ActionMenuView {
     public static final int GENERATED_ITEM_PADDING = 4;
     public static final int MIN_CELL_SIZE = 56;

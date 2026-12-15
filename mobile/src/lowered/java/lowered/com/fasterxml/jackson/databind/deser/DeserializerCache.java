@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.DeserializerCache */
+/** DeserializerCache.java (com.fasterxml.jackson.databind.deser.DeserializerCache) */
 public final class DeserializerCache {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/util/LRUMap; */

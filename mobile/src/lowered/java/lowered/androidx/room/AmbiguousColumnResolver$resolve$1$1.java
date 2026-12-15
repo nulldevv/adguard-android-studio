@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.AmbiguousColumnResolver$resolve$1$1 */
+/** AmbiguousColumnResolver.kt (androidx.room.AmbiguousColumnResolver$resolve$1$1) */
 public final class AmbiguousColumnResolver$resolve$1$1 {
     /** [Ljava/lang/String; */
     public String[] $mapping;
@@ -15,7 +15,7 @@ public final class AmbiguousColumnResolver$resolve$1$1 {
         ((api.androidx.room.AmbiguousColumnResolver$resolve$1$1) self).$mappingMatches = arg2;
         ((api.androidx.room.AmbiguousColumnResolver$resolve$1$1) self).$mappingIndex = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,7 +28,7 @@ public final class AmbiguousColumnResolver$resolve$1$1 {
         iA2 = ((api.java.lang.Number) arg2).intValue();
         arg3 = bridge.Runtime.cast(arg3, api.java.util.List.class);
         ((api.androidx.room.AmbiguousColumnResolver$resolve$1$1) self).invoke(iA1, iA2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -41,7 +41,7 @@ public final class AmbiguousColumnResolver$resolve$1$1 {
             switch (block) {
                 case 0:
                     o0 = "resultColumnsSublist";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = ((api.androidx.room.AmbiguousColumnResolver$resolve$1$1) self).$mapping;
                     o1 = api.java.util.ArrayList.$allocate();
                     i2 = java.lang.reflect.Array.getLength(o0);
@@ -62,7 +62,7 @@ public final class AmbiguousColumnResolver$resolve$1$1 {
                     o7 = o6;
                     o7 = bridge.Runtime.cast(o7, api.androidx.room.AmbiguousColumnResolver$ResultColumn.class);
                     o7 = ((api.androidx.room.AmbiguousColumnResolver$ResultColumn) o7).component1();
-                    i7 = api.kotlin.jvm.internal.p.b(o4, o7);
+                    i7 = api.kotlin.jvm.internal.Intrinsics.b(o4, o7);
                     if (i7 == 0) { block = 3; continue; }
                 case 5:
                     block = 7; continue;
@@ -86,9 +86,9 @@ public final class AmbiguousColumnResolver$resolve$1$1 {
                     arg3 = ((api.java.util.List) arg3).get(i0);
                     arg3 = bridge.Runtime.cast(arg3, api.java.util.List.class);
                     o0 = api.androidx.room.AmbiguousColumnResolver$Match.$allocate();
-                    o2 = api.z7.h.$allocate();
+                    o2 = api.z7.PrimitiveRanges$h.$allocate();
                     arg2 = arg2 + -1;
-                    ((api.z7.h) o2).$init(arg1, arg2);
+                    ((api.z7.PrimitiveRanges$h) o2).$init(arg1, arg2);
                     ((api.androidx.room.AmbiguousColumnResolver$Match) o0).$init(o2, o1);
                     ((api.java.util.List) arg3).add(o0);
                     return;

@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.EmojiCompat */
+/** EmojiCompat.java (androidx.emoji2.text.EmojiCompat) */
 public final class EmojiCompat {
     /** Ljava/lang/Object; */
     public static Object CONFIG_LOCK;

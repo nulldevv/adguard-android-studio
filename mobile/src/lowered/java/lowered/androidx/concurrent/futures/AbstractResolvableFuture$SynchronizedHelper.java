@@ -1,6 +1,6 @@
 package lowered.androidx.concurrent.futures;
 
-/** androidx.concurrent.futures.AbstractResolvableFuture$SynchronizedHelper */
+/** AbstractResolvableFuture.java (androidx.concurrent.futures.AbstractResolvableFuture$SynchronizedHelper) */
 public final class AbstractResolvableFuture$SynchronizedHelper {
 
     /** <init>()V */

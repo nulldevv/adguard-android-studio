@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentPagerAdapter */
+/** FragmentPagerAdapter.java (androidx.fragment.app.FragmentPagerAdapter) */
 public abstract class FragmentPagerAdapter {
     public static final int BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT = 1;
     public static final int BEHAVIOR_SET_USER_VISIBLE_HINT = 0;

@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.IncompleteLocalTime */
+/** LocalTimeFormat.kt (kotlinx.datetime.format.IncompleteLocalTime) */
 public final class IncompleteLocalTime {
     /** Lkotlinx/datetime/format/AmPmMarker; */
     public Object amPm;
@@ -40,14 +40,14 @@ public final class IncompleteLocalTime {
     }
 
     /** <init>(Ljava/lang/Integer;Ljava/lang/Integer;Lkotlinx/datetime/format/AmPmMarker;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+    public static void initialize$2(Object self, Object hour, Object hourOfAmPm, Object amPm, Object minute, Object second, Object nanosecond) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).hour = arg1;
-        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).hourOfAmPm = arg2;
-        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).amPm = arg3;
-        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).minute = arg4;
-        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).second = arg5;
-        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).nanosecond = arg6;
+        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).hour = hour;
+        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).hourOfAmPm = hourOfAmPm;
+        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).amPm = amPm;
+        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).minute = minute;
+        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).second = second;
+        ((api.kotlinx.datetime.format.IncompleteLocalTime) self).nanosecond = nanosecond;
         return;
     }
 
@@ -129,7 +129,7 @@ public final class IncompleteLocalTime {
     }
 
     /** copy()Lkotlinx/datetime/format/IncompleteLocalTime; */
-    public static Object copy$2(Object self) throws Throwable {
+    public static Object copy2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         o7 = api.kotlinx.datetime.format.IncompleteLocalTime.$allocate();
         o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) self).getHour();
@@ -144,51 +144,51 @@ public final class IncompleteLocalTime {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.IncompleteLocalTime ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.IncompleteLocalTime ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalTime) self).getHour();
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.IncompleteLocalTime.class);
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) arg1).getHour();
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.IncompleteLocalTime.class);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) other).getHour();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 8; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalTime) self).getHourOfAmPm();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) arg1).getHourOfAmPm();
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) other).getHourOfAmPm();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 8; continue; }
                 case 3:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalTime) self).getAmPm();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) arg1).getAmPm();
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) other).getAmPm();
                     if (o0 != o1) { block = 8; continue; }
                 case 4:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalTime) self).getMinute();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) arg1).getMinute();
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) other).getMinute();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 8; continue; }
                 case 5:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalTime) self).getSecond();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) arg1).getSecond();
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) other).getSecond();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 8; continue; }
                 case 6:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalTime) self).getNanosecond();
-                    arg1 = ((api.kotlinx.datetime.format.IncompleteLocalTime) arg1).getNanosecond();
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = ((api.kotlinx.datetime.format.IncompleteLocalTime) other).getNanosecond();
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                     if (iA1 == 0) { block = 8; continue; }
                 case 7:
                     iA1 = 1;
                     block = 9; continue;
                 case 8:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 9:
                     return iA1;
             }
@@ -315,7 +315,7 @@ public final class IncompleteLocalTime {
     }
 
     /** populateFrom(Lkotlinx/datetime/LocalTime;)V */
-    public static void populateFrom(Object self, Object arg1) throws Throwable {
+    public static void populateFrom(Object self, Object localTime) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -323,18 +323,18 @@ public final class IncompleteLocalTime {
             switch (block) {
                 case 0:
                     o0 = "localTime";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.kotlinx.datetime.LocalTime) arg1).getHour();
+                    api.kotlin.jvm.internal.Intrinsics.g(localTime, o0);
+                    i0 = ((api.kotlinx.datetime.LocalTime) localTime).getHour();
                     o0 = api.java.lang.Integer.valueOf(i0);
                     ((api.kotlinx.datetime.format.IncompleteLocalTime) self).setHour(o0);
-                    i0 = ((api.kotlinx.datetime.LocalTime) arg1).getHour();
+                    i0 = ((api.kotlinx.datetime.LocalTime) localTime).getHour();
                     i0 = i0 + 11;
                     i1 = 12;
                     i0 = i0 % i1;
                     i0 = i0 + 1;
                     o0 = api.java.lang.Integer.valueOf(i0);
                     ((api.kotlinx.datetime.format.IncompleteLocalTime) self).setHourOfAmPm(o0);
-                    i0 = ((api.kotlinx.datetime.LocalTime) arg1).getHour();
+                    i0 = ((api.kotlinx.datetime.LocalTime) localTime).getHour();
                     if (i0 < i1) { block = 2; continue; }
                 case 1:
                     o0 = api.kotlinx.datetime.format.AmPmMarker.PM;
@@ -343,15 +343,15 @@ public final class IncompleteLocalTime {
                     o0 = api.kotlinx.datetime.format.AmPmMarker.AM;
                 case 3:
                     ((api.kotlinx.datetime.format.IncompleteLocalTime) self).setAmPm(o0);
-                    i0 = ((api.kotlinx.datetime.LocalTime) arg1).getMinute();
+                    i0 = ((api.kotlinx.datetime.LocalTime) localTime).getMinute();
                     o0 = api.java.lang.Integer.valueOf(i0);
                     ((api.kotlinx.datetime.format.IncompleteLocalTime) self).setMinute(o0);
-                    i0 = ((api.kotlinx.datetime.LocalTime) arg1).getSecond();
+                    i0 = ((api.kotlinx.datetime.LocalTime) localTime).getSecond();
                     o0 = api.java.lang.Integer.valueOf(i0);
                     ((api.kotlinx.datetime.format.IncompleteLocalTime) self).setSecond(o0);
-                    iA1 = ((api.kotlinx.datetime.LocalTime) arg1).getNanosecond();
-                    arg1 = api.java.lang.Integer.valueOf(iA1);
-                    ((api.kotlinx.datetime.format.IncompleteLocalTime) self).setNanosecond(arg1);
+                    iA1 = ((api.kotlinx.datetime.LocalTime) localTime).getNanosecond();
+                    localTime = api.java.lang.Integer.valueOf(iA1);
+                    ((api.kotlinx.datetime.format.IncompleteLocalTime) self).setNanosecond(localTime);
                     return;
             }
         }

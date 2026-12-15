@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.DateTimePeriod */
+/** DateTimePeriod.kt (kotlinx.datetime.DateTimePeriod) */
 public abstract class DateTimePeriod {
     /** Lkotlinx/datetime/DateTimePeriod$Companion; */
     public static Object Companion;
@@ -9,10 +9,10 @@ public abstract class DateTimePeriod {
     public abstract int getDays();
 
     /** getTotalMonths$kotlinx_datetime()I */
-    public abstract int getTotalMonths$kotlinx_datetime();
+    public abstract int getTotalMonths();
 
     /** getTotalNanoseconds$kotlinx_datetime()J */
-    public abstract long getTotalNanoseconds$kotlinx_datetime();
+    public abstract long getTotalNanoseconds();
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -47,23 +47,23 @@ public abstract class DateTimePeriod {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths$kotlinx_datetime();
+                    i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths();
                     if (i0 > 0) { block = 6; continue; }
                 case 1:
                     i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getDays();
                     if (i0 > 0) { block = 6; continue; }
                 case 2:
-                    l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
+                    l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
                     l2 = 0L;
                     i0 = Long.compare(l0, l2);
                     if (i0 > 0) { block = 6; continue; }
                 case 3:
-                    i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths$kotlinx_datetime();
+                    i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths();
                     i1 = ((api.kotlinx.datetime.DateTimePeriod) self).getDays();
                     i0 = i0 | i1;
                     if (i0 != 0) { block = 5; continue; }
                 case 4:
-                    l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
+                    l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
                     i0 = Long.compare(l0, l2);
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
@@ -79,7 +79,7 @@ public abstract class DateTimePeriod {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         long l3 = 0L, l5 = 0L;
@@ -88,32 +88,32 @@ public abstract class DateTimePeriod {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.kotlinx.datetime.DateTimePeriod ? 1 : 0);
+                    i1 = (other instanceof api.kotlinx.datetime.DateTimePeriod ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     return i2;
                 case 4:
-                    i1 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths$kotlinx_datetime();
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.DateTimePeriod.class);
-                    i3 = ((api.kotlinx.datetime.DateTimePeriod) arg1).getTotalMonths$kotlinx_datetime();
+                    i1 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths();
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.DateTimePeriod.class);
+                    i3 = ((api.kotlinx.datetime.DateTimePeriod) other).getTotalMonths();
                     if (i1 == i3) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
                     i1 = ((api.kotlinx.datetime.DateTimePeriod) self).getDays();
-                    i3 = ((api.kotlinx.datetime.DateTimePeriod) arg1).getDays();
+                    i3 = ((api.kotlinx.datetime.DateTimePeriod) other).getDays();
                     if (i1 == i3) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
-                    l3 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
-                    l5 = ((api.kotlinx.datetime.DateTimePeriod) arg1).getTotalNanoseconds$kotlinx_datetime();
+                    l3 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
+                    l5 = ((api.kotlinx.datetime.DateTimePeriod) other).getTotalNanoseconds();
                     iA1 = Long.compare(l3, l5);
                     if (iA1 == 0) { block = 10; continue; }
                 case 9:
@@ -128,7 +128,7 @@ public abstract class DateTimePeriod {
     public static int getHours(Object self) throws Throwable {
         int i0 = 0;
         long l0 = 0L, l2 = 0L;
-        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
+        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
         l2 = 3600000000000L;
         l0 = l0 / l2;
         i0 = (int) l0;
@@ -139,7 +139,7 @@ public abstract class DateTimePeriod {
     public static int getMinutes(Object self) throws Throwable {
         int i0 = 0;
         long l0 = 0L, l2 = 0L;
-        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
+        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
         l2 = 3600000000000L;
         l0 = l0 % l2;
         l2 = 60000000000L;
@@ -151,7 +151,7 @@ public abstract class DateTimePeriod {
     /** getMonths()I */
     public static int getMonths(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths$kotlinx_datetime();
+        i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths();
         i0 = i0 % 12;
         return i0;
     }
@@ -160,7 +160,7 @@ public abstract class DateTimePeriod {
     public static int getNanoseconds(Object self) throws Throwable {
         int i0 = 0, i2 = 0;
         long l0 = 0L, l2 = 0L;
-        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
+        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
         i2 = 0x3b9aca00;
         l2 = (long) i2;
         l0 = l0 % l2;
@@ -172,7 +172,7 @@ public abstract class DateTimePeriod {
     public static int getSeconds(Object self) throws Throwable {
         int i0 = 0, i2 = 0;
         long l0 = 0L, l2 = 0L;
-        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
+        l0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
         l2 = 60000000000L;
         l0 = l0 % l2;
         i2 = 0x3b9aca00;
@@ -185,7 +185,7 @@ public abstract class DateTimePeriod {
     /** getYears()I */
     public static int getYears(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths$kotlinx_datetime();
+        i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths();
         i0 = i0 / 12;
         return i0;
     }
@@ -194,12 +194,12 @@ public abstract class DateTimePeriod {
     public static int $hashCode(Object self) throws Throwable {
         int i0 = 0, i1 = 0;
         long l1 = 0L;
-        i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths$kotlinx_datetime();
+        i0 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalMonths();
         i0 = i0 * 31;
         i1 = ((api.kotlinx.datetime.DateTimePeriod) self).getDays();
         i0 = i0 + i1;
         i0 = i0 * 31;
-        l1 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds$kotlinx_datetime();
+        l1 = ((api.kotlinx.datetime.DateTimePeriod) self).getTotalNanoseconds();
         i1 = api.java.lang.Long.$hashCode(l1);
         i0 = i0 + i1;
         return i0;
@@ -328,7 +328,7 @@ public abstract class DateTimePeriod {
                 case 25:
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "toString(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     return o0;
             }
         }

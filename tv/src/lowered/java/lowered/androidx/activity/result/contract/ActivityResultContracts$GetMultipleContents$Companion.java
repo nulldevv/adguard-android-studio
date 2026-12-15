@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result.contract;
 
-/** androidx.activity.result.contract.ActivityResultContracts$GetMultipleContents$Companion */
+/** ActivityResultContracts.kt (androidx.activity.result.contract.ActivityResultContracts$GetMultipleContents$Companion) */
 public final class ActivityResultContracts$GetMultipleContents$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class ActivityResultContracts$GetMultipleContents$Companion {
     }
 
     /** getClipDataUris$activity_release(Landroid/content/Intent;)Ljava/util/List; */
-    public static Object getClipDataUris$activity_release(Object self, Object arg1) throws Throwable {
+    public static Object getClipDataUris(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -24,7 +24,7 @@ public final class ActivityResultContracts$GetMultipleContents$Companion {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = api.java.util.LinkedHashSet.$allocate();
                     ((api.java.util.LinkedHashSet) o0).$init();
                     o1 = ((api.android.content.Intent) arg1).getData();

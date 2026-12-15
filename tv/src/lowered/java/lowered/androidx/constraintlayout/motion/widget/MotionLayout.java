@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.MotionLayout */
+/** MotionLayout.java (androidx.constraintlayout.motion.widget.MotionLayout) */
 public final class MotionLayout {
     public static final boolean DEBUG = false;
     public static final int DEBUG_SHOW_NONE = 0;
@@ -631,7 +631,7 @@ public final class MotionLayout {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "CHECK: motion scene not set! set \"app:layoutDescription=\"@xml/file\"";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                     return;
                 case 2:
                     i0 = ((api.androidx.constraintlayout.motion.widget.MotionScene) o0).getStartId();
@@ -678,7 +678,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) o8).append(o9);
                     ((api.java.lang.StringBuilder) o8).append(o7);
                     o8 = ((api.java.lang.StringBuilder) o8).$toString();
-                    api.io.sentry.android.core.w0.d(o1, o8);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o8);
                 case 8:
                     i8 = ((api.android.util.SparseIntArray) o2).get(i4);
                     if (i8 != i5) { block = 10; continue; }
@@ -691,7 +691,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) o8).append(o9);
                     ((api.java.lang.StringBuilder) o8).append(o7);
                     o7 = ((api.java.lang.StringBuilder) o8).$toString();
-                    api.io.sentry.android.core.w0.d(o1, o7);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o7);
                 case 10:
                     ((api.android.util.SparseIntArray) o0).put(i5, i4);
                     ((api.android.util.SparseIntArray) o2).put(i4, i5);
@@ -705,7 +705,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) o5).append(o7);
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    api.io.sentry.android.core.w0.d(o1, o5);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o5);
                 case 12:
                     o5 = ((api.androidx.constraintlayout.motion.widget.MotionLayout) self).mScene;
                     o4 = ((api.androidx.constraintlayout.motion.widget.MotionScene) o5).getConstraintSet(i4);
@@ -717,7 +717,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     ((api.java.lang.StringBuilder) o4).append(o6);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.d(o1, o4);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o4);
                     block = 3; continue;
                 case 14:
                     return;
@@ -761,7 +761,7 @@ public final class MotionLayout {
                     o8 = " does not!";
                     ((api.java.lang.StringBuilder) o3).append(o8);
                     o3 = ((api.java.lang.StringBuilder) o3).$toString();
-                    api.io.sentry.android.core.w0.f(o5, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o5, o3);
                 case 4:
                     o3 = ((api.androidx.constraintlayout.widget.ConstraintSet) arg2).getConstraint(i7);
                     if (o3 != null) { block = 6; continue; }
@@ -775,7 +775,7 @@ public final class MotionLayout {
                     o4 = api.androidx.constraintlayout.motion.widget.Debug.getName(o6);
                     ((api.java.lang.StringBuilder) o3).append(o4);
                     o3 = ((api.java.lang.StringBuilder) o3).$toString();
-                    api.io.sentry.android.core.w0.f(o5, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o5, o3);
                 case 6:
                     i2 = i2 + 1;
                     block = 1; continue;
@@ -800,7 +800,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) o7).append(o8);
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     o7 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.f(o5, o7);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o5, o7);
                 case 11:
                     i7 = ((api.androidx.constraintlayout.widget.ConstraintSet) arg2).getHeight(i2);
                     o8 = ") no LAYOUT_HEIGHT";
@@ -815,7 +815,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     ((api.java.lang.StringBuilder) o7).append(o8);
                     o7 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.f(o5, o7);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o5, o7);
                 case 13:
                     i2 = ((api.androidx.constraintlayout.widget.ConstraintSet) arg2).getWidth(i2);
                     if (i2 != i3) { block = 15; continue; }
@@ -828,7 +828,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) o2).append(o6);
                     ((api.java.lang.StringBuilder) o2).append(o8);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
-                    api.io.sentry.android.core.w0.f(o5, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o5, o2);
                 case 15:
                     i1 = i1 + 1;
                     block = 8; continue;
@@ -852,7 +852,7 @@ public final class MotionLayout {
                 case 1:
                     arg1 = "MotionLayout";
                     o0 = "CHECK: start and end constraint set should not be the same!";
-                    api.io.sentry.android.core.w0.d(arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, o0);
                 case 2:
                     return;
             }
@@ -1358,7 +1358,7 @@ public final class MotionLayout {
                 case 21:
                     arg1 = "MotionLayout";
                     o1 = "WARNING NO app:layoutDescription tag";
-                    api.io.sentry.android.core.w0.d(arg1, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, o1);
                 case 22:
                     if (i5 != 0) { block = 24; continue; }
                 case 23:
@@ -2853,7 +2853,7 @@ public final class MotionLayout {
                     ((api.java.lang.StringBuilder) oA2).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = "MotionLayout";
-                    api.io.sentry.android.core.w0.f(oA2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(oA2, oA1);
                 case 6:
                     return;
             }
@@ -4414,7 +4414,7 @@ public final class MotionLayout {
         Object o0 = null, o1 = null;
         o0 = "MotionLayout";
         o1 = "This method is deprecated. Please call rebuildScene() instead.";
-        api.io.sentry.android.core.w0.d(o0, o1);
+        api.io.sentry.android.core.SentryLogcatAdapter.d(o0, o1);
         ((api.androidx.constraintlayout.motion.widget.MotionLayout) self).rebuildScene();
         return;
     }
@@ -4734,7 +4734,7 @@ public final class MotionLayout {
                 case 2:
                     o3 = "MotionLayout";
                     o4 = "Warning! Progress is defined for values between 0.0 and 1.0 inclusive";
-                    api.io.sentry.android.core.w0.f(o3, o4);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o4);
                 case 3:
                     i3 = ((api.androidx.constraintlayout.motion.widget.MotionLayout) self).isAttachedToWindow();
                     if (i3 != 0) { block = 7; continue; }
@@ -5249,7 +5249,7 @@ public final class MotionLayout {
                 case 1:
                     oA1 = "MotionLayout";
                     o0 = "MotionScene not defined";
-                    api.io.sentry.android.core.w0.d(oA1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, o0);
                     return;
                 case 2:
                     ((api.androidx.constraintlayout.motion.widget.MotionScene) o0).setDuration(arg1);
@@ -6014,7 +6014,7 @@ public final class MotionLayout {
                 case 2:
                     oA1 = "MotionLayout";
                     arg2 = " no motionScene";
-                    api.io.sentry.android.core.w0.d(oA1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, arg2);
                 case 3:
                     return;
             }

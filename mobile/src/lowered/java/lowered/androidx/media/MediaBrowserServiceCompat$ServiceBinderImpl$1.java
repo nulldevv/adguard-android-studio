@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat$ServiceBinderImpl$1 */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat$ServiceBinderImpl$1) */
 public final class MediaBrowserServiceCompat$ServiceBinderImpl$1 {
     /** Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl; */
     public Object this$1;
@@ -96,7 +96,7 @@ public final class MediaBrowserServiceCompat$ServiceBinderImpl$1 {
                     o1 = ((api.androidx.media.MediaBrowserServiceCompat$ServiceBinderImpl$1) self).val$pkg;
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.f(o4, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o4, o0);
                     block = 9; continue;
                 case 5:
                     try {
@@ -138,7 +138,7 @@ public final class MediaBrowserServiceCompat$ServiceBinderImpl$1 {
                     o2 = ((api.androidx.media.MediaBrowserServiceCompat$ServiceBinderImpl$1) self).val$pkg;
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.f(o4, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o4, o1);
                     o1 = ((api.androidx.media.MediaBrowserServiceCompat$ServiceBinderImpl$1) self).this$1;
                     o1 = ((api.androidx.media.MediaBrowserServiceCompat$ServiceBinderImpl) o1).this$0;
                     o1 = ((api.androidx.media.MediaBrowserServiceCompat) o1).mConnections;

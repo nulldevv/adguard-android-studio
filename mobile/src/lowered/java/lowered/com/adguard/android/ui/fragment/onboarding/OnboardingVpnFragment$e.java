@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingVpnFragment$e */
+/** OnboardingVpnFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingVpnFragment$e) */
 public final class OnboardingVpnFragment$e {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingVpnFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class OnboardingVpnFragment$e {
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingVpnFragment$e) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class OnboardingVpnFragment$e {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingVpnFragment$e) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -61,7 +61,7 @@ public final class OnboardingVpnFragment$e {
                     block = 7; continue;
                 case 4:
                     o0 = caughtError;
-                    i1 = (o0 instanceof api.V4.a ? 1 : 0);
+                    i1 = (o0 instanceof api.V4.VpnNotPreparedException ? 1 : 0);
                     if (i1 == 0) { block = 6; continue; }
                 case 5:
                     o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingVpnFragment$e) self).e;
@@ -70,7 +70,7 @@ public final class OnboardingVpnFragment$e {
                 case 6:
                     o1 = api.com.adguard.android.ui.fragment.onboarding.OnboardingVpnFragment.Q();
                     o2 = "Error while creating of VPN";
-                    ((api.C3.n) o1).error(o2, o0);
+                    ((api.C3.Logger) o1).error(o2, o0);
                 case 7:
                     return;
             }

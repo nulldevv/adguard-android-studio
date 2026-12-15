@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteCompat$Api19Impl */
+/** SupportSQLiteCompat.kt (androidx.sqlite.db.SupportSQLiteCompat$Api19Impl) */
 public final class SupportSQLiteCompat$Api19Impl {
     /** Landroidx/sqlite/db/SupportSQLiteCompat$Api19Impl; */
     public static Object INSTANCE;
@@ -24,20 +24,20 @@ public final class SupportSQLiteCompat$Api19Impl {
     public static Object getNotificationUri(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "cursor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = ((api.android.database.Cursor) arg1).getNotificationUri();
         o0 = "cursor.notificationUri";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         return arg1;
     }
 
     /** isLowRamDevice(Landroid/app/ActivityManager;)Z */
-    public static int isLowRamDevice(Object arg1) throws Throwable {
+    public static int isLowRamDevice(Object activityManager) throws Throwable {
         Object o0 = null;
         int iA0 = 0;
         o0 = "activityManager";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        iA0 = ((api.android.app.ActivityManager) arg1).isLowRamDevice();
+        api.kotlin.jvm.internal.Intrinsics.g(activityManager, o0);
+        iA0 = ((api.android.app.ActivityManager) activityManager).isLowRamDevice();
         return iA0;
     }
 }

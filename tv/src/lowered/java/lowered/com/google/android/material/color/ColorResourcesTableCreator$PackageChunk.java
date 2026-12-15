@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.ColorResourcesTableCreator$PackageChunk */
+/** ColorResourcesTableCreator.java (com.google.android.material.color.ColorResourcesTableCreator$PackageChunk) */
 public final class ColorResourcesTableCreator$PackageChunk {
     public static final short HEADER_SIZE = 288;
     public static final int PACKAGE_NAME_MAX_LENGTH = 128;

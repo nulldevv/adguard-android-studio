@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentActivity */
+/** FragmentActivity.java (androidx.fragment.app.FragmentActivity) */
 public final class FragmentActivity {
     public static final String LIFECYCLE_TAG = "android:support:lifecycle";
     public boolean mCreated;

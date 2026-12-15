@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.LRUMap */
+/** LRUMap.java (com.fasterxml.jackson.databind.util.LRUMap) */
 public final class LRUMap {
     public static final long serialVersionUID = 1L;
     public transient int _jdkSerializeMaxEntries;

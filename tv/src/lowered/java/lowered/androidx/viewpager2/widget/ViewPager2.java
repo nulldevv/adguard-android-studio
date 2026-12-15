@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.widget;
 
-/** androidx.viewpager2.widget.ViewPager2 */
+/** ViewPager2.java (androidx.viewpager2.widget.ViewPager2) */
 public final class ViewPager2 {
     public static final int OFFSCREEN_PAGE_LIMIT_DEFAULT = -1;
     public static final int ORIENTATION_HORIZONTAL = 0;

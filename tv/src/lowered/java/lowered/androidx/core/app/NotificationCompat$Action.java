@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$Action */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$Action) */
 public final class NotificationCompat$Action {
     public static final String EXTRA_SEMANTIC_ACTION = "android.support.action.semanticAction";
     public static final String EXTRA_SHOWS_USER_INTERFACE = "android.support.action.showsUserInterface";

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jdk8;
 
-/** com.fasterxml.jackson.datatype.jdk8.StreamSerializer */
+/** StreamSerializer.java (com.fasterxml.jackson.datatype.jdk8.StreamSerializer) */
 public final class StreamSerializer {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/JsonSerializer; */

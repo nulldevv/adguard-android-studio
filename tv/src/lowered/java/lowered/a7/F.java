@@ -1,6 +1,6 @@
 package lowered.a7;
 
-/** a7.F */
+/** propertiesConventionUtil.kt (a7.F) */
 public final class F {
 
     /** a(Lq7/f;)Ljava/util/List; */
@@ -12,25 +12,25 @@ public final class F {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.q7.f) arg1).e();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    o0 = ((api.q7.Name) arg1).e();
                     o1 = "asString(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    i1 = api.a7.A.c(o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    i1 = api.a7.JvmAbi.c(o0);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     arg1 = api.a7.F.b(arg1);
                     arg1 = api.n6.q.q(arg1);
                     return arg1;
                 case 2:
-                    i0 = api.a7.A.d(o0);
+                    i0 = api.a7.JvmAbi.d(o0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     arg1 = api.a7.F.f(arg1);
                     return arg1;
                 case 4:
-                    o0 = api.a7.g.a;
-                    arg1 = ((api.a7.g) o0).b(arg1);
+                    o0 = api.a7.BuiltinSpecialProperties$g.a;
+                    arg1 = ((api.a7.BuiltinSpecialProperties$g) o0).b(arg1);
                     return arg1;
             }
         }
@@ -45,7 +45,7 @@ public final class F {
             switch (block) {
                 case 0:
                     o0 = "methodName";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i5 = 12;
                     i6 = 0;
                     o6 = null;
@@ -83,7 +83,7 @@ public final class F {
             switch (block) {
                 case 0:
                     o0 = "methodName";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg2 == 0) { block = 3; continue; }
                 case 1:
                     oA1 = "is";
@@ -116,16 +116,16 @@ public final class F {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.q7.f) arg1).k();
+                    i0 = ((api.q7.Name) arg1).k();
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return o1;
                 case 2:
-                    o0 = ((api.q7.f) arg1).g();
+                    o0 = ((api.q7.Name) arg1).g();
                     o2 = "getIdentifier(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o2);
                     i2 = 0;
                     o2 = null;
                     i3 = 2;
@@ -158,7 +158,7 @@ public final class F {
                     arg2 = api.V7.o.s0(o0, arg2);
                     ((api.java.lang.StringBuilder) arg1).append(arg2);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    arg1 = api.q7.f.j(arg1);
+                    arg1 = api.q7.Name.j(arg1);
                     return arg1;
                 case 11:
                     if (arg3 != 0) { block = 13; continue; }
@@ -168,12 +168,12 @@ public final class F {
                     arg1 = api.V7.o.s0(o0, arg2);
                     iA1 = 1;
                     arg1 = api.Q7.a.c(arg1, iA1);
-                    iA1 = api.q7.f.l(arg1);
+                    iA1 = api.q7.Name.l(arg1);
                     if (iA1 != 0) { block = 15; continue; }
                 case 14:
                     return o1;
                 case 15:
-                    arg1 = api.q7.f.j(arg1);
+                    arg1 = api.q7.Name.j(arg1);
                     return arg1;
             }
         }
@@ -208,13 +208,13 @@ public final class F {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "methodName";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i0 = 0;
         o0 = null;
         o0 = api.a7.F.c(arg1, i0);
         i1 = 1;
         arg1 = api.a7.F.c(arg1, i1);
-        arg1 = new api.q7.f[] {(api.q7.f) o0, (api.q7.f) arg1};
+        arg1 = new api.q7.Name[] {(api.q7.Name) o0, (api.q7.Name) arg1};
         arg1 = api.n6.q.r(arg1);
         return arg1;
     }

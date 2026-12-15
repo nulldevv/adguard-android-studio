@@ -1,6 +1,6 @@
 package lowered.W0;
 
-/** W0.d */
+/** StatisticsManager.kt (W0.d) */
 public final class d {
     /** LW0/d$b; */
     public static Object B;
@@ -8,74 +8,74 @@ public final class d {
     public static Object C;
     public static long D;
     /** Ljava/util/HashSet; */
-    public Object A;
+    public Object trackersCompanyCategories;
     /** LI2/e; */
-    public Object a;
+    public Object connectivityManager;
     /** Lp/a; */
-    public Object b;
+    public Object browsersManager;
     /** Lp1/e; */
-    public Object c;
+    public Object storage;
     /** Lk3/a; */
-    public Object d;
+    public Object dbAdapter;
     /** Lo1/d; */
-    public Object e;
+    public Object companiesDataProvider;
     /** Lp2/K; */
-    public Object f;
+    public Object singleThread;
     /** Ljava/util/concurrent/atomic/AtomicLong; */
-    public Object g;
+    public Object tempStatisticsIdFactory;
     /** Ljava/util/HashMap; */
-    public Object h;
+    public Object tempStatistics;
     /** Ljava/util/HashSet; */
-    public Object i;
+    public Object statisticsIdsToRemove;
     /** Ljava/lang/Object; */
-    public Object j;
+    public Object mergeTemporaryStatisticsAndFlushToken;
     /** Lp2/G; */
-    public Object k;
+    public Object mergeTemporaryStatisticsAndFlushTask;
     /** Ljava/util/HashMap; */
-    public Object l;
+    public Object serverAddressSyntheticIdsWithLastTimeToCountSavedBytes;
     /** La2/a; */
-    public Object m;
+    public Object appsAndCompaniesStatisticsAssistant;
     /** LX0/g; */
-    public Object n;
+    public Object indexAssistant;
     /** LX0/c; */
-    public Object o;
+    public Object applicationStatisticsAssistant;
     /** LX0/k; */
-    public Object p;
+    public Object subdomainsByDomainStatisticsAssistant;
     /** LX0/d; */
-    public Object q;
+    public Object companyDomainsStatisticsAssistant;
     /** LX0/j; */
-    public Object r;
+    public Object subdomainStatisticsAssistant;
     /** LX0/f; */
-    public Object s;
+    public Object domainStatisticsAssistant;
     /** LX0/e; */
-    public Object t;
+    public Object companyStatisticsAssistant;
     /** LX0/i; */
-    public Object u;
+    public Object simplifiedConnectionsStatisticsAssistant;
     /** LX0/b; */
-    public Object v;
+    public Object aggregatedCompaniesStatisticsAssistant;
     /** LX0/a; */
-    public Object w;
+    public Object aggregatedAppStatisticsAssistant;
     /** LX0/h; */
-    public Object x;
+    public Object persistentStatisticsMergeAssistant;
     /** Ljava/util/HashMap; */
-    public Object y;
+    public Object reduceStrategies;
     /** LZ0/a; */
-    public Object z;
+    public Object reduceAssistant;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         long l0 = 0L;
-        o0 = api.W0.d$b.$allocate();
+        o0 = api.W0.StatisticsManager$b.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.W0.d$b) o0).$init(o1);
+        ((api.W0.StatisticsManager$b) o0).$init(o1);
         api.W0.d.B = o0;
-        o0 = api.F2.q.a;
+        o0 = api.F2.LoggerFactory.a;
         o1 = api.W0.d.class;
-        o1 = api.kotlin.jvm.internal.G.b(o1);
-        o0 = ((api.F2.q) o0).b(o1);
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+        o0 = ((api.F2.LoggerFactory) o0).b(o1);
         api.W0.d.C = o0;
         l0 = 60000L;
         api.W0.d.D = l0;
@@ -83,139 +83,139 @@ public final class d {
     }
 
     /** <init>(LI2/e;Lp/a;Lp1/e;LW0/b;Ls1/h;Lk3/a;Lo1/d;LB4/f;Lp2/e;Lp2/M;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6, Object arg7, Object arg8, Object arg9, Object arg10) throws Throwable {
+    public static void initialize(Object self, Object connectivityManager, Object browsersManager, Object storage, Object statisticsDataResolver, Object links, Object dbAdapter, Object companiesDataProvider, Object localization, Object bus, Object threading) throws Throwable {
         Object o0 = null;
         int iA6 = 0, iA7 = 0;
         long l0 = 0L;
         o0 = "connectivityManager";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(connectivityManager, o0);
         o0 = "browsersManager";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(browsersManager, o0);
         o0 = "storage";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(storage, o0);
         o0 = "statisticsDataResolver";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(statisticsDataResolver, o0);
         o0 = "links";
-        api.kotlin.jvm.internal.p.f(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(links, o0);
         o0 = "dbAdapter";
-        api.kotlin.jvm.internal.p.f(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(dbAdapter, o0);
         o0 = "companiesDataProvider";
-        api.kotlin.jvm.internal.p.f(arg7, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(companiesDataProvider, o0);
         o0 = "localization";
-        api.kotlin.jvm.internal.p.f(arg8, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(localization, o0);
         o0 = "bus";
-        api.kotlin.jvm.internal.p.f(arg9, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(bus, o0);
         o0 = "threading";
-        api.kotlin.jvm.internal.p.f(arg10, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(threading, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.W0.d) self).a = arg1;
-        ((api.W0.d) self).b = arg2;
-        ((api.W0.d) self).c = arg3;
-        ((api.W0.d) self).d = arg6;
-        ((api.W0.d) self).e = arg7;
-        arg1 = "statistics";
-        arg1 = ((api.p2.M) arg10).b(arg1);
-        ((api.W0.d) self).f = arg1;
-        arg2 = api.java.util.concurrent.atomic.AtomicLong.$allocate();
+        ((api.W0.d) self).connectivityManager = connectivityManager;
+        ((api.W0.d) self).browsersManager = browsersManager;
+        ((api.W0.d) self).storage = storage;
+        ((api.W0.d) self).dbAdapter = dbAdapter;
+        ((api.W0.d) self).companiesDataProvider = companiesDataProvider;
+        connectivityManager = "statistics";
+        connectivityManager = ((api.p2.Threading) threading).b(connectivityManager);
+        ((api.W0.d) self).singleThread = connectivityManager;
+        browsersManager = api.java.util.concurrent.atomic.AtomicLong.$allocate();
         l0 = 0L;
-        ((api.java.util.concurrent.atomic.AtomicLong) arg2).$init(l0);
-        ((api.W0.d) self).g = arg2;
-        arg2 = api.java.util.HashMap.$allocate();
-        ((api.java.util.HashMap) arg2).$init();
-        ((api.W0.d) self).h = arg2;
-        arg2 = api.java.util.HashSet.$allocate();
-        ((api.java.util.HashSet) arg2).$init();
-        ((api.W0.d) self).i = arg2;
-        arg2 = api.java.util.HashMap.$allocate();
-        ((api.java.util.HashMap) arg2).$init();
-        ((api.W0.d) self).l = arg2;
-        arg2 = api.a2.a.$allocate();
-        arg3 = ((api.s1.h) arg5).x();
-        arg5 = ((api.W0.d) self).v();
-        ((api.a2.a) arg2).$init(arg3, arg5);
-        ((api.W0.d) self).m = arg2;
-        arg3 = api.X0.g.$allocate();
-        ((api.X0.g) arg3).$init(arg6);
-        ((api.W0.d) self).n = arg3;
-        arg3 = api.X0.c.$allocate();
-        arg5 = api.W0.d$e.$allocate();
-        ((api.W0.d$e) arg5).$init(self);
-        ((api.X0.c) arg3).$init(arg2, arg5);
-        ((api.W0.d) self).o = arg3;
-        arg3 = api.X0.k.$allocate();
-        arg5 = api.W0.d$u.$allocate();
-        ((api.W0.d$u) arg5).$init(self);
-        ((api.X0.k) arg3).$init(arg5);
-        ((api.W0.d) self).p = arg3;
-        arg3 = api.X0.d.$allocate();
-        arg5 = api.W0.d$g.$allocate();
-        ((api.W0.d$g) arg5).$init(self);
-        ((api.X0.d) arg3).$init(arg5);
-        ((api.W0.d) self).q = arg3;
-        arg3 = api.X0.j.$allocate();
-        arg5 = api.W0.d$t.$allocate();
-        ((api.W0.d$t) arg5).$init(self);
-        ((api.X0.j) arg3).$init(arg5);
-        ((api.W0.d) self).r = arg3;
-        arg3 = api.X0.f.$allocate();
-        arg5 = api.W0.d$j.$allocate();
-        ((api.W0.d$j) arg5).$init(self);
-        ((api.X0.f) arg3).$init(arg5);
-        ((api.W0.d) self).s = arg3;
-        arg3 = api.X0.e.$allocate();
-        arg5 = api.W0.d$h.$allocate();
-        ((api.W0.d$h) arg5).$init(self);
-        ((api.X0.e) arg3).$init(arg4, arg5);
-        ((api.W0.d) self).t = arg3;
-        arg3 = api.X0.i.$allocate();
-        arg5 = api.W0.d$s.$allocate();
-        ((api.W0.d$s) arg5).$init(self);
-        ((api.X0.i) arg3).$init(arg8, arg4, arg5);
-        ((api.W0.d) self).u = arg3;
-        arg3 = api.X0.b.$allocate();
-        arg5 = api.W0.d$d.$allocate();
-        ((api.W0.d$d) arg5).$init(self);
-        ((api.X0.b) arg3).$init(arg2, arg5);
-        ((api.W0.d) self).v = arg3;
-        arg2 = api.X0.a.$allocate();
-        arg3 = api.W0.d$c.$allocate();
-        ((api.W0.d$c) arg3).$init(self);
-        ((api.X0.a) arg2).$init(arg4, arg3);
-        ((api.W0.d) self).w = arg2;
-        arg2 = api.X0.h.$allocate();
-        ((api.X0.h) arg2).$init(arg6);
-        ((api.W0.d) self).x = arg2;
-        arg2 = api.Z0.b.CurrentProtectionSession;
-        arg3 = api.a1.a.$allocate();
-        ((api.a1.a) arg3).$init(arg9, arg10);
-        arg2 = api.m6.t.a(arg2, arg3);
-        arg3 = api.Z0.b.SimplifiedConnectionsStatistics;
-        arg4 = api.b1.c.$allocate();
-        arg5 = api.b1.b.$allocate();
-        ((api.b1.b) arg5).$init();
+        ((api.java.util.concurrent.atomic.AtomicLong) browsersManager).$init(l0);
+        ((api.W0.d) self).tempStatisticsIdFactory = browsersManager;
+        browsersManager = api.java.util.HashMap.$allocate();
+        ((api.java.util.HashMap) browsersManager).$init();
+        ((api.W0.d) self).tempStatistics = browsersManager;
+        browsersManager = api.java.util.HashSet.$allocate();
+        ((api.java.util.HashSet) browsersManager).$init();
+        ((api.W0.d) self).statisticsIdsToRemove = browsersManager;
+        browsersManager = api.java.util.HashMap.$allocate();
+        ((api.java.util.HashMap) browsersManager).$init();
+        ((api.W0.d) self).serverAddressSyntheticIdsWithLastTimeToCountSavedBytes = browsersManager;
+        browsersManager = api.a2.AppsAndCompaniesStatisticsAssistant.$allocate();
+        storage = ((api.s1.Links) links).x();
+        links = ((api.W0.d) self).getDomainsWithCompanies();
+        ((api.a2.AppsAndCompaniesStatisticsAssistant) browsersManager).$init(storage, links);
+        ((api.W0.d) self).appsAndCompaniesStatisticsAssistant = browsersManager;
+        storage = api.X0.IndexAssistant.$allocate();
+        ((api.X0.IndexAssistant) storage).$init(dbAdapter);
+        ((api.W0.d) self).indexAssistant = storage;
+        storage = api.X0.ApplicationStatisticsAssistant.$allocate();
+        links = api.W0.d$e.$allocate();
+        ((api.W0.d$e) links).$init(self);
+        ((api.X0.ApplicationStatisticsAssistant) storage).$init(browsersManager, links);
+        ((api.W0.d) self).applicationStatisticsAssistant = storage;
+        storage = api.X0.SubdomainsByDomainStatisticsAssistant.$allocate();
+        links = api.W0.StatisticsManager$u.$allocate();
+        ((api.W0.StatisticsManager$u) links).$init(self);
+        ((api.X0.SubdomainsByDomainStatisticsAssistant) storage).$init(links);
+        ((api.W0.d) self).subdomainsByDomainStatisticsAssistant = storage;
+        storage = api.X0.CompanyDomainsStatisticsAssistant.$allocate();
+        links = api.W0.StatisticsManager$g.$allocate();
+        ((api.W0.StatisticsManager$g) links).$init(self);
+        ((api.X0.CompanyDomainsStatisticsAssistant) storage).$init(links);
+        ((api.W0.d) self).companyDomainsStatisticsAssistant = storage;
+        storage = api.X0.SubdomainStatisticsAssistant.$allocate();
+        links = api.W0.StatisticsManager$t.$allocate();
+        ((api.W0.StatisticsManager$t) links).$init(self);
+        ((api.X0.SubdomainStatisticsAssistant) storage).$init(links);
+        ((api.W0.d) self).subdomainStatisticsAssistant = storage;
+        storage = api.X0.DomainStatisticsAssistant.$allocate();
+        links = api.W0.StatisticsManager$j.$allocate();
+        ((api.W0.StatisticsManager$j) links).$init(self);
+        ((api.X0.DomainStatisticsAssistant) storage).$init(links);
+        ((api.W0.d) self).domainStatisticsAssistant = storage;
+        storage = api.X0.CompanyStatisticsAssistant.$allocate();
+        links = api.W0.StatisticsManager$h.$allocate();
+        ((api.W0.StatisticsManager$h) links).$init(self);
+        ((api.X0.CompanyStatisticsAssistant) storage).$init(statisticsDataResolver, links);
+        ((api.W0.d) self).companyStatisticsAssistant = storage;
+        storage = api.X0.SimplifiedConnectionsStatisticsAssistant.$allocate();
+        links = api.W0.StatisticsManager$s.$allocate();
+        ((api.W0.StatisticsManager$s) links).$init(self);
+        ((api.X0.SimplifiedConnectionsStatisticsAssistant) storage).$init(localization, statisticsDataResolver, links);
+        ((api.W0.d) self).simplifiedConnectionsStatisticsAssistant = storage;
+        storage = api.X0.AggregatedCompaniesStatisticsAssistant.$allocate();
+        links = api.W0.StatisticsManager$d.$allocate();
+        ((api.W0.StatisticsManager$d) links).$init(self);
+        ((api.X0.AggregatedCompaniesStatisticsAssistant) storage).$init(browsersManager, links);
+        ((api.W0.d) self).aggregatedCompaniesStatisticsAssistant = storage;
+        browsersManager = api.X0.AggregatedAppStatisticsAssistant.$allocate();
+        storage = api.W0.StatisticsManager$c.$allocate();
+        ((api.W0.StatisticsManager$c) storage).$init(self);
+        ((api.X0.AggregatedAppStatisticsAssistant) browsersManager).$init(statisticsDataResolver, storage);
+        ((api.W0.d) self).aggregatedAppStatisticsAssistant = browsersManager;
+        browsersManager = api.X0.PersistentStatisticsMergeAssistant.$allocate();
+        ((api.X0.PersistentStatisticsMergeAssistant) browsersManager).$init(dbAdapter);
+        ((api.W0.d) self).persistentStatisticsMergeAssistant = browsersManager;
+        browsersManager = api.Z0.ReduceType.CurrentProtectionSession;
+        storage = api.a1.CurrentProtectionSessionStrategy.$allocate();
+        ((api.a1.CurrentProtectionSessionStrategy) storage).$init(bus, threading);
+        browsersManager = api.m6.Tuples$t.a(browsersManager, storage);
+        storage = api.Z0.ReduceType.SimplifiedConnectionsStatistics;
+        statisticsDataResolver = api.b1.SimplifiedConnectionsStatisticsReducer.$allocate();
+        links = api.b1.SimplifiedConnectionsStatisticsBundle.$allocate();
+        ((api.b1.SimplifiedConnectionsStatisticsBundle) links).$init();
         iA6 = 0;
-        arg6 = null;
+        dbAdapter = null;
         iA7 = 2;
-        ((api.b1.c) arg4).$init(arg5, arg6, iA7, arg6);
-        arg3 = api.m6.t.a(arg3, arg4);
-        arg2 = new api.m6.n[] {(api.m6.n) arg2, (api.m6.n) arg3};
-        arg2 = api.n6.L.j(arg2);
-        ((api.W0.d) self).y = arg2;
-        arg3 = api.Z0.a.$allocate();
-        ((api.Z0.a) arg3).$init(arg2, arg9, arg10);
-        ((api.W0.d) self).z = arg3;
-        arg2 = api.com.adguard.android.model.statistics.generated.CompanyCategory.SITE_ANALYTICS;
-        arg3 = api.com.adguard.android.model.statistics.generated.CompanyCategory.MOBILE_ANALYTICS;
-        arg4 = api.com.adguard.android.model.statistics.generated.CompanyCategory.TELEMETRY;
-        arg2 = new api.com.adguard.android.model.statistics.generated.CompanyCategory[] {(api.com.adguard.android.model.statistics.generated.CompanyCategory) arg2, (api.com.adguard.android.model.statistics.generated.CompanyCategory) arg3, (api.com.adguard.android.model.statistics.generated.CompanyCategory) arg4};
-        arg2 = api.n6.V.e(arg2);
-        ((api.W0.d) self).A = arg2;
-        arg2 = api.W0.d$a.$allocate();
-        ((api.W0.d$a) arg2).$init(self);
-        ((api.p2.O) arg1).a(arg2);
-        arg1 = api.W0.d.C;
-        arg2 = "Statistics manager is initialized";
-        ((api.F2.n) arg1).info(arg2);
+        ((api.b1.SimplifiedConnectionsStatisticsReducer) statisticsDataResolver).$init(links, dbAdapter, iA7, dbAdapter);
+        storage = api.m6.Tuples$t.a(storage, statisticsDataResolver);
+        browsersManager = new api.m6.Tuples$n[] {(api.m6.Tuples$n) browsersManager, (api.m6.Tuples$n) storage};
+        browsersManager = api.n6.L.j(browsersManager);
+        ((api.W0.d) self).reduceStrategies = browsersManager;
+        storage = api.Z0.ReduceAssistant.$allocate();
+        ((api.Z0.ReduceAssistant) storage).$init(browsersManager, bus, threading);
+        ((api.W0.d) self).reduceAssistant = storage;
+        browsersManager = api.com.adguard.android.model.statistics.generated.CompanyCategory.SITE_ANALYTICS;
+        storage = api.com.adguard.android.model.statistics.generated.CompanyCategory.MOBILE_ANALYTICS;
+        statisticsDataResolver = api.com.adguard.android.model.statistics.generated.CompanyCategory.TELEMETRY;
+        browsersManager = new api.com.adguard.android.model.statistics.generated.CompanyCategory[] {(api.com.adguard.android.model.statistics.generated.CompanyCategory) browsersManager, (api.com.adguard.android.model.statistics.generated.CompanyCategory) storage, (api.com.adguard.android.model.statistics.generated.CompanyCategory) statisticsDataResolver};
+        browsersManager = api.n6.V.e(browsersManager);
+        ((api.W0.d) self).trackersCompanyCategories = browsersManager;
+        browsersManager = api.W0.StatisticsManager$a.$allocate();
+        ((api.W0.StatisticsManager$a) browsersManager).$init(self);
+        ((api.p2.WorkExecutor$O) connectivityManager).a(browsersManager);
+        connectivityManager = api.W0.d.C;
+        browsersManager = "Statistics manager is initialized";
+        ((api.F2.Logger) connectivityManager).info(browsersManager);
         return;
     }
 
@@ -347,7 +347,7 @@ public final class d {
 
     /** b(LW0/d;)LX0/g; */
     public static Object b(Object arg1) throws Throwable {
-        arg1 = ((api.W0.d) arg1).n;
+        arg1 = ((api.W0.d) arg1).indexAssistant;
         return arg1;
     }
 
@@ -360,37 +360,37 @@ public final class d {
 
     /** d(LW0/d;)Ljava/lang/Object; */
     public static Object d(Object arg1) throws Throwable {
-        arg1 = ((api.W0.d) arg1).j;
+        arg1 = ((api.W0.d) arg1).mergeTemporaryStatisticsAndFlushToken;
         return arg1;
     }
 
     /** e(LW0/d;)LZ0/a; */
     public static Object e(Object arg1) throws Throwable {
-        arg1 = ((api.W0.d) arg1).z;
+        arg1 = ((api.W0.d) arg1).reduceAssistant;
         return arg1;
     }
 
     /** f(LW0/d;)Lp2/K; */
     public static Object f(Object arg1) throws Throwable {
-        arg1 = ((api.W0.d) arg1).f;
+        arg1 = ((api.W0.d) arg1).singleThread;
         return arg1;
     }
 
     /** g(LW0/d;)Ljava/util/HashSet; */
     public static Object g(Object arg1) throws Throwable {
-        arg1 = ((api.W0.d) arg1).i;
+        arg1 = ((api.W0.d) arg1).statisticsIdsToRemove;
         return arg1;
     }
 
     /** h(LW0/d;)Lp1/e; */
     public static Object h(Object arg1) throws Throwable {
-        arg1 = ((api.W0.d) arg1).c;
+        arg1 = ((api.W0.d) arg1).storage;
         return arg1;
     }
 
     /** i(LW0/d;)Ljava/util/HashMap; */
     public static Object i(Object arg1) throws Throwable {
-        arg1 = ((api.W0.d) arg1).h;
+        arg1 = ((api.W0.d) arg1).tempStatistics;
         return arg1;
     }
 
@@ -420,13 +420,13 @@ public final class d {
 
     /** n(LW0/d;Lp2/G;)V */
     public static void n(Object arg1, Object arg2) throws Throwable {
-        ((api.W0.d) arg1).k = arg2;
+        ((api.W0.d) arg1).mergeTemporaryStatisticsAndFlushTask = arg2;
         return;
     }
 
     /** o(LW0/d;Ljava/lang/Object;)V */
     public static void o(Object arg1, Object arg2) throws Throwable {
-        ((api.W0.d) arg1).j = arg2;
+        ((api.W0.d) arg1).mergeTemporaryStatisticsAndFlushToken = arg2;
         return;
     }
 
@@ -443,24 +443,24 @@ public final class d {
     }
 
     /** A(J)V */
-    public static void A(Object self, long arg1) throws Throwable {
+    public static void A(Object self, long id) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.W0.d) self).f;
-        o1 = api.W0.d$l.$allocate();
-        ((api.W0.d$l) o1).$init(self, arg1);
-        ((api.p2.O) o0).a(o1);
+        o0 = ((api.W0.d) self).singleThread;
+        o1 = api.W0.StatisticsManager$l.$allocate();
+        ((api.W0.StatisticsManager$l) o1).$init(self, id);
+        ((api.p2.WorkExecutor$O) o0).a(o1);
         return;
     }
 
     /** B(Ljava/util/Collection;)V */
-    public static void B(Object self, Object arg1) throws Throwable {
+    public static void B(Object self, Object ids) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "ids";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = ((api.W0.d) self).f;
-        o1 = api.W0.d$m.$allocate();
-        ((api.W0.d$m) o1).$init(self, arg1);
-        ((api.p2.O) o0).a(o1);
+        api.kotlin.jvm.internal.Intrinsics.f(ids, o0);
+        o0 = ((api.W0.d) self).singleThread;
+        o1 = api.W0.StatisticsManager$m.$allocate();
+        ((api.W0.StatisticsManager$m) o1).$init(self, ids);
+        ((api.p2.WorkExecutor$O) o0).a(o1);
         return;
     }
 
@@ -474,11 +474,11 @@ public final class d {
                 case 0:
                     o0 = api.W0.d.C;
                     o1 = "Request \'merge persistent statistics and flush\' received";
-                    ((api.F2.n) o0).info(o1);
-                    o1 = ((api.W0.d) self).n;
-                    ((api.X0.g) o1).b();
+                    ((api.F2.Logger) o0).info(o1);
+                    o1 = ((api.W0.d) self).indexAssistant;
+                    ((api.X0.IndexAssistant) o1).b();
                     ((api.W0.d) self).E();
-                    o1 = ((api.W0.d) self).x;
+                    o1 = ((api.W0.d) self).persistentStatisticsMergeAssistant;
                     o2 = ((api.W0.d) self).w();
                     if (o2 == null) { block = 2; continue; }
                 case 1:
@@ -487,11 +487,11 @@ public final class d {
                 case 2:
                     l2 = 0L;
                 case 3:
-                    ((api.X0.h) o1).a(l2);
+                    ((api.X0.PersistentStatisticsMergeAssistant) o1).a(l2);
                     o1 = "Request \'merge persistent statistics and flush\' processed";
-                    ((api.F2.n) o0).info(o1);
-                    o0 = ((api.W0.d) self).n;
-                    ((api.X0.g) o0).a();
+                    ((api.F2.Logger) o0).info(o1);
+                    o0 = ((api.W0.d) self).indexAssistant;
+                    ((api.X0.IndexAssistant) o0).a();
                     return;
             }
         }
@@ -500,10 +500,10 @@ public final class d {
     /** D()V */
     public static void D(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.W0.d) self).f;
-        o1 = api.W0.d$n.$allocate();
-        ((api.W0.d$n) o1).$init(self);
-        ((api.p2.O) o0).a(o1);
+        o0 = ((api.W0.d) self).singleThread;
+        o1 = api.W0.StatisticsManager$n.$allocate();
+        ((api.W0.StatisticsManager$n) o1).$init(self);
+        ((api.p2.WorkExecutor$O) o0).a(o1);
         return;
     }
 
@@ -520,13 +520,13 @@ public final class d {
                     o1 = self;
                     o0 = api.W0.d.C;
                     o2 = "Request \'merge temporary statistics and flush\' received";
-                    ((api.F2.n) o0).info(o2);
-                    o0 = ((api.W0.d) o1).z;
-                    ((api.Z0.a) o0).e();
-                    o0 = api.H4.d.$allocate();
-                    ((api.H4.d) o0).$init();
-                    o0 = ((api.H4.l) o0).f();
-                    o2 = ((api.W0.d) o1).h;
+                    ((api.F2.Logger) o0).info(o2);
+                    o0 = ((api.W0.d) o1).reduceAssistant;
+                    ((api.Z0.ReduceAssistant) o0).e();
+                    o0 = api.H4.TimeRangeUnit$d.$allocate();
+                    ((api.H4.TimeRangeUnit$d) o0).$init();
+                    o0 = ((api.H4.TimeRangeUnit$l) o0).f();
+                    o2 = ((api.W0.d) o1).tempStatistics;
                     o3 = api.java.util.HashMap.$allocate();
                     ((api.java.util.HashMap) o3).$init();
                     o2 = ((api.java.util.Map) o2).entrySet();
@@ -538,43 +538,43 @@ public final class d {
                     o4 = ((api.java.util.Iterator) o2).next();
                     o4 = bridge.Runtime.cast(o4, api.java.util.Map$Entry.class);
                     o4 = ((api.java.util.Map$Entry) o4).getValue();
-                    o4 = bridge.Runtime.cast(o4, api.W0.a.class);
-                    l5 = ((api.W0.a) o4).g();
+                    o4 = bridge.Runtime.cast(o4, api.W0.StatisticsData.class);
+                    l5 = ((api.W0.StatisticsData) o4).g();
                     l7 = 0L;
                     i5 = Long.compare(l5, l7);
                     if (i5 != 0) { block = 10; continue; }
                 case 3:
-                    l5 = ((api.W0.a) o4).e();
+                    l5 = ((api.W0.StatisticsData) o4).e();
                     i5 = Long.compare(l5, l7);
                     if (i5 != 0) { block = 10; continue; }
                 case 4:
-                    l5 = ((api.W0.a) o4).f();
+                    l5 = ((api.W0.StatisticsData) o4).f();
                     i5 = Long.compare(l5, l7);
                     if (i5 != 0) { block = 10; continue; }
                 case 5:
-                    l5 = ((api.W0.a) o4).b();
+                    l5 = ((api.W0.StatisticsData) o4).b();
                     i5 = Long.compare(l5, l7);
                     if (i5 != 0) { block = 10; continue; }
                 case 6:
-                    l5 = ((api.W0.a) o4).c();
+                    l5 = ((api.W0.StatisticsData) o4).c();
                     i5 = Long.compare(l5, l7);
                     if (i5 != 0) { block = 10; continue; }
                 case 7:
-                    l5 = ((api.W0.a) o4).d();
+                    l5 = ((api.W0.StatisticsData) o4).d();
                     i5 = Long.compare(l5, l7);
                     if (i5 != 0) { block = 10; continue; }
                 case 8:
-                    l5 = ((api.W0.a) o4).l();
+                    l5 = ((api.W0.StatisticsData) o4).l();
                     i5 = Long.compare(l5, l7);
                     if (i5 != 0) { block = 10; continue; }
                 case 9:
                     block = 1; continue;
                 case 10:
-                    l5 = ((api.W0.a) o4).k();
-                    l10 = ((api.H4.n) o0).a(l5);
-                    o5 = ((api.W0.a) o4).i();
-                    o6 = ((api.W0.a) o4).j();
-                    o7 = ((api.W0.a) o4).h();
+                    l5 = ((api.W0.StatisticsData) o4).k();
+                    l10 = ((api.H4.TruncateUnit$n) o0).a(l5);
+                    o5 = ((api.W0.StatisticsData) o4).i();
+                    o6 = ((api.W0.StatisticsData) o4).j();
+                    o7 = ((api.W0.StatisticsData) o4).h();
                     i7 = ((api.com.adguard.mobile.multikit.common.management.connectivity.NetworkType) o7).getCode();
                     o8 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o8).$init();
@@ -590,35 +590,35 @@ public final class d {
                     o6 = ((api.java.util.Map) o3).get(o5);
                     if (o6 != null) { block = 12; continue; }
                 case 11:
-                    o7 = api.q1.h.l;
-                    o8 = ((api.W0.a) o4).i();
-                    o9 = ((api.W0.a) o4).h();
-                    o12 = ((api.W0.a) o4).j();
-                    o6 = ((api.q1.h$a) o7).a(o8, o9, l10, o12);
+                    o7 = api.q1.PersistentStatisticsData.l;
+                    o8 = ((api.W0.StatisticsData) o4).i();
+                    o9 = ((api.W0.StatisticsData) o4).h();
+                    o12 = ((api.W0.StatisticsData) o4).j();
+                    o6 = ((api.q1.PersistentStatisticsData$a) o7).a(o8, o9, l10, o12);
                     ((api.java.util.Map) o3).put(o5, o6);
                 case 12:
                     o7 = o6;
-                    o7 = bridge.Runtime.cast(o7, api.q1.h.class);
-                    l8 = ((api.W0.a) o4).g();
-                    l10 = ((api.W0.a) o4).e();
-                    l12 = ((api.W0.a) o4).f();
-                    l14 = ((api.W0.a) o4).b();
-                    l16 = ((api.W0.a) o4).c();
-                    l18 = ((api.W0.a) o4).d();
-                    l20 = ((api.W0.a) o4).l();
-                    ((api.q1.h) o7).l(l8, l10, l12, l14, l16, l18, l20);
-                    ((api.W0.a) o4).m();
+                    o7 = bridge.Runtime.cast(o7, api.q1.PersistentStatisticsData.class);
+                    l8 = ((api.W0.StatisticsData) o4).g();
+                    l10 = ((api.W0.StatisticsData) o4).e();
+                    l12 = ((api.W0.StatisticsData) o4).f();
+                    l14 = ((api.W0.StatisticsData) o4).b();
+                    l16 = ((api.W0.StatisticsData) o4).c();
+                    l18 = ((api.W0.StatisticsData) o4).d();
+                    l20 = ((api.W0.StatisticsData) o4).l();
+                    ((api.q1.PersistentStatisticsData) o7).l(l8, l10, l12, l14, l16, l18, l20);
+                    ((api.W0.StatisticsData) o4).m();
                     block = 1; continue;
                 case 13:
                     try {
-                        o0 = ((api.W0.d) o1).c;
+                        o0 = ((api.W0.d) o1).storage;
                         o2 = ((api.java.util.HashMap) o3).values();
                         o4 = "<get-values>(...)";
-                        api.kotlin.jvm.internal.p.e(o2, o4);
-                        ((api.p1.e) o0).b(o2);
-                        o0 = ((api.W0.d) o1).i;
+                        api.kotlin.jvm.internal.Intrinsics.e(o2, o4);
+                        ((api.p1.StatisticsStorage) o0).b(o2);
+                        o0 = ((api.W0.d) o1).statisticsIdsToRemove;
                         i0 = ((api.java.util.HashSet) o0).size();
-                        o2 = ((api.W0.d) o1).i;
+                        o2 = ((api.W0.d) o1).statisticsIdsToRemove;
                         o2 = ((api.java.lang.Iterable) o2).iterator();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -637,7 +637,7 @@ public final class d {
                         o4 = ((api.java.util.Iterator) o2).next();
                         o4 = bridge.Runtime.cast(o4, api.java.lang.Number.class);
                         l4 = ((api.java.lang.Number) o4).longValue();
-                        o6 = ((api.W0.d) o1).h;
+                        o6 = ((api.W0.d) o1).tempStatistics;
                         o4 = api.java.lang.Long.valueOf(l4);
                         ((api.java.util.HashMap) o6).remove(o4);
                         block = 14; continue;
@@ -655,7 +655,7 @@ public final class d {
                     }
                 case 17:
                     try {
-                        o2 = ((api.W0.d) o1).i;
+                        o2 = ((api.W0.d) o1).statisticsIdsToRemove;
                         ((api.java.util.HashSet) o2).clear();
                         o2 = api.W0.d.C;
                         i3 = ((api.java.util.HashMap) o3).size();
@@ -668,7 +668,7 @@ public final class d {
                         ((api.java.lang.StringBuilder) o4).append(o3);
                         ((api.java.lang.StringBuilder) o4).append(i0);
                         o0 = ((api.java.lang.StringBuilder) o4).$toString();
-                        ((api.F2.n) o2).info(o0);
+                        ((api.F2.Logger) o2).info(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 16; continue;
@@ -678,7 +678,7 @@ public final class d {
                 case 19:
                     o2 = api.W0.d.C;
                     o3 = "Can\'t merge temporary statistics and flush";
-                    ((api.F2.n) o2).error(o3, o0);
+                    ((api.F2.Logger) o2).error(o3, o0);
                 case 20:
                     return;
             }
@@ -686,7 +686,7 @@ public final class d {
     }
 
     /** F(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V */
-    public static void F(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void F(Object self, Object query, Object process) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA2 = 0;
         Throwable caughtError = null;
@@ -694,15 +694,15 @@ public final class d {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.W0.d) self).d;
-                    o1 = api.r1.c.c;
-                    arg1 = ((api.k3.a) o0).R(o1, arg1);
-                    arg1 = ((api.h3.e) arg1).a();
-                    arg1 = bridge.Runtime.cast(arg1, api.k3.g.class);
-                    if (arg1 == null) { block = 9; continue; }
+                    o0 = ((api.W0.d) self).dbAdapter;
+                    o1 = api.r1.StatisticsTableInfo.c;
+                    query = ((api.k3.DatabaseAdapter) o0).R(o1, query);
+                    query = ((api.h3.StorageValue) query).a();
+                    query = bridge.Runtime.cast(query, api.k3.RowIterator.class);
+                    if (query == null) { block = 9; continue; }
                 case 1:
                     try {
-                        o0 = ((api.java.lang.Iterable) arg1).iterator();
+                        o0 = ((api.java.lang.Iterable) query).iterator();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -718,7 +718,7 @@ public final class d {
                 case 3:
                     try {
                         o1 = ((api.java.util.Iterator) o0).next();
-                        ((api.kotlin.jvm.functions.Function1) arg2).invoke(o1);
+                        ((api.kotlin.jvm.functions.Function1) process).invoke(o1);
                         block = 2; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -726,7 +726,7 @@ public final class d {
                     }
                 case 4:
                     try {
-                        arg2 = caughtError;
+                        process = caughtError;
                         block = 7; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -734,26 +734,26 @@ public final class d {
                     }
                 case 5:
                     try {
-                        arg2 = api.m6.E.a;
+                        process = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
                     }
                 case 6:
                     iA2 = 0;
-                    arg2 = null;
-                    api.z6.a.a(arg1, arg2);
+                    process = null;
+                    api.z6.AutoCloseableJVM.a(query, process);
                     block = 9; continue;
                 case 7:
                     try {
-                        throw (Throwable) arg2;
+                        throw (Throwable) process;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
                     }
                 case 8:
                     o0 = caughtError;
-                    api.z6.a.a(arg1, arg2);
+                    api.z6.AutoCloseableJVM.a(query, process);
                     throw (Throwable) o0;
                 case 9:
                     return;
@@ -766,11 +766,11 @@ public final class d {
         Object o0 = null, o1 = null;
         o0 = api.W0.d.C;
         o1 = "Request \'process recording stop and flush temporary statistics\' received";
-        ((api.F2.n) o0).info(o1);
-        o0 = ((api.W0.d) self).f;
-        o1 = api.W0.d$o.$allocate();
-        ((api.W0.d$o) o1).$init(self);
-        o0 = api.p2.P.a(o0, o1);
+        ((api.F2.Logger) o0).info(o1);
+        o0 = ((api.W0.d) self).singleThread;
+        o1 = api.W0.StatisticsManager$o.$allocate();
+        ((api.W0.StatisticsManager$o) o1).$init(self);
+        o0 = api.p2.WorkExecutor$P.a(o0, o1);
         return o0;
     }
 
@@ -779,74 +779,74 @@ public final class d {
         Object o0 = null, o1 = null;
         o0 = api.W0.d.C;
         o1 = "Request \'process recording stop and flush temporary statistics\' received";
-        ((api.F2.n) o0).info(o1);
-        o0 = ((api.W0.d) self).f;
-        o1 = api.W0.d$p.$allocate();
-        ((api.W0.d$p) o1).$init(self);
-        ((api.p2.O) o0).a(o1);
+        ((api.F2.Logger) o0).info(o1);
+        o0 = ((api.W0.d) self).singleThread;
+        o1 = api.W0.StatisticsManager$p.$allocate();
+        ((api.W0.StatisticsManager$p) o1).$init(self);
+        ((api.p2.WorkExecutor$O) o0).a(o1);
         return;
     }
 
     /** I(Ljava/lang/String;Ljava/lang/String;)J */
-    public static long I(Object self, Object arg1, Object arg2) throws Throwable {
+    public static long I(Object self, Object packageName, Object serverAddress) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o5 = null, o6 = null, o7 = null, o10 = null;
         long l3 = 0L, l8 = 0L;
         o0 = "packageName";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(packageName, o0);
         o0 = "serverAddress";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        o0 = ((api.W0.d) self).g;
+        api.kotlin.jvm.internal.Intrinsics.f(serverAddress, o0);
+        o0 = ((api.W0.d) self).tempStatisticsIdFactory;
         l8 = ((api.java.util.concurrent.atomic.AtomicLong) o0).getAndIncrement();
-        o0 = ((api.W0.d) self).a;
-        o0 = ((api.I2.e) o0).a();
-        o6 = ((api.I2.f) o0).b();
-        o0 = ((api.W0.d) self).f;
-        o10 = api.W0.d$q.$allocate();
+        o0 = ((api.W0.d) self).connectivityManager;
+        o0 = ((api.I2.ConnectivityManager) o0).getConnectivityState();
+        o6 = ((api.I2.ConnectivityState$f) o0).b();
+        o0 = ((api.W0.d) self).singleThread;
+        o10 = api.W0.StatisticsManager$q.$allocate();
         o1 = o10;
         o2 = self;
         l3 = l8;
-        o5 = arg1;
-        o7 = arg2;
-        ((api.W0.d$q) o1).$init(o2, l3, o5, o6, o7);
-        ((api.p2.O) o0).a(o10);
+        o5 = packageName;
+        o7 = serverAddress;
+        ((api.W0.StatisticsManager$q) o1).$init(o2, l3, o5, o6, o7);
+        ((api.p2.WorkExecutor$O) o0).a(o10);
         return l8;
     }
 
     /** J(Ljava/lang/String;Ljava/lang/String;JJJJJ)J */
-    public static long J(Object self, Object arg1, Object arg2, long arg3, long arg4, long arg5, long arg6, long arg7) throws Throwable {
+    public static long J(Object self, Object packageName, Object serverAddress, long blockedAdsOrTrackers, long blockedThreats, long totalRequests, long bytesSent, long bytesReceived) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o20 = null, o21 = null, o22 = null;
         long l2 = 0L, l8 = 0L, l10 = 0L, l12 = 0L, l14 = 0L, l16 = 0L, l18 = 0L;
         o0 = self;
         o1 = self;
         o7 = self;
-        o4 = arg1;
-        o6 = arg2;
-        l8 = arg3;
-        l10 = arg4;
-        l12 = arg5;
-        l14 = arg6;
-        l16 = arg7;
+        o4 = packageName;
+        o6 = serverAddress;
+        l8 = blockedAdsOrTrackers;
+        l10 = blockedThreats;
+        l12 = totalRequests;
+        l14 = bytesSent;
+        l16 = bytesReceived;
         o2 = "packageName";
-        o3 = arg1;
-        api.kotlin.jvm.internal.p.f(o3, o2);
-        o2 = ((api.W0.d) o0).g;
+        o3 = packageName;
+        api.kotlin.jvm.internal.Intrinsics.f(o3, o2);
+        o2 = ((api.W0.d) o0).tempStatisticsIdFactory;
         l18 = ((api.java.util.concurrent.atomic.AtomicLong) o2).getAndIncrement();
         l2 = l18;
-        o5 = ((api.W0.d) o0).a;
-        o5 = ((api.I2.e) o5).a();
-        o5 = ((api.I2.f) o5).b();
+        o5 = ((api.W0.d) o0).connectivityManager;
+        o5 = ((api.I2.ConnectivityManager) o5).getConnectivityState();
+        o5 = ((api.I2.ConnectivityState$f) o5).b();
         o20 = o1;
-        o1 = ((api.W0.d) o0).f;
-        arg1 = o1;
-        o1 = api.W0.d$r.$allocate();
+        o1 = ((api.W0.d) o0).singleThread;
+        packageName = o1;
+        o1 = api.W0.StatisticsManager$r.$allocate();
         o0 = o1;
-        o21 = arg1;
+        o21 = packageName;
         o22 = o1;
         o1 = o20;
-        ((api.W0.d$r) o0).$init(o1, l2, o4, o5, o6, o7, l8, l10, l12, l14, l16);
+        ((api.W0.StatisticsManager$r) o0).$init(o1, l2, o4, o5, o6, o7, l8, l10, l12, l14, l16);
         o0 = o21;
         o1 = o22;
-        ((api.p2.O) o0).a(o1);
+        ((api.p2.WorkExecutor$O) o0).a(o1);
         return l18;
     }
 
@@ -858,21 +858,21 @@ public final class d {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.W0.d) self).k;
+                    o0 = ((api.W0.d) self).mergeTemporaryStatisticsAndFlushTask;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p2.G) o0).cancel();
+                    ((api.p2.ScheduledWork) o0).cancel();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.W0.d) self).k = o0;
-                    ((api.W0.d) self).j = o0;
-                    o0 = ((api.W0.d) self).i;
-                    o1 = ((api.W0.d) self).h;
+                    ((api.W0.d) self).mergeTemporaryStatisticsAndFlushTask = o0;
+                    ((api.W0.d) self).mergeTemporaryStatisticsAndFlushToken = o0;
+                    o0 = ((api.W0.d) self).statisticsIdsToRemove;
+                    o1 = ((api.W0.d) self).tempStatistics;
                     o1 = ((api.java.util.HashMap) o1).keySet();
                     ((api.java.util.AbstractCollection) o0).addAll(o1);
                     ((api.W0.d) self).E();
-                    o0 = ((api.W0.d) self).l;
+                    o0 = ((api.W0.d) self).serverAddressSyntheticIdsWithLastTimeToCountSavedBytes;
                     ((api.java.util.HashMap) o0).clear();
                     return;
             }
@@ -892,93 +892,93 @@ public final class d {
                     o8 = self;
                     o4 = arg2;
                     i9 = ((api.W0.d) self).z(arg2);
-                    o2 = ((api.W0.a) arg1).h();
-                    o3 = ((api.W0.a) arg1).i();
+                    o2 = ((api.W0.StatisticsData) arg1).h();
+                    o3 = ((api.W0.StatisticsData) arg1).i();
                     o1 = self;
                     i5 = i9;
                     l6 = arg3;
                     l1 = ((api.W0.d) o1).r(o2, o3, o4, i5, l6);
-                    l3 = ((api.W0.a) arg1).f();
+                    l3 = ((api.W0.StatisticsData) arg1).f();
                     l3 = l3 + l1;
-                    ((api.W0.a) arg1).r(l3);
+                    ((api.W0.StatisticsData) arg1).r(l3);
                     l3 = 0L;
                     if (i9 == 0) { block = 2; continue; }
                 case 1:
-                    l5 = ((api.W0.a) arg1).d();
+                    l5 = ((api.W0.StatisticsData) arg1).d();
                     l5 = l5 + arg3;
-                    ((api.W0.a) arg1).p(l5);
+                    ((api.W0.StatisticsData) arg1).p(l5);
                     l5 = l3;
                     l3 = arg3;
                     block = 3; continue;
                 case 2:
-                    l5 = ((api.W0.a) arg1).b();
+                    l5 = ((api.W0.StatisticsData) arg1).b();
                     l5 = l5 + arg3;
-                    ((api.W0.a) arg1).n(l5);
+                    ((api.W0.StatisticsData) arg1).n(l5);
                     l5 = arg3;
                 case 3:
-                    l9 = ((api.W0.a) arg1).c();
+                    l9 = ((api.W0.StatisticsData) arg1).c();
                     l9 = l9 + arg4;
-                    ((api.W0.a) arg1).o(l9);
-                    l9 = ((api.W0.a) arg1).g();
+                    ((api.W0.StatisticsData) arg1).o(l9);
+                    l9 = ((api.W0.StatisticsData) arg1).g();
                     l9 = l9 + arg6;
-                    ((api.W0.a) arg1).s(l9);
-                    l9 = ((api.W0.a) arg1).e();
+                    ((api.W0.StatisticsData) arg1).s(l9);
+                    l9 = ((api.W0.StatisticsData) arg1).e();
                     l9 = l9 + arg7;
-                    ((api.W0.a) arg1).q(l9);
-                    l9 = ((api.W0.a) arg1).l();
+                    ((api.W0.StatisticsData) arg1).q(l9);
+                    l9 = ((api.W0.StatisticsData) arg1).l();
                     l9 = l9 + arg5;
-                    ((api.W0.a) arg1).t(l9);
-                    o0 = api.m6.s.$allocate();
+                    ((api.W0.StatisticsData) arg1).t(l9);
+                    o0 = api.m6.Tuples$s.$allocate();
                     o3 = api.java.lang.Long.valueOf(l3);
                     o4 = api.java.lang.Long.valueOf(l5);
                     o1 = api.java.lang.Long.valueOf(l1);
-                    ((api.m6.s) o0).$init(o3, o4, o1);
+                    ((api.m6.Tuples$s) o0).$init(o3, o4, o1);
                     return o0;
             }
         }
     }
 
     /** N(JJJ)V */
-    public static void N(Object self, long arg1, long arg2, long arg3) throws Throwable {
+    public static void N(Object self, long id, long bytesSent, long bytesReceived) throws Throwable {
         Object o0 = null, o1 = null, o8 = null, o9 = null, o10 = null;
         long l2 = 0L, l4 = 0L, l6 = 0L;
         o8 = self;
-        o9 = ((api.W0.d) o8).f;
-        o10 = api.W0.e.$allocate();
+        o9 = ((api.W0.d) o8).singleThread;
+        o10 = api.W0.StatisticsManager$e.$allocate();
         o0 = o10;
         o1 = self;
-        l2 = arg1;
-        l4 = arg2;
-        l6 = arg3;
-        ((api.W0.e) o0).$init(o1, l2, l4, l6);
-        ((api.p2.O) o9).a(o10);
+        l2 = id;
+        l4 = bytesSent;
+        l6 = bytesReceived;
+        ((api.W0.StatisticsManager$e) o0).$init(o1, l2, l4, l6);
+        ((api.p2.WorkExecutor$O) o9).a(o10);
         return;
     }
 
     /** O(JLjava/lang/String;JJJJJ)V */
-    public static void O(Object self, long arg1, Object arg2, long arg3, long arg4, long arg5, long arg6, long arg7) throws Throwable {
+    public static void O(Object self, long id, Object serverAddress, long blockedAdsOrTrackers, long blockedThreats, long totalRequests, long bytesSent, long bytesReceived) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o5 = null, o14 = null, o16 = null;
         long l3 = 0L, l6 = 0L, l8 = 0L, l10 = 0L, l12 = 0L, l14 = 0L;
         o0 = api.W0.d.f(self);
-        o14 = api.W0.f.$allocate();
+        o14 = api.W0.StatisticsManager$f.$allocate();
         o1 = o14;
         o2 = self;
-        l3 = arg1;
-        o5 = arg2;
-        l6 = arg3;
-        l8 = arg4;
-        l10 = arg5;
-        l12 = arg6;
+        l3 = id;
+        o5 = serverAddress;
+        l6 = blockedAdsOrTrackers;
+        l8 = blockedThreats;
+        l10 = totalRequests;
+        l12 = bytesSent;
         o16 = o14;
-        l14 = arg7;
-        ((api.W0.f) o1).$init(o2, l3, o5, l6, l8, l10, l12, l14);
+        l14 = bytesReceived;
+        ((api.W0.StatisticsManager$f) o1).$init(o2, l3, o5, l6, l8, l10, l12, l14);
         o1 = o16;
-        ((api.p2.O) o0).a(o1);
+        ((api.p2.WorkExecutor$O) o0).a(o1);
         return;
     }
 
     /** r(Lcom/adguard/mobile/multikit/common/management/connectivity/NetworkType;Ljava/lang/String;Ljava/lang/String;ZJ)J */
-    public static long r(Object self, Object arg1, Object arg2, Object arg3, int arg4, long arg5) throws Throwable {
+    public static long r(Object self, Object networkType, Object packageName, Object serverAddress, int tracker, long blockedAdsOrTrackers) throws Throwable {
         Object o2 = null, oA6 = null;
         int i2 = 0, iA1 = 0;
         long l0 = 0L, l2 = 0L, l3 = 0L, l5 = 0L, lA2 = 0L, lA4 = 0L;
@@ -987,41 +987,41 @@ public final class d {
             switch (block) {
                 case 0:
                     l0 = 0L;
-                    i2 = Long.compare(arg5, l0);
+                    i2 = Long.compare(blockedAdsOrTrackers, l0);
                     if (i2 > 0) { block = 2; continue; }
                 case 1:
                     return l0;
                 case 2:
-                    o2 = ((api.W0.d) self).b;
-                    i2 = ((api.p.a) o2).a(arg2);
-                    l3 = ((api.W0.d) self).s(arg1, arg2, i2, arg4);
-                    arg5 = arg5 * l3;
-                    arg1 = api.F6.c.e;
+                    o2 = ((api.W0.d) self).browsersManager;
+                    i2 = ((api.p.BrowsersManager) o2).a(packageName);
+                    l3 = ((api.W0.d) self).s(networkType, packageName, i2, tracker);
+                    blockedAdsOrTrackers = blockedAdsOrTrackers * l3;
+                    networkType = api.F6.Random$c.e;
                     l5 = 1L;
-                    arg5 = arg5 + l5;
-                    lA4 = ((api.F6.c$a) arg1).g(l3, arg5);
-                    if (arg3 == null) { block = 11; continue; }
+                    blockedAdsOrTrackers = blockedAdsOrTrackers + l5;
+                    lA4 = ((api.F6.Random$a) networkType).g(l3, blockedAdsOrTrackers);
+                    if (serverAddress == null) { block = 11; continue; }
                 case 3:
                     if (i2 == 0) { block = 5; continue; }
                 case 4:
                     block = 11; continue;
                 case 5:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    arg2 = "_";
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    ((api.java.lang.StringBuilder) arg1).append(arg3);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    networkType = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) networkType).$init();
+                    ((api.java.lang.StringBuilder) networkType).append(packageName);
+                    packageName = "_";
+                    ((api.java.lang.StringBuilder) networkType).append(packageName);
+                    ((api.java.lang.StringBuilder) networkType).append(serverAddress);
+                    networkType = ((api.java.lang.StringBuilder) networkType).$toString();
                     lA2 = api.java.lang.System.currentTimeMillis();
-                    oA6 = ((api.W0.d) self).l;
-                    oA6 = ((api.java.util.HashMap) oA6).get(arg1);
+                    oA6 = ((api.W0.d) self).serverAddressSyntheticIdsWithLastTimeToCountSavedBytes;
+                    oA6 = ((api.java.util.HashMap) oA6).get(networkType);
                     oA6 = bridge.Runtime.cast(oA6, api.java.lang.Long.class);
                     if (oA6 != null) { block = 7; continue; }
                 case 6:
-                    arg2 = api.java.lang.Long.valueOf(lA2);
-                    arg3 = ((api.W0.d) self).l;
-                    ((api.java.util.Map) arg3).put(arg1, arg2);
+                    packageName = api.java.lang.Long.valueOf(lA2);
+                    serverAddress = ((api.W0.d) self).serverAddressSyntheticIdsWithLastTimeToCountSavedBytes;
+                    ((api.java.util.Map) serverAddress).put(networkType, packageName);
                     return lA4;
                 case 7:
                     l2 = ((api.java.lang.Number) oA6).longValue();
@@ -1042,7 +1042,7 @@ public final class d {
     }
 
     /** s(Lcom/adguard/mobile/multikit/common/management/connectivity/NetworkType;Ljava/lang/String;ZZ)J */
-    public static long s(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static long s(Object self, Object networkType, Object packageName, int isAppBrowser, int tracker) throws Throwable {
         Object oA3 = null, oA4 = null;
         int iA1 = 0, iA2 = 0;
         long l0 = 0L, l2 = 0L, lA1 = 0L;
@@ -1051,14 +1051,14 @@ public final class d {
             switch (block) {
                 case 0:
                     l0 = 5L;
-                    if (arg4 != 0) { block = 2; continue; }
+                    if (tracker != 0) { block = 2; continue; }
                 case 1:
-                    arg4 = 3;
-                    l2 = (long) arg4;
+                    tracker = 3;
+                    l2 = (long) tracker;
                     l0 = l0 * l2;
                 case 2:
                     oA4 = "com.adguard.dns";
-                    iA2 = api.kotlin.jvm.internal.p.a(oA4, arg2);
+                    iA2 = api.kotlin.jvm.internal.Intrinsics.a(oA4, packageName);
                     if (iA2 == 0) { block = 5; continue; }
                 case 3:
                     iA1 = 10;
@@ -1068,13 +1068,13 @@ public final class d {
                     block = 9; continue;
                 case 5:
                     iA2 = 2;
-                    if (arg3 == 0) { block = 7; continue; }
+                    if (isAppBrowser == 0) { block = 7; continue; }
                 case 6:
                     lA1 = (long) iA2;
                     block = 4; continue;
                 case 7:
                     oA3 = api.com.adguard.mobile.multikit.common.management.connectivity.NetworkType.Cellular;
-                    if (arg1 != oA3) { block = 9; continue; }
+                    if (networkType != oA3) { block = 9; continue; }
                 case 8:
                     lA1 = (long) iA2;
                     l0 = l0 / lA1;
@@ -1090,10 +1090,10 @@ public final class d {
     /** t()V */
     public static void t(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.W0.d) self).f;
+        o0 = ((api.W0.d) self).singleThread;
         o1 = api.W0.d$f.$allocate();
         ((api.W0.d$f) o1).$init(self);
-        ((api.p2.O) o0).a(o1);
+        ((api.p2.WorkExecutor$O) o0).a(o1);
         return;
     }
 
@@ -1109,23 +1109,23 @@ public final class d {
                 case 0:
                     o0 = api.W0.d.C;
                     o1 = "Request \'debounce temporary statistics merge once\' received";
-                    ((api.F2.n) o0).debug(o1);
-                    o0 = ((api.W0.d) self).j;
+                    ((api.F2.Logger) o0).debug(o1);
+                    o0 = ((api.W0.d) self).mergeTemporaryStatisticsAndFlushToken;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     o0 = api.java.lang.Object.$allocate();
                     ((api.java.lang.Object) o0).$init();
-                    ((api.W0.d) self).j = o0;
+                    ((api.W0.d) self).mergeTemporaryStatisticsAndFlushToken = o0;
                 case 3:
                     try {
-                        o1 = ((api.W0.d) self).f;
+                        o1 = ((api.W0.d) self).singleThread;
                         l2 = api.W0.d.D;
-                        o4 = api.W0.d$i.$allocate();
-                        ((api.W0.d$i) o4).$init(self, o0);
-                        o1 = ((api.p2.O) o1).d(l2, o4);
-                        o2 = ((api.W0.d) self).j;
+                        o4 = api.W0.StatisticsManager$i.$allocate();
+                        ((api.W0.StatisticsManager$i) o4).$init(self, o0);
+                        o1 = ((api.p2.WorkExecutor$O) o1).d(l2, o4);
+                        o2 = ((api.W0.d) self).mergeTemporaryStatisticsAndFlushToken;
                         if (o2 != o0) { block = 7; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1133,7 +1133,7 @@ public final class d {
                     }
                 case 4:
                     try {
-                        ((api.W0.d) self).k = o1;
+                        ((api.W0.d) self).mergeTemporaryStatisticsAndFlushTask = o1;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -1146,13 +1146,13 @@ public final class d {
                 case 7:
                     return;
                 case 8:
-                    o2 = ((api.W0.d) self).j;
+                    o2 = ((api.W0.d) self).mergeTemporaryStatisticsAndFlushToken;
                     if (o2 != o0) { block = 10; continue; }
                 case 9:
                     i0 = 0;
                     o0 = null;
-                    ((api.W0.d) self).j = o0;
-                    ((api.W0.d) self).k = o0;
+                    ((api.W0.d) self).mergeTemporaryStatisticsAndFlushToken = o0;
+                    ((api.W0.d) self).mergeTemporaryStatisticsAndFlushTask = o0;
                 case 10:
                     throw (Throwable) o1;
             }
@@ -1160,10 +1160,10 @@ public final class d {
     }
 
     /** v()Ljava/util/Map; */
-    public static Object v(Object self) throws Throwable {
+    public static Object getDomainsWithCompanies(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.W0.d) self).e;
-        o0 = ((api.o1.d) o0).e();
+        o0 = ((api.W0.d) self).companiesDataProvider;
+        o0 = ((api.o1.CompaniesDataProvider) o0).e();
         return o0;
     }
 
@@ -1176,12 +1176,12 @@ public final class d {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.W0.d) self).d;
-                    o1 = api.r1.c.c;
+                    o0 = ((api.W0.d) self).dbAdapter;
+                    o1 = api.r1.StatisticsTableInfo.c;
                     o2 = "SELECT MIN(average_time) AS min_time FROM statistics";
-                    o0 = ((api.k3.a) o0).R(o1, o2);
-                    o0 = ((api.h3.e) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.k3.g.class);
+                    o0 = ((api.k3.DatabaseAdapter) o0).R(o1, o2);
+                    o0 = ((api.h3.StorageValue) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.k3.RowIterator.class);
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
@@ -1189,7 +1189,7 @@ public final class d {
                     return o1;
                 case 2:
                     try {
-                        o2 = ((api.k3.g) o0).X();
+                        o2 = ((api.k3.RowIterator) o0).X();
                         if (o2 == null) { block = 6; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1198,7 +1198,7 @@ public final class d {
                 case 3:
                     try {
                         o3 = "min_time";
-                        o2 = ((api.k3.e) o2).a(o3);
+                        o2 = ((api.k3.Row) o2).a(o3);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -1211,7 +1211,7 @@ public final class d {
                 case 6:
                     o2 = o1;
                 case 7:
-                    api.z6.a.a(o0, o1);
+                    api.z6.AutoCloseableJVM.a(o0, o1);
                     return o2;
                 case 8:
                     try {
@@ -1222,14 +1222,14 @@ public final class d {
                     }
                 case 9:
                     o2 = caughtError;
-                    api.z6.a.a(o0, o1);
+                    api.z6.AutoCloseableJVM.a(o0, o1);
                     throw (Throwable) o2;
             }
         }
     }
 
     /** x(LH4/l;)Ljava/util/List; */
-    public static Object x(Object self, Object arg1) throws Throwable {
+    public static Object x(Object self, Object period) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -1237,17 +1237,17 @@ public final class d {
             switch (block) {
                 case 0:
                     o0 = "period";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.W0.d) self).y;
-                    o1 = api.Z0.b.SimplifiedConnectionsStatistics;
+                    api.kotlin.jvm.internal.Intrinsics.f(period, o0);
+                    o0 = ((api.W0.d) self).reduceStrategies;
+                    o1 = api.Z0.ReduceType.SimplifiedConnectionsStatistics;
                     o0 = ((api.java.util.HashMap) o0).get(o1);
-                    o0 = bridge.Runtime.cast(o0, api.a1.b.class);
+                    o0 = bridge.Runtime.cast(o0, api.a1.ReduceStrategy.class);
                     if (o0 == null) { block = 10; continue; }
                 case 1:
-                    i1 = (o0 instanceof api.b1.c ? 1 : 0);
+                    i1 = (o0 instanceof api.b1.SimplifiedConnectionsStatisticsReducer ? 1 : 0);
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
-                    o0 = bridge.Runtime.cast(o0, api.b1.c.class);
+                    o0 = bridge.Runtime.cast(o0, api.b1.SimplifiedConnectionsStatisticsReducer.class);
                     block = 4; continue;
                 case 3:
                     i0 = 0;
@@ -1255,25 +1255,25 @@ public final class d {
                 case 4:
                     if (o0 == null) { block = 10; continue; }
                 case 5:
-                    i1 = ((api.b1.c) o0).h();
+                    i1 = ((api.b1.SimplifiedConnectionsStatisticsReducer) o0).getInflated();
                     if (i1 != 0) { block = 7; continue; }
                 case 6:
-                    o1 = ((api.W0.d) self).f;
-                    o2 = api.W0.d$k.e;
-                    o1 = api.p2.P.a(o1, o2);
-                    ((api.p2.r) o1).c();
+                    o1 = ((api.W0.d) self).singleThread;
+                    o2 = api.W0.StatisticsManager$k.e;
+                    o1 = api.p2.WorkExecutor$P.a(o1, o2);
+                    ((api.p2.Future) o1).c();
                 case 7:
-                    o0 = ((api.b1.c) o0).i();
+                    o0 = ((api.b1.SimplifiedConnectionsStatisticsReducer) o0).i();
                     if (o0 == null) { block = 10; continue; }
                 case 8:
-                    arg1 = ((api.b1.b) o0).d(arg1);
-                    if (arg1 == null) { block = 10; continue; }
+                    period = ((api.b1.SimplifiedConnectionsStatisticsBundle) o0).d(period);
+                    if (period == null) { block = 10; continue; }
                 case 9:
                     block = 11; continue;
                 case 10:
-                    arg1 = api.n6.q.m();
+                    period = api.n6.q.m();
                 case 11:
-                    return arg1;
+                    return period;
             }
         }
     }
@@ -1290,18 +1290,18 @@ public final class d {
                     o0 = self;
                     o1 = api.W0.d.C;
                     o2 = "Request \'inflate reducers\' received";
-                    ((api.F2.n) o1).info(o2);
+                    ((api.F2.Logger) o1).info(o2);
                     l1 = api.java.lang.System.currentTimeMillis();
-                    o3 = api.H4.d.$allocate();
-                    ((api.H4.d) o3).$init();
-                    o4 = api.H4.f.$allocate();
-                    ((api.H4.f) o4).$init();
-                    o5 = api.H4.e.$allocate();
-                    ((api.H4.e) o5).$init();
+                    o3 = api.H4.TimeRangeUnit$d.$allocate();
+                    ((api.H4.TimeRangeUnit$d) o3).$init();
+                    o4 = api.H4.TimeRangeUnit$f.$allocate();
+                    ((api.H4.TimeRangeUnit$f) o4).$init();
+                    o5 = api.H4.TimeRangeUnit$e.$allocate();
+                    ((api.H4.TimeRangeUnit$e) o5).$init();
                     o6 = api.H4.a.$allocate();
                     ((api.H4.a) o6).$init();
                     i7 = 4;
-                    o7 = new api.H4.l[i7];
+                    o7 = new api.H4.TimeRangeUnit$l[i7];
                     i8 = 0;
                     o8 = null;
                     ((Object[]) o7)[i8] = o3;
@@ -1312,18 +1312,18 @@ public final class d {
                     i3 = 3;
                     ((Object[]) o7)[i3] = o6;
                     o14 = api.n6.q.p(o7);
-                    o3 = ((api.W0.d) o0).y;
-                    o4 = api.Z0.b.SimplifiedConnectionsStatistics;
+                    o3 = ((api.W0.d) o0).reduceStrategies;
+                    o4 = api.Z0.ReduceType.SimplifiedConnectionsStatistics;
                     o3 = ((api.java.util.HashMap) o3).get(o4);
-                    o3 = bridge.Runtime.cast(o3, api.a1.b.class);
+                    o3 = bridge.Runtime.cast(o3, api.a1.ReduceStrategy.class);
                     if (o3 == null) { block = 20; continue; }
                 case 1:
-                    i4 = (o3 instanceof api.b1.c ? 1 : 0);
+                    i4 = (o3 instanceof api.b1.SimplifiedConnectionsStatisticsReducer ? 1 : 0);
                     i15 = 0;
                     o15 = null;
                     if (i4 == 0) { block = 3; continue; }
                 case 2:
-                    o3 = bridge.Runtime.cast(o3, api.b1.c.class);
+                    o3 = bridge.Runtime.cast(o3, api.b1.SimplifiedConnectionsStatisticsReducer.class);
                     o12 = o3;
                     block = 4; continue;
                 case 3:
@@ -1348,18 +1348,18 @@ public final class d {
                     o4 = api.n6.q.f0(o14, i4);
                 case 10:
                     o19 = o3;
-                    o19 = bridge.Runtime.cast(o19, api.H4.l.class);
-                    o4 = bridge.Runtime.cast(o4, api.H4.l.class);
+                    o19 = bridge.Runtime.cast(o19, api.H4.TimeRangeUnit$l.class);
+                    o4 = bridge.Runtime.cast(o4, api.H4.TimeRangeUnit$l.class);
                     if (o4 == null) { block = 12; continue; }
                 case 11:
-                    o3 = api.H4.b.$allocate();
-                    l6 = ((api.H4.l) o19).c();
-                    l8 = ((api.H4.l) o4).c();
+                    o3 = api.H4.TimeRangeUnit$b.$allocate();
+                    l6 = ((api.H4.TimeRangeUnit$l) o19).c();
+                    l8 = ((api.H4.TimeRangeUnit$l) o4).c();
                     i10 = 0;
                     o10 = null;
-                    o11 = ((api.H4.l) o19).f();
+                    o11 = ((api.H4.TimeRangeUnit$l) o19).f();
                     o5 = o3;
-                    ((api.H4.b) o5).$init(l6, l8, i10, o11);
+                    ((api.H4.TimeRangeUnit$b) o5).$init(l6, l8, i10, o11);
                     o20 = o3;
                     block = 13; continue;
                 case 12:
@@ -1367,7 +1367,7 @@ public final class d {
                 case 13:
                     if (o16 == null) { block = 17; continue; }
                 case 14:
-                    l3 = ((api.H4.l) o20).e();
+                    l3 = ((api.H4.TimeRangeUnit$l) o20).e();
                     l5 = ((api.java.lang.Long) o16).longValue();
                     i3 = Long.compare(l3, l5);
                     if (i3 < 0) { block = 16; continue; }
@@ -1377,32 +1377,32 @@ public final class d {
                     o21 = o12;
                     block = 18; continue;
                 case 17:
-                    o3 = ((api.W0.d) o0).u;
-                    l5 = ((api.H4.l) o20).c();
-                    l7 = ((api.H4.l) o20).e();
+                    o3 = ((api.W0.d) o0).simplifiedConnectionsStatisticsAssistant;
+                    l5 = ((api.H4.TimeRangeUnit$l) o20).c();
+                    l7 = ((api.H4.TimeRangeUnit$l) o20).e();
                     i4 = 1;
                     l9 = l1;
                     o11 = o12;
                     o21 = o12;
                     o12 = o19;
-                    ((api.X0.i) o3).d(i4, l5, l7, l9, o11, o12);
-                    o3 = ((api.W0.d) o0).u;
-                    l5 = ((api.H4.l) o20).c();
-                    l7 = ((api.H4.l) o20).e();
+                    ((api.X0.SimplifiedConnectionsStatisticsAssistant) o3).d(i4, l5, l7, l9, o11, o12);
+                    o3 = ((api.W0.d) o0).simplifiedConnectionsStatisticsAssistant;
+                    l5 = ((api.H4.TimeRangeUnit$l) o20).c();
+                    l7 = ((api.H4.TimeRangeUnit$l) o20).e();
                     i4 = 0;
                     o4 = null;
                     o11 = o21;
-                    ((api.X0.i) o3).d(i4, l5, l7, l9, o11, o12);
+                    ((api.X0.SimplifiedConnectionsStatisticsAssistant) o3).d(i4, l5, l7, l9, o11, o12);
                 case 18:
                     i18 = i18 + 1;
                     o12 = o21;
                     block = 6; continue;
                 case 19:
                     o3 = o12;
-                    ((api.b1.c) o3).l(i13);
+                    ((api.b1.SimplifiedConnectionsStatisticsReducer) o3).setInflated(i13);
                     o1 = api.W0.d.C;
                     o2 = "Request \'inflate reducers\' processed";
-                    ((api.F2.n) o1).info(o2);
+                    ((api.F2.Logger) o1).info(o2);
                 case 20:
                     return;
             }
@@ -1410,7 +1410,7 @@ public final class d {
     }
 
     /** z(Ljava/lang/String;)Z */
-    public static int z(Object self, Object arg1) throws Throwable {
+    public static int z(Object self, Object domain) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -1419,23 +1419,23 @@ public final class d {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != null) { block = 2; continue; }
+                    if (domain != null) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    o1 = ((api.W0.d) self).m;
-                    arg1 = ((api.a2.a) o1).a(arg1);
-                    if (arg1 == null) { block = 6; continue; }
+                    o1 = ((api.W0.d) self).appsAndCompaniesStatisticsAssistant;
+                    domain = ((api.a2.AppsAndCompaniesStatisticsAssistant) o1).a(domain);
+                    if (domain == null) { block = 6; continue; }
                 case 3:
-                    arg1 = ((api.m6.n) arg1).d();
-                    arg1 = bridge.Runtime.cast(arg1, api.k1.c.class);
-                    if (arg1 == null) { block = 6; continue; }
+                    domain = ((api.m6.Tuples$n) domain).d();
+                    domain = bridge.Runtime.cast(domain, api.k1.Company.class);
+                    if (domain == null) { block = 6; continue; }
                 case 4:
-                    arg1 = ((api.k1.c) arg1).a();
-                    if (arg1 == null) { block = 6; continue; }
+                    domain = ((api.k1.Company) domain).a();
+                    if (domain == null) { block = 6; continue; }
                 case 5:
-                    o0 = ((api.W0.d) self).A;
-                    i0 = ((api.java.util.HashSet) o0).contains(arg1);
+                    o0 = ((api.W0.d) self).trackersCompanyCategories;
+                    i0 = ((api.java.util.HashSet) o0).contains(domain);
                 case 6:
                     return i0;
             }

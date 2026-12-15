@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.UnicodeKt */
+/** Unicode.kt (kotlinx.datetime.format.UnicodeKt) */
 public final class UnicodeKt {
     /** Ljava/util/List; */
     public static Object nonPlainCharacters;
@@ -9,14 +9,14 @@ public final class UnicodeKt {
     public static void initializeClass() throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0, i3 = 0;
-        o0 = api.H6.c.$allocate();
+        o0 = api.H6.PrimitiveRanges$c.$allocate();
         i1 = 97;
         i2 = 122;
-        ((api.H6.c) o0).$init(i1, i2);
-        o1 = api.H6.c.$allocate();
+        ((api.H6.PrimitiveRanges$c) o0).$init(i1, i2);
+        o1 = api.H6.PrimitiveRanges$c.$allocate();
         i2 = 65;
         i3 = 90;
-        ((api.H6.c) o1).$init(i2, i3);
+        ((api.H6.PrimitiveRanges$c) o1).$init(i2, i3);
         o0 = api.n6.q.F0(o0, o1);
         i1 = 91;
         o1 = api.java.lang.Character.valueOf(i1);
@@ -79,9 +79,9 @@ public final class UnicodeKt {
     public static void byUnicodePattern(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "pattern";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = api.kotlinx.datetime.format.UnicodeFormat.Companion;
         arg2 = ((api.kotlinx.datetime.format.UnicodeFormat$Companion) o0).parse(arg2);
         api.kotlinx.datetime.format.UnicodeKt.byUnicodePattern$rec(arg1, arg2);
@@ -311,7 +311,7 @@ public final class UnicodeKt {
     }
 
     /** unicodeDirective(CI)Lkotlinx/datetime/format/UnicodeFormat; */
-    public static Object unicodeDirective(int arg1, int arg2) throws Throwable {
+    public static Object unicodeDirective(int arg1, int formatLength) throws Throwable {
         Object o0 = null, oA0 = null;
         int i0 = 0;
         int block = 0;
@@ -322,249 +322,249 @@ public final class UnicodeKt {
                     if (arg1 != i0) { block = 2; continue; }
                 case 1:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$Era.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$Era) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$Era) oA0).$init(formatLength);
                     block = 71; continue;
                 case 2:
                     i0 = 121;
                     if (arg1 != i0) { block = 4; continue; }
                 case 3:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$YearOfEra.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$YearOfEra) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$YearOfEra) oA0).$init(formatLength);
                     block = 71; continue;
                 case 4:
                     i0 = 89;
                     if (arg1 != i0) { block = 6; continue; }
                 case 5:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekBasedYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekBasedYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekBasedYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 6:
                     i0 = 117;
                     if (arg1 != i0) { block = 8; continue; }
                 case 7:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$Year.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$Year) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$Year) oA0).$init(formatLength);
                     block = 71; continue;
                 case 8:
                     i0 = 85;
                     if (arg1 != i0) { block = 10; continue; }
                 case 9:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$CyclicYearName.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$CyclicYearName) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$CyclicYearName) oA0).$init(formatLength);
                     block = 71; continue;
                 case 10:
                     i0 = 114;
                     if (arg1 != i0) { block = 12; continue; }
                 case 11:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$RelatedGregorianYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$RelatedGregorianYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$RelatedGregorianYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 12:
                     i0 = 81;
                     if (arg1 != i0) { block = 14; continue; }
                 case 13:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$QuarterOfYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$QuarterOfYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$QuarterOfYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 14:
                     i0 = 113;
                     if (arg1 != i0) { block = 16; continue; }
                 case 15:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneQuarterOfYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneQuarterOfYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneQuarterOfYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 16:
                     i0 = 77;
                     if (arg1 != i0) { block = 18; continue; }
                 case 17:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$MonthOfYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$MonthOfYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$MonthOfYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 18:
                     i0 = 76;
                     if (arg1 != i0) { block = 20; continue; }
                 case 19:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneMonthOfYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneMonthOfYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneMonthOfYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 20:
                     i0 = 119;
                     if (arg1 != i0) { block = 22; continue; }
                 case 21:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekOfWeekBasedYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekOfWeekBasedYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekOfWeekBasedYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 22:
                     i0 = 87;
                     if (arg1 != i0) { block = 24; continue; }
                 case 23:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekOfMonth.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekOfMonth) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$WeekOfMonth) oA0).$init(formatLength);
                     block = 71; continue;
                 case 24:
                     i0 = 100;
                     if (arg1 != i0) { block = 26; continue; }
                 case 25:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfMonth.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfMonth) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfMonth) oA0).$init(formatLength);
                     block = 71; continue;
                 case 26:
                     i0 = 68;
                     if (arg1 != i0) { block = 28; continue; }
                 case 27:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfYear.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfYear) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfYear) oA0).$init(formatLength);
                     block = 71; continue;
                 case 28:
                     i0 = 70;
                     if (arg1 != i0) { block = 30; continue; }
                 case 29:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfWeekInMonth.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfWeekInMonth) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfWeekInMonth) oA0).$init(formatLength);
                     block = 71; continue;
                 case 30:
                     i0 = 103;
                     if (arg1 != i0) { block = 32; continue; }
                 case 31:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$ModifiedJulianDay.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$ModifiedJulianDay) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$ModifiedJulianDay) oA0).$init(formatLength);
                     block = 71; continue;
                 case 32:
                     i0 = 69;
                     if (arg1 != i0) { block = 34; continue; }
                 case 33:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfWeek.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfWeek) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$DayOfWeek) oA0).$init(formatLength);
                     block = 71; continue;
                 case 34:
                     i0 = 101;
                     if (arg1 != i0) { block = 36; continue; }
                 case 35:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$LocalizedDayOfWeek.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$LocalizedDayOfWeek) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$LocalizedDayOfWeek) oA0).$init(formatLength);
                     block = 71; continue;
                 case 36:
                     i0 = 99;
                     if (arg1 != i0) { block = 38; continue; }
                 case 37:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneLocalizedDayOfWeek.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneLocalizedDayOfWeek) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$DateBased$StandaloneLocalizedDayOfWeek) oA0).$init(formatLength);
                     block = 71; continue;
                 case 38:
                     i0 = 97;
                     if (arg1 != i0) { block = 40; continue; }
                 case 39:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$AmPmMarker.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$AmPmMarker) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$AmPmMarker) oA0).$init(formatLength);
                     block = 71; continue;
                 case 40:
                     i0 = 104;
                     if (arg1 != i0) { block = 42; continue; }
                 case 41:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$AmPmHourOfDay.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$AmPmHourOfDay) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$AmPmHourOfDay) oA0).$init(formatLength);
                     block = 71; continue;
                 case 42:
                     i0 = 72;
                     if (arg1 != i0) { block = 44; continue; }
                 case 43:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$HourOfDay.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$HourOfDay) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$HourOfDay) oA0).$init(formatLength);
                     block = 71; continue;
                 case 44:
                     i0 = 109;
                     if (arg1 != i0) { block = 46; continue; }
                 case 45:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$MinuteOfHour.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$MinuteOfHour) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$MinuteOfHour) oA0).$init(formatLength);
                     block = 71; continue;
                 case 46:
                     i0 = 115;
                     if (arg1 != i0) { block = 48; continue; }
                 case 47:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSecondPrecision$SecondOfMinute.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSecondPrecision$SecondOfMinute) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSecondPrecision$SecondOfMinute) oA0).$init(formatLength);
                     block = 71; continue;
                 case 48:
                     i0 = 83;
                     if (arg1 != i0) { block = 50; continue; }
                 case 49:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$FractionOfSecond.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$FractionOfSecond) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$FractionOfSecond) oA0).$init(formatLength);
                     block = 71; continue;
                 case 50:
                     i0 = 65;
                     if (arg1 != i0) { block = 52; continue; }
                 case 51:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$MilliOfDay.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$MilliOfDay) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$MilliOfDay) oA0).$init(formatLength);
                     block = 71; continue;
                 case 52:
                     i0 = 110;
                     if (arg1 != i0) { block = 54; continue; }
                 case 53:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$NanoOfSecond.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$NanoOfSecond) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$NanoOfSecond) oA0).$init(formatLength);
                     block = 71; continue;
                 case 54:
                     i0 = 78;
                     if (arg1 != i0) { block = 56; continue; }
                 case 55:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$NanoOfDay.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$NanoOfDay) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$TimeBased$WithSubsecondPrecision$NanoOfDay) oA0).$init(formatLength);
                     block = 71; continue;
                 case 56:
                     i0 = 86;
                     if (arg1 != i0) { block = 58; continue; }
                 case 57:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$TimeZoneId.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$TimeZoneId) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$TimeZoneId) oA0).$init(formatLength);
                     block = 71; continue;
                 case 58:
                     i0 = 118;
                     if (arg1 != i0) { block = 60; continue; }
                 case 59:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$GenericTimeZoneName.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$GenericTimeZoneName) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$GenericTimeZoneName) oA0).$init(formatLength);
                     block = 71; continue;
                 case 60:
                     i0 = 122;
                     if (arg1 != i0) { block = 62; continue; }
                 case 61:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$TimeZoneName.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$TimeZoneName) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$ZoneBased$TimeZoneName) oA0).$init(formatLength);
                     block = 71; continue;
                 case 62:
                     i0 = 79;
                     if (arg1 != i0) { block = 64; continue; }
                 case 63:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$LocalizedZoneOffset.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$LocalizedZoneOffset) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$LocalizedZoneOffset) oA0).$init(formatLength);
                     block = 71; continue;
                 case 64:
                     i0 = 88;
                     if (arg1 != i0) { block = 66; continue; }
                 case 65:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset1.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset1) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset1) oA0).$init(formatLength);
                     block = 71; continue;
                 case 66:
                     i0 = 120;
                     if (arg1 != i0) { block = 68; continue; }
                 case 67:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset2.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset2) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset2) oA0).$init(formatLength);
                     block = 71; continue;
                 case 68:
                     i0 = 90;
                     if (arg1 != i0) { block = 70; continue; }
                 case 69:
                     oA0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3.$allocate();
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) oA0).$init(arg2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) oA0).$init(formatLength);
                     block = 71; continue;
                 case 70:
                     o0 = api.kotlinx.datetime.format.UnknownUnicodeDirective.$allocate();
-                    ((api.kotlinx.datetime.format.UnknownUnicodeDirective) o0).$init(arg1, arg2);
+                    ((api.kotlinx.datetime.format.UnknownUnicodeDirective) o0).$init(arg1, formatLength);
                     oA0 = o0;
                 case 71:
                     return oA0;
@@ -595,7 +595,7 @@ public final class UnicodeKt {
     }
 
     /** unsupportedDirective(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Void; */
-    public static Object unsupportedDirective(Object arg1, Object arg2) throws Throwable {
+    public static Object unsupportedDirective(Object fieldName, Object recommendation) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int iA1 = 0;
         int block = 0;
@@ -607,26 +607,26 @@ public final class UnicodeKt {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "kotlinx.datetime formatting does not support the ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = " field. ";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    if (arg2 == null) { block = 2; continue; }
+                    ((api.java.lang.StringBuilder) o1).append(fieldName);
+                    fieldName = " field. ";
+                    ((api.java.lang.StringBuilder) o1).append(fieldName);
+                    if (recommendation == null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
+                    fieldName = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) fieldName).$init();
+                    ((api.java.lang.StringBuilder) fieldName).append(recommendation);
                     iA1 = 32;
-                    ((api.java.lang.StringBuilder) arg1).append$2(iA1);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    ((api.java.lang.StringBuilder) fieldName).append$2(iA1);
+                    fieldName = ((api.java.lang.StringBuilder) fieldName).$toString();
                     block = 3; continue;
                 case 2:
-                    arg1 = "";
+                    fieldName = "";
                 case 3:
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = "Please report your use case to https://github.com/Kotlin/kotlinx-datetime/issues";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.java.lang.UnsupportedOperationException) o0).$init(arg1);
+                    ((api.java.lang.StringBuilder) o1).append(fieldName);
+                    fieldName = "Please report your use case to https://github.com/Kotlin/kotlinx-datetime/issues";
+                    ((api.java.lang.StringBuilder) o1).append(fieldName);
+                    fieldName = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.java.lang.UnsupportedOperationException) o0).$init(fieldName);
                     throw (Throwable) o0;
             }
         }

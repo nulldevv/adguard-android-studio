@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.CancellationSignal */
+/** CancellationSignal.java (androidx.core.os.CancellationSignal) */
 public final class CancellationSignal {
     public boolean mCancelInProgress;
     /** Ljava/lang/Object; */

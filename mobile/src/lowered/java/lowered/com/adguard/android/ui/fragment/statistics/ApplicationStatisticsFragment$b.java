@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$b */
+/** ApplicationStatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.ApplicationStatisticsFragment$b) */
 public final class ApplicationStatisticsFragment$b {
     /** Lcom/adguard/android/ui/fragment/statistics/ApplicationStatisticsFragment; */
     public Object g;
@@ -23,7 +23,7 @@ public final class ApplicationStatisticsFragment$b {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         return;
     }
 }

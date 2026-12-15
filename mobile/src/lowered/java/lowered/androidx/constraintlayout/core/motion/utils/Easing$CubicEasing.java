@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.utils;
 
-/** androidx.constraintlayout.core.motion.utils.Easing$CubicEasing */
+/** Easing.java (androidx.constraintlayout.core.motion.utils.Easing$CubicEasing) */
 public final class Easing$CubicEasing {
     public static double d_error;
     public static double error;

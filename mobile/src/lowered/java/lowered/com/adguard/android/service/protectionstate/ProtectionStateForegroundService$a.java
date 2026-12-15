@@ -1,14 +1,14 @@
 package lowered.com.adguard.android.service.protectionstate;
 
-/** com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a */
+/** ProtectionStateForegroundService.kt (com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) */
 public final class ProtectionStateForegroundService$a {
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null;
         o0 = api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService.class;
-        o0 = api.kotlin.jvm.internal.H.b(o0);
-        ((api.d4.a) self).$init(o0);
+        o0 = api.kotlin.jvm.internal.Reflection.b(o0);
+        ((api.d4.AbstractServiceCompanion) self).$init(o0);
         return;
     }
 
@@ -20,31 +20,31 @@ public final class ProtectionStateForegroundService$a {
 
     /** l(Lcom/adguard/android/service/protectionstate/ProtectionStateForegroundService$a;)Ljava/lang/String; */
     public static Object l(Object arg1) throws Throwable {
-        arg1 = ((api.d4.a) arg1).a();
+        arg1 = ((api.d4.AbstractServiceCompanion) arg1).getACTION_START();
         return arg1;
     }
 
     /** m(Lcom/adguard/android/service/protectionstate/ProtectionStateForegroundService$a;)Ljava/lang/String; */
     public static Object m(Object arg1) throws Throwable {
-        arg1 = ((api.d4.a) arg1).b();
+        arg1 = ((api.d4.AbstractServiceCompanion) arg1).getACTION_STOP();
         return arg1;
     }
 
     /** n(Lcom/adguard/android/service/protectionstate/ProtectionStateForegroundService$a;Landroid/content/Context;Ljava/lang/String;)Landroid/content/Intent; */
     public static Object n(Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = ((api.d4.a) arg1).c(arg2, arg3);
+        arg1 = ((api.d4.AbstractServiceCompanion) arg1).c(arg2, arg3);
         return arg1;
     }
 
     /** o(Lcom/adguard/android/service/protectionstate/ProtectionStateForegroundService$a;)LX3/c; */
     public static Object o(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) arg1).r();
+        arg1 = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) arg1).getJsonSerializer();
         return arg1;
     }
 
     /** p(Lcom/adguard/android/service/protectionstate/ProtectionStateForegroundService$a;)LC3/a; */
     public static Object p(Object arg1) throws Throwable {
-        arg1 = ((api.d4.a) arg1).d();
+        arg1 = ((api.d4.AbstractServiceCompanion) arg1).getLOG();
         return arg1;
     }
 
@@ -55,10 +55,10 @@ public final class ProtectionStateForegroundService$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.d4.a) self).c(arg1, arg2);
+                    arg1 = ((api.d4.AbstractServiceCompanion) self).c(arg1, arg2);
                     arg2 = api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService.r;
-                    arg2 = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) arg2).r();
-                    arg2 = ((api.X3.c) arg2).c(arg3);
+                    arg2 = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) arg2).getJsonSerializer();
+                    arg2 = ((api.X3.JsonSerializer) arg2).c(arg3);
                     if (arg2 == null) { block = 2; continue; }
                 case 1:
                     arg3 = "service state";
@@ -92,43 +92,43 @@ public final class ProtectionStateForegroundService$a {
     }
 
     /** r()LX3/c; */
-    public static Object r(Object self) throws Throwable {
+    public static Object getJsonSerializer(Object self) throws Throwable {
         Object o0 = null;
         o0 = api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService.c();
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.X3.c.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.X3.JsonSerializer.class);
         return o0;
     }
 
     /** s(Landroid/content/Context;Lcom/adguard/android/service/protectionstate/c;Lg1/a$a;Ljava/lang/String;ZZ)V */
-    public static void s(Object self, Object arg1, Object arg2, Object arg3, Object arg4, int arg5, int arg6) throws Throwable {
+    public static void s(Object self, Object context, Object state, Object dataChanged, Object proxyServerName, int outboundProxyEnabled, int integrationEnabled) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
         o0 = "state";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o3 = ((api.d4.a) self).a();
-        o7 = api.java.lang.Boolean.valueOf(arg5);
-        o8 = api.java.lang.Boolean.valueOf(arg6);
+        api.kotlin.jvm.internal.Intrinsics.g(state, o0);
+        o3 = ((api.d4.AbstractServiceCompanion) self).getACTION_START();
+        o7 = api.java.lang.Boolean.valueOf(outboundProxyEnabled);
+        o8 = api.java.lang.Boolean.valueOf(integrationEnabled);
         o1 = self;
-        o2 = arg1;
-        o4 = arg2;
-        o5 = arg3;
-        o6 = arg4;
-        arg2 = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) o1).q(o2, o3, o4, o5, o6, o7, o8);
-        ((api.d4.a) self).i(arg1, arg2);
+        o2 = context;
+        o4 = state;
+        o5 = dataChanged;
+        o6 = proxyServerName;
+        state = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) o1).q(o2, o3, o4, o5, o6, o7, o8);
+        ((api.d4.AbstractServiceCompanion) self).i(context, state);
         return;
     }
 
     /** t(Landroid/content/Context;Lcom/adguard/android/service/protectionstate/c;)V */
-    public static void t(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void t(Object self, Object context, Object state) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         int i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
         o0 = "state";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o3 = ((api.d4.a) self).b();
+        api.kotlin.jvm.internal.Intrinsics.g(state, o0);
+        o3 = ((api.d4.AbstractServiceCompanion) self).getACTION_STOP();
         i7 = 0;
         o7 = null;
         i8 = 0;
@@ -138,10 +138,10 @@ public final class ProtectionStateForegroundService$a {
         i6 = 0;
         o6 = null;
         o1 = self;
-        o2 = arg1;
-        o4 = arg2;
-        arg2 = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) o1).q(o2, o3, o4, o5, o6, o7, o8);
-        ((api.d4.a) self).f(arg1, arg2);
+        o2 = context;
+        o4 = state;
+        state = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a) o1).q(o2, o3, o4, o5, o6, o7, o8);
+        ((api.d4.AbstractServiceCompanion) self).f(context, state);
         return;
     }
 }

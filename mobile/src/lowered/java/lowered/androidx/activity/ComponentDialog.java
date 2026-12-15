@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.ComponentDialog */
+/** ComponentDialog.kt (androidx.activity.ComponentDialog) */
 public final class ComponentDialog {
     /** Landroidx/lifecycle/LifecycleRegistry; */
     public Object _lifecycleRegistry;
@@ -14,7 +14,7 @@ public final class ComponentDialog {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 2;
         i1 = 0;
         o1 = null;
@@ -25,19 +25,19 @@ public final class ComponentDialog {
     }
 
     /** <init>(Landroid/content/Context;I)V */
-    public static void initialize$2(Object self, Object arg1, int arg2) throws Throwable {
+    public static void initialize$2(Object self, Object context, int themeResId) throws Throwable {
         Object o0 = null, oA2 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.app.Dialog) self).$init(arg1, arg2);
-        arg1 = api.androidx.savedstate.SavedStateRegistryController.Companion;
-        arg1 = ((api.androidx.savedstate.SavedStateRegistryController$Companion) arg1).create(self);
-        ((api.androidx.activity.ComponentDialog) self).savedStateRegistryController = arg1;
-        arg1 = api.androidx.activity.OnBackPressedDispatcher.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.app.Dialog) self).$init(context, themeResId);
+        context = api.androidx.savedstate.SavedStateRegistryController.Companion;
+        context = ((api.androidx.savedstate.SavedStateRegistryController$Companion) context).create(self);
+        ((api.androidx.activity.ComponentDialog) self).savedStateRegistryController = context;
+        context = api.androidx.activity.OnBackPressedDispatcher.$allocate();
         oA2 = api.androidx.activity.g.$allocate();
         ((api.androidx.activity.g) oA2).$init(self);
-        ((api.androidx.activity.OnBackPressedDispatcher) arg1).$init(oA2);
-        ((api.androidx.activity.ComponentDialog) self).onBackPressedDispatcher = arg1;
+        ((api.androidx.activity.OnBackPressedDispatcher) context).$init(oA2);
+        ((api.androidx.activity.ComponentDialog) self).onBackPressedDispatcher = context;
         return;
     }
 
@@ -94,18 +94,18 @@ public final class ComponentDialog {
     public static void onBackPressedDispatcher$lambda$1(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.android.app.Dialog) arg1).$parent$onBackPressed();
         return;
     }
 
     /** addContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V */
-    public static void addContentView(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void addContentView(Object self, Object view, Object params) throws Throwable {
         Object o0 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
         ((api.androidx.activity.ComponentDialog) self).initializeViewTreeOwners();
-        ((api.android.app.Dialog) self).$parent$addContentView(arg1, arg2);
+        ((api.android.app.Dialog) self).$parent$addContentView(view, params);
         return;
     }
 
@@ -135,20 +135,20 @@ public final class ComponentDialog {
     public static void initializeViewTreeOwners(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = ((api.android.app.Dialog) self).getWindow();
-        api.kotlin.jvm.internal.p.d(o0);
+        api.kotlin.jvm.internal.Intrinsics.d(o0);
         o0 = ((api.android.view.Window) o0).getDecorView();
         o1 = "window!!.decorView";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         api.androidx.lifecycle.ViewTreeLifecycleOwner.set(o0, self);
         o0 = ((api.android.app.Dialog) self).getWindow();
-        api.kotlin.jvm.internal.p.d(o0);
+        api.kotlin.jvm.internal.Intrinsics.d(o0);
         o0 = ((api.android.view.Window) o0).getDecorView();
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         api.androidx.activity.ViewTreeOnBackPressedDispatcherOwner.set(o0, self);
         o0 = ((api.android.app.Dialog) self).getWindow();
-        api.kotlin.jvm.internal.p.d(o0);
+        api.kotlin.jvm.internal.Intrinsics.d(o0);
         o0 = ((api.android.view.Window) o0).getDecorView();
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         api.androidx.savedstate.ViewTreeSavedStateRegistryOwner.set(o0, self);
         return;
     }
@@ -162,14 +162,14 @@ public final class ComponentDialog {
     }
 
     /** onCreate(Landroid/os/Bundle;)V */
-    public static void onCreate(Object self, Object arg1) throws Throwable {
+    public static void onCreate(Object self, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.app.Dialog) self).$parent$onCreate(arg1);
+                    ((api.android.app.Dialog) self).$parent$onCreate(savedInstanceState);
                     i0 = api.android.os.Build$VERSION.SDK_INT;
                     i1 = 33;
                     if (i0 < i1) { block = 2; continue; }
@@ -177,14 +177,14 @@ public final class ComponentDialog {
                     o0 = ((api.androidx.activity.ComponentDialog) self).onBackPressedDispatcher;
                     o1 = api.androidx.activity.f.a(self);
                     o2 = "onBackInvokedDispatcher";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     ((api.androidx.activity.OnBackPressedDispatcher) o0).setOnBackInvokedDispatcher(o1);
                 case 2:
                     o0 = ((api.androidx.activity.ComponentDialog) self).savedStateRegistryController;
-                    ((api.androidx.savedstate.SavedStateRegistryController) o0).performRestore(arg1);
-                    arg1 = ((api.androidx.activity.ComponentDialog) self).getLifecycleRegistry();
+                    ((api.androidx.savedstate.SavedStateRegistryController) o0).performRestore(savedInstanceState);
+                    savedInstanceState = ((api.androidx.activity.ComponentDialog) self).getLifecycleRegistry();
                     o0 = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
-                    ((api.androidx.lifecycle.LifecycleRegistry) arg1).handleLifecycleEvent(o0);
+                    ((api.androidx.lifecycle.LifecycleRegistry) savedInstanceState).handleLifecycleEvent(o0);
                     return;
             }
         }
@@ -195,7 +195,7 @@ public final class ComponentDialog {
         Object o0 = null, o1 = null;
         o0 = ((api.android.app.Dialog) self).$parent$onSaveInstanceState();
         o1 = "super.onSaveInstanceState()";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o1 = ((api.androidx.activity.ComponentDialog) self).savedStateRegistryController;
         ((api.androidx.savedstate.SavedStateRegistryController) o1).performSave(o0);
         return o0;
@@ -226,29 +226,29 @@ public final class ComponentDialog {
     }
 
     /** setContentView(I)V */
-    public static void setContentView(Object self, int arg1) throws Throwable {
+    public static void setContentView(Object self, int layoutResID) throws Throwable {
         ((api.androidx.activity.ComponentDialog) self).initializeViewTreeOwners();
-        ((api.android.app.Dialog) self).$parent$setContentView(arg1);
+        ((api.android.app.Dialog) self).$parent$setContentView(layoutResID);
         return;
     }
 
     /** setContentView(Landroid/view/View;)V */
-    public static void setContentView$2(Object self, Object arg1) throws Throwable {
+    public static void setContentView2(Object self, Object view) throws Throwable {
         Object o0 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
         ((api.androidx.activity.ComponentDialog) self).initializeViewTreeOwners();
-        ((api.android.app.Dialog) self).$parent$setContentView(arg1);
+        ((api.android.app.Dialog) self).$parent$setContentView(view);
         return;
     }
 
     /** setContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V */
-    public static void setContentView$3(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void setContentView3(Object self, Object view, Object params) throws Throwable {
         Object o0 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
         ((api.androidx.activity.ComponentDialog) self).initializeViewTreeOwners();
-        ((api.android.app.Dialog) self).$parent$setContentView(arg1, arg2);
+        ((api.android.app.Dialog) self).$parent$setContentView(view, params);
         return;
     }
 }

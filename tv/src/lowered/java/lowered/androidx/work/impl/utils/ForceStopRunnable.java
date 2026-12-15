@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.ForceStopRunnable */
+/** ForceStopRunnable.java (androidx.work.impl.utils.ForceStopRunnable) */
 public final class ForceStopRunnable {
     public static final String ACTION_FORCE_STOP_RESCHEDULE = "ACTION_FORCE_STOP_RESCHEDULE";
     public static final int ALARM_ID = -1;

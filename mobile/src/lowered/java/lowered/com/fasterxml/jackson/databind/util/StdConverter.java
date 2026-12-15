@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.StdConverter */
+/** StdConverter.java (com.fasterxml.jackson.databind.util.StdConverter) */
 public abstract class StdConverter {
 
     /** convert(Ljava/lang/Object;)Ljava/lang/Object; */

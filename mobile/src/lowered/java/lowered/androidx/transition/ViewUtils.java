@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ViewUtils */
+/** ViewUtils.java (androidx.transition.ViewUtils) */
 public final class ViewUtils {
     /** Landroid/util/Property; */
     public static Object CLIP_BOUNDS;

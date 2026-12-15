@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.ser;
 
-/** com.fasterxml.jackson.datatype.jsr310.ser.ZonedDateTimeSerializer */
+/** ZonedDateTimeSerializer.java (com.fasterxml.jackson.datatype.jsr310.ser.ZonedDateTimeSerializer) */
 public final class ZonedDateTimeSerializer {
     /** Lcom/fasterxml/jackson/datatype/jsr310/ser/ZonedDateTimeSerializer; */
     public static Object INSTANCE;

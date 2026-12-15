@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.InstantJvmKt */
+/** Instant.kt (kotlinx.datetime.InstantJvmKt) */
 public final class InstantJvmKt {
 
     /** atZone(Lkotlinx/datetime/Instant;Lkotlinx/datetime/TimeZone;)Ljava/time/ZonedDateTime; */
@@ -11,10 +11,10 @@ public final class InstantJvmKt {
             switch (block) {
                 case 0:
                     try {
-                        arg1 = ((api.kotlinx.datetime.Instant) arg1).getValue$kotlinx_datetime();
-                        arg2 = ((api.kotlinx.datetime.TimeZone) arg2).getZoneId$kotlinx_datetime();
+                        arg1 = ((api.kotlinx.datetime.Instant) arg1).getValue();
+                        arg2 = ((api.kotlinx.datetime.TimeZone) arg2).getZoneId();
                         arg1 = ((api.java.time.Instant) arg1).atZone(arg2);
-                        api.kotlin.jvm.internal.p.c(arg1);
+                        api.kotlin.jvm.internal.Intrinsics.c(arg1);
                     } catch (caught.api.java.time.DateTimeException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -35,11 +35,11 @@ public final class InstantJvmKt {
         Object o0 = null;
         long l0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "unit";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = "timeZone";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         l0 = (long) arg2;
         l0 = -l0;
         arg1 = api.kotlinx.datetime.InstantJvmKt.plus(arg1, l0, arg3, arg4);
@@ -56,23 +56,23 @@ public final class InstantJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "other";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "timeZone";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = api.kotlinx.datetime.InstantJvmKt.atZone(arg1, arg3);
                     arg3 = api.kotlinx.datetime.InstantJvmKt.atZone(arg2, arg3);
                     o1 = api.java.time.temporal.ChronoUnit.MONTHS;
                     l1 = ((api.java.time.ZonedDateTime) o0).until(arg3, o1);
                     o0 = ((api.java.time.ZonedDateTime) o0).plusMonths(l1);
                     o3 = "plusMonths(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o3);
                     o3 = api.java.time.temporal.ChronoUnit.DAYS;
                     l3 = ((api.java.time.ZonedDateTime) o0).until(arg3, o3);
                     o0 = ((api.java.time.ZonedDateTime) o0).plusDays(l3);
                     o5 = "plusDays(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o5);
                     o5 = api.java.time.temporal.ChronoUnit.NANOS;
                     l5 = ((api.java.time.ZonedDateTime) o0).until(arg3, o5);
                     l7 = 2147483647L;
@@ -111,18 +111,18 @@ public final class InstantJvmKt {
         Object o0 = null;
         long l0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "unit";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = "timeZone";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         l0 = (long) arg2;
         arg1 = api.kotlinx.datetime.InstantJvmKt.plus(arg1, l0, arg3, arg4);
         return arg1;
     }
 
     /** plus(Lkotlinx/datetime/Instant;JLkotlinx/datetime/DateTimeUnit$TimeBased;)Lkotlinx/datetime/Instant; */
-    public static Object plus$2(Object arg1, long arg2, Object arg3) throws Throwable {
+    public static Object plus2(Object arg1, long arg2, Object arg3) throws Throwable {
         Object o0 = null;
         int iA0 = 0, iA3 = 0;
         long l0 = 0L, l1 = 0L, l2 = 0L, l3 = 0L, l5 = 0L;
@@ -132,9 +132,9 @@ public final class InstantJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "unit";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                 case 1:
                     try {
                         l3 = ((api.kotlinx.datetime.DateTimeUnit$TimeBased) arg3).getNanoseconds();
@@ -144,11 +144,11 @@ public final class InstantJvmKt {
                         l0 = ((api.kotlinx.datetime.internal.DivRemResult) arg3).component1();
                         l2 = ((api.kotlinx.datetime.internal.DivRemResult) arg3).component2();
                         arg3 = api.kotlinx.datetime.Instant.$allocate();
-                        arg1 = ((api.kotlinx.datetime.Instant) arg1).getValue$kotlinx_datetime();
+                        arg1 = ((api.kotlinx.datetime.Instant) arg1).getValue();
                         arg1 = ((api.java.time.Instant) arg1).plusSeconds(l0);
                         arg1 = ((api.java.time.Instant) arg1).plusNanos(l2);
                         o0 = "plusNanos(...)";
-                        api.kotlin.jvm.internal.p.e(arg1, o0);
+                        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                         ((api.kotlinx.datetime.Instant) arg3).$init(arg1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -173,13 +173,13 @@ public final class InstantJvmKt {
                     if (iA0 <= 0) { block = 10; continue; }
                 case 8:
                     arg1 = api.kotlinx.datetime.Instant.Companion;
-                    arg1 = ((api.kotlinx.datetime.Instant$Companion) arg1).getMAX$kotlinx_datetime();
+                    arg1 = ((api.kotlinx.datetime.Instant$Companion) arg1).getMAX();
                 case 9:
                     arg3 = arg1;
                     block = 11; continue;
                 case 10:
                     arg1 = api.kotlinx.datetime.Instant.Companion;
-                    arg1 = ((api.kotlinx.datetime.Instant$Companion) arg1).getMIN$kotlinx_datetime();
+                    arg1 = ((api.kotlinx.datetime.Instant$Companion) arg1).getMIN();
                     block = 9; continue;
                 case 11:
                     return arg3;
@@ -188,7 +188,7 @@ public final class InstantJvmKt {
     }
 
     /** plus(Lkotlinx/datetime/Instant;JLkotlinx/datetime/DateTimeUnit;Lkotlinx/datetime/TimeZone;)Lkotlinx/datetime/Instant; */
-    public static Object plus$3(Object arg1, long arg2, Object arg3, Object arg4) throws Throwable {
+    public static Object plus3(Object arg1, long arg2, Object arg3, Object arg4) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA0 = 0, iA4 = 0;
         long l1 = 0L;
@@ -198,11 +198,11 @@ public final class InstantJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "unit";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "timeZone";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                 case 1:
                     try {
                         o0 = api.kotlinx.datetime.InstantJvmKt.atZone(arg1, arg4);
@@ -217,8 +217,8 @@ public final class InstantJvmKt {
                         o0 = arg3;
                         o0 = bridge.Runtime.cast(o0, api.kotlinx.datetime.DateTimeUnit$TimeBased.class);
                         o0 = api.kotlinx.datetime.InstantJvmKt.plus(arg1, arg2, o0);
-                        o0 = ((api.kotlinx.datetime.Instant) o0).getValue$kotlinx_datetime();
-                        arg4 = ((api.kotlinx.datetime.TimeZone) arg4).getZoneId$kotlinx_datetime();
+                        o0 = ((api.kotlinx.datetime.Instant) o0).getValue();
+                        arg4 = ((api.kotlinx.datetime.TimeZone) arg4).getZoneId();
                         ((api.java.time.Instant) o0).atZone(arg4);
                         block = 8; continue;
                     } catch (caught.api.java.lang.Exception error) {
@@ -287,8 +287,8 @@ public final class InstantJvmKt {
                     }
                 case 9:
                     try {
-                        arg4 = api.m6.l.$allocate();
-                        ((api.m6.l) arg4).$init();
+                        arg4 = api.m6.NoWhenBranchMatchedException.$allocate();
+                        ((api.m6.NoWhenBranchMatchedException) arg4).$init();
                         throw (Throwable) arg4;
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -325,7 +325,7 @@ public final class InstantJvmKt {
     }
 
     /** plus(Lkotlinx/datetime/Instant;Lkotlinx/datetime/DateTimePeriod;Lkotlinx/datetime/TimeZone;)Lkotlinx/datetime/Instant; */
-    public static Object plus$4(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object plus4(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         long l0 = 0L, l2 = 0L, lA1 = 0L;
@@ -335,15 +335,15 @@ public final class InstantJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "period";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "timeZone";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                 case 1:
                     try {
                         arg1 = api.kotlinx.datetime.InstantJvmKt.atZone(arg1, arg3);
-                        iA2 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalMonths$kotlinx_datetime();
+                        iA2 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalMonths();
                         if (iA2 == 0) { block = 4; continue; }
                     } catch (caught.api.java.time.DateTimeException error) {
                         caughtError = error;
@@ -351,7 +351,7 @@ public final class InstantJvmKt {
                     }
                 case 2:
                     try {
-                        iA2 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalMonths$kotlinx_datetime();
+                        iA2 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalMonths();
                         l0 = (long) iA2;
                         arg1 = ((api.java.time.ZonedDateTime) arg1).plusMonths(l0);
                         block = 4; continue;
@@ -386,7 +386,7 @@ public final class InstantJvmKt {
                     }
                 case 6:
                     try {
-                        l0 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalNanoseconds$kotlinx_datetime();
+                        l0 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalNanoseconds();
                         l2 = 0L;
                         iA2 = Long.compare(l0, l2);
                         if (iA2 == 0) { block = 8; continue; }
@@ -396,7 +396,7 @@ public final class InstantJvmKt {
                     }
                 case 7:
                     try {
-                        lA1 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalNanoseconds$kotlinx_datetime();
+                        lA1 = ((api.kotlinx.datetime.DateTimePeriod) arg2).getTotalNanoseconds();
                         arg1 = ((api.java.time.ZonedDateTime) arg1).plusNanos(lA1);
                     } catch (caught.api.java.time.DateTimeException error) {
                         caughtError = error;
@@ -422,15 +422,15 @@ public final class InstantJvmKt {
     }
 
     /** plus(Lkotlinx/datetime/Instant;Lkotlinx/datetime/DateTimeUnit;Lkotlinx/datetime/TimeZone;)Lkotlinx/datetime/Instant; */
-    public static Object plus$5(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object plus5(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         long l0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "unit";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "timeZone";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         l0 = 1L;
         arg1 = api.kotlinx.datetime.InstantJvmKt.plus(arg1, l0, arg2, arg3);
         return arg1;
@@ -447,13 +447,13 @@ public final class InstantJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "other";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "unit";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "timeZone";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                 case 1:
                     try {
                         o0 = api.kotlinx.datetime.InstantJvmKt.atZone(arg1, arg4);
@@ -546,8 +546,8 @@ public final class InstantJvmKt {
                     }
                 case 8:
                     try {
-                        arg3 = api.m6.l.$allocate();
-                        ((api.m6.l) arg3).$init();
+                        arg3 = api.m6.NoWhenBranchMatchedException.$allocate();
+                        ((api.m6.NoWhenBranchMatchedException) arg3).$init();
                         throw (Throwable) arg3;
                     } catch (caught.api.java.time.DateTimeException error) {
                         caughtError = error;
@@ -557,8 +557,8 @@ public final class InstantJvmKt {
                         block = 9; continue;
                     }
                 case 9:
-                    arg1 = ((api.kotlinx.datetime.Instant) arg1).getValue$kotlinx_datetime();
-                    arg2 = ((api.kotlinx.datetime.Instant) arg2).getValue$kotlinx_datetime();
+                    arg1 = ((api.kotlinx.datetime.Instant) arg1).getValue();
+                    arg2 = ((api.kotlinx.datetime.Instant) arg2).getValue();
                     iA0 = ((api.java.time.Instant) arg1).compareTo(arg2);
                     if (iA0 >= 0) { block = 11; continue; }
                 case 10:

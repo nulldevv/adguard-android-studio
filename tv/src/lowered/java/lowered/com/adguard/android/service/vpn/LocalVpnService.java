@@ -1,56 +1,56 @@
 package lowered.com.adguard.android.service.vpn;
 
-/** com.adguard.android.service.vpn.LocalVpnService */
+/** LocalVpnService.kt (com.adguard.android.service.vpn.LocalVpnService) */
 public final class LocalVpnService {
     /** Lcom/adguard/android/service/vpn/LocalVpnService$a; */
     public static Object G;
     /** Lcom/adguard/android/service/vpn/b; */
-    public Object A;
+    public Object stateInfo;
     /** Landroid/os/ParcelFileDescriptor; */
-    public Object B;
+    public Object fileDescriptor;
     public volatile boolean C;
     /** Ljava/util/ArrayList; */
-    public Object D;
+    public Object subscriptions;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object E;
+    public Object tcpFinder;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object F;
+    public Object udpFinder;
     /** Lm6/g; */
-    public Object i;
+    public Object filteringLogManager;
     /** Lm6/g; */
-    public Object j;
+    public Object firewallManager;
     /** Lm6/g; */
-    public Object k;
+    public Object statisticsManager;
     /** Lm6/g; */
-    public Object l;
+    public Object pcapManager;
     /** Lm6/g; */
-    public Object m;
+    public Object configurations;
     /** Lm6/g; */
-    public Object n;
+    public Object bus;
     /** Lm6/g; */
-    public Object o;
+    public Object threader;
     /** Lm6/g; */
-    public Object p;
+    public Object protectionManager;
     /** Lm6/g; */
-    public Object q;
+    public Object protectionSettingsManager;
     /** Lm6/g; */
-    public Object r;
+    public Object settingsManager;
     /** Lm6/g; */
-    public Object s;
+    public Object socketProtectorHolder;
     /** Lm6/g; */
-    public Object t;
+    public Object connectionIdFinderHolder;
     /** Lm6/g; */
-    public Object u;
+    public Object threading;
     /** Ljava/lang/Object; */
-    public Object v;
+    public Object sync;
     /** Lcom/adguard/corelibs/tcpip/NativeTcpIpStack; */
-    public Object w;
+    public Object nativeStack;
     /** Lcom/adguard/android/service/vpn/a; */
-    public Object x;
+    public Object nativeStackRun;
     /** Ljava/util/concurrent/ExecutorService; */
-    public Object y;
+    public Object nativeStackEventsSingleThread;
     /** Ln1/b; */
-    public Object z;
+    public Object connectionFilter;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -68,79 +68,79 @@ public final class LocalVpnService {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i3 = 0;
-        ((api.V2.a) self).$init();
+        ((api.V2.AbstractVpnService) self).$init();
         o0 = api.y2.d.a;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$i.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.service.vpn.LocalVpnService$i) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).i = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).filteringLogManager = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$j.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$j) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).j = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).firewallManager = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$k.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$k) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).k = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).statisticsManager = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$l.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$l) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).l = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).pcapManager = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$m.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$m) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).m = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).configurations = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$n.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$n) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).n = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).bus = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$o.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$o) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).o = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).threader = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$p.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$p) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).p = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).protectionManager = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$q.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$q) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).q = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).protectionSettingsManager = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$e.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$e) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).r = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).settingsManager = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$f.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$f) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).s = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).socketProtectorHolder = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$g.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$g) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).t = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).connectionIdFinderHolder = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$h.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$h) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).u = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).threading = o0;
         o0 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) o0).$init();
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).v = o0;
-        o0 = api.com.adguard.android.service.vpn.b.$allocate();
-        o2 = api.com.adguard.android.service.vpn.b$b.Stopped;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).sync = o0;
+        o0 = api.com.adguard.android.service.vpn.SupportClasses.$allocate();
+        o2 = api.com.adguard.android.service.vpn.SupportClasses$b.Stopped;
         i3 = 2;
-        ((api.com.adguard.android.service.vpn.b) o0).$init(o2, o1, i3, o1);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).A = o0;
+        ((api.com.adguard.android.service.vpn.SupportClasses) o0).$init(o2, o1, i3, o1);
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).stateInfo = o0;
         o0 = api.java.util.ArrayList.$allocate();
         ((api.java.util.ArrayList) o0).$init();
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).D = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).subscriptions = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$s.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$s) o0).$init(self);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).E = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).tcpFinder = o0;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$t.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$t) o0).$init(self);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).F = o0;
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).udpFinder = o0;
         return;
     }
 
@@ -152,37 +152,37 @@ public final class LocalVpnService {
 
     /** e(Lcom/adguard/android/service/vpn/LocalVpnService;)Lp2/e; */
     public static Object e(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).o();
+        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).getBus();
         return arg1;
     }
 
     /** f(Lcom/adguard/android/service/vpn/LocalVpnService;)Lcom/adguard/corelibs/tcpip/NativeTcpIpStack; */
     public static Object f(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).w;
+        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).nativeStack;
         return arg1;
     }
 
     /** g(Lcom/adguard/android/service/vpn/LocalVpnService;)LN0/g; */
     public static Object g(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).v();
+        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).getProtectionManager();
         return arg1;
     }
 
     /** h(Lcom/adguard/android/service/vpn/LocalVpnService;)LS0/a; */
     public static Object h(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).w();
+        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).getProtectionSettingsManager();
         return arg1;
     }
 
     /** i(Lcom/adguard/android/service/vpn/LocalVpnService;)LU0/a; */
     public static Object i(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).x();
+        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).getSettingsManager();
         return arg1;
     }
 
     /** j(Lcom/adguard/android/service/vpn/LocalVpnService;)Lcom/adguard/android/service/vpn/b; */
     public static Object j(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).A;
+        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) arg1).stateInfo;
         return arg1;
     }
 
@@ -199,20 +199,20 @@ public final class LocalVpnService {
     }
 
     /** A()Lt4/t; */
-    public static Object A(Object self) throws Throwable {
+    public static Object getThreader(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.t4.t.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).threader;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.t4.Threader.class);
         return o0;
     }
 
     /** B()Lp2/M; */
-    public static Object B(Object self) throws Throwable {
+    public static Object getThreading(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).u;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.p2.M.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).threading;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.p2.Threading.class);
         return o0;
     }
 
@@ -249,13 +249,13 @@ public final class LocalVpnService {
     }
 
     /** D(Ln1/a;)V */
-    public static void D(Object self, Object arg1) throws Throwable {
+    public static void D(Object self, Object event) throws Throwable {
         Object o0 = null, o1 = null;
-        arg1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).A;
-        o1 = api.com.adguard.android.service.vpn.b.class;
-        o1 = api.kotlin.jvm.internal.G.b(o1);
-        ((api.p2.e) arg1).b(o1, o0);
+        event = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).stateInfo;
+        o1 = api.com.adguard.android.service.vpn.SupportClasses.class;
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+        ((api.p2.Bus) event).b(o1, o0);
         return;
     }
 
@@ -273,11 +273,11 @@ public final class LocalVpnService {
                     i0 = 1;
                     i1 = 0;
                     o1 = null;
-                    o10 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).v;
+                    o10 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).sync;
                     bridge.Runtime.lock(o10);
                 case 1:
                     try {
-                        i2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).C;
+                        i2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).destroyed;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -292,10 +292,10 @@ public final class LocalVpnService {
                         o11 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                         o2 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o11);
                         o3 = "Request \'process starting\' received";
-                        ((api.F2.a) o2).info(o3);
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).A;
-                        o2 = ((api.com.adguard.android.service.vpn.b) o2).b();
-                        o12 = api.com.adguard.android.service.vpn.b$b.Started;
+                        ((api.F2.AsyncLoggerDecorator) o2).info(o3);
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).stateInfo;
+                        o2 = ((api.com.adguard.android.service.vpn.SupportClasses) o2).getState();
+                        o12 = api.com.adguard.android.service.vpn.SupportClasses$b.Started;
                         if (o2 != o12) { block = 8; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -305,12 +305,12 @@ public final class LocalVpnService {
                     try {
                         o0 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o11);
                         o1 = "VPN service is already started, let\'s only post the actual state";
-                        ((api.F2.a) o0).info(o1);
-                        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
-                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).A;
-                        o2 = api.com.adguard.android.service.vpn.b.class;
-                        o2 = api.kotlin.jvm.internal.G.b(o2);
-                        ((api.p2.e) o0).b(o2, o1);
+                        ((api.F2.AsyncLoggerDecorator) o0).info(o1);
+                        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
+                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).stateInfo;
+                        o2 = api.com.adguard.android.service.vpn.SupportClasses.class;
+                        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+                        ((api.p2.Bus) o0).b(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -323,7 +323,7 @@ public final class LocalVpnService {
                     block = 45; continue;
                 case 8:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).w;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).nativeStack;
                         if (o2 != null) { block = 11; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -331,7 +331,7 @@ public final class LocalVpnService {
                     }
                 case 9:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).z;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).connectionFilter;
                         if (o2 != null) { block = 11; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -339,7 +339,7 @@ public final class LocalVpnService {
                     }
                 case 10:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).B;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).fileDescriptor;
                         if (o2 == null) { block = 21; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -348,8 +348,8 @@ public final class LocalVpnService {
                 case 11:
                     try {
                         o2 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o11);
-                        o3 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).A;
-                        o4 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).w;
+                        o3 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).stateInfo;
+                        o4 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).nativeStack;
                         if (o4 == null) { block = 13; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -372,7 +372,7 @@ public final class LocalVpnService {
                     }
                 case 14:
                     try {
-                        o5 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).z;
+                        o5 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).connectionFilter;
                         if (o5 == null) { block = 16; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -395,7 +395,7 @@ public final class LocalVpnService {
                     }
                 case 17:
                     try {
-                        o6 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).B;
+                        o6 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).fileDescriptor;
                         if (o6 == null) { block = 19; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -433,7 +433,7 @@ public final class LocalVpnService {
                         ((api.java.lang.StringBuilder) o7).append(o3);
                         ((api.java.lang.StringBuilder) o7).append$3(i6);
                         o3 = ((api.java.lang.StringBuilder) o7).$toString();
-                        ((api.F2.a) o2).warn(o3);
+                        ((api.F2.AsyncLoggerDecorator) o2).warn(o3);
                         ((api.com.adguard.android.service.vpn.LocalVpnService) self).F();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -441,11 +441,11 @@ public final class LocalVpnService {
                     }
                 case 21:
                     try {
-                        o13 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).B();
-                        o14 = ((api.p2.M) o2).getBackground();
-                        o2 = api.n1.g.class;
-                        o2 = api.kotlin.jvm.internal.G.b(o2);
+                        o13 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getThreading();
+                        o14 = ((api.p2.Threading) o2).getBackground();
+                        o2 = api.n1.SupportClasses$g.class;
+                        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
                         o0 = new api.kotlin.reflect.KClass[i0];
                         ((Object[]) o0)[i1] = o2;
                         o18 = "Start sending the \'VPN is prepared\' event";
@@ -463,8 +463,8 @@ public final class LocalVpnService {
                         o21 = null;
                         o17 = o0;
                         o22 = o1;
-                        o0 = api.p2.g.b(o13, o14, l15, o17, o18, i19, i20, o21, o22, i23, o24);
-                        o0 = bridge.Runtime.cast(o0, api.n1.g.class);
+                        o0 = api.p2.ChannelExtensions.b(o13, o14, l15, o17, o18, i19, i20, o21, o22, i23, o24);
+                        o0 = bridge.Runtime.cast(o0, api.n1.SupportClasses$g.class);
                         if (o0 != null) { block = 24; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -472,7 +472,7 @@ public final class LocalVpnService {
                     }
                 case 22:
                     try {
-                        o0 = api.com.adguard.android.service.vpn.b$a.ConfigurationNotReceived;
+                        o0 = api.com.adguard.android.service.vpn.SupportClasses$a.ConfigurationNotReceived;
                         ((api.com.adguard.android.service.vpn.LocalVpnService) o9).m(o0);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -483,7 +483,7 @@ public final class LocalVpnService {
                     return;
                 case 24:
                     try {
-                        i1 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).C;
+                        i1 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).destroyed;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -495,10 +495,10 @@ public final class LocalVpnService {
                     return;
                 case 27:
                     try {
-                        o1 = ((api.n1.g) o0).d();
-                        o1 = ((api.B6.a) o1).invoke();
+                        o1 = ((api.n1.SupportClasses$g) o0).d();
+                        o1 = ((api.B6.Functions$a) o1).invoke();
                         o15 = o1;
-                        o15 = bridge.Runtime.cast(o15, api.n1.b.class);
+                        o15 = bridge.Runtime.cast(o15, api.n1.ConnectionFilter.class);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 42; continue;
@@ -508,7 +508,7 @@ public final class LocalVpnService {
                     }
                 case 28:
                     try {
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).z = o15;
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).connectionFilter = o15;
                         o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).n(o0);
                         if (o1 != null) { block = 32; continue; }
                     } catch (caught.api.java.lang.Exception error) {
@@ -520,7 +520,7 @@ public final class LocalVpnService {
                     }
                 case 29:
                     try {
-                        o0 = api.com.adguard.android.service.vpn.b$a.CannotCreateTunInterface;
+                        o0 = api.com.adguard.android.service.vpn.SupportClasses$a.CannotCreateTunInterface;
                         ((api.com.adguard.android.service.vpn.LocalVpnService) o9).m(o0);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -537,43 +537,43 @@ public final class LocalVpnService {
                     block = 34; continue;
                 case 32:
                     try {
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).B = o1;
-                        o6 = api.n1.h.$allocate();
-                        o14 = ((api.n1.g) o0).c();
-                        o16 = ((api.n1.g) o0).p();
-                        o17 = ((api.n1.g) o0).r();
-                        o18 = ((api.n1.g) o0).b();
-                        o19 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).r();
-                        o20 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).s();
-                        o21 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).z();
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).fileDescriptor = o1;
+                        o6 = api.n1.NativeStackEventsListener.$allocate();
+                        o14 = ((api.n1.SupportClasses$g) o0).c();
+                        o16 = ((api.n1.SupportClasses$g) o0).p();
+                        o17 = ((api.n1.SupportClasses$g) o0).r();
+                        o18 = ((api.n1.SupportClasses$g) o0).b();
+                        o19 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getFilteringLogManager();
+                        o20 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getFirewallManager();
+                        o21 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getStatisticsManager();
                         o13 = o6;
-                        ((api.n1.h) o13).$init(o14, o15, o16, o17, o18, o19, o20, o21);
-                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).B();
+                        ((api.n1.NativeStackEventsListener) o13).$init(o14, o15, o16, o17, o18, o19, o20, o21);
+                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getThreading();
                         o2 = "tcpip-stack-events";
-                        o1 = ((api.p2.M) o1).b(o2);
-                        o1 = api.p2.t.a(o1);
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).y = o1;
+                        o1 = ((api.p2.Threading) o1).b(o2);
+                        o1 = api.p2.JavaExecutorServiceView$t.a(o1);
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).nativeStackEventsSingleThread = o1;
                         o13 = api.com.adguard.corelibs.tcpip.NativeTcpIpStackImpl.$allocate();
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).B;
-                        i3 = ((api.n1.g) o0).o();
-                        i1 = ((api.n1.g) o0).s();
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).fileDescriptor;
+                        i3 = ((api.n1.SupportClasses$g) o0).o();
+                        i1 = ((api.n1.SupportClasses$g) o0).s();
                         o4 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).t(i1);
-                        o5 = ((api.n1.g) o0).q();
-                        o7 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).y;
+                        o5 = ((api.n1.SupportClasses$g) o0).q();
+                        o7 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).nativeStackEventsSingleThread;
                         o1 = o13;
                         o8 = self;
                         ((api.com.adguard.corelibs.tcpip.NativeTcpIpStackImpl) o1).$init(o2, i3, o4, o5, o6, o7, o8);
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).w = o13;
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).nativeStack = o13;
                         ((api.com.adguard.android.service.vpn.LocalVpnService) o9).H(o13);
-                        o0 = api.com.adguard.android.service.vpn.b.$allocate();
+                        o0 = api.com.adguard.android.service.vpn.SupportClasses.$allocate();
                         i1 = 2;
                         i2 = 0;
                         o2 = null;
-                        ((api.com.adguard.android.service.vpn.b) o0).$init(o12, o2, i1, o2);
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).G(o0);
+                        ((api.com.adguard.android.service.vpn.SupportClasses) o0).$init(o12, o2, i1, o2);
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) o9).setStateInfo(o0);
                         o0 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o11);
                         o1 = "VPN service has started successfully";
-                        ((api.F2.a) o0).info(o1);
+                        ((api.F2.AsyncLoggerDecorator) o0).info(o1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 31; continue;
@@ -588,7 +588,7 @@ public final class LocalVpnService {
                         o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                         o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                         o2 = "Failed to start VPN with the cloned network filter";
-                        ((api.F2.a) o1).error(o2, o0);
+                        ((api.F2.AsyncLoggerDecorator) o1).error(o2, o0);
                         i0 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).C(o0);
                         if (i0 == 0) { block = 36; continue; }
                     } catch (Throwable error) {
@@ -597,7 +597,7 @@ public final class LocalVpnService {
                     }
                 case 35:
                     try {
-                        o0 = api.com.adguard.android.service.vpn.b$a.RestrictedUser;
+                        o0 = api.com.adguard.android.service.vpn.SupportClasses$a.RestrictedUser;
                         block = 39; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -605,7 +605,7 @@ public final class LocalVpnService {
                     }
                 case 36:
                     try {
-                        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).B;
+                        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) o9).fileDescriptor;
                         if (o0 != null) { block = 38; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -613,7 +613,7 @@ public final class LocalVpnService {
                     }
                 case 37:
                     try {
-                        o0 = api.com.adguard.android.service.vpn.b$a.CannotCreateTunInterface;
+                        o0 = api.com.adguard.android.service.vpn.SupportClasses$a.CannotCreateTunInterface;
                         block = 39; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -621,7 +621,7 @@ public final class LocalVpnService {
                     }
                 case 38:
                     try {
-                        o0 = api.com.adguard.android.service.vpn.b$a.NativeStackFinishedUnexpectedly;
+                        o0 = api.com.adguard.android.service.vpn.SupportClasses$a.NativeStackFinishedUnexpectedly;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -635,7 +635,7 @@ public final class LocalVpnService {
                     }
                 case 40:
                     try {
-                        o0 = api.m6.E.a;
+                        o0 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -650,8 +650,8 @@ public final class LocalVpnService {
                         o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                         o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                         o2 = "Failed to create the VPN connection filter";
-                        ((api.F2.a) o1).error(o2, o0);
-                        o0 = api.com.adguard.android.service.vpn.b$a.CannotCreateConnectionFilter;
+                        ((api.F2.AsyncLoggerDecorator) o1).error(o2, o0);
+                        o0 = api.com.adguard.android.service.vpn.SupportClasses$a.CannotCreateConnectionFilter;
                         ((api.com.adguard.android.service.vpn.LocalVpnService) o9).m(o0);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -681,7 +681,7 @@ public final class LocalVpnService {
                     o0 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o0);
                 case 1:
                     try {
-                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).w;
+                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStack;
                         if (o1 == null) { block = 5; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -699,13 +699,13 @@ public final class LocalVpnService {
                 case 4:
                     o1 = caughtError;
                     o2 = "Failed to stop the native stack";
-                    ((api.F2.n) o0).error(o2, o1);
+                    ((api.F2.Logger) o0).error(o2, o1);
                 case 5:
                     o0 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o0 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o0);
                 case 6:
                     try {
-                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).x;
+                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStackRun;
                         if (o1 == null) { block = 10; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -715,7 +715,7 @@ public final class LocalVpnService {
                     try {
                         o2 = api.java.util.concurrent.TimeUnit.SECONDS;
                         l3 = 6L;
-                        ((api.com.adguard.android.service.vpn.a) o1).c(l3, o2);
+                        ((api.com.adguard.android.service.vpn.NativeStackRun) o1).c(l3, o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
@@ -725,16 +725,16 @@ public final class LocalVpnService {
                 case 9:
                     o1 = caughtError;
                     o2 = "Failed to await the native stack thread";
-                    ((api.F2.n) o0).error(o2, o1);
+                    ((api.F2.Logger) o0).error(o2, o1);
                 case 10:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).x = o0;
+                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStackRun = o0;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                 case 11:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).w;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStack;
                         if (o2 == null) { block = 15; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -752,14 +752,14 @@ public final class LocalVpnService {
                 case 14:
                     o2 = caughtError;
                     o3 = "Failed to close the native stack";
-                    ((api.F2.n) o1).error(o3, o2);
+                    ((api.F2.Logger) o1).error(o3, o2);
                 case 15:
-                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).w = o0;
+                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStack = o0;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                 case 16:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).y;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStackEventsSingleThread;
                         if (o2 == null) { block = 20; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -777,14 +777,14 @@ public final class LocalVpnService {
                 case 19:
                     o2 = caughtError;
                     o3 = "Failed to shut down native stack events";
-                    ((api.F2.n) o1).error(o3, o2);
+                    ((api.F2.Logger) o1).error(o3, o2);
                 case 20:
-                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).y = o0;
+                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStackEventsSingleThread = o0;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                 case 21:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).z;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).connectionFilter;
                         if (o2 == null) { block = 25; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -792,7 +792,7 @@ public final class LocalVpnService {
                     }
                 case 22:
                     try {
-                        ((api.n1.b) o2).close();
+                        ((api.n1.ConnectionFilter) o2).close();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 24; continue;
@@ -802,14 +802,14 @@ public final class LocalVpnService {
                 case 24:
                     o2 = caughtError;
                     o3 = "Failed to close the network filter";
-                    ((api.F2.n) o1).error(o3, o2);
+                    ((api.F2.Logger) o1).error(o3, o2);
                 case 25:
-                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).z = o0;
+                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).connectionFilter = o0;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                 case 26:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).B;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).fileDescriptor;
                         if (o2 == null) { block = 30; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -827,20 +827,20 @@ public final class LocalVpnService {
                 case 29:
                     o2 = caughtError;
                     o3 = "Failed to close the TUN descriptor";
-                    ((api.F2.n) o1).error(o3, o2);
+                    ((api.F2.Logger) o1).error(o3, o2);
                 case 30:
-                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).B = o0;
+                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).fileDescriptor = o0;
                     return;
             }
         }
     }
 
     /** G(Lcom/adguard/android/service/vpn/b;)V */
-    public static void G(Object self, Object arg1) throws Throwable {
+    public static void setStateInfo(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService.G;
         o0 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o0);
-        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).A;
+        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).stateInfo;
         o2 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o2).$init();
         o3 = "VPN State changed, old: ";
@@ -850,12 +850,12 @@ public final class LocalVpnService {
         ((api.java.lang.StringBuilder) o2).append(o1);
         ((api.java.lang.StringBuilder) o2).append$2(arg1);
         o1 = ((api.java.lang.StringBuilder) o2).$toString();
-        ((api.F2.a) o0).info(o1);
-        ((api.com.adguard.android.service.vpn.LocalVpnService) self).A = arg1;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
-        o1 = api.com.adguard.android.service.vpn.b.class;
-        o1 = api.kotlin.jvm.internal.G.b(o1);
-        ((api.p2.e) o0).b(o1, arg1);
+        ((api.F2.AsyncLoggerDecorator) o0).info(o1);
+        ((api.com.adguard.android.service.vpn.LocalVpnService) self).stateInfo = arg1;
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
+        o1 = api.com.adguard.android.service.vpn.SupportClasses.class;
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+        ((api.p2.Bus) o0).b(o1, arg1);
         return;
     }
 
@@ -867,28 +867,28 @@ public final class LocalVpnService {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).x;
+                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStackRun;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     l1 = 6L;
                     o3 = api.java.util.concurrent.TimeUnit.SECONDS;
-                    ((api.com.adguard.android.service.vpn.a) o0).c(l1, o3);
+                    ((api.com.adguard.android.service.vpn.NativeStackRun) o0).c(l1, o3);
                 case 2:
-                    o0 = api.com.adguard.android.service.vpn.a.c;
-                    o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).B();
+                    o0 = api.com.adguard.android.service.vpn.NativeStackRun.c;
+                    o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getThreading();
                     o2 = "tcpip-stack-run";
-                    o1 = ((api.p2.M) o1).b(o2);
+                    o1 = ((api.p2.Threading) o1).b(o2);
                     o2 = api.com.adguard.android.service.vpn.LocalVpnService$r.$allocate();
                     ((api.com.adguard.android.service.vpn.LocalVpnService$r) o2).$init(arg1, self);
-                    arg1 = ((api.com.adguard.android.service.vpn.a$a) o0).a(o1, o2);
-                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).x = arg1;
+                    arg1 = ((api.com.adguard.android.service.vpn.NativeStackRun$a) o0).a(o1, o2);
+                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStackRun = arg1;
                     return;
             }
         }
     }
 
     /** a(I)Z */
-    public static int a(Object self, int arg1) throws Throwable {
+    public static int a(Object self, int fd) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, oA1 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         long l5 = 0L;
@@ -905,7 +905,7 @@ public final class LocalVpnService {
                     o3 = null;
                     if (i1 >= i2) { block = 10; continue; }
                 case 2:
-                    i2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).C;
+                    i2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).destroyed;
                     o4 = " is not protected";
                     if (i2 == 0) { block = 4; continue; }
                 case 3:
@@ -915,13 +915,13 @@ public final class LocalVpnService {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "The VPN service is destroyed, the socket ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    ((api.java.lang.StringBuilder) o1).append(fd);
                     ((api.java.lang.StringBuilder) o1).append(o4);
                     oA1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.a) o0).warn(oA1);
+                    ((api.F2.AsyncLoggerDecorator) o0).warn(oA1);
                     return i3;
                 case 4:
-                    i2 = ((api.android.net.VpnService) self).protect(arg1);
+                    i2 = ((api.android.net.VpnService) self).protect(fd);
                     if (i2 == 0) { block = 6; continue; }
                 case 5:
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
@@ -930,20 +930,20 @@ public final class LocalVpnService {
                     ((api.java.lang.StringBuilder) o2).$init();
                     o3 = "The socket with descriptor ";
                     ((api.java.lang.StringBuilder) o2).append(o3);
-                    ((api.java.lang.StringBuilder) o2).append(arg1);
+                    ((api.java.lang.StringBuilder) o2).append(fd);
                     oA1 = " has been protected successfully";
                     ((api.java.lang.StringBuilder) o2).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.F2.a) o1).debug(oA1);
+                    ((api.F2.AsyncLoggerDecorator) o1).debug(oA1);
                     return i0;
                 case 6:
                     i2 = 20;
                     if (i1 == i2) { block = 10; continue; }
                 case 7:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).A();
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getThreader();
                         l5 = 250L;
-                        ((api.t4.t) o2).b(l5);
+                        ((api.t4.Threader) o2).b(l5);
                     } catch (caught.api.java.lang.InterruptedException error) {
                         caughtError = error;
                         block = 9; continue;
@@ -961,16 +961,16 @@ public final class LocalVpnService {
                     ((api.java.lang.StringBuilder) o2).$init();
                     o5 = "Interrupted between the protection tries, the socket ";
                     ((api.java.lang.StringBuilder) o2).append(o5);
-                    ((api.java.lang.StringBuilder) o2).append(arg1);
+                    ((api.java.lang.StringBuilder) o2).append(fd);
                     ((api.java.lang.StringBuilder) o2).append(o4);
                     oA1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.F2.a) o1).warn(oA1, o0);
+                    ((api.F2.AsyncLoggerDecorator) o1).warn(oA1, o0);
                     return i3;
                 case 10:
                     oA1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     oA1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(oA1);
                     o0 = "VPN service cannot protect socket after 20 tries";
-                    ((api.F2.a) oA1).warn(o0);
+                    ((api.F2.AsyncLoggerDecorator) oA1).warn(o0);
                     return i3;
             }
         }
@@ -984,13 +984,13 @@ public final class LocalVpnService {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).v;
+                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).sync;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                         o2 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
-                        o3 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).A;
+                        o3 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).stateInfo;
                         o4 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o4).$init();
                         o5 = "Request \'stop service internal\' received, revokeBySystem=";
@@ -1000,10 +1000,10 @@ public final class LocalVpnService {
                         ((api.java.lang.StringBuilder) o4).append(o5);
                         ((api.java.lang.StringBuilder) o4).append$2(o3);
                         o3 = ((api.java.lang.StringBuilder) o4).$toString();
-                        ((api.F2.a) o2).info(o3);
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).A;
-                        o2 = ((api.com.adguard.android.service.vpn.b) o2).b();
-                        o3 = api.com.adguard.android.service.vpn.b$b.Stopped;
+                        ((api.F2.AsyncLoggerDecorator) o2).info(o3);
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).stateInfo;
+                        o2 = ((api.com.adguard.android.service.vpn.SupportClasses) o2).getState();
+                        o3 = api.com.adguard.android.service.vpn.SupportClasses$b.Stopped;
                         if (o2 != o3) { block = 7; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1011,7 +1011,7 @@ public final class LocalVpnService {
                     }
                 case 2:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).z;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).connectionFilter;
                         if (o2 != null) { block = 7; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1019,7 +1019,7 @@ public final class LocalVpnService {
                     }
                 case 3:
                     try {
-                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).w;
+                        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).nativeStack;
                         if (o2 != null) { block = 7; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1029,12 +1029,12 @@ public final class LocalVpnService {
                     try {
                         oA1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                         o1 = "VPN service has already been stopped, let\'s only post the actual state";
-                        ((api.F2.a) oA1).info(o1);
-                        oA1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
-                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).A;
-                        o2 = api.com.adguard.android.service.vpn.b.class;
-                        o2 = api.kotlin.jvm.internal.G.b(o2);
-                        ((api.p2.e) oA1).b(o2, o1);
+                        ((api.F2.AsyncLoggerDecorator) oA1).info(o1);
+                        oA1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
+                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).stateInfo;
+                        o2 = api.com.adguard.android.service.vpn.SupportClasses.class;
+                        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+                        ((api.p2.Bus) oA1).b(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -1049,7 +1049,7 @@ public final class LocalVpnService {
                     if (arg1 == 0) { block = 9; continue; }
                 case 8:
                     try {
-                        oA1 = api.com.adguard.android.service.vpn.b$a.VpnRevokedBySystem;
+                        oA1 = api.com.adguard.android.service.vpn.SupportClasses$a.VpnRevokedBySystem;
                         block = 10; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1057,7 +1057,7 @@ public final class LocalVpnService {
                     }
                 case 9:
                     try {
-                        oA1 = api.com.adguard.android.service.vpn.b$a.Unknown;
+                        oA1 = api.com.adguard.android.service.vpn.SupportClasses$a.Unknown;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -1067,8 +1067,8 @@ public final class LocalVpnService {
                         ((api.com.adguard.android.service.vpn.LocalVpnService) self).m(oA1);
                         oA1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                         o1 = "The VPN service is stopped";
-                        ((api.F2.a) oA1).info(o1);
-                        oA1 = api.m6.E.a;
+                        ((api.F2.AsyncLoggerDecorator) oA1).info(o1);
+                        oA1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -1084,14 +1084,14 @@ public final class LocalVpnService {
     }
 
     /** m(Lcom/adguard/android/service/vpn/b$a;)V */
-    public static void m(Object self, Object arg1) throws Throwable {
+    public static void m(Object self, Object cause) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         Throwable caughtError = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).v;
+                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).sync;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
@@ -1109,11 +1109,11 @@ public final class LocalVpnService {
                     }
                 case 3:
                     try {
-                        o1 = api.com.adguard.android.service.vpn.b.$allocate();
-                        o2 = api.com.adguard.android.service.vpn.b$b.Stopped;
-                        ((api.com.adguard.android.service.vpn.b) o1).$init(o2, arg1);
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).G(o1);
-                        arg1 = api.m6.E.a;
+                        o1 = api.com.adguard.android.service.vpn.SupportClasses.$allocate();
+                        o2 = api.com.adguard.android.service.vpn.SupportClasses$b.Stopped;
+                        ((api.com.adguard.android.service.vpn.SupportClasses) o1).$init(o2, cause);
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).setStateInfo(o1);
+                        cause = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -1122,16 +1122,16 @@ public final class LocalVpnService {
                     bridge.Runtime.unlock(o0);
                     return;
                 case 5:
-                    arg1 = caughtError;
+                    cause = caughtError;
                     block = 12; continue;
                 case 6:
                     o1 = caughtError;
                 case 7:
                     try {
-                        o2 = api.com.adguard.android.service.vpn.b.$allocate();
-                        o3 = api.com.adguard.android.service.vpn.b$b.Stopped;
-                        ((api.com.adguard.android.service.vpn.b) o2).$init(o3, arg1);
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).G(o2);
+                        o2 = api.com.adguard.android.service.vpn.SupportClasses.$allocate();
+                        o3 = api.com.adguard.android.service.vpn.SupportClasses$b.Stopped;
+                        ((api.com.adguard.android.service.vpn.SupportClasses) o2).$init(o3, cause);
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).setStateInfo(o2);
                         throw (Throwable) o1;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1148,10 +1148,10 @@ public final class LocalVpnService {
                     }
                 case 10:
                     try {
-                        o2 = api.com.adguard.android.service.vpn.b.$allocate();
-                        o3 = api.com.adguard.android.service.vpn.b$b.Stopped;
-                        ((api.com.adguard.android.service.vpn.b) o2).$init(o3, arg1);
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).G(o2);
+                        o2 = api.com.adguard.android.service.vpn.SupportClasses.$allocate();
+                        o3 = api.com.adguard.android.service.vpn.SupportClasses$b.Stopped;
+                        ((api.com.adguard.android.service.vpn.SupportClasses) o2).$init(o3, cause);
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).setStateInfo(o2);
                         throw (Throwable) o1;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1160,10 +1160,10 @@ public final class LocalVpnService {
                 case 11:
                     try {
                         o1 = caughtError;
-                        o2 = api.com.adguard.android.service.vpn.b.$allocate();
-                        o3 = api.com.adguard.android.service.vpn.b$b.Stopped;
-                        ((api.com.adguard.android.service.vpn.b) o2).$init(o3, arg1);
-                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).G(o2);
+                        o2 = api.com.adguard.android.service.vpn.SupportClasses.$allocate();
+                        o3 = api.com.adguard.android.service.vpn.SupportClasses$b.Stopped;
+                        ((api.com.adguard.android.service.vpn.SupportClasses) o2).$init(o3, cause);
+                        ((api.com.adguard.android.service.vpn.LocalVpnService) self).setStateInfo(o2);
                         throw (Throwable) o1;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1171,13 +1171,13 @@ public final class LocalVpnService {
                     }
                 case 12:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) cause;
             }
         }
     }
 
     /** n(Ln1/g;)Landroid/os/ParcelFileDescriptor; */
-    public static Object n(Object self, Object arg1) throws Throwable {
+    public static Object n(Object self, Object configuration) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, iA1 = 0;
         int block = 0;
@@ -1186,34 +1186,34 @@ public final class LocalVpnService {
                 case 0:
                     o0 = api.android.net.VpnService$Builder.$allocate();
                     ((api.android.net.VpnService$Builder) o0).$init(self);
-                    o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).p();
-                    o1 = ((api.s1.a) o1).i();
+                    o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getConfigurations();
+                    o1 = ((api.s1.Configurations) o1).i();
                     o0 = ((api.android.net.VpnService$Builder) o0).setSession(o1);
-                    i1 = ((api.n1.g) arg1).o();
+                    i1 = ((api.n1.SupportClasses$g) configuration).o();
                     o0 = ((api.android.net.VpnService$Builder) o0).setMtu(i1);
                     o1 = "setMtu(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    o0 = api.n1.e.j(o0);
-                    o0 = api.n1.e.k(o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    o0 = api.n1.Extensions.j(o0);
+                    o0 = api.n1.Extensions.k(o0);
                     o1 = ((api.android.content.Context) self).getApplicationContext();
                     o2 = "getApplicationContext(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
-                    o0 = api.n1.e.c(o0, o1, arg1);
-                    o0 = api.n1.e.d(o0, arg1);
-                    o1 = ((api.n1.g) arg1).f();
-                    o0 = api.n1.e.a(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+                    o0 = api.n1.Extensions.c(o0, o1, configuration);
+                    o0 = api.n1.Extensions.d(o0, configuration);
+                    o1 = ((api.n1.SupportClasses$g) configuration).f();
+                    o0 = api.n1.Extensions.a(o0, o1);
                     o1 = ((api.android.content.Context) self).getApplicationContext();
-                    api.kotlin.jvm.internal.p.e(o1, o2);
-                    o1 = api.n1.e.f(o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+                    o1 = api.n1.Extensions.f(o1);
                     o0 = ((api.android.net.VpnService$Builder) o0).setConfigureIntent(o1);
                     o1 = "setConfigureIntent(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    iA1 = ((api.n1.g) arg1).e();
-                    arg1 = api.n1.e.b(o0, iA1);
-                    arg1 = ((api.android.net.VpnService$Builder) arg1).establish();
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    iA1 = ((api.n1.SupportClasses$g) configuration).e();
+                    configuration = api.n1.Extensions.b(o0, iA1);
+                    configuration = ((api.android.net.VpnService$Builder) configuration).establish();
                     o0 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o0 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o0);
-                    if (arg1 == null) { block = 2; continue; }
+                    if (configuration == null) { block = 2; continue; }
                 case 1:
                     i1 = 1;
                     block = 3; continue;
@@ -1227,18 +1227,18 @@ public final class LocalVpnService {
                     ((api.java.lang.StringBuilder) o2).append(o3);
                     ((api.java.lang.StringBuilder) o2).append$3(i1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.F2.a) o0).info(o1);
-                    return arg1;
+                    ((api.F2.AsyncLoggerDecorator) o0).info(o1);
+                    return configuration;
             }
         }
     }
 
     /** o()Lp2/e; */
-    public static Object o(Object self) throws Throwable {
+    public static Object getBus(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).n;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.p2.e.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).bus;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.p2.Bus.class);
         return o0;
     }
 
@@ -1246,25 +1246,25 @@ public final class LocalVpnService {
     public static void onCreate(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i3 = 0, i4 = 0, i5 = 0;
-        ((api.V2.a) self).$parent$onCreate();
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).y();
-        ((api.n1.l) o0).b(self);
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).q();
-        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).E;
-        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).F;
-        ((api.n1.c) o0).c(o1, o2);
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).D;
-        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
+        ((api.V2.AbstractVpnService) self).onCreate();
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getSocketProtectorHolder();
+        ((api.n1.VpnSocketProtectorHolder) o0).b(self);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getConnectionIdFinderHolder();
+        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).tcpFinder;
+        o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).udpFinder;
+        ((api.n1.ConnectionIdFinderHolder) o0).c(o1, o2);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).subscriptions;
+        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
         o6 = api.com.adguard.android.service.vpn.LocalVpnService$b.$allocate();
         ((api.com.adguard.android.service.vpn.LocalVpnService$b) o6).$init(self);
-        o2 = api.n1.a.class;
-        o2 = api.kotlin.jvm.internal.G.b(o2);
+        o2 = api.n1.SupportClasses$a.class;
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
         i3 = 0;
         o3 = null;
         i4 = 0;
         o4 = null;
         i5 = 1;
-        o1 = ((api.p2.e) o1).c(o2, i3, i4, i5, o6);
+        o1 = ((api.p2.Bus) o1).c(o2, i3, i4, i5, o6);
         ((api.java.util.ArrayList) o0).add(o1);
         return;
     }
@@ -1279,13 +1279,13 @@ public final class LocalVpnService {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).C = i0;
-                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).y();
-                    ((api.n1.l) o0).c(self);
-                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).q();
-                    o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).E;
-                    o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).F;
-                    ((api.n1.c) o0).d(o1, o2);
+                    ((api.com.adguard.android.service.vpn.LocalVpnService) self).destroyed = i0;
+                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getSocketProtectorHolder();
+                    ((api.n1.VpnSocketProtectorHolder) o0).c(self);
+                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getConnectionIdFinderHolder();
+                    o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).tcpFinder;
+                    o2 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).udpFinder;
+                    ((api.n1.ConnectionIdFinderHolder) o0).d(o1, o2);
                     i0 = 0;
                     o0 = null;
                     i1 = 2;
@@ -1293,88 +1293,88 @@ public final class LocalVpnService {
                     o2 = null;
                 case 1:
                     try {
-                        ((api.V2.a) self).$parent$onDestroy();
+                        ((api.V2.AbstractVpnService) self).onDestroy();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 2:
-                    o3 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
-                    o4 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).D;
-                    api.p2.e$a.b(o3, o4, i2, i1, o0);
+                    o3 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
+                    o4 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).subscriptions;
+                    api.p2.Bus$a.b(o3, o4, i2, i1, o0);
                     return;
                 case 3:
                     o3 = caughtError;
-                    o4 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).o();
-                    o5 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).D;
-                    api.p2.e$a.b(o4, o5, i2, i1, o0);
+                    o4 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getBus();
+                    o5 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).subscriptions;
+                    api.p2.Bus$a.b(o4, o5, i2, i1, o0);
                     throw (Throwable) o3;
             }
         }
     }
 
     /** onStartCommand(Landroid/content/Intent;II)I */
-    public static int onStartCommand(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static int onStartCommand(Object self, Object intent, int flags, int startId) throws Throwable {
         Object o0 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.V2.a) self).b(arg1);
+                    i0 = ((api.V2.AbstractVpnService) self).b(intent);
                     i1 = 2;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).B();
-                    o0 = ((api.p2.M) o0).getBackground();
+                    o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getThreading();
+                    o0 = ((api.p2.Threading) o0).getBackground();
                     o2 = api.com.adguard.android.service.vpn.LocalVpnService$c.$allocate();
-                    ((api.com.adguard.android.service.vpn.LocalVpnService$c) o2).$init(self, arg1, arg2, arg3);
-                    ((api.p2.O) o0).a(o2);
+                    ((api.com.adguard.android.service.vpn.LocalVpnService$c) o2).$init(self, intent, flags, startId);
+                    ((api.p2.WorkExecutor$O) o0).a(o2);
                     return i1;
             }
         }
     }
 
     /** p()Ls1/a; */
-    public static Object p(Object self) throws Throwable {
+    public static Object getConfigurations(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).m;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.s1.a.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).configurations;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.s1.Configurations.class);
         return o0;
     }
 
     /** q()Ln1/c; */
-    public static Object q(Object self) throws Throwable {
+    public static Object getConnectionIdFinderHolder(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).t;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.n1.c.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).connectionIdFinderHolder;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.n1.ConnectionIdFinderHolder.class);
         return o0;
     }
 
     /** r()LE/l; */
-    public static Object r(Object self) throws Throwable {
+    public static Object getFilteringLogManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).i;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.E.l.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).filteringLogManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.E.FilteringLogManager.class);
         return o0;
     }
 
     /** s()LF/x; */
-    public static Object s(Object self) throws Throwable {
+    public static Object getFirewallManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).j;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.F.x.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).firewallManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.F.FirewallManager.class);
         return o0;
     }
 
     /** t(Z)Ljava/io/File; */
-    public static Object t(Object self, int arg1) throws Throwable {
+    public static Object t(Object self, int writePcap) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA1 = null;
         int i0 = 0;
         Throwable caughtError = null;
@@ -1384,18 +1384,18 @@ public final class LocalVpnService {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != 0) { block = 2; continue; }
+                    if (writePcap != 0) { block = 2; continue; }
                 case 1:
                     oA1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     oA1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(oA1);
                     o1 = "PCAP file should not be written, do nothing";
-                    ((api.F2.a) oA1).info(o1);
+                    ((api.F2.AsyncLoggerDecorator) oA1).info(o1);
                     return o0;
                 case 2:
                     try {
                         oA1 = api.java.io.File.$allocate();
-                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).u();
-                        o1 = ((api.h.m) o1).a();
+                        o1 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).getPcapManager();
+                        o1 = ((api.h.PcapManager) o1).a();
                         ((api.java.io.File) oA1).$init(o1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -1409,7 +1409,7 @@ public final class LocalVpnService {
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                     o2 = "The error occurred while getting a PCAP file";
-                    ((api.F2.a) o1).error(o2, oA1);
+                    ((api.F2.AsyncLoggerDecorator) o1).error(o2, oA1);
                 case 5:
                     return o0;
             }
@@ -1417,55 +1417,55 @@ public final class LocalVpnService {
     }
 
     /** u()Lh/m; */
-    public static Object u(Object self) throws Throwable {
+    public static Object getPcapManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).l;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.h.m.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).pcapManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.h.PcapManager.class);
         return o0;
     }
 
     /** v()LN0/g; */
-    public static Object v(Object self) throws Throwable {
+    public static Object getProtectionManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).p;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.N0.g.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).protectionManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.N0.ProtectionManager.class);
         return o0;
     }
 
     /** w()LS0/a; */
-    public static Object w(Object self) throws Throwable {
+    public static Object getProtectionSettingsManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).q;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.S0.a.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).protectionSettingsManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.S0.ProtectionSettingsManager.class);
         return o0;
     }
 
     /** x()LU0/a; */
-    public static Object x(Object self) throws Throwable {
+    public static Object getSettingsManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).r;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.U0.a.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).settingsManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.U0.SettingsManager.class);
         return o0;
     }
 
     /** y()Ln1/l; */
-    public static Object y(Object self) throws Throwable {
+    public static Object getSocketProtectorHolder(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).s;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.n1.l.class);
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).socketProtectorHolder;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.n1.VpnSocketProtectorHolder.class);
         return o0;
     }
 
     /** z()LW0/d; */
-    public static Object z(Object self) throws Throwable {
+    public static Object getStatisticsManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).k;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.com.adguard.android.service.vpn.LocalVpnService) self).statisticsManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.W0.d.class);
         return o0;
     }

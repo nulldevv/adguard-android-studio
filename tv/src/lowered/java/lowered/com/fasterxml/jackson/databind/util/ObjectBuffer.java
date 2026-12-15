@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.ObjectBuffer */
+/** ObjectBuffer.java (com.fasterxml.jackson.databind.util.ObjectBuffer) */
 public final class ObjectBuffer {
     public static final int MAX_CHUNK = 262144;
     public static final int SMALL_CHUNK = 16384;

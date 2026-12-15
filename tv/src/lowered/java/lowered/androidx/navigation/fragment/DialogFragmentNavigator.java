@@ -1,6 +1,6 @@
 package lowered.androidx.navigation.fragment;
 
-/** androidx.navigation.fragment.DialogFragmentNavigator */
+/** DialogFragmentNavigator.kt (androidx.navigation.fragment.DialogFragmentNavigator) */
 public final class DialogFragmentNavigator {
     /** Landroidx/navigation/fragment/DialogFragmentNavigator$Companion; */
     public static Object Companion;
@@ -29,24 +29,24 @@ public final class DialogFragmentNavigator {
     }
 
     /** <init>(Landroid/content/Context;Landroidx/fragment/app/FragmentManager;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object context, Object fragmentManager) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "fragmentManager";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(fragmentManager, o0);
         ((api.androidx.navigation.Navigator) self).$init();
-        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).context = arg1;
-        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager = arg2;
-        arg1 = api.java.util.LinkedHashSet.$allocate();
-        ((api.java.util.LinkedHashSet) arg1).$init();
-        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).restoredTagsAwaitingAttach = arg1;
-        arg1 = api.androidx.navigation.fragment.DialogFragmentNavigator$observer$1.$allocate();
-        ((api.androidx.navigation.fragment.DialogFragmentNavigator$observer$1) arg1).$init(self);
-        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).observer = arg1;
-        arg1 = api.java.util.LinkedHashMap.$allocate();
-        ((api.java.util.LinkedHashMap) arg1).$init();
-        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).transitioningFragments = arg1;
+        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).context = context;
+        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager = fragmentManager;
+        context = api.java.util.LinkedHashSet.$allocate();
+        ((api.java.util.LinkedHashSet) context).$init();
+        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).restoredTagsAwaitingAttach = context;
+        context = api.androidx.navigation.fragment.DialogFragmentNavigator$observer$1.$allocate();
+        ((api.androidx.navigation.fragment.DialogFragmentNavigator$observer$1) context).$init(self);
+        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).observer = context;
+        context = api.java.util.LinkedHashMap.$allocate();
+        ((api.java.util.LinkedHashMap) context).$init();
+        ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).transitioningFragments = context;
         return;
     }
 
@@ -69,16 +69,16 @@ public final class DialogFragmentNavigator {
     }
 
     /** createDialogFragment(Landroidx/navigation/NavBackStackEntry;)Landroidx/fragment/app/DialogFragment; */
-    public static Object createDialogFragment(Object self, Object arg1) throws Throwable {
+    public static Object createDialogFragment(Object self, Object entry) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i2 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.androidx.navigation.NavBackStackEntry) arg1).getDestination();
+                    o0 = ((api.androidx.navigation.NavBackStackEntry) entry).getDestination();
                     o1 = "null cannot be cast to non-null type androidx.navigation.fragment.DialogFragmentNavigator.Destination";
-                    api.kotlin.jvm.internal.p.d(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.d(o0, o1);
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.fragment.DialogFragmentNavigator$Destination.class);
                     o1 = ((api.androidx.navigation.fragment.DialogFragmentNavigator$Destination) o0).getClassName();
                     i2 = 0;
@@ -101,71 +101,71 @@ public final class DialogFragmentNavigator {
                     o3 = ((api.android.content.Context) o3).getClassLoader();
                     o1 = ((api.androidx.fragment.app.FragmentFactory) o2).instantiate(o3, o1);
                     o2 = "fragmentManager.fragment\u2026ader, className\n        )";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     o2 = ((api.java.lang.Object) o1).$getClass();
                     o3 = api.androidx.fragment.app.DialogFragment.class;
                     i2 = ((api.java.lang.Class) o3).isAssignableFrom(o2);
                     if (i2 == 0) { block = 4; continue; }
                 case 3:
                     o1 = bridge.Runtime.cast(o1, api.androidx.fragment.app.DialogFragment.class);
-                    o0 = ((api.androidx.navigation.NavBackStackEntry) arg1).getArguments();
+                    o0 = ((api.androidx.navigation.NavBackStackEntry) entry).getArguments();
                     ((api.androidx.fragment.app.Fragment) o1).setArguments(o0);
                     o0 = ((api.androidx.fragment.app.Fragment) o1).getLifecycle();
                     o2 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).observer;
                     ((api.androidx.lifecycle.Lifecycle) o0).addObserver(o2);
                     o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).transitioningFragments;
-                    arg1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
-                    ((api.java.util.Map) o0).put(arg1, o1);
+                    entry = ((api.androidx.navigation.NavBackStackEntry) entry).getId();
+                    ((api.java.util.Map) o0).put(entry, o1);
                     return o1;
                 case 4:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
+                    entry = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) entry).$init();
                     o1 = "Dialog destination ";
-                    ((api.java.lang.StringBuilder) arg1).append(o1);
+                    ((api.java.lang.StringBuilder) entry).append(o1);
                     o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator$Destination) o0).getClassName();
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
+                    ((api.java.lang.StringBuilder) entry).append(o0);
                     o0 = " is not an instance of DialogFragment";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    ((api.java.lang.StringBuilder) entry).append(o0);
+                    entry = ((api.java.lang.StringBuilder) entry).$toString();
                     o0 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
+                    entry = ((api.java.lang.Object) entry).$toString();
+                    ((api.java.lang.IllegalArgumentException) o0).$init(entry);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** navigate(Landroidx/navigation/NavBackStackEntry;)V */
-    public static void navigate(Object self, Object arg1) throws Throwable {
+    public static void navigate(Object self, Object entry) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).createDialogFragment(arg1);
+                    o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).createDialogFragment(entry);
                     o1 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
-                    o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
+                    o2 = ((api.androidx.navigation.NavBackStackEntry) entry).getId();
                     ((api.androidx.fragment.app.DialogFragment) o0).show(o1, o2);
                     o0 = ((api.androidx.navigation.Navigator) self).getState();
                     o0 = ((api.androidx.navigation.NavigatorState) o0).getBackStack();
-                    o0 = ((api.a8.w) o0).getValue();
+                    o0 = ((api.a8.StateFlow$w) o0).getValue();
                     o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
                     o0 = api.n6.q.z0(o0);
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavBackStackEntry.class);
                     o1 = ((api.androidx.navigation.Navigator) self).getState();
                     o1 = ((api.androidx.navigation.NavigatorState) o1).getTransitionsInProgress();
-                    o1 = ((api.a8.w) o1).getValue();
+                    o1 = ((api.a8.StateFlow$w) o1).getValue();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Iterable.class);
                     i1 = api.n6.q.b0(o1, o0);
                     o2 = ((api.androidx.navigation.Navigator) self).getState();
-                    ((api.androidx.navigation.NavigatorState) o2).pushWithTransition(arg1);
+                    ((api.androidx.navigation.NavigatorState) o2).pushWithTransition(entry);
                     if (o0 == null) { block = 3; continue; }
                 case 1:
                     if (i1 != 0) { block = 3; continue; }
                 case 2:
-                    arg1 = ((api.androidx.navigation.Navigator) self).getState();
-                    ((api.androidx.navigation.NavigatorState) arg1).markTransitionComplete(o0);
+                    entry = ((api.androidx.navigation.Navigator) self).getState();
+                    ((api.androidx.navigation.NavigatorState) entry).markTransitionComplete(o0);
                 case 3:
                     return;
             }
@@ -181,14 +181,14 @@ public final class DialogFragmentNavigator {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "<anonymous parameter 0>";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg2 = "childFragment";
-                    api.kotlin.jvm.internal.p.f(arg3, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, arg2);
                     arg2 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) arg1).restoredTagsAwaitingAttach;
                     o0 = ((api.androidx.fragment.app.Fragment) arg3).getTag();
-                    arg2 = api.kotlin.jvm.internal.L.a(arg2);
+                    arg2 = api.kotlin.jvm.internal.TypeIntrinsics.a(arg2);
                     iA1 = ((api.java.util.Collection) arg2).remove(o0);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
@@ -198,7 +198,7 @@ public final class DialogFragmentNavigator {
                 case 2:
                     arg1 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) arg1).transitioningFragments;
                     arg2 = ((api.androidx.fragment.app.Fragment) arg3).getTag();
-                    arg1 = api.kotlin.jvm.internal.L.d(arg1);
+                    arg1 = api.kotlin.jvm.internal.TypeIntrinsics.d(arg1);
                     ((api.java.util.Map) arg1).remove(arg2);
                     return;
             }
@@ -206,7 +206,7 @@ public final class DialogFragmentNavigator {
     }
 
     /** popWithTransition(ILandroidx/navigation/NavBackStackEntry;Z)V */
-    public static void popWithTransition(Object self, int arg1, Object arg2, int arg3) throws Throwable {
+    public static void popWithTransition(Object self, int popUpToIndex, Object popUpTo, int savedState) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0;
         int block = 0;
@@ -215,24 +215,24 @@ public final class DialogFragmentNavigator {
                 case 0:
                     o0 = ((api.androidx.navigation.Navigator) self).getState();
                     o0 = ((api.androidx.navigation.NavigatorState) o0).getBackStack();
-                    o0 = ((api.a8.w) o0).getValue();
+                    o0 = ((api.a8.StateFlow$w) o0).getValue();
                     o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
-                    arg1 = arg1 + -1;
-                    oA1 = api.n6.q.p0(o0, arg1);
+                    popUpToIndex = popUpToIndex + -1;
+                    oA1 = api.n6.q.p0(o0, popUpToIndex);
                     oA1 = bridge.Runtime.cast(oA1, api.androidx.navigation.NavBackStackEntry.class);
                     o0 = ((api.androidx.navigation.Navigator) self).getState();
                     o0 = ((api.androidx.navigation.NavigatorState) o0).getTransitionsInProgress();
-                    o0 = ((api.a8.w) o0).getValue();
+                    o0 = ((api.a8.StateFlow$w) o0).getValue();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Iterable.class);
                     i0 = api.n6.q.b0(o0, oA1);
                     o1 = ((api.androidx.navigation.Navigator) self).getState();
-                    ((api.androidx.navigation.NavigatorState) o1).popWithTransition(arg2, arg3);
+                    ((api.androidx.navigation.NavigatorState) o1).popWithTransition(popUpTo, savedState);
                     if (oA1 == null) { block = 3; continue; }
                 case 1:
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
-                    arg2 = ((api.androidx.navigation.Navigator) self).getState();
-                    ((api.androidx.navigation.NavigatorState) arg2).markTransitionComplete(oA1);
+                    popUpTo = ((api.androidx.navigation.Navigator) self).getState();
+                    ((api.androidx.navigation.NavigatorState) popUpTo).markTransitionComplete(oA1);
                 case 3:
                     return;
             }
@@ -247,7 +247,7 @@ public final class DialogFragmentNavigator {
     }
 
     /** createDestination()Landroidx/navigation/fragment/DialogFragmentNavigator$Destination; */
-    public static Object createDestination$2(Object self) throws Throwable {
+    public static Object createDestination2(Object self) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.navigation.fragment.DialogFragmentNavigator$Destination.$allocate();
         ((api.androidx.navigation.fragment.DialogFragmentNavigator$Destination) o0).$init(self);
@@ -255,7 +255,7 @@ public final class DialogFragmentNavigator {
     }
 
     /** getBackStack$navigation_fragment_release()La8/w; */
-    public static Object getBackStack$navigation_fragment_release(Object self) throws Throwable {
+    public static Object getBackStack(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.navigation.Navigator) self).getState();
         o0 = ((api.androidx.navigation.NavigatorState) o0).getBackStack();
@@ -263,31 +263,31 @@ public final class DialogFragmentNavigator {
     }
 
     /** navigate(Ljava/util/List;Landroidx/navigation/NavOptions;Landroidx/navigation/Navigator$Extras;)V */
-    public static void navigate$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void navigate2(Object self, Object entries, Object navOptions, Object navigatorExtras) throws Throwable {
         int iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    arg2 = "entries";
-                    api.kotlin.jvm.internal.p.f(arg1, arg2);
-                    arg2 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
-                    iA2 = ((api.androidx.fragment.app.FragmentManager) arg2).isStateSaved();
+                    navOptions = "entries";
+                    api.kotlin.jvm.internal.Intrinsics.f(entries, navOptions);
+                    navOptions = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
+                    iA2 = ((api.androidx.fragment.app.FragmentManager) navOptions).isStateSaved();
                     if (iA2 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = "DialogFragmentNavigator";
-                    arg2 = "Ignoring navigate() call: FragmentManager has already saved its state";
-                    api.android.util.Log.i(arg1, arg2);
+                    entries = "DialogFragmentNavigator";
+                    navOptions = "Ignoring navigate() call: FragmentManager has already saved its state";
+                    api.android.util.Log.i(entries, navOptions);
                     return;
                 case 2:
-                    arg1 = ((api.java.util.List) arg1).iterator();
+                    entries = ((api.java.util.List) entries).iterator();
                 case 3:
-                    iA2 = ((api.java.util.Iterator) arg1).hasNext();
+                    iA2 = ((api.java.util.Iterator) entries).hasNext();
                     if (iA2 == 0) { block = 5; continue; }
                 case 4:
-                    arg2 = ((api.java.util.Iterator) arg1).next();
-                    arg2 = bridge.Runtime.cast(arg2, api.androidx.navigation.NavBackStackEntry.class);
-                    ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).navigate(arg2);
+                    navOptions = ((api.java.util.Iterator) entries).next();
+                    navOptions = bridge.Runtime.cast(navOptions, api.androidx.navigation.NavBackStackEntry.class);
+                    ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).navigate(navOptions);
                     block = 3; continue;
                 case 5:
                     return;
@@ -296,7 +296,7 @@ public final class DialogFragmentNavigator {
     }
 
     /** onAttach(Landroidx/navigation/NavigatorState;)V */
-    public static void onAttach(Object self, Object arg1) throws Throwable {
+    public static void onAttach(Object self, Object state) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0;
         int block = 0;
@@ -304,17 +304,17 @@ public final class DialogFragmentNavigator {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    ((api.androidx.navigation.Navigator) self).$parent$onAttach(arg1);
-                    arg1 = ((api.androidx.navigation.NavigatorState) arg1).getBackStack();
-                    arg1 = ((api.a8.w) arg1).getValue();
-                    arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
-                    arg1 = ((api.java.util.List) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.f(state, o0);
+                    ((api.androidx.navigation.Navigator) self).onAttach2(state);
+                    state = ((api.androidx.navigation.NavigatorState) state).getBackStack();
+                    state = ((api.a8.StateFlow$w) state).getValue();
+                    state = bridge.Runtime.cast(state, api.java.util.List.class);
+                    state = ((api.java.util.List) state).iterator();
                 case 1:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) state).hasNext();
                     if (i0 == 0) { block = 6; continue; }
                 case 2:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) state).next();
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavBackStackEntry.class);
                     o1 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
                     o2 = ((api.androidx.navigation.NavBackStackEntry) o0).getId();
@@ -334,17 +334,17 @@ public final class DialogFragmentNavigator {
                     ((api.java.util.Set) o1).add(o0);
                     block = 1; continue;
                 case 6:
-                    arg1 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
+                    state = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
                     o0 = api.androidx.navigation.fragment.a.$allocate();
                     ((api.androidx.navigation.fragment.a) o0).$init(self);
-                    ((api.androidx.fragment.app.FragmentManager) arg1).addFragmentOnAttachListener(o0);
+                    ((api.androidx.fragment.app.FragmentManager) state).addFragmentOnAttachListener(o0);
                     return;
             }
         }
     }
 
     /** onLaunchSingleTop(Landroidx/navigation/NavBackStackEntry;)V */
-    public static void onLaunchSingleTop(Object self, Object arg1) throws Throwable {
+    public static void onLaunchSingleTop(Object self, Object backStackEntry) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -352,24 +352,24 @@ public final class DialogFragmentNavigator {
             switch (block) {
                 case 0:
                     o0 = "backStackEntry";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(backStackEntry, o0);
                     o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
                     i0 = ((api.androidx.fragment.app.FragmentManager) o0).isStateSaved();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = "DialogFragmentNavigator";
+                    backStackEntry = "DialogFragmentNavigator";
                     o0 = "Ignoring onLaunchSingleTop() call: FragmentManager has already saved its state";
-                    api.android.util.Log.i(arg1, o0);
+                    api.android.util.Log.i(backStackEntry, o0);
                     return;
                 case 2:
                     o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).transitioningFragments;
-                    o1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
+                    o1 = ((api.androidx.navigation.NavBackStackEntry) backStackEntry).getId();
                     o0 = ((api.java.util.Map) o0).get(o1);
                     o0 = bridge.Runtime.cast(o0, api.androidx.fragment.app.DialogFragment.class);
                     if (o0 != null) { block = 6; continue; }
                 case 3:
                     o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
-                    o1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
+                    o1 = ((api.androidx.navigation.NavBackStackEntry) backStackEntry).getId();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).findFragmentByTag(o1);
                     i1 = (o0 instanceof api.androidx.fragment.app.DialogFragment ? 1 : 0);
                     if (i1 == 0) { block = 5; continue; }
@@ -387,19 +387,19 @@ public final class DialogFragmentNavigator {
                     ((api.androidx.lifecycle.Lifecycle) o1).removeObserver(o2);
                     ((api.androidx.fragment.app.DialogFragment) o0).dismiss();
                 case 8:
-                    o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).createDialogFragment(arg1);
+                    o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).createDialogFragment(backStackEntry);
                     o1 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
-                    o2 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
+                    o2 = ((api.androidx.navigation.NavBackStackEntry) backStackEntry).getId();
                     ((api.androidx.fragment.app.DialogFragment) o0).show(o1, o2);
                     o0 = ((api.androidx.navigation.Navigator) self).getState();
-                    ((api.androidx.navigation.NavigatorState) o0).onLaunchSingleTopWithTransition(arg1);
+                    ((api.androidx.navigation.NavigatorState) o0).onLaunchSingleTopWithTransition(backStackEntry);
                     return;
             }
         }
     }
 
     /** popBackStack(Landroidx/navigation/NavBackStackEntry;Z)V */
-    public static void popBackStack(Object self, Object arg1, int arg2) throws Throwable {
+    public static void popBackStack(Object self, Object popUpTo, int savedState) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -407,21 +407,21 @@ public final class DialogFragmentNavigator {
             switch (block) {
                 case 0:
                     o0 = "popUpTo";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(popUpTo, o0);
                     o0 = ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).fragmentManager;
                     i0 = ((api.androidx.fragment.app.FragmentManager) o0).isStateSaved();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = "DialogFragmentNavigator";
+                    popUpTo = "DialogFragmentNavigator";
                     oA2 = "Ignoring popBackStack() call: FragmentManager has already saved its state";
-                    api.android.util.Log.i(arg1, oA2);
+                    api.android.util.Log.i(popUpTo, oA2);
                     return;
                 case 2:
                     o0 = ((api.androidx.navigation.Navigator) self).getState();
                     o0 = ((api.androidx.navigation.NavigatorState) o0).getBackStack();
-                    o0 = ((api.a8.w) o0).getValue();
+                    o0 = ((api.a8.StateFlow$w) o0).getValue();
                     o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
-                    i1 = ((api.java.util.List) o0).indexOf(arg1);
+                    i1 = ((api.java.util.List) o0).indexOf(popUpTo);
                     i2 = ((api.java.util.List) o0).size();
                     o0 = ((api.java.util.List) o0).subList(i1, i2);
                     o0 = api.n6.q.K0(o0);
@@ -441,7 +441,7 @@ public final class DialogFragmentNavigator {
                     ((api.androidx.fragment.app.DialogFragment) o2).dismiss();
                     block = 3; continue;
                 case 6:
-                    ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).popWithTransition(i1, arg1, arg2);
+                    ((api.androidx.navigation.fragment.DialogFragmentNavigator) self).popWithTransition(i1, popUpTo, savedState);
                     return;
             }
         }

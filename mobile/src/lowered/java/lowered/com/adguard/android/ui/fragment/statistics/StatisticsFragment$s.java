@@ -1,11 +1,11 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.StatisticsFragment$s */
+/** StatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) */
 public final class StatisticsFragment$s {
     /** Lcom/adguard/android/ui/fragment/statistics/StatisticsFragment$t; */
-    public Object g;
+    public Object type;
     /** Lcom/adguard/android/ui/viewmodel/statistics/support/NetworkTypeForUI; */
-    public Object h;
+    public Object networkType;
     /** Lcom/adguard/android/ui/fragment/statistics/StatisticsFragment; */
     public Object i;
 
@@ -14,9 +14,9 @@ public final class StatisticsFragment$s {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i4 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "networkType";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).i = arg1;
         i2 = api.e.g.x4;
         o3 = api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s$a.$allocate();
@@ -33,23 +33,23 @@ public final class StatisticsFragment$s {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).h = arg3;
+        ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).type = arg2;
+        ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).networkType = arg3;
         return;
     }
 
     /** i()Lcom/adguard/android/ui/viewmodel/statistics/support/NetworkTypeForUI; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getNetworkType(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).h;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).networkType;
         return o0;
     }
 
     /** j()Lcom/adguard/android/ui/fragment/statistics/StatisticsFragment$t; */
-    public static Object j(Object self) throws Throwable {
+    public static Object getType(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).g;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$s) self).type;
         return o0;
     }
 }

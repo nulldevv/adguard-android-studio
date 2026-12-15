@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.IMultiInstanceInvalidationService$Stub$Proxy */
+/** IMultiInstanceInvalidationService.java (androidx.room.IMultiInstanceInvalidationService$Stub$Proxy) */
 public final class IMultiInstanceInvalidationService$Stub$Proxy {
     /** Landroid/os/IBinder; */
     public Object mRemote;

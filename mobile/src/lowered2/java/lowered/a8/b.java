@@ -1,6 +1,6 @@
 package lowered.a8;
 
-/** a8.b */
+/** typeEnhancement.kt (a8.b) */
 public final class b {
     /** La8/b; */
     public static Object a;
@@ -43,7 +43,7 @@ public final class b {
     /** d()Li8/c; */
     public static Object d(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.K7.c$a.a(self);
+        o0 = api.K7.AnnotationDescriptor$a.a(self);
         return o0;
     }
 

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.LinearLayoutCompat */
+/** LinearLayoutCompat.java (androidx.appcompat.widget.LinearLayoutCompat) */
 public final class LinearLayoutCompat {
     public static final String ACCESSIBILITY_CLASS_NAME = "androidx.appcompat.widget.LinearLayoutCompat";
     public static final int HORIZONTAL = 0;

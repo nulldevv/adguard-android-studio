@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a */
+/** AppsManagementFragment.kt (com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a) */
 public final class AppsManagementFragment$n$d$a {
     /** Lcom/adguard/android/ui/fragment/preferences/AppsManagementFragment; */
     public Object e;
@@ -22,7 +22,7 @@ public final class AppsManagementFragment$n$d$a {
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a) self).l = arg5;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -30,7 +30,7 @@ public final class AppsManagementFragment$n$d$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -55,24 +55,24 @@ public final class AppsManagementFragment$n$d$a {
                     if (i3 == 0) { block = 3; continue; }
                 case 2:
                     o3 = ((api.java.util.Iterator) o1).next();
-                    o3 = bridge.Runtime.cast(o3, api.h.d$d.class);
-                    i3 = ((api.h.d$d) o3).c();
+                    o3 = bridge.Runtime.cast(o3, api.h.AppsProvider$d.class);
+                    i3 = ((api.h.AppsProvider$d) o3).c();
                     o3 = api.java.lang.Integer.valueOf(i3);
                     ((api.java.util.Collection) o2).add(o3);
                     block = 1; continue;
                 case 3:
                     i1 = 1;
-                    ((api.I2.k) o0).s(o2, i1);
+                    ((api.I2.AppsManagementViewModel) o0).s(o2, i1);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a) self).j;
-                    ((api.D4.j) o0).stop();
+                    ((api.D4.DialogProgressAnimation$j) o0).stop();
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a) self).k;
-                    ((api.y4.d) o0).dismiss();
+                    ((api.y4.DialogInterface) o0).dismiss();
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a) self).e;
                     o1 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment.M();
                     o2 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a$a.$allocate();
                     i3 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a) self).l;
                     ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$n$d$a$a) o2).$init(i3);
-                    api.v3.s.a(o0, o1, o2);
+                    api.v3.FragmentExtensions$s.a(o0, o1, o2);
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.low_level;
 
-/** com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$c$a$b */
+/** InputExtensions.kt (com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBlockingModeDetailsFragment$c$a$b) */
 public final class LowLevelPreferencesBlockingModeDetailsFragment$c$a$b {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructLEIT; */
     public Object e;
@@ -29,13 +29,13 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment$c$a$b {
                 case 1:
                     block = 7; continue;
                 case 2:
-                    o0 = api.G5.e.n;
+                    o0 = api.G5.Networker.n;
                     i1 = 2;
                     i2 = 0;
                     o2 = null;
                     i3 = 0;
                     o3 = null;
-                    i0 = api.G5.f.l(o0, arg1, i3, i1, o2);
+                    i0 = api.G5.NetworkerCommonPart.l(o0, arg1, i3, i1, o2);
                     if (i0 != 0) { block = 6; continue; }
                 case 3:
                     i0 = ((api.java.lang.CharSequence) arg1).length();
@@ -48,7 +48,7 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment$c$a$b {
                     i1 = api.e.l.Bn;
                     o0 = ((api.android.content.Context) o0).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i1 = 1;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).z(o0, i1);
                     block = 7; continue;
@@ -64,12 +64,12 @@ public final class LowLevelPreferencesBlockingModeDetailsFragment$c$a$b {
     }
 
     /** beforeTextChanged(Ljava/lang/CharSequence;III)V */
-    public static void beforeTextChanged(Object self, Object arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void beforeTextChanged(Object self, Object text, int start, int count, int after) throws Throwable {
         return;
     }
 
     /** onTextChanged(Ljava/lang/CharSequence;III)V */
-    public static void onTextChanged(Object self, Object arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void onTextChanged(Object self, Object text, int start, int before, int count) throws Throwable {
         return;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a */
+/** HttpsFilteredAppsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) */
 public final class HttpsFilteredAppsFragment$a$a {
     public String e;
     public boolean i;
@@ -26,7 +26,7 @@ public final class HttpsFilteredAppsFragment$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).n = arg7;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).o = arg8;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -39,11 +39,11 @@ public final class HttpsFilteredAppsFragment$a$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).e;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) arg2).setMiddleTitle(arg1);
                     iA1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).i;
@@ -61,7 +61,7 @@ public final class HttpsFilteredAppsFragment$a$a {
                     o6 = null;
                     i4 = 0;
                     o4 = null;
-                    arg1 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o1, i2, o3, o4, i5, o6);
+                    arg1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o1, i2, o3, o4, i5, o6);
                     block = 5; continue;
                 case 2:
                     iA1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).k;
@@ -75,7 +75,7 @@ public final class HttpsFilteredAppsFragment$a$a {
                     o6 = null;
                     i4 = 0;
                     o4 = null;
-                    arg1 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o1, i2, o3, o4, i5, o6);
+                    arg1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o1, i2, o3, o4, i5, o6);
                     block = 5; continue;
                 case 4:
                     arg1 = arg3;
@@ -84,26 +84,26 @@ public final class HttpsFilteredAppsFragment$a$a {
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).j;
                     arg1 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment.F(arg1);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).l;
-                    arg1 = ((api.x5.n) arg1).i(o1);
-                    arg1 = bridge.Runtime.cast(arg1, api.E5.b.class);
+                    arg1 = ((api.x5.MemCache) arg1).i(o1);
+                    arg1 = bridge.Runtime.cast(arg1, api.E5.Icon.class);
                     if (arg1 == null) { block = 8; continue; }
                 case 6:
-                    arg1 = ((api.E5.b) arg1).a();
+                    arg1 = ((api.E5.Icon) arg1).a();
                     if (arg1 == null) { block = 8; continue; }
                 case 7:
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).m;
-                    arg1 = api.X4.b.f(arg1, o1);
+                    arg1 = api.X4.ViewColorStrategyExtensions.f(arg1, o1);
                     block = 9; continue;
                 case 8:
                     arg1 = arg3;
                 case 9:
                     i1 = 2;
-                    api.p5.l$a.b(arg2, arg1, i0, i1, arg3);
+                    api.p5.StartImage$a.b(arg2, arg1, i0, i1, arg3);
                     iA1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).i;
                     if (iA1 == 0) { block = 11; continue; }
                 case 10:
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).n;
-                    arg1 = ((api.C5.a) arg1).a();
+                    arg1 = ((api.C5.Holder) arg1).a();
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     i0 = ((api.java.lang.Boolean) arg1).booleanValue();
                 case 11:
@@ -117,7 +117,7 @@ public final class HttpsFilteredAppsFragment$a$a {
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a$a) o1).$init(i2, o3, o4, i5, o6);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) arg2).w(i0, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).m;
-                    api.X4.b.h(arg2, arg1);
+                    api.X4.ViewColorStrategyExtensions.h(arg2, arg1);
                     return;
             }
         }
@@ -125,11 +125,11 @@ public final class HttpsFilteredAppsFragment$a$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$a$a) self).a(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

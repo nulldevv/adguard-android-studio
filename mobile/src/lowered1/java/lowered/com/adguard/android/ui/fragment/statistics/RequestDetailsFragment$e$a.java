@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$e$a */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$e$a) */
 public final class RequestDetailsFragment$e$a {
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment$f; */
     public Object e;
@@ -17,7 +17,7 @@ public final class RequestDetailsFragment$e$a {
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$e$a) self).j = arg3;
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$e$a) self).k = arg4;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -62,12 +62,12 @@ public final class RequestDetailsFragment$e$a {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i5 = 0, i6 = 0, i7 = 0;
         o0 = "$ruleText";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o1 = api.g5.a.a;
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+        o1 = api.g5.Clipboard.a;
         o2 = ((api.android.view.View) arg2).getContext();
         o0 = "getContext(...)";
-        api.kotlin.jvm.internal.p.f(o2, o0);
-        api.kotlin.jvm.internal.p.d(arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(o2, o0);
+        api.kotlin.jvm.internal.Intrinsics.d(arg2);
         i6 = 8;
         i7 = 0;
         o7 = null;
@@ -75,7 +75,7 @@ public final class RequestDetailsFragment$e$a {
         o5 = null;
         o3 = arg2;
         o4 = arg1;
-        api.g5.a.b(o1, o2, o3, o4, i5, i6, o7);
+        api.g5.Clipboard.b(o1, o2, o3, o4, i5, i6, o7);
         return;
     }
 
@@ -83,10 +83,10 @@ public final class RequestDetailsFragment$e$a {
     public static void i(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "$filteringRuleEntityConfiguration";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$f$g.class);
         arg1 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$f$g) arg1).b();
-        api.kotlin.jvm.internal.p.d(arg2);
+        api.kotlin.jvm.internal.Intrinsics.d(arg2);
         ((api.kotlin.jvm.functions.Function1) arg1).invoke(arg2);
         return;
     }
@@ -95,10 +95,10 @@ public final class RequestDetailsFragment$e$a {
     public static void j(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "$filteringRuleEntityConfiguration";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$f$g.class);
         arg1 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$f$g) arg1).a();
-        api.kotlin.jvm.internal.p.d(arg2);
+        api.kotlin.jvm.internal.Intrinsics.d(arg2);
         ((api.kotlin.jvm.functions.Function1) arg1).invoke(arg2);
         return;
     }
@@ -107,10 +107,10 @@ public final class RequestDetailsFragment$e$a {
     public static void l(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "$filteringRuleEntityConfiguration";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$f$g.class);
         arg1 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$f$g) arg1).a();
-        api.kotlin.jvm.internal.p.d(arg2);
+        api.kotlin.jvm.internal.Intrinsics.d(arg2);
         ((api.kotlin.jvm.functions.Function1) arg1).invoke(arg2);
         return;
     }
@@ -118,16 +118,16 @@ public final class RequestDetailsFragment$e$a {
     /** m(Lt7/a;Landroid/view/View;)V */
     public static void m(Object arg1, Object arg2) throws Throwable {
         arg2 = "$clickListener";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        ((api.t7.a) arg1).invoke();
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        ((api.t7.Functions$a) arg1).invoke();
         return;
     }
 
     /** o(Lt7/a;Landroid/view/View;)V */
     public static void o(Object arg1, Object arg2) throws Throwable {
         arg2 = "$clickListener";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        ((api.t7.a) arg1).invoke();
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        ((api.t7.Functions$a) arg1).invoke();
         return;
     }
 
@@ -140,22 +140,22 @@ public final class RequestDetailsFragment$e$a {
             switch (block) {
                 case 0:
                     o0 = "$this$bindViewHolder";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "<anonymous parameter 0>";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     arg2 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg2);
                     iA2 = api.e.f.O3;
-                    arg2 = ((api.N4.e0$a) arg1).b(iA2);
+                    arg2 = ((api.N4.UniversalViewHolder$a) arg1).b(iA2);
                     arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
                     iA3 = api.e.f.F1;
-                    arg3 = ((api.N4.e0$a) arg1).b(iA3);
+                    arg3 = ((api.N4.UniversalViewHolder$a) arg1).b(iA3);
                     arg3 = bridge.Runtime.cast(arg3, api.android.widget.Button.class);
                     i0 = api.e.f.D1;
-                    o0 = ((api.N4.e0$a) arg1).b(i0);
+                    o0 = ((api.N4.UniversalViewHolder$a) arg1).b(i0);
                     o0 = bridge.Runtime.cast(o0, api.android.widget.Button.class);
                     i1 = api.e.f.E1;
-                    arg1 = ((api.N4.e0$a) arg1).b(i1);
+                    arg1 = ((api.N4.UniversalViewHolder$a) arg1).b(i1);
                     arg1 = bridge.Runtime.cast(arg1, api.android.widget.Button.class);
                     o1 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$e$a) self).e;
                     i2 = (o1 instanceof api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$f$b ? 1 : 0);
@@ -205,7 +205,7 @@ public final class RequestDetailsFragment$e$a {
                     o7 = null;
                     i5 = 0;
                     o5 = null;
-                    o1 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o2, i3, o4, o5, i6, o7);
+                    o1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o2, i3, o4, o5, i6, o7);
                 case 10:
                     if (arg2 == null) { block = 12; continue; }
                 case 11:
@@ -220,7 +220,7 @@ public final class RequestDetailsFragment$e$a {
                 case 13:
                     i3 = api.e.e.R0;
                     i4 = 2;
-                    api.p5.d$a.a(arg2, i3, i1, i4, o2);
+                    api.p5.EndImage$a.a(arg2, i3, i1, i4, o2);
                 case 14:
                     if (arg2 == null) { block = 16; continue; }
                 case 15:
@@ -461,8 +461,8 @@ public final class RequestDetailsFragment$e$a {
                 case 108:
                     return;
                 case 109:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
@@ -470,11 +470,11 @@ public final class RequestDetailsFragment$e$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$e$a) self).g(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

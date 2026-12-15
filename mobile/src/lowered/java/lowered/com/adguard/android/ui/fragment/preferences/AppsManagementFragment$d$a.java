@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a */
+/** AppsManagementFragment.kt (com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a) */
 public final class AppsManagementFragment$d$a {
     public String e;
     /** Lcom/adguard/android/ui/fragment/preferences/AppsManagementFragment; */
@@ -14,7 +14,7 @@ public final class AppsManagementFragment$d$a {
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a) self).j = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -27,23 +27,23 @@ public final class AppsManagementFragment$d$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a) self).e;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg2).setMiddleTitle(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a) self).i;
                     arg1 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment.L(arg1);
                     arg3 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a) self).j;
-                    arg1 = ((api.x5.n) arg1).i(arg3);
-                    arg1 = bridge.Runtime.cast(arg1, api.E5.b.class);
+                    arg1 = ((api.x5.MemCache) arg1).i(arg3);
+                    arg1 = bridge.Runtime.cast(arg1, api.E5.Icon.class);
                     iA3 = 0;
                     arg3 = null;
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.E5.b) arg1).a();
+                    arg1 = ((api.E5.Icon) arg1).a();
                     block = 3; continue;
                 case 2:
                     arg1 = arg3;
@@ -51,12 +51,12 @@ public final class AppsManagementFragment$d$a {
                     i0 = 2;
                     i1 = 0;
                     o1 = null;
-                    api.p5.l$a.b(arg2, arg1, i1, i0, arg3);
+                    api.p5.StartImage$a.b(arg2, arg1, i1, i0, arg3);
                     arg1 = ((api.android.view.View) arg2).getContext();
                     arg3 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, arg3);
                     iA3 = api.e.b.g;
-                    iA1 = api.y3.c.a(arg1, iA3);
+                    iA1 = api.y3.ColorExtensions.a(arg1, iA3);
                     ((api.android.view.View) arg2).setBackgroundColor(iA1);
                     ((api.android.view.View) arg2).setClickable(i1);
                     return;
@@ -66,11 +66,11 @@ public final class AppsManagementFragment$d$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$d$a) self).a(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

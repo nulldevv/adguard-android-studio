@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core;
 
-/** androidx.constraintlayout.core.SolverVariable$Type */
+/** SolverVariable.java (androidx.constraintlayout.core.SolverVariable$Type) */
 public final class SolverVariable$Type {
     /** [Landroidx/constraintlayout/core/SolverVariable$Type; */
     public static Object[] $VALUES;

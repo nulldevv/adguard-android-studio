@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b$a */
+/** DnsServersListFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b$a) */
 public final class DnsServersListFragment$b$a {
     public boolean e;
     public boolean i;
@@ -21,7 +21,7 @@ public final class DnsServersListFragment$b$a {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b$a) self).l = arg5;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b$a) self).m = arg6;
         arg1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -36,12 +36,12 @@ public final class DnsServersListFragment$b$a {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         iA1 = api.e.f.n;
         i0 = 0;
         o0 = null;
         i1 = 2;
-        api.Z4.k.p(arg1, iA1, o0, i1, o0);
+        api.Z4.NavigationFragment.p(arg1, iA1, o0, i1, o0);
         return;
     }
 
@@ -54,11 +54,11 @@ public final class DnsServersListFragment$b$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     iA1 = api.e.l.Ju;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructRTI) arg2).setMiddleTitle(iA1);
                     iA1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b$a) self).e;
@@ -90,7 +90,7 @@ public final class DnsServersListFragment$b$a {
                     ((api.h2.M) arg3).$init(arg1);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(arg3);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b$a) self).j;
-                    api.X4.b.e(arg2, arg1);
+                    api.X4.ViewColorStrategyExtensions.e(arg2, arg1);
                     return;
             }
         }
@@ -98,11 +98,11 @@ public final class DnsServersListFragment$b$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructRTI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

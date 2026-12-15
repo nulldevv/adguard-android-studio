@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.filter;
 
-/** com.fasterxml.jackson.core.filter.FilteringGeneratorDelegate */
+/** FilteringGeneratorDelegate.java (com.fasterxml.jackson.core.filter.FilteringGeneratorDelegate) */
 public final class FilteringGeneratorDelegate {
     public boolean _allowMultipleMatches;
     /** Lcom/fasterxml/jackson/core/filter/TokenFilterContext; */

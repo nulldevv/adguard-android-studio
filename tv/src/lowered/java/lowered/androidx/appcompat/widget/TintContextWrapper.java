@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.TintContextWrapper */
+/** TintContextWrapper.java (androidx.appcompat.widget.TintContextWrapper) */
 public final class TintContextWrapper {
     /** Ljava/lang/Object; */
     public static Object CACHE_LOCK;

@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.PreferenceGroup */
+/** PreferenceGroup.java (androidx.preference.PreferenceGroup) */
 public final class PreferenceGroup {
     public static final String TAG = "PreferenceGroup";
     public boolean mAttachedToHierarchy;
@@ -244,7 +244,7 @@ public final class PreferenceGroup {
                     o2 = "\". This can cause unintended behaviour, please use unique keys for every preference.";
                     ((api.java.lang.StringBuilder) o3).append(o2);
                     o2 = ((api.java.lang.StringBuilder) o3).$toString();
-                    api.io.sentry.android.core.w0.d(o0, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, o2);
                 case 8:
                     i0 = ((api.androidx.preference.Preference) arg1).getOrder();
                     i2 = 0x7fffffff;
@@ -740,7 +740,7 @@ public final class PreferenceGroup {
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "PreferenceGroup";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                 case 3:
                     ((api.androidx.preference.PreferenceGroup) self).mInitialExpandedChildrenCount = arg1;
                     return;

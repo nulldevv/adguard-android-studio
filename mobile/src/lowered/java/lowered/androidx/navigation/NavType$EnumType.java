@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavType$EnumType */
+/** NavType.kt (androidx.navigation.NavType$EnumType) */
 public final class NavType$EnumType {
     /** Ljava/lang/Class; */
     public Object type;
@@ -14,7 +14,7 @@ public final class NavType$EnumType {
             switch (block) {
                 case 0:
                     o0 = "type";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = 0;
                     o0 = null;
                     ((api.androidx.navigation.NavType$SerializableType) self).$init(i0, arg1);
@@ -44,7 +44,7 @@ public final class NavType$EnumType {
         o0 = ((api.androidx.navigation.NavType$EnumType) self).type;
         o0 = ((api.java.lang.Class) o0).getName();
         o1 = "type.name";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 
@@ -55,7 +55,7 @@ public final class NavType$EnumType {
     }
 
     /** parseValue(Ljava/lang/String;)Ljava/lang/Enum; */
-    public static Object parseValue$2(Object self, Object arg1) throws Throwable {
+    public static Object parseValue2(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
         int block = 0;
@@ -63,11 +63,11 @@ public final class NavType$EnumType {
             switch (block) {
                 case 0:
                     o0 = "value";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.navigation.NavType$EnumType) self).type;
                     o0 = ((api.java.lang.Class) o0).getEnumConstants();
                     o1 = "type.enumConstants";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i1 = java.lang.reflect.Array.getLength(o0);
                     i2 = 0;
                     o2 = null;

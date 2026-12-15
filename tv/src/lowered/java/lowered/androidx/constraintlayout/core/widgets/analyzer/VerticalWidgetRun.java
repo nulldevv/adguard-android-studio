@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.VerticalWidgetRun */
+/** VerticalWidgetRun.java (androidx.constraintlayout.core.widgets.analyzer.VerticalWidgetRun) */
 public final class VerticalWidgetRun {
     /** Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode; */
     public Object baseline;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.ObjectArraySerializer */
+/** ObjectArraySerializer.java (com.fasterxml.jackson.databind.ser.std.ObjectArraySerializer) */
 public final class ObjectArraySerializer {
     /** Lcom/fasterxml/jackson/databind/ser/impl/PropertySerializerMap; */
     public Object _dynamicSerializers;

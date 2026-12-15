@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentState */
+/** FragmentState.java (androidx.fragment.app.FragmentState) */
 public final class FragmentState {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

@@ -1,6 +1,6 @@
 package lowered.androidx.loader.content;
 
-/** androidx.loader.content.CursorLoader */
+/** CursorLoader.java (androidx.loader.content.CursorLoader) */
 public final class CursorLoader {
     /** Landroidx/core/os/CancellationSignal; */
     public Object mCancellationSignal;

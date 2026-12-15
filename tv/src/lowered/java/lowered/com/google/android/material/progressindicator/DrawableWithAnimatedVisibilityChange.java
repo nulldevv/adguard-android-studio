@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.progressindicator;
 
-/** com.google.android.material.progressindicator.DrawableWithAnimatedVisibilityChange */
+/** DrawableWithAnimatedVisibilityChange.java (com.google.android.material.progressindicator.DrawableWithAnimatedVisibilityChange) */
 public final class DrawableWithAnimatedVisibilityChange {
     public static final boolean DEFAULT_DRAWABLE_RESTART = false;
     public static final int GROW_DURATION = 500;

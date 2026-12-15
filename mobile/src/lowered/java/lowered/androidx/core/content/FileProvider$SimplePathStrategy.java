@@ -1,6 +1,6 @@
 package lowered.androidx.core.content;
 
-/** androidx.core.content.FileProvider$SimplePathStrategy */
+/** FileProvider.java (androidx.core.content.FileProvider$SimplePathStrategy) */
 public final class FileProvider$SimplePathStrategy {
     public String mAuthority;
     /** Ljava/util/HashMap; */

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.KeyAttributes */
+/** KeyAttributes.java (androidx.constraintlayout.motion.widget.KeyAttributes) */
 public final class KeyAttributes {
     public static final boolean DEBUG = false;
     public static final int KEY_TYPE = 1;

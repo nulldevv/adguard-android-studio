@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.utils;
 
-/** androidx.constraintlayout.core.motion.utils.TimeCycleSplineSet */
+/** TimeCycleSplineSet.java (androidx.constraintlayout.core.motion.utils.TimeCycleSplineSet) */
 public final class TimeCycleSplineSet {
     public static final int CURVE_OFFSET = 2;
     public static final int CURVE_PERIOD = 1;

@@ -1,6 +1,6 @@
 package lowered.androidx.documentfile.provider;
 
-/** androidx.documentfile.provider.DocumentsContractApi19 */
+/** DocumentsContractApi19.java (androidx.documentfile.provider.DocumentsContractApi19) */
 public final class DocumentsContractApi19 {
     public static final int FLAG_VIRTUAL_DOCUMENT = 512;
     public static final String TAG = "DocumentFile";
@@ -174,7 +174,7 @@ public final class DocumentsContractApi19 {
                         ((api.java.lang.StringBuilder) o1).append(o2);
                         ((api.java.lang.StringBuilder) o1).append$2(arg2);
                         arg2 = ((api.java.lang.StringBuilder) o1).$toString();
-                        api.io.sentry.android.core.w0.f(o0, arg2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(o0, arg2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -415,7 +415,7 @@ public final class DocumentsContractApi19 {
                         ((api.java.lang.StringBuilder) o0).append(o1);
                         ((api.java.lang.StringBuilder) o0).append$2(arg2);
                         arg2 = ((api.java.lang.StringBuilder) o0).$toString();
-                        api.io.sentry.android.core.w0.f(arg3, arg2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(arg3, arg2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -506,7 +506,7 @@ public final class DocumentsContractApi19 {
                         ((api.java.lang.StringBuilder) o0).append(o1);
                         ((api.java.lang.StringBuilder) o0).append$2(arg2);
                         arg2 = ((api.java.lang.StringBuilder) o0).$toString();
-                        api.io.sentry.android.core.w0.f(arg3, arg2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(arg3, arg2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;

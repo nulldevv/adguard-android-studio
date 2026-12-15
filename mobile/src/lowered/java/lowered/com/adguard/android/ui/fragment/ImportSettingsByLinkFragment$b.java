@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b */
+/** ImportSettingsByLinkFragment.kt (com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b) */
 public final class ImportSettingsByLinkFragment$b {
     /** LI2/L$d; */
-    public Object g;
+    public Object settingKey;
     /** Lcom/adguard/android/ui/fragment/ImportSettingsByLinkFragment; */
     public Object h;
 
@@ -12,7 +12,7 @@ public final class ImportSettingsByLinkFragment$b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i3 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         o0 = "title";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b) self).h = arg1;
         o2 = api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b$a.$allocate();
         ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b$a) o2).$init(arg3, arg4, arg5);
@@ -28,8 +28,8 @@ public final class ImportSettingsByLinkFragment$b {
         i6 = 0;
         o6 = null;
         o1 = self;
-        ((api.N4.v) o1).$init(o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b) self).g = arg2;
+        ((api.N4.RecyclerEntities$v) o1).$init(o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b) self).settingKey = arg2;
         return;
     }
 
@@ -70,9 +70,9 @@ public final class ImportSettingsByLinkFragment$b {
     }
 
     /** i()LI2/L$d; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getSettingKey(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b) self).g;
+        o0 = ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$b) self).settingKey;
         return o0;
     }
 }

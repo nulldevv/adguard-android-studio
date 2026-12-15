@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.PreferencesFragment$I */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.preferences.PreferencesFragment$I) */
 public final class PreferencesFragment$I {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class PreferencesFragment$I {
         ((api.com.adguard.android.ui.fragment.preferences.PreferencesFragment$I) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

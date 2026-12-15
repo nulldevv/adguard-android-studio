@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.PreferencesFragment$t */
+/** PreferencesFragment.kt (com.adguard.android.ui.fragment.preferences.PreferencesFragment$t) */
 public final class PreferencesFragment$t {
     /** Lcom/adguard/android/ui/fragment/preferences/PreferencesFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class PreferencesFragment$t {
         ((api.com.adguard.android.ui.fragment.preferences.PreferencesFragment$t) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -25,16 +25,16 @@ public final class PreferencesFragment$t {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.PreferencesFragment$t) self).e;
                     o0 = api.com.adguard.android.ui.fragment.preferences.PreferencesFragment.C(o0);
-                    o0 = ((api.R2.c) o0).m();
+                    o0 = ((api.R2.SettingsSearchViewModel) o0).getConfigurationLiveData();
                     o0 = ((api.androidx.lifecycle.LiveData) o0).getValue();
-                    o0 = bridge.Runtime.cast(o0, api.C5.b.class);
+                    o0 = bridge.Runtime.cast(o0, api.C5.OptionalHolder.class);
                     if (o0 == null) { block = 3; continue; }
                 case 1:
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.R2.c$b.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.R2.SettingsSearchViewModel$b.class);
                     if (o0 == null) { block = 3; continue; }
                 case 2:
-                    o0 = ((api.R2.c$b) o0).a();
+                    o0 = ((api.R2.SettingsSearchViewModel$b) o0).a();
                     block = 4; continue;
                 case 3:
                     i0 = 0;

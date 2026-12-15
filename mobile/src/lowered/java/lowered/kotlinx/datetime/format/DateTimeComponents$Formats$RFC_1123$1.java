@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.DateTimeComponents$Formats$RFC_1123$1 */
+/** DateTimeComponents.kt (kotlinx.datetime.format.DateTimeComponents$Formats$RFC_1123$1) */
 public final class DateTimeComponents$Formats$RFC_1123$1 {
     /** Lkotlinx/datetime/format/DateTimeComponents$Formats$RFC_1123$1; */
     public static Object INSTANCE;
@@ -18,7 +18,7 @@ public final class DateTimeComponents$Formats$RFC_1123$1 {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -26,7 +26,7 @@ public final class DateTimeComponents$Formats$RFC_1123$1 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.DateTimeFormatBuilder$WithDateTimeComponents.class);
         ((api.kotlinx.datetime.format.DateTimeComponents$Formats$RFC_1123$1) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -35,7 +35,7 @@ public final class DateTimeComponents$Formats$RFC_1123$1 {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         o0 = "$this$Format";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 1;
         o1 = new api.kotlin.jvm.functions.Function1[i0];
         o2 = api.kotlinx.datetime.format.DateTimeComponents$Formats$RFC_1123$1$1.INSTANCE;

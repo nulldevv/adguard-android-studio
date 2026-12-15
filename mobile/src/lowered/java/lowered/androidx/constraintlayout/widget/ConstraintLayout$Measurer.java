@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintLayout$Measurer */
+/** ConstraintLayout.java (androidx.constraintlayout.widget.ConstraintLayout$Measurer) */
 public final class ConstraintLayout$Measurer {
     /** Landroidx/constraintlayout/widget/ConstraintLayout; */
     public Object layout;

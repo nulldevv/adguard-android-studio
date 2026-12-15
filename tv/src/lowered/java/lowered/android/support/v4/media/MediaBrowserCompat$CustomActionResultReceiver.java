@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.MediaBrowserCompat$CustomActionResultReceiver */
+/** MediaBrowserCompat.java (android.support.v4.media.MediaBrowserCompat$CustomActionResultReceiver) */
 public final class MediaBrowserCompat$CustomActionResultReceiver {
     public String k;
     /** Landroid/os/Bundle; */
@@ -46,7 +46,7 @@ public final class MediaBrowserCompat$CustomActionResultReceiver {
                     ((api.java.lang.StringBuilder) o0).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) o0).$toString();
                     arg2 = "MediaBrowserCompat";
-                    api.io.sentry.android.core.w0.f(arg2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg2, oA1);
                     block = 9; continue;
                 case 6:
                     oA1 = ((api.android.support.v4.media.MediaBrowserCompat$CustomActionResultReceiver) self).m;

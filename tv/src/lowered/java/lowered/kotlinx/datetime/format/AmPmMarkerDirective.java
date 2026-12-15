@@ -1,59 +1,59 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.AmPmMarkerDirective */
+/** LocalTimeFormat.kt (kotlinx.datetime.format.AmPmMarkerDirective) */
 public final class AmPmMarkerDirective {
     public String amString;
     public String pmString;
 
     /** <init>(Ljava/lang/String;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object amString, Object pmString) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         o0 = "amString";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(amString, o0);
         o0 = "pmString";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(pmString, o0);
         o0 = api.kotlinx.datetime.format.TimeFields.INSTANCE;
         o0 = ((api.kotlinx.datetime.format.TimeFields) o0).getAmPm();
         o1 = api.kotlinx.datetime.format.AmPmMarker.AM;
-        o1 = api.m6.t.a(o1, arg1);
+        o1 = api.m6.Tuples$t.a(o1, amString);
         o2 = api.kotlinx.datetime.format.AmPmMarker.PM;
-        o2 = api.m6.t.a(o2, arg2);
-        o1 = new api.m6.n[] {(api.m6.n) o1, (api.m6.n) o2};
+        o2 = api.m6.Tuples$t.a(o2, pmString);
+        o1 = new api.m6.Tuples$n[] {(api.m6.Tuples$n) o1, (api.m6.Tuples$n) o2};
         o1 = api.n6.L.k(o1);
         o2 = "AM/PM marker";
         ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).$init(o0, o1, o2);
-        ((api.kotlinx.datetime.format.AmPmMarkerDirective) self).amString = arg1;
-        ((api.kotlinx.datetime.format.AmPmMarkerDirective) self).pmString = arg2;
+        ((api.kotlinx.datetime.format.AmPmMarkerDirective) self).amString = amString;
+        ((api.kotlinx.datetime.format.AmPmMarkerDirective) self).pmString = pmString;
         return;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.AmPmMarkerDirective ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.AmPmMarkerDirective ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.AmPmMarkerDirective) self).amString;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.AmPmMarkerDirective.class);
-                    o1 = ((api.kotlinx.datetime.format.AmPmMarkerDirective) arg1).amString;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.AmPmMarkerDirective.class);
+                    o1 = ((api.kotlinx.datetime.format.AmPmMarkerDirective) other).amString;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.format.AmPmMarkerDirective) self).pmString;
-                    arg1 = ((api.kotlinx.datetime.format.AmPmMarkerDirective) arg1).pmString;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = ((api.kotlinx.datetime.format.AmPmMarkerDirective) other).pmString;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     iA1 = 1;
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 5:
                     return iA1;
             }

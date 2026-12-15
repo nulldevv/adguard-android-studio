@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.ISO8601DateFormat */
+/** ISO8601DateFormat.java (com.fasterxml.jackson.databind.util.ISO8601DateFormat) */
 public final class ISO8601DateFormat {
     public static final long serialVersionUID = 1L;
 

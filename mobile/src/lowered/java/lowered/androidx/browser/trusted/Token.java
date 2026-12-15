@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.Token */
+/** Token.java (androidx.browser.trusted.Token) */
 public final class Token {
     public static final String TAG = "Token";
     /** Landroidx/browser/trusted/TokenContents; */
@@ -43,7 +43,7 @@ public final class Token {
                     arg1 = caughtError;
                     arg2 = "Token";
                     o1 = "Exception when creating token.";
-                    api.io.sentry.android.core.w0.e(arg2, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(arg2, o1, arg1);
                     return o0;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.EnumSetSerializer */
+/** EnumSetSerializer.java (com.fasterxml.jackson.databind.ser.std.EnumSetSerializer) */
 public final class EnumSetSerializer {
 
     /** <init>(Lcom/fasterxml/jackson/databind/JavaType;)V */

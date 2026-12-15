@@ -1,6 +1,6 @@
 package lowered.androidx.core.view.accessibility;
 
-/** androidx.core.view.accessibility.AccessibilityNodeInfoCompat */
+/** AccessibilityNodeInfoCompat.java (androidx.core.view.accessibility.AccessibilityNodeInfoCompat) */
 public final class AccessibilityNodeInfoCompat {
     public static final int ACTION_ACCESSIBILITY_FOCUS = 64;
     public static final String ACTION_ARGUMENT_COLUMN_INT = "android.view.accessibility.action.ARGUMENT_COLUMN_INT";

@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.widget;
 
-/** androidx.viewpager2.widget.ViewPager2$PageAwareAccessibilityProvider */
+/** ViewPager2.java (androidx.viewpager2.widget.ViewPager2$PageAwareAccessibilityProvider) */
 public final class ViewPager2$PageAwareAccessibilityProvider {
     /** Landroidx/core/view/accessibility/AccessibilityViewCommand; */
     public Object mActionPageBackward;

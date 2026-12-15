@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.SystemEventsBreadcrumbsIntegration */
+/** SystemEventsBreadcrumbsIntegration.java (io.sentry.android.core.SystemEventsBreadcrumbsIntegration) */
 public final class SystemEventsBreadcrumbsIntegration {
     /** Landroid/content/Context; */
     public Object e;
@@ -33,13 +33,13 @@ public final class SystemEventsBreadcrumbsIntegration {
         o0 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) o0).$init();
         ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).m = o0;
-        arg1 = api.io.sentry.android.core.W.a(arg1);
+        arg1 = api.io.sentry.android.core.ContextUtils.a(arg1);
         o0 = "Context is required";
-        arg1 = api.io.sentry.util.p.c(arg1, o0);
+        arg1 = api.io.sentry.util.Objects.c(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.android.content.Context.class);
         ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).e = arg1;
         arg1 = "Actions list is required";
-        arg1 = api.io.sentry.util.p.c(arg2, arg1);
+        arg1 = api.io.sentry.util.Objects.c(arg2, arg1);
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).k = arg1;
         return;
@@ -226,8 +226,8 @@ public final class SystemEventsBreadcrumbsIntegration {
                     o0 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).j;
                     if (o0 == null) { block = 5; continue; }
                 case 4:
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o2 = "SystemEventsBreadcrumbsIntegration remove.";
                     i3 = 0;
                     o3 = null;
@@ -281,14 +281,14 @@ public final class SystemEventsBreadcrumbsIntegration {
                     try {
                         o1 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).e;
                         o2 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).i;
-                        api.io.sentry.android.core.W.o(o1, arg2, o2, arg1);
-                        arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                        o1 = api.io.sentry.h2.DEBUG;
+                        api.io.sentry.android.core.ContextUtils.o(o1, arg2, o2, arg1);
+                        arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o1 = api.io.sentry.SentryLevel.DEBUG;
                         o2 = "SystemEventsBreadcrumbsIntegration installed.";
                         o3 = new api.java.lang.Object[i0];
                         ((api.io.sentry.ILogger) arg1).c(o1, o2, o3);
                         arg1 = "SystemEventsBreadcrumbs";
-                        api.io.sentry.util.k.a(arg1);
+                        api.io.sentry.util.IntegrationUtils.a(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -298,8 +298,8 @@ public final class SystemEventsBreadcrumbsIntegration {
                 case 6:
                     arg1 = caughtError;
                     ((api.io.sentry.android.core.SentryAndroidOptions) arg2).setEnableSystemEventBreadcrumbs(i0);
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.ERROR;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.ERROR;
                     o1 = "Failed to initialize SystemEventsBreadcrumbsIntegration.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                 case 7:
@@ -318,7 +318,7 @@ public final class SystemEventsBreadcrumbsIntegration {
             switch (block) {
                 case 0:
                     o0 = "Hub is required";
-                    api.io.sentry.util.p.c(arg1, o0);
+                    api.io.sentry.util.Objects.c(arg1, o0);
                     i0 = (arg2 instanceof api.io.sentry.android.core.SentryAndroidOptions ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -330,11 +330,11 @@ public final class SystemEventsBreadcrumbsIntegration {
                     o0 = null;
                 case 3:
                     o1 = "SentryAndroidOptions is required";
-                    o0 = api.io.sentry.util.p.c(o0, o1);
+                    o0 = api.io.sentry.util.Objects.c(o0, o1);
                     o0 = bridge.Runtime.cast(o0, api.io.sentry.android.core.SentryAndroidOptions.class);
                     ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).j = o0;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o2 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration) self).j;
                     i2 = ((api.io.sentry.android.core.SentryAndroidOptions) o2).isEnableSystemEventBreadcrumbs();
                     o2 = api.java.lang.Boolean.valueOf(i2);
@@ -346,10 +346,10 @@ public final class SystemEventsBreadcrumbsIntegration {
                     if (i0 == 0) { block = 7; continue; }
                 case 4:
                     try {
-                        o0 = ((api.io.sentry.q2) arg2).getExecutorService();
+                        o0 = ((api.io.sentry.SentryOptions) arg2).getExecutorService();
                         o1 = api.io.sentry.android.core.A0.$allocate();
                         ((api.io.sentry.android.core.A0) o1).$init(self, arg1, arg2);
-                        ((api.io.sentry.Y) o0).submit(o1);
+                        ((api.io.sentry.ISentryExecutorService) o0).submit(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -358,8 +358,8 @@ public final class SystemEventsBreadcrumbsIntegration {
                     block = 7; continue;
                 case 6:
                     arg1 = caughtError;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.DEBUG;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.DEBUG;
                     o1 = "Failed to start SystemEventsBreadcrumbsIntegration on executor thread.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                 case 7:

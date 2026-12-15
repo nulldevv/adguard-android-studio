@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActivityChooserModel$HistoricalRecord */
+/** ActivityChooserModel.java (androidx.appcompat.widget.ActivityChooserModel$HistoricalRecord) */
 public final class ActivityChooserModel$HistoricalRecord {
     /** Landroid/content/ComponentName; */
     public Object activity;

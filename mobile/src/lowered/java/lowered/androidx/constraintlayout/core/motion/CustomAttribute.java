@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion;
 
-/** androidx.constraintlayout.core.motion.CustomAttribute */
+/** CustomAttribute.java (androidx.constraintlayout.core.motion.CustomAttribute) */
 public final class CustomAttribute {
     public static final String TAG = "TransitionLayout";
     public boolean mBooleanValue;

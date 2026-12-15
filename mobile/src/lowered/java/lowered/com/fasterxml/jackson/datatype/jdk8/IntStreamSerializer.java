@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jdk8;
 
-/** com.fasterxml.jackson.datatype.jdk8.IntStreamSerializer */
+/** IntStreamSerializer.java (com.fasterxml.jackson.datatype.jdk8.IntStreamSerializer) */
 public final class IntStreamSerializer {
     /** Lcom/fasterxml/jackson/datatype/jdk8/IntStreamSerializer; */
     public static Object INSTANCE;

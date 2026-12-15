@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.DateTimePeriodComponentSerializer$descriptor$1 */
+/** DateTimePeriodSerializers.kt (kotlinx.datetime.serializers.DateTimePeriodComponentSerializer$descriptor$1) */
 public final class DateTimePeriodComponentSerializer$descriptor$1 {
     /** Lkotlinx/datetime/serializers/DateTimePeriodComponentSerializer$descriptor$1; */
     public static Object INSTANCE;
@@ -18,7 +18,7 @@ public final class DateTimePeriodComponentSerializer$descriptor$1 {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -26,7 +26,7 @@ public final class DateTimePeriodComponentSerializer$descriptor$1 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.kotlinx.serialization.descriptors.ClassSerialDescriptorBuilder.class);
         ((api.kotlinx.datetime.serializers.DateTimePeriodComponentSerializer$descriptor$1) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -35,7 +35,7 @@ public final class DateTimePeriodComponentSerializer$descriptor$1 {
         Object o0 = null, o1 = null, o2 = null;
         int i3 = 0;
         o0 = "$this$buildClassSerialDescriptor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.f7.q.m();
         o1 = api.kotlinx.serialization.internal.IntSerializer.INSTANCE;
         o1 = ((api.kotlinx.serialization.KSerializer) o1).getDescriptor();

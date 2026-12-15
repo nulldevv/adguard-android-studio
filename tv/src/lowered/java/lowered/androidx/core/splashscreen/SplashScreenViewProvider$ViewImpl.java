@@ -1,31 +1,31 @@
 package lowered.androidx.core.splashscreen;
 
-/** androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl */
+/** SplashScreenViewProvider.kt (androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl) */
 public final class SplashScreenViewProvider$ViewImpl {
     /** Lm6/g; */
-    public Object _splashScreenView$delegate;
+    public Object _splashScreenView;
     /** Landroid/app/Activity; */
     public Object activity;
 
     /** <init>(Landroid/app/Activity;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object activity) throws Throwable {
         Object o0 = null;
         o0 = "activity";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(activity, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl) self).activity = arg1;
-        arg1 = api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl$_splashScreenView$2.$allocate();
-        ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl$_splashScreenView$2) arg1).$init(self);
-        arg1 = api.m6.h.a(arg1);
-        ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl) self)._splashScreenView$delegate = arg1;
+        ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl) self).activity = activity;
+        activity = api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl$_splashScreenView$2.$allocate();
+        ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl$_splashScreenView$2) activity).$init(self);
+        activity = api.m6.h.a(activity);
+        ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl) self)._splashScreenView = activity;
         return;
     }
 
     /** get_splashScreenView()Landroid/view/ViewGroup; */
     public static Object get_splashScreenView(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl) self)._splashScreenView$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.core.splashscreen.SplashScreenViewProvider$ViewImpl) self)._splashScreenView;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.android.view.ViewGroup.class);
         return o0;
     }
@@ -91,7 +91,7 @@ public final class SplashScreenViewProvider$ViewImpl {
         i1 = api.androidx.core.splashscreen.R$id.splashscreen_icon_view;
         o0 = ((api.android.view.View) o0).findViewById(i1);
         o1 = "splashScreenView.findVie\u2026d.splashscreen_icon_view)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         return o0;
     }
 

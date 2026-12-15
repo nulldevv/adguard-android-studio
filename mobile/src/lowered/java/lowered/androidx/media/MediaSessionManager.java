@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaSessionManager */
+/** MediaSessionManager.java (androidx.media.MediaSessionManager) */
 public final class MediaSessionManager {
     public static final boolean DEBUG = false;
     public static final String TAG = "MediaSessionManager";

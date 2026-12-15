@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.CheckableGroup */
+/** CheckableGroup.java (com.google.android.material.internal.CheckableGroup) */
 public final class CheckableGroup {
     /** Ljava/util/Map; */
     public Object checkables;

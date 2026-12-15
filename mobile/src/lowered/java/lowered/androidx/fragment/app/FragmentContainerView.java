@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentContainerView */
+/** FragmentContainerView.kt (androidx.fragment.app.FragmentContainerView) */
 public final class FragmentContainerView {
     /** Landroid/view/View$OnApplyWindowInsetsListener; */
     public Object applyWindowInsetsListener;
@@ -11,18 +11,18 @@ public final class FragmentContainerView {
     public Object transitioningFragmentViews;
 
     /** <init>(Landroid/content/Context;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object context) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.widget.FrameLayout) self).$init(arg1);
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.fragment.app.FragmentContainerView) self).disappearingFragmentChildren = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.fragment.app.FragmentContainerView) self).transitioningFragmentViews = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.widget.FrameLayout) self).$init(context);
+        context = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) context).$init();
+        ((api.androidx.fragment.app.FragmentContainerView) self).disappearingFragmentChildren = context;
+        context = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) context).$init();
+        ((api.androidx.fragment.app.FragmentContainerView) self).transitioningFragmentViews = context;
         iA1 = 1;
         ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst = iA1;
         return;
@@ -33,7 +33,7 @@ public final class FragmentContainerView {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -47,7 +47,7 @@ public final class FragmentContainerView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$3(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$3(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null, o1 = null, oA3 = null;
         int i1 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -55,35 +55,35 @@ public final class FragmentContainerView {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.android.widget.FrameLayout) self).$init(arg1, arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+                    ((api.android.widget.FrameLayout) self).$init(context, attrs, defStyleAttr);
                     oA3 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) oA3).$init();
                     ((api.androidx.fragment.app.FragmentContainerView) self).disappearingFragmentChildren = oA3;
                     oA3 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) oA3).$init();
                     ((api.androidx.fragment.app.FragmentContainerView) self).transitioningFragmentViews = oA3;
-                    arg3 = 1;
-                    ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst = arg3;
-                    if (arg2 == null) { block = 8; continue; }
+                    defStyleAttr = 1;
+                    ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst = defStyleAttr;
+                    if (attrs == null) { block = 8; continue; }
                 case 1:
-                    oA3 = ((api.android.util.AttributeSet) arg2).getClassAttribute();
+                    oA3 = ((api.android.util.AttributeSet) attrs).getClassAttribute();
                     o0 = api.androidx.fragment.R$styleable.FragmentContainerView;
                     o1 = "FragmentContainerView";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i1 = 0;
                     o1 = null;
-                    arg1 = ((api.android.content.Context) arg1).obtainStyledAttributes(arg2, o0, i1, i1);
+                    context = ((api.android.content.Context) context).obtainStyledAttributes(attrs, o0, i1, i1);
                     if (oA3 != null) { block = 3; continue; }
                 case 2:
                     iA2 = api.androidx.fragment.R$styleable.FragmentContainerView_android_name;
-                    oA3 = ((api.android.content.res.TypedArray) arg1).getString(iA2);
-                    arg2 = "android:name";
+                    oA3 = ((api.android.content.res.TypedArray) context).getString(iA2);
+                    attrs = "android:name";
                     block = 4; continue;
                 case 3:
-                    arg2 = "class";
+                    attrs = "class";
                 case 4:
-                    ((api.android.content.res.TypedArray) arg1).recycle();
+                    ((api.android.content.res.TypedArray) context).recycle();
                     if (oA3 == null) { block = 8; continue; }
                 case 5:
                     iA1 = ((api.android.view.View) self).isInEditMode();
@@ -91,20 +91,20 @@ public final class FragmentContainerView {
                 case 6:
                     block = 8; continue;
                 case 7:
-                    arg1 = api.java.lang.UnsupportedOperationException.$allocate();
+                    context = api.java.lang.UnsupportedOperationException.$allocate();
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "FragmentContainerView must be within a FragmentActivity to use ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
-                    arg2 = "=\"";
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
+                    ((api.java.lang.StringBuilder) o0).append(attrs);
+                    attrs = "=\"";
+                    ((api.java.lang.StringBuilder) o0).append(attrs);
                     ((api.java.lang.StringBuilder) o0).append(oA3);
                     iA2 = 34;
                     ((api.java.lang.StringBuilder) o0).append$3(iA2);
-                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.java.lang.UnsupportedOperationException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    attrs = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.lang.UnsupportedOperationException) context).$init(attrs);
+                    throw (Throwable) context;
                 case 8:
                     return;
             }
@@ -131,7 +131,7 @@ public final class FragmentContainerView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;Landroidx/fragment/app/FragmentManager;)V */
-    public static void initialize$5(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$5(Object self, Object context, Object attrs, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
         int block = 0;
@@ -139,12 +139,12 @@ public final class FragmentContainerView {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
                     o0 = "attrs";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(attrs, o0);
                     o0 = "fm";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
-                    ((api.android.widget.FrameLayout) self).$init(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
+                    ((api.android.widget.FrameLayout) self).$init(context, attrs);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     ((api.androidx.fragment.app.FragmentContainerView) self).disappearingFragmentChildren = o0;
@@ -153,13 +153,13 @@ public final class FragmentContainerView {
                     ((api.androidx.fragment.app.FragmentContainerView) self).transitioningFragmentViews = o0;
                     i0 = 1;
                     ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst = i0;
-                    o1 = ((api.android.util.AttributeSet) arg2).getClassAttribute();
+                    o1 = ((api.android.util.AttributeSet) attrs).getClassAttribute();
                     o2 = api.androidx.fragment.R$styleable.FragmentContainerView;
                     o3 = "FragmentContainerView";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     i3 = 0;
                     o3 = null;
-                    o2 = ((api.android.content.Context) arg1).obtainStyledAttributes(arg2, o2, i3, i3);
+                    o2 = ((api.android.content.Context) context).obtainStyledAttributes(attrs, o2, i3, i3);
                     if (o1 != null) { block = 2; continue; }
                 case 1:
                     i1 = api.androidx.fragment.R$styleable.FragmentContainerView_android_name;
@@ -179,32 +179,32 @@ public final class FragmentContainerView {
                 case 5:
                     if (o3 == null) { block = 7; continue; }
                 case 6:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
-                    arg2 = " with tag ";
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    ((api.java.lang.StringBuilder) arg1).append(o3);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    context = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) context).$init();
+                    attrs = " with tag ";
+                    ((api.java.lang.StringBuilder) context).append(attrs);
+                    ((api.java.lang.StringBuilder) context).append(o3);
+                    context = ((api.java.lang.StringBuilder) context).$toString();
                     block = 8; continue;
                 case 7:
-                    arg1 = "";
+                    context = "";
                 case 8:
-                    arg2 = api.java.lang.IllegalStateException.$allocate();
+                    attrs = api.java.lang.IllegalStateException.$allocate();
                     arg3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) arg3).$init();
                     o0 = "FragmentContainerView must have an android:id to add Fragment ";
                     ((api.java.lang.StringBuilder) arg3).append(o0);
                     ((api.java.lang.StringBuilder) arg3).append(o1);
-                    ((api.java.lang.StringBuilder) arg3).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) arg3).$toString();
-                    ((api.java.lang.IllegalStateException) arg2).$init(arg1);
-                    throw (Throwable) arg2;
+                    ((api.java.lang.StringBuilder) arg3).append(context);
+                    context = ((api.java.lang.StringBuilder) arg3).$toString();
+                    ((api.java.lang.IllegalStateException) attrs).$init(context);
+                    throw (Throwable) attrs;
                 case 9:
                     o4 = ((api.androidx.fragment.app.FragmentManager) arg3).getFragmentFactory();
-                    o5 = ((api.android.content.Context) arg1).getClassLoader();
+                    o5 = ((api.android.content.Context) context).getClassLoader();
                     o1 = ((api.androidx.fragment.app.FragmentFactory) o4).instantiate(o5, o1);
                     o4 = "fm.fragmentFactory.insta\u2026ontext.classLoader, name)";
-                    api.kotlin.jvm.internal.p.f(o1, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o4);
                     ((api.androidx.fragment.app.Fragment) o1).mFragmentId = i2;
                     ((api.androidx.fragment.app.Fragment) o1).mContainerId = i2;
                     ((api.androidx.fragment.app.Fragment) o1).mTag = o3;
@@ -213,11 +213,11 @@ public final class FragmentContainerView {
                     ((api.androidx.fragment.app.Fragment) o1).mHost = o2;
                     i2 = 0;
                     o2 = null;
-                    ((api.androidx.fragment.app.Fragment) o1).onInflate$2(arg1, arg2, o2);
-                    arg1 = ((api.androidx.fragment.app.FragmentManager) arg3).beginTransaction();
-                    arg1 = ((api.androidx.fragment.app.FragmentTransaction) arg1).setReorderingAllowed(i0);
-                    arg1 = ((api.androidx.fragment.app.FragmentTransaction) arg1).add(self, o1, o3);
-                    ((api.androidx.fragment.app.FragmentTransaction) arg1).commitNowAllowingStateLoss();
+                    ((api.androidx.fragment.app.Fragment) o1).onInflate$2(context, attrs, o2);
+                    context = ((api.androidx.fragment.app.FragmentManager) arg3).beginTransaction();
+                    context = ((api.androidx.fragment.app.FragmentTransaction) context).setReorderingAllowed(i0);
+                    context = ((api.androidx.fragment.app.FragmentTransaction) context).add(self, o1, o3);
+                    ((api.androidx.fragment.app.FragmentTransaction) context).commitNowAllowingStateLoss();
                 case 10:
                     ((api.androidx.fragment.app.FragmentManager) arg3).onContainerAvailable(self);
                     return;
@@ -246,31 +246,31 @@ public final class FragmentContainerView {
     }
 
     /** addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V */
-    public static void addView(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void addView(Object self, Object child, int index, Object params) throws Throwable {
         Object o0 = null, oA2 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "child";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = api.androidx.fragment.app.FragmentManager.getViewFragment(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(child, o0);
+                    o0 = api.androidx.fragment.app.FragmentManager.getViewFragment(child);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.android.view.ViewGroup) self).$parent$addView(arg1, arg2, arg3);
+                    ((api.android.view.ViewGroup) self).$parent$addView(child, index, params);
                     return;
                 case 2:
                     oA2 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) oA2).$init();
-                    arg3 = "Views added to a FragmentContainerView must be associated with a Fragment. View ";
-                    ((api.java.lang.StringBuilder) oA2).append(arg3);
-                    ((api.java.lang.StringBuilder) oA2).append$2(arg1);
-                    arg1 = " is not associated with a Fragment.";
-                    ((api.java.lang.StringBuilder) oA2).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) oA2).$toString();
+                    params = "Views added to a FragmentContainerView must be associated with a Fragment. View ";
+                    ((api.java.lang.StringBuilder) oA2).append(params);
+                    ((api.java.lang.StringBuilder) oA2).append$2(child);
+                    child = " is not associated with a Fragment.";
+                    ((api.java.lang.StringBuilder) oA2).append(child);
+                    child = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = api.java.lang.IllegalStateException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalStateException) oA2).$init(arg1);
+                    child = ((api.java.lang.Object) child).$toString();
+                    ((api.java.lang.IllegalStateException) oA2).$init(child);
                     throw (Throwable) oA2;
             }
         }
@@ -285,15 +285,15 @@ public final class FragmentContainerView {
             switch (block) {
                 case 0:
                     o0 = "insets";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.androidx.core.view.WindowInsetsCompat.toWindowInsetsCompat(arg1);
                     o1 = "toWindowInsetsCompat(insets)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o1 = ((api.androidx.fragment.app.FragmentContainerView) self).applyWindowInsetsListener;
                     if (o1 == null) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.fragment.app.FragmentContainerView$Api20Impl.INSTANCE;
-                    api.kotlin.jvm.internal.p.d(o1);
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
                     o0 = ((api.androidx.fragment.app.FragmentContainerView$Api20Impl) o0).onApplyWindowInsets(o1, self, arg1);
                     o0 = api.androidx.core.view.WindowInsetsCompat.toWindowInsetsCompat(o0);
                     block = 3; continue;
@@ -301,7 +301,7 @@ public final class FragmentContainerView {
                     o0 = api.androidx.core.view.ViewCompat.onApplyWindowInsets(self, o0);
                 case 3:
                     o1 = "if (applyWindowInsetsLis\u2026, insetsCompat)\n        }";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i1 = ((api.androidx.core.view.WindowInsetsCompat) o0).isConsumed();
                     if (i1 != 0) { block = 7; continue; }
                 case 4:
@@ -322,7 +322,7 @@ public final class FragmentContainerView {
     }
 
     /** dispatchDraw(Landroid/graphics/Canvas;)V */
-    public static void dispatchDraw(Object self, Object arg1) throws Throwable {
+    public static void dispatchDraw(Object self, Object canvas) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         long l2 = 0L;
@@ -331,7 +331,7 @@ public final class FragmentContainerView {
             switch (block) {
                 case 0:
                     o0 = "canvas";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(canvas, o0);
                     i0 = ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst;
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
@@ -344,17 +344,17 @@ public final class FragmentContainerView {
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.android.view.View.class);
                     l2 = ((api.android.view.View) self).getDrawingTime();
-                    ((api.android.view.ViewGroup) self).$parent$drawChild(arg1, o1, l2);
+                    ((api.android.view.ViewGroup) self).$parent$drawChild(canvas, o1, l2);
                     block = 2; continue;
                 case 4:
-                    ((api.android.view.View) self).$parent$dispatchDraw(arg1);
+                    ((api.android.view.View) self).$parent$dispatchDraw(canvas);
                     return;
             }
         }
     }
 
     /** drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z */
-    public static int drawChild(Object self, Object arg1, Object arg2, long arg3) throws Throwable {
+    public static int drawChild(Object self, Object canvas, Object child, long drawingTime) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -362,9 +362,9 @@ public final class FragmentContainerView {
             switch (block) {
                 case 0:
                     o0 = "canvas";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(canvas, o0);
                     o0 = "child";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(child, o0);
                     i0 = ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst;
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
@@ -374,21 +374,21 @@ public final class FragmentContainerView {
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.androidx.fragment.app.FragmentContainerView) self).disappearingFragmentChildren;
-                    i0 = ((api.java.util.List) o0).contains(arg2);
+                    i0 = ((api.java.util.List) o0).contains(child);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    canvas = null;
                     return iA1;
                 case 4:
-                    iA1 = ((api.android.view.ViewGroup) self).$parent$drawChild(arg1, arg2, arg3);
+                    iA1 = ((api.android.view.ViewGroup) self).$parent$drawChild(canvas, child, drawingTime);
                     return iA1;
             }
         }
     }
 
     /** endViewTransition(Landroid/view/View;)V */
-    public static void endViewTransition(Object self, Object arg1) throws Throwable {
+    public static void endViewTransition(Object self, Object view) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -396,17 +396,17 @@ public final class FragmentContainerView {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
                     o0 = ((api.androidx.fragment.app.FragmentContainerView) self).transitioningFragmentViews;
-                    ((api.java.util.List) o0).remove(arg1);
+                    ((api.java.util.List) o0).remove(view);
                     o0 = ((api.androidx.fragment.app.FragmentContainerView) self).disappearingFragmentChildren;
-                    i0 = ((api.java.util.List) o0).remove(arg1);
+                    i0 = ((api.java.util.List) o0).remove(view);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     i0 = 1;
                     ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst = i0;
                 case 2:
-                    ((api.android.view.ViewGroup) self).$parent$endViewTransition(arg1);
+                    ((api.android.view.ViewGroup) self).$parent$endViewTransition(view);
                     return;
             }
         }
@@ -423,11 +423,11 @@ public final class FragmentContainerView {
     }
 
     /** onApplyWindowInsets(Landroid/view/WindowInsets;)Landroid/view/WindowInsets; */
-    public static Object onApplyWindowInsets(Object self, Object arg1) throws Throwable {
+    public static Object onApplyWindowInsets(Object self, Object insets) throws Throwable {
         Object o0 = null;
         o0 = "insets";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(insets, o0);
+        return insets;
     }
 
     /** removeAllViewsInLayout()V */
@@ -446,7 +446,7 @@ public final class FragmentContainerView {
                 case 2:
                     o1 = ((api.android.view.ViewGroup) self).getChildAt(i0);
                     o2 = "view";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(o1);
                     i0 = i0 + -1;
                     block = 1; continue;
@@ -458,128 +458,128 @@ public final class FragmentContainerView {
     }
 
     /** removeView(Landroid/view/View;)V */
-    public static void removeView(Object self, Object arg1) throws Throwable {
+    public static void removeView(Object self, Object view) throws Throwable {
         Object o0 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(arg1);
-        ((api.android.view.ViewGroup) self).$parent$removeView(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(view);
+        ((api.android.view.ViewGroup) self).$parent$removeView(view);
         return;
     }
 
     /** removeViewAt(I)V */
-    public static void removeViewAt(Object self, int arg1) throws Throwable {
+    public static void removeViewAt(Object self, int index) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.android.view.ViewGroup) self).getChildAt(arg1);
+        o0 = ((api.android.view.ViewGroup) self).getChildAt(index);
         o1 = "view";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(o0);
-        ((api.android.view.ViewGroup) self).$parent$removeViewAt(arg1);
+        ((api.android.view.ViewGroup) self).$parent$removeViewAt(index);
         return;
     }
 
     /** removeViewInLayout(Landroid/view/View;)V */
-    public static void removeViewInLayout(Object self, Object arg1) throws Throwable {
+    public static void removeViewInLayout(Object self, Object view) throws Throwable {
         Object o0 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(arg1);
-        ((api.android.view.ViewGroup) self).$parent$removeViewInLayout(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(view);
+        ((api.android.view.ViewGroup) self).$parent$removeViewInLayout(view);
         return;
     }
 
     /** removeViews(II)V */
-    public static void removeViews(Object self, int arg1, int arg2) throws Throwable {
+    public static void removeViews(Object self, int start, int count) throws Throwable {
         Object o2 = null, o3 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = arg1 + arg2;
-                    i1 = arg1;
+                    i0 = start + count;
+                    i1 = start;
                 case 1:
                     if (i1 >= i0) { block = 3; continue; }
                 case 2:
                     o2 = ((api.android.view.ViewGroup) self).getChildAt(i1);
                     o3 = "view";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(o2);
                     i1 = i1 + 1;
                     block = 1; continue;
                 case 3:
-                    ((api.android.view.ViewGroup) self).$parent$removeViews(arg1, arg2);
+                    ((api.android.view.ViewGroup) self).$parent$removeViews(start, count);
                     return;
             }
         }
     }
 
     /** removeViewsInLayout(II)V */
-    public static void removeViewsInLayout(Object self, int arg1, int arg2) throws Throwable {
+    public static void removeViewsInLayout(Object self, int start, int count) throws Throwable {
         Object o2 = null, o3 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = arg1 + arg2;
-                    i1 = arg1;
+                    i0 = start + count;
+                    i1 = start;
                 case 1:
                     if (i1 >= i0) { block = 3; continue; }
                 case 2:
                     o2 = ((api.android.view.ViewGroup) self).getChildAt(i1);
                     o3 = "view";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     ((api.androidx.fragment.app.FragmentContainerView) self).addDisappearingFragmentView(o2);
                     i1 = i1 + 1;
                     block = 1; continue;
                 case 3:
-                    ((api.android.view.ViewGroup) self).$parent$removeViewsInLayout(arg1, arg2);
+                    ((api.android.view.ViewGroup) self).$parent$removeViewsInLayout(start, count);
                     return;
             }
         }
     }
 
     /** setDrawDisappearingViewsLast(Z)V */
-    public static void setDrawDisappearingViewsLast(Object self, int arg1) throws Throwable {
-        ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst = arg1;
+    public static void setDrawDisappearingViewsLast(Object self, int drawDisappearingViewsFirst) throws Throwable {
+        ((api.androidx.fragment.app.FragmentContainerView) self).drawDisappearingViewsFirst = drawDisappearingViewsFirst;
         return;
     }
 
     /** setLayoutTransition(Landroid/animation/LayoutTransition;)V */
-    public static void setLayoutTransition(Object self, Object arg1) throws Throwable {
+    public static void setLayoutTransition(Object self, Object transition) throws Throwable {
         Object o0 = null;
-        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
+        transition = api.java.lang.UnsupportedOperationException.$allocate();
         o0 = "FragmentContainerView does not support Layout Transitions or animateLayoutChanges=\"true\".";
-        ((api.java.lang.UnsupportedOperationException) arg1).$init(o0);
-        throw (Throwable) arg1;
+        ((api.java.lang.UnsupportedOperationException) transition).$init(o0);
+        throw (Throwable) transition;
     }
 
     /** setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V */
-    public static void setOnApplyWindowInsetsListener(Object self, Object arg1) throws Throwable {
+    public static void setOnApplyWindowInsetsListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.fragment.app.FragmentContainerView) self).applyWindowInsetsListener = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+        ((api.androidx.fragment.app.FragmentContainerView) self).applyWindowInsetsListener = listener;
         return;
     }
 
     /** startViewTransition(Landroid/view/View;)V */
-    public static void startViewTransition(Object self, Object arg1) throws Throwable {
+    public static void startViewTransition(Object self, Object view) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.android.view.View) arg1).getParent();
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+                    o0 = ((api.android.view.View) view).getParent();
                     if (o0 != self) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.fragment.app.FragmentContainerView) self).transitioningFragmentViews;
-                    ((api.java.util.List) o0).add(arg1);
+                    ((api.java.util.List) o0).add(view);
                 case 2:
-                    ((api.android.view.ViewGroup) self).$parent$startViewTransition(arg1);
+                    ((api.android.view.ViewGroup) self).$parent$startViewTransition(view);
                     return;
             }
         }

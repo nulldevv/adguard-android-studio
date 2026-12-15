@@ -1,11 +1,11 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SafeWindowLayoutComponentProvider */
+/** SafeWindowLayoutComponentProvider.kt (androidx.window.layout.SafeWindowLayoutComponentProvider) */
 public final class SafeWindowLayoutComponentProvider {
     /** Landroidx/window/layout/SafeWindowLayoutComponentProvider; */
     public static Object INSTANCE;
     /** Le7/g; */
-    public static Object windowLayoutComponent$delegate;
+    public static Object windowLayoutComponent;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -15,7 +15,7 @@ public final class SafeWindowLayoutComponentProvider {
         api.androidx.window.layout.SafeWindowLayoutComponentProvider.INSTANCE = o0;
         o0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider$windowLayoutComponent$2.INSTANCE;
         o0 = api.e7.h.b(o0);
-        api.androidx.window.layout.SafeWindowLayoutComponentProvider.windowLayoutComponent$delegate = o0;
+        api.androidx.window.layout.SafeWindowLayoutComponentProvider.windowLayoutComponent = o0;
         return;
     }
 
@@ -42,7 +42,7 @@ public final class SafeWindowLayoutComponentProvider {
     /** access$doesReturn(Landroidx/window/layout/SafeWindowLayoutComponentProvider;Ljava/lang/reflect/Method;Lkotlin/reflect/KClass;)Z */
     public static int access$doesReturn$2(Object arg1, Object arg2, Object arg3) throws Throwable {
         int iA0 = 0;
-        iA0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) arg1).doesReturn$2(arg2, arg3);
+        iA0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) arg1).doesReturn2(arg2, arg3);
         return iA0;
     }
 
@@ -78,29 +78,29 @@ public final class SafeWindowLayoutComponentProvider {
     }
 
     /** canUseWindowLayoutComponent(Ljava/lang/ClassLoader;)Z */
-    public static int canUseWindowLayoutComponent(Object self, Object arg1) throws Throwable {
+    public static int canUseWindowLayoutComponent(Object self, Object classLoader) throws Throwable {
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isWindowLayoutProviderValid(arg1);
+                    i0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isWindowLayoutProviderValid(classLoader);
                     if (i0 == 0) { block = 5; continue; }
                 case 1:
-                    i0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isWindowExtensionsValid(arg1);
+                    i0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isWindowExtensionsValid(classLoader);
                     if (i0 == 0) { block = 5; continue; }
                 case 2:
-                    i0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isWindowLayoutComponentValid(arg1);
+                    i0 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isWindowLayoutComponentValid(classLoader);
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    iA1 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isFoldingFeatureValid(arg1);
+                    iA1 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).isFoldingFeatureValid(classLoader);
                     if (iA1 == 0) { block = 5; continue; }
                 case 4:
                     iA1 = 1;
                     block = 6; continue;
                 case 5:
                     iA1 = 0;
-                    arg1 = null;
+                    classLoader = null;
                 case 6:
                     return iA1;
             }
@@ -116,27 +116,27 @@ public final class SafeWindowLayoutComponentProvider {
     }
 
     /** doesReturn(Ljava/lang/reflect/Method;Lkotlin/reflect/KClass;)Z */
-    public static int doesReturn$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int doesReturn2(Object self, Object arg1, Object arg2) throws Throwable {
         int iA1 = 0;
-        arg2 = api.s7.a.b(arg2);
+        arg2 = api.s7.JvmClassMapping.b(arg2);
         iA1 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).doesReturn(arg1, arg2);
         return iA1;
     }
 
     /** foldingFeatureClass(Ljava/lang/ClassLoader;)Ljava/lang/Class; */
-    public static Object foldingFeatureClass(Object self, Object arg1) throws Throwable {
+    public static Object foldingFeatureClass(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         o0 = "androidx.window.extensions.layout.FoldingFeature";
-        arg1 = ((api.java.lang.ClassLoader) arg1).loadClass(o0);
-        return arg1;
+        classLoader = ((api.java.lang.ClassLoader) classLoader).loadClass(o0);
+        return classLoader;
     }
 
     /** isFoldingFeatureValid(Ljava/lang/ClassLoader;)Z */
-    public static int isFoldingFeatureValid(Object self, Object arg1) throws Throwable {
+    public static int isFoldingFeatureValid(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1.$allocate();
-        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1) o0).$init(arg1);
+        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isFoldingFeatureValid$1) o0).$init(classLoader);
         iA1 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).validate(o0);
         return iA1;
     }
@@ -150,31 +150,31 @@ public final class SafeWindowLayoutComponentProvider {
     }
 
     /** isWindowExtensionsValid(Ljava/lang/ClassLoader;)Z */
-    public static int isWindowExtensionsValid(Object self, Object arg1) throws Throwable {
+    public static int isWindowExtensionsValid(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1.$allocate();
-        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1) o0).$init(arg1);
+        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1) o0).$init(classLoader);
         iA1 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).validate(o0);
         return iA1;
     }
 
     /** isWindowLayoutComponentValid(Ljava/lang/ClassLoader;)Z */
-    public static int isWindowLayoutComponentValid(Object self, Object arg1) throws Throwable {
+    public static int isWindowLayoutComponentValid(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1.$allocate();
-        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1) o0).$init(arg1);
+        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1) o0).$init(classLoader);
         iA1 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).validate(o0);
         return iA1;
     }
 
     /** isWindowLayoutProviderValid(Ljava/lang/ClassLoader;)Z */
-    public static int isWindowLayoutProviderValid(Object self, Object arg1) throws Throwable {
+    public static int isWindowLayoutProviderValid(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutProviderValid$1.$allocate();
-        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutProviderValid$1) o0).$init(arg1);
+        ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutProviderValid$1) o0).$init(classLoader);
         iA1 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider) self).validate(o0);
         return iA1;
     }
@@ -192,7 +192,7 @@ public final class SafeWindowLayoutComponentProvider {
                     o0 = null;
                 case 1:
                     try {
-                        arg1 = ((api.t7.a) arg1).invoke();
+                        arg1 = ((api.t7.Functions$a) arg1).invoke();
                         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                         i0 = ((api.java.lang.Boolean) arg1).booleanValue();
                     } catch (caught.api.java.lang.ClassNotFoundException error) {
@@ -209,34 +209,34 @@ public final class SafeWindowLayoutComponentProvider {
     }
 
     /** windowExtensionsClass(Ljava/lang/ClassLoader;)Ljava/lang/Class; */
-    public static Object windowExtensionsClass(Object self, Object arg1) throws Throwable {
+    public static Object windowExtensionsClass(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         o0 = "androidx.window.extensions.WindowExtensions";
-        arg1 = ((api.java.lang.ClassLoader) arg1).loadClass(o0);
-        return arg1;
+        classLoader = ((api.java.lang.ClassLoader) classLoader).loadClass(o0);
+        return classLoader;
     }
 
     /** windowExtensionsProviderClass(Ljava/lang/ClassLoader;)Ljava/lang/Class; */
-    public static Object windowExtensionsProviderClass(Object self, Object arg1) throws Throwable {
+    public static Object windowExtensionsProviderClass(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         o0 = "androidx.window.extensions.WindowExtensionsProvider";
-        arg1 = ((api.java.lang.ClassLoader) arg1).loadClass(o0);
-        return arg1;
+        classLoader = ((api.java.lang.ClassLoader) classLoader).loadClass(o0);
+        return classLoader;
     }
 
     /** windowLayoutComponentClass(Ljava/lang/ClassLoader;)Ljava/lang/Class; */
-    public static Object windowLayoutComponentClass(Object self, Object arg1) throws Throwable {
+    public static Object windowLayoutComponentClass(Object self, Object classLoader) throws Throwable {
         Object o0 = null;
         o0 = "androidx.window.extensions.layout.WindowLayoutComponent";
-        arg1 = ((api.java.lang.ClassLoader) arg1).loadClass(o0);
-        return arg1;
+        classLoader = ((api.java.lang.ClassLoader) classLoader).loadClass(o0);
+        return classLoader;
     }
 
     /** getWindowLayoutComponent()Landroidx/window/extensions/layout/WindowLayoutComponent; */
     public static Object getWindowLayoutComponent(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.windowLayoutComponent$delegate;
-        o0 = ((api.e7.g) o0).getValue();
+        o0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.windowLayoutComponent;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.androidx.window.extensions.layout.WindowLayoutComponent.class);
         return o0;
     }

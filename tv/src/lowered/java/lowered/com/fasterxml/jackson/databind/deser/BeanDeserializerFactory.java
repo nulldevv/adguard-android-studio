@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.BeanDeserializerFactory */
+/** BeanDeserializerFactory.java (com.fasterxml.jackson.databind.deser.BeanDeserializerFactory) */
 public final class BeanDeserializerFactory {
     /** [Ljava/lang/Class; */
     public static Object[] INIT_CAUSE_PARAMS;

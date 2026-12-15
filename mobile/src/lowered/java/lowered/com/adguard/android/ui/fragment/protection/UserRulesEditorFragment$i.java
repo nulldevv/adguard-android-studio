@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.UserRulesEditorFragment$i */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.protection.UserRulesEditorFragment$i) */
 public final class UserRulesEditorFragment$i {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class UserRulesEditorFragment$i {
         ((api.com.adguard.android.ui.fragment.protection.UserRulesEditorFragment$i) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

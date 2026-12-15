@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.WorkForegroundRunnable$1 */
+/** WorkForegroundRunnable.java (androidx.work.impl.utils.WorkForegroundRunnable$1) */
 public final class WorkForegroundRunnable$1 {
     /** Landroidx/work/impl/utils/WorkForegroundRunnable; */
     public Object this$0;

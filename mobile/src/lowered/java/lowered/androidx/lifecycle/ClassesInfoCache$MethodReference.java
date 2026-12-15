@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ClassesInfoCache$MethodReference */
+/** ClassesInfoCache.java (androidx.lifecycle.ClassesInfoCache$MethodReference) */
 public final class ClassesInfoCache$MethodReference {
     public int mCallType;
     /** Ljava/lang/reflect/Method; */

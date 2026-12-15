@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.RecyclerView$Recycler */
+/** RecyclerView.java (androidx.recyclerview.widget.RecyclerView$Recycler) */
 public final class RecyclerView$Recycler {
     public static final int DEFAULT_CACHE_SIZE = 2;
     /** Ljava/util/ArrayList; */

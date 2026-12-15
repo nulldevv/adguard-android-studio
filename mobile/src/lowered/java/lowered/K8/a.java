@@ -1,6 +1,6 @@
 package lowered.K8;
 
-/** K8.a */
+/** collections.kt (K8.a) */
 public final class a {
 
     /** a(Ljava/util/Collection;Ljava/lang/Object;)V */
@@ -11,7 +11,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     if (arg2 == null) { block = 2; continue; }
                 case 1:
                     ((api.java.util.Collection) arg1).add(arg2);
@@ -51,7 +51,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.java.util.ArrayList) arg1).size();
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
@@ -81,7 +81,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.java.util.LinkedHashMap.$allocate();
                     ((api.java.util.LinkedHashMap) o0).$init();
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();

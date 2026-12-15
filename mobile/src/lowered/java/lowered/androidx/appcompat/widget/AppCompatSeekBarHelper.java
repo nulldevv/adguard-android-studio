@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatSeekBarHelper */
+/** AppCompatSeekBarHelper.java (androidx.appcompat.widget.AppCompatSeekBarHelper) */
 public final class AppCompatSeekBarHelper {
     public boolean mHasTickMarkTint;
     public boolean mHasTickMarkTintMode;

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.SerialExecutorImpl$Task */
+/** SerialExecutorImpl.java (androidx.work.impl.utils.SerialExecutorImpl$Task) */
 public final class SerialExecutorImpl$Task {
     /** Ljava/lang/Runnable; */
     public Object mRunnable;

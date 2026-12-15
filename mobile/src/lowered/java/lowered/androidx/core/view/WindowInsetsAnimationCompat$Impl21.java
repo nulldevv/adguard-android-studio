@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.WindowInsetsAnimationCompat$Impl21 */
+/** WindowInsetsAnimationCompat.java (androidx.core.view.WindowInsetsAnimationCompat$Impl21) */
 public final class WindowInsetsAnimationCompat$Impl21 {
     /** Landroid/view/animation/Interpolator; */
     public static Object DEFAULT_INSET_INTERPOLATOR;

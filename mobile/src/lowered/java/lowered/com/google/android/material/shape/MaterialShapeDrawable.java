@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.shape;
 
-/** com.google.android.material.shape.MaterialShapeDrawable */
+/** MaterialShapeDrawable.java (com.google.android.material.shape.MaterialShapeDrawable) */
 public final class MaterialShapeDrawable {
     public static final int SHADOW_COMPAT_MODE_ALWAYS = 2;
     public static final int SHADOW_COMPAT_MODE_DEFAULT = 0;
@@ -383,7 +383,7 @@ public final class MaterialShapeDrawable {
                 case 1:
                     o0 = api.com.google.android.material.shape.MaterialShapeDrawable.TAG;
                     o1 = "Compatibility shadow requested but can\'t be drawn for all operations in this shape.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                 case 2:
                     o0 = ((api.com.google.android.material.shape.MaterialShapeDrawable) self).drawableState;
                     i0 = ((api.com.google.android.material.shape.MaterialShapeDrawable$MaterialShapeDrawableState) o0).shadowCompatOffset;

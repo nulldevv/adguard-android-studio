@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.MotionConstrainedPoint */
+/** MotionConstrainedPoint.java (androidx.constraintlayout.motion.widget.MotionConstrainedPoint) */
 public final class MotionConstrainedPoint {
     public static final int CARTESIAN = 2;
     public static final boolean DEBUG = false;
@@ -361,7 +361,7 @@ public final class MotionConstrainedPoint {
                     ((api.java.lang.StringBuilder) o4).append(Float.intBitsToFloat(i1));
                     ((api.java.lang.StringBuilder) o4).append$2(o2);
                     o1 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.d(o5, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o5, o1);
                     block = 1; continue;
                 case 52:
                     o2 = api.java.lang.StringBuilder.$allocate();
@@ -370,7 +370,7 @@ public final class MotionConstrainedPoint {
                     ((api.java.lang.StringBuilder) o2).append(o3);
                     ((api.java.lang.StringBuilder) o2).append(o1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    api.io.sentry.android.core.w0.d(o5, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o5, o1);
                     block = 1; continue;
                 case 53:
                     i1 = Float.floatToRawIntBits(((api.androidx.constraintlayout.motion.widget.MotionConstrainedPoint) self).alpha);

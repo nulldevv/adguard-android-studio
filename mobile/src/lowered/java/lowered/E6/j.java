@@ -1,30 +1,30 @@
 package lowered.E6;
 
-/** E6.j */
+/** reflection.kt (E6.j) */
 public final class j {
 
     /** a(Ljava/lang/Class;Ljava/lang/String;Lcom/squareup/wire/y;Ljava/lang/ClassLoader;Z)LE6/k; */
-    public static Object a(Object arg1, Object arg2, Object arg3, Object arg4, int arg5) throws Throwable {
+    public static Object a(Object messageType, Object typeUrl, Object syntax, Object classLoader, int writeIdentityValues) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o15 = null;
         int i0 = 0, i1 = 0, i2 = 0, i5 = 0, i13 = 0, i14 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o7 = arg1;
+                    o7 = messageType;
                     o0 = "messageType";
-                    api.kotlin.jvm.internal.p.g(o7, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(o7, o0);
                     o0 = "syntax";
-                    o8 = arg3;
-                    api.kotlin.jvm.internal.p.g(o8, o0);
-                    o9 = api.E6.j.c(arg1);
+                    o8 = syntax;
+                    api.kotlin.jvm.internal.Intrinsics.g(o8, o0);
+                    o9 = api.E6.j.c(messageType);
                     o10 = api.E6.j$a.$allocate();
                     ((api.E6.j$a) o10).$init(o9, o7);
                     o11 = api.java.util.LinkedHashMap.$allocate();
                     ((api.java.util.LinkedHashMap) o11).$init();
-                    o12 = ((api.java.lang.Class) arg1).getDeclaredFields();
+                    o12 = ((api.java.lang.Class) messageType).getDeclaredFields();
                     o0 = "getDeclaredFields(...)";
-                    api.kotlin.jvm.internal.p.f(o12, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o12, o0);
                     i13 = java.lang.reflect.Array.getLength(o12);
                     i0 = 0;
                     o0 = null;
@@ -33,32 +33,32 @@ public final class j {
                     if (i14 >= i13) { block = 10; continue; }
                 case 2:
                     o3 = ((Object[]) o12)[i14];
-                    o0 = api.com.squareup.wire.A.class;
+                    o0 = api.com.squareup.wire.WireField.class;
                     o0 = ((api.java.lang.reflect.Field) o3).getAnnotation(o0);
                     o1 = o0;
-                    o1 = bridge.Runtime.cast(o1, api.com.squareup.wire.A.class);
+                    o1 = bridge.Runtime.cast(o1, api.com.squareup.wire.WireField.class);
                     if (o1 == null) { block = 4; continue; }
                 case 3:
-                    i0 = ((api.com.squareup.wire.A) o1).tag();
+                    i0 = ((api.com.squareup.wire.WireField) o1).tag();
                     o15 = api.java.lang.Integer.valueOf(i0);
-                    o6 = api.E6.a.$allocate();
-                    api.kotlin.jvm.internal.p.d(o3);
+                    o6 = api.E6.FieldBinding.$allocate();
+                    api.kotlin.jvm.internal.Intrinsics.d(o3);
                     o0 = o6;
-                    o2 = arg1;
+                    o2 = messageType;
                     o4 = o9;
-                    i5 = arg5;
+                    i5 = writeIdentityValues;
                     o7 = o6;
-                    o6 = arg4;
-                    ((api.E6.a) o0).$init(o1, o2, o3, o4, i5, o6);
+                    o6 = classLoader;
+                    ((api.E6.FieldBinding) o0).$init(o1, o2, o3, o4, i5, o6);
                     ((api.java.util.Map) o11).put(o15, o7);
                     block = 9; continue;
                 case 4:
                     o0 = ((api.java.lang.reflect.Field) o3).getType();
-                    o1 = api.com.squareup.wire.o.class;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o1 = api.com.squareup.wire.OneOf.class;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 8; continue; }
                 case 5:
-                    api.kotlin.jvm.internal.p.d(o3);
+                    api.kotlin.jvm.internal.Intrinsics.d(o3);
                     o0 = api.E6.j.d(o3);
                     o0 = ((api.java.util.Set) o0).iterator();
                 case 6:
@@ -66,34 +66,34 @@ public final class j {
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.com.squareup.wire.o$a.class);
-                    i2 = ((api.com.squareup.wire.o$a) o1).e();
+                    o1 = bridge.Runtime.cast(o1, api.com.squareup.wire.OneOf$a.class);
+                    i2 = ((api.com.squareup.wire.OneOf$a) o1).getTag();
                     o2 = api.java.lang.Integer.valueOf(i2);
-                    o4 = api.E6.i.$allocate();
-                    i5 = arg5;
-                    ((api.E6.i) o4).$init(o3, o9, o1, i5);
+                    o4 = api.E6.OneOfBinding.$allocate();
+                    i5 = writeIdentityValues;
+                    ((api.E6.OneOfBinding) o4).$init(o3, o9, o1, i5);
                     ((api.java.util.Map) o11).put(o2, o4);
                     block = 6; continue;
                 case 8:
-                    i5 = arg5;
+                    i5 = writeIdentityValues;
                 case 9:
                     i14 = i14 + 1;
-                    o7 = arg1;
+                    o7 = messageType;
                     block = 1; continue;
                 case 10:
-                    o0 = api.E6.k.$allocate();
+                    o0 = api.E6.RuntimeMessageAdapter.$allocate();
                     o12 = api.E6.l.$allocate();
-                    o2 = api.s7.a.e(arg1);
+                    o2 = api.s7.JvmClassMapping.e(messageType);
                     o5 = api.java.util.Collections.unmodifiableMap(o11);
                     o1 = "unmodifiableMap(...)";
-                    api.kotlin.jvm.internal.p.f(o5, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o1);
                     o1 = o12;
                     o3 = o9;
                     o4 = o10;
-                    o6 = arg2;
-                    o7 = arg3;
+                    o6 = typeUrl;
+                    o7 = syntax;
                     ((api.E6.l) o1).$init(o2, o3, o4, o5, o6, o7);
-                    ((api.E6.k) o0).$init(o12);
+                    ((api.E6.RuntimeMessageAdapter) o0).$init(o12);
                     return o0;
             }
         }
@@ -125,7 +125,7 @@ public final class j {
     }
 
     /** c(Ljava/lang/Class;)Ljava/lang/Class; */
-    public static Object c(Object arg1) throws Throwable {
+    public static Object c(Object messageType) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA0 = 0;
         Throwable caughtError = null;
@@ -134,18 +134,18 @@ public final class j {
             switch (block) {
                 case 0:
                     try {
-                        o0 = api.e7.o.e;
+                        o0 = api.e7.Result$o.e;
                         o0 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o0).$init();
-                        arg1 = ((api.java.lang.Class) arg1).getName();
-                        ((api.java.lang.StringBuilder) o0).append(arg1);
-                        arg1 = "$Builder";
-                        ((api.java.lang.StringBuilder) o0).append(arg1);
-                        arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                        arg1 = api.java.lang.Class.forName(arg1);
+                        messageType = ((api.java.lang.Class) messageType).getName();
+                        ((api.java.lang.StringBuilder) o0).append(messageType);
+                        messageType = "$Builder";
+                        ((api.java.lang.StringBuilder) o0).append(messageType);
+                        messageType = ((api.java.lang.StringBuilder) o0).$toString();
+                        messageType = api.java.lang.Class.forName(messageType);
                         o0 = "null cannot be cast to non-null type java.lang.Class<B of com.squareup.wire.internal.ReflectionKt.getBuilderType$lambda$0>";
-                        api.kotlin.jvm.internal.p.e(arg1, o0);
-                        arg1 = api.e7.o.a(arg1);
+                        api.kotlin.jvm.internal.Intrinsics.e(messageType, o0);
+                        messageType = api.e7.Result$o.a(messageType);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 2; continue;
@@ -153,45 +153,45 @@ public final class j {
                 case 1:
                     block = 3; continue;
                 case 2:
-                    arg1 = caughtError;
-                    o0 = api.e7.o.e;
-                    arg1 = api.e7.p.a(arg1);
-                    arg1 = api.e7.o.a(arg1);
+                    messageType = caughtError;
+                    o0 = api.e7.Result$o.e;
+                    messageType = api.e7.Result$p.a(messageType);
+                    messageType = api.e7.Result$o.a(messageType);
                 case 3:
-                    i0 = api.e7.o.c(arg1);
+                    i0 = api.e7.Result$o.c(messageType);
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
                     iA0 = 0;
-                    arg1 = null;
+                    messageType = null;
                 case 5:
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.Class.class);
-                    if (arg1 != null) { block = 7; continue; }
+                    messageType = bridge.Runtime.cast(messageType, api.java.lang.Class.class);
+                    if (messageType != null) { block = 7; continue; }
                 case 6:
-                    arg1 = api.com.squareup.wire.h.class;
+                    messageType = api.com.squareup.wire.KotlinConstructorBuilder$h.class;
                 case 7:
-                    return arg1;
+                    return messageType;
             }
         }
     }
 
     /** d(Ljava/lang/reflect/Field;)Ljava/util/Set; */
-    public static Object d(Object arg1) throws Throwable {
+    public static Object d(Object messageField) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
-        o0 = ((api.java.lang.reflect.Field) arg1).getDeclaringClass();
-        arg1 = ((api.java.lang.reflect.Field) arg1).getName();
+        o0 = ((api.java.lang.reflect.Field) messageField).getDeclaringClass();
+        messageField = ((api.java.lang.reflect.Field) messageField).getName();
         o1 = "getName(...)";
-        api.kotlin.jvm.internal.p.f(arg1, o1);
-        arg1 = api.E6.d.b(arg1);
-        arg1 = ((api.java.lang.Class) o0).getDeclaredField(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(messageField, o1);
+        messageField = api.E6.d.b(messageField);
+        messageField = ((api.java.lang.Class) o0).getDeclaredField(messageField);
         i0 = 1;
-        ((api.java.lang.reflect.AccessibleObject) arg1).setAccessible(i0);
+        ((api.java.lang.reflect.AccessibleObject) messageField).setAccessible(i0);
         i0 = 0;
         o0 = null;
-        arg1 = ((api.java.lang.reflect.Field) arg1).get(o0);
+        messageField = ((api.java.lang.reflect.Field) messageField).get(o0);
         o0 = "null cannot be cast to non-null type kotlin.collections.Set<com.squareup.wire.OneOf.Key<*>>";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.java.util.Set.class);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.e(messageField, o0);
+        messageField = bridge.Runtime.cast(messageField, api.java.util.Set.class);
+        return messageField;
     }
 }

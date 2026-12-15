@@ -1,6 +1,6 @@
 package lowered.io.sentry;
 
-/** io.sentry.SpotlightIntegration */
+/** SpotlightIntegration.java (io.sentry.SpotlightIntegration) */
 public final class SpotlightIntegration {
     /** Lio/sentry/q2; */
     public Object e;
@@ -13,9 +13,9 @@ public final class SpotlightIntegration {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null;
         ((api.java.lang.Object) self).$init();
-        o0 = api.io.sentry.A0.e();
+        o0 = api.io.sentry.NoOpLogger.e();
         ((api.io.sentry.SpotlightIntegration) self).i = o0;
-        o0 = api.io.sentry.F0.e();
+        o0 = api.io.sentry.NoOpSentryExecutorService.e();
         ((api.io.sentry.SpotlightIntegration) self).j = o0;
         return;
     }
@@ -37,14 +37,14 @@ public final class SpotlightIntegration {
                     o0 = ((api.io.sentry.SpotlightIntegration) self).e;
                     if (o0 == null) { block = 3; continue; }
                 case 1:
-                    o0 = ((api.io.sentry.q2) o0).getSpotlightConnectionUrl();
+                    o0 = ((api.io.sentry.SentryOptions) o0).getSpotlightConnectionUrl();
                     if (o0 == null) { block = 3; continue; }
                 case 2:
                     o0 = ((api.io.sentry.SpotlightIntegration) self).e;
-                    o0 = ((api.io.sentry.q2) o0).getSpotlightConnectionUrl();
+                    o0 = ((api.io.sentry.SentryOptions) o0).getSpotlightConnectionUrl();
                     return o0;
                 case 3:
-                    i0 = api.io.sentry.util.r.a();
+                    i0 = api.io.sentry.util.Platform.a();
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
                     o0 = "http://10.0.2.2:8969/stream";
@@ -106,8 +106,8 @@ public final class SpotlightIntegration {
                 case 5:
                     try {
                         o4 = ((api.io.sentry.SpotlightIntegration) self).e;
-                        o4 = ((api.io.sentry.q2) o4).getSerializer();
-                        ((api.io.sentry.Z) o4).b(arg1, o3);
+                        o4 = ((api.io.sentry.SentryOptions) o4).getSerializer();
+                        ((api.io.sentry.ISerializer) o4).b(arg1, o3);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 16; continue;
@@ -137,7 +137,7 @@ public final class SpotlightIntegration {
                     try {
                         iA1 = ((api.java.net.HttpURLConnection) o1).getResponseCode();
                         o2 = ((api.io.sentry.SpotlightIntegration) self).i;
-                        o3 = api.io.sentry.h2.DEBUG;
+                        o3 = api.io.sentry.SentryLevel.DEBUG;
                         arg1 = api.java.lang.Integer.valueOf(iA1);
                         arg1 = new api.java.lang.Object[] {(api.java.lang.Object) arg1};
                         ((api.io.sentry.ILogger) o2).c(o3, o0, arg1);
@@ -217,7 +217,7 @@ public final class SpotlightIntegration {
                 case 28:
                     try {
                         o2 = ((api.io.sentry.SpotlightIntegration) self).i;
-                        o3 = api.io.sentry.h2.ERROR;
+                        o3 = api.io.sentry.SentryLevel.ERROR;
                         o4 = "An exception occurred while submitting the envelope to the Sentry server.";
                         ((api.io.sentry.ILogger) o2).b(o3, o4, arg1);
                     } catch (Throwable error) {
@@ -228,7 +228,7 @@ public final class SpotlightIntegration {
                     try {
                         iA1 = ((api.java.net.HttpURLConnection) o1).getResponseCode();
                         o2 = ((api.io.sentry.SpotlightIntegration) self).i;
-                        o3 = api.io.sentry.h2.DEBUG;
+                        o3 = api.io.sentry.SentryLevel.DEBUG;
                         arg1 = api.java.lang.Integer.valueOf(iA1);
                         arg1 = new api.java.lang.Object[] {(api.java.lang.Object) arg1};
                         ((api.io.sentry.ILogger) o2).c(o3, o0, arg1);
@@ -242,7 +242,7 @@ public final class SpotlightIntegration {
                         arg1 = caughtError;
                         i2 = ((api.java.net.HttpURLConnection) o1).getResponseCode();
                         o3 = ((api.io.sentry.SpotlightIntegration) self).i;
-                        o4 = api.io.sentry.h2.DEBUG;
+                        o4 = api.io.sentry.SentryLevel.DEBUG;
                         o2 = api.java.lang.Integer.valueOf(i2);
                         o2 = new api.java.lang.Object[] {(api.java.lang.Object) o2};
                         ((api.io.sentry.ILogger) o3).c(o4, o0, o2);
@@ -264,7 +264,7 @@ public final class SpotlightIntegration {
                     }
                 case 32:
                     o0 = ((api.io.sentry.SpotlightIntegration) self).i;
-                    o1 = api.io.sentry.h2.ERROR;
+                    o1 = api.io.sentry.SentryLevel.ERROR;
                     o2 = "An exception occurred while creating the connection to spotlight.";
                     ((api.io.sentry.ILogger) o0).b(o1, o2, arg1);
                 case 33:
@@ -284,17 +284,17 @@ public final class SpotlightIntegration {
                 case 0:
                     o0 = ((api.io.sentry.SpotlightIntegration) self).j;
                     l1 = 0L;
-                    ((api.io.sentry.Y) o0).a(l1);
+                    ((api.io.sentry.ISentryExecutorService) o0).a(l1);
                     o0 = ((api.io.sentry.SpotlightIntegration) self).e;
                     if (o0 == null) { block = 3; continue; }
                 case 1:
-                    o0 = ((api.io.sentry.q2) o0).getBeforeEnvelopeCallback();
+                    o0 = ((api.io.sentry.SentryOptions) o0).getBeforeEnvelopeCallback();
                     if (o0 != self) { block = 3; continue; }
                 case 2:
                     o0 = ((api.io.sentry.SpotlightIntegration) self).e;
                     i1 = 0;
                     o1 = null;
-                    ((api.io.sentry.q2) o0).setBeforeEnvelopeCallback(o1);
+                    ((api.io.sentry.SentryOptions) o0).setBeforeEnvelopeCallback(o1);
                 case 3:
                     return;
             }
@@ -313,7 +313,7 @@ public final class SpotlightIntegration {
                         arg2 = ((api.io.sentry.SpotlightIntegration) self).j;
                         o0 = api.io.sentry.Q2.$allocate();
                         ((api.io.sentry.Q2) o0).$init(self, arg1);
-                        ((api.io.sentry.Y) arg2).submit(o0);
+                        ((api.io.sentry.ISentryExecutorService) arg2).submit(o0);
                     } catch (caught.api.java.util.concurrent.RejectedExecutionException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -323,7 +323,7 @@ public final class SpotlightIntegration {
                 case 2:
                     arg1 = caughtError;
                     arg2 = ((api.io.sentry.SpotlightIntegration) self).i;
-                    o0 = api.io.sentry.h2.WARNING;
+                    o0 = api.io.sentry.SentryLevel.WARNING;
                     o1 = "Spotlight envelope submission rejected.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                 case 3:
@@ -403,29 +403,29 @@ public final class SpotlightIntegration {
             switch (block) {
                 case 0:
                     ((api.io.sentry.SpotlightIntegration) self).e = arg2;
-                    arg1 = ((api.io.sentry.q2) arg2).getLogger();
+                    arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
                     ((api.io.sentry.SpotlightIntegration) self).i = arg1;
-                    arg1 = ((api.io.sentry.q2) arg2).getBeforeEnvelopeCallback();
+                    arg1 = ((api.io.sentry.SentryOptions) arg2).getBeforeEnvelopeCallback();
                     i0 = 0;
                     o0 = null;
                     if (arg1 != null) { block = 3; continue; }
                 case 1:
-                    iA1 = ((api.io.sentry.q2) arg2).isEnableSpotlight();
+                    iA1 = ((api.io.sentry.SentryOptions) arg2).isEnableSpotlight();
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
-                    arg1 = api.io.sentry.c2.$allocate();
-                    ((api.io.sentry.c2) arg1).$init();
+                    arg1 = api.io.sentry.SentryExecutorService.$allocate();
+                    ((api.io.sentry.SentryExecutorService) arg1).$init();
                     ((api.io.sentry.SpotlightIntegration) self).j = arg1;
-                    ((api.io.sentry.q2) arg2).setBeforeEnvelopeCallback(self);
+                    ((api.io.sentry.SentryOptions) arg2).setBeforeEnvelopeCallback(self);
                     arg1 = ((api.io.sentry.SpotlightIntegration) self).i;
-                    arg2 = api.io.sentry.h2.DEBUG;
+                    arg2 = api.io.sentry.SentryLevel.DEBUG;
                     o1 = "SpotlightIntegration enabled.";
                     o0 = new api.java.lang.Object[i0];
                     ((api.io.sentry.ILogger) arg1).c(arg2, o1, o0);
                     block = 4; continue;
                 case 3:
                     arg1 = ((api.io.sentry.SpotlightIntegration) self).i;
-                    arg2 = api.io.sentry.h2.DEBUG;
+                    arg2 = api.io.sentry.SentryLevel.DEBUG;
                     o1 = "SpotlightIntegration is not enabled. BeforeEnvelopeCallback is already set or spotlight is not enabled.";
                     o0 = new api.java.lang.Object[i0];
                     ((api.io.sentry.ILogger) arg1).c(arg2, o1, o0);

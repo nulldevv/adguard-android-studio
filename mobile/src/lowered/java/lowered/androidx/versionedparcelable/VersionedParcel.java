@@ -1,6 +1,6 @@
 package lowered.androidx.versionedparcelable;
 
-/** androidx.versionedparcelable.VersionedParcel */
+/** VersionedParcel.java (androidx.versionedparcelable.VersionedParcel) */
 public abstract class VersionedParcel {
     public static final int EX_BAD_PARCELABLE = -2;
     public static final int EX_ILLEGAL_ARGUMENT = -3;

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatButton$InspectionCompanion */
+/** AppCompatButton$InspectionCompanion.java (androidx.appcompat.widget.AppCompatButton$InspectionCompanion) */
 public final class AppCompatButton$InspectionCompanion {
     public int mAutoSizeMaxTextSizeId;
     public int mAutoSizeMinTextSizeId;

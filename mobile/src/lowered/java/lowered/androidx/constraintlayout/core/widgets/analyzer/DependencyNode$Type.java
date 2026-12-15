@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.DependencyNode$Type */
+/** DependencyNode.java (androidx.constraintlayout.core.widgets.analyzer.DependencyNode$Type) */
 public final class DependencyNode$Type {
     /** [Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode$Type; */
     public static Object[] $VALUES;

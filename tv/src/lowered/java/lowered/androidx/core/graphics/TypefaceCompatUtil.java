@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.TypefaceCompatUtil */
+/** TypefaceCompatUtil.java (androidx.core.graphics.TypefaceCompatUtil) */
 public final class TypefaceCompatUtil {
     public static final String CACHE_FILE_PREFIX = ".font";
     public static final String TAG = "TypefaceCompatUtil";
@@ -133,7 +133,7 @@ public final class TypefaceCompatUtil {
                     try {
                         o3 = api.java.io.FileOutputStream.$allocate();
                         ((api.java.io.FileOutputStream) o3).$init(arg1, i1);
-                        o2 = api.io.sentry.instrumentation.file.l$b.b(o3, arg1, i1);
+                        o2 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.b(o3, arg1, i1);
                         iA0 = 1024;
                         arg1 = new byte[iA0];
                     } catch (caught.api.java.io.IOException error) {
@@ -188,7 +188,7 @@ public final class TypefaceCompatUtil {
                         arg1 = ((api.java.lang.Throwable) arg1).getMessage();
                         ((api.java.lang.StringBuilder) o3).append(arg1);
                         arg1 = ((api.java.lang.StringBuilder) o3).$toString();
-                        api.io.sentry.android.core.w0.d(arg2, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(arg2, arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -309,7 +309,7 @@ public final class TypefaceCompatUtil {
                         arg2 = api.java.io.FileInputStream.$allocate();
                         arg3 = ((api.android.os.ParcelFileDescriptor) arg1).getFileDescriptor();
                         ((api.java.io.FileInputStream) arg2).$init$3(arg3);
-                        arg2 = api.io.sentry.instrumentation.file.h$b.b(arg2, arg3);
+                        arg2 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.b(arg2, arg3);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 10; continue;
@@ -415,7 +415,7 @@ public final class TypefaceCompatUtil {
                     try {
                         o0 = api.java.io.FileInputStream.$allocate();
                         ((api.java.io.FileInputStream) o0).$init(arg1);
-                        arg1 = api.io.sentry.instrumentation.file.h$b.a(o0, arg1);
+                        arg1 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o0, arg1);
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;
                         block = 10; continue;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.LocationManagerCompat$CancellableLocationListener */
+/** LocationManagerCompat.java (androidx.core.location.LocationManagerCompat$CancellableLocationListener) */
 public final class LocationManagerCompat$CancellableLocationListener {
     /** Landroidx/core/util/Consumer; */
     public Object mConsumer;

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.WorkSpecDao_Impl$2 */
+/** WorkSpecDao_Impl.java (androidx.work.impl.model.WorkSpecDao_Impl$2) */
 public final class WorkSpecDao_Impl$2 {
     /** Landroidx/work/impl/model/WorkSpecDao_Impl; */
     public Object this$0;

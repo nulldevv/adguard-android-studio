@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.MaterialCalendar$CalendarSelector */
+/** MaterialCalendar.java (com.google.android.material.datepicker.MaterialCalendar$CalendarSelector) */
 public final class MaterialCalendar$CalendarSelector {
     /** [Lcom/google/android/material/datepicker/MaterialCalendar$CalendarSelector; */
     public static Object[] $VALUES;

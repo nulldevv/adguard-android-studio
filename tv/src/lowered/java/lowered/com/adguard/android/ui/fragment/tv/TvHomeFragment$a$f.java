@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f */
+/** TvHomeFragment.kt (com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) */
 public final class TvHomeFragment$a$f {
     /** Lcom/adguard/android/ui/fragment/tv/TvHomeFragment$a; */
     public Object e;
@@ -10,14 +10,14 @@ public final class TvHomeFragment$a$f {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -27,10 +27,10 @@ public final class TvHomeFragment$a$f {
         int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i6 = 0, i7 = 0, iA1 = 0;
         long l4 = 0L;
         o0 = "it";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o1 = api.d4.a.a;
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+        o1 = api.d4.Animation.a;
         arg1 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).e;
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a) arg1).d();
+        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a) arg1).getMainSwitch();
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).e;
         o0 = api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a.c(o0);
         o2 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).e;
@@ -52,7 +52,7 @@ public final class TvHomeFragment$a$f {
         l4 = 0L;
         o2 = o3;
         i3 = i0;
-        api.d4.a.h(o1, o2, i3, l4, i6, o7);
+        api.d4.Animation.h(o1, o2, i3, l4, i6, o7);
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).e;
         o0 = api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a.c(o0);
         i1 = api.e.j.H0;
@@ -62,7 +62,7 @@ public final class TvHomeFragment$a$f {
         i1 = api.e.j.x3;
         ((api.android.widget.TextView) o0).setText(i1);
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).e;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a) o0).d();
+        o0 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a) o0).getMainSwitch();
         o1 = ((api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a$f) self).e;
         o1 = api.com.adguard.android.ui.fragment.tv.TvHomeFragment$a.a(o1);
         ((api.com.adguard.android.ui.view.tv.TvAnimatedMainSwitch) o0).e(iA1, iA1, o1);

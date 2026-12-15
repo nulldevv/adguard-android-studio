@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.io;
 
-/** com.fasterxml.jackson.core.io.UTF32Reader */
+/** UTF32Reader.java (com.fasterxml.jackson.core.io.UTF32Reader) */
 public final class UTF32Reader {
     public static final int LAST_VALID_UNICODE_CHAR = 1114111;
     public static char NC;

@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.PhoneStateBreadcrumbsIntegration */
+/** PhoneStateBreadcrumbsIntegration.java (io.sentry.android.core.PhoneStateBreadcrumbsIntegration) */
 public final class PhoneStateBreadcrumbsIntegration {
     /** Landroid/content/Context; */
     public Object e;
@@ -25,9 +25,9 @@ public final class PhoneStateBreadcrumbsIntegration {
         o0 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) o0).$init();
         ((api.io.sentry.android.core.PhoneStateBreadcrumbsIntegration) self).m = o0;
-        arg1 = api.io.sentry.android.core.W.a(arg1);
+        arg1 = api.io.sentry.android.core.ContextUtils.a(arg1);
         o0 = "Context is required";
-        arg1 = api.io.sentry.util.p.c(arg1, o0);
+        arg1 = api.io.sentry.util.Objects.c(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.android.content.Context.class);
         ((api.io.sentry.android.core.PhoneStateBreadcrumbsIntegration) self).e = arg1;
         return;
@@ -131,8 +131,8 @@ public final class PhoneStateBreadcrumbsIntegration {
                     o0 = ((api.io.sentry.android.core.PhoneStateBreadcrumbsIntegration) self).i;
                     if (o0 == null) { block = 6; continue; }
                 case 5:
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "PhoneStateBreadcrumbsIntegration removed.";
                     o2 = new api.java.lang.Object[i2];
                     ((api.io.sentry.ILogger) o0).c(o1, o3, o2);
@@ -178,13 +178,13 @@ public final class PhoneStateBreadcrumbsIntegration {
                         arg1 = ((api.io.sentry.android.core.PhoneStateBreadcrumbsIntegration) self).k;
                         i2 = 32;
                         ((api.android.telephony.TelephonyManager) arg1).listen(o0, i2);
-                        arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                        o0 = api.io.sentry.h2.DEBUG;
+                        arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o0 = api.io.sentry.SentryLevel.DEBUG;
                         o2 = "PhoneStateBreadcrumbsIntegration installed.";
                         o3 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) arg1).c(o0, o2, o3);
                         arg1 = "PhoneStateBreadcrumbs";
-                        api.io.sentry.util.k.a(arg1);
+                        api.io.sentry.util.IntegrationUtils.a(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -193,15 +193,15 @@ public final class PhoneStateBreadcrumbsIntegration {
                     block = 5; continue;
                 case 3:
                     arg1 = caughtError;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.INFO;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.INFO;
                     o2 = "TelephonyManager is not available or ready to use.";
                     o1 = new api.java.lang.Object[i1];
                     ((api.io.sentry.ILogger) arg2).a(o0, arg1, o2, o1);
                     block = 5; continue;
                 case 4:
-                    arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                    arg2 = api.io.sentry.h2.INFO;
+                    arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    arg2 = api.io.sentry.SentryLevel.INFO;
                     o0 = "TelephonyManager is not available";
                     o1 = new api.java.lang.Object[i1];
                     ((api.io.sentry.ILogger) arg1).c(arg2, o0, o1);
@@ -221,7 +221,7 @@ public final class PhoneStateBreadcrumbsIntegration {
             switch (block) {
                 case 0:
                     o0 = "Hub is required";
-                    api.io.sentry.util.p.c(arg1, o0);
+                    api.io.sentry.util.Objects.c(arg1, o0);
                     i0 = (arg2 instanceof api.io.sentry.android.core.SentryAndroidOptions ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -233,11 +233,11 @@ public final class PhoneStateBreadcrumbsIntegration {
                     o0 = null;
                 case 3:
                     o1 = "SentryAndroidOptions is required";
-                    o0 = api.io.sentry.util.p.c(o0, o1);
+                    o0 = api.io.sentry.util.Objects.c(o0, o1);
                     o0 = bridge.Runtime.cast(o0, api.io.sentry.android.core.SentryAndroidOptions.class);
                     ((api.io.sentry.android.core.PhoneStateBreadcrumbsIntegration) self).i = o0;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o2 = ((api.io.sentry.android.core.PhoneStateBreadcrumbsIntegration) self).i;
                     i2 = ((api.io.sentry.android.core.SentryAndroidOptions) o2).isEnableSystemEventBreadcrumbs();
                     o2 = api.java.lang.Boolean.valueOf(i2);
@@ -250,14 +250,14 @@ public final class PhoneStateBreadcrumbsIntegration {
                 case 4:
                     o0 = ((api.io.sentry.android.core.PhoneStateBreadcrumbsIntegration) self).e;
                     o1 = "android.permission.READ_PHONE_STATE";
-                    i0 = api.io.sentry.android.core.internal.util.l.a(o0, o1);
+                    i0 = api.io.sentry.android.core.internal.util.Permissions.a(o0, o1);
                     if (i0 == 0) { block = 8; continue; }
                 case 5:
                     try {
-                        o0 = ((api.io.sentry.q2) arg2).getExecutorService();
+                        o0 = ((api.io.sentry.SentryOptions) arg2).getExecutorService();
                         o1 = api.io.sentry.android.core.o0.$allocate();
                         ((api.io.sentry.android.core.o0) o1).$init(self, arg1, arg2);
-                        ((api.io.sentry.Y) o0).submit(o1);
+                        ((api.io.sentry.ISentryExecutorService) o0).submit(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -266,8 +266,8 @@ public final class PhoneStateBreadcrumbsIntegration {
                     block = 8; continue;
                 case 7:
                     arg1 = caughtError;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.DEBUG;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.DEBUG;
                     o1 = "Failed to start PhoneStateBreadcrumbsIntegration on executor thread.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                 case 8:

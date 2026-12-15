@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.res;
 
-/** androidx.core.content.res.ComplexColorCompat */
+/** ComplexColorCompat.java (androidx.core.content.res.ComplexColorCompat) */
 public final class ComplexColorCompat {
     public static final String LOG_TAG = "ComplexColorCompat";
     public int mColor;
@@ -135,7 +135,7 @@ public final class ComplexColorCompat {
                     arg1 = caughtError;
                     oA1 = "ComplexColorCompat";
                     arg3 = "Failed to inflate ComplexColor.";
-                    api.io.sentry.android.core.w0.e(oA1, arg3, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA1, arg3, arg1);
                     iA0 = 0;
                     arg1 = null;
                     return arg1;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ActivityRecreator */
+/** ActivityRecreator.java (androidx.core.app.ActivityRecreator) */
 public final class ActivityRecreator {
     public static final String LOG_TAG = "ActivityRecreator";
     /** Ljava/lang/Class; */
@@ -313,7 +313,7 @@ public final class ActivityRecreator {
                 case 8:
                     oA1 = "ActivityRecreator";
                     arg3 = "Exception while fetching field values";
-                    api.io.sentry.android.core.w0.e(oA1, arg3, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA1, arg3, arg1);
                     return i0;
             }
         }

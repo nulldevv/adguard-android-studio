@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.ripple;
 
-/** com.google.android.material.ripple.RippleUtils */
+/** RippleUtils.java (com.google.android.material.ripple.RippleUtils) */
 public final class RippleUtils {
     /** [I */
     public static int[] ENABLED_PRESSED_STATE_SET;

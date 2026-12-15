@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.type;
 
-/** com.fasterxml.jackson.core.type.WritableTypeId$Inclusion */
+/** WritableTypeId.java (com.fasterxml.jackson.core.type.WritableTypeId$Inclusion) */
 public final class WritableTypeId$Inclusion {
     /** [Lcom/fasterxml/jackson/core/type/WritableTypeId$Inclusion; */
     public static Object[] $VALUES;

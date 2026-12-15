@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state;
 
-/** androidx.constraintlayout.core.state.State$Direction */
+/** State.java (androidx.constraintlayout.core.state.State$Direction) */
 public final class State$Direction {
     /** [Landroidx/constraintlayout/core/state/State$Direction; */
     public static Object[] $VALUES;

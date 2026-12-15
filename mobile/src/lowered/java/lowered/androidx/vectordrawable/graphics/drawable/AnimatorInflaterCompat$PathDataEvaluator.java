@@ -1,6 +1,6 @@
 package lowered.androidx.vectordrawable.graphics.drawable;
 
-/** androidx.vectordrawable.graphics.drawable.AnimatorInflaterCompat$PathDataEvaluator */
+/** AnimatorInflaterCompat.java (androidx.vectordrawable.graphics.drawable.AnimatorInflaterCompat$PathDataEvaluator) */
 public final class AnimatorInflaterCompat$PathDataEvaluator {
     /** [Landroidx/core/graphics/PathParser$PathDataNode; */
     public Object[] mNodeArray;

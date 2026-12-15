@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentViewModelLazyKt$viewModels$7 */
+/** FragmentViewModelLazy.kt (androidx.fragment.app.FragmentViewModelLazyKt$viewModels$7) */
 public final class FragmentViewModelLazyKt$viewModels$7 {
     /** LB6/a; */
     public Object $extrasProducer;
@@ -14,7 +14,7 @@ public final class FragmentViewModelLazyKt$viewModels$7 {
         ((api.androidx.fragment.app.FragmentViewModelLazyKt$viewModels$7) self).$owner$delegate = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -29,7 +29,7 @@ public final class FragmentViewModelLazyKt$viewModels$7 {
                     o0 = ((api.androidx.fragment.app.FragmentViewModelLazyKt$viewModels$7) self).$extrasProducer;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.B6.a) o0).invoke();
+                    o0 = ((api.B6.Functions$a) o0).invoke();
                     o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.viewmodel.CreationExtras.class);
                     if (o0 != null) { block = 8; continue; }
                 case 2:

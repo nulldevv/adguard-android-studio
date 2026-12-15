@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$c$a */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$c$a) */
 public final class HomeFragment$c$a {
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object e;
@@ -15,7 +15,7 @@ public final class HomeFragment$c$a {
         ((api.com.adguard.android.ui.fragment.HomeFragment$c$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.HomeFragment$c$a) self).j = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -35,12 +35,12 @@ public final class HomeFragment$c$a {
     public static void d(Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-        o1 = api.z.d.HideHttpsFilteringStoryClick;
+        o1 = api.z.EventName.HideHttpsFilteringStoryClick;
         o2 = ((api.com.adguard.android.ui.fragment.HomeFragment) arg1).f0();
-        ((api.M5.a) o0).a(o1, o2);
-        api.kotlin.jvm.internal.p.d(arg2);
+        ((api.M5.TelemetryViewModel) o0).a(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.d(arg2);
         api.com.adguard.android.ui.fragment.HomeFragment.X(arg1, arg2);
         api.com.adguard.android.ui.fragment.HomeFragment.Q(arg1);
         return;
@@ -55,14 +55,14 @@ public final class HomeFragment$c$a {
             switch (block) {
                 case 0:
                     arg3 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
                     arg3 = "$state";
-                    api.kotlin.jvm.internal.p.g(arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
                     arg3 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-                    o0 = api.z.d.EnableHttpsFilteringClick;
+                    o0 = api.z.EventName.EnableHttpsFilteringClick;
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment) arg1).f0();
-                    ((api.M5.a) arg3).a(o0, o1);
-                    iA2 = ((api.J.l) arg2).d();
+                    ((api.M5.TelemetryViewModel) arg3).a(o0, o1);
+                    iA2 = ((api.J.HttpsFilteringState) arg2).getCertificateInstalled();
                     if (iA2 != 0) { block = 2; continue; }
                 case 1:
                     o0 = api.com.adguard.android.ui.activity.HttpsCaActivationActivity.x;
@@ -77,12 +77,12 @@ public final class HomeFragment$c$a {
                     api.com.adguard.android.ui.activity.HttpsCaActivationActivity$a.d(o0, o1, i2, o3, i4, o5);
                     block = 4; continue;
                 case 2:
-                    iA1 = ((api.J.l) arg2).f();
+                    iA1 = ((api.J.HttpsFilteringState) arg2).getHttpsFilteringEnabled();
                     if (iA1 != 0) { block = 4; continue; }
                 case 3:
                     arg1 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
                     iA1 = 1;
-                    ((api.I2.G) arg1).C0(iA1);
+                    ((api.I2.HomeViewModel) arg1).C0(iA1);
                 case 4:
                     return;
             }
@@ -94,11 +94,11 @@ public final class HomeFragment$c$a {
         Object o0 = null, o1 = null;
         int i0 = 0, i2 = 0, iA1 = 0, iA2 = 0, iA3 = 0;
         o0 = "$this$null";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = "view";
-        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
         arg1 = "<anonymous parameter 1>";
-        api.kotlin.jvm.internal.p.g(arg3, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
         arg1 = ((api.android.view.View) arg2).getContext();
         iA3 = api.e.e.l0;
         i0 = api.e.f.m9;
@@ -117,8 +117,8 @@ public final class HomeFragment$c$a {
         arg1 = ((api.android.view.View) arg2).findViewById(iA1);
         arg3 = ((api.com.adguard.android.ui.fragment.HomeFragment$c$a) self).e;
         arg1 = bridge.Runtime.cast(arg1, api.android.widget.TextView.class);
-        api.kotlin.jvm.internal.p.d(arg1);
-        api.W4.r.c(arg1);
+        api.kotlin.jvm.internal.Intrinsics.d(arg1);
+        api.W4.VisibilityExtensions.c(arg1);
         o0 = api.P1.o.$allocate();
         ((api.P1.o) o0).$init(arg3);
         ((api.android.view.View) arg1).setOnClickListener(o0);
@@ -135,11 +135,11 @@ public final class HomeFragment$c$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.HomeFragment$c$a) self).c(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

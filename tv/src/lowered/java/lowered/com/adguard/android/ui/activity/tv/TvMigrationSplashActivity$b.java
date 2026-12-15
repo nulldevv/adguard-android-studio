@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity.tv;
 
-/** com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$b */
+/** TvMigrationSplashActivity.kt (com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$b) */
 public final class TvMigrationSplashActivity$b {
     /** Lu6/a; */
     public static Object $ENTRIES;
@@ -45,7 +45,7 @@ public final class TvMigrationSplashActivity$b {
         api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$b.Success = o0;
         o0 = api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$b.$values();
         api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$b.$VALUES = o0;
-        o0 = api.u6.b.a(o0);
+        o0 = api.u6.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$b.$ENTRIES = o0;
         return;
     }

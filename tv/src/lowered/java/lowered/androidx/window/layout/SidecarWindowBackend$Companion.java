@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SidecarWindowBackend$Companion */
+/** SidecarWindowBackend.kt (androidx.window.layout.SidecarWindowBackend$Companion) */
 public final class SidecarWindowBackend$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class SidecarWindowBackend$Companion {
     }
 
     /** getInstance(Landroid/content/Context;)Landroidx/window/layout/SidecarWindowBackend; */
-    public static Object getInstance(Object self, Object arg1) throws Throwable {
+    public static Object getInstance(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -24,7 +24,7 @@ public final class SidecarWindowBackend$Companion {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     o0 = api.androidx.window.layout.SidecarWindowBackend.access$getGlobalInstance$cp();
                     if (o0 != null) { block = 8; continue; }
                 case 1:
@@ -41,9 +41,9 @@ public final class SidecarWindowBackend$Companion {
                 case 3:
                     try {
                         o1 = api.androidx.window.layout.SidecarWindowBackend.Companion;
-                        arg1 = ((api.androidx.window.layout.SidecarWindowBackend$Companion) o1).initAndVerifyExtension(arg1);
+                        context = ((api.androidx.window.layout.SidecarWindowBackend$Companion) o1).initAndVerifyExtension(context);
                         o1 = api.androidx.window.layout.SidecarWindowBackend.$allocate();
-                        ((api.androidx.window.layout.SidecarWindowBackend) o1).$init(arg1);
+                        ((api.androidx.window.layout.SidecarWindowBackend) o1).$init(context);
                         api.androidx.window.layout.SidecarWindowBackend.access$setGlobalInstance$cp(o1);
                         block = 5; continue;
                     } catch (Throwable error) {
@@ -52,7 +52,7 @@ public final class SidecarWindowBackend$Companion {
                     }
                 case 4:
                     try {
-                        arg1 = caughtError;
+                        context = caughtError;
                         block = 7; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -60,7 +60,7 @@ public final class SidecarWindowBackend$Companion {
                     }
                 case 5:
                     try {
-                        arg1 = api.m6.E.a;
+                        context = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -70,17 +70,17 @@ public final class SidecarWindowBackend$Companion {
                     block = 8; continue;
                 case 7:
                     ((api.java.util.concurrent.locks.Lock) o0).unlock();
-                    throw (Throwable) arg1;
+                    throw (Throwable) context;
                 case 8:
-                    arg1 = api.androidx.window.layout.SidecarWindowBackend.access$getGlobalInstance$cp();
-                    api.kotlin.jvm.internal.p.c(arg1);
-                    return arg1;
+                    context = api.androidx.window.layout.SidecarWindowBackend.access$getGlobalInstance$cp();
+                    api.kotlin.jvm.internal.Intrinsics.c(context);
+                    return context;
             }
         }
     }
 
     /** initAndVerifyExtension(Landroid/content/Context;)Landroidx/window/layout/ExtensionInterfaceCompat; */
-    public static Object initAndVerifyExtension(Object self, Object arg1) throws Throwable {
+    public static Object initAndVerifyExtension(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -89,7 +89,7 @@ public final class SidecarWindowBackend$Companion {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     i0 = 0;
                     o0 = null;
                 case 1:
@@ -105,7 +105,7 @@ public final class SidecarWindowBackend$Companion {
                 case 2:
                     try {
                         o1 = api.androidx.window.layout.SidecarCompat.$allocate();
-                        ((api.androidx.window.layout.SidecarCompat) o1).$init(arg1);
+                        ((api.androidx.window.layout.SidecarCompat) o1).$init(context);
                         iA1 = ((api.androidx.window.layout.SidecarCompat) o1).validateExtensionInterface();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -124,7 +124,7 @@ public final class SidecarWindowBackend$Companion {
     }
 
     /** isSidecarVersionSupported(Landroidx/window/core/Version;)Z */
-    public static int isSidecarVersionSupported(Object self, Object arg1) throws Throwable {
+    public static int isSidecarVersionSupported(Object self, Object sidecarVersion) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -133,13 +133,13 @@ public final class SidecarWindowBackend$Companion {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != null) { block = 2; continue; }
+                    if (sidecarVersion != null) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
                     o1 = api.androidx.window.core.Version.Companion;
                     o1 = ((api.androidx.window.core.Version$Companion) o1).getVERSION_0_1();
-                    iA1 = ((api.androidx.window.core.Version) arg1).compareTo(o1);
+                    iA1 = ((api.androidx.window.core.Version) sidecarVersion).compareTo(o1);
                     if (iA1 < 0) { block = 4; continue; }
                 case 3:
                     i0 = 1;

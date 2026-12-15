@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.shadow;
 
-/** com.google.android.material.shadow.ShadowDrawableWrapper */
+/** ShadowDrawableWrapper.java (com.google.android.material.shadow.ShadowDrawableWrapper) */
 public final class ShadowDrawableWrapper {
     public static final double COS_45 = 0x0.0p+0d;
     public static final float SHADOW_BOTTOM_SCALE = 0x1.0000000000000p+0f;

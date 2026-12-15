@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.BaseNodeDeserializer */
+/** JsonNodeDeserializer.java (com.fasterxml.jackson.databind.deser.std.BaseNodeDeserializer) */
 public final class BaseNodeDeserializer {
     /** Ljava/lang/Boolean; */
     public Object _supportsUpdates;

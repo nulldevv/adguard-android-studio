@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.MaterialAutoCompleteTextView$MaterialArrayAdapter */
+/** MaterialAutoCompleteTextView.java (com.google.android.material.textfield.MaterialAutoCompleteTextView$MaterialArrayAdapter) */
 public final class MaterialAutoCompleteTextView$MaterialArrayAdapter {
     /** Landroid/content/res/ColorStateList; */
     public Object pressedRippleColor;

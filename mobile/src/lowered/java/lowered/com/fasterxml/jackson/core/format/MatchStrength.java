@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.format;
 
-/** com.fasterxml.jackson.core.format.MatchStrength */
+/** MatchStrength.java (com.fasterxml.jackson.core.format.MatchStrength) */
 public final class MatchStrength {
     /** [Lcom/fasterxml/jackson/core/format/MatchStrength; */
     public static Object[] $VALUES;

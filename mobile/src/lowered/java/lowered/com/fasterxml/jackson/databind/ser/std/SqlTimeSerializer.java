@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.SqlTimeSerializer */
+/** SqlTimeSerializer.java (com.fasterxml.jackson.databind.ser.std.SqlTimeSerializer) */
 public final class SqlTimeSerializer {
 
     /** <init>()V */

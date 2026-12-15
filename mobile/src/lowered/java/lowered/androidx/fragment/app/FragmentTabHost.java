@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentTabHost */
+/** FragmentTabHost.java (androidx.fragment.app.FragmentTabHost) */
 public final class FragmentTabHost {
     public boolean mAttached;
     public int mContainerId;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.MapperFeature */
+/** MapperFeature.java (com.fasterxml.jackson.databind.MapperFeature) */
 public final class MapperFeature {
     /** [Lcom/fasterxml/jackson/databind/MapperFeature; */
     public static Object[] $VALUES;

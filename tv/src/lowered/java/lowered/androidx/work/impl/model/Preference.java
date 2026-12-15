@@ -1,24 +1,24 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.Preference */
+/** Preference.kt (androidx.work.impl.model.Preference) */
 public final class Preference {
     public String key;
     /** Ljava/lang/Long; */
     public Object value;
 
     /** <init>(Ljava/lang/String;Ljava/lang/Long;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object key, Object value) throws Throwable {
         Object o0 = null;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.impl.model.Preference) self).key = arg1;
-        ((api.androidx.work.impl.model.Preference) self).value = arg2;
+        ((api.androidx.work.impl.model.Preference) self).key = key;
+        ((api.androidx.work.impl.model.Preference) self).value = value;
         return;
     }
 
     /** <init>(Ljava/lang/String;Z)V */
-    public static void initialize$2(Object self, Object arg1, int arg2) throws Throwable {
+    public static void initialize$2(Object self, Object key, int value) throws Throwable {
         Object o0 = null, oA2 = null;
         long l0 = 0L;
         int block = 0;
@@ -26,8 +26,8 @@ public final class Preference {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    if (arg2 == 0) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
+                    if (value == 0) { block = 2; continue; }
                 case 1:
                     l0 = 1L;
                     block = 3; continue;
@@ -35,7 +35,7 @@ public final class Preference {
                     l0 = 0L;
                 case 3:
                     oA2 = api.java.lang.Long.valueOf(l0);
-                    ((api.androidx.work.impl.model.Preference) self).$init(arg1, oA2);
+                    ((api.androidx.work.impl.model.Preference) self).$init(key, oA2);
                     return;
             }
         }
@@ -79,17 +79,17 @@ public final class Preference {
     }
 
     /** copy(Ljava/lang/String;Ljava/lang/Long;)Landroidx/work/impl/model/Preference; */
-    public static Object copy(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object copy(Object self, Object key, Object value) throws Throwable {
         Object o0 = null;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         o0 = api.androidx.work.impl.model.Preference.$allocate();
-        ((api.androidx.work.impl.model.Preference) o0).$init(arg1, arg2);
+        ((api.androidx.work.impl.model.Preference) o0).$init(key, value);
         return o0;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -97,28 +97,28 @@ public final class Preference {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.work.impl.model.Preference ? 1 : 0);
+                    i1 = (other instanceof api.androidx.work.impl.model.Preference ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     return i2;
                 case 4:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.work.impl.model.Preference.class);
+                    other = bridge.Runtime.cast(other, api.androidx.work.impl.model.Preference.class);
                     o1 = ((api.androidx.work.impl.model.Preference) self).key;
-                    o3 = ((api.androidx.work.impl.model.Preference) arg1).key;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    o3 = ((api.androidx.work.impl.model.Preference) other).key;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o3);
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
                     o1 = ((api.androidx.work.impl.model.Preference) self).value;
-                    arg1 = ((api.androidx.work.impl.model.Preference) arg1).value;
-                    iA1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    other = ((api.androidx.work.impl.model.Preference) other).value;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o1, other);
                     if (iA1 != 0) { block = 8; continue; }
                 case 7:
                     return i2;

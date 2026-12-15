@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ext;
 
-/** com.fasterxml.jackson.databind.ext.SqlBlobSerializer */
+/** SqlBlobSerializer.java (com.fasterxml.jackson.databind.ext.SqlBlobSerializer) */
 public final class SqlBlobSerializer {
 
     /** <init>()V */

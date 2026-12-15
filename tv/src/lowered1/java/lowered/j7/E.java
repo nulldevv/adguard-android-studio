@@ -1,6 +1,6 @@
 package lowered.j7;
 
-/** j7.E */
+/** typeSignatureMapping.kt (j7.E) */
 public final class E {
 
     /** a(Lj7/p;Ljava/lang/Object;Z)Ljava/lang/Object; */
@@ -11,9 +11,9 @@ public final class E {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "possiblyPrimitiveType";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     if (arg3 == 0) { block = 2; continue; }
                 case 1:
                     arg2 = ((api.j7.p) arg1).e(arg2);
@@ -32,26 +32,26 @@ public final class E {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "type";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "typeFactory";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "mode";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
-                    o0 = ((api.M7.o) arg1).n(arg2);
-                    i1 = ((api.M7.o) arg1).Y(o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
+                    o0 = ((api.M7.TypeSystemContext$o) arg1).n(arg2);
+                    i1 = ((api.M7.TypeSystemContext$o) arg1).Y(o0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 2; continue; }
                 case 1:
                     return o2;
                 case 2:
-                    o1 = ((api.I7.r0) arg1).i0(o0);
+                    o1 = ((api.I7.TypeSystemCommonBackendContext) arg1).i0(o0);
                     if (o1 == null) { block = 9; continue; }
                 case 3:
                     arg4 = ((api.j7.p) arg3).b(o1);
-                    i0 = ((api.M7.o) arg1).c0(arg2);
+                    i0 = ((api.M7.TypeSystemContext$o) arg1).c0(arg2);
                     if (i0 != 0) { block = 7; continue; }
                 case 4:
                     iA0 = api.i7.s.c(arg1, arg2);
@@ -68,39 +68,39 @@ public final class E {
                     arg1 = api.j7.E.a(arg3, arg4, iA0);
                     return arg1;
                 case 9:
-                    arg2 = ((api.I7.r0) arg1).o0(o0);
+                    arg2 = ((api.I7.TypeSystemCommonBackendContext) arg1).o0(o0);
                     if (arg2 == null) { block = 11; continue; }
                 case 10:
                     arg1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) arg1).$init();
                     iA3 = 91;
                     ((api.java.lang.StringBuilder) arg1).append$2(iA3);
-                    arg2 = api.z7.e.get$2(arg2);
-                    arg2 = ((api.z7.e) arg2).getDesc();
+                    arg2 = api.z7.JvmPrimitiveType.get$2(arg2);
+                    arg2 = ((api.z7.JvmPrimitiveType) arg2).getDesc();
                     ((api.java.lang.StringBuilder) arg1).append(arg2);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     arg1 = ((api.j7.p) arg3).c(arg1);
                     return arg1;
                 case 11:
-                    iA1 = ((api.I7.r0) arg1).p0(o0);
+                    iA1 = ((api.I7.TypeSystemCommonBackendContext) arg1).p0(o0);
                     if (iA1 == 0) { block = 25; continue; }
                 case 12:
-                    arg1 = ((api.I7.r0) arg1).C0(o0);
+                    arg1 = ((api.I7.TypeSystemCommonBackendContext) arg1).C0(o0);
                     if (arg1 == null) { block = 14; continue; }
                 case 13:
-                    arg2 = api.Q6.c.a;
-                    arg1 = ((api.Q6.c) arg2).n(arg1);
+                    arg2 = api.Q6.JavaToKotlinClassMap.a;
+                    arg1 = ((api.Q6.JavaToKotlinClassMap) arg2).n(arg1);
                     block = 15; continue;
                 case 14:
                     arg1 = o2;
                 case 15:
                     if (arg1 == null) { block = 25; continue; }
                 case 16:
-                    iA1 = ((api.j7.D) arg4).a();
+                    iA1 = ((api.j7.TypeMappingMode) arg4).a();
                     if (iA1 != 0) { block = 24; continue; }
                 case 17:
-                    arg2 = api.Q6.c.a;
-                    arg2 = ((api.Q6.c) arg2).i();
+                    arg2 = api.Q6.JavaToKotlinClassMap.a;
+                    arg2 = ((api.Q6.JavaToKotlinClassMap) arg2).i();
                     iA3 = (arg2 instanceof api.java.util.Collection ? 1 : 0);
                     if (iA3 == 0) { block = 20; continue; }
                 case 18:
@@ -115,17 +115,17 @@ public final class E {
                     if (iA3 == 0) { block = 24; continue; }
                 case 22:
                     arg4 = ((api.java.util.Iterator) arg2).next();
-                    arg4 = bridge.Runtime.cast(arg4, api.Q6.c$a.class);
-                    arg4 = ((api.Q6.c$a) arg4).d();
-                    iA3 = api.kotlin.jvm.internal.p.a(arg4, arg1);
+                    arg4 = bridge.Runtime.cast(arg4, api.Q6.JavaToKotlinClassMap$a.class);
+                    arg4 = ((api.Q6.JavaToKotlinClassMap$a) arg4).d();
+                    iA3 = api.kotlin.jvm.internal.Intrinsics.a(arg4, arg1);
                     if (iA3 == 0) { block = 21; continue; }
                 case 23:
                     return o2;
                 case 24:
-                    arg1 = api.z7.d.b(arg1);
-                    arg1 = ((api.z7.d) arg1).f();
+                    arg1 = api.z7.JvmClassName.b(arg1);
+                    arg1 = ((api.z7.JvmClassName) arg1).f();
                     arg2 = "getInternalName(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
                     arg1 = ((api.j7.p) arg3).d(arg1);
                     return arg1;
                 case 25:

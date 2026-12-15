@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.MetadataRepo */
+/** MetadataRepo.java (androidx.emoji2.text.MetadataRepo) */
 public final class MetadataRepo {
     public static final int DEFAULT_ROOT_SIZE = 1024;
     public static final String S_TRACE_CREATE_REPO = "EmojiCompat.MetadataRepo.create";

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView$InspectionCompanion */
+/** AppCompatMultiAutoCompleteTextView$InspectionCompanion.java (androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView$InspectionCompanion) */
 public final class AppCompatMultiAutoCompleteTextView$InspectionCompanion {
     public int mBackgroundTintId;
     public int mBackgroundTintModeId;

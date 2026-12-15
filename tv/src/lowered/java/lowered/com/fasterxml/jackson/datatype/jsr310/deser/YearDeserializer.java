@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.YearDeserializer */
+/** YearDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.YearDeserializer) */
 public final class YearDeserializer {
     /** Lcom/fasterxml/jackson/datatype/jsr310/deser/YearDeserializer; */
     public static Object INSTANCE;

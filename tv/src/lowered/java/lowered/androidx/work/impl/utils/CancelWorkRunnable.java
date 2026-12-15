@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.CancelWorkRunnable */
+/** CancelWorkRunnable.java (androidx.work.impl.utils.CancelWorkRunnable) */
 public abstract class CancelWorkRunnable {
     /** Landroidx/work/impl/OperationImpl; */
     public Object mOperation;

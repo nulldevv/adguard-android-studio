@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core;
 
-/** androidx.constraintlayout.core.LinearSystem */
+/** LinearSystem.java (androidx.constraintlayout.core.LinearSystem) */
 public final class LinearSystem {
     public static long ARRAY_ROW_CREATION;
     public static final boolean DEBUG = false;

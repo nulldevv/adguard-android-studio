@@ -1,21 +1,21 @@
 package lowered.com.adguard.android.ui.activity.tv;
 
-/** com.adguard.android.ui.activity.tv.TvMainActivity */
+/** TvMainActivity.kt (com.adguard.android.ui.activity.tv.TvMainActivity) */
 public final class TvMainActivity {
     /** Lcom/adguard/android/ui/activity/tv/TvMainActivity$a; */
     public static Object A;
     /** Ljava/util/Set; */
     public static Object B;
     /** Landroidx/drawerlayout/widget/DrawerLayout; */
-    public Object v;
+    public Object navDrawer;
     /** Lcom/adguard/mobile/multikit/common/ui/view/tv/TvNavigationDrawerView; */
-    public Object w;
+    public Object navigationView;
     /** Landroidx/constraintlayout/widget/ConstraintLayout; */
-    public Object x;
+    public Object mainSideBar;
     /** Lm6/g; */
-    public Object y;
+    public Object settingsManager;
     /** Landroid/view/View; */
-    public Object z;
+    public Object lastFocusedView;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -46,14 +46,14 @@ public final class TvMainActivity {
         int i0 = 0, i1 = 0;
         i0 = api.e.g.z;
         i1 = api.e.e.X0;
-        ((api.W3.f) self).$init(i0, i1);
+        ((api.W3.NavigationFragmentActivity) self).$init(i0, i1);
         o0 = api.y2.d.a;
         o0 = api.com.adguard.android.ui.activity.tv.TvMainActivity$i.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.activity.tv.TvMainActivity$i) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).y = o0;
+        ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).settingsManager = o0;
         return;
     }
 
@@ -72,29 +72,29 @@ public final class TvMainActivity {
     /** L(Lcom/adguard/android/ui/activity/tv/TvMainActivity;Landroid/view/View;)V */
     public static void L(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
         ((api.com.adguard.android.ui.activity.tv.TvMainActivity) arg1).X();
         return;
     }
 
     /** M(Lcom/adguard/android/ui/activity/tv/TvMainActivity;)Landroidx/constraintlayout/widget/ConstraintLayout; */
     public static Object M(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) arg1).x;
+        arg1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) arg1).mainSideBar;
         return arg1;
     }
 
     /** N(Lcom/adguard/android/ui/activity/tv/TvMainActivity;)Landroidx/navigation/NavController; */
     public static Object N(Object arg1) throws Throwable {
-        arg1 = ((api.W3.f) arg1).D();
+        arg1 = ((api.W3.NavigationFragmentActivity) arg1).getNavController();
         return arg1;
     }
 
     /** Q()LU0/a; */
-    public static Object Q(Object self) throws Throwable {
+    public static Object getSettingsManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).y;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.U0.a.class);
+        o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).settingsManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.U0.SettingsManager.class);
         return o0;
     }
 
@@ -126,7 +126,7 @@ public final class TvMainActivity {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg2 == null) { block = 4; continue; }
                 case 1:
                     if (arg3 == null) { block = 4; continue; }
@@ -135,7 +135,7 @@ public final class TvMainActivity {
                     i0 = api.e.e.u1;
                     if (iA2 != i0) { block = 4; continue; }
                 case 3:
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) arg1).z = arg2;
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) arg1).lastFocusedView = arg2;
                     ((api.com.adguard.android.ui.activity.tv.TvMainActivity) arg1).X();
                 case 4:
                     return;
@@ -151,7 +151,7 @@ public final class TvMainActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 3; continue; }
@@ -163,7 +163,7 @@ public final class TvMainActivity {
                 case 2:
                     i1 = i2;
                 case 3:
-                    o0 = ((api.W3.f) self).D();
+                    o0 = ((api.W3.NavigationFragmentActivity) self).getNavController();
                     if (o0 == null) { block = 6; continue; }
                 case 4:
                     o0 = ((api.androidx.navigation.NavController) o0).getCurrentDestination();
@@ -191,7 +191,7 @@ public final class TvMainActivity {
                 case 12:
                     if (i1 == 0) { block = 15; continue; }
                 case 13:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).w;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navigationView;
                     if (o0 == null) { block = 20; continue; }
                 case 14:
                     ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView) o0).P();
@@ -201,17 +201,17 @@ public final class TvMainActivity {
                     i0 = api.n6.q.b0(o1, o0);
                     if (i0 == 0) { block = 19; continue; }
                 case 16:
-                    i0 = ((api.W3.f) self).A();
+                    i0 = ((api.W3.NavigationFragmentActivity) self).A();
                     if (i0 == 0) { block = 18; continue; }
                 case 17:
                     return;
                 case 18:
                     o0 = ((api.android.app.Activity) self).getCurrentFocus();
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).z = o0;
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).lastFocusedView = o0;
                     ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).X();
                     block = 20; continue;
                 case 19:
-                    ((api.W3.f) self).$parent$E();
+                    ((api.W3.NavigationFragmentActivity) self).$parent$E();
                 case 20:
                     return;
             }
@@ -226,20 +226,20 @@ public final class TvMainActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     i1 = 0x800003;
                     ((api.androidx.drawerlayout.widget.DrawerLayout) o0).closeDrawer(i1);
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).z;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).lastFocusedView;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     ((api.android.view.View) o0).requestFocus();
                 case 4:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).z = o0;
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).lastFocusedView = o0;
                     return;
             }
         }
@@ -254,18 +254,18 @@ public final class TvMainActivity {
             switch (block) {
                 case 0:
                     o0 = self;
-                    o7 = api.s4.e.$allocate();
+                    o7 = api.s4.TvNavigationTopViewItem.$allocate();
                     i2 = api.e.j.c;
                     i1 = api.e.j.y2;
                     o3 = api.java.lang.Integer.valueOf(i1);
-                    o1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).Q();
-                    o1 = ((api.U0.a) o1).M();
+                    o1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).getSettingsManager();
+                    o1 = ((api.U0.SettingsManager) o1).M();
                     if (o1 == null) { block = 3; continue; }
                 case 1:
                     o4 = api.java.util.Locale.ROOT;
                     o1 = ((api.java.lang.String) o1).toLowerCase(o4);
                     o4 = "toLowerCase(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o4);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o4);
                 case 2:
                     o4 = o1;
                     block = 4; continue;
@@ -277,9 +277,9 @@ public final class TvMainActivity {
                     i5 = api.e.d.a;
                     o6 = api.com.adguard.android.ui.activity.tv.TvMainActivity$g.e;
                     o1 = o7;
-                    ((api.s4.e) o1).$init(i2, o3, o4, i5, o6);
+                    ((api.s4.TvNavigationTopViewItem) o1).$init(i2, o3, o4, i5, o6);
                     o1 = api.n6.q.e(o7);
-                    o8 = api.s4.f.$allocate();
+                    o8 = api.s4.TvNavigationViewItem.$allocate();
                     i3 = api.e.j.z2;
                     i5 = api.e.d.v;
                     i2 = api.e.e.T1;
@@ -289,8 +289,8 @@ public final class TvMainActivity {
                     i4 = 0;
                     o4 = null;
                     o2 = o8;
-                    ((api.s4.f) o2).$init(i3, o4, i5, o6, o7);
-                    o2 = api.s4.f.$allocate();
+                    ((api.s4.TvNavigationViewItem) o2).$init(i3, o4, i5, o6, o7);
+                    o2 = api.s4.TvNavigationViewItem.$allocate();
                     i10 = api.e.j.G2;
                     i12 = api.e.d.w;
                     i3 = api.e.e.V1;
@@ -300,8 +300,8 @@ public final class TvMainActivity {
                     i11 = 0;
                     o11 = null;
                     o9 = o2;
-                    ((api.s4.f) o9).$init(i10, o11, i12, o13, o14);
-                    o3 = api.s4.f.$allocate();
+                    ((api.s4.TvNavigationViewItem) o9).$init(i10, o11, i12, o13, o14);
+                    o3 = api.s4.TvNavigationViewItem.$allocate();
                     i16 = api.e.j.c2;
                     i18 = api.e.d.u;
                     i4 = api.e.e.S1;
@@ -312,8 +312,8 @@ public final class TvMainActivity {
                     o17 = null;
                     o15 = o3;
                     o20 = o4;
-                    ((api.s4.f) o15).$init(i16, o17, i18, o19, o20);
-                    o4 = api.s4.f.$allocate();
+                    ((api.s4.TvNavigationViewItem) o15).$init(i16, o17, i18, o19, o20);
+                    o4 = api.s4.TvNavigationViewItem.$allocate();
                     i10 = api.e.j.r4;
                     i12 = api.e.d.y;
                     o14 = api.com.adguard.android.ui.activity.tv.TvMainActivity$f.$allocate();
@@ -321,10 +321,10 @@ public final class TvMainActivity {
                     i13 = 0;
                     o13 = null;
                     o9 = o4;
-                    ((api.s4.f) o9).$init(i10, o11, i12, o13, o14);
-                    o2 = new api.s4.f[] {(api.s4.f) o8, (api.s4.f) o2, (api.s4.f) o3, (api.s4.f) o4};
+                    ((api.s4.TvNavigationViewItem) o9).$init(i10, o11, i12, o13, o14);
+                    o2 = new api.s4.TvNavigationViewItem[] {(api.s4.TvNavigationViewItem) o8, (api.s4.TvNavigationViewItem) o2, (api.s4.TvNavigationViewItem) o3, (api.s4.TvNavigationViewItem) o4};
                     o2 = api.n6.q.p(o2);
-                    o9 = api.s4.f.$allocate();
+                    o9 = api.s4.TvNavigationViewItem.$allocate();
                     i4 = api.e.j.q4;
                     i6 = api.e.d.x;
                     i3 = api.e.e.W1;
@@ -334,17 +334,17 @@ public final class TvMainActivity {
                     i5 = 0;
                     o5 = null;
                     o3 = o9;
-                    ((api.s4.f) o3).$init(i4, o5, i6, o7, o8);
+                    ((api.s4.TvNavigationViewItem) o3).$init(i4, o5, i6, o7, o8);
                     o3 = api.n6.q.e(o9);
-                    o4 = api.m6.s.$allocate();
-                    ((api.m6.s) o4).$init(o1, o2, o3);
+                    o4 = api.m6.Tuples$s.$allocate();
+                    ((api.m6.Tuples$s) o4).$init(o1, o2, o3);
                     return o4;
             }
         }
     }
 
     /** R(Landroid/content/Intent;)V */
-    public static void R(Object self, Object arg1) throws Throwable {
+    public static void R(Object self, Object intent) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -352,14 +352,14 @@ public final class TvMainActivity {
             switch (block) {
                 case 0:
                     o0 = "navigate to tv dns servers";
-                    i0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).S(o0, arg1);
+                    i0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).S(o0, intent);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).W();
                     block = 4; continue;
                 case 2:
                     o0 = "navigate to tv about license";
-                    iA1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).S(o0, arg1);
+                    iA1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).S(o0, intent);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).V();
@@ -370,39 +370,39 @@ public final class TvMainActivity {
     }
 
     /** S(Ljava/lang/String;Landroid/content/Intent;)Z */
-    public static int S(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int S(Object self, Object extra, Object intent) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         i0 = 0;
         o0 = null;
-        i0 = ((api.android.content.Intent) arg2).getBooleanExtra(arg1, i0);
-        ((api.android.content.Intent) arg2).removeExtra(arg1);
+        i0 = ((api.android.content.Intent) intent).getBooleanExtra(extra, i0);
+        ((api.android.content.Intent) intent).removeExtra(extra);
         return i0;
     }
 
     /** T(ILandroid/os/Bundle;)V */
-    public static void T(Object self, int arg1, Object arg2) throws Throwable {
+    public static void T(Object self, int navigateId, Object bundle) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.W3.f) self).D();
+                    o0 = ((api.W3.NavigationFragmentActivity) self).getNavController();
                     if (o0 == null) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavController) o0).getCurrentDestination();
                     if (o0 == null) { block = 4; continue; }
                 case 2:
                     i0 = ((api.androidx.navigation.NavDestination) o0).getId();
-                    if (i0 != arg1) { block = 4; continue; }
+                    if (i0 != navigateId) { block = 4; continue; }
                 case 3:
                     block = 6; continue;
                 case 4:
-                    o0 = ((api.W3.f) self).D();
+                    o0 = ((api.W3.NavigationFragmentActivity) self).getNavController();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
-                    ((api.androidx.navigation.NavController) o0).navigate(arg1, arg2);
+                    ((api.androidx.navigation.NavController) o0).navigate(navigateId, bundle);
                 case 6:
                     return;
             }
@@ -431,7 +431,7 @@ public final class TvMainActivity {
         o2 = "tv-add-dns-server";
         i3 = 1;
         ((api.android.os.BaseBundle) o1).putBoolean(o2, i3);
-        o2 = api.m6.E.a;
+        o2 = api.m6.Unit.a;
         ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).T(i0, o1);
         return;
     }
@@ -444,13 +444,13 @@ public final class TvMainActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     i1 = 0x800003;
                     ((api.androidx.drawerlayout.widget.DrawerLayout) o0).openDrawer(i1);
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).w;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navigationView;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView) o0).O();
@@ -467,7 +467,7 @@ public final class TvMainActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = api.com.adguard.android.ui.activity.tv.TvMainActivity$h.$allocate();
@@ -480,83 +480,83 @@ public final class TvMainActivity {
     }
 
     /** Z(Landroid/view/View;)V */
-    public static void Z(Object self, Object arg1) throws Throwable {
+    public static void Z(Object self, Object rootView) throws Throwable {
         Object o0 = null;
-        arg1 = ((api.android.view.View) arg1).getViewTreeObserver();
+        rootView = ((api.android.view.View) rootView).getViewTreeObserver();
         o0 = api.E1.e.$allocate();
         ((api.E1.e) o0).$init(self);
-        ((api.android.view.ViewTreeObserver) arg1).addOnGlobalFocusChangeListener(o0);
+        ((api.android.view.ViewTreeObserver) rootView).addOnGlobalFocusChangeListener(o0);
         return;
     }
 
     /** k(Landroid/os/Bundle;)V */
-    public static void k(Object self, Object arg1) throws Throwable {
+    public static void k(Object self, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i3 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.Q3.d) self).$parent$k(arg1);
+                    ((api.Q3.SymbioticActivity) self).$parent$k(savedInstanceState);
                     iA1 = api.e.f.c;
-                    ((api.Q3.d) self).setContentView(iA1);
+                    ((api.Q3.SymbioticActivity) self).setContentView(iA1);
                     iA1 = api.e.e.Z0;
-                    arg1 = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView.class);
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).w = arg1;
+                    savedInstanceState = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView.class);
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navigationView = savedInstanceState;
                     iA1 = api.e.e.q0;
-                    arg1 = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.drawerlayout.widget.DrawerLayout.class);
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v = arg1;
+                    savedInstanceState = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.androidx.drawerlayout.widget.DrawerLayout.class);
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer = savedInstanceState;
                     iA1 = api.e.e.u1;
-                    arg1 = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.constraintlayout.widget.ConstraintLayout.class);
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).x = arg1;
-                    arg1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).P();
-                    o0 = ((api.m6.s) arg1).a();
+                    savedInstanceState = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.androidx.constraintlayout.widget.ConstraintLayout.class);
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).mainSideBar = savedInstanceState;
+                    savedInstanceState = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).P();
+                    o0 = ((api.m6.Tuples$s) savedInstanceState).a();
                     o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
-                    o1 = ((api.m6.s) arg1).b();
+                    o1 = ((api.m6.Tuples$s) savedInstanceState).b();
                     o1 = bridge.Runtime.cast(o1, api.java.util.List.class);
-                    arg1 = ((api.m6.s) arg1).c();
-                    arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
-                    o2 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
+                    savedInstanceState = ((api.m6.Tuples$s) savedInstanceState).c();
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.java.util.List.class);
+                    o2 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
                     if (o2 == null) { block = 2; continue; }
                 case 1:
                     i3 = api.e.b.k;
-                    i3 = api.B2.c.a(self, i3);
+                    i3 = api.B2.ColorExtensions.a(self, i3);
                     ((api.androidx.drawerlayout.widget.DrawerLayout) o2).setScrimColor(i3);
                 case 2:
-                    o2 = ((api.W3.f) self).D();
+                    o2 = ((api.W3.NavigationFragmentActivity) self).getNavController();
                     if (o2 == null) { block = 5; continue; }
                 case 3:
-                    o3 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).w;
+                    o3 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navigationView;
                     if (o3 == null) { block = 5; continue; }
                 case 4:
                     ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView) o3).setupWithNavController(o2);
                 case 5:
-                    o2 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).w;
+                    o2 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navigationView;
                     if (o2 == null) { block = 7; continue; }
                 case 6:
-                    o3 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView) o2).Q(o0, o1, arg1, o3);
+                    o3 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView) o2).Q(o0, o1, savedInstanceState, o3);
                 case 7:
-                    arg1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).x;
-                    if (arg1 == null) { block = 9; continue; }
+                    savedInstanceState = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).mainSideBar;
+                    if (savedInstanceState == null) { block = 9; continue; }
                 case 8:
                     o0 = api.E1.d.$allocate();
                     ((api.E1.d) o0).$init(self);
-                    ((api.android.view.View) arg1).setOnClickListener(o0);
+                    ((api.android.view.View) savedInstanceState).setOnClickListener(o0);
                 case 9:
                     ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).Y();
                     iA1 = 0x1020002;
-                    arg1 = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
+                    savedInstanceState = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
                     o0 = "findViewById(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).Z(arg1);
-                    arg1 = ((api.android.app.Activity) self).getIntent();
-                    if (arg1 == null) { block = 11; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.e(savedInstanceState, o0);
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).Z(savedInstanceState);
+                    savedInstanceState = ((api.android.app.Activity) self).getIntent();
+                    if (savedInstanceState == null) { block = 11; continue; }
                 case 10:
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).R(arg1);
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).R(savedInstanceState);
                 case 11:
                     return;
             }
@@ -564,15 +564,15 @@ public final class TvMainActivity {
     }
 
     /** l(Landroid/content/Intent;)V */
-    public static void l(Object self, Object arg1) throws Throwable {
+    public static void l(Object self, Object intent) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.W3.f) self).$parent$l(arg1);
-                    if (arg1 == null) { block = 2; continue; }
+                    ((api.W3.NavigationFragmentActivity) self).$parent$l(intent);
+                    if (intent == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).R(arg1);
+                    ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).R(intent);
                 case 2:
                     return;
             }
@@ -580,7 +580,7 @@ public final class TvMainActivity {
     }
 
     /** onKeyDown(ILandroid/view/KeyEvent;)Z */
-    public static int onKeyDown(Object self, int arg1, Object arg2) throws Throwable {
+    public static int onKeyDown(Object self, int keyCode, Object event) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -588,12 +588,12 @@ public final class TvMainActivity {
             switch (block) {
                 case 0:
                     i0 = 4;
-                    if (arg1 != i0) { block = 2; continue; }
+                    if (keyCode != i0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.androidx.appcompat.app.AppCompatActivity) self).$parent$onKeyDown(arg1, arg2);
-                    return arg1;
+                    keyCode = ((api.androidx.appcompat.app.AppCompatActivity) self).$parent$onKeyDown(keyCode, event);
+                    return keyCode;
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 5; continue; }
@@ -606,13 +606,13 @@ public final class TvMainActivity {
                 case 5:
                     i0 = 22;
                     i2 = 1;
-                    if (arg1 != i0) { block = 11; continue; }
+                    if (keyCode != i0) { block = 11; continue; }
                 case 6:
-                    oA1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).x;
+                    oA1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).mainSideBar;
                     if (oA1 == null) { block = 10; continue; }
                 case 7:
-                    arg1 = ((api.android.view.View) oA1).isFocusable();
-                    if (arg1 != 0) { block = 10; continue; }
+                    keyCode = ((api.android.view.View) oA1).isFocusable();
+                    if (keyCode != 0) { block = 10; continue; }
                 case 8:
                     ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).O();
                 case 9:
@@ -622,11 +622,11 @@ public final class TvMainActivity {
                     ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).O();
                     block = 13; continue;
                 case 11:
-                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).w;
+                    o0 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navigationView;
                     if (o0 == null) { block = 9; continue; }
                 case 12:
-                    o1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).v;
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView) o0).N(arg1, arg2, o1);
+                    o1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity) self).navDrawer;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationDrawerView) o0).N(keyCode, event, o1);
                 case 13:
                     return i1;
             }

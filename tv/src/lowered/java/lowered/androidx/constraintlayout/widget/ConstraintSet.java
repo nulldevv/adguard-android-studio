@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintSet */
+/** ConstraintSet.java (androidx.constraintlayout.widget.ConstraintSet) */
 public final class ConstraintSet {
     public static final int ALPHA = 43;
     public static final int ANIMATE_CIRCLE_ANGLE_TO = 82;
@@ -2013,7 +2013,7 @@ public final class ConstraintSet {
                     i1 = ((api.android.util.SparseIntArray) o3).get(i1);
                     ((api.java.lang.StringBuilder) o2).append(i1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    api.io.sentry.android.core.w0.f(o7, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o7, o1);
                     block = 113; continue;
                 case 10:
                     o2 = ((api.androidx.constraintlayout.widget.ConstraintSet$Constraint) arg2).layout;
@@ -2065,7 +2065,7 @@ public final class ConstraintSet {
                     i1 = ((api.android.util.SparseIntArray) o3).get(i1);
                     ((api.java.lang.StringBuilder) o2).append(i1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    api.io.sentry.android.core.w0.f(o7, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o7, o1);
                     block = 113; continue;
                 case 18:
                     o2 = ((api.android.content.res.TypedArray) arg3).peekValue(i1);
@@ -2195,7 +2195,7 @@ public final class ConstraintSet {
                     block = 113; continue;
                 case 40:
                     o1 = "CURRENTLY UNSUPPORTED";
-                    api.io.sentry.android.core.w0.d(o7, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o7, o1);
                     block = 113; continue;
                 case 41:
                     o2 = ((api.androidx.constraintlayout.widget.ConstraintSet$Constraint) arg2).layout;
@@ -2782,7 +2782,7 @@ public final class ConstraintSet {
                     i3 = ((api.android.util.SparseIntArray) o5).get(i3);
                     ((api.java.lang.StringBuilder) o4).append(i3);
                     o3 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.f(o8, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o8, o3);
                     block = 97; continue;
                 case 4:
                     i4 = api.androidx.constraintlayout.motion.widget.MotionLayout.IS_IN_EDIT_MODE;
@@ -2848,7 +2848,7 @@ public final class ConstraintSet {
                     i3 = ((api.android.util.SparseIntArray) o5).get(i3);
                     ((api.java.lang.StringBuilder) o4).append(i3);
                     o3 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.f(o8, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o8, o3);
                     block = 97; continue;
                 case 16:
                     o4 = ((api.android.content.res.TypedArray) arg3).peekValue(i3);
@@ -3007,7 +3007,7 @@ public final class ConstraintSet {
                     block = 97; continue;
                 case 38:
                     o3 = "CURRENTLY UNSUPPORTED";
-                    api.io.sentry.android.core.w0.d(o8, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o8, o3);
                     block = 97; continue;
                 case 39:
                     i4 = 70;
@@ -3474,7 +3474,7 @@ public final class ConstraintSet {
                 case 12:
                     arg1 = "ConstraintSet";
                     oA1 = "Unknown attribute 0x";
-                    api.io.sentry.android.core.w0.f(arg1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, oA1);
                     block = 37; continue;
                 case 13:
                     arg1 = ((api.androidx.constraintlayout.widget.ConstraintSet$Constraint) arg1).layout;
@@ -3672,7 +3672,7 @@ public final class ConstraintSet {
                 case 16:
                     arg1 = "ConstraintSet";
                     oA1 = "Unknown attribute 0x";
-                    api.io.sentry.android.core.w0.f(arg1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, oA1);
                     block = 62; continue;
                 case 17:
                     arg1 = ((api.androidx.constraintlayout.widget.ConstraintSet$Constraint) arg1).motion;
@@ -3886,7 +3886,7 @@ public final class ConstraintSet {
                 case 6:
                     arg1 = "ConstraintSet";
                     oA1 = "Unknown attribute 0x";
-                    api.io.sentry.android.core.w0.f(arg1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, oA1);
                     block = 12; continue;
                 case 7:
                     arg1 = ((api.androidx.constraintlayout.widget.ConstraintSet$Constraint) arg1).motion;
@@ -3938,7 +3938,7 @@ public final class ConstraintSet {
                 case 5:
                     arg1 = "ConstraintSet";
                     oA1 = "Unknown attribute 0x";
-                    api.io.sentry.android.core.w0.f(arg1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, oA1);
                     block = 10; continue;
                 case 6:
                     arg1 = ((api.androidx.constraintlayout.widget.ConstraintSet$Constraint) arg1).layout;
@@ -4315,7 +4315,7 @@ public final class ConstraintSet {
                     ((api.java.lang.StringBuilder) o3).append(o2);
                     o2 = ((api.java.lang.StringBuilder) o3).$toString();
                     o3 = "ConstraintSet";
-                    api.io.sentry.android.core.w0.f(o3, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o2);
                     block = 12; continue;
                 case 4:
                     i4 = ((api.androidx.constraintlayout.widget.ConstraintSet) self).mForceId;
@@ -4496,7 +4496,7 @@ public final class ConstraintSet {
                     o5 = api.androidx.constraintlayout.motion.widget.Debug.getName(o5);
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.f(o8, o4);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o8, o4);
                     block = 34; continue;
                 case 4:
                     i7 = ((api.androidx.constraintlayout.widget.ConstraintSet) self).mForceId;
@@ -7652,7 +7652,7 @@ public final class ConstraintSet {
                     ((api.java.lang.StringBuilder) o2).append(o3);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
                     o3 = "ConstraintSet";
-                    api.io.sentry.android.core.w0.f(o3, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o2);
                     block = 5; continue;
                 case 4:
                     o3 = ((Object[]) o2)[i0];
@@ -7701,7 +7701,7 @@ public final class ConstraintSet {
                     ((api.java.lang.StringBuilder) o2).append(o3);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
                     o3 = "ConstraintSet";
-                    api.io.sentry.android.core.w0.f(o3, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o2);
                     block = 5; continue;
                 case 4:
                     o3 = ((Object[]) o2)[i0];
@@ -7750,7 +7750,7 @@ public final class ConstraintSet {
                     ((api.java.lang.StringBuilder) o2).append(o3);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
                     o3 = "ConstraintSet";
-                    api.io.sentry.android.core.w0.f(o3, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o2);
                     block = 5; continue;
                 case 4:
                     o3 = ((Object[]) o2)[i0];
@@ -7796,7 +7796,7 @@ public final class ConstraintSet {
                     ((api.java.lang.StringBuilder) o3).append(o4);
                     o3 = ((api.java.lang.StringBuilder) o3).$toString();
                     o4 = "ConstraintSet";
-                    api.io.sentry.android.core.w0.f(o4, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o4, o3);
                     o3 = ((Object[]) o2)[i0];
                     i4 = 1;
                     o2 = ((Object[]) o2)[i4];

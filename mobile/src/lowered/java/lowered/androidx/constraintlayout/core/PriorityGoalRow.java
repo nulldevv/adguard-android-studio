@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core;
 
-/** androidx.constraintlayout.core.PriorityGoalRow */
+/** PriorityGoalRow.java (androidx.constraintlayout.core.PriorityGoalRow) */
 public final class PriorityGoalRow {
     public static final boolean DEBUG = false;
     public static final int NOT_FOUND = -1;

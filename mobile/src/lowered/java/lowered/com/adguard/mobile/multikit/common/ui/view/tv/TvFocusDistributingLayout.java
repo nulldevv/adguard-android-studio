@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.tv;
 
-/** com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout */
+/** TvFocusDistributingLayout.kt (com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) */
 public final class TvFocusDistributingLayout {
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
@@ -8,7 +8,7 @@ public final class TvFocusDistributingLayout {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -24,11 +24,11 @@ public final class TvFocusDistributingLayout {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.widget.LinearLayout) self).$init(arg1, arg2, arg3, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.widget.LinearLayout) self).$init(context, attrs, defStyleAttr, defStyleRes);
         return;
     }
 
@@ -74,11 +74,11 @@ public final class TvFocusDistributingLayout {
     }
 
     /** requestFocus(ILandroid/graphics/Rect;)Z */
-    public static int requestFocus(Object self, int arg1, Object arg2) throws Throwable {
+    public static int requestFocus(Object self, int direction, Object previouslyFocusedRect) throws Throwable {
         Object oA1 = null;
-        arg1 = 0;
+        direction = 0;
         oA1 = null;
-        return arg1;
+        return direction;
     }
 
     /** setTabFocusHandler(Lw5/a;)V */

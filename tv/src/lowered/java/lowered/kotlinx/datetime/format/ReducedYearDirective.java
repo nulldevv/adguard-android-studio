@@ -1,20 +1,20 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.ReducedYearDirective */
+/** LocalDateFormat.kt (kotlinx.datetime.format.ReducedYearDirective) */
 public final class ReducedYearDirective {
     public int base;
     public boolean isYearOfEra;
 
     /** <init>(IZ)V */
-    public static void initialize(Object self, int arg1, int arg2) throws Throwable {
+    public static void initialize(Object self, int base, int isYearOfEra) throws Throwable {
         Object o0 = null;
         int i1 = 0;
         o0 = api.kotlinx.datetime.format.DateFields.INSTANCE;
         o0 = ((api.kotlinx.datetime.format.DateFields) o0).getYear();
         i1 = 2;
-        ((api.kotlinx.datetime.internal.format.ReducedIntFieldDirective) self).$init(o0, i1, arg1);
-        ((api.kotlinx.datetime.format.ReducedYearDirective) self).base = arg1;
-        ((api.kotlinx.datetime.format.ReducedYearDirective) self).isYearOfEra = arg2;
+        ((api.kotlinx.datetime.internal.format.ReducedIntFieldDirective) self).$init(o0, i1, base);
+        ((api.kotlinx.datetime.format.ReducedYearDirective) self).base = base;
+        ((api.kotlinx.datetime.format.ReducedYearDirective) self).isYearOfEra = isYearOfEra;
         return;
     }
 
@@ -38,29 +38,29 @@ public final class ReducedYearDirective {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.ReducedYearDirective ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.ReducedYearDirective ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     i0 = ((api.kotlinx.datetime.format.ReducedYearDirective) self).base;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.ReducedYearDirective.class);
-                    i1 = ((api.kotlinx.datetime.format.ReducedYearDirective) arg1).base;
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.ReducedYearDirective.class);
+                    i1 = ((api.kotlinx.datetime.format.ReducedYearDirective) other).base;
                     if (i0 != i1) { block = 4; continue; }
                 case 2:
                     i0 = ((api.kotlinx.datetime.format.ReducedYearDirective) self).isYearOfEra;
-                    iA1 = ((api.kotlinx.datetime.format.ReducedYearDirective) arg1).isYearOfEra;
+                    iA1 = ((api.kotlinx.datetime.format.ReducedYearDirective) other).isYearOfEra;
                     if (i0 != iA1) { block = 4; continue; }
                 case 3:
                     iA1 = 1;
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 5:
                     return iA1;
             }

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.WorkProgressUpdater$1 */
+/** WorkProgressUpdater.java (androidx.work.impl.utils.WorkProgressUpdater$1) */
 public final class WorkProgressUpdater$1 {
     /** Landroidx/work/impl/utils/WorkProgressUpdater; */
     public Object this$0;

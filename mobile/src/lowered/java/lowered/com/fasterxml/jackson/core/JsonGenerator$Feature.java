@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonGenerator$Feature */
+/** JsonGenerator.java (com.fasterxml.jackson.core.JsonGenerator$Feature) */
 public final class JsonGenerator$Feature {
     /** [Lcom/fasterxml/jackson/core/JsonGenerator$Feature; */
     public static Object[] $VALUES;

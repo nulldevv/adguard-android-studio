@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.DayOfWeekSerializer */
+/** DayOfWeekSerializers.kt (kotlinx.datetime.serializers.DayOfWeekSerializer) */
 public final class DayOfWeekSerializer {
     /** Lkotlinx/datetime/serializers/DayOfWeekSerializer; */
     public static Object INSTANCE;
@@ -34,14 +34,14 @@ public final class DayOfWeekSerializer {
     }
 
     /** deserialize(Lkotlinx/serialization/encoding/Decoder;)Ljava/time/DayOfWeek; */
-    public static Object deserialize$2(Object self, Object arg1) throws Throwable {
+    public static Object deserialize2(Object self, Object decoder) throws Throwable {
         Object o0 = null;
         o0 = "decoder";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(decoder, o0);
         o0 = ((api.kotlinx.datetime.serializers.DayOfWeekSerializer) self).$$delegate_0;
-        arg1 = ((api.kotlinx.serialization.KSerializer) o0).deserialize(arg1);
-        arg1 = bridge.Runtime.cast(arg1, api.java.time.DayOfWeek.class);
-        return arg1;
+        decoder = ((api.kotlinx.serialization.KSerializer) o0).deserialize(decoder);
+        decoder = bridge.Runtime.cast(decoder, api.java.time.DayOfWeek.class);
+        return decoder;
     }
 
     /** getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor; */
@@ -60,14 +60,14 @@ public final class DayOfWeekSerializer {
     }
 
     /** serialize(Lkotlinx/serialization/encoding/Encoder;Ljava/time/DayOfWeek;)V */
-    public static void serialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void serialize2(Object self, Object encoder, Object value) throws Throwable {
         Object o0 = null;
         o0 = "encoder";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(encoder, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(value, o0);
         o0 = ((api.kotlinx.datetime.serializers.DayOfWeekSerializer) self).$$delegate_0;
-        ((api.kotlinx.serialization.KSerializer) o0).serialize(arg1, arg2);
+        ((api.kotlinx.serialization.KSerializer) o0).serialize(encoder, value);
         return;
     }
 }

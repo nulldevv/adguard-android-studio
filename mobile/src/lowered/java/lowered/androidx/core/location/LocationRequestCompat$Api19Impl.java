@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.LocationRequestCompat$Api19Impl */
+/** LocationRequestCompat.java (androidx.core.location.LocationRequestCompat$Api19Impl) */
 public final class LocationRequestCompat$Api19Impl {
     /** Ljava/lang/reflect/Method; */
     public static Object sCreateFromDeprecatedProviderMethod;

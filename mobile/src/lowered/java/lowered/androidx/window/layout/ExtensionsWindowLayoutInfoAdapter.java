@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.ExtensionsWindowLayoutInfoAdapter */
+/** ExtensionsWindowLayoutInfoAdapter.kt (androidx.window.layout.ExtensionsWindowLayoutInfoAdapter) */
 public final class ExtensionsWindowLayoutInfoAdapter {
     /** Landroidx/window/layout/ExtensionsWindowLayoutInfoAdapter; */
     public static Object INSTANCE;
@@ -21,7 +21,7 @@ public final class ExtensionsWindowLayoutInfoAdapter {
     }
 
     /** validBounds(Landroid/app/Activity;Landroidx/window/core/Bounds;)Z */
-    public static int validBounds(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int validBounds(Object self, Object activity, Object bounds) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -29,41 +29,41 @@ public final class ExtensionsWindowLayoutInfoAdapter {
             switch (block) {
                 case 0:
                     o0 = api.androidx.window.layout.WindowMetricsCalculatorCompat.INSTANCE;
-                    arg1 = ((api.androidx.window.layout.WindowMetricsCalculatorCompat) o0).computeCurrentWindowMetrics(arg1);
-                    arg1 = ((api.androidx.window.layout.WindowMetrics) arg1).getBounds();
-                    i0 = ((api.androidx.window.core.Bounds) arg2).isZero();
+                    activity = ((api.androidx.window.layout.WindowMetricsCalculatorCompat) o0).computeCurrentWindowMetrics(activity);
+                    activity = ((api.androidx.window.layout.WindowMetrics) activity).getBounds();
+                    i0 = ((api.androidx.window.core.Bounds) bounds).isZero();
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    i0 = ((api.androidx.window.core.Bounds) arg2).getWidth();
-                    i2 = ((api.android.graphics.Rect) arg1).width();
+                    i0 = ((api.androidx.window.core.Bounds) bounds).getWidth();
+                    i2 = ((api.android.graphics.Rect) activity).width();
                     if (i0 == i2) { block = 5; continue; }
                 case 3:
-                    i0 = ((api.androidx.window.core.Bounds) arg2).getHeight();
-                    i2 = ((api.android.graphics.Rect) arg1).height();
+                    i0 = ((api.androidx.window.core.Bounds) bounds).getHeight();
+                    i2 = ((api.android.graphics.Rect) activity).height();
                     if (i0 == i2) { block = 5; continue; }
                 case 4:
                     return i1;
                 case 5:
-                    i0 = ((api.androidx.window.core.Bounds) arg2).getWidth();
-                    i2 = ((api.android.graphics.Rect) arg1).width();
+                    i0 = ((api.androidx.window.core.Bounds) bounds).getWidth();
+                    i2 = ((api.android.graphics.Rect) activity).width();
                     if (i0 >= i2) { block = 8; continue; }
                 case 6:
-                    i0 = ((api.androidx.window.core.Bounds) arg2).getHeight();
-                    i2 = ((api.android.graphics.Rect) arg1).height();
+                    i0 = ((api.androidx.window.core.Bounds) bounds).getHeight();
+                    i2 = ((api.android.graphics.Rect) activity).height();
                     if (i0 >= i2) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    i0 = ((api.androidx.window.core.Bounds) arg2).getWidth();
-                    i2 = ((api.android.graphics.Rect) arg1).width();
+                    i0 = ((api.androidx.window.core.Bounds) bounds).getWidth();
+                    i2 = ((api.android.graphics.Rect) activity).width();
                     if (i0 != i2) { block = 11; continue; }
                 case 9:
-                    iA2 = ((api.androidx.window.core.Bounds) arg2).getHeight();
-                    iA1 = ((api.android.graphics.Rect) arg1).height();
+                    iA2 = ((api.androidx.window.core.Bounds) bounds).getHeight();
+                    iA1 = ((api.android.graphics.Rect) activity).height();
                     if (iA2 != iA1) { block = 11; continue; }
                 case 10:
                     return i1;
@@ -75,7 +75,7 @@ public final class ExtensionsWindowLayoutInfoAdapter {
     }
 
     /** translate$window_release(Landroid/app/Activity;Landroidx/window/extensions/layout/FoldingFeature;)Landroidx/window/layout/FoldingFeature; */
-    public static Object translate$window_release(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object translate(Object self, Object activity, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA1 = 0;
         int block = 0;
@@ -83,9 +83,9 @@ public final class ExtensionsWindowLayoutInfoAdapter {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
                     o0 = "oemFeature";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     i0 = ((api.androidx.window.extensions.layout.FoldingFeature) arg2).getType();
                     i1 = 2;
                     i2 = 1;
@@ -119,17 +119,17 @@ public final class ExtensionsWindowLayoutInfoAdapter {
                     o2 = api.androidx.window.core.Bounds.$allocate();
                     o4 = ((api.androidx.window.extensions.layout.FoldingFeature) arg2).getBounds();
                     o5 = "oemFeature.bounds";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     ((api.androidx.window.core.Bounds) o2).$init(o4);
-                    iA1 = ((api.androidx.window.layout.ExtensionsWindowLayoutInfoAdapter) self).validBounds(arg1, o2);
+                    iA1 = ((api.androidx.window.layout.ExtensionsWindowLayoutInfoAdapter) self).validBounds(activity, o2);
                     if (iA1 == 0) { block = 12; continue; }
                 case 11:
                     o3 = api.androidx.window.layout.HardwareFoldingFeature.$allocate();
-                    arg1 = api.androidx.window.core.Bounds.$allocate();
+                    activity = api.androidx.window.core.Bounds.$allocate();
                     arg2 = ((api.androidx.window.extensions.layout.FoldingFeature) arg2).getBounds();
-                    api.kotlin.jvm.internal.p.f(arg2, o5);
-                    ((api.androidx.window.core.Bounds) arg1).$init(arg2);
-                    ((api.androidx.window.layout.HardwareFoldingFeature) o3).$init(arg1, o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o5);
+                    ((api.androidx.window.core.Bounds) activity).$init(arg2);
+                    ((api.androidx.window.layout.HardwareFoldingFeature) o3).$init(activity, o0, o1);
                 case 12:
                     return o3;
             }
@@ -137,7 +137,7 @@ public final class ExtensionsWindowLayoutInfoAdapter {
     }
 
     /** translate$window_release(Landroid/app/Activity;Landroidx/window/extensions/layout/WindowLayoutInfo;)Landroidx/window/layout/WindowLayoutInfo; */
-    public static Object translate$window_release$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object translate2(Object self, Object activity, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -145,12 +145,12 @@ public final class ExtensionsWindowLayoutInfoAdapter {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
                     o0 = "info";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     arg2 = ((api.androidx.window.extensions.layout.WindowLayoutInfo) arg2).getDisplayFeatures();
                     o0 = "info.displayFeatures";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     arg2 = ((api.java.lang.Iterable) arg2).iterator();
@@ -165,9 +165,9 @@ public final class ExtensionsWindowLayoutInfoAdapter {
                 case 3:
                     o2 = api.androidx.window.layout.ExtensionsWindowLayoutInfoAdapter.INSTANCE;
                     o3 = "feature";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.extensions.layout.FoldingFeature.class);
-                    o1 = ((api.androidx.window.layout.ExtensionsWindowLayoutInfoAdapter) o2).translate$window_release$2(arg1, o1);
+                    o1 = ((api.androidx.window.layout.ExtensionsWindowLayoutInfoAdapter) o2).translate2(activity, o1);
                     block = 5; continue;
                 case 4:
                     i1 = 0;
@@ -180,9 +180,9 @@ public final class ExtensionsWindowLayoutInfoAdapter {
                     ((api.java.util.Collection) o0).add(o1);
                     block = 1; continue;
                 case 8:
-                    arg1 = api.androidx.window.layout.WindowLayoutInfo.$allocate();
-                    ((api.androidx.window.layout.WindowLayoutInfo) arg1).$init(o0);
-                    return arg1;
+                    activity = api.androidx.window.layout.WindowLayoutInfo.$allocate();
+                    ((api.androidx.window.layout.WindowLayoutInfo) activity).$init(o0);
+                    return activity;
             }
         }
     }

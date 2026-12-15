@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a */
+/** FilterRequestsFragment.kt (com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a) */
 public final class FilterRequestsFragment$e$k$a {
     public int e;
     /** Lcom/adguard/android/ui/fragment/statistics/FilterRequestsFragment; */
@@ -14,7 +14,7 @@ public final class FilterRequestsFragment$e$k$a {
         ((api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a) self).j = arg3;
         arg1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -27,11 +27,11 @@ public final class FilterRequestsFragment$e$k$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     iA1 = (arg2 instanceof api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructCTI ? 1 : 0);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
@@ -48,7 +48,7 @@ public final class FilterRequestsFragment$e$k$a {
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a) self).j;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructCTI) arg2).setMiddleTitle(iA1);
                     o1 = api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment.L(arg3);
-                    o1 = ((api.V2.k) o1).g();
+                    o1 = ((api.V2.FilterRequestsViewModel$k) o1).g();
                     i1 = ((api.java.util.Set) o1).contains(o0);
                     o2 = api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a$a.$allocate();
                     ((api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a$a) o2).$init(arg3, o0);
@@ -68,13 +68,13 @@ public final class FilterRequestsFragment$e$k$a {
                     arg1 = api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment.E(arg3);
                     arg3 = api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a$c.$allocate();
                     ((api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a$c) arg3).$init(arg2);
-                    ((api.C5.b) arg1).e(arg3);
+                    ((api.C5.OptionalHolder) arg1).e(arg3);
                     block = 9; continue;
                 case 8:
                     arg1 = api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment.F(arg3);
                     arg3 = api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a$b.$allocate();
                     ((api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a$b) arg3).$init(arg2);
-                    ((api.C5.b) arg1).e(arg3);
+                    ((api.C5.OptionalHolder) arg1).e(arg3);
                 case 9:
                     return;
             }
@@ -83,11 +83,11 @@ public final class FilterRequestsFragment$e$k$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.statistics.FilterRequestsFragment$e$k$a) self).a(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

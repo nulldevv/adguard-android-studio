@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppDetailsFragment$j */
+/** AppDetailsFragment.kt (com.adguard.android.ui.fragment.preferences.AppDetailsFragment$j) */
 public final class AppDetailsFragment$j {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructITDS; */
     public Object e;
@@ -12,7 +12,7 @@ public final class AppDetailsFragment$j {
         ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$j) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$j) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -40,7 +40,7 @@ public final class AppDetailsFragment$j {
                     o2 = null;
                     i3 = 0;
                     o3 = null;
-                    api.p5.l$a.a(o0, arg1, i3, i1, o2);
+                    api.p5.StartImage$a.a(o0, arg1, i3, i1, o2);
                     return;
             }
         }
@@ -52,7 +52,7 @@ public final class AppDetailsFragment$j {
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
         iA1 = ((api.java.lang.Boolean) arg1).booleanValue();
         ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$j) self).a(iA1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

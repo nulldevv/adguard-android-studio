@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.slider;
 
-/** com.google.android.material.slider.RangeSlider */
+/** RangeSlider.java (com.google.android.material.slider.RangeSlider) */
 public final class RangeSlider {
     public float minSeparation;
     public int separationUnit;

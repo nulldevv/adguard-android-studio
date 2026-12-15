@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.JacksonFeatureSet */
+/** JacksonFeatureSet.java (com.fasterxml.jackson.core.util.JacksonFeatureSet) */
 public final class JacksonFeatureSet {
     public int _enabled;
 

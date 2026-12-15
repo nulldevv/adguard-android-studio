@@ -1,26 +1,26 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.RawQueries */
+/** RawQueries.kt (androidx.work.impl.utils.RawQueries) */
 public final class RawQueries {
 
     /** bindings(Ljava/lang/StringBuilder;I)V */
-    public static void bindings(Object arg1, int arg2) throws Throwable {
+    public static void bindings(Object builder, int count) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null, oA1 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg2 > 0) { block = 2; continue; }
+                    if (count > 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     o0 = api.java.util.ArrayList.$allocate();
-                    ((api.java.util.ArrayList) o0).$init(arg2);
+                    ((api.java.util.ArrayList) o0).$init(count);
                     i1 = 0;
                     o1 = null;
                 case 3:
-                    if (i1 >= arg2) { block = 5; continue; }
+                    if (i1 >= count) { block = 5; continue; }
                 case 4:
                     o2 = "?";
                     ((api.java.util.ArrayList) o0).add(o2);
@@ -42,7 +42,7 @@ public final class RawQueries {
                     i6 = 0;
                     o6 = null;
                     oA1 = api.f7.q.u0(o0, o1, o2, o3, i4, o5, o6, i7, o8);
-                    ((api.java.lang.StringBuilder) arg1).append(oA1);
+                    ((api.java.lang.StringBuilder) builder).append(oA1);
                     return;
             }
         }
@@ -57,7 +57,7 @@ public final class RawQueries {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     o1 = api.java.lang.StringBuilder.$allocate();
@@ -65,7 +65,7 @@ public final class RawQueries {
                     ((api.java.lang.StringBuilder) o1).$init$2(o2);
                     o2 = ((api.androidx.work.WorkQuery) arg1).getStates();
                     o3 = "states";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     i2 = ((api.java.util.Collection) o2).isEmpty();
                     i2 = i2 ^ 1;
                     o4 = ")";
@@ -75,7 +75,7 @@ public final class RawQueries {
                     if (i2 == 0) { block = 5; continue; }
                 case 1:
                     o2 = ((api.androidx.work.WorkQuery) arg1).getStates();
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     o3 = api.java.util.ArrayList.$allocate();
                     i8 = api.f7.q.x(o2, i5);
                     ((api.java.util.ArrayList) o3).$init(i8);
@@ -86,7 +86,7 @@ public final class RawQueries {
                 case 3:
                     o8 = ((api.java.util.Iterator) o2).next();
                     o8 = bridge.Runtime.cast(o8, api.androidx.work.WorkInfo$State.class);
-                    api.kotlin.jvm.internal.p.d(o8);
+                    api.kotlin.jvm.internal.Intrinsics.d(o8);
                     i8 = api.androidx.work.impl.model.WorkTypeConverters.stateToInt(o8);
                     o8 = api.java.lang.Integer.valueOf(i8);
                     ((api.java.util.Collection) o3).add(o8);
@@ -107,13 +107,13 @@ public final class RawQueries {
                 case 5:
                     o2 = ((api.androidx.work.WorkQuery) arg1).getIds();
                     o3 = "ids";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     i2 = ((api.java.util.Collection) o2).isEmpty();
                     i2 = i2 ^ 1;
                     if (i2 == 0) { block = 10; continue; }
                 case 6:
                     o2 = ((api.androidx.work.WorkQuery) arg1).getIds();
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     o3 = api.java.util.ArrayList.$allocate();
                     i5 = api.f7.q.x(o2, i5);
                     ((api.java.util.ArrayList) o3).$init(i5);
@@ -144,7 +144,7 @@ public final class RawQueries {
                 case 10:
                     o2 = ((api.androidx.work.WorkQuery) arg1).getTags();
                     o3 = "tags";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     i2 = ((api.java.util.Collection) o2).isEmpty();
                     i2 = i2 ^ 1;
                     o4 = "))";
@@ -162,7 +162,7 @@ public final class RawQueries {
                     api.androidx.work.impl.utils.RawQueries.bindings(o1, i2);
                     ((api.java.lang.StringBuilder) o1).append(o4);
                     o2 = ((api.androidx.work.WorkQuery) arg1).getTags();
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     ((api.java.util.List) o0).addAll(o2);
                     block = 13; continue;
                 case 12:
@@ -170,7 +170,7 @@ public final class RawQueries {
                 case 13:
                     o2 = ((api.androidx.work.WorkQuery) arg1).getUniqueWorkNames();
                     o3 = "uniqueWorkNames";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     i2 = ((api.java.util.Collection) o2).isEmpty();
                     i2 = i2 ^ 1;
                     if (i2 == 0) { block = 15; continue; }
@@ -187,7 +187,7 @@ public final class RawQueries {
                     api.androidx.work.impl.utils.RawQueries.bindings(o1, i2);
                     ((api.java.lang.StringBuilder) o1).append(o4);
                     arg1 = ((api.androidx.work.WorkQuery) arg1).getUniqueWorkNames();
-                    api.kotlin.jvm.internal.p.f(arg1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o3);
                     ((api.java.util.List) o0).addAll(arg1);
                 case 15:
                     arg1 = ";";
@@ -195,7 +195,7 @@ public final class RawQueries {
                     arg1 = api.androidx.sqlite.db.SimpleSQLiteQuery.$allocate();
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o2 = "builder.toString()";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     i2 = 0;
                     o2 = null;
                     o2 = new api.java.lang.Object[i2];

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.AsWrapperTypeDeserializer */
+/** AsWrapperTypeDeserializer.java (com.fasterxml.jackson.databind.jsontype.impl.AsWrapperTypeDeserializer) */
 public final class AsWrapperTypeDeserializer {
     public static final long serialVersionUID = 1L;
 

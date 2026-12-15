@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f$a */
+/** SecurityCertificateFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f$a) */
 public final class SecurityCertificateFragment$f$a {
     public String e;
     /** [Le7/n; */
@@ -14,7 +14,7 @@ public final class SecurityCertificateFragment$f$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f$a) self).j = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -27,13 +27,13 @@ public final class SecurityCertificateFragment$f$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     arg2 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg2);
                     iA2 = api.e.f.z9;
-                    arg2 = ((api.N4.e0$a) arg1).b(iA2);
+                    arg2 = ((api.N4.UniversalViewHolder$a) arg1).b(iA2);
                     arg2 = bridge.Runtime.cast(arg2, api.android.widget.TextView.class);
                     if (arg2 != null) { block = 2; continue; }
                 case 1:
@@ -43,7 +43,7 @@ public final class SecurityCertificateFragment$f$a {
                     ((api.android.widget.TextView) arg2).setText(arg3);
                 case 3:
                     iA2 = api.e.f.m9;
-                    arg1 = ((api.N4.e0$a) arg1).b(iA2);
+                    arg1 = ((api.N4.UniversalViewHolder$a) arg1).b(iA2);
                     arg1 = bridge.Runtime.cast(arg1, api.android.widget.TextView.class);
                     if (arg1 == null) { block = 11; continue; }
                 case 4:
@@ -60,7 +60,7 @@ public final class SecurityCertificateFragment$f$a {
                     if (i3 >= i1) { block = 7; continue; }
                 case 6:
                     o4 = ((Object[]) arg2)[i3];
-                    o4 = ((api.e7.n) o4).c();
+                    o4 = ((api.e7.Tuples$n) o4).c();
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
                     ((api.java.util.Collection) o0).add(o4);
                     i3 = i3 + 1;
@@ -71,7 +71,7 @@ public final class SecurityCertificateFragment$f$a {
                     o0 = bridge.Runtime.cast(o0, api.java.lang.String[].class);
                     o1 = ((api.android.view.View) arg1).getContext();
                     o2 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     i2 = java.lang.reflect.Array.getLength(o0);
                     o0 = api.java.util.Arrays.copyOf(o0, i2);
                     if (iA3 != 0) { block = 9; continue; }
@@ -87,11 +87,11 @@ public final class SecurityCertificateFragment$f$a {
                     arg3 = api.androidx.core.text.HtmlCompat.fromHtml(arg3, i0);
                 case 10:
                     ((api.android.widget.TextView) arg1).setText(arg3);
-                    arg3 = api.j5.b.$allocate();
+                    arg3 = api.j5.CustomizableLinkMovementMethod.$allocate();
                     i0 = java.lang.reflect.Array.getLength(arg2);
                     arg2 = api.java.util.Arrays.copyOf(arg2, i0);
-                    arg2 = bridge.Runtime.cast(arg2, api.e7.n[].class);
-                    ((api.j5.b) arg3).$init(arg1, arg2);
+                    arg2 = bridge.Runtime.cast(arg2, api.e7.Tuples$n[].class);
+                    ((api.j5.CustomizableLinkMovementMethod) arg3).$init(arg1, arg2);
                     ((api.android.widget.TextView) arg1).setMovementMethod(arg3);
                 case 11:
                     return;
@@ -101,11 +101,11 @@ public final class SecurityCertificateFragment$f$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f$a) self).a(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

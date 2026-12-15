@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.slider;
 
-/** com.google.android.material.slider.RangeSlider$RangeSliderState */
+/** RangeSlider.java (com.google.android.material.slider.RangeSlider$RangeSliderState) */
 public final class RangeSlider$RangeSliderState {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

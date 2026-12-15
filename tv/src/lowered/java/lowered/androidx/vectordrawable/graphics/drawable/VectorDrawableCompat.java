@@ -1,6 +1,6 @@
 package lowered.androidx.vectordrawable.graphics.drawable;
 
-/** androidx.vectordrawable.graphics.drawable.VectorDrawableCompat */
+/** VectorDrawableCompat.java (androidx.vectordrawable.graphics.drawable.VectorDrawableCompat) */
 public final class VectorDrawableCompat {
     public static final boolean DBG_VECTOR_DRAWABLE = false;
     /** Landroid/graphics/PorterDuff$Mode; */

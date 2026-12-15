@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.TransitionValues */
+/** TransitionValues.java (androidx.transition.TransitionValues) */
 public final class TransitionValues {
     /** Ljava/util/ArrayList; */
     public Object mTargetedTransitions;

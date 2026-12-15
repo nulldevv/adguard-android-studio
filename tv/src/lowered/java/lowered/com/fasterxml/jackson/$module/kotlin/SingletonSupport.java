@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.SingletonSupport */
+/** SingletonSupport.kt (com.fasterxml.jackson.module.kotlin.SingletonSupport) */
 public final class SingletonSupport {
     /** [Lcom/fasterxml/jackson/module/kotlin/SingletonSupport; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentLifecycleCallbacksDispatcher */
+/** FragmentLifecycleCallbacksDispatcher.java (androidx.fragment.app.FragmentLifecycleCallbacksDispatcher) */
 public final class FragmentLifecycleCallbacksDispatcher {
     /** Landroidx/fragment/app/FragmentManager; */
     public Object mFragmentManager;

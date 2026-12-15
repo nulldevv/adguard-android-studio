@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.FtsTableInfo$Companion */
+/** FtsTableInfo.kt (androidx.room.util.FtsTableInfo$Companion) */
 public final class FtsTableInfo$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class FtsTableInfo$Companion {
     }
 
     /** readColumns(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Ljava/util/Set; */
-    public static Object readColumns(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object readColumns(Object self, Object database, Object tableName) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, iA2 = 0;
         Throwable caughtError = null;
@@ -29,14 +29,14 @@ public final class FtsTableInfo$Companion {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "PRAGMA table_info(`";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg2);
-                    arg2 = "`)";
-                    ((api.java.lang.StringBuilder) o1).append(arg2);
-                    arg2 = ((api.java.lang.StringBuilder) o1).$toString();
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).query$2(arg2);
+                    ((api.java.lang.StringBuilder) o1).append(tableName);
+                    tableName = "`)";
+                    ((api.java.lang.StringBuilder) o1).append(tableName);
+                    tableName = ((api.java.lang.StringBuilder) o1).$toString();
+                    database = ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).query$2(tableName);
                 case 1:
                     try {
-                        iA2 = ((api.android.database.Cursor) arg1).getColumnCount();
+                        iA2 = ((api.android.database.Cursor) database).getColumnCount();
                         if (iA2 <= 0) { block = 6; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -44,15 +44,15 @@ public final class FtsTableInfo$Companion {
                     }
                 case 2:
                     try {
-                        arg2 = "name";
-                        iA2 = ((api.android.database.Cursor) arg1).getColumnIndex(arg2);
+                        tableName = "name";
+                        iA2 = ((api.android.database.Cursor) database).getColumnIndex(tableName);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
                     }
                 case 3:
                     try {
-                        i1 = ((api.android.database.Cursor) arg1).moveToNext();
+                        i1 = ((api.android.database.Cursor) database).moveToNext();
                         if (i1 == 0) { block = 6; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -60,9 +60,9 @@ public final class FtsTableInfo$Companion {
                     }
                 case 4:
                     try {
-                        o1 = ((api.android.database.Cursor) arg1).getString(iA2);
+                        o1 = ((api.android.database.Cursor) database).getString(iA2);
                         o2 = "cursor.getString(nameIndex)";
-                        api.kotlin.jvm.internal.p.e(o1, o2);
+                        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                         ((api.java.util.Set) o0).add(o1);
                         block = 3; continue;
                     } catch (Throwable error) {
@@ -71,7 +71,7 @@ public final class FtsTableInfo$Companion {
                     }
                 case 5:
                     try {
-                        arg2 = caughtError;
+                        tableName = caughtError;
                         block = 8; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -79,34 +79,34 @@ public final class FtsTableInfo$Companion {
                     }
                 case 6:
                     try {
-                        arg2 = api.m6.E.a;
+                        tableName = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
                     }
                 case 7:
                     iA2 = 0;
-                    arg2 = null;
-                    api.y6.c.a(arg1, arg2);
-                    arg1 = api.n6.V.a(o0);
-                    return arg1;
+                    tableName = null;
+                    api.y6.Closeable.a(database, tableName);
+                    database = api.n6.V.a(o0);
+                    return database;
                 case 8:
                     try {
-                        throw (Throwable) arg2;
+                        throw (Throwable) tableName;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
                     }
                 case 9:
                     o0 = caughtError;
-                    api.y6.c.a(arg1, arg2);
+                    api.y6.Closeable.a(database, tableName);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** readOptions(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Ljava/util/Set; */
-    public static Object readOptions(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object readOptions(Object self, Object database, Object tableName) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA2 = 0;
         Throwable caughtError = null;
@@ -118,14 +118,14 @@ public final class FtsTableInfo$Companion {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "SELECT * FROM sqlite_master WHERE `name` = \'";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
+                    ((api.java.lang.StringBuilder) o0).append(tableName);
                     iA2 = 39;
                     ((api.java.lang.StringBuilder) o0).append$2(iA2);
-                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).query$2(arg2);
+                    tableName = ((api.java.lang.StringBuilder) o0).$toString();
+                    database = ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).query$2(tableName);
                 case 1:
                     try {
-                        iA2 = ((api.android.database.Cursor) arg1).moveToFirst();
+                        iA2 = ((api.android.database.Cursor) database).moveToFirst();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -135,8 +135,8 @@ public final class FtsTableInfo$Companion {
                     if (iA2 == 0) { block = 5; continue; }
                 case 3:
                     try {
-                        iA2 = ((api.android.database.Cursor) arg1).getColumnIndexOrThrow(o0);
-                        arg2 = ((api.android.database.Cursor) arg1).getString(iA2);
+                        iA2 = ((api.android.database.Cursor) database).getColumnIndexOrThrow(o0);
+                        tableName = ((api.android.database.Cursor) database).getString(iA2);
                         block = 6; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -144,7 +144,7 @@ public final class FtsTableInfo$Companion {
                     }
                 case 4:
                     try {
-                        arg2 = caughtError;
+                        tableName = caughtError;
                         block = 7; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -152,7 +152,7 @@ public final class FtsTableInfo$Companion {
                     }
                 case 5:
                     try {
-                        arg2 = "";
+                        tableName = "";
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -160,27 +160,27 @@ public final class FtsTableInfo$Companion {
                 case 6:
                     i1 = 0;
                     o1 = null;
-                    api.y6.c.a(arg1, o1);
-                    api.kotlin.jvm.internal.p.e(arg2, o0);
-                    arg1 = ((api.androidx.room.util.FtsTableInfo$Companion) self).parseOptions(arg2);
-                    return arg1;
+                    api.y6.Closeable.a(database, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(tableName, o0);
+                    database = ((api.androidx.room.util.FtsTableInfo$Companion) self).parseOptions(tableName);
+                    return database;
                 case 7:
                     try {
-                        throw (Throwable) arg2;
+                        throw (Throwable) tableName;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
                     }
                 case 8:
                     o0 = caughtError;
-                    api.y6.c.a(arg1, arg2);
+                    api.y6.Closeable.a(database, tableName);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** parseOptions(Ljava/lang/String;)Ljava/util/Set; */
-    public static Object parseOptions(Object self, Object arg1) throws Throwable {
+    public static Object parseOptions(Object self, Object createStatement) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null, o9 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0;
         int block = 0;
@@ -188,12 +188,12 @@ public final class FtsTableInfo$Companion {
             switch (block) {
                 case 0:
                     o0 = "createStatement";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = ((api.java.lang.CharSequence) arg1).length();
+                    api.kotlin.jvm.internal.Intrinsics.f(createStatement, o0);
+                    i0 = ((api.java.lang.CharSequence) createStatement).length();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
-                    arg1 = api.n6.V.d();
-                    return arg1;
+                    createStatement = api.n6.V.d();
+                    return createStatement;
                 case 2:
                     i4 = 6;
                     i5 = 0;
@@ -203,7 +203,7 @@ public final class FtsTableInfo$Companion {
                     o2 = null;
                     i3 = 0;
                     o3 = null;
-                    o0 = arg1;
+                    o0 = createStatement;
                     i0 = api.V7.o.b0(o0, i1, i2, i3, i4, o5);
                     i1 = 1;
                     i0 = i0 + i1;
@@ -215,11 +215,11 @@ public final class FtsTableInfo$Companion {
                     o4 = null;
                     i5 = 0;
                     o5 = null;
-                    o2 = arg1;
+                    o2 = createStatement;
                     i2 = api.V7.o.g0(o2, i3, i4, i5, i6, o7);
-                    arg1 = ((api.java.lang.String) arg1).substring(i0, i2);
+                    createStatement = ((api.java.lang.String) createStatement).substring(i0, i2);
                     o0 = "this as java.lang.String\u2026ing(startIndex, endIndex)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(createStatement, o0);
                     o2 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o2).$init();
                     o3 = api.java.util.ArrayDeque.$allocate();
@@ -228,10 +228,10 @@ public final class FtsTableInfo$Companion {
                     i6 = i5;
                     i7 = i6;
                 case 3:
-                    i8 = ((api.java.lang.CharSequence) arg1).length();
+                    i8 = ((api.java.lang.CharSequence) createStatement).length();
                     if (i6 >= i8) { block = 43; continue; }
                 case 4:
-                    i8 = ((api.java.lang.CharSequence) arg1).charAt(i6);
+                    i8 = ((api.java.lang.CharSequence) createStatement).charAt(i6);
                     i9 = i7 + 1;
                     i10 = 39;
                     if (i8 != i10) { block = 6; continue; }
@@ -300,8 +300,8 @@ public final class FtsTableInfo$Companion {
                     if (i8 == 0) { block = 42; continue; }
                 case 26:
                     i4 = i4 + 1;
-                    o4 = ((api.java.lang.String) arg1).substring(i4, i7);
-                    api.kotlin.jvm.internal.p.e(o4, o0);
+                    o4 = ((api.java.lang.String) createStatement).substring(i4, i7);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o0);
                     i8 = ((api.java.lang.CharSequence) o4).length();
                     i8 = i8 - i1;
                     i10 = i5;
@@ -318,7 +318,7 @@ public final class FtsTableInfo$Companion {
                 case 31:
                     i12 = ((api.java.lang.CharSequence) o4).charAt(i12);
                     i13 = 32;
-                    i12 = api.kotlin.jvm.internal.p.h(i12, i13);
+                    i12 = api.kotlin.jvm.internal.Intrinsics.h(i12, i13);
                     if (i12 > 0) { block = 33; continue; }
                 case 32:
                     i12 = i1;
@@ -354,14 +354,14 @@ public final class FtsTableInfo$Companion {
                     block = 3; continue;
                 case 43:
                     i4 = i4 + i1;
-                    arg1 = ((api.java.lang.String) arg1).substring(i4);
+                    createStatement = ((api.java.lang.String) createStatement).substring(i4);
                     o0 = "this as java.lang.String).substring(startIndex)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
-                    arg1 = api.V7.o.c1(arg1);
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.util.List) o2).add(arg1);
-                    arg1 = api.java.util.ArrayList.$allocate();
-                    ((api.java.util.ArrayList) arg1).$init();
+                    api.kotlin.jvm.internal.Intrinsics.e(createStatement, o0);
+                    createStatement = api.V7.o.c1(createStatement);
+                    createStatement = ((api.java.lang.Object) createStatement).$toString();
+                    ((api.java.util.List) o2).add(createStatement);
+                    createStatement = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) createStatement).$init();
                     o0 = ((api.java.lang.Iterable) o2).iterator();
                 case 44:
                     i1 = ((api.java.util.Iterator) o0).hasNext();
@@ -383,29 +383,29 @@ public final class FtsTableInfo$Companion {
                     i7 = api.V7.o.K(o2, o7, i5, i8, o9);
                     if (i7 == 0) { block = 49; continue; }
                 case 48:
-                    ((api.java.util.Collection) arg1).add(o1);
+                    ((api.java.util.Collection) createStatement).add(o1);
                     block = 44; continue;
                 case 49:
                     i6 = i6 + 1;
                     block = 46; continue;
                 case 50:
-                    arg1 = api.n6.q.d1(arg1);
-                    return arg1;
+                    createStatement = api.n6.q.d1(createStatement);
+                    return createStatement;
             }
         }
     }
 
     /** read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/FtsTableInfo; */
-    public static Object read(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object read(Object self, Object database, Object tableName) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "database";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(database, o0);
         o0 = "tableName";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        o0 = ((api.androidx.room.util.FtsTableInfo$Companion) self).readColumns(arg1, arg2);
-        arg1 = ((api.androidx.room.util.FtsTableInfo$Companion) self).readOptions(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(tableName, o0);
+        o0 = ((api.androidx.room.util.FtsTableInfo$Companion) self).readColumns(database, tableName);
+        database = ((api.androidx.room.util.FtsTableInfo$Companion) self).readOptions(database, tableName);
         o1 = api.androidx.room.util.FtsTableInfo.$allocate();
-        ((api.androidx.room.util.FtsTableInfo) o1).$init(arg2, o0, arg1);
+        ((api.androidx.room.util.FtsTableInfo) o1).$init(tableName, o0, database);
         return o1;
     }
 }

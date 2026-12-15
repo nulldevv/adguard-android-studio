@@ -1,6 +1,6 @@
 package lowered.androidx.tracing;
 
-/** androidx.tracing.Trace */
+/** Trace.java (androidx.tracing.Trace) */
 public final class Trace {
     public static final String TAG = "Trace";
     /** Ljava/lang/reflect/Method; */

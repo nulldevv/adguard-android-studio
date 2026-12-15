@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.Direct */
+/** Direct.java (androidx.constraintlayout.core.widgets.analyzer.Direct) */
 public final class Direct {
     public static final boolean APPLY_MATCH_PARENT = false;
     public static final boolean DEBUG = false;

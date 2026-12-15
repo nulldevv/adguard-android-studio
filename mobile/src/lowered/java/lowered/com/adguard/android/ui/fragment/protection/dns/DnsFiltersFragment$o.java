@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$o */
+/** DnsFiltersFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$o) */
 public final class DnsFiltersFragment$o {
     /** Lcom/adguard/android/ui/fragment/protection/dns/DnsFiltersFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class DnsFiltersFragment$o {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$o) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class DnsFiltersFragment$o {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$o) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -33,7 +33,7 @@ public final class DnsFiltersFragment$o {
         ((api.android.os.Bundle) o2).$init();
         o3 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$o) self).e;
         o3 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment) o3).K();
-        o2 = api.x3.c.i(o2, o3);
+        o2 = api.x3.BundleExtensions.i(o2, o3);
         api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment.D(o0, i1, o2);
         return;
     }

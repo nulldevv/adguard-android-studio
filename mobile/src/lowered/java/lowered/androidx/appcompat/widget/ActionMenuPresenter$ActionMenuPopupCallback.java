@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionMenuPresenter$ActionMenuPopupCallback */
+/** ActionMenuPresenter.java (androidx.appcompat.widget.ActionMenuPresenter$ActionMenuPopupCallback) */
 public final class ActionMenuPresenter$ActionMenuPopupCallback {
     /** Landroidx/appcompat/widget/ActionMenuPresenter; */
     public Object this$0;

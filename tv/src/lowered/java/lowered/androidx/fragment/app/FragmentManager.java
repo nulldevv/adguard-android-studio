@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentManager */
+/** FragmentManager.java (androidx.fragment.app.FragmentManager) */
 public final class FragmentManager {
     public static boolean DEBUG;
     public static final String EXTRA_CREATED_FILLIN_INTENT = "androidx.fragment.extra.ACTIVITY_OPTIONS_BUNDLE";
@@ -1785,9 +1785,9 @@ public final class FragmentManager {
                 case 0:
                     o0 = ((api.java.lang.Throwable) arg1).getMessage();
                     o1 = "FragmentManager";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                     o0 = "Activity state:";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                     o0 = api.androidx.fragment.app.LogWriter.$allocate();
                     ((api.androidx.fragment.app.LogWriter) o0).$init(o1);
                     o2 = api.java.io.PrintWriter.$allocate();
@@ -1812,7 +1812,7 @@ public final class FragmentManager {
                     block = 7; continue;
                 case 3:
                     o0 = caughtError;
-                    api.io.sentry.android.core.w0.e(o1, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o3, o0);
                     block = 7; continue;
                 case 4:
                     try {
@@ -1826,7 +1826,7 @@ public final class FragmentManager {
                     block = 7; continue;
                 case 6:
                     o0 = caughtError;
-                    api.io.sentry.android.core.w0.e(o1, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o3, o0);
                 case 7:
                     throw (Throwable) arg1;
             }
@@ -1857,7 +1857,7 @@ public final class FragmentManager {
                 case 2:
                     try {
                         o1 = ((api.androidx.fragment.app.FragmentManager) self).mOnBackPressedCallback;
-                        ((api.androidx.activity.OnBackPressedCallback) o1).setEnabled(i2);
+                        ((api.androidx.activity.OnBackPressedCallback) o1).setIsEnabled(i2);
                         bridge.Runtime.unlock(o0);
                         return;
                     } catch (Throwable error) {
@@ -1893,7 +1893,7 @@ public final class FragmentManager {
                     i2 = 0;
                     o2 = null;
                 case 9:
-                    ((api.androidx.activity.OnBackPressedCallback) o0).setEnabled(i2);
+                    ((api.androidx.activity.OnBackPressedCallback) o0).setIsEnabled(i2);
                     return;
                 case 10:
                     try {

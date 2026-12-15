@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.PreferenceGroupKt */
+/** PreferenceGroup.kt (androidx.preference.PreferenceGroupKt) */
 public final class PreferenceGroupKt {
 
     /** contains(Landroidx/preference/PreferenceGroup;Landroidx/preference/Preference;)Z */
@@ -12,9 +12,9 @@ public final class PreferenceGroupKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "preference";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     i0 = ((api.androidx.preference.PreferenceGroup) arg1).getPreferenceCount();
                     i1 = 0;
                     o1 = null;
@@ -24,7 +24,7 @@ public final class PreferenceGroupKt {
                 case 2:
                     i3 = i2 + 1;
                     o2 = ((api.androidx.preference.PreferenceGroup) arg1).getPreference(i2);
-                    i2 = api.kotlin.jvm.internal.p.b(o2, arg2);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, arg2);
                     if (i2 == 0) { block = 4; continue; }
                 case 3:
                     iA0 = 1;
@@ -47,9 +47,9 @@ public final class PreferenceGroupKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "action";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     i0 = ((api.androidx.preference.PreferenceGroup) arg1).getPreferenceCount();
                     i1 = 0;
                     o1 = null;
@@ -76,9 +76,9 @@ public final class PreferenceGroupKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "action";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     i0 = ((api.androidx.preference.PreferenceGroup) arg1).getPreferenceCount();
                     i1 = 0;
                     o1 = null;
@@ -101,20 +101,20 @@ public final class PreferenceGroupKt {
     public static Object get(Object arg1, int arg2) throws Throwable {
         Object o0 = null, oA1 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = ((api.androidx.preference.PreferenceGroup) arg1).getPreference(arg2);
         oA1 = "getPreference(index)";
-        api.kotlin.jvm.internal.p.f(arg1, oA1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, oA1);
         return arg1;
     }
 
     /** get(Landroidx/preference/PreferenceGroup;Ljava/lang/CharSequence;)Landroidx/preference/Preference; */
-    public static Object get$2(Object arg1, Object arg2) throws Throwable {
+    public static Object get2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "key";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         arg1 = ((api.androidx.preference.PreferenceGroup) arg1).findPreference(arg2);
         return arg1;
     }
@@ -123,7 +123,7 @@ public final class PreferenceGroupKt {
     public static Object getChildren(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.androidx.preference.PreferenceGroupKt$children$1.$allocate();
         ((api.androidx.preference.PreferenceGroupKt$children$1) o0).$init(arg1);
         return o0;
@@ -134,7 +134,7 @@ public final class PreferenceGroupKt {
         Object o0 = null;
         int iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         iA0 = ((api.androidx.preference.PreferenceGroup) arg1).getPreferenceCount();
         return iA0;
     }
@@ -148,7 +148,7 @@ public final class PreferenceGroupKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     iA0 = ((api.androidx.preference.PreferenceGroup) arg1).getPreferenceCount();
                     if (iA0 != 0) { block = 2; continue; }
                 case 1:
@@ -172,7 +172,7 @@ public final class PreferenceGroupKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     iA0 = ((api.androidx.preference.PreferenceGroup) arg1).getPreferenceCount();
                     if (iA0 == 0) { block = 2; continue; }
                 case 1:
@@ -191,7 +191,7 @@ public final class PreferenceGroupKt {
     public static Object iterator(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.androidx.preference.PreferenceGroupKt$iterator$1.$allocate();
         ((api.androidx.preference.PreferenceGroupKt$iterator$1) o0).$init(arg1);
         return o0;
@@ -201,9 +201,9 @@ public final class PreferenceGroupKt {
     public static void minusAssign(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "preference";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         ((api.androidx.preference.PreferenceGroup) arg1).removePreference(arg2);
         return;
     }
@@ -212,9 +212,9 @@ public final class PreferenceGroupKt {
     public static void plusAssign(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "preference";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         ((api.androidx.preference.PreferenceGroup) arg1).addPreference(arg2);
         return;
     }

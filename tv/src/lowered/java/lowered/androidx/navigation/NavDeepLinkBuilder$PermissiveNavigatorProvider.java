@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDeepLinkBuilder$PermissiveNavigatorProvider */
+/** NavDeepLinkBuilder.kt (androidx.navigation.NavDeepLinkBuilder$PermissiveNavigatorProvider) */
 public final class NavDeepLinkBuilder$PermissiveNavigatorProvider {
     /** Landroidx/navigation/Navigator; */
     public Object mDestNavigator;
@@ -19,7 +19,7 @@ public final class NavDeepLinkBuilder$PermissiveNavigatorProvider {
     }
 
     /** getNavigator(Ljava/lang/String;)Landroidx/navigation/Navigator; */
-    public static Object getNavigator(Object self, Object arg1) throws Throwable {
+    public static Object getNavigator(Object self, Object name) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -27,10 +27,10 @@ public final class NavDeepLinkBuilder$PermissiveNavigatorProvider {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(name, o0);
                 case 1:
                     try {
-                        arg1 = ((api.androidx.navigation.NavigatorProvider) self).$parent$getNavigator(arg1);
+                        name = ((api.androidx.navigation.NavigatorProvider) self).getNavigator3(name);
                     } catch (caught.api.java.lang.IllegalStateException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -38,11 +38,11 @@ public final class NavDeepLinkBuilder$PermissiveNavigatorProvider {
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg1 = ((api.androidx.navigation.NavDeepLinkBuilder$PermissiveNavigatorProvider) self).mDestNavigator;
+                    name = ((api.androidx.navigation.NavDeepLinkBuilder$PermissiveNavigatorProvider) self).mDestNavigator;
                     o0 = "null cannot be cast to non-null type T of androidx.navigation.NavDeepLinkBuilder.PermissiveNavigatorProvider.getNavigator";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(name, o0);
                 case 4:
-                    return arg1;
+                    return name;
             }
         }
     }

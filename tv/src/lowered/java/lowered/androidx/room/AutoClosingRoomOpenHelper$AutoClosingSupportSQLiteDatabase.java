@@ -1,17 +1,17 @@
 package lowered.androidx.room;
 
-/** androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase */
+/** AutoClosingRoomOpenHelper.kt (androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) */
 public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     /** Landroidx/room/AutoCloser; */
     public Object autoCloser;
 
     /** <init>(Landroidx/room/AutoCloser;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object autoCloser) throws Throwable {
         Object o0 = null;
         o0 = "autoCloser";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(autoCloser, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser = arg1;
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser = autoCloser;
         return;
     }
 
@@ -72,7 +72,7 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** beginTransactionWithListener(Landroid/database/sqlite/SQLiteTransactionListener;)V */
-    public static void beginTransactionWithListener(Object self, Object arg1) throws Throwable {
+    public static void beginTransactionWithListener(Object self, Object transactionListener) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -80,12 +80,12 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = "transactionListener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(transactionListener, o0);
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                     o0 = ((api.androidx.room.AutoCloser) o0).incrementCountAndEnsureDbIsOpen();
                 case 1:
                     try {
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransactionWithListener(arg1);
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransactionWithListener(transactionListener);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -93,16 +93,16 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
                 case 2:
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    transactionListener = caughtError;
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                     ((api.androidx.room.AutoCloser) o0).decrementCountAndScheduleClose();
-                    throw (Throwable) arg1;
+                    throw (Throwable) transactionListener;
             }
         }
     }
 
     /** beginTransactionWithListenerNonExclusive(Landroid/database/sqlite/SQLiteTransactionListener;)V */
-    public static void beginTransactionWithListenerNonExclusive(Object self, Object arg1) throws Throwable {
+    public static void beginTransactionWithListenerNonExclusive(Object self, Object transactionListener) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -110,12 +110,12 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = "transactionListener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(transactionListener, o0);
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                     o0 = ((api.androidx.room.AutoCloser) o0).incrementCountAndEnsureDbIsOpen();
                 case 1:
                     try {
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransactionWithListenerNonExclusive(arg1);
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).beginTransactionWithListenerNonExclusive(transactionListener);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -123,10 +123,10 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
                 case 2:
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    transactionListener = caughtError;
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                     ((api.androidx.room.AutoCloser) o0).decrementCountAndScheduleClose();
-                    throw (Throwable) arg1;
+                    throw (Throwable) transactionListener;
             }
         }
     }
@@ -140,28 +140,28 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** compileStatement(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteStatement; */
-    public static Object compileStatement(Object self, Object arg1) throws Throwable {
+    public static Object compileStatement(Object self, Object sql) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "sql";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(sql, o0);
         o0 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement.$allocate();
         o1 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement) o0).$init(arg1, o1);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement) o0).$init(sql, o1);
         return o0;
     }
 
     /** delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)I */
-    public static int delete(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static int delete(Object self, Object table, Object whereClause, Object whereArgs) throws Throwable {
         Object o0 = null, o1 = null;
         int iA1 = 0;
         o0 = "table";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(table, o0);
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$delete$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$delete$1) o1).$init(arg1, arg2, arg3);
-        arg1 = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
-        arg1 = bridge.Runtime.cast(arg1, api.java.lang.Number.class);
-        iA1 = ((api.java.lang.Number) arg1).intValue();
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$delete$1) o1).$init(table, whereClause, whereArgs);
+        table = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
+        table = bridge.Runtime.cast(table, api.java.lang.Number.class);
+        iA1 = ((api.java.lang.Number) table).intValue();
         return iA1;
     }
 
@@ -192,13 +192,13 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase$room_runtime_release();
+                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase();
                     if (o0 == null) { block = 4; continue; }
                 case 1:
                     try {
                         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                        o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase$room_runtime_release();
-                        api.kotlin.jvm.internal.p.c(o0);
+                        o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase();
+                        api.kotlin.jvm.internal.Intrinsics.c(o0);
                         ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).endTransaction();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -224,27 +224,27 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** execSQL(Ljava/lang/String;)V */
-    public static void execSQL(Object self, Object arg1) throws Throwable {
+    public static void execSQL(Object self, Object sql) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "sql";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(sql, o0);
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$1) o1).$init(arg1);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$1) o1).$init(sql);
         ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
         return;
     }
 
     /** execSQL(Ljava/lang/String;[Ljava/lang/Object;)V */
-    public static void execSQL$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void execSQL2(Object self, Object sql, Object bindArgs) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "sql";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(sql, o0);
         o0 = "bindArgs";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(bindArgs, o0);
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$2.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$2) o1).$init(arg1, arg2);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$2) o1).$init(sql, bindArgs);
         ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
         return;
     }
@@ -314,7 +314,7 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase$room_runtime_release();
+                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     i0 = 0;
@@ -333,19 +333,19 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** insert(Ljava/lang/String;ILandroid/content/ContentValues;)J */
-    public static long insert(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static long insert(Object self, Object table, int conflictAlgorithm, Object values) throws Throwable {
         Object o0 = null, o1 = null;
         long lA1 = 0L;
         o0 = "table";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(table, o0);
         o0 = "values";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(values, o0);
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$insert$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$insert$1) o1).$init(arg1, arg2, arg3);
-        arg1 = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
-        arg1 = bridge.Runtime.cast(arg1, api.java.lang.Number.class);
-        lA1 = ((api.java.lang.Number) arg1).longValue();
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$insert$1) o1).$init(table, conflictAlgorithm, values);
+        table = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
+        table = bridge.Runtime.cast(table, api.java.lang.Number.class);
+        lA1 = ((api.java.lang.Number) table).longValue();
         return lA1;
     }
 
@@ -370,7 +370,7 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase$room_runtime_release();
+                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     i0 = 0;
@@ -397,7 +397,7 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase$room_runtime_release();
+                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     i0 = 0;
@@ -435,15 +435,15 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** needUpgrade(I)Z */
-    public static int needUpgrade(Object self, int arg1) throws Throwable {
+    public static int needUpgrade(Object self, int newVersion) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$needUpgrade$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$needUpgrade$1) o1).$init(arg1);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$needUpgrade$1) o1).$init(newVersion);
         oA1 = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
         oA1 = bridge.Runtime.cast(oA1, api.java.lang.Boolean.class);
-        arg1 = ((api.java.lang.Boolean) oA1).booleanValue();
-        return arg1;
+        newVersion = ((api.java.lang.Boolean) oA1).booleanValue();
+        return newVersion;
     }
 
     /** pokeOpen()V */
@@ -456,7 +456,7 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** query(Landroidx/sqlite/db/SupportSQLiteQuery;)Landroid/database/Cursor; */
-    public static Object query(Object self, Object arg1) throws Throwable {
+    public static Object query(Object self, Object query) throws Throwable {
         Object o0 = null, o1 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -464,12 +464,12 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(query, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                         o0 = ((api.androidx.room.AutoCloser) o0).incrementCountAndEnsureDbIsOpen();
-                        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(arg1);
+                        query = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(query);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -477,19 +477,19 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
                 case 2:
                     o0 = api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.$allocate();
                     o1 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) o0).$init(arg1, o1);
+                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) o0).$init(query, o1);
                     return o0;
                 case 3:
-                    arg1 = caughtError;
+                    query = caughtError;
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                     ((api.androidx.room.AutoCloser) o0).decrementCountAndScheduleClose();
-                    throw (Throwable) arg1;
+                    throw (Throwable) query;
             }
         }
     }
 
     /** query(Landroidx/sqlite/db/SupportSQLiteQuery;Landroid/os/CancellationSignal;)Landroid/database/Cursor; */
-    public static Object query$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object query2(Object self, Object query, Object cancellationSignal) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -497,32 +497,32 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(query, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                         o0 = ((api.androidx.room.AutoCloser) o0).incrementCountAndEnsureDbIsOpen();
-                        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(arg1, arg2);
+                        query = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(query, cancellationSignal);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 2:
-                    arg2 = api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.$allocate();
+                    cancellationSignal = api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.$allocate();
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) arg2).$init(arg1, o0);
-                    return arg2;
+                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) cancellationSignal).$init(query, o0);
+                    return cancellationSignal;
                 case 3:
-                    arg1 = caughtError;
-                    arg2 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    ((api.androidx.room.AutoCloser) arg2).decrementCountAndScheduleClose();
-                    throw (Throwable) arg1;
+                    query = caughtError;
+                    cancellationSignal = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
+                    ((api.androidx.room.AutoCloser) cancellationSignal).decrementCountAndScheduleClose();
+                    throw (Throwable) query;
             }
         }
     }
 
     /** query(Ljava/lang/String;)Landroid/database/Cursor; */
-    public static Object query$3(Object self, Object arg1) throws Throwable {
+    public static Object query3(Object self, Object query) throws Throwable {
         Object o0 = null, o1 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -530,12 +530,12 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(query, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                         o0 = ((api.androidx.room.AutoCloser) o0).incrementCountAndEnsureDbIsOpen();
-                        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query$2(arg1);
+                        query = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query$2(query);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -543,19 +543,19 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
                 case 2:
                     o0 = api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.$allocate();
                     o1 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) o0).$init(arg1, o1);
+                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) o0).$init(query, o1);
                     return o0;
                 case 3:
-                    arg1 = caughtError;
+                    query = caughtError;
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                     ((api.androidx.room.AutoCloser) o0).decrementCountAndScheduleClose();
-                    throw (Throwable) arg1;
+                    throw (Throwable) query;
             }
         }
     }
 
     /** query(Ljava/lang/String;[Ljava/lang/Object;)Landroid/database/Cursor; */
-    public static Object query$4(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object query4(Object self, Object query, Object bindArgs) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -563,74 +563,74 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(query, o0);
                     o0 = "bindArgs";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(bindArgs, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
                         o0 = ((api.androidx.room.AutoCloser) o0).incrementCountAndEnsureDbIsOpen();
-                        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query$2(arg1, arg2);
+                        query = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query$2(query, bindArgs);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 2:
-                    arg2 = api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.$allocate();
+                    bindArgs = api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.$allocate();
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) arg2).$init(arg1, o0);
-                    return arg2;
+                    ((api.androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor) bindArgs).$init(query, o0);
+                    return bindArgs;
                 case 3:
-                    arg1 = caughtError;
-                    arg2 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    ((api.androidx.room.AutoCloser) arg2).decrementCountAndScheduleClose();
-                    throw (Throwable) arg1;
+                    query = caughtError;
+                    bindArgs = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
+                    ((api.androidx.room.AutoCloser) bindArgs).decrementCountAndScheduleClose();
+                    throw (Throwable) query;
             }
         }
     }
 
     /** setForeignKeyConstraintsEnabled(Z)V */
-    public static void setForeignKeyConstraintsEnabled(Object self, int arg1) throws Throwable {
+    public static void setForeignKeyConstraintsEnabled(Object self, int enabled) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setForeignKeyConstraintsEnabled$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setForeignKeyConstraintsEnabled$1) o1).$init(arg1);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setForeignKeyConstraintsEnabled$1) o1).$init(enabled);
         ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
         return;
     }
 
     /** setLocale(Ljava/util/Locale;)V */
-    public static void setLocale(Object self, Object arg1) throws Throwable {
+    public static void setLocale(Object self, Object locale) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "locale";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(locale, o0);
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setLocale$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setLocale$1) o1).$init(arg1);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setLocale$1) o1).$init(locale);
         ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
         return;
     }
 
     /** setMaxSqlCacheSize(I)V */
-    public static void setMaxSqlCacheSize(Object self, int arg1) throws Throwable {
+    public static void setMaxSqlCacheSize(Object self, int cacheSize) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaxSqlCacheSize$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaxSqlCacheSize$1) o1).$init(arg1);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaxSqlCacheSize$1) o1).$init(cacheSize);
         ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
         return;
     }
 
     /** setMaximumSize(J)J */
-    public static long setMaximumSize(Object self, long arg1) throws Throwable {
+    public static long setMaximumSize(Object self, long numBytes) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o1 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaximumSize$1.$allocate();
-        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaximumSize$1) o1).$init(arg1);
+        ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaximumSize$1) o1).$init(numBytes);
         oA1 = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o1);
         oA1 = bridge.Runtime.cast(oA1, api.java.lang.Number.class);
-        arg1 = ((api.java.lang.Number) oA1).longValue();
-        return arg1;
+        numBytes = ((api.java.lang.Number) oA1).longValue();
+        return numBytes;
     }
 
     /** setPageSize(J)V */
@@ -652,11 +652,11 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
-                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase$room_runtime_release();
+                    o0 = ((api.androidx.room.AutoCloser) o0).getDelegateDatabase();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).setTransactionSuccessful();
-                    o0 = api.m6.E.a;
+                    o0 = api.m6.Unit.a;
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -686,25 +686,25 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** update(Ljava/lang/String;ILandroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/Object;)I */
-    public static int update(Object self, Object arg1, int arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+    public static int update(Object self, Object table, int conflictAlgorithm, Object values, Object whereClause, Object whereArgs) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i3 = 0, iA1 = 0;
         o0 = "table";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(table, o0);
         o0 = "values";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(values, o0);
         o0 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;
         o7 = api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$update$1.$allocate();
         o1 = o7;
-        o2 = arg1;
-        i3 = arg2;
-        o4 = arg3;
-        o5 = arg4;
-        o6 = arg5;
+        o2 = table;
+        i3 = conflictAlgorithm;
+        o4 = values;
+        o5 = whereClause;
+        o6 = whereArgs;
         ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$update$1) o1).$init(o2, i3, o4, o5, o6);
-        arg1 = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o7);
-        arg1 = bridge.Runtime.cast(arg1, api.java.lang.Number.class);
-        iA1 = ((api.java.lang.Number) arg1).intValue();
+        table = ((api.androidx.room.AutoCloser) o0).executeRefCountingFunction(o7);
+        table = bridge.Runtime.cast(table, api.java.lang.Number.class);
+        iA1 = ((api.java.lang.Number) table).intValue();
         return iA1;
     }
 
@@ -721,7 +721,7 @@ public final class AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase {
     }
 
     /** yieldIfContendedSafely(J)Z */
-    public static int yieldIfContendedSafely$2(Object self, long arg1) throws Throwable {
+    public static int yieldIfContendedSafely2(Object self, long sleepAfterYieldDelayMillis) throws Throwable {
         Object oA1 = null, oA2 = null;
         int iA1 = 0;
         oA1 = ((api.androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase) self).autoCloser;

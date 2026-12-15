@@ -1,13 +1,13 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.YearDirective */
+/** LocalDateFormat.kt (kotlinx.datetime.format.YearDirective) */
 public final class YearDirective {
     public boolean isYearOfEra;
     /** Lkotlinx/datetime/format/Padding; */
     public Object padding;
 
     /** <init>(Lkotlinx/datetime/format/Padding;Z)V */
-    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+    public static void initialize(Object self, Object padding, int isYearOfEra) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         int i0 = 0, i1 = 0, i4 = 0;
         int block = 0;
@@ -15,13 +15,13 @@ public final class YearDirective {
             switch (block) {
                 case 0:
                     o0 = "padding";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(padding, o0);
                     o0 = api.kotlinx.datetime.format.DateFields.INSTANCE;
                     o2 = ((api.kotlinx.datetime.format.DateFields) o0).getYear();
                     o0 = api.kotlinx.datetime.format.Padding.ZERO;
                     i1 = 4;
                     o6 = api.java.lang.Integer.valueOf(i1);
-                    if (arg1 != o0) { block = 2; continue; }
+                    if (padding != o0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
@@ -29,7 +29,7 @@ public final class YearDirective {
                 case 3:
                     o3 = api.java.lang.Integer.valueOf(i1);
                     o0 = api.kotlinx.datetime.format.Padding.SPACE;
-                    if (arg1 != o0) { block = 5; continue; }
+                    if (padding != o0) { block = 5; continue; }
                 case 4:
                     o5 = o6;
                     block = 6; continue;
@@ -42,8 +42,8 @@ public final class YearDirective {
                     o4 = null;
                     o1 = self;
                     ((api.kotlinx.datetime.internal.format.SignedIntFieldFormatDirective) o1).$init(o2, o3, o4, o5, o6);
-                    ((api.kotlinx.datetime.format.YearDirective) self).padding = arg1;
-                    ((api.kotlinx.datetime.format.YearDirective) self).isYearOfEra = arg2;
+                    ((api.kotlinx.datetime.format.YearDirective) self).padding = padding;
+                    ((api.kotlinx.datetime.format.YearDirective) self).isYearOfEra = isYearOfEra;
                     return;
             }
         }
@@ -69,30 +69,30 @@ public final class YearDirective {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.YearDirective ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.YearDirective ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.YearDirective) self).padding;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.YearDirective.class);
-                    o1 = ((api.kotlinx.datetime.format.YearDirective) arg1).padding;
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.YearDirective.class);
+                    o1 = ((api.kotlinx.datetime.format.YearDirective) other).padding;
                     if (o0 != o1) { block = 4; continue; }
                 case 2:
                     i0 = ((api.kotlinx.datetime.format.YearDirective) self).isYearOfEra;
-                    iA1 = ((api.kotlinx.datetime.format.YearDirective) arg1).isYearOfEra;
+                    iA1 = ((api.kotlinx.datetime.format.YearDirective) other).isYearOfEra;
                     if (i0 != iA1) { block = 4; continue; }
                 case 3:
                     iA1 = 1;
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 5:
                     return iA1;
             }

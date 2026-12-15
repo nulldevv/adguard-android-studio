@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavOptions */
+/** NavOptions.kt (androidx.navigation.NavOptions) */
 public final class NavOptions {
     public int enterAnim;
     public int exitAnim;
@@ -14,37 +14,37 @@ public final class NavOptions {
     public boolean singleTop;
 
     /** <init>(ZZIZZIIII)V */
-    public static void initialize(Object self, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6, int arg7, int arg8, int arg9) throws Throwable {
+    public static void initialize(Object self, int singleTop, int restoreState, int popUpToId, int popUpToInclusive, int popUpToSaveState, int enterAnim, int exitAnim, int popEnterAnim, int popExitAnim) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavOptions) self).singleTop = arg1;
-        ((api.androidx.navigation.NavOptions) self).restoreState = arg2;
-        ((api.androidx.navigation.NavOptions) self).popUpToId = arg3;
-        ((api.androidx.navigation.NavOptions) self).popUpToInclusive = arg4;
-        ((api.androidx.navigation.NavOptions) self).popUpToSaveState = arg5;
-        ((api.androidx.navigation.NavOptions) self).enterAnim = arg6;
-        ((api.androidx.navigation.NavOptions) self).exitAnim = arg7;
-        ((api.androidx.navigation.NavOptions) self).popEnterAnim = arg8;
-        ((api.androidx.navigation.NavOptions) self).popExitAnim = arg9;
+        ((api.androidx.navigation.NavOptions) self).singleTop = singleTop;
+        ((api.androidx.navigation.NavOptions) self).restoreState = restoreState;
+        ((api.androidx.navigation.NavOptions) self).popUpToId = popUpToId;
+        ((api.androidx.navigation.NavOptions) self).popUpToInclusive = popUpToInclusive;
+        ((api.androidx.navigation.NavOptions) self).popUpToSaveState = popUpToSaveState;
+        ((api.androidx.navigation.NavOptions) self).enterAnim = enterAnim;
+        ((api.androidx.navigation.NavOptions) self).exitAnim = exitAnim;
+        ((api.androidx.navigation.NavOptions) self).popEnterAnim = popEnterAnim;
+        ((api.androidx.navigation.NavOptions) self).popExitAnim = popExitAnim;
         return;
     }
 
     /** <init>(ZZLjava/lang/String;ZZIIII)V */
-    public static void initialize$2(Object self, int arg1, int arg2, Object arg3, int arg4, int arg5, int arg6, int arg7, int arg8, int arg9) throws Throwable {
+    public static void initialize$2(Object self, int singleTop, int restoreState, Object popUpToRoute, int popUpToInclusive, int popUpToSaveState, int enterAnim, int exitAnim, int popEnterAnim, int popExitAnim) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0;
-        o0 = arg3;
+        o0 = popUpToRoute;
         o1 = api.androidx.navigation.NavDestination.Companion;
-        o1 = ((api.androidx.navigation.NavDestination$Companion) o1).createRoute(arg3);
+        o1 = ((api.androidx.navigation.NavDestination$Companion) o1).createRoute(popUpToRoute);
         i5 = ((api.java.lang.String) o1).$hashCode();
         o2 = self;
-        i3 = arg1;
-        i4 = arg2;
-        i6 = arg4;
-        i7 = arg5;
-        i8 = arg6;
-        i9 = arg7;
-        i10 = arg8;
-        i11 = arg9;
+        i3 = singleTop;
+        i4 = restoreState;
+        i6 = popUpToInclusive;
+        i7 = popUpToSaveState;
+        i8 = enterAnim;
+        i9 = exitAnim;
+        i10 = popEnterAnim;
+        i11 = popExitAnim;
         ((api.androidx.navigation.NavOptions) o2).$init(i3, i4, i5, i6, i7, i8, i9, i10, i11);
         o1 = self;
         ((api.androidx.navigation.NavOptions) o1).popUpToRoute = o0;
@@ -52,7 +52,7 @@ public final class NavOptions {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -60,59 +60,59 @@ public final class NavOptions {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
                     i1 = 0;
                     o1 = null;
-                    if (arg1 == null) { block = 18; continue; }
+                    if (other == null) { block = 18; continue; }
                 case 3:
-                    i2 = (arg1 instanceof api.androidx.navigation.NavOptions ? 1 : 0);
+                    i2 = (other instanceof api.androidx.navigation.NavOptions ? 1 : 0);
                     if (i2 != 0) { block = 5; continue; }
                 case 4:
                     block = 18; continue;
                 case 5:
                     i2 = ((api.androidx.navigation.NavOptions) self).singleTop;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavOptions.class);
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).singleTop;
+                    other = bridge.Runtime.cast(other, api.androidx.navigation.NavOptions.class);
+                    i3 = ((api.androidx.navigation.NavOptions) other).singleTop;
                     if (i2 != i3) { block = 16; continue; }
                 case 6:
                     i2 = ((api.androidx.navigation.NavOptions) self).restoreState;
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).restoreState;
+                    i3 = ((api.androidx.navigation.NavOptions) other).restoreState;
                     if (i2 != i3) { block = 16; continue; }
                 case 7:
                     i2 = ((api.androidx.navigation.NavOptions) self).popUpToId;
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).popUpToId;
+                    i3 = ((api.androidx.navigation.NavOptions) other).popUpToId;
                     if (i2 != i3) { block = 16; continue; }
                 case 8:
                     o2 = ((api.androidx.navigation.NavOptions) self).popUpToRoute;
-                    o3 = ((api.androidx.navigation.NavOptions) arg1).popUpToRoute;
-                    i2 = api.kotlin.jvm.internal.p.a(o2, o3);
+                    o3 = ((api.androidx.navigation.NavOptions) other).popUpToRoute;
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, o3);
                     if (i2 == 0) { block = 16; continue; }
                 case 9:
                     i2 = ((api.androidx.navigation.NavOptions) self).popUpToInclusive;
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).popUpToInclusive;
+                    i3 = ((api.androidx.navigation.NavOptions) other).popUpToInclusive;
                     if (i2 != i3) { block = 16; continue; }
                 case 10:
                     i2 = ((api.androidx.navigation.NavOptions) self).popUpToSaveState;
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).popUpToSaveState;
+                    i3 = ((api.androidx.navigation.NavOptions) other).popUpToSaveState;
                     if (i2 != i3) { block = 16; continue; }
                 case 11:
                     i2 = ((api.androidx.navigation.NavOptions) self).enterAnim;
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).enterAnim;
+                    i3 = ((api.androidx.navigation.NavOptions) other).enterAnim;
                     if (i2 != i3) { block = 16; continue; }
                 case 12:
                     i2 = ((api.androidx.navigation.NavOptions) self).exitAnim;
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).exitAnim;
+                    i3 = ((api.androidx.navigation.NavOptions) other).exitAnim;
                     if (i2 != i3) { block = 16; continue; }
                 case 13:
                     i2 = ((api.androidx.navigation.NavOptions) self).popEnterAnim;
-                    i3 = ((api.androidx.navigation.NavOptions) arg1).popEnterAnim;
+                    i3 = ((api.androidx.navigation.NavOptions) other).popEnterAnim;
                     if (i2 != i3) { block = 16; continue; }
                 case 14:
                     i2 = ((api.androidx.navigation.NavOptions) self).popExitAnim;
-                    iA1 = ((api.androidx.navigation.NavOptions) arg1).popExitAnim;
+                    iA1 = ((api.androidx.navigation.NavOptions) other).popExitAnim;
                     if (i2 != iA1) { block = 16; continue; }
                 case 15:
                     block = 17; continue;
@@ -353,7 +353,7 @@ public final class NavOptions {
                 case 20:
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "sb.toString()";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     return o0;
             }
         }

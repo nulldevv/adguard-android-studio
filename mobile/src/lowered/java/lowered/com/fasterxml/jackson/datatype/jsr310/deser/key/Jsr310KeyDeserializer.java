@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser.key;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.key.Jsr310KeyDeserializer */
+/** Jsr310KeyDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.key.Jsr310KeyDeserializer) */
 public abstract class Jsr310KeyDeserializer {
 
     /** deserialize(Ljava/lang/String;Lcom/fasterxml/jackson/databind/DeserializationContext;)Ljava/lang/Object; */

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.NullsFailProvider */
+/** NullsFailProvider.java (com.fasterxml.jackson.databind.deser.impl.NullsFailProvider) */
 public final class NullsFailProvider {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/PropertyName; */

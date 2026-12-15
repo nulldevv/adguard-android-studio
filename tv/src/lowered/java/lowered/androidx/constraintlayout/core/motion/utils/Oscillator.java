@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.utils;
 
-/** androidx.constraintlayout.core.motion.utils.Oscillator */
+/** Oscillator.java (androidx.constraintlayout.core.motion.utils.Oscillator) */
 public final class Oscillator {
     public static final int BOUNCE = 6;
     public static final int COS_WAVE = 5;

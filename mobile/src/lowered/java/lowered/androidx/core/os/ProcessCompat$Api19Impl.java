@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.ProcessCompat$Api19Impl */
+/** ProcessCompat.java (androidx.core.os.ProcessCompat$Api19Impl) */
 public final class ProcessCompat$Api19Impl {
     /** Ljava/lang/reflect/Method; */
     public static Object sMethodUserHandleIsAppMethod;

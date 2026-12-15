@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.TrustedWebActivityService */
+/** TrustedWebActivityService.java (androidx.browser.trusted.TrustedWebActivityService) */
 public abstract class TrustedWebActivityService {
     public static final String ACTION_TRUSTED_WEB_ACTIVITY_SERVICE = "android.support.customtabs.trusted.TRUSTED_WEB_ACTIVITY_SERVICE";
     public static final String KEY_SMALL_ICON_BITMAP = "android.support.customtabs.trusted.SMALL_ICON_BITMAP";

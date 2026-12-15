@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.OnBackPressedCallback */
+/** OnBackPressedCallback.kt (androidx.activity.OnBackPressedCallback) */
 public abstract class OnBackPressedCallback {
     /** Ljava/util/concurrent/CopyOnWriteArrayList; */
     public Object cancellables;
@@ -12,10 +12,10 @@ public abstract class OnBackPressedCallback {
     public abstract void handleOnBackPressed();
 
     /** <init>(Z)V */
-    public static void initialize(Object self, int arg1) throws Throwable {
+    public static void initialize(Object self, int enabled) throws Throwable {
         Object oA1 = null;
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.activity.OnBackPressedCallback) self).isEnabled = arg1;
+        ((api.androidx.activity.OnBackPressedCallback) self).isEnabled = enabled;
         oA1 = api.java.util.concurrent.CopyOnWriteArrayList.$allocate();
         ((api.java.util.concurrent.CopyOnWriteArrayList) oA1).$init();
         ((api.androidx.activity.OnBackPressedCallback) self).cancellables = oA1;
@@ -23,17 +23,17 @@ public abstract class OnBackPressedCallback {
     }
 
     /** addCancellable(Landroidx/activity/Cancellable;)V */
-    public static void addCancellable(Object self, Object arg1) throws Throwable {
+    public static void addCancellable(Object self, Object cancellable) throws Throwable {
         Object o0 = null;
         o0 = "cancellable";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(cancellable, o0);
         o0 = ((api.androidx.activity.OnBackPressedCallback) self).cancellables;
-        ((api.java.util.concurrent.CopyOnWriteArrayList) o0).add(arg1);
+        ((api.java.util.concurrent.CopyOnWriteArrayList) o0).add(cancellable);
         return;
     }
 
     /** getEnabledChangedCallback$activity_release()LB6/a; */
-    public static Object getEnabledChangedCallback$activity_release(Object self) throws Throwable {
+    public static Object getEnabledChangedCallback(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.activity.OnBackPressedCallback) self).enabledChangedCallback;
         return o0;
@@ -45,18 +45,18 @@ public abstract class OnBackPressedCallback {
     }
 
     /** handleOnBackProgressed(Landroidx/activity/BackEventCompat;)V */
-    public static void handleOnBackProgressed(Object self, Object arg1) throws Throwable {
+    public static void handleOnBackProgressed(Object self, Object backEvent) throws Throwable {
         Object o0 = null;
         o0 = "backEvent";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(backEvent, o0);
         return;
     }
 
     /** handleOnBackStarted(Landroidx/activity/BackEventCompat;)V */
-    public static void handleOnBackStarted(Object self, Object arg1) throws Throwable {
+    public static void handleOnBackStarted(Object self, Object backEvent) throws Throwable {
         Object o0 = null;
         o0 = "backEvent";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(backEvent, o0);
         return;
     }
 
@@ -92,17 +92,17 @@ public abstract class OnBackPressedCallback {
     }
 
     /** removeCancellable(Landroidx/activity/Cancellable;)V */
-    public static void removeCancellable(Object self, Object arg1) throws Throwable {
+    public static void removeCancellable(Object self, Object cancellable) throws Throwable {
         Object o0 = null;
         o0 = "cancellable";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(cancellable, o0);
         o0 = ((api.androidx.activity.OnBackPressedCallback) self).cancellables;
-        ((api.java.util.concurrent.CopyOnWriteArrayList) o0).remove(arg1);
+        ((api.java.util.concurrent.CopyOnWriteArrayList) o0).remove(cancellable);
         return;
     }
 
     /** setEnabled(Z)V */
-    public static void setEnabled(Object self, int arg1) throws Throwable {
+    public static void setIsEnabled(Object self, int arg1) throws Throwable {
         Object oA1 = null;
         int block = 0;
         for (;;) {
@@ -112,7 +112,7 @@ public abstract class OnBackPressedCallback {
                     oA1 = ((api.androidx.activity.OnBackPressedCallback) self).enabledChangedCallback;
                     if (oA1 == null) { block = 2; continue; }
                 case 1:
-                    ((api.B6.a) oA1).invoke();
+                    ((api.B6.Functions$a) oA1).invoke();
                 case 2:
                     return;
             }
@@ -120,7 +120,7 @@ public abstract class OnBackPressedCallback {
     }
 
     /** setEnabledChangedCallback$activity_release(LB6/a;)V */
-    public static void setEnabledChangedCallback$activity_release(Object self, Object arg1) throws Throwable {
+    public static void setEnabledChangedCallback(Object self, Object arg1) throws Throwable {
         ((api.androidx.activity.OnBackPressedCallback) self).enabledChangedCallback = arg1;
         return;
     }

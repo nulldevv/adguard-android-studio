@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$v$b */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$v$b) */
 public final class UpdatesFragment$v$b {
     /** Lcom/adguard/android/ui/fragment/UpdatesFragment; */
     public Object e;
@@ -13,7 +13,7 @@ public final class UpdatesFragment$v$b {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$v$b) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$v$b) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -38,8 +38,8 @@ public final class UpdatesFragment$v$b {
                     if (i4 == 0) { block = 3; continue; }
                 case 2:
                     o4 = ((api.java.util.Iterator) o2).next();
-                    o4 = bridge.Runtime.cast(o4, api.e7.n.class);
-                    o4 = ((api.e7.n) o4).c();
+                    o4 = bridge.Runtime.cast(o4, api.e7.Tuples$n.class);
+                    o4 = ((api.e7.Tuples$n) o4).c();
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
                     ((api.java.util.Collection) o3).add(o4);
                     block = 1; continue;
@@ -49,7 +49,7 @@ public final class UpdatesFragment$v$b {
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$v$b) self).e;
                     o0 = ((api.androidx.fragment.app.Fragment) o0).getActivity();
                     i1 = api.e.b.H;
-                    oA1 = api.g.o.c(oA1, o0, i1);
+                    oA1 = api.g.StringExtenstions.c(oA1, o0, i1);
                     return oA1;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.SpecialEffectsController$Operation$State$Companion */
+/** SpecialEffectsController.kt (androidx.fragment.app.SpecialEffectsController$Operation$State$Companion) */
 public final class SpecialEffectsController$Operation$State$Companion {
 
     /** <init>()V */
@@ -24,7 +24,7 @@ public final class SpecialEffectsController$Operation$State$Companion {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = Float.floatToRawIntBits(((api.android.view.View) arg1).getAlpha());
                     i1 = 0;
                     o1 = null;

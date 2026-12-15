@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.assistant;
 
-/** com.adguard.android.ui.fragment.assistant.AssistantAllowlistFragment */
+/** AssistantAllowlistFragment.kt (com.adguard.android.ui.fragment.assistant.AssistantAllowlistFragment) */
 public final class AssistantAllowlistFragment {
     /** Lcom/adguard/android/ui/fragment/assistant/AssistantAllowlistFragment$a; */
     public static Object k;
@@ -19,7 +19,7 @@ public final class AssistantAllowlistFragment {
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
-        ((api.Z4.m) self).$init();
+        ((api.Z4.NavigationTelemetryTrackingFragment) self).$init();
         return;
     }
 
@@ -32,26 +32,26 @@ public final class AssistantAllowlistFragment {
     /** z(Lcom/adguard/android/ui/fragment/assistant/AssistantAllowlistFragment;Landroid/view/View;)V */
     public static void z(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        api.com.adguard.mobile.multikit.common.ui.extension.i.h(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.h(arg1);
         return;
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.l0;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -59,29 +59,29 @@ public final class AssistantAllowlistFragment {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.Z4.m) self).$parent$onViewCreated(arg1, arg2);
-                    arg2 = ((api.androidx.fragment.app.Fragment) self).getArguments();
-                    if (arg2 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+                    ((api.Z4.NavigationTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
+                    savedInstanceState = ((api.androidx.fragment.app.Fragment) self).getArguments();
+                    if (savedInstanceState == null) { block = 2; continue; }
                 case 1:
                     o0 = "extra_added";
-                    iA2 = ((api.android.os.BaseBundle) arg2).getBoolean(o0);
-                    ((api.com.adguard.android.ui.fragment.assistant.AssistantAllowlistFragment) self).y(arg1, iA2);
-                    arg2 = ((api.android.view.View) arg1).getContext();
+                    iA2 = ((api.android.os.BaseBundle) savedInstanceState).getBoolean(o0);
+                    ((api.com.adguard.android.ui.fragment.assistant.AssistantAllowlistFragment) self).y(view, iA2);
+                    savedInstanceState = ((api.android.view.View) view).getContext();
                     o0 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(savedInstanceState, o0);
                     i0 = api.e.b.c;
-                    iA2 = Float.floatToRawIntBits(api.y3.f.b(arg2, i0));
-                    o0 = api.W4.l.All;
-                    api.W4.g.b(arg1, Float.intBitsToFloat(iA2), o0);
+                    iA2 = Float.floatToRawIntBits(api.y3.DimensionExtensions.b(savedInstanceState, i0));
+                    o0 = api.W4.MakeRoundedExtensions$l.All;
+                    api.W4.MakeRoundedExtensions$g.b(view, Float.intBitsToFloat(iA2), o0);
                     return;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    view = null;
                     iA2 = 3;
                     i0 = 0;
                     o0 = null;
-                    api.com.adguard.mobile.multikit.common.ui.extension.i.b(self, iA1, o0, iA2, o0);
+                    api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.b(self, iA1, o0, iA2, o0);
                     return;
             }
         }
@@ -127,14 +127,14 @@ public final class AssistantAllowlistFragment {
                     oA2 = api.Q1.a.$allocate();
                     ((api.Q1.a) oA2).$init(self);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).setOnClickListener(oA2);
-                    api.kotlin.jvm.internal.p.d(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1);
                     oA2 = ((api.android.view.View) arg1).getContext();
                     o0 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(oA2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(oA2, o0);
                     i0 = api.e.b.c;
-                    arg2 = Float.floatToRawIntBits(api.y3.f.b(oA2, i0));
-                    o0 = api.W4.l.Bottom;
-                    api.W4.g.b(arg1, Float.intBitsToFloat(arg2), o0);
+                    arg2 = Float.floatToRawIntBits(api.y3.DimensionExtensions.b(oA2, i0));
+                    o0 = api.W4.MakeRoundedExtensions$l.Bottom;
+                    api.W4.MakeRoundedExtensions$g.b(arg1, Float.intBitsToFloat(arg2), o0);
                     return;
             }
         }

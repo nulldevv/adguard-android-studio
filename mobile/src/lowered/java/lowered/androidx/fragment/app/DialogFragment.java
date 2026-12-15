@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.DialogFragment */
+/** DialogFragment.java (androidx.fragment.app.DialogFragment) */
 public final class DialogFragment {
     public static final String SAVED_BACK_STACK_ID = "android:backStackId";
     public static final String SAVED_CANCELABLE = "android:cancelable";

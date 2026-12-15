@@ -1,19 +1,19 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.HttpsCaInstallationActivity */
+/** HttpsCaInstallationActivity.kt (com.adguard.android.ui.activity.HttpsCaInstallationActivity) */
 public final class HttpsCaInstallationActivity {
     /** Lcom/adguard/android/ui/activity/HttpsCaInstallationActivity$a; */
     public static Object l;
     /** LC3/a; */
     public static Object m;
     /** Le7/g; */
-    public Object e;
+    public Object httpsFilteringManager;
     /** Le7/g; */
-    public Object i;
+    public Object notificationManager;
     /** Le7/g; */
-    public Object j;
+    public Object bus;
     /** LJ/q; */
-    public Object k;
+    public Object securityCaType;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -24,12 +24,12 @@ public final class HttpsCaInstallationActivity {
         o1 = null;
         ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity$a) o0).$init(o1);
         api.com.adguard.android.ui.activity.HttpsCaInstallationActivity.l = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.adguard.android.ui.activity.HttpsCaInstallationActivity.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.android.ui.activity.HttpsCaInstallationActivity.m = o0;
         return;
     }
@@ -45,44 +45,44 @@ public final class HttpsCaInstallationActivity {
         o1 = null;
         ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity$b) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).e = o0;
+        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).httpsFilteringManager = o0;
         o0 = api.com.adguard.android.ui.activity.HttpsCaInstallationActivity$c.$allocate();
         ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity$c) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).i = o0;
+        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).notificationManager = o0;
         o0 = api.com.adguard.android.ui.activity.HttpsCaInstallationActivity$d.$allocate();
         ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity$d) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).j = o0;
-        o0 = api.J.q.Personal;
-        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).k = o0;
+        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).bus = o0;
+        o0 = api.J.SecurityCertificateType.Personal;
+        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).securityCaType = o0;
         return;
     }
 
     /** onActivityResult(IILandroid/content/Intent;)V */
-    public static void onActivityResult(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static void onActivityResult(Object self, int requestCode, int resultCode, Object data) throws Throwable {
         Object o0 = null, oA2 = null;
         int iA3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.androidx.fragment.app.FragmentActivity) self).$parent$onActivityResult(arg1, arg2, arg3);
+                    ((api.androidx.fragment.app.FragmentActivity) self).$parent$onActivityResult(requestCode, resultCode, data);
                     iA3 = 123;
-                    if (arg1 != iA3) { block = 3; continue; }
+                    if (requestCode != iA3) { block = 3; continue; }
                 case 1:
-                    arg1 = -1;
-                    if (arg2 != arg1) { block = 3; continue; }
+                    requestCode = -1;
+                    if (resultCode != requestCode) { block = 3; continue; }
                 case 2:
-                    oA2 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).q();
-                    arg3 = api.J.d.a;
-                    o0 = api.J.d.class;
-                    o0 = api.kotlin.jvm.internal.H.b(o0);
-                    ((api.m3.e) oA2).a(o0, arg3);
-                    oA2 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).r();
+                    oA2 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).getBus();
+                    data = api.J.CheckHttpsCaEvent.a;
+                    o0 = api.J.CheckHttpsCaEvent.class;
+                    o0 = api.kotlin.jvm.internal.Reflection.b(o0);
+                    ((api.m3.Bus$e) oA2).a(o0, data);
+                    oA2 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).getHttpsFilteringManager();
                     iA3 = 1;
-                    ((api.J.i) oA2).R7(iA3);
-                    ((api.android.app.Activity) self).setResult(arg1);
+                    ((api.J.HttpsFilteringManager) oA2).R7(iA3);
+                    ((api.android.app.Activity) self).setResult(requestCode);
                 case 3:
                     ((api.android.app.Activity) self).finish();
                     return;
@@ -91,7 +91,7 @@ public final class HttpsCaInstallationActivity {
     }
 
     /** onCreate(Landroid/os/Bundle;)V */
-    public static void onCreate(Object self, Object arg1) throws Throwable {
+    public static void onCreate(Object self, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -99,42 +99,42 @@ public final class HttpsCaInstallationActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.androidx.fragment.app.FragmentActivity) self).$parent$onCreate(arg1);
-                    arg1 = ((api.android.app.Activity) self).getIntent();
+                    ((api.androidx.fragment.app.FragmentActivity) self).$parent$onCreate(savedInstanceState);
+                    savedInstanceState = ((api.android.app.Activity) self).getIntent();
                     o0 = "cert_type";
-                    arg1 = ((api.android.content.Intent) arg1).getSerializableExtra(o0);
-                    if (arg1 == null) { block = 7; continue; }
+                    savedInstanceState = ((api.android.content.Intent) savedInstanceState).getSerializableExtra(o0);
+                    if (savedInstanceState == null) { block = 7; continue; }
                 case 1:
-                    i0 = (arg1 instanceof api.J.q ? 1 : 0);
+                    i0 = (savedInstanceState instanceof api.J.SecurityCertificateType ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
-                    arg1 = bridge.Runtime.cast(arg1, api.J.q.class);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.J.SecurityCertificateType.class);
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    savedInstanceState = null;
                 case 4:
-                    if (arg1 != null) { block = 6; continue; }
+                    if (savedInstanceState != null) { block = 6; continue; }
                 case 5:
-                    arg1 = api.J.q.Personal;
+                    savedInstanceState = api.J.SecurityCertificateType.Personal;
                 case 6:
-                    ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).k = arg1;
+                    ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).securityCaType = savedInstanceState;
                 case 7:
                     try {
-                        arg1 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).r();
-                        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).k;
-                        arg1 = ((api.J.i) arg1).V7(o0);
-                        if (arg1 != null) { block = 10; continue; }
+                        savedInstanceState = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).getHttpsFilteringManager();
+                        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).securityCaType;
+                        savedInstanceState = ((api.J.HttpsFilteringManager) savedInstanceState).V7(o0);
+                        if (savedInstanceState != null) { block = 10; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
                     }
                 case 8:
                     try {
-                        arg1 = api.java.lang.Throwable.$allocate();
+                        savedInstanceState = api.java.lang.Throwable.$allocate();
                         o0 = "Intent must not be null";
-                        ((api.java.lang.Throwable) arg1).$init(o0);
-                        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).t(arg1);
+                        ((api.java.lang.Throwable) savedInstanceState).$init(o0);
+                        ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).t(savedInstanceState);
                         return;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -142,7 +142,7 @@ public final class HttpsCaInstallationActivity {
                     }
                 case 9:
                     try {
-                        arg1 = caughtError;
+                        savedInstanceState = caughtError;
                         block = 12; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -151,7 +151,7 @@ public final class HttpsCaInstallationActivity {
                 case 10:
                     try {
                         i0 = 123;
-                        ((api.androidx.activity.ComponentActivity) self).startActivityForResult(arg1, i0);
+                        ((api.androidx.activity.ComponentActivity) self).startActivityForResult(savedInstanceState, i0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
@@ -159,7 +159,7 @@ public final class HttpsCaInstallationActivity {
                 case 11:
                     block = 13; continue;
                 case 12:
-                    ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).t(arg1);
+                    ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).t(savedInstanceState);
                 case 13:
                     return;
             }
@@ -167,47 +167,47 @@ public final class HttpsCaInstallationActivity {
     }
 
     /** q()Lm3/e; */
-    public static Object q(Object self) throws Throwable {
+    public static Object getBus(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).j;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.m3.e.class);
+        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).bus;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.m3.Bus$e.class);
         return o0;
     }
 
     /** r()LJ/i; */
-    public static Object r(Object self) throws Throwable {
+    public static Object getHttpsFilteringManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).e;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.J.i.class);
+        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).httpsFilteringManager;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.J.HttpsFilteringManager.class);
         return o0;
     }
 
     /** s()LG0/c; */
-    public static Object s(Object self) throws Throwable {
+    public static Object getNotificationManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).i;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.G0.c.class);
+        o0 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).notificationManager;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.G0.NotificationManager.class);
         return o0;
     }
 
     /** t(Ljava/lang/Throwable;)V */
-    public static void t(Object self, Object arg1) throws Throwable {
+    public static void t(Object self, Object throwable) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         o0 = api.com.adguard.android.ui.activity.HttpsCaInstallationActivity.m;
         o1 = "Failed to install HTTPS CA";
-        ((api.C3.a) o0).warn(o1, arg1);
-        arg1 = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).s();
+        ((api.C3.AsyncLoggerDecorator) o0).warn(o1, throwable);
+        throwable = ((api.com.adguard.android.ui.activity.HttpsCaInstallationActivity) self).getNotificationManager();
         i0 = api.e.l.Td;
         i1 = 2;
         i2 = 0;
         o2 = null;
         i3 = 0;
         o3 = null;
-        api.G0.c.P(arg1, i0, i3, i1, o2);
+        api.G0.NotificationManager.P(throwable, i0, i3, i1, o2);
         ((api.android.app.Activity) self).finish();
         return;
     }

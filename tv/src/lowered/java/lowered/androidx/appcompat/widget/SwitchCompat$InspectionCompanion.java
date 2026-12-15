@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.SwitchCompat$InspectionCompanion */
+/** SwitchCompat$InspectionCompanion.java (androidx.appcompat.widget.SwitchCompat$InspectionCompanion) */
 public final class SwitchCompat$InspectionCompanion {
     public boolean mPropertiesMapped;
     public int mShowTextId;

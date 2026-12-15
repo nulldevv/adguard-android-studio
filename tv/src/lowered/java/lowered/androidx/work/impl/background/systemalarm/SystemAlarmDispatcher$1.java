@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.background.systemalarm;
 
-/** androidx.work.impl.background.systemalarm.SystemAlarmDispatcher$1 */
+/** SystemAlarmDispatcher.java (androidx.work.impl.background.systemalarm.SystemAlarmDispatcher$1) */
 public final class SystemAlarmDispatcher$1 {
     /** Landroidx/work/impl/background/systemalarm/SystemAlarmDispatcher; */
     public Object this$0;

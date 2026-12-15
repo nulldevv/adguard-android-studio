@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.QueryInterceptorStatement */
+/** QueryInterceptorStatement.kt (androidx.room.QueryInterceptorStatement) */
 public final class QueryInterceptorStatement {
     /** Ljava/util/List; */
     public Object bindArgsCache;
@@ -13,24 +13,24 @@ public final class QueryInterceptorStatement {
     public String sqlStatement;
 
     /** <init>(Landroidx/sqlite/db/SupportSQLiteStatement;Ljava/lang/String;Ljava/util/concurrent/Executor;Landroidx/room/RoomDatabase$QueryCallback;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize(Object self, Object delegate, Object sqlStatement, Object queryCallbackExecutor, Object queryCallback) throws Throwable {
         Object o0 = null;
         o0 = "delegate";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(delegate, o0);
         o0 = "sqlStatement";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(sqlStatement, o0);
         o0 = "queryCallbackExecutor";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(queryCallbackExecutor, o0);
         o0 = "queryCallback";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(queryCallback, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.QueryInterceptorStatement) self).delegate = arg1;
-        ((api.androidx.room.QueryInterceptorStatement) self).sqlStatement = arg2;
-        ((api.androidx.room.QueryInterceptorStatement) self).queryCallbackExecutor = arg3;
-        ((api.androidx.room.QueryInterceptorStatement) self).queryCallback = arg4;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.room.QueryInterceptorStatement) self).bindArgsCache = arg1;
+        ((api.androidx.room.QueryInterceptorStatement) self).delegate = delegate;
+        ((api.androidx.room.QueryInterceptorStatement) self).sqlStatement = sqlStatement;
+        ((api.androidx.room.QueryInterceptorStatement) self).queryCallbackExecutor = queryCallbackExecutor;
+        ((api.androidx.room.QueryInterceptorStatement) self).queryCallback = queryCallback;
+        delegate = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) delegate).$init();
+        ((api.androidx.room.QueryInterceptorStatement) self).bindArgsCache = delegate;
         return;
     }
 
@@ -38,7 +38,7 @@ public final class QueryInterceptorStatement {
     public static void execute$lambda$0(Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) arg1).queryCallback;
         o1 = ((api.androidx.room.QueryInterceptorStatement) arg1).sqlStatement;
         arg1 = ((api.androidx.room.QueryInterceptorStatement) arg1).bindArgsCache;
@@ -50,7 +50,7 @@ public final class QueryInterceptorStatement {
     public static void executeInsert$lambda$2(Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) arg1).queryCallback;
         o1 = ((api.androidx.room.QueryInterceptorStatement) arg1).sqlStatement;
         arg1 = ((api.androidx.room.QueryInterceptorStatement) arg1).bindArgsCache;
@@ -62,7 +62,7 @@ public final class QueryInterceptorStatement {
     public static void executeUpdateDelete$lambda$1(Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) arg1).queryCallback;
         o1 = ((api.androidx.room.QueryInterceptorStatement) arg1).sqlStatement;
         arg1 = ((api.androidx.room.QueryInterceptorStatement) arg1).bindArgsCache;
@@ -95,21 +95,21 @@ public final class QueryInterceptorStatement {
     }
 
     /** saveArgsToCache(ILjava/lang/Object;)V */
-    public static void saveArgsToCache(Object self, int arg1, Object arg2) throws Throwable {
+    public static void saveArgsToCache(Object self, int bindIndex, Object value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = arg1 + -1;
+                    bindIndex = bindIndex + -1;
                     o0 = ((api.androidx.room.QueryInterceptorStatement) self).bindArgsCache;
                     i0 = ((api.java.util.List) o0).size();
-                    if (arg1 < i0) { block = 4; continue; }
+                    if (bindIndex < i0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.room.QueryInterceptorStatement) self).bindArgsCache;
                     i0 = ((api.java.util.List) o0).size();
-                    i0 = arg1 - i0;
+                    i0 = bindIndex - i0;
                     i0 = i0 + 1;
                     i1 = 0;
                     o1 = null;
@@ -124,7 +124,7 @@ public final class QueryInterceptorStatement {
                     block = 2; continue;
                 case 4:
                     o0 = ((api.androidx.room.QueryInterceptorStatement) self).bindArgsCache;
-                    ((api.java.util.List) o0).set(arg1, arg2);
+                    ((api.java.util.List) o0).set(bindIndex, value);
                     return;
             }
         }
@@ -134,7 +134,7 @@ public final class QueryInterceptorStatement {
     public static void simpleQueryForLong$lambda$3(Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) arg1).queryCallback;
         o1 = ((api.androidx.room.QueryInterceptorStatement) arg1).sqlStatement;
         arg1 = ((api.androidx.room.QueryInterceptorStatement) arg1).bindArgsCache;
@@ -146,7 +146,7 @@ public final class QueryInterceptorStatement {
     public static void simpleQueryForString$lambda$4(Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) arg1).queryCallback;
         o1 = ((api.androidx.room.QueryInterceptorStatement) arg1).sqlStatement;
         arg1 = ((api.androidx.room.QueryInterceptorStatement) arg1).bindArgsCache;
@@ -161,39 +161,39 @@ public final class QueryInterceptorStatement {
     }
 
     /** bindBlob(I[B)V */
-    public static void bindBlob(Object self, int arg1, Object arg2) throws Throwable {
+    public static void bindBlob(Object self, int index, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(index, value);
         o0 = ((api.androidx.room.QueryInterceptorStatement) self).delegate;
-        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindBlob(arg1, arg2);
+        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindBlob(index, value);
         return;
     }
 
     /** bindDouble(ID)V */
-    public static void bindDouble(Object self, int arg1, double arg2) throws Throwable {
-        long bits2 = Double.doubleToRawLongBits(arg2);
+    public static void bindDouble(Object self, int index, double value) throws Throwable {
+        long bits2 = Double.doubleToRawLongBits(value);
         Object o0 = null;
         o0 = api.java.lang.Double.valueOf(Double.longBitsToDouble(bits2));
-        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(arg1, o0);
+        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(index, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) self).delegate;
-        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindDouble(arg1, Double.longBitsToDouble(bits2));
+        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindDouble(index, Double.longBitsToDouble(bits2));
         return;
     }
 
     /** bindLong(IJ)V */
-    public static void bindLong(Object self, int arg1, long arg2) throws Throwable {
+    public static void bindLong(Object self, int index, long value) throws Throwable {
         Object o0 = null;
-        o0 = api.java.lang.Long.valueOf(arg2);
-        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(arg1, o0);
+        o0 = api.java.lang.Long.valueOf(value);
+        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(index, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) self).delegate;
-        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindLong(arg1, arg2);
+        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindLong(index, value);
         return;
     }
 
     /** bindNull(I)V */
-    public static void bindNull(Object self, int arg1) throws Throwable {
+    public static void bindNull(Object self, int index) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         o0 = ((api.androidx.room.QueryInterceptorStatement) self).bindArgsCache;
@@ -202,23 +202,23 @@ public final class QueryInterceptorStatement {
         o1 = new api.java.lang.Object[i1];
         o0 = ((api.java.util.Collection) o0).toArray(o1);
         o1 = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
-        api.kotlin.jvm.internal.p.d(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.d(o0, o1);
         i1 = java.lang.reflect.Array.getLength(o0);
         o0 = api.java.util.Arrays.copyOf$2(o0, i1);
-        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(arg1, o0);
+        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(index, o0);
         o0 = ((api.androidx.room.QueryInterceptorStatement) self).delegate;
-        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindNull(arg1);
+        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindNull(index);
         return;
     }
 
     /** bindString(ILjava/lang/String;)V */
-    public static void bindString(Object self, int arg1, Object arg2) throws Throwable {
+    public static void bindString(Object self, int index, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+        ((api.androidx.room.QueryInterceptorStatement) self).saveArgsToCache(index, value);
         o0 = ((api.androidx.room.QueryInterceptorStatement) self).delegate;
-        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindString(arg1, arg2);
+        ((api.androidx.sqlite.db.SupportSQLiteProgram) o0).bindString(index, value);
         return;
     }
 

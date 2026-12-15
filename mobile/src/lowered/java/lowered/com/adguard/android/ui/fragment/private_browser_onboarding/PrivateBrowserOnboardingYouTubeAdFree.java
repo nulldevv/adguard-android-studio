@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.private_browser_onboarding;
 
-/** com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree */
+/** PrivateBrowserOnboardingYouTubeAdFree.kt (com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree) */
 public final class PrivateBrowserOnboardingYouTubeAdFree {
     /** Le7/g; */
     public Object m;
@@ -9,13 +9,13 @@ public final class PrivateBrowserOnboardingYouTubeAdFree {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0;
-        ((api.P1.j) self).$init();
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree$a.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree$a) o0).$init(o1);
-        o2 = api.I2.Q.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
+        o2 = api.I2.PrivateBrowserOnboardingViewModel.class;
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
         o3 = api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree$b.$allocate();
         ((api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree$b) o3).$init(self);
         o4 = api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree$c.$allocate();
@@ -38,11 +38,11 @@ public final class PrivateBrowserOnboardingYouTubeAdFree {
     }
 
     /** E()LI2/Q; */
-    public static Object E(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree) self).m;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.I2.Q.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.I2.PrivateBrowserOnboardingViewModel.class);
         return o0;
     }
 
@@ -50,11 +50,11 @@ public final class PrivateBrowserOnboardingYouTubeAdFree {
     public static void F(Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         arg2 = ((api.androidx.fragment.app.Fragment) arg1).getActivity();
-        o0 = ((api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree) arg1).E();
+        o0 = ((api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree) arg1).getVm();
         o1 = ((api.com.adguard.android.ui.fragment.private_browser_onboarding.PrivateBrowserOnboardingYouTubeAdFree) arg1).D();
-        api.v2.y.a(arg1, arg2, o0, o1);
+        api.v2.RelatedToPrivateBrowserOnboardingExtensions.a(arg1, arg2, o0, o1);
         return;
     }
 
@@ -63,19 +63,19 @@ public final class PrivateBrowserOnboardingYouTubeAdFree {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         iA1 = api.e.f.g5;
         i0 = 0;
         o0 = null;
         i1 = 2;
-        api.Z4.k.p(arg1, iA1, o0, i1, o0);
+        api.Z4.NavigationFragment.p(arg1, iA1, o0, i1, o0);
         return;
     }
 
     /** D()Lz/e; */
     public static Object D(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.z.e.PrivateBrowserOnboardingScreen;
+        o0 = api.z.EventRefererPage.PrivateBrowserOnboardingScreen;
         return o0;
     }
 
@@ -87,20 +87,20 @@ public final class PrivateBrowserOnboardingYouTubeAdFree {
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.T1;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null, o5 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA2 = 0;
         int block = 0;
@@ -108,21 +108,21 @@ public final class PrivateBrowserOnboardingYouTubeAdFree {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.P1.j) self).$parent$onViewCreated(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+                    ((api.P1.BackButtonTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
                     iA2 = api.e.f.i2;
-                    arg2 = ((api.android.view.View) arg1).findViewById(iA2);
+                    savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
                     o0 = "findViewById(...)";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg2 = bridge.Runtime.cast(arg2, api.android.widget.ImageView.class);
+                    api.kotlin.jvm.internal.Intrinsics.f(savedInstanceState, o0);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.android.widget.ImageView.class);
                     i1 = api.e.f.t7;
-                    o1 = ((api.android.view.View) arg1).findViewById(i1);
-                    api.kotlin.jvm.internal.p.f(o1, o0);
+                    o1 = ((api.android.view.View) view).findViewById(i1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o0);
                     o1 = bridge.Runtime.cast(o1, api.android.widget.Button.class);
                     i2 = api.e.f.m9;
-                    arg1 = ((api.android.view.View) arg1).findViewById(i2);
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.android.widget.TextView.class);
+                    view = ((api.android.view.View) view).findViewById(i2);
+                    api.kotlin.jvm.internal.Intrinsics.f(view, o0);
+                    view = bridge.Runtime.cast(view, api.android.widget.TextView.class);
                     o0 = ((api.androidx.fragment.app.Fragment) self).getContext();
                     i2 = 0;
                     o2 = null;
@@ -141,13 +141,13 @@ public final class PrivateBrowserOnboardingYouTubeAdFree {
                     i2 = 63;
                     o2 = api.androidx.core.text.HtmlCompat.fromHtml(o0, i2);
                 case 4:
-                    ((api.android.widget.TextView) arg1).setText(o2);
-                    arg1 = api.c2.e.$allocate();
-                    ((api.c2.e) arg1).$init(self);
-                    ((api.android.view.View) arg2).setOnClickListener(arg1);
-                    arg1 = api.c2.f.$allocate();
-                    ((api.c2.f) arg1).$init(self);
-                    ((api.android.view.View) o1).setOnClickListener(arg1);
+                    ((api.android.widget.TextView) view).setText(o2);
+                    view = api.c2.e.$allocate();
+                    ((api.c2.e) view).$init(self);
+                    ((api.android.view.View) savedInstanceState).setOnClickListener(view);
+                    view = api.c2.f.$allocate();
+                    ((api.c2.f) view).$init(self);
+                    ((api.android.view.View) o1).setOnClickListener(view);
                     return;
             }
         }

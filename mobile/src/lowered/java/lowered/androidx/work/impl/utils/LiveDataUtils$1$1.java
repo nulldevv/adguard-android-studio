@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.LiveDataUtils$1$1 */
+/** LiveDataUtils.java (androidx.work.impl.utils.LiveDataUtils$1$1) */
 public final class LiveDataUtils$1$1 {
     /** Landroidx/work/impl/utils/LiveDataUtils$1; */
     public Object this$0;

@@ -1,6 +1,6 @@
 package lowered.a7;
 
-/** a7.J */
+/** utils.kt (a7.J) */
 public final class J {
 
     /** a(Ld7/g;Lh7/C;)LS6/c; */
@@ -12,13 +12,13 @@ public final class J {
             switch (block) {
                 case 0:
                     o0 = "c";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "wildcardType";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = ((api.h7.C) arg2).D();
                     if (o0 == null) { block = 10; continue; }
                 case 1:
-                    o0 = api.d7.d.$allocate();
+                    o0 = api.d7.LazyJavaAnnotations$d.$allocate();
                     i5 = 4;
                     i6 = 0;
                     o6 = null;
@@ -27,7 +27,7 @@ public final class J {
                     o1 = o0;
                     o2 = arg1;
                     o3 = arg2;
-                    ((api.d7.d) o1).$init(o2, o3, i4, i5, o6);
+                    ((api.d7.LazyJavaAnnotations$d) o1).$init(o2, o3, i4, i5, o6);
                     arg1 = ((api.java.lang.Iterable) o0).iterator();
                 case 2:
                     iA1 = ((api.java.util.Iterator) arg1).hasNext();
@@ -35,8 +35,8 @@ public final class J {
                 case 3:
                     arg2 = ((api.java.util.Iterator) arg1).next();
                     o0 = arg2;
-                    o0 = bridge.Runtime.cast(o0, api.S6.c.class);
-                    o1 = api.a7.v.f();
+                    o0 = bridge.Runtime.cast(o0, api.S6.AnnotationDescriptor.class);
+                    o1 = api.a7.JavaNullabilityAnnotationSettings$v.f();
                     i2 = java.lang.reflect.Array.getLength(o1);
                     i3 = 0;
                     o3 = null;
@@ -44,8 +44,8 @@ public final class J {
                     if (i3 >= i2) { block = 2; continue; }
                 case 5:
                     o4 = ((Object[]) o1)[i3];
-                    o5 = ((api.S6.c) o0).d();
-                    i4 = api.kotlin.jvm.internal.p.a(o5, o4);
+                    o5 = ((api.S6.AnnotationDescriptor) o0).d();
+                    i4 = api.kotlin.jvm.internal.Intrinsics.a(o5, o4);
                     if (i4 == 0) { block = 7; continue; }
                 case 6:
                     block = 9; continue;
@@ -56,7 +56,7 @@ public final class J {
                     iA1 = 0;
                     arg2 = null;
                 case 9:
-                    arg2 = bridge.Runtime.cast(arg2, api.S6.c.class);
+                    arg2 = bridge.Runtime.cast(arg2, api.S6.AnnotationDescriptor.class);
                     return arg2;
                 case 10:
                     arg1 = api.java.lang.IllegalArgumentException.$allocate();
@@ -77,14 +77,14 @@ public final class J {
             switch (block) {
                 case 0:
                     o0 = "memberDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.R6.y ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    i0 = (arg1 instanceof api.R6.FunctionDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
-                    o0 = api.c7.e.O;
-                    arg1 = ((api.R6.a) arg1).W(o0);
+                    o0 = api.c7.JavaMethodDescriptor.O;
+                    arg1 = ((api.R6.CallableDescriptor) arg1).W(o0);
                     o0 = api.java.lang.Boolean.TRUE;
-                    iA0 = api.kotlin.jvm.internal.p.a(arg1, o0);
+                    iA0 = api.kotlin.jvm.internal.Intrinsics.a(arg1, o0);
                     if (iA0 == 0) { block = 3; continue; }
                 case 2:
                     iA0 = 1;
@@ -107,11 +107,11 @@ public final class J {
             switch (block) {
                 case 0:
                     o0 = "javaTypeEnhancementState";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.a7.x) arg1).c();
-                    o0 = api.a7.v.e();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    arg1 = ((api.a7.JavaTypeEnhancementState) arg1).c();
+                    o0 = api.a7.JavaNullabilityAnnotationSettings$v.e();
                     arg1 = ((api.kotlin.jvm.functions.Function1) arg1).invoke(o0);
-                    o0 = api.a7.G.STRICT;
+                    o0 = api.a7.ReportLevel.STRICT;
                     if (arg1 != o0) { block = 2; continue; }
                 case 1:
                     iA0 = 1;
@@ -129,10 +129,10 @@ public final class J {
     public static Object d(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = api.a7.s.g(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+        arg1 = api.a7.JavaDescriptorVisibilities.g(arg1);
         o0 = "toDescriptorVisibility(...)";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
         return arg1;
     }
 }

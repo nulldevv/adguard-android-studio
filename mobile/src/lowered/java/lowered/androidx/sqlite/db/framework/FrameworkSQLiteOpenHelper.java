@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db.framework;
 
-/** androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper */
+/** FrameworkSQLiteOpenHelper.kt (androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) */
 public final class FrameworkSQLiteOpenHelper {
     /** Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$Companion; */
     public static Object Companion;
@@ -33,9 +33,9 @@ public final class FrameworkSQLiteOpenHelper {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         i7 = 24;
         i8 = 0;
         o8 = null;
@@ -56,9 +56,9 @@ public final class FrameworkSQLiteOpenHelper {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null, o8 = null;
         int i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         i7 = 16;
         i8 = 0;
         o8 = null;
@@ -74,22 +74,22 @@ public final class FrameworkSQLiteOpenHelper {
     }
 
     /** <init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V */
-    public static void initialize$3(Object self, Object arg1, Object arg2, Object arg3, int arg4, int arg5) throws Throwable {
+    public static void initialize$3(Object self, Object context, Object name, Object callback, int useNoBackupDirectory, int allowDataLossOnRecovery) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(callback, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).context = arg1;
-        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).name = arg2;
-        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).callback = arg3;
-        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).useNoBackupDirectory = arg4;
-        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).allowDataLossOnRecovery = arg5;
-        arg1 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$lazyDelegate$1.$allocate();
-        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$lazyDelegate$1) arg1).$init(self);
-        arg1 = api.e7.h.b(arg1);
-        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).lazyDelegate = arg1;
+        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).context = context;
+        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).name = name;
+        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).callback = callback;
+        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).useNoBackupDirectory = useNoBackupDirectory;
+        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).allowDataLossOnRecovery = allowDataLossOnRecovery;
+        context = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$lazyDelegate$1.$allocate();
+        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$lazyDelegate$1) context).$init(self);
+        context = api.e7.h.b(context);
+        ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).lazyDelegate = context;
         return;
     }
 
@@ -172,7 +172,7 @@ public final class FrameworkSQLiteOpenHelper {
     public static Object getDelegate(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).lazyDelegate;
-        o0 = ((api.e7.g) o0).getValue();
+        o0 = ((api.e7.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.class);
         return o0;
     }
@@ -192,7 +192,7 @@ public final class FrameworkSQLiteOpenHelper {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).lazyDelegate;
-                    i0 = ((api.e7.g) o0).isInitialized();
+                    i0 = ((api.e7.Lazy$g) o0).isInitialized();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).getDelegate();
@@ -232,7 +232,7 @@ public final class FrameworkSQLiteOpenHelper {
     }
 
     /** setWriteAheadLoggingEnabled(Z)V */
-    public static void setWriteAheadLoggingEnabled(Object self, int arg1) throws Throwable {
+    public static void setWriteAheadLoggingEnabled(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -240,13 +240,13 @@ public final class FrameworkSQLiteOpenHelper {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).lazyDelegate;
-                    i0 = ((api.e7.g) o0).isInitialized();
+                    i0 = ((api.e7.Lazy$g) o0).isInitialized();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).getDelegate();
-                    api.androidx.sqlite.db.SupportSQLiteCompat$Api16Impl.setWriteAheadLoggingEnabled(o0, arg1);
+                    api.androidx.sqlite.db.SupportSQLiteCompat$Api16Impl.setWriteAheadLoggingEnabled(o0, enabled);
                 case 2:
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).writeAheadLoggingEnabled = arg1;
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper) self).writeAheadLoggingEnabled = enabled;
                     return;
             }
         }

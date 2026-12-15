@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.NoOpInputMergerFactory */
+/** InputMergerFactory.kt (androidx.work.NoOpInputMergerFactory) */
 public final class NoOpInputMergerFactory {
     /** Landroidx/work/NoOpInputMergerFactory; */
     public static Object INSTANCE;
@@ -28,13 +28,13 @@ public final class NoOpInputMergerFactory {
     }
 
     /** createInputMerger(Ljava/lang/String;)Ljava/lang/Void; */
-    public static Object createInputMerger$2(Object self, Object arg1) throws Throwable {
+    public static Object createInputMerger2(Object self, Object className) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "className";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(className, o0);
         iA1 = 0;
-        arg1 = null;
-        return arg1;
+        className = null;
+        return className;
     }
 }

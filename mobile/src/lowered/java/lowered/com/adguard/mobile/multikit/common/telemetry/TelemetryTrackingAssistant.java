@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.telemetry;
 
-/** com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant */
+/** TelemetryTrackingAssistant.kt (com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant) */
 public abstract class TelemetryTrackingAssistant {
 
     /** b(Landroidx/lifecycle/LifecycleOwner;Lm3/e;LJ3/k;)V */

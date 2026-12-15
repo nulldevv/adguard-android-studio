@@ -1,22 +1,22 @@
 package lowered.com.skydoves.balloon;
 
-/** com.skydoves.balloon.Balloon */
+/** Balloon.kt (com.skydoves.balloon.Balloon) */
 public final class Balloon {
     /** Landroid/widget/PopupWindow; */
-    public Object e;
+    public Object bodyWindow;
     /** Landroid/widget/PopupWindow; */
-    public Object i;
-    public boolean j;
+    public Object overlayWindow;
+    public boolean destroyed;
 
     /** onDestroy()V */
     public static void onDestroy(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         i0 = 1;
-        ((api.com.skydoves.balloon.Balloon) self).j = i0;
-        o0 = ((api.com.skydoves.balloon.Balloon) self).i;
+        ((api.com.skydoves.balloon.Balloon) self).destroyed = i0;
+        o0 = ((api.com.skydoves.balloon.Balloon) self).overlayWindow;
         ((api.android.widget.PopupWindow) o0).dismiss();
-        o0 = ((api.com.skydoves.balloon.Balloon) self).e;
+        o0 = ((api.com.skydoves.balloon.Balloon) self).bodyWindow;
         ((api.android.widget.PopupWindow) o0).dismiss();
         return;
     }

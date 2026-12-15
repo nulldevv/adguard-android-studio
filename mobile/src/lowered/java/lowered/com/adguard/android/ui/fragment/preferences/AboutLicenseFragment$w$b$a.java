@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a */
+/** AboutLicenseFragment.kt (com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a) */
 public final class AboutLicenseFragment$w$b$a {
     /** Lcom/adguard/android/ui/fragment/preferences/AboutLicenseFragment; */
     public Object e;
@@ -17,7 +17,7 @@ public final class AboutLicenseFragment$w$b$a {
         ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a) self).j = arg3;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -25,7 +25,7 @@ public final class AboutLicenseFragment$w$b$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -39,17 +39,17 @@ public final class AboutLicenseFragment$w$b$a {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a) self).e;
                     o0 = api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment.N(o0);
-                    o1 = api.z.d.ManageLicenseClick;
+                    o1 = api.z.EventName.ManageLicenseClick;
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a) self).e;
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment) o2).t0();
-                    ((api.M5.a) o0).a(o1, o2);
-                    o3 = api.g5.k.a;
+                    ((api.M5.TelemetryViewModel) o0).a(o1, o2);
+                    o3 = api.g5.Navigation.a;
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a) self).i;
                     o4 = ((api.android.view.View) o0).getContext();
                     o0 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$b$a) self).j;
-                    o5 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$c) o0).a();
+                    o5 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$c) o0).getAccountUrl();
                     if (o5 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -60,7 +60,7 @@ public final class AboutLicenseFragment$w$b$a {
                     o9 = null;
                     i7 = 0;
                     o7 = null;
-                    api.g5.k.F(o3, o4, o5, o6, i7, i8, o9);
+                    api.g5.Navigation.F(o3, o4, o5, o6, i7, i8, o9);
                     return;
             }
         }

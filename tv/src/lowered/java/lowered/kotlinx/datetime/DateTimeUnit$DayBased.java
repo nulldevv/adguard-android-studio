@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.DateTimeUnit$DayBased */
+/** DateTimeUnit.kt (kotlinx.datetime.DateTimeUnit$DayBased) */
 public final class DateTimeUnit$DayBased {
     /** Lkotlinx/datetime/DateTimeUnit$DayBased$Companion; */
     public static Object Companion;
@@ -51,26 +51,26 @@ public final class DateTimeUnit$DayBased {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self == arg1) { block = 5; continue; }
+                    if (self == other) { block = 5; continue; }
                 case 1:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.DateTimeUnit$DayBased ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.DateTimeUnit$DayBased ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     i0 = ((api.kotlinx.datetime.DateTimeUnit$DayBased) self).days;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.DateTimeUnit$DayBased.class);
-                    iA1 = ((api.kotlinx.datetime.DateTimeUnit$DayBased) arg1).days;
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.DateTimeUnit$DayBased.class);
+                    iA1 = ((api.kotlinx.datetime.DateTimeUnit$DayBased) other).days;
                     if (i0 != iA1) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                     block = 6; continue;
                 case 5:
                     iA1 = 1;
@@ -97,13 +97,13 @@ public final class DateTimeUnit$DayBased {
     }
 
     /** times(I)Lkotlinx/datetime/DateTimeUnit$DayBased; */
-    public static Object times(Object self, int arg1) throws Throwable {
+    public static Object times(Object self, int scalar) throws Throwable {
         Object o0 = null;
         int i1 = 0;
         o0 = api.kotlinx.datetime.DateTimeUnit$DayBased.$allocate();
         i1 = ((api.kotlinx.datetime.DateTimeUnit$DayBased) self).days;
-        arg1 = api.kotlinx.datetime.internal.MathJvmKt.safeMultiply(i1, arg1);
-        ((api.kotlinx.datetime.DateTimeUnit$DayBased) o0).$init(arg1);
+        scalar = api.kotlinx.datetime.internal.MathJvmKt.safeMultiply(i1, scalar);
+        ((api.kotlinx.datetime.DateTimeUnit$DayBased) o0).$init(scalar);
         return o0;
     }
 

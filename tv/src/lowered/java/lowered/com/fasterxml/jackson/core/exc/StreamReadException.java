@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.exc;
 
-/** com.fasterxml.jackson.core.exc.StreamReadException */
+/** StreamReadException.java (com.fasterxml.jackson.core.exc.StreamReadException) */
 public abstract class StreamReadException {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/core/JsonParser; */

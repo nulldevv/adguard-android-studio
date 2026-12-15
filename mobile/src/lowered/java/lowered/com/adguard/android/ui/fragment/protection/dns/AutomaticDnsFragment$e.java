@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$e */
+/** AutomaticDnsFragment.kt (com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$e) */
 public final class AutomaticDnsFragment$e {
     /** Lcom/adguard/android/ui/fragment/protection/dns/AutomaticDnsFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class AutomaticDnsFragment$e {
         ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$e) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class AutomaticDnsFragment$e {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$e) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -38,7 +38,7 @@ public final class AutomaticDnsFragment$e {
         o5 = null;
         i3 = 0;
         o3 = null;
-        api.Z4.k.t(o0, o1, i2, o3, i4, o5);
+        api.Z4.NavigationFragment.t(o0, o1, i2, o3, i4, o5);
         return;
     }
 }

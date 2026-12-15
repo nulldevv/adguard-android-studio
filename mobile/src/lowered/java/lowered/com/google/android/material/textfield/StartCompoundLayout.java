@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.StartCompoundLayout */
+/** StartCompoundLayout.java (com.google.android.material.textfield.StartCompoundLayout) */
 public final class StartCompoundLayout {
     public boolean hintExpanded;
     /** Ljava/lang/CharSequence; */

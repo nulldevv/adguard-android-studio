@@ -1,25 +1,25 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation */
+/** SpecialEffectsController.kt (androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation) */
 public final class SpecialEffectsController$FragmentStateManagerOperation {
     /** Landroidx/fragment/app/FragmentStateManager; */
     public Object fragmentStateManager;
 
     /** <init>(Landroidx/fragment/app/SpecialEffectsController$Operation$State;Landroidx/fragment/app/SpecialEffectsController$Operation$LifecycleImpact;Landroidx/fragment/app/FragmentStateManager;Landroidx/core/os/CancellationSignal;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize(Object self, Object finalState, Object lifecycleImpact, Object arg3, Object cancellationSignal) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "finalState";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(finalState, o0);
         o0 = "lifecycleImpact";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(lifecycleImpact, o0);
         o0 = "fragmentStateManager";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = "cancellationSignal";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(cancellationSignal, o0);
         o0 = ((api.androidx.fragment.app.FragmentStateManager) arg3).getFragment();
         o1 = "fragmentStateManager.fragment";
-        api.kotlin.jvm.internal.p.f(o0, o1);
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).$init(arg1, arg2, o0, arg4);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).$init(finalState, lifecycleImpact, o0, cancellationSignal);
         ((api.androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation) self).fragmentStateManager = arg3;
         return;
     }
@@ -27,7 +27,7 @@ public final class SpecialEffectsController$FragmentStateManagerOperation {
     /** complete()V */
     public static void complete(Object self) throws Throwable {
         Object o0 = null;
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).$parent$complete();
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).complete2();
         o0 = ((api.androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation) self).fragmentStateManager;
         ((api.androidx.fragment.app.FragmentStateManager) o0).moveToExpectedState();
         return;
@@ -51,7 +51,7 @@ public final class SpecialEffectsController$FragmentStateManagerOperation {
                 case 1:
                     o0 = ((api.androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation) self).fragmentStateManager;
                     o0 = ((api.androidx.fragment.app.FragmentStateManager) o0).getFragment();
-                    api.kotlin.jvm.internal.p.f(o0, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o5);
                     o1 = ((api.androidx.fragment.app.Fragment) o0).mView;
                     o1 = ((api.android.view.View) o1).findFocus();
                     if (o1 == null) { block = 4; continue; }
@@ -73,7 +73,7 @@ public final class SpecialEffectsController$FragmentStateManagerOperation {
                     o1 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).getFragment();
                     o1 = ((api.androidx.fragment.app.Fragment) o1).requireView();
                     o2 = "this.fragment.requireView()";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o2 = ((api.android.view.View) o1).getParent();
                     i3 = 0;
                     o3 = null;
@@ -103,10 +103,10 @@ public final class SpecialEffectsController$FragmentStateManagerOperation {
                 case 11:
                     o0 = ((api.androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation) self).fragmentStateManager;
                     o0 = ((api.androidx.fragment.app.FragmentStateManager) o0).getFragment();
-                    api.kotlin.jvm.internal.p.f(o0, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o5);
                     o1 = ((api.androidx.fragment.app.Fragment) o0).requireView();
                     o5 = "fragment.requireView()";
-                    api.kotlin.jvm.internal.p.f(o1, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o5);
                     i4 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i4);
                     if (i4 == 0) { block = 13; continue; }
                 case 12:

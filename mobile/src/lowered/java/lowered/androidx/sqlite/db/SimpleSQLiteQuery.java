@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SimpleSQLiteQuery */
+/** SimpleSQLiteQuery.kt (androidx.sqlite.db.SimpleSQLiteQuery) */
 public final class SimpleSQLiteQuery {
     /** Landroidx/sqlite/db/SimpleSQLiteQuery$Companion; */
     public static Object Companion;
@@ -21,25 +21,25 @@ public final class SimpleSQLiteQuery {
     }
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object query) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "query";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(query, o0);
         i0 = 0;
         o0 = null;
-        ((api.androidx.sqlite.db.SimpleSQLiteQuery) self).$init(arg1, o0);
+        ((api.androidx.sqlite.db.SimpleSQLiteQuery) self).$init(query, o0);
         return;
     }
 
     /** <init>(Ljava/lang/String;[Ljava/lang/Object;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$2(Object self, Object query, Object bindArgs) throws Throwable {
         Object o0 = null;
         o0 = "query";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(query, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.sqlite.db.SimpleSQLiteQuery) self).query = arg1;
-        ((api.androidx.sqlite.db.SimpleSQLiteQuery) self).bindArgs = arg2;
+        ((api.androidx.sqlite.db.SimpleSQLiteQuery) self).query = query;
+        ((api.androidx.sqlite.db.SimpleSQLiteQuery) self).bindArgs = bindArgs;
         return;
     }
 
@@ -52,13 +52,13 @@ public final class SimpleSQLiteQuery {
     }
 
     /** bindTo(Landroidx/sqlite/db/SupportSQLiteProgram;)V */
-    public static void bindTo(Object self, Object arg1) throws Throwable {
+    public static void bindTo(Object self, Object statement) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "statement";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(statement, o0);
         o0 = api.androidx.sqlite.db.SimpleSQLiteQuery.Companion;
         o1 = ((api.androidx.sqlite.db.SimpleSQLiteQuery) self).bindArgs;
-        ((api.androidx.sqlite.db.SimpleSQLiteQuery$Companion) o0).bind(arg1, o1);
+        ((api.androidx.sqlite.db.SimpleSQLiteQuery$Companion) o0).bind(statement, o1);
         return;
     }
 

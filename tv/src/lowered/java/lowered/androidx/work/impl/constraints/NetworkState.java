@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.constraints;
 
-/** androidx.work.impl.constraints.NetworkState */
+/** NetworkState.kt (androidx.work.impl.constraints.NetworkState) */
 public final class NetworkState {
     public boolean isConnected;
     public boolean isMetered;
@@ -8,12 +8,12 @@ public final class NetworkState {
     public boolean isValidated;
 
     /** <init>(ZZZZ)V */
-    public static void initialize(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize(Object self, int isConnected, int isValidated, int isMetered, int isNotRoaming) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.impl.constraints.NetworkState) self).isConnected = arg1;
-        ((api.androidx.work.impl.constraints.NetworkState) self).isValidated = arg2;
-        ((api.androidx.work.impl.constraints.NetworkState) self).isMetered = arg3;
-        ((api.androidx.work.impl.constraints.NetworkState) self).isNotRoaming = arg4;
+        ((api.androidx.work.impl.constraints.NetworkState) self).isConnected = isConnected;
+        ((api.androidx.work.impl.constraints.NetworkState) self).isValidated = isValidated;
+        ((api.androidx.work.impl.constraints.NetworkState) self).isMetered = isMetered;
+        ((api.androidx.work.impl.constraints.NetworkState) self).isNotRoaming = isNotRoaming;
         return;
     }
 
@@ -79,15 +79,15 @@ public final class NetworkState {
     }
 
     /** copy(ZZZZ)Landroidx/work/impl/constraints/NetworkState; */
-    public static Object copy(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static Object copy(Object self, int isConnected, int isValidated, int isMetered, int isNotRoaming) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.work.impl.constraints.NetworkState.$allocate();
-        ((api.androidx.work.impl.constraints.NetworkState) o0).$init(arg1, arg2, arg3, arg4);
+        ((api.androidx.work.impl.constraints.NetworkState) o0).$init(isConnected, isValidated, isMetered, isNotRoaming);
         return o0;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -95,38 +95,38 @@ public final class NetworkState {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.work.impl.constraints.NetworkState ? 1 : 0);
+                    i1 = (other instanceof api.androidx.work.impl.constraints.NetworkState ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     return i2;
                 case 4:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.work.impl.constraints.NetworkState.class);
+                    other = bridge.Runtime.cast(other, api.androidx.work.impl.constraints.NetworkState.class);
                     i1 = ((api.androidx.work.impl.constraints.NetworkState) self).isConnected;
-                    i3 = ((api.androidx.work.impl.constraints.NetworkState) arg1).isConnected;
+                    i3 = ((api.androidx.work.impl.constraints.NetworkState) other).isConnected;
                     if (i1 == i3) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
                     i1 = ((api.androidx.work.impl.constraints.NetworkState) self).isValidated;
-                    i3 = ((api.androidx.work.impl.constraints.NetworkState) arg1).isValidated;
+                    i3 = ((api.androidx.work.impl.constraints.NetworkState) other).isValidated;
                     if (i1 == i3) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
                     i1 = ((api.androidx.work.impl.constraints.NetworkState) self).isMetered;
-                    i3 = ((api.androidx.work.impl.constraints.NetworkState) arg1).isMetered;
+                    i3 = ((api.androidx.work.impl.constraints.NetworkState) other).isMetered;
                     if (i1 == i3) { block = 10; continue; }
                 case 9:
                     return i2;
                 case 10:
                     i1 = ((api.androidx.work.impl.constraints.NetworkState) self).isNotRoaming;
-                    iA1 = ((api.androidx.work.impl.constraints.NetworkState) arg1).isNotRoaming;
+                    iA1 = ((api.androidx.work.impl.constraints.NetworkState) other).isNotRoaming;
                     if (i1 == iA1) { block = 12; continue; }
                 case 11:
                     return i2;

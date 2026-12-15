@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.PopUpToBuilder */
+/** NavOptionsBuilder.kt (androidx.navigation.PopUpToBuilder) */
 public final class PopUpToBuilder {
     public boolean inclusive;
     public boolean saveState;

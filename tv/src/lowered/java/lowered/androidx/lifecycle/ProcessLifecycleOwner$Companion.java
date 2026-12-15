@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ProcessLifecycleOwner$Companion */
+/** ProcessLifecycleOwner.kt (androidx.lifecycle.ProcessLifecycleOwner$Companion) */
 public final class ProcessLifecycleOwner$Companion {
 
     /** <init>()V */
@@ -28,12 +28,12 @@ public final class ProcessLifecycleOwner$Companion {
     }
 
     /** init$lifecycle_process_release(Landroid/content/Context;)V */
-    public static void init$lifecycle_process_release(Object self, Object arg1) throws Throwable {
+    public static void init(Object self, Object context) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = api.androidx.lifecycle.ProcessLifecycleOwner.access$getNewInstance$cp();
-        ((api.androidx.lifecycle.ProcessLifecycleOwner) o0).attach$lifecycle_process_release(arg1);
+        ((api.androidx.lifecycle.ProcessLifecycleOwner) o0).attach(context);
         return;
     }
 }

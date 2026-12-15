@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ext;
 
-/** com.fasterxml.jackson.databind.ext.CoreXMLDeserializers$Std */
+/** CoreXMLDeserializers.java (com.fasterxml.jackson.databind.ext.CoreXMLDeserializers$Std) */
 public final class CoreXMLDeserializers$Std {
     public static final long serialVersionUID = 1L;
     public int _kind;

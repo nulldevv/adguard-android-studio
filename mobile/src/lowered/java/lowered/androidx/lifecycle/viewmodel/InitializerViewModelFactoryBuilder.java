@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle.viewmodel;
 
-/** androidx.lifecycle.viewmodel.InitializerViewModelFactoryBuilder */
+/** InitializerViewModelFactory.kt (androidx.lifecycle.viewmodel.InitializerViewModelFactoryBuilder) */
 public final class InitializerViewModelFactoryBuilder {
     /** Ljava/util/List; */
     public Object initializers;
@@ -16,16 +16,16 @@ public final class InitializerViewModelFactoryBuilder {
     }
 
     /** addInitializer(Lkotlin/reflect/KClass;Lkotlin/jvm/functions/Function1;)V */
-    public static void addInitializer(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void addInitializer(Object self, Object clazz, Object initializer) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "clazz";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(clazz, o0);
         o0 = "initializer";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(initializer, o0);
         o0 = ((api.androidx.lifecycle.viewmodel.InitializerViewModelFactoryBuilder) self).initializers;
         o1 = api.androidx.lifecycle.viewmodel.ViewModelInitializer.$allocate();
-        arg1 = api.s7.a.b(arg1);
-        ((api.androidx.lifecycle.viewmodel.ViewModelInitializer) o1).$init(arg1, arg2);
+        clazz = api.s7.JvmClassMapping.b(clazz);
+        ((api.androidx.lifecycle.viewmodel.ViewModelInitializer) o1).$init(clazz, initializer);
         ((api.java.util.List) o0).add(o1);
         return;
     }

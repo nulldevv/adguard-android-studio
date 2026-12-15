@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonAutoDetect$Value */
+/** JsonAutoDetect.java (com.fasterxml.jackson.annotation.JsonAutoDetect$Value) */
 public final class JsonAutoDetect$Value {
     /** Lcom/fasterxml/jackson/annotation/JsonAutoDetect$Value; */
     public static Object DEFAULT;

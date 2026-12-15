@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.ClassUtil */
+/** ClassUtil.java (com.fasterxml.jackson.databind.util.ClassUtil) */
 public final class ClassUtil {
     /** Ljava/lang/Class; */
     public static Object CLS_OBJECT;

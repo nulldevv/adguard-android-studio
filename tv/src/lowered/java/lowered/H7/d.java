@@ -1,6 +1,6 @@
 package lowered.H7;
 
-/** H7.d */
+/** locks.kt (H7.d) */
 public final class d {
     /** Ljava/util/concurrent/locks/Lock; */
     public Object b;
@@ -20,7 +20,7 @@ public final class d {
     public static void initialize$2(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "lock";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         ((api.java.lang.Object) self).$init();
         ((api.H7.d) self).b = arg1;
         return;

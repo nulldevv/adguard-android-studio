@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.WindowMetricsCalculator$Companion */
+/** WindowMetricsCalculator.kt (androidx.window.layout.WindowMetricsCalculator$Companion) */
 public final class WindowMetricsCalculator$Companion {
     /** Landroidx/window/layout/WindowMetricsCalculator$Companion; */
     public static Object $$INSTANCE;
@@ -35,12 +35,12 @@ public final class WindowMetricsCalculator$Companion {
     }
 
     /** overrideDecorator(Landroidx/window/layout/WindowMetricsCalculatorDecorator;)V */
-    public static void overrideDecorator(Object self, Object arg1) throws Throwable {
+    public static void overrideDecorator(Object self, Object overridingDecorator) throws Throwable {
         Object o0 = null;
         o0 = "overridingDecorator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(overridingDecorator, o0);
         o0 = api.androidx.window.layout.WindowMetricsCalculator$Companion$overrideDecorator$1.$allocate();
-        ((api.androidx.window.layout.WindowMetricsCalculator$Companion$overrideDecorator$1) o0).$init(arg1);
+        ((api.androidx.window.layout.WindowMetricsCalculator$Companion$overrideDecorator$1) o0).$init(overridingDecorator);
         api.androidx.window.layout.WindowMetricsCalculator$Companion.decorator = o0;
         return;
     }

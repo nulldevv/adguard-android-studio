@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.SwitchCompat */
+/** SwitchCompat.java (androidx.appcompat.widget.SwitchCompat) */
 public final class SwitchCompat {
     public static final String ACCESSIBILITY_EVENT_CLASS_NAME = "android.widget.Switch";
     /** [I */

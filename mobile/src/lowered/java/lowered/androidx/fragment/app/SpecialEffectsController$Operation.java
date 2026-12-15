@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.SpecialEffectsController$Operation */
+/** SpecialEffectsController.kt (androidx.fragment.app.SpecialEffectsController$Operation) */
 public final class SpecialEffectsController$Operation {
     /** Ljava/util/List; */
     public Object completionListeners;
@@ -16,29 +16,29 @@ public final class SpecialEffectsController$Operation {
     public Object specialEffectsSignals;
 
     /** <init>(Landroidx/fragment/app/SpecialEffectsController$Operation$State;Landroidx/fragment/app/SpecialEffectsController$Operation$LifecycleImpact;Landroidx/fragment/app/Fragment;Landroidx/core/os/CancellationSignal;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize(Object self, Object finalState, Object lifecycleImpact, Object fragment, Object cancellationSignal) throws Throwable {
         Object o0 = null;
         o0 = "finalState";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(finalState, o0);
         o0 = "lifecycleImpact";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(lifecycleImpact, o0);
         o0 = "fragment";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fragment, o0);
         o0 = "cancellationSignal";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(cancellationSignal, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = arg1;
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact = arg2;
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).fragment = arg3;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).completionListeners = arg1;
-        arg1 = api.java.util.LinkedHashSet.$allocate();
-        ((api.java.util.LinkedHashSet) arg1).$init();
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).specialEffectsSignals = arg1;
-        arg1 = api.androidx.fragment.app.v.$allocate();
-        ((api.androidx.fragment.app.v) arg1).$init(self);
-        ((api.androidx.core.os.CancellationSignal) arg4).setOnCancelListener(arg1);
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = finalState;
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact = lifecycleImpact;
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).fragment = fragment;
+        finalState = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) finalState).$init();
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).completionListeners = finalState;
+        finalState = api.java.util.LinkedHashSet.$allocate();
+        ((api.java.util.LinkedHashSet) finalState).$init();
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).specialEffectsSignals = finalState;
+        finalState = api.androidx.fragment.app.v.$allocate();
+        ((api.androidx.fragment.app.v) finalState).$init(self);
+        ((api.androidx.core.os.CancellationSignal) cancellationSignal).setOnCancelListener(finalState);
         return;
     }
 
@@ -46,7 +46,7 @@ public final class SpecialEffectsController$Operation {
     public static void _init_$lambda$0(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg1).cancel();
         return;
     }
@@ -58,12 +58,12 @@ public final class SpecialEffectsController$Operation {
     }
 
     /** addCompletionListener(Ljava/lang/Runnable;)V */
-    public static void addCompletionListener(Object self, Object arg1) throws Throwable {
+    public static void addCompletionListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
         o0 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).completionListeners;
-        ((api.java.util.List) o0).add(arg1);
+        ((api.java.util.List) o0).add(listener);
         return;
     }
 
@@ -153,7 +153,7 @@ public final class SpecialEffectsController$Operation {
     }
 
     /** completeSpecialEffect(Landroidx/core/os/CancellationSignal;)V */
-    public static void completeSpecialEffect(Object self, Object arg1) throws Throwable {
+    public static void completeSpecialEffect(Object self, Object signal) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -161,13 +161,13 @@ public final class SpecialEffectsController$Operation {
             switch (block) {
                 case 0:
                     o0 = "signal";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(signal, o0);
                     o0 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).specialEffectsSignals;
-                    iA1 = ((api.java.util.Set) o0).remove(arg1);
+                    iA1 = ((api.java.util.Set) o0).remove(signal);
                     if (iA1 == 0) { block = 3; continue; }
                 case 1:
-                    arg1 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).specialEffectsSignals;
-                    iA1 = ((api.java.util.Set) arg1).isEmpty();
+                    signal = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).specialEffectsSignals;
+                    iA1 = ((api.java.util.Set) signal).isEmpty();
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).complete();
@@ -213,18 +213,18 @@ public final class SpecialEffectsController$Operation {
     }
 
     /** markStartedSpecialEffect(Landroidx/core/os/CancellationSignal;)V */
-    public static void markStartedSpecialEffect(Object self, Object arg1) throws Throwable {
+    public static void markStartedSpecialEffect(Object self, Object signal) throws Throwable {
         Object o0 = null;
         o0 = "signal";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(signal, o0);
         ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).onStart();
         o0 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).specialEffectsSignals;
-        ((api.java.util.Set) o0).add(arg1);
+        ((api.java.util.Set) o0).add(signal);
         return;
     }
 
     /** mergeWith(Landroidx/fragment/app/SpecialEffectsController$Operation$State;Landroidx/fragment/app/SpecialEffectsController$Operation$LifecycleImpact;)V */
-    public static void mergeWith(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void mergeWith(Object self, Object finalState, Object lifecycleImpact) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null;
         int i0 = 0, i3 = 0, i4 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -232,11 +232,11 @@ public final class SpecialEffectsController$Operation {
             switch (block) {
                 case 0:
                     o0 = "finalState";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(finalState, o0);
                     o0 = "lifecycleImpact";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(lifecycleImpact, o0);
                     o0 = api.androidx.fragment.app.SpecialEffectsController$Operation$WhenMappings.$EnumSwitchMapping$0;
-                    iA2 = ((api.java.lang.Enum) arg2).ordinal();
+                    iA2 = ((api.java.lang.Enum) lifecycleImpact).ordinal();
                     iA2 = ((int[]) o0)[iA2];
                     i0 = 1;
                     o1 = "SpecialEffectsController: For fragment ";
@@ -252,83 +252,83 @@ public final class SpecialEffectsController$Operation {
                 case 3:
                     block = 15; continue;
                 case 4:
-                    arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState;
+                    lifecycleImpact = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState;
                     o4 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.REMOVED;
-                    if (arg2 == o4) { block = 15; continue; }
+                    if (lifecycleImpact == o4) { block = 15; continue; }
                 case 5:
                     iA2 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i3);
                     if (iA2 == 0) { block = 7; continue; }
                 case 6:
-                    arg2 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg2).$init();
-                    ((api.java.lang.StringBuilder) arg2).append(o1);
+                    lifecycleImpact = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) lifecycleImpact).$init();
+                    ((api.java.lang.StringBuilder) lifecycleImpact).append(o1);
                     o1 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).fragment;
-                    ((api.java.lang.StringBuilder) arg2).append$2(o1);
-                    ((api.java.lang.StringBuilder) arg2).append(o0);
+                    ((api.java.lang.StringBuilder) lifecycleImpact).append$2(o1);
+                    ((api.java.lang.StringBuilder) lifecycleImpact).append(o0);
                     o0 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState;
-                    ((api.java.lang.StringBuilder) arg2).append$2(o0);
+                    ((api.java.lang.StringBuilder) lifecycleImpact).append$2(o0);
                     o0 = " -> ";
-                    ((api.java.lang.StringBuilder) arg2).append(o0);
-                    ((api.java.lang.StringBuilder) arg2).append$2(arg1);
+                    ((api.java.lang.StringBuilder) lifecycleImpact).append(o0);
+                    ((api.java.lang.StringBuilder) lifecycleImpact).append$2(finalState);
                     i0 = 46;
-                    ((api.java.lang.StringBuilder) arg2).append$3(i0);
-                    arg2 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    api.android.util.Log.v(o2, arg2);
+                    ((api.java.lang.StringBuilder) lifecycleImpact).append$3(i0);
+                    lifecycleImpact = ((api.java.lang.StringBuilder) lifecycleImpact).$toString();
+                    api.android.util.Log.v(o2, lifecycleImpact);
                 case 7:
-                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = arg1;
+                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = finalState;
                     block = 15; continue;
                 case 8:
                     iA1 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i3);
                     if (iA1 == 0) { block = 10; continue; }
                 case 9:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
-                    ((api.java.lang.StringBuilder) arg1).append(o1);
-                    arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).fragment;
-                    ((api.java.lang.StringBuilder) arg1).append$2(arg2);
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
-                    arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState;
-                    ((api.java.lang.StringBuilder) arg1).append$2(arg2);
-                    arg2 = " -> REMOVED. mLifecycleImpact  = ";
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact;
-                    ((api.java.lang.StringBuilder) arg1).append$2(arg2);
-                    arg2 = " to REMOVING.";
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    api.android.util.Log.v(o2, arg1);
+                    finalState = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) finalState).$init();
+                    ((api.java.lang.StringBuilder) finalState).append(o1);
+                    lifecycleImpact = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).fragment;
+                    ((api.java.lang.StringBuilder) finalState).append$2(lifecycleImpact);
+                    ((api.java.lang.StringBuilder) finalState).append(o0);
+                    lifecycleImpact = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState;
+                    ((api.java.lang.StringBuilder) finalState).append$2(lifecycleImpact);
+                    lifecycleImpact = " -> REMOVED. mLifecycleImpact  = ";
+                    ((api.java.lang.StringBuilder) finalState).append(lifecycleImpact);
+                    lifecycleImpact = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact;
+                    ((api.java.lang.StringBuilder) finalState).append$2(lifecycleImpact);
+                    lifecycleImpact = " to REMOVING.";
+                    ((api.java.lang.StringBuilder) finalState).append(lifecycleImpact);
+                    finalState = ((api.java.lang.StringBuilder) finalState).$toString();
+                    api.android.util.Log.v(o2, finalState);
                 case 10:
-                    arg1 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.REMOVED;
-                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = arg1;
-                    arg1 = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.REMOVING;
-                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact = arg1;
+                    finalState = api.androidx.fragment.app.SpecialEffectsController$Operation$State.REMOVED;
+                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = finalState;
+                    finalState = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.REMOVING;
+                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact = finalState;
                     block = 15; continue;
                 case 11:
-                    arg1 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState;
-                    arg2 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.REMOVED;
-                    if (arg1 != arg2) { block = 15; continue; }
+                    finalState = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState;
+                    lifecycleImpact = api.androidx.fragment.app.SpecialEffectsController$Operation$State.REMOVED;
+                    if (finalState != lifecycleImpact) { block = 15; continue; }
                 case 12:
                     iA1 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i3);
                     if (iA1 == 0) { block = 14; continue; }
                 case 13:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
-                    ((api.java.lang.StringBuilder) arg1).append(o1);
-                    arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).fragment;
-                    ((api.java.lang.StringBuilder) arg1).append$2(arg2);
-                    arg2 = " mFinalState = REMOVED -> VISIBLE. mLifecycleImpact = ";
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact;
-                    ((api.java.lang.StringBuilder) arg1).append$2(arg2);
-                    arg2 = " to ADDING.";
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    api.android.util.Log.v(o2, arg1);
+                    finalState = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) finalState).$init();
+                    ((api.java.lang.StringBuilder) finalState).append(o1);
+                    lifecycleImpact = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).fragment;
+                    ((api.java.lang.StringBuilder) finalState).append$2(lifecycleImpact);
+                    lifecycleImpact = " mFinalState = REMOVED -> VISIBLE. mLifecycleImpact = ";
+                    ((api.java.lang.StringBuilder) finalState).append(lifecycleImpact);
+                    lifecycleImpact = ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact;
+                    ((api.java.lang.StringBuilder) finalState).append$2(lifecycleImpact);
+                    lifecycleImpact = " to ADDING.";
+                    ((api.java.lang.StringBuilder) finalState).append(lifecycleImpact);
+                    finalState = ((api.java.lang.StringBuilder) finalState).$toString();
+                    api.android.util.Log.v(o2, finalState);
                 case 14:
-                    arg1 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.VISIBLE;
-                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = arg1;
-                    arg1 = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.ADDING;
-                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact = arg1;
+                    finalState = api.androidx.fragment.app.SpecialEffectsController$Operation$State.VISIBLE;
+                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = finalState;
+                    finalState = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.ADDING;
+                    ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact = finalState;
                 case 15:
                     return;
             }
@@ -344,7 +344,7 @@ public final class SpecialEffectsController$Operation {
     public static void setFinalState(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).finalState = arg1;
         return;
     }
@@ -353,7 +353,7 @@ public final class SpecialEffectsController$Operation {
     public static void setLifecycleImpact(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.fragment.app.SpecialEffectsController$Operation) self).lifecycleImpact = arg1;
         return;
     }

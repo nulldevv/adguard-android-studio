@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomDatabase */
+/** RoomDatabase.kt (androidx.room.RoomDatabase) */
 public abstract class RoomDatabase {
     /** Landroidx/room/RoomDatabase$Companion; */
     public static Object Companion;
@@ -39,7 +39,7 @@ public abstract class RoomDatabase {
     public abstract Object createInvalidationTracker();
 
     /** createOpenHelper(Landroidx/room/DatabaseConfiguration;)Landroidx/sqlite/db/SupportSQLiteOpenHelper; */
-    public abstract Object createOpenHelper(Object arg1);
+    public abstract Object createOpenHelper(Object config);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -72,7 +72,7 @@ public abstract class RoomDatabase {
         ((api.java.util.LinkedHashMap) o0).$init();
         o0 = api.java.util.Collections.synchronizedMap(o0);
         o1 = "synchronizedMap(mutableMapOf())";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         ((api.androidx.room.RoomDatabase) self).backingFieldMap = o0;
         o0 = api.java.util.LinkedHashMap.$allocate();
         ((api.java.util.LinkedHashMap) o0).$init();
@@ -114,7 +114,7 @@ public abstract class RoomDatabase {
                     o0 = ((api.androidx.room.RoomDatabase) self).getOpenHelper();
                     o0 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o0).getWritableDatabase();
                     o1 = ((api.androidx.room.RoomDatabase) self).getInvalidationTracker();
-                    ((api.androidx.room.InvalidationTracker) o1).syncTriggers$room_runtime_release(o0);
+                    ((api.androidx.room.InvalidationTracker) o1).syncTriggers(o0);
                     i1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).isWriteAheadLoggingEnabled();
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
@@ -182,29 +182,29 @@ public abstract class RoomDatabase {
     }
 
     /** unwrapOpenHelper(Ljava/lang/Class;Landroidx/sqlite/db/SupportSQLiteOpenHelper;)Ljava/lang/Object; */
-    public static Object unwrapOpenHelper(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object unwrapOpenHelper(Object self, Object clazz, Object openHelper) throws Throwable {
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.java.lang.Class) arg1).isInstance(arg2);
+                    i0 = ((api.java.lang.Class) clazz).isInstance(openHelper);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    return arg2;
+                    return openHelper;
                 case 2:
-                    i0 = (arg2 instanceof api.androidx.room.DelegatingOpenHelper ? 1 : 0);
+                    i0 = (openHelper instanceof api.androidx.room.DelegatingOpenHelper ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    arg2 = bridge.Runtime.cast(arg2, api.androidx.room.DelegatingOpenHelper.class);
-                    arg2 = ((api.androidx.room.DelegatingOpenHelper) arg2).getDelegate();
-                    arg1 = ((api.androidx.room.RoomDatabase) self).unwrapOpenHelper(arg1, arg2);
+                    openHelper = bridge.Runtime.cast(openHelper, api.androidx.room.DelegatingOpenHelper.class);
+                    openHelper = ((api.androidx.room.DelegatingOpenHelper) openHelper).getDelegate();
+                    clazz = ((api.androidx.room.RoomDatabase) self).unwrapOpenHelper(clazz, openHelper);
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    clazz = null;
                 case 5:
-                    return arg1;
+                    return clazz;
             }
         }
     }
@@ -222,7 +222,7 @@ public abstract class RoomDatabase {
                 case 1:
                     return;
                 case 2:
-                    i0 = ((api.androidx.room.RoomDatabase) self).isMainThread$room_runtime_release();
+                    i0 = ((api.androidx.room.RoomDatabase) self).isMainThread();
                     i0 = i0 ^ 1;
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
@@ -303,12 +303,12 @@ public abstract class RoomDatabase {
                     o0 = ((api.androidx.room.RoomDatabase) self).readWriteLock;
                     o0 = ((api.java.util.concurrent.locks.ReentrantReadWriteLock) o0).writeLock();
                     o1 = "readWriteLock.writeLock()";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     ((api.java.util.concurrent.locks.Lock) o0).lock();
                 case 2:
                     try {
                         o1 = ((api.androidx.room.RoomDatabase) self).getInvalidationTracker();
-                        ((api.androidx.room.InvalidationTracker) o1).stopMultiInstanceInvalidation$room_runtime_release();
+                        ((api.androidx.room.InvalidationTracker) o1).stopMultiInstanceInvalidation();
                         o1 = ((api.androidx.room.RoomDatabase) self).getOpenHelper();
                         ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o1).close();
                     } catch (Throwable error) {
@@ -329,16 +329,16 @@ public abstract class RoomDatabase {
     }
 
     /** compileStatement(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteStatement; */
-    public static Object compileStatement(Object self, Object arg1) throws Throwable {
+    public static Object compileStatement(Object self, Object sql) throws Throwable {
         Object o0 = null;
         o0 = "sql";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(sql, o0);
         ((api.androidx.room.RoomDatabase) self).assertNotMainThread();
         ((api.androidx.room.RoomDatabase) self).assertNotSuspendingTransaction();
         o0 = ((api.androidx.room.RoomDatabase) self).getOpenHelper();
         o0 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o0).getWritableDatabase();
-        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).compileStatement(arg1);
-        return arg1;
+        sql = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).compileStatement(sql);
+        return sql;
     }
 
     /** endTransaction()V */
@@ -371,12 +371,12 @@ public abstract class RoomDatabase {
     }
 
     /** getAutoMigrations(Ljava/util/Map;)Ljava/util/List; */
-    public static Object getAutoMigrations(Object self, Object arg1) throws Throwable {
+    public static Object getAutoMigrations(Object self, Object autoMigrationSpecs) throws Throwable {
         Object o0 = null;
         o0 = "autoMigrationSpecs";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = api.f7.q.m();
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(autoMigrationSpecs, o0);
+        autoMigrationSpecs = api.f7.q.m();
+        return autoMigrationSpecs;
     }
 
     /** getBackingFieldMap()Ljava/util/Map; */
@@ -387,12 +387,12 @@ public abstract class RoomDatabase {
     }
 
     /** getCloseLock$room_runtime_release()Ljava/util/concurrent/locks/Lock; */
-    public static Object getCloseLock$room_runtime_release(Object self) throws Throwable {
+    public static Object getCloseLock(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = ((api.androidx.room.RoomDatabase) self).readWriteLock;
         o0 = ((api.java.util.concurrent.locks.ReentrantReadWriteLock) o0).readLock();
         o1 = "readWriteLock.readLock()";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 
@@ -415,7 +415,7 @@ public abstract class RoomDatabase {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "internalOpenHelper";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                 case 2:
@@ -436,7 +436,7 @@ public abstract class RoomDatabase {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "internalQueryExecutor";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                 case 2:
@@ -478,7 +478,7 @@ public abstract class RoomDatabase {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "internalTransactionExecutor";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                 case 2:
@@ -488,13 +488,13 @@ public abstract class RoomDatabase {
     }
 
     /** getTypeConverter(Ljava/lang/Class;)Ljava/lang/Object; */
-    public static Object getTypeConverter(Object self, Object arg1) throws Throwable {
+    public static Object getTypeConverter(Object self, Object klass) throws Throwable {
         Object o0 = null;
         o0 = "klass";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(klass, o0);
         o0 = ((api.androidx.room.RoomDatabase) self).typeConverters;
-        arg1 = ((api.java.util.Map) o0).get(arg1);
-        return arg1;
+        klass = ((api.java.util.Map) o0).get(klass);
+        return klass;
     }
 
     /** inTransaction()Z */
@@ -516,7 +516,7 @@ public abstract class RoomDatabase {
             switch (block) {
                 case 0:
                     o0 = "configuration";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.room.RoomDatabase) self).createOpenHelper(arg1);
                     ((api.androidx.room.RoomDatabase) self).internalOpenHelper = o0;
                     o0 = ((api.androidx.room.RoomDatabase) self).getRequiredAutoMigrationSpecs();
@@ -635,7 +635,7 @@ public abstract class RoomDatabase {
                     ((api.androidx.room.RoomDatabase) self).autoCloser = o1;
                     o1 = ((api.androidx.room.RoomDatabase) self).getInvalidationTracker();
                     o0 = ((api.androidx.room.AutoClosingRoomOpenHelper) o0).autoCloser;
-                    ((api.androidx.room.InvalidationTracker) o1).setAutoCloser$room_runtime_release(o0);
+                    ((api.androidx.room.InvalidationTracker) o1).setAutoCloser(o0);
                 case 25:
                     o0 = ((api.androidx.room.DatabaseConfiguration) arg1).journalMode;
                     o1 = api.androidx.room.RoomDatabase$JournalMode.WRITE_AHEAD_LOGGING;
@@ -670,7 +670,7 @@ public abstract class RoomDatabase {
                     o1 = ((api.androidx.room.DatabaseConfiguration) arg1).context;
                     o2 = ((api.androidx.room.DatabaseConfiguration) arg1).name;
                     o4 = ((api.androidx.room.DatabaseConfiguration) arg1).multiInstanceInvalidationServiceIntent;
-                    ((api.androidx.room.InvalidationTracker) o0).startMultiInstanceInvalidation$room_runtime_release(o1, o2, o4);
+                    ((api.androidx.room.InvalidationTracker) o0).startMultiInstanceInvalidation(o1, o2, o4);
                     block = 32; continue;
                 case 31:
                     arg1 = api.java.lang.IllegalArgumentException.$allocate();
@@ -786,17 +786,17 @@ public abstract class RoomDatabase {
     }
 
     /** internalInitInvalidationTracker(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void internalInitInvalidationTracker(Object self, Object arg1) throws Throwable {
+    public static void internalInitInvalidationTracker(Object self, Object db) throws Throwable {
         Object o0 = null;
         o0 = "db";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(db, o0);
         o0 = ((api.androidx.room.RoomDatabase) self).getInvalidationTracker();
-        ((api.androidx.room.InvalidationTracker) o0).internalInit$room_runtime_release(arg1);
+        ((api.androidx.room.InvalidationTracker) o0).internalInit(db);
         return;
     }
 
     /** isMainThread$room_runtime_release()Z */
-    public static int isMainThread$room_runtime_release(Object self) throws Throwable {
+    public static int isMainThread(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -845,7 +845,7 @@ public abstract class RoomDatabase {
                     o0 = null;
                 case 6:
                     o1 = api.java.lang.Boolean.TRUE;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     return i0;
             }
         }
@@ -856,7 +856,7 @@ public abstract class RoomDatabase {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "query";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 0;
         o0 = null;
         i1 = 2;
@@ -865,47 +865,47 @@ public abstract class RoomDatabase {
     }
 
     /** query(Landroidx/sqlite/db/SupportSQLiteQuery;Landroid/os/CancellationSignal;)Landroid/database/Cursor; */
-    public static Object query$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object query2(Object self, Object query, Object signal) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(query, o0);
                     ((api.androidx.room.RoomDatabase) self).assertNotMainThread();
                     ((api.androidx.room.RoomDatabase) self).assertNotSuspendingTransaction();
-                    if (arg2 == null) { block = 2; continue; }
+                    if (signal == null) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.room.RoomDatabase) self).getOpenHelper();
                     o0 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o0).getWritableDatabase();
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(arg1, arg2);
+                    query = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(query, signal);
                     block = 3; continue;
                 case 2:
-                    arg2 = ((api.androidx.room.RoomDatabase) self).getOpenHelper();
-                    arg2 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) arg2).getWritableDatabase();
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg2).query(arg1);
+                    signal = ((api.androidx.room.RoomDatabase) self).getOpenHelper();
+                    signal = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) signal).getWritableDatabase();
+                    query = ((api.androidx.sqlite.db.SupportSQLiteDatabase) signal).query(query);
                 case 3:
-                    return arg1;
+                    return query;
             }
         }
     }
 
     /** query(Ljava/lang/String;[Ljava/lang/Object;)Landroid/database/Cursor; */
-    public static Object query$3(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object query3(Object self, Object query, Object args) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "query";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(query, o0);
         o0 = ((api.androidx.room.RoomDatabase) self).getOpenHelper();
         o0 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o0).getWritableDatabase();
         o1 = api.androidx.sqlite.db.SimpleSQLiteQuery.$allocate();
-        ((api.androidx.sqlite.db.SimpleSQLiteQuery) o1).$init(arg1, arg2);
-        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(o1);
-        return arg1;
+        ((api.androidx.sqlite.db.SimpleSQLiteQuery) o1).$init(query, args);
+        query = ((api.androidx.sqlite.db.SupportSQLiteDatabase) o0).query(o1);
+        return query;
     }
 
     /** runInTransaction(Ljava/util/concurrent/Callable;)Ljava/lang/Object; */
-    public static Object runInTransaction(Object self, Object arg1) throws Throwable {
+    public static Object runInTransaction(Object self, Object body) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -913,11 +913,11 @@ public abstract class RoomDatabase {
             switch (block) {
                 case 0:
                     o0 = "body";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(body, o0);
                     ((api.androidx.room.RoomDatabase) self).beginTransaction();
                 case 1:
                     try {
-                        arg1 = ((api.java.util.concurrent.Callable) arg1).call();
+                        body = ((api.java.util.concurrent.Callable) body).call();
                         ((api.androidx.room.RoomDatabase) self).setTransactionSuccessful();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -925,17 +925,17 @@ public abstract class RoomDatabase {
                     }
                 case 2:
                     ((api.androidx.room.RoomDatabase) self).endTransaction();
-                    return arg1;
+                    return body;
                 case 3:
-                    arg1 = caughtError;
+                    body = caughtError;
                     ((api.androidx.room.RoomDatabase) self).endTransaction();
-                    throw (Throwable) arg1;
+                    throw (Throwable) body;
             }
         }
     }
 
     /** runInTransaction(Ljava/lang/Runnable;)V */
-    public static void runInTransaction$2(Object self, Object arg1) throws Throwable {
+    public static void runInTransaction2(Object self, Object body) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -943,11 +943,11 @@ public abstract class RoomDatabase {
             switch (block) {
                 case 0:
                     o0 = "body";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(body, o0);
                     ((api.androidx.room.RoomDatabase) self).beginTransaction();
                 case 1:
                     try {
-                        ((api.java.lang.Runnable) arg1).run();
+                        ((api.java.lang.Runnable) body).run();
                         ((api.androidx.room.RoomDatabase) self).setTransactionSuccessful();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -957,9 +957,9 @@ public abstract class RoomDatabase {
                     ((api.androidx.room.RoomDatabase) self).endTransaction();
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    body = caughtError;
                     ((api.androidx.room.RoomDatabase) self).endTransaction();
-                    throw (Throwable) arg1;
+                    throw (Throwable) body;
             }
         }
     }
@@ -968,7 +968,7 @@ public abstract class RoomDatabase {
     public static void setAutoMigrationSpecs(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.room.RoomDatabase) self).autoMigrationSpecs = arg1;
         return;
     }

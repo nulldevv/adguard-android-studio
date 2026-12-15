@@ -1,6 +1,6 @@
 package lowered.androidx.drawerlayout.widget;
 
-/** androidx.drawerlayout.widget.DrawerLayout$ViewDragCallback */
+/** DrawerLayout.java (androidx.drawerlayout.widget.DrawerLayout$ViewDragCallback) */
 public final class DrawerLayout$ViewDragCallback {
     public int mAbsGravity;
     /** Landroidx/customview/widget/ViewDragHelper; */

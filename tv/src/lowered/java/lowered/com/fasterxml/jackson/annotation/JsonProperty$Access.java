@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonProperty$Access */
+/** JsonProperty.java (com.fasterxml.jackson.annotation.JsonProperty$Access) */
 public final class JsonProperty$Access {
     /** [Lcom/fasterxml/jackson/annotation/JsonProperty$Access; */
     public static Object[] $VALUES;

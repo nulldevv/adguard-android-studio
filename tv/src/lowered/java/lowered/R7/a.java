@@ -1,6 +1,6 @@
 package lowered.R7;
 
-/** R7.a */
+/** scopeUtils.kt (R7.a) */
 public final class a {
 
     /** a(Ljava/util/Collection;Ljava/util/Collection;)Ljava/util/Collection; */
@@ -12,7 +12,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "collection";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = ((api.java.util.Collection) arg2).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -47,9 +47,9 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "scopes";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = api.S7.f.$allocate();
-                    ((api.S7.f) o0).$init();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    o0 = api.S7.SmartList.$allocate();
+                    ((api.S7.SmartList) o0).$init();
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                 case 1:
                     i1 = ((api.java.util.Iterator) arg1).hasNext();
@@ -57,10 +57,10 @@ public final class a {
                 case 2:
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o2 = o1;
-                    o2 = bridge.Runtime.cast(o2, api.B7.h.class);
+                    o2 = bridge.Runtime.cast(o2, api.B7.MemberScope$h.class);
                     if (o2 == null) { block = 1; continue; }
                 case 3:
-                    o3 = api.B7.h$b.b;
+                    o3 = api.B7.MemberScope$b$h$b.b;
                     if (o2 == o3) { block = 1; continue; }
                 case 4:
                     ((api.java.util.Collection) o0).add(o1);

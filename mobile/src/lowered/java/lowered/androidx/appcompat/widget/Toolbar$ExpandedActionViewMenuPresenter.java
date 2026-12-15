@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.Toolbar$ExpandedActionViewMenuPresenter */
+/** Toolbar.java (androidx.appcompat.widget.Toolbar$ExpandedActionViewMenuPresenter) */
 public final class Toolbar$ExpandedActionViewMenuPresenter {
     /** Landroidx/appcompat/view/menu/MenuItemImpl; */
     public Object mCurrentExpandedItem;

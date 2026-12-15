@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f0 */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f0) */
 public final class SecurityCertificateFragment$f0 {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class SecurityCertificateFragment$f0 {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f0) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

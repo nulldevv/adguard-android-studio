@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.res;
 
-/** androidx.core.content.res.FontResourcesParserCompat */
+/** FontResourcesParserCompat.java (androidx.core.content.res.FontResourcesParserCompat) */
 public final class FontResourcesParserCompat {
     public static final int DEFAULT_TIMEOUT_MILLIS = 500;
     public static final int FETCH_STRATEGY_ASYNC = 1;

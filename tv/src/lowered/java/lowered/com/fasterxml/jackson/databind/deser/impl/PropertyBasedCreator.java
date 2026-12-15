@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.PropertyBasedCreator */
+/** PropertyBasedCreator.java (com.fasterxml.jackson.databind.deser.impl.PropertyBasedCreator) */
 public final class PropertyBasedCreator {
     /** [Lcom/fasterxml/jackson/databind/deser/SettableBeanProperty; */
     public Object[] _allProperties;

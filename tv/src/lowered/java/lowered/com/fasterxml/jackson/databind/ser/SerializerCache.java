@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.SerializerCache */
+/** SerializerCache.java (com.fasterxml.jackson.databind.ser.SerializerCache) */
 public final class SerializerCache {
     /** Ljava/util/concurrent/atomic/AtomicReference; */
     public Object _readOnlyMap;

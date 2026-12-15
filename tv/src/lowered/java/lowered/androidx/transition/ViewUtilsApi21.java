@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ViewUtilsApi21 */
+/** ViewUtilsApi21.java (androidx.transition.ViewUtilsApi21) */
 public final class ViewUtilsApi21 {
     public static boolean sTryHiddenSetAnimationMatrix;
     public static boolean sTryHiddenTransformMatrixToGlobal;

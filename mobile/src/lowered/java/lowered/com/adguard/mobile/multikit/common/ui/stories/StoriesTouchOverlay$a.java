@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.stories;
 
-/** com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay$a */
+/** StoriesTouchOverlay.kt (com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay$a) */
 public final class StoriesTouchOverlay$a {
     /** Lcom/adguard/mobile/multikit/common/ui/stories/StoriesTouchOverlay; */
     public Object a;
@@ -21,7 +21,7 @@ public final class StoriesTouchOverlay$a {
             switch (block) {
                 case 0:
                     o0 = "e";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay$a) self).a;
                     iA1 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay.b(o0, arg1);
                     if (iA1 != 0) { block = 3; continue; }
@@ -33,7 +33,7 @@ public final class StoriesTouchOverlay$a {
                     arg1 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay.a(arg1);
                     if (arg1 == null) { block = 3; continue; }
                 case 2:
-                    ((api.c5.q) arg1).a();
+                    ((api.c5.StoryTapListener) arg1).a();
                 case 3:
                     return;
             }

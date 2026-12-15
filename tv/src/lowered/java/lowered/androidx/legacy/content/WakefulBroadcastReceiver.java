@@ -1,6 +1,6 @@
 package lowered.androidx.legacy.content;
 
-/** androidx.legacy.content.WakefulBroadcastReceiver */
+/** WakefulBroadcastReceiver.java (androidx.legacy.content.WakefulBroadcastReceiver) */
 public final class WakefulBroadcastReceiver {
     public static final String EXTRA_WAKE_LOCK_ID = "androidx.contentpager.content.wakelockid";
     public static int mNextId;
@@ -81,7 +81,7 @@ public final class WakefulBroadcastReceiver {
                         ((api.java.lang.StringBuilder) o3).append(o4);
                         ((api.java.lang.StringBuilder) o3).append(iA0);
                         arg1 = ((api.java.lang.StringBuilder) o3).$toString();
-                        api.io.sentry.android.core.w0.f(o1, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(o1, arg1);
                         bridge.Runtime.unlock(o0);
                         return i2;
                     } catch (Throwable error) {

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.JobIntentService$JobServiceEngineImpl$WrapperWorkItem */
+/** JobIntentService.java (androidx.core.app.JobIntentService$JobServiceEngineImpl$WrapperWorkItem) */
 public final class JobIntentService$JobServiceEngineImpl$WrapperWorkItem {
     /** Landroid/app/job/JobWorkItem; */
     public Object mJobWork;

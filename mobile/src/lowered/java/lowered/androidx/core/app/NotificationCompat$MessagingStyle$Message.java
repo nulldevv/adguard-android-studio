@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$MessagingStyle$Message */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$MessagingStyle$Message) */
 public final class NotificationCompat$MessagingStyle$Message {
     public static final String KEY_DATA_MIME_TYPE = "type";
     public static final String KEY_DATA_URI = "uri";

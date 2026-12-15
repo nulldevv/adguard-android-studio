@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.AsPropertyTypeDeserializer */
+/** AsPropertyTypeDeserializer.java (com.fasterxml.jackson.databind.jsontype.impl.AsPropertyTypeDeserializer) */
 public final class AsPropertyTypeDeserializer {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/annotation/JsonTypeInfo$As; */

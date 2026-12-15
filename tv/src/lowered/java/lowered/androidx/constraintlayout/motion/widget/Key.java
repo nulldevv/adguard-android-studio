@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.Key */
+/** Key.java (androidx.constraintlayout.motion.widget.Key) */
 public abstract class Key {
     public static final String ALPHA = "alpha";
     public static final String CURVEFIT = "curveFit";

@@ -1,6 +1,6 @@
 package lowered.androidx.coordinatorlayout.widget;
 
-/** androidx.coordinatorlayout.widget.CoordinatorLayout */
+/** CoordinatorLayout.java (androidx.coordinatorlayout.widget.CoordinatorLayout) */
 public final class CoordinatorLayout {
     /** [Ljava/lang/Class; */
     public static Object[] CONSTRUCTOR_PARAMS;
@@ -436,7 +436,7 @@ public final class CoordinatorLayout {
                     ((api.java.lang.StringBuilder) o0).append(o3);
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     oA1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.d(o2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, oA1);
                     return i1;
                 case 2:
                     if (arg1 < 0) { block = 6; continue; }
@@ -458,7 +458,7 @@ public final class CoordinatorLayout {
                     ((api.java.lang.StringBuilder) o0).append(oA1);
                     ((api.java.lang.StringBuilder) o0).append$2(self);
                     oA1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.d(o2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, oA1);
                     return i1;
             }
         }
@@ -1926,7 +1926,7 @@ public final class CoordinatorLayout {
                     if (arg1 != null) { block = 4; continue; }
                 case 3:
                     o1 = "Attached behavior class is null";
-                    api.io.sentry.android.core.w0.d(o3, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o3, o1);
                 case 4:
                     ((api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams) o0).setBehavior(arg1);
                     ((api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams) o0).mBehaviorResolved = i2;
@@ -1973,7 +1973,7 @@ public final class CoordinatorLayout {
                     o4 = " could not be instantiated. Did you forget a default constructor?";
                     ((api.java.lang.StringBuilder) o1).append(o4);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.e(o3, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o1, arg1);
                 case 13:
                     ((api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams) o0).mBehaviorResolved = i2;
                 case 14:

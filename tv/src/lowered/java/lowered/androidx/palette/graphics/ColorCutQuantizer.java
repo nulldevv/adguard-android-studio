@@ -1,6 +1,6 @@
 package lowered.androidx.palette.graphics;
 
-/** androidx.palette.graphics.ColorCutQuantizer */
+/** ColorCutQuantizer.java (androidx.palette.graphics.ColorCutQuantizer) */
 public final class ColorCutQuantizer {
     public static final int COMPONENT_BLUE = -1;
     public static final int COMPONENT_GREEN = -2;

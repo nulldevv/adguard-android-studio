@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$E */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$E) */
 public final class CompanyStatisticsFragment$E {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class CompanyStatisticsFragment$E {
         ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$E) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

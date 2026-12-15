@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatCompoundButtonHelper */
+/** AppCompatCompoundButtonHelper.java (androidx.appcompat.widget.AppCompatCompoundButtonHelper) */
 public final class AppCompatCompoundButtonHelper {
     /** Landroid/content/res/ColorStateList; */
     public Object mButtonTintList;

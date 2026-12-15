@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$w */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$w) */
 public final class HomeFragment$w {
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object e;
@@ -10,7 +10,7 @@ public final class HomeFragment$w {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.HomeFragment$w) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -38,10 +38,10 @@ public final class HomeFragment$w {
                     if (arg1 == null) { block = 8; continue; }
                 case 6:
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$w) self).e;
-                    i1 = ((api.I2.G$e) arg1).a();
+                    i1 = ((api.I2.HomeViewModel$e) arg1).a();
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
-                    arg1 = ((api.I2.G$e) arg1).b();
+                    arg1 = ((api.I2.HomeViewModel$e) arg1).b();
                     api.com.adguard.android.ui.fragment.HomeFragment.V(o0, arg1);
                 case 8:
                     return;
@@ -51,9 +51,9 @@ public final class HomeFragment$w {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.I2.G$e.class);
+        arg1 = bridge.Runtime.cast(arg1, api.I2.HomeViewModel$e.class);
         ((api.com.adguard.android.ui.fragment.HomeFragment$w) self).a(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

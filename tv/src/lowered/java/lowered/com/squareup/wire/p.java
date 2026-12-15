@@ -1,42 +1,42 @@
 package lowered.com.squareup.wire;
 
-/** com.squareup.wire.p */
+/** ProtoAdapter.kt (com.squareup.wire.p) */
 public final class p {
     /** Lcom/squareup/wire/q; */
-    public Object a;
+    public Object originalAdapter;
 
     /** <init>(Lcom/squareup/wire/q;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object originalAdapter) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         int i4 = 0;
         o0 = "originalAdapter";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o2 = api.com.squareup.wire.d.LENGTH_DELIMITED;
+        api.kotlin.jvm.internal.Intrinsics.f(originalAdapter, o0);
+        o2 = api.com.squareup.wire.FieldEncoding.LENGTH_DELIMITED;
         o0 = api.java.util.List.class;
-        o3 = api.kotlin.jvm.internal.G.b(o0);
-        o5 = ((api.com.squareup.wire.q) arg1).getSyntax();
+        o3 = api.kotlin.jvm.internal.Reflection.b(o0);
+        o5 = ((api.com.squareup.wire.q) originalAdapter).getSyntax();
         o6 = api.n6.q.m();
         i4 = 0;
         o4 = null;
         o1 = self;
         ((api.com.squareup.wire.q) o1).$init(o2, o3, o4, o5, o6);
-        ((api.com.squareup.wire.p) self).a = arg1;
+        ((api.com.squareup.wire.p) self).originalAdapter = originalAdapter;
         return;
     }
 
     /** a(Lcom/squareup/wire/t;)Ljava/util/List; */
-    public static Object a(Object self, Object arg1) throws Throwable {
+    public static Object a(Object self, Object reader) throws Throwable {
         Object o0 = null;
         o0 = "reader";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = ((api.com.squareup.wire.p) self).a;
-        arg1 = ((api.com.squareup.wire.q) o0).decode(arg1);
-        arg1 = api.n6.q.e(arg1);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(reader, o0);
+        o0 = ((api.com.squareup.wire.p) self).originalAdapter;
+        reader = ((api.com.squareup.wire.q) o0).decode(reader);
+        reader = api.n6.q.e(reader);
+        return reader;
     }
 
     /** b(Lcom/squareup/wire/u;Ljava/util/List;)V */
-    public static void b(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void b(Object self, Object writer, Object value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -44,18 +44,18 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
                     o0 = "value";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.java.util.List) arg2).size();
+                    api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+                    i0 = ((api.java.util.List) value).size();
                     i1 = 0;
                     o1 = null;
                 case 1:
                     if (i1 >= i0) { block = 3; continue; }
                 case 2:
-                    o2 = ((api.com.squareup.wire.p) self).a;
-                    o3 = ((api.java.util.List) arg2).get(i1);
-                    ((api.com.squareup.wire.q) o2).encode(arg1, o3);
+                    o2 = ((api.com.squareup.wire.p) self).originalAdapter;
+                    o3 = ((api.java.util.List) value).get(i1);
+                    ((api.com.squareup.wire.q) o2).encode(writer, o3);
                     i1 = i1 + 1;
                     block = 1; continue;
                 case 3:
@@ -65,7 +65,7 @@ public final class p {
     }
 
     /** c(Lcom/squareup/wire/w;Ljava/util/List;)V */
-    public static void c(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void c(Object self, Object writer, Object value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -73,18 +73,18 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
                     o0 = "value";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.java.util.List) arg2).size();
+                    api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+                    i0 = ((api.java.util.List) value).size();
                     i0 = i0 + -1;
                 case 1:
                     i1 = -1;
                     if (i1 >= i0) { block = 3; continue; }
                 case 2:
-                    o1 = ((api.com.squareup.wire.p) self).a;
-                    o2 = ((api.java.util.List) arg2).get(i0);
-                    ((api.com.squareup.wire.q) o1).encode$2(arg1, o2);
+                    o1 = ((api.com.squareup.wire.p) self).originalAdapter;
+                    o2 = ((api.java.util.List) value).get(i0);
+                    ((api.com.squareup.wire.q) o1).encode2(writer, o2);
                     i0 = i0 + -1;
                     block = 1; continue;
                 case 3:
@@ -94,7 +94,7 @@ public final class p {
     }
 
     /** d(Lcom/squareup/wire/u;ILjava/util/List;)V */
-    public static void d(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void d(Object self, Object writer, int tag, Object value) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -102,14 +102,14 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    if (arg3 == null) { block = 3; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
+                    if (value == null) { block = 3; continue; }
                 case 1:
-                    i0 = ((api.java.util.Collection) arg3).isEmpty();
+                    i0 = ((api.java.util.Collection) value).isEmpty();
                     i0 = i0 ^ 1;
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
-                    ((api.com.squareup.wire.q) self).$parent$encodeWithTag(arg1, arg2, arg3);
+                    ((api.com.squareup.wire.q) self).encodeWithTag3(writer, tag, value);
                 case 3:
                     return;
             }
@@ -123,7 +123,7 @@ public final class p {
     }
 
     /** e(Lcom/squareup/wire/w;ILjava/util/List;)V */
-    public static void e(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void e(Object self, Object writer, int tag, Object value) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -131,14 +131,14 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    if (arg3 == null) { block = 3; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
+                    if (value == null) { block = 3; continue; }
                 case 1:
-                    i0 = ((api.java.util.Collection) arg3).isEmpty();
+                    i0 = ((api.java.util.Collection) value).isEmpty();
                     i0 = i0 ^ 1;
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
-                    ((api.com.squareup.wire.q) self).$parent$encodeWithTag$2(arg1, arg2, arg3);
+                    ((api.com.squareup.wire.q) self).encodeWithTag4(writer, tag, value);
                 case 3:
                     return;
             }
@@ -189,7 +189,7 @@ public final class p {
     }
 
     /** f(Ljava/util/List;)I */
-    public static int f(Object self, Object arg1) throws Throwable {
+    public static int f(Object self, Object value) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -197,16 +197,16 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "value";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = ((api.java.util.List) arg1).size();
+                    api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+                    i0 = ((api.java.util.List) value).size();
                     i1 = 0;
                     o1 = null;
                     i2 = i1;
                 case 1:
                     if (i1 >= i0) { block = 3; continue; }
                 case 2:
-                    o3 = ((api.com.squareup.wire.p) self).a;
-                    o4 = ((api.java.util.List) arg1).get(i1);
+                    o3 = ((api.com.squareup.wire.p) self).originalAdapter;
+                    o4 = ((api.java.util.List) value).get(i1);
                     i3 = ((api.com.squareup.wire.q) o3).encodedSize(o4);
                     i2 = i2 + i3;
                     i1 = i1 + 1;
@@ -218,38 +218,38 @@ public final class p {
     }
 
     /** g(ILjava/util/List;)I */
-    public static int g(Object self, int arg1, Object arg2) throws Throwable {
+    public static int g(Object self, int tag, Object value) throws Throwable {
         Object oA1 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg2 == null) { block = 4; continue; }
+                    if (value == null) { block = 4; continue; }
                 case 1:
-                    i0 = ((api.java.util.List) arg2).isEmpty();
+                    i0 = ((api.java.util.List) value).isEmpty();
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg1 = ((api.com.squareup.wire.q) self).$parent$encodedSizeWithTag(arg1, arg2);
+                    tag = ((api.com.squareup.wire.q) self).encodedSizeWithTag2(tag, value);
                     block = 5; continue;
                 case 4:
-                    arg1 = 0;
+                    tag = 0;
                     oA1 = null;
                 case 5:
-                    return arg1;
+                    return tag;
             }
         }
     }
 
     /** h(Ljava/util/List;)Ljava/util/List; */
-    public static Object h(Object self, Object arg1) throws Throwable {
+    public static Object h(Object self, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = api.n6.q.m();
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+        value = api.n6.q.m();
+        return value;
     }
 
     /** redact(Ljava/lang/Object;)Ljava/lang/Object; */

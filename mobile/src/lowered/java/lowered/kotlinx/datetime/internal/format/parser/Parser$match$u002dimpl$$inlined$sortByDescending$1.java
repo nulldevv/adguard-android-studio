@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format.parser;
 
-/** kotlinx.datetime.internal.format.parser.Parser$match-impl$$inlined$sortByDescending$1 */
+/** Comparisons.kt (kotlinx.datetime.internal.format.parser.Parser$match-impl$$inlined$sortByDescending$1) */
 public final class Parser$match$u002dimpl$$inlined$sortByDescending$1 {
 
     /** <init>()V */

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1 */
+/** KotlinAnnotationIntrospector.kt (com.fasterxml.jackson.module.kotlin.KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1) */
 public final class KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1 {
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedMember; */
     public Object $m;
@@ -13,7 +13,7 @@ public final class KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1 
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1) self).this$0 = arg1;
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1) self).$m = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -27,7 +27,7 @@ public final class KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1 
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     iA1 = 0;
                     arg1 = null;
                 case 1:
@@ -45,7 +45,7 @@ public final class KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1 
                     try {
                         o0 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1) self).$m;
                         o0 = ((api.com.fasterxml.jackson.databind.introspect.Annotated) o0).getType();
-                        api.kotlin.jvm.internal.p.e(o0, o1);
+                        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                         i0 = ((api.com.fasterxml.jackson.databind.JavaType) o0).isCollectionLikeType();
                         if (i0 == 0) { block = 5; continue; }
                     } catch (caught.api.java.lang.UnsupportedOperationException error) {
@@ -73,7 +73,7 @@ public final class KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1 
                     try {
                         o0 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1) self).$m;
                         o0 = ((api.com.fasterxml.jackson.databind.introspect.Annotated) o0).getType();
-                        api.kotlin.jvm.internal.p.e(o0, o1);
+                        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                         i0 = ((api.com.fasterxml.jackson.databind.JavaType) o0).isMapLikeType();
                         if (i0 == 0) { block = 8; continue; }
                     } catch (caught.api.java.lang.UnsupportedOperationException error) {
@@ -93,10 +93,10 @@ public final class KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1 
                         o0 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinAnnotationIntrospector$hasRequiredMarker$hasRequired$1) self).$m;
                         o0 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedMember) o0).getMember();
                         o1 = "m.member";
-                        api.kotlin.jvm.internal.p.e(o0, o1);
+                        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                         o0 = ((api.java.lang.reflect.Member) o0).getDeclaringClass();
                         o1 = "m.member.declaringClass";
-                        api.kotlin.jvm.internal.p.e(o0, o1);
+                        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                         i0 = api.com.fasterxml.jackson.$module.kotlin.KotlinModuleKt.isKotlinClass(o0);
                         if (i0 == 0) { block = 15; continue; }
                     } catch (caught.api.java.lang.UnsupportedOperationException error) {

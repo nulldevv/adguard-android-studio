@@ -1,6 +1,6 @@
 package lowered.androidx.loader.content;
 
-/** androidx.loader.content.ModernAsyncTask$2 */
+/** ModernAsyncTask.java (androidx.loader.content.ModernAsyncTask$2) */
 public final class ModernAsyncTask$2 {
     /** Landroidx/loader/content/ModernAsyncTask; */
     public Object this$0;

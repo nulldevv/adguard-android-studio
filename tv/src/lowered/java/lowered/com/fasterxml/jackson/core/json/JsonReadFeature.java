@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.JsonReadFeature */
+/** JsonReadFeature.java (com.fasterxml.jackson.core.json.JsonReadFeature) */
 public final class JsonReadFeature {
     /** [Lcom/fasterxml/jackson/core/json/JsonReadFeature; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective */
+/** FieldFormatDirective.kt (kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) */
 public final class NamedEnumIntFieldFormatDirective {
     /** Lkotlinx/datetime/internal/format/FieldSpec; */
     public Object field;
@@ -11,7 +11,7 @@ public final class NamedEnumIntFieldFormatDirective {
     public Object reverseMapping;
 
     /** <init>(Lkotlinx/datetime/internal/format/FieldSpec;Ljava/util/Map;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object field, Object mapping, Object name) throws Throwable {
         Object o0 = null;
         int iA2 = 0, iA3 = 0;
         int block = 0;
@@ -19,39 +19,39 @@ public final class NamedEnumIntFieldFormatDirective {
             switch (block) {
                 case 0:
                     o0 = "field";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(field, o0);
                     o0 = "mapping";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(mapping, o0);
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(name, o0);
                     ((api.java.lang.Object) self).$init();
-                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).field = arg1;
-                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).mapping = arg2;
-                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).name = arg3;
-                    arg1 = ((api.java.util.Map) arg2).entrySet();
+                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).field = field;
+                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).mapping = mapping;
+                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).name = name;
+                    field = ((api.java.util.Map) mapping).entrySet();
                     iA2 = 10;
-                    iA2 = api.f7.q.x(arg1, iA2);
+                    iA2 = api.f7.q.x(field, iA2);
                     iA2 = api.f7.L.d(iA2);
                     iA3 = 16;
                     iA2 = api.z7.l.c(iA2, iA3);
-                    arg3 = api.java.util.LinkedHashMap.$allocate();
-                    ((api.java.util.LinkedHashMap) arg3).$init(iA2);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    name = api.java.util.LinkedHashMap.$allocate();
+                    ((api.java.util.LinkedHashMap) name).$init(iA2);
+                    field = ((api.java.lang.Iterable) field).iterator();
                 case 1:
-                    iA2 = ((api.java.util.Iterator) arg1).hasNext();
+                    iA2 = ((api.java.util.Iterator) field).hasNext();
                     if (iA2 == 0) { block = 3; continue; }
                 case 2:
-                    arg2 = ((api.java.util.Iterator) arg1).next();
-                    arg2 = bridge.Runtime.cast(arg2, api.java.util.Map$Entry.class);
-                    o0 = ((api.java.util.Map$Entry) arg2).getValue();
-                    arg2 = ((api.java.util.Map$Entry) arg2).getKey();
-                    arg2 = api.e7.t.a(o0, arg2);
-                    o0 = ((api.e7.n) arg2).c();
-                    arg2 = ((api.e7.n) arg2).d();
-                    ((api.java.util.Map) arg3).put(o0, arg2);
+                    mapping = ((api.java.util.Iterator) field).next();
+                    mapping = bridge.Runtime.cast(mapping, api.java.util.Map$Entry.class);
+                    o0 = ((api.java.util.Map$Entry) mapping).getValue();
+                    mapping = ((api.java.util.Map$Entry) mapping).getKey();
+                    mapping = api.e7.Tuples$t.a(o0, mapping);
+                    o0 = ((api.e7.Tuples$n) mapping).c();
+                    mapping = ((api.e7.Tuples$n) mapping).d();
+                    ((api.java.util.Map) name).put(o0, mapping);
                     block = 1; continue;
                 case 3:
-                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).reverseMapping = arg3;
+                    ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).reverseMapping = name;
                     return;
             }
         }
@@ -82,7 +82,7 @@ public final class NamedEnumIntFieldFormatDirective {
     }
 
     /** getStringValue(Ljava/lang/Object;)Ljava/lang/String; */
-    public static Object getStringValue(Object self, Object arg1) throws Throwable {
+    public static Object getStringValue(Object self, Object target) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int block = 0;
         for (;;) {
@@ -90,30 +90,30 @@ public final class NamedEnumIntFieldFormatDirective {
                 case 0:
                     o0 = ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).field;
                     o0 = ((api.kotlinx.datetime.internal.format.FieldSpec) o0).getAccessor();
-                    o0 = ((api.kotlinx.datetime.internal.format.Accessor) o0).getterNotNull(arg1);
+                    o0 = ((api.kotlinx.datetime.internal.format.Accessor) o0).getterNotNull(target);
                     o1 = ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).mapping;
                     o2 = ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).field;
                     o2 = ((api.kotlinx.datetime.internal.format.FieldSpec) o2).getAccessor();
-                    arg1 = ((api.kotlinx.datetime.internal.format.Accessor) o2).getterNotNull(arg1);
-                    arg1 = ((api.java.util.Map) o1).get(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.String.class);
-                    if (arg1 != null) { block = 2; continue; }
+                    target = ((api.kotlinx.datetime.internal.format.Accessor) o2).getterNotNull(target);
+                    target = ((api.java.util.Map) o1).get(target);
+                    target = bridge.Runtime.cast(target, api.java.lang.String.class);
+                    if (target != null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
+                    target = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) target).$init();
                     o1 = "The value ";
-                    ((api.java.lang.StringBuilder) arg1).append(o1);
-                    ((api.java.lang.StringBuilder) arg1).append$2(o0);
+                    ((api.java.lang.StringBuilder) target).append(o1);
+                    ((api.java.lang.StringBuilder) target).append$2(o0);
                     o0 = " of ";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
+                    ((api.java.lang.StringBuilder) target).append(o0);
                     o0 = ((api.kotlinx.datetime.internal.format.NamedEnumIntFieldFormatDirective) self).field;
                     o0 = ((api.kotlinx.datetime.internal.format.FieldSpec) o0).getName();
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
+                    ((api.java.lang.StringBuilder) target).append(o0);
                     o0 = " does not have a corresponding string representation";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    ((api.java.lang.StringBuilder) target).append(o0);
+                    target = ((api.java.lang.StringBuilder) target).$toString();
                 case 2:
-                    return arg1;
+                    return target;
             }
         }
     }

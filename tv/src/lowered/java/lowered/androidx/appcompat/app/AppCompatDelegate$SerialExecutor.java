@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatDelegate$SerialExecutor */
+/** AppCompatDelegate.java (androidx.appcompat.app.AppCompatDelegate$SerialExecutor) */
 public final class AppCompatDelegate$SerialExecutor {
     /** Ljava/lang/Runnable; */
     public Object mActive;

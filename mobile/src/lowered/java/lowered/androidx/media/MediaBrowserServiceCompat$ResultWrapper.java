@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat$ResultWrapper */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat$ResultWrapper) */
 public final class MediaBrowserServiceCompat$ResultWrapper {
     /** Landroid/service/media/MediaBrowserService$Result; */
     public Object mResultFwk;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.tabs;
 
-/** com.google.android.material.tabs.TabLayout */
+/** TabLayout.java (com.google.android.material.tabs.TabLayout) */
 public final class TabLayout {
     public static final int ANIMATION_DURATION = 300;
     public static final int DEFAULT_GAP_TEXT_ICON = 8;
@@ -590,7 +590,7 @@ public final class TabLayout {
                 case 5:
                     oA1 = "TabLayout";
                     o0 = "MODE_SCROLLABLE + GRAVITY_FILL is not supported, GRAVITY_START will be used instead";
-                    api.io.sentry.android.core.w0.f(oA1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(oA1, o0);
                 case 6:
                     oA1 = ((api.com.google.android.material.tabs.TabLayout) self).slidingTabIndicator;
                     i0 = 0x800003;
@@ -644,7 +644,7 @@ public final class TabLayout {
                 case 10:
                     o0 = "TabLayout";
                     o1 = "GRAVITY_START is not supported with the current tab mode, GRAVITY_CENTER will be used instead";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                 case 11:
                     o0 = ((api.com.google.android.material.tabs.TabLayout) self).slidingTabIndicator;
                     ((api.android.widget.LinearLayout) o0).setGravity(i2);

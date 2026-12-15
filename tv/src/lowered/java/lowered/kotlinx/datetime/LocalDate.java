@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.LocalDate */
+/** LocalDate.kt (kotlinx.datetime.LocalDate) */
 public final class LocalDate {
     /** Lkotlinx/datetime/LocalDate$Companion; */
     public static Object Companion;
@@ -23,20 +23,20 @@ public final class LocalDate {
         o0 = api.kotlinx.datetime.LocalDate.$allocate();
         o1 = api.java.time.LocalDate.MIN;
         o2 = "MIN";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.LocalDate) o0).$init(o1);
         api.kotlinx.datetime.LocalDate.MIN = o0;
         o0 = api.kotlinx.datetime.LocalDate.$allocate();
         o1 = api.java.time.LocalDate.MAX;
         o2 = "MAX";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.LocalDate) o0).$init(o1);
         api.kotlinx.datetime.LocalDate.MAX = o0;
         return;
     }
 
     /** <init>(III)V */
-    public static void initialize(Object self, int arg1, int arg2, int arg3) throws Throwable {
+    public static void initialize(Object self, int year, int monthNumber, int dayOfMonth) throws Throwable {
         Object oA1 = null, oA2 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -44,13 +44,13 @@ public final class LocalDate {
             switch (block) {
                 case 0:
                     try {
-                        oA1 = api.java.time.LocalDate.of(arg1, arg2, arg3);
+                        oA1 = api.java.time.LocalDate.of(year, monthNumber, dayOfMonth);
                     } catch (caught.api.java.time.DateTimeException error) {
                         caughtError = error;
                         block = 2; continue;
                     }
                 case 1:
-                    api.kotlin.jvm.internal.p.c(oA1);
+                    api.kotlin.jvm.internal.Intrinsics.c(oA1);
                     ((api.kotlinx.datetime.LocalDate) self).$init(oA1);
                     return;
                 case 2:
@@ -63,23 +63,23 @@ public final class LocalDate {
     }
 
     /** <init>(ILjava/time/Month;I)V */
-    public static void initialize$2(Object self, int arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, int year, Object month, int dayOfMonth) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         o0 = "month";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        iA2 = api.kotlinx.datetime.MonthKt.getNumber(arg2);
-        ((api.kotlinx.datetime.LocalDate) self).$init(arg1, iA2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.f(month, o0);
+        iA2 = api.kotlinx.datetime.MonthKt.getNumber(month);
+        ((api.kotlinx.datetime.LocalDate) self).$init(year, iA2, dayOfMonth);
         return;
     }
 
     /** <init>(Ljava/time/LocalDate;)V */
-    public static void initialize$3(Object self, Object arg1) throws Throwable {
+    public static void initialize$3(Object self, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.LocalDate) self).value = arg1;
+        ((api.kotlinx.datetime.LocalDate) self).value = value;
         return;
     }
 
@@ -106,40 +106,40 @@ public final class LocalDate {
     }
 
     /** compareTo(Lkotlinx/datetime/LocalDate;)I */
-    public static int compareTo$2(Object self, Object arg1) throws Throwable {
+    public static int compareTo2(Object self, Object other) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "other";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(other, o0);
         o0 = ((api.kotlinx.datetime.LocalDate) self).value;
-        arg1 = ((api.kotlinx.datetime.LocalDate) arg1).value;
-        iA1 = ((api.java.time.LocalDate) o0).compareTo(arg1);
+        other = ((api.kotlinx.datetime.LocalDate) other).value;
+        iA1 = ((api.java.time.LocalDate) o0).compareTo(other);
         return iA1;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self == arg1) { block = 5; continue; }
+                    if (self == other) { block = 5; continue; }
                 case 1:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.LocalDate ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.LocalDate ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.LocalDate) self).value;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.LocalDate.class);
-                    arg1 = ((api.kotlinx.datetime.LocalDate) arg1).value;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.LocalDate.class);
+                    other = ((api.kotlinx.datetime.LocalDate) other).value;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                     block = 6; continue;
                 case 5:
                     iA1 = 1;
@@ -164,7 +164,7 @@ public final class LocalDate {
         o0 = ((api.kotlinx.datetime.LocalDate) self).value;
         o0 = ((api.java.time.LocalDate) o0).getDayOfWeek();
         o1 = "getDayOfWeek(...)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         return o0;
     }
 
@@ -183,7 +183,7 @@ public final class LocalDate {
         o0 = ((api.kotlinx.datetime.LocalDate) self).value;
         o0 = ((api.java.time.LocalDate) o0).getMonth();
         o1 = "getMonth(...)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         return o0;
     }
 
@@ -197,7 +197,7 @@ public final class LocalDate {
     }
 
     /** getValue$kotlinx_datetime()Ljava/time/LocalDate; */
-    public static Object getValue$kotlinx_datetime(Object self) throws Throwable {
+    public static Object getValue(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.kotlinx.datetime.LocalDate) self).value;
         return o0;
@@ -238,7 +238,7 @@ public final class LocalDate {
         o0 = ((api.kotlinx.datetime.LocalDate) self).value;
         o0 = ((api.java.time.LocalDate) o0).$toString();
         o1 = "toString(...)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         return o0;
     }
 }

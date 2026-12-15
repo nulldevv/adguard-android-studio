@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.BackStackRecord */
+/** BackStackRecord.java (androidx.fragment.app.BackStackRecord) */
 public final class BackStackRecord {
     public static final String TAG = "FragmentManager";
     public boolean mBeingSaved;

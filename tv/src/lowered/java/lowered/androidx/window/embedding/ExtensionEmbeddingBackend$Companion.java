@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.ExtensionEmbeddingBackend$Companion */
+/** ExtensionEmbeddingBackend.kt (androidx.window.embedding.ExtensionEmbeddingBackend$Companion) */
 public final class ExtensionEmbeddingBackend$Companion {
 
     /** <init>()V */
@@ -59,7 +59,7 @@ public final class ExtensionEmbeddingBackend$Companion {
                 case 5:
                     o2 = caughtError;
                     o3 = "Failed to load embedding extension: ";
-                    o2 = api.kotlin.jvm.internal.p.o(o3, o2);
+                    o2 = api.kotlin.jvm.internal.Intrinsics.o(o3, o2);
                     api.android.util.Log.d(o0, o2);
                 case 6:
                     if (o1 != null) { block = 8; continue; }
@@ -115,7 +115,7 @@ public final class ExtensionEmbeddingBackend$Companion {
                     }
                 case 5:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -128,14 +128,14 @@ public final class ExtensionEmbeddingBackend$Companion {
                     throw (Throwable) o1;
                 case 8:
                     o0 = api.androidx.window.embedding.ExtensionEmbeddingBackend.access$getGlobalInstance$cp();
-                    api.kotlin.jvm.internal.p.c(o0);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
                     return o0;
             }
         }
     }
 
     /** isExtensionVersionSupported(Ljava/lang/Integer;)Z */
-    public static int isExtensionVersionSupported(Object self, Object arg1) throws Throwable {
+    public static int isExtensionVersionSupported(Object self, Object extensionVersion) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -144,11 +144,11 @@ public final class ExtensionEmbeddingBackend$Companion {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != null) { block = 2; continue; }
+                    if (extensionVersion != null) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    iA1 = ((api.java.lang.Integer) arg1).intValue();
+                    iA1 = ((api.java.lang.Integer) extensionVersion).intValue();
                     i1 = 1;
                     if (iA1 < i1) { block = 4; continue; }
                 case 3:

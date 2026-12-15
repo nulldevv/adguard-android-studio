@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionBarOverlayLayout */
+/** ActionBarOverlayLayout.java (androidx.appcompat.widget.ActionBarOverlayLayout) */
 public final class ActionBarOverlayLayout {
     public static final int ACTION_BAR_ANIMATE_DELAY = 600;
     /** [I */

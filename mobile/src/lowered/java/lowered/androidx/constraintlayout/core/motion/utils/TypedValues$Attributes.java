@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.utils;
 
-/** androidx.constraintlayout.core.motion.utils.TypedValues$Attributes */
+/** TypedValues.java (androidx.constraintlayout.core.motion.utils.TypedValues$Attributes) */
 public final class TypedValues$Attributes {
     /** [Ljava/lang/String; */
     public static String[] KEY_WORDS;

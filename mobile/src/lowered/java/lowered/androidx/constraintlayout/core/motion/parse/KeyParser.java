@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.parse;
 
-/** androidx.constraintlayout.core.motion.parse.KeyParser */
+/** KeyParser.java (androidx.constraintlayout.core.motion.parse.KeyParser) */
 public final class KeyParser {
 
     /** <init>()V */

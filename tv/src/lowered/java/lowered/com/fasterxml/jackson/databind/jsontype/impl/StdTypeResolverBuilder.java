@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.StdTypeResolverBuilder */
+/** StdTypeResolverBuilder.java (com.fasterxml.jackson.databind.jsontype.impl.StdTypeResolverBuilder) */
 public final class StdTypeResolverBuilder {
     /** Lcom/fasterxml/jackson/databind/jsontype/TypeIdResolver; */
     public Object _customIdResolver;

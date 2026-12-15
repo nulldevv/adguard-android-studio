@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.PreferenceGroup$1 */
+/** PreferenceGroup.java (androidx.preference.PreferenceGroup$1) */
 public final class PreferenceGroup$1 {
     /** Landroidx/preference/PreferenceGroup; */
     public Object this$0;

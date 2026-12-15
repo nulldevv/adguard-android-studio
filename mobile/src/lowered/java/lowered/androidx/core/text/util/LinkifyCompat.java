@@ -1,6 +1,6 @@
 package lowered.androidx.core.text.util;
 
-/** androidx.core.text.util.LinkifyCompat */
+/** LinkifyCompat.java (androidx.core.text.util.LinkifyCompat) */
 public final class LinkifyCompat {
     /** Ljava/util/Comparator; */
     public static Object COMPARATOR;

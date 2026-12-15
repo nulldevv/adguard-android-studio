@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.search;
 
-/** com.google.android.material.search.SearchView$TransitionState */
+/** SearchView.java (com.google.android.material.search.SearchView$TransitionState) */
 public final class SearchView$TransitionState {
     /** [Lcom/google/android/material/search/SearchView$TransitionState; */
     public static Object[] $VALUES;

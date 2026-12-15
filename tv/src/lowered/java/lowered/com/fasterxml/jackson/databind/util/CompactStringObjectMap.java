@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.CompactStringObjectMap */
+/** CompactStringObjectMap.java (com.fasterxml.jackson.databind.util.CompactStringObjectMap) */
 public final class CompactStringObjectMap {
     /** Lcom/fasterxml/jackson/databind/util/CompactStringObjectMap; */
     public static Object EMPTY;

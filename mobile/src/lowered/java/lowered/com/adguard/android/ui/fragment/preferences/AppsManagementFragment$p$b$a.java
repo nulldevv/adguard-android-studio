@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$b$a */
+/** AppsManagementFragment.kt (com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$b$a) */
 public final class AppsManagementFragment$p$b$a {
     /** Lcom/adguard/android/ui/fragment/preferences/AppsManagementFragment$p$b$a; */
     public static Object e;
@@ -18,7 +18,7 @@ public final class AppsManagementFragment$p$b$a {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 2;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -31,9 +31,9 @@ public final class AppsManagementFragment$p$b$a {
             switch (block) {
                 case 0:
                     o0 = "$this$filterWithNormalizedQuery";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     i0 = (arg1 instanceof api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$a ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -89,7 +89,7 @@ public final class AppsManagementFragment$p$b$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.S.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.RecyclerEntities$S.class);
         arg2 = bridge.Runtime.cast(arg2, api.java.lang.String.class);
         arg1 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$b$a) self).a(arg1, arg2);
         return arg1;

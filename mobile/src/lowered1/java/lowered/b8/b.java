@@ -1,6 +1,6 @@
 package lowered.b8;
 
-/** b8.b */
+/** AbstractBinaryClassAnnotationLoader.kt (b8.b) */
 public abstract class b {
     /** Lb8/b$b; */
     public static Object b;
@@ -23,10 +23,10 @@ public abstract class b {
     public static void initializeClass() throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
-        o0 = api.b8.b$b.$allocate();
+        o0 = api.b8.AbstractBinaryClassAnnotationLoader$b.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.b8.b$b) o0).$init(o1);
+        ((api.b8.AbstractBinaryClassAnnotationLoader$b) o0).$init(o1);
         api.b8.b.b = o0;
         return;
     }
@@ -35,7 +35,7 @@ public abstract class b {
     public static void initialize(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "kotlinClassFinder";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.java.lang.Object) self).$init();
         ((api.b8.b) self).a = arg1;
         return;
@@ -142,20 +142,20 @@ public abstract class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.w8.A) arg1).c();
-                    i0 = (arg1 instanceof api.b8.v ? 1 : 0);
+                    arg1 = ((api.w8.ProtoContainer) arg1).c();
+                    i0 = (arg1 instanceof api.b8.KotlinJvmBinarySourceElement ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.b8.v.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.b8.KotlinJvmBinarySourceElement.class);
                     block = 3; continue;
                 case 2:
                     arg1 = o1;
                 case 3:
                     if (arg1 == null) { block = 5; continue; }
                 case 4:
-                    o1 = ((api.b8.v) arg1).d();
+                    o1 = ((api.b8.KotlinJvmBinarySourceElement) arg1).d();
                 case 5:
                     return o1;
             }
@@ -167,21 +167,21 @@ public abstract class b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o10 = null;
         int i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, iA2 = 0;
         o0 = "container";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "proto";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o0 = api.b8.w.b;
-        o1 = ((api.w8.A) arg1).b();
-        iA2 = ((api.d8.g) arg2).F();
-        arg2 = ((api.f8.c) o1).getString(iA2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        o0 = api.b8.MemberSignature.b;
+        o1 = ((api.w8.ProtoContainer) arg1).b();
+        iA2 = ((api.d8.ProtoBuf$g) arg2).F();
+        arg2 = ((api.f8.NameResolver) o1).getString(iA2);
         o1 = arg1;
-        o1 = bridge.Runtime.cast(o1, api.w8.A$a.class);
-        o1 = ((api.w8.A$a) o1).e();
-        o1 = ((api.i8.b) o1).c();
+        o1 = bridge.Runtime.cast(o1, api.w8.ProtoContainer$a.class);
+        o1 = ((api.w8.ProtoContainer$a) o1).e();
+        o1 = ((api.i8.ClassId) o1).c();
         o2 = "asString(...)";
-        api.kotlin.jvm.internal.p.f(o1, o2);
-        o1 = api.h8.b.b(o1);
-        o4 = ((api.b8.w$a) o0).a(arg2, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
+        o1 = api.h8.ClassMapperLite.b(o1);
+        o4 = ((api.b8.MemberSignature$a) o0).a(arg2, o1);
         i9 = 60;
         i10 = 0;
         o10 = null;
@@ -208,17 +208,17 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "container";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.b8.b) self).A(arg1);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     arg1 = api.java.util.ArrayList.$allocate();
                     i1 = 1;
                     ((api.java.util.ArrayList) arg1).$init(i1);
-                    o1 = api.b8.b$e.$allocate();
-                    ((api.b8.b$e) o1).$init(self, arg1);
+                    o1 = api.b8.AbstractBinaryClassAnnotationLoader$e.$allocate();
+                    ((api.b8.AbstractBinaryClassAnnotationLoader$e) o1).$init(self, arg1);
                     o2 = ((api.b8.b) self).q(o0);
-                    ((api.b8.t) o0).c(o1, o2);
+                    ((api.b8.KotlinJvmBinaryClass) o0).c(o1, o2);
                     return arg1;
                 case 2:
                     o0 = api.java.lang.IllegalStateException.$allocate();
@@ -226,7 +226,7 @@ public abstract class b {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Class for loading annotations is not found: ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    arg1 = ((api.w8.A$a) arg1).a();
+                    arg1 = ((api.w8.ProtoContainer$a) arg1).a();
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
                     arg1 = ((api.java.lang.Object) arg1).$toString();
@@ -245,15 +245,15 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "container";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "callableProto";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "kind";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "proto";
-                    api.kotlin.jvm.internal.p.g(arg5, o0);
-                    o3 = ((api.w8.A) arg1).b();
-                    o4 = ((api.w8.A) arg1).d();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
+                    o3 = ((api.w8.ProtoContainer) arg1).b();
+                    o4 = ((api.w8.ProtoContainer) arg1).d();
                     i7 = 16;
                     i8 = 0;
                     o8 = null;
@@ -267,8 +267,8 @@ public abstract class b {
                 case 1:
                     iA2 = ((api.b8.b) self).l(arg1, arg2);
                     arg4 = arg4 + iA2;
-                    arg2 = api.b8.w.b;
-                    o2 = ((api.b8.w$a) arg2).e(arg3, arg4);
+                    arg2 = api.b8.MemberSignature.b;
+                    o2 = ((api.b8.MemberSignature$a) arg2).e(arg3, arg4);
                     i7 = 60;
                     i8 = 0;
                     o8 = null;
@@ -300,22 +300,22 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o2 = "container";
-                    api.kotlin.jvm.internal.p.g(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o2);
                     o2 = "proto";
-                    api.kotlin.jvm.internal.p.g(arg2, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o2);
                     o2 = "kind";
-                    api.kotlin.jvm.internal.p.g(arg3, o2);
-                    o2 = api.w8.b.PROPERTY;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o2);
+                    o2 = api.w8.AnnotatedCallableKind.PROPERTY;
                     if (arg3 != o2) { block = 2; continue; }
                 case 1:
                     o0 = arg2;
-                    o0 = bridge.Runtime.cast(o0, api.d8.n.class);
+                    o0 = bridge.Runtime.cast(o0, api.d8.ProtoBuf$n.class);
                     o2 = api.b8.b$c.PROPERTY;
                     o0 = ((api.b8.b) self).z(arg1, o0, o2);
                     return o0;
                 case 2:
-                    o4 = ((api.w8.A) arg1).b();
-                    o5 = ((api.w8.A) arg1).d();
+                    o4 = ((api.w8.ProtoContainer) arg1).b();
+                    o5 = ((api.w8.ProtoContainer) arg1).d();
                     i8 = 16;
                     i9 = 0;
                     o9 = null;
@@ -358,13 +358,13 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "proto";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "nameResolver";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    o0 = api.g8.a.f;
-                    arg1 = ((api.k8.i$d) arg1).u(o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+                    o0 = api.g8.JvmProtoBuf.f;
+                    arg1 = ((api.k8.GeneratedMessageLite$d) arg1).u(o0);
                     o0 = "getExtension(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Iterable.class);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
@@ -376,8 +376,8 @@ public abstract class b {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) arg1).next();
-                    o1 = bridge.Runtime.cast(o1, api.d8.b.class);
-                    api.kotlin.jvm.internal.p.d(o1);
+                    o1 = bridge.Runtime.cast(o1, api.d8.ProtoBuf$b.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
                     o1 = ((api.b8.b) self).x(o1, arg2);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 1; continue;
@@ -391,9 +391,9 @@ public abstract class b {
     public static Object h(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "container";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "proto";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = api.b8.b$c.DELEGATE_FIELD;
         arg1 = ((api.b8.b) self).z(arg1, arg2, o0);
         return arg1;
@@ -403,9 +403,9 @@ public abstract class b {
     public static Object i(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "container";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "proto";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = api.b8.b$c.BACKING_FIELD;
         arg1 = ((api.b8.b) self).z(arg1, arg2, o0);
         return arg1;
@@ -420,13 +420,13 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "proto";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "nameResolver";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    o0 = api.g8.a.h;
-                    arg1 = ((api.k8.i$d) arg1).u(o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+                    o0 = api.g8.JvmProtoBuf.h;
+                    arg1 = ((api.k8.GeneratedMessageLite$d) arg1).u(o0);
                     o0 = "getExtension(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Iterable.class);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
@@ -438,8 +438,8 @@ public abstract class b {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) arg1).next();
-                    o1 = bridge.Runtime.cast(o1, api.d8.b.class);
-                    api.kotlin.jvm.internal.p.d(o1);
+                    o1 = bridge.Runtime.cast(o1, api.d8.ProtoBuf$b.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
                     o1 = ((api.b8.b) self).x(o1, arg2);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 1; continue;
@@ -458,13 +458,13 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "container";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "proto";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "kind";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
-                    o3 = ((api.w8.A) arg1).b();
-                    o4 = ((api.w8.A) arg1).d();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
+                    o3 = ((api.w8.ProtoContainer) arg1).b();
+                    o4 = ((api.w8.ProtoContainer) arg1).d();
                     i7 = 16;
                     i8 = 0;
                     o8 = null;
@@ -476,10 +476,10 @@ public abstract class b {
                     arg2 = api.b8.b.s(o1, o2, o3, o4, o5, i6, i7, o8);
                     if (arg2 == null) { block = 2; continue; }
                 case 1:
-                    arg3 = api.b8.w.b;
+                    arg3 = api.b8.MemberSignature.b;
                     i0 = 0;
                     o0 = null;
-                    o3 = ((api.b8.w$a) arg3).e(arg2, i0);
+                    o3 = ((api.b8.MemberSignature$a) arg3).e(arg2, i0);
                     i8 = 60;
                     i9 = 0;
                     o9 = null;
@@ -510,42 +510,42 @@ public abstract class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg2 instanceof api.d8.i ? 1 : 0);
+                    i0 = (arg2 instanceof api.d8.ProtoBuf$i ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     i2 = 1;
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
-                    arg2 = bridge.Runtime.cast(arg2, api.d8.i.class);
+                    arg2 = bridge.Runtime.cast(arg2, api.d8.ProtoBuf$i.class);
                     iA1 = api.f8.f.g(arg2);
                     if (iA1 == 0) { block = 11; continue; }
                 case 2:
                     i1 = i2;
                     block = 11; continue;
                 case 3:
-                    i0 = (arg2 instanceof api.d8.n ? 1 : 0);
+                    i0 = (arg2 instanceof api.d8.ProtoBuf$n ? 1 : 0);
                     if (i0 == 0) { block = 6; continue; }
                 case 4:
-                    arg2 = bridge.Runtime.cast(arg2, api.d8.n.class);
+                    arg2 = bridge.Runtime.cast(arg2, api.d8.ProtoBuf$n.class);
                     iA1 = api.f8.f.h(arg2);
                     if (iA1 == 0) { block = 11; continue; }
                 case 5:
                     block = 2; continue;
                 case 6:
-                    i0 = (arg2 instanceof api.d8.d ? 1 : 0);
+                    i0 = (arg2 instanceof api.d8.ProtoBuf$d ? 1 : 0);
                     if (i0 == 0) { block = 12; continue; }
                 case 7:
                     arg2 = "null cannot be cast to non-null type org.jetbrains.kotlin.serialization.deserialization.ProtoContainer.Class";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
-                    arg1 = bridge.Runtime.cast(arg1, api.w8.A$a.class);
-                    arg2 = ((api.w8.A$a) arg1).g();
-                    o0 = api.d8.c$c.ENUM_CLASS;
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
+                    arg1 = bridge.Runtime.cast(arg1, api.w8.ProtoContainer$a.class);
+                    arg2 = ((api.w8.ProtoContainer$a) arg1).g();
+                    o0 = api.d8.ProtoBuf$c$c$c.ENUM_CLASS;
                     if (arg2 != o0) { block = 9; continue; }
                 case 8:
                     i1 = 2;
                     block = 11; continue;
                 case 9:
-                    iA1 = ((api.w8.A$a) arg1).i();
+                    iA1 = ((api.w8.ProtoContainer$a) arg1).i();
                     if (iA1 == 0) { block = 11; continue; }
                 case 10:
                     block = 2; continue;
@@ -582,7 +582,7 @@ public abstract class b {
                     i3 = arg4;
                     o4 = arg5;
                     i5 = arg6;
-                    oA3 = ((api.b8.b$b) o0).a(o1, i2, i3, o4, i5, o6, o7);
+                    oA3 = ((api.b8.AbstractBinaryClassAnnotationLoader$b) o0).a(o1, i2, i3, o4, i5, o6, o7);
                     arg1 = ((api.b8.b) self).o(arg1, oA3);
                     if (arg1 != null) { block = 2; continue; }
                 case 1:
@@ -590,7 +590,7 @@ public abstract class b {
                     return arg1;
                 case 2:
                     arg1 = ((api.b8.b) self).p(arg1);
-                    arg1 = ((api.b8.b$a) arg1).a();
+                    arg1 = ((api.b8.AbstractBinaryClassAnnotationLoader$a) arg1).a();
                     arg1 = ((api.java.util.Map) arg1).get(arg2);
                     arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
                     if (arg1 != null) { block = 4; continue; }
@@ -611,13 +611,13 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "container";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     if (arg2 != null) { block = 4; continue; }
                 case 1:
-                    iA2 = (arg1 instanceof api.w8.A$a ? 1 : 0);
+                    iA2 = (arg1 instanceof api.w8.ProtoContainer$a ? 1 : 0);
                     if (iA2 == 0) { block = 3; continue; }
                 case 2:
-                    arg1 = bridge.Runtime.cast(arg1, api.w8.A$a.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.w8.ProtoContainer$a.class);
                     arg2 = ((api.b8.b) self).A(arg1);
                     block = 4; continue;
                 case 3:
@@ -634,7 +634,7 @@ public abstract class b {
         Object o0 = null;
         int iA1 = 0;
         o0 = "kotlinClass";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         iA1 = 0;
         arg1 = null;
         return arg1;
@@ -649,53 +649,53 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "proto";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "nameResolver";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "kind";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
-                    i0 = (arg1 instanceof api.d8.d ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
+                    i0 = (arg1 instanceof api.d8.ProtoBuf$d ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
-                    arg4 = api.b8.w.b;
-                    oA5 = api.h8.i.a;
-                    arg1 = bridge.Runtime.cast(arg1, api.d8.d.class);
-                    arg1 = ((api.h8.i) oA5).b(arg1, arg2, arg3);
+                    arg4 = api.b8.MemberSignature.b;
+                    oA5 = api.h8.JvmProtoBufUtil.a;
+                    arg1 = bridge.Runtime.cast(arg1, api.d8.ProtoBuf$d.class);
+                    arg1 = ((api.h8.JvmProtoBufUtil) oA5).b(arg1, arg2, arg3);
                     if (arg1 != null) { block = 3; continue; }
                 case 2:
                     return o1;
                 case 3:
-                    o1 = ((api.b8.w$a) arg4).b(arg1);
+                    o1 = ((api.b8.MemberSignature$a) arg4).b(arg1);
                     block = 20; continue;
                 case 4:
-                    i0 = (arg1 instanceof api.d8.i ? 1 : 0);
+                    i0 = (arg1 instanceof api.d8.ProtoBuf$i ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 5:
-                    arg4 = api.b8.w.b;
-                    oA5 = api.h8.i.a;
-                    arg1 = bridge.Runtime.cast(arg1, api.d8.i.class);
-                    arg1 = ((api.h8.i) oA5).e(arg1, arg2, arg3);
+                    arg4 = api.b8.MemberSignature.b;
+                    oA5 = api.h8.JvmProtoBufUtil.a;
+                    arg1 = bridge.Runtime.cast(arg1, api.d8.ProtoBuf$i.class);
+                    arg1 = ((api.h8.JvmProtoBufUtil) oA5).e(arg1, arg2, arg3);
                     if (arg1 != null) { block = 7; continue; }
                 case 6:
                     return o1;
                 case 7:
-                    o1 = ((api.b8.w$a) arg4).b(arg1);
+                    o1 = ((api.b8.MemberSignature$a) arg4).b(arg1);
                     block = 20; continue;
                 case 8:
-                    i0 = (arg1 instanceof api.d8.n ? 1 : 0);
+                    i0 = (arg1 instanceof api.d8.ProtoBuf$n ? 1 : 0);
                     if (i0 == 0) { block = 20; continue; }
                 case 9:
                     o0 = arg1;
-                    o0 = bridge.Runtime.cast(o0, api.k8.i$d.class);
-                    o2 = api.g8.a.d;
+                    o0 = bridge.Runtime.cast(o0, api.k8.GeneratedMessageLite$d.class);
+                    o2 = api.g8.JvmProtoBuf.d;
                     o3 = "propertySignature";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
-                    o0 = api.f8.e.a(o0, o2);
-                    o0 = bridge.Runtime.cast(o0, api.g8.a$d.class);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
+                    o0 = api.f8.ProtoBufUtil.a(o0, o2);
+                    o0 = bridge.Runtime.cast(o0, api.g8.JvmProtoBuf$d.class);
                     if (o0 != null) { block = 11; continue; }
                 case 10:
                     return o1;
@@ -715,33 +715,33 @@ public abstract class b {
                     block = 20; continue;
                 case 15:
                     o2 = arg1;
-                    o2 = bridge.Runtime.cast(o2, api.d8.n.class);
+                    o2 = bridge.Runtime.cast(o2, api.d8.ProtoBuf$n.class);
                     i5 = 1;
                     i6 = 1;
                     o3 = arg2;
                     o4 = arg3;
                     i7 = arg5;
-                    o1 = api.b8.c.a(o2, o3, o4, i5, i6, i7);
+                    o1 = api.b8.AbstractBinaryClassAnnotationLoader$c.a(o2, o3, o4, i5, i6, i7);
                     block = 20; continue;
                 case 16:
-                    iA1 = ((api.g8.a$d) o0).H();
+                    iA1 = ((api.g8.JvmProtoBuf$d) o0).H();
                     if (iA1 == 0) { block = 20; continue; }
                 case 17:
-                    arg1 = api.b8.w.b;
-                    arg3 = ((api.g8.a$d) o0).C();
+                    arg1 = api.b8.MemberSignature.b;
+                    arg3 = ((api.g8.JvmProtoBuf$d) o0).C();
                     arg4 = "getSetter(...)";
-                    api.kotlin.jvm.internal.p.f(arg3, arg4);
-                    o1 = ((api.b8.w$a) arg1).c(arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, arg4);
+                    o1 = ((api.b8.MemberSignature$a) arg1).c(arg2, arg3);
                     block = 20; continue;
                 case 18:
-                    iA1 = ((api.g8.a$d) o0).G();
+                    iA1 = ((api.g8.JvmProtoBuf$d) o0).G();
                     if (iA1 == 0) { block = 20; continue; }
                 case 19:
-                    arg1 = api.b8.w.b;
-                    arg3 = ((api.g8.a$d) o0).B();
+                    arg1 = api.b8.MemberSignature.b;
+                    arg3 = ((api.g8.JvmProtoBuf$d) o0).B();
                     arg4 = "getGetter(...)";
-                    api.kotlin.jvm.internal.p.f(arg3, arg4);
-                    o1 = ((api.b8.w$a) arg1).c(arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, arg4);
+                    o1 = ((api.b8.MemberSignature$a) arg1).c(arg2, arg3);
                 case 20:
                     return o1;
             }
@@ -764,27 +764,27 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "classId";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.i8.b) arg1).g();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    o0 = ((api.i8.ClassId) arg1).g();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 6; continue; }
                 case 1:
-                    o0 = ((api.i8.b) arg1).j();
-                    o0 = ((api.i8.f) o0).d();
+                    o0 = ((api.i8.ClassId) arg1).j();
+                    o0 = ((api.i8.Name) o0).d();
                     o2 = "Container";
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o2);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o2);
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
                     block = 6; continue;
                 case 3:
                     o0 = ((api.b8.b) self).a;
                     o2 = ((api.b8.b) self).t();
-                    arg1 = api.b8.s.b(o0, arg1, o2);
+                    arg1 = api.b8.KotlinClassFinder$s.b(o0, arg1, o2);
                     if (arg1 == null) { block = 6; continue; }
                 case 4:
-                    o0 = api.F7.a.a;
-                    iA1 = ((api.F7.a) o0).c(arg1);
+                    o0 = api.F7.SpecialJvmAnnotations.a;
+                    iA1 = ((api.F7.SpecialJvmAnnotations) o0).c(arg1);
                     if (iA1 == 0) { block = 6; continue; }
                 case 5:
                     i1 = 1;
@@ -803,13 +803,13 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "annotationClassId";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "source";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "result";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
-                    o0 = api.F7.a.a;
-                    o0 = ((api.F7.a) o0).b();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
+                    o0 = api.F7.SpecialJvmAnnotations.a;
+                    o0 = ((api.F7.SpecialJvmAnnotations) o0).b();
                     i0 = ((api.java.util.Set) o0).contains(arg1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -832,18 +832,18 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = arg3;
-                    o1 = api.f8.b.B;
-                    i2 = ((api.d8.n) arg2).b0();
-                    o8 = ((api.f8.b$b) o1).f(i2);
+                    o1 = api.f8.Flags.B;
+                    i2 = ((api.d8.ProtoBuf$n) arg2).b0();
+                    o8 = ((api.f8.Flags$b) o1).f(i2);
                     o1 = "get(...)";
-                    api.kotlin.jvm.internal.p.f(o8, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o8, o1);
                     ((api.java.lang.Boolean) o8).booleanValue();
-                    i9 = api.h8.i.f(arg2);
+                    i9 = api.h8.JvmProtoBufUtil.f(arg2);
                     o1 = api.b8.b$c.PROPERTY;
                     if (o0 != o1) { block = 4; continue; }
                 case 1:
-                    o11 = ((api.w8.A) arg1).b();
-                    o12 = ((api.w8.A) arg1).d();
+                    o11 = ((api.w8.ProtoContainer) arg1).b();
+                    o12 = ((api.w8.ProtoContainer) arg1).d();
                     i16 = 40;
                     i17 = 0;
                     o17 = null;
@@ -853,7 +853,7 @@ public abstract class b {
                     i15 = 0;
                     o15 = null;
                     o10 = arg2;
-                    o5 = api.b8.c.b(o10, o11, o12, i13, i14, i15, i16, o17);
+                    o5 = api.b8.AbstractBinaryClassAnnotationLoader$c.b(o10, o11, o12, i13, i14, i15, i16, o17);
                     if (o5 != null) { block = 3; continue; }
                 case 2:
                     o0 = api.f7.q.m();
@@ -870,8 +870,8 @@ public abstract class b {
                     o0 = api.b8.b.n(o3, o4, o5, i6, i7, o8, i9, i10, o11);
                     return o0;
                 case 4:
-                    o11 = ((api.w8.A) arg1).b();
-                    o12 = ((api.w8.A) arg1).d();
+                    o11 = ((api.w8.ProtoContainer) arg1).b();
+                    o12 = ((api.w8.ProtoContainer) arg1).d();
                     i16 = 48;
                     i17 = 0;
                     o17 = null;
@@ -881,13 +881,13 @@ public abstract class b {
                     i15 = 0;
                     o15 = null;
                     o10 = arg2;
-                    o5 = api.b8.c.b(o10, o11, o12, i13, i14, i15, i16, o17);
+                    o5 = api.b8.AbstractBinaryClassAnnotationLoader$c.b(o10, o11, o12, i13, i14, i15, i16, o17);
                     if (o5 != null) { block = 6; continue; }
                 case 5:
                     o0 = api.f7.q.m();
                     return o0;
                 case 6:
-                    o1 = ((api.b8.w) o5).a();
+                    o1 = ((api.b8.MemberSignature) o5).a();
                     i2 = 2;
                     i3 = 0;
                     o3 = null;

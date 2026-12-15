@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentViewModelLazyKt$viewModels$6 */
+/** FragmentViewModelLazy.kt (androidx.fragment.app.FragmentViewModelLazyKt$viewModels$6) */
 public final class FragmentViewModelLazyKt$viewModels$6 {
     /** Lm6/g; */
     public Object $owner$delegate;
@@ -11,7 +11,7 @@ public final class FragmentViewModelLazyKt$viewModels$6 {
         ((api.androidx.fragment.app.FragmentViewModelLazyKt$viewModels$6) self).$owner$delegate = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

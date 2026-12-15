@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.ComponentActivity$1 */
+/** ComponentActivity.java (androidx.activity.ComponentActivity$1) */
 public final class ComponentActivity$1 {
     /** Landroidx/activity/ComponentActivity; */
     public Object this$0;

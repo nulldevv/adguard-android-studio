@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatCheckedTextViewHelper */
+/** AppCompatCheckedTextViewHelper.java (androidx.appcompat.widget.AppCompatCheckedTextViewHelper) */
 public final class AppCompatCheckedTextViewHelper {
     /** Landroid/content/res/ColorStateList; */
     public Object mCheckMarkTintList;

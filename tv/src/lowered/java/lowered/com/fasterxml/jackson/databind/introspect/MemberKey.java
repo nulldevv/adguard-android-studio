@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.MemberKey */
+/** MemberKey.java (com.fasterxml.jackson.databind.introspect.MemberKey) */
 public final class MemberKey {
     /** [Ljava/lang/Class; */
     public static Object[] NO_CLASSES;

@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.Data */
+/** Data.java (androidx.work.Data) */
 public final class Data {
     /** Landroidx/work/Data; */
     public static Object EMPTY;
@@ -476,7 +476,7 @@ public final class Data {
                 case 12:
                     arg1 = caughtError;
                     o3 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o3, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, arg1);
                 case 13:
                     try {
                         ((api.java.io.ByteArrayInputStream) o2).close();
@@ -489,7 +489,7 @@ public final class Data {
                 case 15:
                     arg1 = caughtError;
                     o2 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                     block = 26; continue;
                 case 16:
                     o1 = caughtError;
@@ -509,7 +509,7 @@ public final class Data {
                 case 20:
                     try {
                         o4 = api.androidx.work.Data.TAG;
-                        api.io.sentry.android.core.w0.e(o4, o0, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o4, o0, arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -528,7 +528,7 @@ public final class Data {
                 case 24:
                     arg1 = caughtError;
                     o3 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o3, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, arg1);
                 case 25:
                     try {
                         ((api.java.io.ByteArrayInputStream) o2).close();
@@ -554,7 +554,7 @@ public final class Data {
                 case 30:
                     o1 = caughtError;
                     o3 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o3, o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, o1);
                 case 31:
                     try {
                         ((api.java.io.ByteArrayInputStream) o2).close();
@@ -567,7 +567,7 @@ public final class Data {
                 case 33:
                     o1 = caughtError;
                     o2 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o2, o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, o1);
                 case 34:
                     throw (Throwable) arg1;
                 case 35:
@@ -667,7 +667,7 @@ public final class Data {
                 case 10:
                     arg1 = caughtError;
                     o2 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                 case 11:
                     try {
                         ((api.java.io.ByteArrayOutputStream) o1).close();
@@ -680,7 +680,7 @@ public final class Data {
                 case 13:
                     arg1 = caughtError;
                     o2 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                 case 14:
                     iA0 = ((api.java.io.ByteArrayOutputStream) o1).size();
                     i0 = 10240;
@@ -701,7 +701,7 @@ public final class Data {
                 case 19:
                     try {
                         o3 = api.androidx.work.Data.TAG;
-                        api.io.sentry.android.core.w0.e(o3, o0, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, arg1);
                         arg1 = ((api.java.io.ByteArrayOutputStream) o1).toByteArray();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -721,7 +721,7 @@ public final class Data {
                 case 23:
                     o2 = caughtError;
                     o3 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o3, o0, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, o2);
                 case 24:
                     try {
                         ((api.java.io.ByteArrayOutputStream) o1).close();
@@ -734,7 +734,7 @@ public final class Data {
                 case 26:
                     o1 = caughtError;
                     o2 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o2, o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, o1);
                 case 27:
                     return arg1;
                 case 28:
@@ -751,7 +751,7 @@ public final class Data {
                 case 31:
                     o2 = caughtError;
                     o3 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o3, o0, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, o2);
                 case 32:
                     try {
                         ((api.java.io.ByteArrayOutputStream) o1).close();
@@ -764,7 +764,7 @@ public final class Data {
                 case 34:
                     o1 = caughtError;
                     o2 = api.androidx.work.Data.TAG;
-                    api.io.sentry.android.core.w0.e(o2, o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, o1);
                 case 35:
                     throw (Throwable) arg1;
             }

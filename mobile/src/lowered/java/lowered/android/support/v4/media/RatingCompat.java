@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.RatingCompat */
+/** RatingCompat.java (android.support.v4.media.RatingCompat) */
 public final class RatingCompat {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;
@@ -132,7 +132,7 @@ public final class RatingCompat {
                 case 4:
                     oA0 = "Rating";
                     o0 = "Invalid percentage-based rating value";
-                    api.io.sentry.android.core.w0.d(oA0, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA0, o0);
                     bits0 = 0;
                     oA0 = null;
                     return oA0;
@@ -169,7 +169,7 @@ public final class RatingCompat {
                     oA0 = ") for a star rating";
                     ((api.java.lang.StringBuilder) oA1).append(oA0);
                     oA0 = ((api.java.lang.StringBuilder) oA1).$toString();
-                    api.io.sentry.android.core.w0.d(o2, oA0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, oA0);
                     return o1;
                 case 4:
                     i0 = 0x40a00000;
@@ -195,7 +195,7 @@ public final class RatingCompat {
                     return o0;
                 case 11:
                     oA0 = "Trying to set out of range star-based rating";
-                    api.io.sentry.android.core.w0.d(o2, oA0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, oA0);
                     return o1;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.LifecycleWatcher */
+/** LifecycleWatcher.java (io.sentry.android.core.LifecycleWatcher) */
 public final class LifecycleWatcher {
     /** Ljava/util/concurrent/atomic/AtomicLong; */
     public Object e;
@@ -25,7 +25,7 @@ public final class LifecycleWatcher {
         Object o0 = null, o1 = null, o6 = null;
         int i4 = 0, i5 = 0;
         long l2 = 0L;
-        o6 = api.io.sentry.transport.n.b();
+        o6 = api.io.sentry.transport.CurrentDateProvider.b();
         o0 = self;
         o1 = arg1;
         l2 = arg2;
@@ -95,18 +95,18 @@ public final class LifecycleWatcher {
                     i0 = ((api.io.sentry.android.core.LifecycleWatcher) self).p;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = api.io.sentry.e.$allocate();
-                    ((api.io.sentry.e) o0).$init();
+                    o0 = api.io.sentry.Breadcrumb.$allocate();
+                    ((api.io.sentry.Breadcrumb) o0).$init();
                     o1 = "navigation";
-                    ((api.io.sentry.e) o0).q(o1);
+                    ((api.io.sentry.Breadcrumb) o0).q(o1);
                     o1 = "state";
-                    ((api.io.sentry.e) o0).n(o1, arg1);
+                    ((api.io.sentry.Breadcrumb) o0).n(o1, arg1);
                     arg1 = "app.lifecycle";
-                    ((api.io.sentry.e) o0).m(arg1);
-                    arg1 = api.io.sentry.h2.INFO;
-                    ((api.io.sentry.e) o0).o(arg1);
+                    ((api.io.sentry.Breadcrumb) o0).m(arg1);
+                    arg1 = api.io.sentry.SentryLevel.INFO;
+                    ((api.io.sentry.Breadcrumb) o0).o(arg1);
                     arg1 = ((api.io.sentry.android.core.LifecycleWatcher) self).n;
-                    ((api.io.sentry.O) arg1).l(o0);
+                    ((api.io.sentry.IHub) arg1).l(o0);
                 case 2:
                     return;
             }
@@ -187,14 +187,14 @@ public final class LifecycleWatcher {
                     i0 = Long.compare(l0, l2);
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
-                    arg1 = ((api.io.sentry.V) arg1).f();
+                    arg1 = ((api.io.sentry.IScope) arg1).f();
                     if (arg1 == null) { block = 4; continue; }
                 case 2:
-                    o0 = ((api.io.sentry.F2) arg1).k();
+                    o0 = ((api.io.sentry.Session) arg1).k();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     o0 = ((api.io.sentry.android.core.LifecycleWatcher) self).e;
-                    arg1 = ((api.io.sentry.F2) arg1).k();
+                    arg1 = ((api.io.sentry.Session) arg1).k();
                     l1 = ((api.java.util.Date) arg1).getTime();
                     ((api.java.util.concurrent.atomic.AtomicLong) o0).set(l1);
                     arg1 = ((api.io.sentry.android.core.LifecycleWatcher) self).i;
@@ -279,11 +279,11 @@ public final class LifecycleWatcher {
                 case 0:
                     ((api.io.sentry.android.core.LifecycleWatcher) self).e();
                     o0 = ((api.io.sentry.android.core.LifecycleWatcher) self).q;
-                    l0 = ((api.io.sentry.transport.p) o0).a();
+                    l0 = ((api.io.sentry.transport.ICurrentDateProvider) o0).a();
                     o2 = ((api.io.sentry.android.core.LifecycleWatcher) self).n;
                     o3 = api.io.sentry.android.core.g0.$allocate();
                     ((api.io.sentry.android.core.g0) o3).$init(self);
-                    ((api.io.sentry.O) o2).s(o3);
+                    ((api.io.sentry.IHub) o2).s(o3);
                     o2 = ((api.io.sentry.android.core.LifecycleWatcher) self).e;
                     l2 = ((api.java.util.concurrent.atomic.AtomicLong) o2).get();
                     l4 = 0L;
@@ -302,21 +302,21 @@ public final class LifecycleWatcher {
                     if (i2 != 0) { block = 8; continue; }
                 case 4:
                     o2 = ((api.io.sentry.android.core.LifecycleWatcher) self).n;
-                    o2 = ((api.io.sentry.O) o2).v();
-                    o2 = ((api.io.sentry.q2) o2).getReplayController();
-                    ((api.io.sentry.Z0) o2).c();
+                    o2 = ((api.io.sentry.IHub) o2).v();
+                    o2 = ((api.io.sentry.SentryOptions) o2).getReplayController();
+                    ((api.io.sentry.ReplayController) o2).c();
                     block = 8; continue;
                 case 5:
                     i2 = ((api.io.sentry.android.core.LifecycleWatcher) self).o;
                     if (i2 == 0) { block = 7; continue; }
                 case 6:
                     o2 = ((api.io.sentry.android.core.LifecycleWatcher) self).n;
-                    ((api.io.sentry.O) o2).p();
+                    ((api.io.sentry.IHub) o2).p();
                 case 7:
                     o2 = ((api.io.sentry.android.core.LifecycleWatcher) self).n;
-                    o2 = ((api.io.sentry.O) o2).v();
-                    o2 = ((api.io.sentry.q2) o2).getReplayController();
-                    ((api.io.sentry.Z0) o2).start();
+                    o2 = ((api.io.sentry.IHub) o2).v();
+                    o2 = ((api.io.sentry.SentryOptions) o2).getReplayController();
+                    ((api.io.sentry.ReplayController) o2).start();
                 case 8:
                     o2 = ((api.io.sentry.android.core.LifecycleWatcher) self).i;
                     i3 = 0;
@@ -336,10 +336,10 @@ public final class LifecycleWatcher {
         ((api.io.sentry.android.core.LifecycleWatcher) self).h();
         arg1 = "foreground";
         ((api.io.sentry.android.core.LifecycleWatcher) self).d(arg1);
-        arg1 = api.io.sentry.android.core.S.a();
+        arg1 = api.io.sentry.android.core.AppState.a();
         i0 = 0;
         o0 = null;
-        ((api.io.sentry.android.core.S) arg1).c(i0);
+        ((api.io.sentry.android.core.AppState) arg1).c(i0);
         return;
     }
 
@@ -348,17 +348,17 @@ public final class LifecycleWatcher {
         int i0 = 0;
         long l0 = 0L;
         arg1 = ((api.io.sentry.android.core.LifecycleWatcher) self).q;
-        l0 = ((api.io.sentry.transport.p) arg1).a();
+        l0 = ((api.io.sentry.transport.ICurrentDateProvider) arg1).a();
         arg1 = ((api.io.sentry.android.core.LifecycleWatcher) self).e;
         ((api.java.util.concurrent.atomic.AtomicLong) arg1).set(l0);
         arg1 = ((api.io.sentry.android.core.LifecycleWatcher) self).n;
-        arg1 = ((api.io.sentry.O) arg1).v();
-        arg1 = ((api.io.sentry.q2) arg1).getReplayController();
-        ((api.io.sentry.Z0) arg1).a();
+        arg1 = ((api.io.sentry.IHub) arg1).v();
+        arg1 = ((api.io.sentry.SentryOptions) arg1).getReplayController();
+        ((api.io.sentry.ReplayController) arg1).a();
         ((api.io.sentry.android.core.LifecycleWatcher) self).g();
-        arg1 = api.io.sentry.android.core.S.a();
+        arg1 = api.io.sentry.android.core.AppState.a();
         i0 = 1;
-        ((api.io.sentry.android.core.S) arg1).c(i0);
+        ((api.io.sentry.android.core.AppState) arg1).c(i0);
         arg1 = "background";
         ((api.io.sentry.android.core.LifecycleWatcher) self).d(arg1);
         return;

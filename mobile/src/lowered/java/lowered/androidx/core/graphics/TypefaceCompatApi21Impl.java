@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.TypefaceCompatApi21Impl */
+/** TypefaceCompatApi21Impl.java (androidx.core.graphics.TypefaceCompatApi21Impl) */
 public final class TypefaceCompatApi21Impl {
     public static final String ADD_FONT_WEIGHT_STYLE_METHOD = "addFontWeightStyle";
     public static final String CREATE_FROM_FAMILIES_WITH_DEFAULT_METHOD = "createFromFamiliesWithDefault";
@@ -214,7 +214,7 @@ public final class TypefaceCompatApi21Impl {
                     o2 = ((api.java.lang.Object) o0).$getClass();
                     o2 = ((api.java.lang.Class) o2).getName();
                     o3 = "TypefaceCompatApi21Impl";
-                    api.io.sentry.android.core.w0.e(o3, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o2, o0);
                     o0 = o1;
                     o2 = o0;
                     o4 = o2;
@@ -440,7 +440,7 @@ public final class TypefaceCompatApi21Impl {
                         arg3 = api.java.io.FileInputStream.$allocate();
                         oA4 = ((api.android.os.ParcelFileDescriptor) arg2).getFileDescriptor();
                         ((api.java.io.FileInputStream) arg3).$init$3(oA4);
-                        arg3 = api.io.sentry.instrumentation.file.h$b.b(arg3, oA4);
+                        arg3 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.b(arg3, oA4);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 13; continue;

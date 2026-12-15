@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.LocalDateFormatKt$ISO_DATE$2$1 */
+/** LocalDateFormat.kt (kotlinx.datetime.format.LocalDateFormatKt$ISO_DATE$2$1) */
 public final class LocalDateFormatKt$ISO_DATE$2$1 {
     /** Lkotlinx/datetime/format/LocalDateFormatKt$ISO_DATE$2$1; */
     public static Object INSTANCE;
@@ -18,7 +18,7 @@ public final class LocalDateFormatKt$ISO_DATE$2$1 {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -26,7 +26,7 @@ public final class LocalDateFormatKt$ISO_DATE$2$1 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.DateTimeFormatBuilder$WithDate.class);
         ((api.kotlinx.datetime.format.LocalDateFormatKt$ISO_DATE$2$1) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -35,7 +35,7 @@ public final class LocalDateFormatKt$ISO_DATE$2$1 {
         Object o0 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         o0 = "$this$build";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 0;
         o0 = null;
         i1 = 1;

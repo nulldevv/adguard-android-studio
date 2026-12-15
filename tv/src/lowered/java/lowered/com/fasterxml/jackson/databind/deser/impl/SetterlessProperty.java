@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.SetterlessProperty */
+/** SetterlessProperty.java (com.fasterxml.jackson.databind.deser.impl.SetterlessProperty) */
 public final class SetterlessProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedMethod; */

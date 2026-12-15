@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$a$a */
+/** AboutLicenseFragment.kt (com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$a$a) */
 public final class AboutLicenseFragment$w$a$a {
     /** Lcom/adguard/android/ui/fragment/preferences/AboutLicenseFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class AboutLicenseFragment$w$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$a$a) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class AboutLicenseFragment$w$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -29,14 +29,14 @@ public final class AboutLicenseFragment$w$a$a {
         int i1 = 0;
         o0 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$a$a) self).e;
         o0 = api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment.N(o0);
-        o1 = api.z.d.RefreshLicenseStatusClick;
+        o1 = api.z.EventName.RefreshLicenseStatusClick;
         o2 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$a$a) self).e;
         o2 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment) o2).t0();
-        ((api.M5.a) o0).a(o1, o2);
+        ((api.M5.TelemetryViewModel) o0).a(o1, o2);
         o0 = ((api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment$w$a$a) self).e;
         o0 = api.com.adguard.android.ui.fragment.preferences.AboutLicenseFragment.N(o0);
         i1 = 1;
-        ((api.I2.b) o0).s(i1);
+        ((api.I2.AboutLicenseViewModel) o0).s(i1);
         return;
     }
 }

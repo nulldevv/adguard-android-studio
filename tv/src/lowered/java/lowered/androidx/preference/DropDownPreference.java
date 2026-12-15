@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.DropDownPreference */
+/** DropDownPreference.java (androidx.preference.DropDownPreference) */
 public final class DropDownPreference {
     /** Landroid/widget/ArrayAdapter; */
     public Object mAdapter;

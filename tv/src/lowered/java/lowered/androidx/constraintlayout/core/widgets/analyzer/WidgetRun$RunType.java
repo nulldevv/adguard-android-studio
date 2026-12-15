@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.WidgetRun$RunType */
+/** WidgetRun.java (androidx.constraintlayout.core.widgets.analyzer.WidgetRun$RunType) */
 public final class WidgetRun$RunType {
     /** [Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun$RunType; */
     public static Object[] $VALUES;

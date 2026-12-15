@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.MenuBuilder */
+/** MenuBuilder.java (androidx.appcompat.view.menu.MenuBuilder) */
 public final class MenuBuilder {
     public static final String ACTION_VIEW_STATES_KEY = "android:menu:actionviewstates";
     public static final String EXPANDED_ACTION_VIEW_ID = "android:menu:expandedactionview";

@@ -1,6 +1,6 @@
 package lowered.androidx.work.multiprocess;
 
-/** androidx.work.multiprocess.IWorkManagerImplCallback$Stub */
+/** IWorkManagerImplCallback.java (androidx.work.multiprocess.IWorkManagerImplCallback$Stub) */
 public final class IWorkManagerImplCallback$Stub {
     public static final int TRANSACTION_onFailure = 2;
     public static final int TRANSACTION_onSuccess = 1;

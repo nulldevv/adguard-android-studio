@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a */
+/** FirewallRuleDetailsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) */
 public final class FirewallRuleDetailsFragment$b$a$a {
     /** LC5/a; */
     public Object e;
@@ -29,7 +29,7 @@ public final class FirewallRuleDetailsFragment$b$a$a {
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).n = arg7;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -37,7 +37,7 @@ public final class FirewallRuleDetailsFragment$b$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -50,16 +50,16 @@ public final class FirewallRuleDetailsFragment$b$a$a {
             switch (block) {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).e;
-                    o0 = ((api.C5.a) o0).a();
+                    o0 = ((api.C5.Holder) o0).a();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
                     o1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).e;
-                    o2 = ((api.C5.a) o1).a();
+                    o2 = ((api.C5.Holder) o1).a();
                     o2 = bridge.Runtime.cast(o2, api.java.lang.Boolean.class);
                     i2 = ((api.java.lang.Boolean) o2).booleanValue();
                     i2 = i2 ^ 1;
                     o2 = api.java.lang.Boolean.valueOf(i2);
-                    ((api.C5.a) o1).b(o2);
+                    ((api.C5.Holder) o1).b(o2);
                     if (i0 == 0) { block = 6; continue; }
                 case 1:
                     o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).i;
@@ -81,7 +81,7 @@ public final class FirewallRuleDetailsFragment$b$a$a {
                     o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).n;
                     i2 = ((api.java.util.List) o2).size();
                     i2 = i2 + 1;
-                    ((api.N4.P$b) o0).m(o1, i2);
+                    ((api.N4.RecyclerAdapter$b) o0).m(o1, i2);
                     block = 11; continue;
                 case 6:
                     o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).i;
@@ -104,7 +104,7 @@ public final class FirewallRuleDetailsFragment$b$a$a {
                     o2 = api.f7.q.e(o2);
                     o3 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a$a) self).n;
                     o2 = api.f7.q.H0(o2, o3);
-                    ((api.N4.P$b) o0).d(o1, o2);
+                    ((api.N4.RecyclerAdapter$b) o0).d(o1, o2);
                 case 11:
                     return;
             }

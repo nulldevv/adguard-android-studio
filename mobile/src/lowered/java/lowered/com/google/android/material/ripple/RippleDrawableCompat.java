@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.ripple;
 
-/** com.google.android.material.ripple.RippleDrawableCompat */
+/** RippleDrawableCompat.java (com.google.android.material.ripple.RippleDrawableCompat) */
 public final class RippleDrawableCompat {
     /** Lcom/google/android/material/ripple/RippleDrawableCompat$RippleDrawableCompatState; */
     public Object drawableState;

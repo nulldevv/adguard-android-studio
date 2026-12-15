@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.ChipTextInputComboView$TextFormatter */
+/** ChipTextInputComboView.java (com.google.android.material.timepicker.ChipTextInputComboView$TextFormatter) */
 public final class ChipTextInputComboView$TextFormatter {
     public static final String DEFAULT_TEXT = "00";
     /** Lcom/google/android/material/timepicker/ChipTextInputComboView; */

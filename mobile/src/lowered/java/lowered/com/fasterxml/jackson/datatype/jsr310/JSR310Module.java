@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310;
 
-/** com.fasterxml.jackson.datatype.jsr310.JSR310Module */
+/** JSR310Module.java (com.fasterxml.jackson.datatype.jsr310.JSR310Module) */
 public final class JSR310Module {
     public static final long serialVersionUID = 1L;
 

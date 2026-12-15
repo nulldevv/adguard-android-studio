@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.UserRulesFragment$z */
+/** UserRulesFragment.kt (com.adguard.android.ui.fragment.protection.UserRulesFragment$z) */
 public final class UserRulesFragment$z {
     /** Landroid/app/Activity; */
     public Object e;
@@ -14,7 +14,7 @@ public final class UserRulesFragment$z {
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$z) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class UserRulesFragment$z {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$z) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -30,7 +30,7 @@ public final class UserRulesFragment$z {
     public static void invoke$2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null;
         int i2 = 0, i4 = 0;
-        o0 = api.g5.k.a;
+        o0 = api.g5.Navigation.a;
         o1 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$z) self).e;
         i2 = api.e.f.f5;
         o3 = new int[] {i2};
@@ -39,9 +39,9 @@ public final class UserRulesFragment$z {
         ((api.android.os.Bundle) o2).$init();
         o5 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$z) self).i;
         o5 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment) o5).m0();
-        o5 = api.x3.c.i(o2, o5);
+        o5 = api.x3.BundleExtensions.i(o2, o5);
         o2 = api.com.adguard.android.ui.activity.MainActivity.class;
-        ((api.g5.k) o0).A(o1, o2, o3, i4, o5);
+        ((api.g5.Navigation) o0).A(o1, o2, o3, i4, o5);
         return;
     }
 }

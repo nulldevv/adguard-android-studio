@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$Z$a */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$Z$a) */
 public final class UpdatesFragment$Z$a {
     public String e;
 
@@ -9,7 +9,7 @@ public final class UpdatesFragment$Z$a {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$Z$a) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -23,7 +23,7 @@ public final class UpdatesFragment$Z$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = api.e.l.DE;
                     o1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$Z$a) self).e;
                     o1 = new api.java.lang.Object[] {(api.java.lang.Object) o1};

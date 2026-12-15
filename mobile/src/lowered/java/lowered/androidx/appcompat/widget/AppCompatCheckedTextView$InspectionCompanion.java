@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatCheckedTextView$InspectionCompanion */
+/** AppCompatCheckedTextView$InspectionCompanion.java (androidx.appcompat.widget.AppCompatCheckedTextView$InspectionCompanion) */
 public final class AppCompatCheckedTextView$InspectionCompanion {
     public int mBackgroundTintId;
     public int mBackgroundTintModeId;

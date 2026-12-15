@@ -1,8 +1,8 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$e */
+/** DnsServersListFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$e) */
 public final class DnsServersListFragment$e {
-    public int g;
+    public int titleId;
     /** Lcom/adguard/android/ui/fragment/protection/dns/DnsServersListFragment; */
     public Object h;
 
@@ -24,8 +24,8 @@ public final class DnsServersListFragment$e {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$e) self).g = arg2;
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$e) self).titleId = arg2;
         return;
     }
 }

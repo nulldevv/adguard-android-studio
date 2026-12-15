@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.ItemTouchHelper */
+/** ItemTouchHelper.java (androidx.recyclerview.widget.ItemTouchHelper) */
 public final class ItemTouchHelper {
     public static final int ACTION_MODE_DRAG_MASK = 16711680;
     public static final int ACTION_MODE_IDLE_MASK = 255;
@@ -1818,7 +1818,7 @@ public final class ItemTouchHelper {
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     arg1 = "Start drag has been called but dragging is not enabled";
-                    api.io.sentry.android.core.w0.d(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, arg1);
                     return;
                 case 2:
                     o0 = ((api.androidx.recyclerview.widget.RecyclerView$ViewHolder) arg1).itemView;
@@ -1827,7 +1827,7 @@ public final class ItemTouchHelper {
                     if (o0 == o2) { block = 4; continue; }
                 case 3:
                     arg1 = "Start drag has been called with a view holder which is not a child of the RecyclerView which is controlled by this ItemTouchHelper.";
-                    api.io.sentry.android.core.w0.d(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, arg1);
                     return;
                 case 4:
                     ((api.androidx.recyclerview.widget.ItemTouchHelper) self).obtainVelocityTracker();
@@ -1857,7 +1857,7 @@ public final class ItemTouchHelper {
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     arg1 = "Start swipe has been called but swiping is not enabled";
-                    api.io.sentry.android.core.w0.d(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, arg1);
                     return;
                 case 2:
                     o0 = ((api.androidx.recyclerview.widget.RecyclerView$ViewHolder) arg1).itemView;
@@ -1866,7 +1866,7 @@ public final class ItemTouchHelper {
                     if (o0 == o2) { block = 4; continue; }
                 case 3:
                     arg1 = "Start swipe has been called with a view holder which is not a child of the RecyclerView controlled by this ItemTouchHelper.";
-                    api.io.sentry.android.core.w0.d(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, arg1);
                     return;
                 case 4:
                     ((api.androidx.recyclerview.widget.ItemTouchHelper) self).obtainVelocityTracker();

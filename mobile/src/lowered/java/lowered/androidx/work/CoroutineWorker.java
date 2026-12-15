@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.CoroutineWorker */
+/** CoroutineWorker.kt (androidx.work.CoroutineWorker) */
 public abstract class CoroutineWorker {
     /** LP8/D; */
     public Object coroutineContext;
@@ -13,30 +13,30 @@ public abstract class CoroutineWorker {
     public abstract Object doWork(Object arg1);
 
     /** <init>(Landroid/content/Context;Landroidx/work/WorkerParameters;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object appContext, Object params) throws Throwable {
         Object o0 = null;
         int iA1 = 0, iA2 = 0;
         o0 = "appContext";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(appContext, o0);
         o0 = "params";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        ((api.androidx.work.ListenableWorker) self).$init(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(params, o0);
+        ((api.androidx.work.ListenableWorker) self).$init(appContext, params);
         iA1 = 0;
-        arg1 = null;
+        appContext = null;
         iA2 = 1;
-        arg1 = api.P8.r0.b(arg1, iA2, arg1);
-        ((api.androidx.work.CoroutineWorker) self).job = arg1;
-        arg1 = api.androidx.work.impl.utils.futures.SettableFuture.create();
-        arg2 = "create()";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
-        ((api.androidx.work.CoroutineWorker) self).future = arg1;
-        arg2 = api.androidx.work.a.$allocate();
-        ((api.androidx.work.a) arg2).$init(self);
+        appContext = api.P8.r0.b(appContext, iA2, appContext);
+        ((api.androidx.work.CoroutineWorker) self).job = appContext;
+        appContext = api.androidx.work.impl.utils.futures.SettableFuture.create();
+        params = "create()";
+        api.kotlin.jvm.internal.Intrinsics.f(appContext, params);
+        ((api.androidx.work.CoroutineWorker) self).future = appContext;
+        params = api.androidx.work.a.$allocate();
+        ((api.androidx.work.a) params).$init(self);
         o0 = ((api.androidx.work.ListenableWorker) self).getTaskExecutor();
         o0 = ((api.androidx.work.impl.utils.taskexecutor.TaskExecutor) o0).getSerialTaskExecutor();
-        ((api.androidx.work.impl.utils.futures.AbstractFuture) arg1).addListener(arg2, o0);
-        arg1 = api.P8.T.a();
-        ((api.androidx.work.CoroutineWorker) self).coroutineContext = arg1;
+        ((api.androidx.work.impl.utils.futures.AbstractFuture) appContext).addListener(params, o0);
+        appContext = api.P8.Dispatchers.a();
+        ((api.androidx.work.CoroutineWorker) self).coroutineContext = appContext;
         return;
     }
 
@@ -49,7 +49,7 @@ public abstract class CoroutineWorker {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.work.CoroutineWorker) arg1).future;
                     i0 = ((api.androidx.work.impl.utils.futures.AbstractFuture) o0).isCancelled();
                     if (i0 == 0) { block = 2; continue; }
@@ -58,7 +58,7 @@ public abstract class CoroutineWorker {
                     i0 = 1;
                     i1 = 0;
                     o1 = null;
-                    api.P8.n0$a.a(arg1, o1, i0, o1);
+                    api.P8.Job$a.a(arg1, o1, i0, o1);
                 case 2:
                     return;
             }
@@ -107,7 +107,7 @@ public abstract class CoroutineWorker {
         o0 = api.P8.r0.b(o1, i0, o1);
         o2 = ((api.androidx.work.CoroutineWorker) self).getCoroutineContext();
         o2 = ((api.j7.a) o2).plus(o0);
-        o3 = api.P8.H.a(o2);
+        o3 = api.P8.CoroutineScope$H.a(o2);
         o2 = api.androidx.work.JobListenableFuture.$allocate();
         i4 = 2;
         ((api.androidx.work.JobListenableFuture) o2).$init(o0, o1, i4, o1);
@@ -125,14 +125,14 @@ public abstract class CoroutineWorker {
     }
 
     /** getFuture$work_runtime_release()Landroidx/work/impl/utils/futures/SettableFuture; */
-    public static Object getFuture$work_runtime_release(Object self) throws Throwable {
+    public static Object getFuture(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.work.CoroutineWorker) self).future;
         return o0;
     }
 
     /** getJob$work_runtime_release()LP8/u; */
-    public static Object getJob$work_runtime_release(Object self) throws Throwable {
+    public static Object getJob(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.work.CoroutineWorker) self).job;
         return o0;
@@ -161,7 +161,7 @@ public abstract class CoroutineWorker {
                 case 0:
                     arg1 = ((api.androidx.work.ListenableWorker) self).setForegroundAsync(arg1);
                     o0 = "setForegroundAsync(foregroundInfo)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.concurrent.Future) arg1).isDone();
                     if (i0 == 0) { block = 7; continue; }
                 case 1:
@@ -184,30 +184,30 @@ public abstract class CoroutineWorker {
                 case 6:
                     throw (Throwable) arg1;
                 case 7:
-                    o0 = api.P8.m.$allocate();
+                    o0 = api.P8.CancellableContinuationImpl$m.$allocate();
                     o1 = api.k7.b.c(arg2);
                     i2 = 1;
-                    ((api.P8.m) o0).$init(o1, i2);
-                    ((api.P8.m) o0).z();
+                    ((api.P8.CancellableContinuationImpl$m) o0).$init(o1, i2);
+                    ((api.P8.CancellableContinuationImpl$m) o0).z();
                     o1 = api.androidx.work.ListenableFutureKt$await$2$1.$allocate();
                     ((api.androidx.work.ListenableFutureKt$await$2$1) o1).$init(o0, arg1);
                     o2 = api.androidx.work.DirectExecutor.INSTANCE;
-                    ((api.a6.a) arg1).addListener(o1, o2);
+                    ((api.a6.ListenableFuture) arg1).addListener(o1, o2);
                     o1 = api.androidx.work.ListenableFutureKt$await$2$2.$allocate();
                     ((api.androidx.work.ListenableFutureKt$await$2$2) o1).$init(arg1);
-                    ((api.P8.l) o0).d(o1);
-                    arg1 = ((api.P8.m) o0).w();
+                    ((api.P8.CancellableContinuation$l) o0).d(o1);
+                    arg1 = ((api.P8.CancellableContinuationImpl$m) o0).w();
                     o0 = api.k7.b.d();
                     if (arg1 != o0) { block = 9; continue; }
                 case 8:
-                    api.l7.h.c(arg2);
+                    api.l7.DebugProbes.c(arg2);
                 case 9:
                     arg2 = api.k7.b.d();
                     if (arg1 != arg2) { block = 11; continue; }
                 case 10:
                     return arg1;
                 case 11:
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
             }
         }
@@ -224,7 +224,7 @@ public abstract class CoroutineWorker {
                 case 0:
                     arg1 = ((api.androidx.work.ListenableWorker) self).setProgressAsync(arg1);
                     o0 = "setProgressAsync(data)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.concurrent.Future) arg1).isDone();
                     if (i0 == 0) { block = 7; continue; }
                 case 1:
@@ -247,30 +247,30 @@ public abstract class CoroutineWorker {
                 case 6:
                     throw (Throwable) arg1;
                 case 7:
-                    o0 = api.P8.m.$allocate();
+                    o0 = api.P8.CancellableContinuationImpl$m.$allocate();
                     o1 = api.k7.b.c(arg2);
                     i2 = 1;
-                    ((api.P8.m) o0).$init(o1, i2);
-                    ((api.P8.m) o0).z();
+                    ((api.P8.CancellableContinuationImpl$m) o0).$init(o1, i2);
+                    ((api.P8.CancellableContinuationImpl$m) o0).z();
                     o1 = api.androidx.work.ListenableFutureKt$await$2$1.$allocate();
                     ((api.androidx.work.ListenableFutureKt$await$2$1) o1).$init(o0, arg1);
                     o2 = api.androidx.work.DirectExecutor.INSTANCE;
-                    ((api.a6.a) arg1).addListener(o1, o2);
+                    ((api.a6.ListenableFuture) arg1).addListener(o1, o2);
                     o1 = api.androidx.work.ListenableFutureKt$await$2$2.$allocate();
                     ((api.androidx.work.ListenableFutureKt$await$2$2) o1).$init(arg1);
-                    ((api.P8.l) o0).d(o1);
-                    arg1 = ((api.P8.m) o0).w();
+                    ((api.P8.CancellableContinuation$l) o0).d(o1);
+                    arg1 = ((api.P8.CancellableContinuationImpl$m) o0).w();
                     o0 = api.k7.b.d();
                     if (arg1 != o0) { block = 9; continue; }
                 case 8:
-                    api.l7.h.c(arg2);
+                    api.l7.DebugProbes.c(arg2);
                 case 9:
                     arg2 = api.k7.b.d();
                     if (arg1 != arg2) { block = 11; continue; }
                 case 10:
                     return arg1;
                 case 11:
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
             }
         }
@@ -283,7 +283,7 @@ public abstract class CoroutineWorker {
         o0 = ((api.androidx.work.CoroutineWorker) self).getCoroutineContext();
         o1 = ((api.androidx.work.CoroutineWorker) self).job;
         o0 = ((api.j7.a) o0).plus(o1);
-        o1 = api.P8.H.a(o0);
+        o1 = api.P8.CoroutineScope$H.a(o0);
         o4 = api.androidx.work.CoroutineWorker$startWork$1.$allocate();
         i0 = 0;
         o0 = null;

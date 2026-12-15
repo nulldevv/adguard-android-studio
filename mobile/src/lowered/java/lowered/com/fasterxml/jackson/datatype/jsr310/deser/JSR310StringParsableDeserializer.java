@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.JSR310StringParsableDeserializer */
+/** JSR310StringParsableDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.JSR310StringParsableDeserializer) */
 public final class JSR310StringParsableDeserializer {
     /** Lcom/fasterxml/jackson/databind/JsonDeserializer; */
     public static Object PERIOD;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.StdDelegatingSerializer */
+/** StdDelegatingSerializer.java (com.fasterxml.jackson.databind.ser.std.StdDelegatingSerializer) */
 public final class StdDelegatingSerializer {
     /** Lcom/fasterxml/jackson/databind/util/Converter; */
     public Object _converter;

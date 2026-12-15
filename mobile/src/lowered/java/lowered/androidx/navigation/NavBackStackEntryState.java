@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavBackStackEntryState */
+/** NavBackStackEntryState.kt (androidx.navigation.NavBackStackEntryState) */
 public final class NavBackStackEntryState {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;
@@ -29,46 +29,46 @@ public final class NavBackStackEntryState {
     }
 
     /** <init>(Landroid/os/Parcel;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object inParcel) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         o0 = "inParcel";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(inParcel, o0);
         ((api.java.lang.Object) self).$init();
-        o0 = ((api.android.os.Parcel) arg1).readString();
-        api.kotlin.jvm.internal.p.d(o0);
+        o0 = ((api.android.os.Parcel) inParcel).readString();
+        api.kotlin.jvm.internal.Intrinsics.d(o0);
         ((api.androidx.navigation.NavBackStackEntryState) self).id = o0;
-        i0 = ((api.android.os.Parcel) arg1).readInt();
+        i0 = ((api.android.os.Parcel) inParcel).readInt();
         ((api.androidx.navigation.NavBackStackEntryState) self).destinationId = i0;
         o0 = api.androidx.navigation.NavBackStackEntryState.class;
         o1 = ((api.java.lang.Class) o0).getClassLoader();
-        o1 = ((api.android.os.Parcel) arg1).readBundle(o1);
+        o1 = ((api.android.os.Parcel) inParcel).readBundle(o1);
         ((api.androidx.navigation.NavBackStackEntryState) self).args = o1;
         o0 = ((api.java.lang.Class) o0).getClassLoader();
-        arg1 = ((api.android.os.Parcel) arg1).readBundle(o0);
-        api.kotlin.jvm.internal.p.d(arg1);
-        ((api.androidx.navigation.NavBackStackEntryState) self).savedState = arg1;
+        inParcel = ((api.android.os.Parcel) inParcel).readBundle(o0);
+        api.kotlin.jvm.internal.Intrinsics.d(inParcel);
+        ((api.androidx.navigation.NavBackStackEntryState) self).savedState = inParcel;
         return;
     }
 
     /** <init>(Landroidx/navigation/NavBackStackEntry;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object entry) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "entry";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(entry, o0);
         ((api.java.lang.Object) self).$init();
-        o0 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
+        o0 = ((api.androidx.navigation.NavBackStackEntry) entry).getId();
         ((api.androidx.navigation.NavBackStackEntryState) self).id = o0;
-        o0 = ((api.androidx.navigation.NavBackStackEntry) arg1).getDestination();
+        o0 = ((api.androidx.navigation.NavBackStackEntry) entry).getDestination();
         i0 = ((api.androidx.navigation.NavDestination) o0).getId();
         ((api.androidx.navigation.NavBackStackEntryState) self).destinationId = i0;
-        o0 = ((api.androidx.navigation.NavBackStackEntry) arg1).getArguments();
+        o0 = ((api.androidx.navigation.NavBackStackEntry) entry).getArguments();
         ((api.androidx.navigation.NavBackStackEntryState) self).args = o0;
         o0 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o0).$init();
         ((api.androidx.navigation.NavBackStackEntryState) self).savedState = o0;
-        ((api.androidx.navigation.NavBackStackEntry) arg1).saveState(o0);
+        ((api.androidx.navigation.NavBackStackEntry) entry).saveState(o0);
         return;
     }
 
@@ -110,7 +110,7 @@ public final class NavBackStackEntryState {
     }
 
     /** instantiate(Landroid/content/Context;Landroidx/navigation/NavDestination;Landroidx/lifecycle/Lifecycle$State;Landroidx/navigation/NavControllerViewModel;)Landroidx/navigation/NavBackStackEntry; */
-    public static Object instantiate(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static Object instantiate(Object self, Object context, Object destination, Object hostLifecycleState, Object viewModel) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         int i0 = 0;
         int block = 0;
@@ -118,15 +118,15 @@ public final class NavBackStackEntryState {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
                     o0 = "destination";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(destination, o0);
                     o0 = "hostLifecycleState";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(hostLifecycleState, o0);
                     o0 = ((api.androidx.navigation.NavBackStackEntryState) self).args;
                     if (o0 == null) { block = 3; continue; }
                 case 1:
-                    o1 = ((api.android.content.Context) arg1).getClassLoader();
+                    o1 = ((api.android.content.Context) context).getClassLoader();
                     ((api.android.os.Bundle) o0).setClassLoader(o1);
                 case 2:
                     o4 = o0;
@@ -139,29 +139,29 @@ public final class NavBackStackEntryState {
                     o1 = api.androidx.navigation.NavBackStackEntry.Companion;
                     o7 = ((api.androidx.navigation.NavBackStackEntryState) self).id;
                     o8 = ((api.androidx.navigation.NavBackStackEntryState) self).savedState;
-                    o2 = arg1;
-                    o3 = arg2;
-                    o5 = arg3;
-                    o6 = arg4;
-                    arg1 = ((api.androidx.navigation.NavBackStackEntry$Companion) o1).create(o2, o3, o4, o5, o6, o7, o8);
-                    return arg1;
+                    o2 = context;
+                    o3 = destination;
+                    o5 = hostLifecycleState;
+                    o6 = viewModel;
+                    context = ((api.androidx.navigation.NavBackStackEntry$Companion) o1).create(o2, o3, o4, o5, o6, o7, o8);
+                    return context;
             }
         }
     }
 
     /** writeToParcel(Landroid/os/Parcel;I)V */
-    public static void writeToParcel(Object self, Object arg1, int arg2) throws Throwable {
+    public static void writeToParcel(Object self, Object parcel, int arg2) throws Throwable {
         Object oA2 = null;
         oA2 = "parcel";
-        api.kotlin.jvm.internal.p.g(arg1, oA2);
+        api.kotlin.jvm.internal.Intrinsics.g(parcel, oA2);
         oA2 = ((api.androidx.navigation.NavBackStackEntryState) self).id;
-        ((api.android.os.Parcel) arg1).writeString(oA2);
+        ((api.android.os.Parcel) parcel).writeString(oA2);
         arg2 = ((api.androidx.navigation.NavBackStackEntryState) self).destinationId;
-        ((api.android.os.Parcel) arg1).writeInt(arg2);
+        ((api.android.os.Parcel) parcel).writeInt(arg2);
         oA2 = ((api.androidx.navigation.NavBackStackEntryState) self).args;
-        ((api.android.os.Parcel) arg1).writeBundle(oA2);
+        ((api.android.os.Parcel) parcel).writeBundle(oA2);
         oA2 = ((api.androidx.navigation.NavBackStackEntryState) self).savedState;
-        ((api.android.os.Parcel) arg1).writeBundle(oA2);
+        ((api.android.os.Parcel) parcel).writeBundle(oA2);
         return;
     }
 }

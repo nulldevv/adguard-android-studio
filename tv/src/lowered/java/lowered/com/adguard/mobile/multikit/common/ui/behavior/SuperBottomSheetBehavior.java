@@ -1,48 +1,48 @@
 package lowered.com.adguard.mobile.multikit.common.ui.behavior;
 
-/** com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior */
+/** SuperBottomSheetBehavior.kt (com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) */
 public final class SuperBottomSheetBehavior {
     /** Lcom/adguard/mobile/multikit/common/ui/behavior/SuperBottomSheetBehavior$b; */
     public static Object B;
     /** Lm6/g; */
     public static Object C;
     /** Landroid/view/View; */
-    public Object A;
+    public Object content;
     /** Landroid/util/AttributeSet; */
-    public Object a;
+    public Object attributeSet;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object b;
-    public int c;
-    public int d;
-    public int e;
-    public int f;
-    public boolean g;
-    public boolean h;
-    public float i;
-    public boolean j;
-    public int k;
-    public int l;
+    public Object shadowLambda;
+    public int previewId;
+    public int contentId;
+    public int marginTop;
+    public int shadowColor;
+    public boolean shadowDisabled;
+    public boolean expandOnClick;
+    public float shadowAlphaFactor;
+    public boolean collapseOnExpandedAppBarDrag;
+    public int collapseDragSourceId;
+    public int collapseScrollableChildId;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object m;
+    public Object previewExpandLambda;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object n;
+    public Object contentExpandLambda;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object o;
+    public Object previewCollapseLambda;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object p;
+    public Object contentCollapseLambda;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object q;
+    public Object peekHeightChangeLambda;
     /** Landroid/view/View; */
-    public Object r;
-    public boolean s;
-    public int t;
-    public float u;
-    public boolean v;
-    public int w;
-    public float x;
-    public int y;
+    public Object shadowView;
+    public boolean expandToTopMargin;
+    public int touchSlop;
+    public float initialTouchY;
+    public boolean wasAppBarTouched;
+    public int vzhuhAnimation;
+    public float fadeRatio;
+    public int relativePosition;
     /** Landroid/view/View; */
-    public Object z;
+    public Object preview;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -60,36 +60,36 @@ public final class SuperBottomSheetBehavior {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object context, Object attributeSet) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0, iA2 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$init(arg1, arg2);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).a = arg2;
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$init(context, attributeSet);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).attributeSet = attributeSet;
         iA2 = -16777216;
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).f = iA2;
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowColor = iA2;
         iA2 = 1;
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).h = iA2;
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).expandOnClick = iA2;
         i0 = 0x3f4ccccd;
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).i = Float.intBitsToFloat(i0);
-        o0 = api.android.view.ViewConfiguration.get(arg1);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowAlphaFactor = Float.intBitsToFloat(i0);
+        o0 = api.android.view.ViewConfiguration.get(context);
         i0 = ((api.android.view.ViewConfiguration) o0).getScaledTouchSlop();
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).t = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).touchSlop = i0;
         i0 = 0x3e4ccccd;
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).x = Float.intBitsToFloat(i0);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).q(arg1);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).fadeRatio = Float.intBitsToFloat(i0);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).q(context);
         iA1 = 0;
-        arg1 = null;
+        context = null;
         ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setPeekHeight(iA1);
         ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setGestureInsetBottomIgnored(iA2);
         ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setFitToContents(iA1);
         iA2 = 0x38d1b717;
         ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setHalfExpandedRatio(Float.intBitsToFloat(iA2));
         ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setHideable(iA1);
-        iA1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).w;
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).i(iA1);
-        ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).addBottomSheetCallback(arg1);
+        iA1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).vzhuhAnimation;
+        context = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).i(iA1);
+        ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).addBottomSheetCallback(context);
         return;
     }
 
@@ -97,7 +97,7 @@ public final class SuperBottomSheetBehavior {
     public static void H(Object arg1, Object arg2) throws Throwable {
         int iA1 = 0;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
         iA1 = 3;
         ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) arg1).setState(iA1);
         return;
@@ -111,7 +111,7 @@ public final class SuperBottomSheetBehavior {
 
     /** b(Lcom/adguard/mobile/multikit/common/ui/behavior/SuperBottomSheetBehavior;)Landroid/view/View; */
     public static Object b(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).A;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).content;
         return arg1;
     }
 
@@ -124,19 +124,19 @@ public final class SuperBottomSheetBehavior {
 
     /** d(Lcom/adguard/mobile/multikit/common/ui/behavior/SuperBottomSheetBehavior;)Landroid/view/View; */
     public static Object d(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).z;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).preview;
         return arg1;
     }
 
     /** e(Lcom/adguard/mobile/multikit/common/ui/behavior/SuperBottomSheetBehavior;)Landroid/view/View; */
     public static Object e(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).r;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).shadowView;
         return arg1;
     }
 
     /** f(Lcom/adguard/mobile/multikit/common/ui/behavior/SuperBottomSheetBehavior;Z)V */
     public static void f(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).s = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) arg1).expandToTopMargin = arg2;
         return;
     }
 
@@ -147,33 +147,33 @@ public final class SuperBottomSheetBehavior {
     }
 
     /** A(I)V */
-    public static void A(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).y = arg1;
+    public static void setRelativePosition(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).relativePosition = arg1;
         return;
     }
 
     /** B(F)V */
-    public static void B(Object self, float arg1) throws Throwable {
+    public static void setShadowAlphaFactor(Object self, float arg1) throws Throwable {
         int bits1 = Float.floatToRawIntBits(arg1);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).i = Float.intBitsToFloat(bits1);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowAlphaFactor = Float.intBitsToFloat(bits1);
         return;
     }
 
     /** C(I)V */
-    public static void C(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).f = arg1;
+    public static void setShadowColor(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowColor = arg1;
         return;
     }
 
     /** D(Z)V */
-    public static void D(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).g = arg1;
+    public static void setShadowDisabled(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowDisabled = arg1;
         return;
     }
 
     /** E(I)V */
-    public static void E(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).w = arg1;
+    public static void setVzhuhAnimation(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).vzhuhAnimation = arg1;
         return;
     }
 
@@ -185,37 +185,37 @@ public final class SuperBottomSheetBehavior {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).d;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).contentId;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b.a(arg1);
                     o0 = "Content ID has not been specified";
-                    ((api.F2.a) arg1).debug(o0);
+                    ((api.F2.AsyncLoggerDecorator) arg1).debug(o0);
                     return;
                 case 2:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content;
                     if (o1 == null) { block = 4; continue; }
                 case 3:
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b.a(arg1);
                     o0 = "Content already has been initialized";
-                    ((api.F2.a) arg1).debug(o0);
+                    ((api.F2.AsyncLoggerDecorator) arg1).debug(o0);
                     return;
                 case 4:
                     o0 = ((api.android.view.View) arg1).findViewById(i0);
                     i1 = 0;
                     o1 = null;
                     ((api.android.view.View) o0).setAlpha(Float.intBitsToFloat(i1));
-                    api.kotlin.jvm.internal.p.c(o0);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
                     o1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$k.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$k) o1).$init(o0);
                     o2 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$l.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$l) o2).$init(self, arg1);
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).h(o0, o1, o2);
                     arg1 = "apply(...)";
-                    api.kotlin.jvm.internal.p.e(o0, arg1);
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A = o0;
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content = o0;
                     return;
             }
         }
@@ -229,26 +229,26 @@ public final class SuperBottomSheetBehavior {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).c;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).previewId;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b.a(arg1);
                     o0 = "Preview ID has not been specified";
-                    ((api.F2.a) arg1).debug(o0);
+                    ((api.F2.AsyncLoggerDecorator) arg1).debug(o0);
                     return;
                 case 2:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).z;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).preview;
                     if (o1 == null) { block = 4; continue; }
                 case 3:
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b.a(arg1);
                     o0 = "Preview already has been initialized";
-                    ((api.F2.a) arg1).debug(o0);
+                    ((api.F2.AsyncLoggerDecorator) arg1).debug(o0);
                     return;
                 case 4:
                     arg1 = ((api.android.view.View) arg1).findViewById(i0);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).h;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).expandOnClick;
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
                     o0 = api.com.adguard.mobile.multikit.common.ui.behavior.b.$allocate();
@@ -256,8 +256,8 @@ public final class SuperBottomSheetBehavior {
                     ((api.android.view.View) arg1).setOnClickListener(o0);
                 case 6:
                     o0 = "apply(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).z = arg1;
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).preview = arg1;
                     return;
             }
         }
@@ -272,13 +272,13 @@ public final class SuperBottomSheetBehavior {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).g;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowDisabled;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b.a(arg1);
                     o0 = "Shadow is disabled";
-                    ((api.F2.a) arg1).debug(o0);
+                    ((api.F2.AsyncLoggerDecorator) arg1).debug(o0);
                     return;
                 case 2:
                     i0 = ((api.android.view.ViewGroup) arg1).getChildCount();
@@ -292,7 +292,7 @@ public final class SuperBottomSheetBehavior {
                         o3 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                         o4 = ((api.android.view.ViewGroup) arg1).getChildAt(i1);
                         o5 = "null cannot be cast to non-null type V of com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior";
-                        api.kotlin.jvm.internal.p.d(o4, o5);
+                        api.kotlin.jvm.internal.Intrinsics.d(o4, o5);
                         ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b) o3).b(o4);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -311,7 +311,7 @@ public final class SuperBottomSheetBehavior {
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b.a(arg1);
                     o0 = "Failed to find current child idx";
-                    ((api.F2.a) arg1).debug(o0);
+                    ((api.F2.AsyncLoggerDecorator) arg1).debug(o0);
                     return;
                 case 10:
                     i0 = 0;
@@ -355,7 +355,7 @@ public final class SuperBottomSheetBehavior {
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.B;
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$b.a(arg1);
                     o0 = "Shadow has been added before";
-                    ((api.F2.a) arg1).debug(o0);
+                    ((api.F2.AsyncLoggerDecorator) arg1).debug(o0);
                     return;
                 case 24:
                     o3 = ((api.android.view.View) arg1).getContext();
@@ -365,7 +365,7 @@ public final class SuperBottomSheetBehavior {
                     o4 = api.android.view.ViewGroup$LayoutParams.$allocate();
                     ((api.android.view.ViewGroup$LayoutParams) o4).$init(i2, i2);
                     ((api.android.view.View) o3).setLayoutParams(o4);
-                    i2 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).f;
+                    i2 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowColor;
                     ((api.android.view.View) o3).setBackgroundColor(i2);
                     ((api.android.view.ViewGroup) arg1).addView(o3, i1);
                     arg1 = ((api.android.view.View) o3).getLayoutParams();
@@ -380,25 +380,25 @@ public final class SuperBottomSheetBehavior {
                     block = 29; continue;
                 case 28:
                     arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior.$allocate();
-                    i1 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).i);
+                    i1 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowAlphaFactor);
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior) arg1).$init(Float.intBitsToFloat(i1));
                     ((api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams) o0).setBehavior(arg1);
                 case 29:
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).r = o3;
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowView = o3;
                     return;
             }
         }
     }
 
     /** J(Landroid/view/View;)V */
-    public static void J(Object self, Object arg1) throws Throwable {
+    public static void J(Object self, Object parent) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).z;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).preview;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -408,7 +408,7 @@ public final class SuperBottomSheetBehavior {
                     if (o0 != null) { block = 4; continue; }
                 case 3:
                     o0 = "preview";
-                    api.kotlin.jvm.internal.p.w(o0);
+                    api.kotlin.jvm.internal.Intrinsics.w(o0);
                     o0 = o1;
                 case 4:
                     i0 = ((api.android.view.View) o0).getMeasuredHeight();
@@ -425,12 +425,12 @@ public final class SuperBottomSheetBehavior {
                     if (i0 == i2) { block = 10; continue; }
                 case 8:
                     ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setPeekHeight(i0);
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).q;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).peekHeightChangeLambda;
                     if (o2 == null) { block = 10; continue; }
                 case 9:
                     ((api.kotlin.jvm.functions.Function1) o2).invoke(o1);
                 case 10:
-                    iA1 = ((api.android.view.View) arg1).getHeight();
+                    iA1 = ((api.android.view.View) parent).getHeight();
                     i1 = 0x38d1b717;
                     if (iA1 <= 0) { block = 12; continue; }
                 case 11:
@@ -468,7 +468,7 @@ public final class SuperBottomSheetBehavior {
                 case 1:
                     o0 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$h.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$h) o0).$init(arg3, arg2);
-                    api.T3.e.b(arg1, o0);
+                    api.T3.ListenerExtensions.b(arg1, o0);
                     block = 3; continue;
                 case 2:
                     arg1 = ((api.kotlin.jvm.functions.Function1) arg2).invoke(arg1);
@@ -480,7 +480,7 @@ public final class SuperBottomSheetBehavior {
     }
 
     /** i(I)Lcom/google/android/material/bottomsheet/BottomSheetBehavior$BottomSheetCallback; */
-    public static Object i(Object self, int arg1) throws Throwable {
+    public static Object i(Object self, int slideAnimation) throws Throwable {
         Object o0 = null, oA1 = null;
         int i0 = 0;
         int block = 0;
@@ -488,12 +488,12 @@ public final class SuperBottomSheetBehavior {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (arg1 == 0) { block = 6; continue; }
+                    if (slideAnimation == 0) { block = 6; continue; }
                 case 1:
-                    if (arg1 == i0) { block = 5; continue; }
+                    if (slideAnimation == i0) { block = 5; continue; }
                 case 2:
                     i0 = 2;
-                    if (arg1 != i0) { block = 4; continue; }
+                    if (slideAnimation != i0) { block = 4; continue; }
                 case 3:
                     oA1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$c.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$c) oA1).$init(self);
@@ -508,10 +508,10 @@ public final class SuperBottomSheetBehavior {
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$g) oA1).$init(self);
                     block = 11; continue;
                 case 6:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).y;
-                    if (arg1 == 0) { block = 10; continue; }
+                    slideAnimation = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).relativePosition;
+                    if (slideAnimation == 0) { block = 10; continue; }
                 case 7:
-                    if (arg1 != i0) { block = 9; continue; }
+                    if (slideAnimation != i0) { block = 9; continue; }
                 case 8:
                     oA1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$e.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$e) oA1).$init(self);
@@ -531,49 +531,49 @@ public final class SuperBottomSheetBehavior {
     }
 
     /** j()Lkotlin/jvm/functions/Function1; */
-    public static Object j(Object self) throws Throwable {
+    public static Object getContentCollapseLambda(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).p;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).contentCollapseLambda;
         return o0;
     }
 
     /** k()Lkotlin/jvm/functions/Function1; */
-    public static Object k(Object self) throws Throwable {
+    public static Object getContentExpandLambda(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).n;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).contentExpandLambda;
         return o0;
     }
 
     /** l()F */
-    public static float l(Object self) throws Throwable {
+    public static float getFadeRatio(Object self) throws Throwable {
         int i0 = 0;
-        i0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).x);
+        i0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).fadeRatio);
         return Float.intBitsToFloat(i0);
     }
 
     /** m()Lkotlin/jvm/functions/Function1; */
-    public static Object m(Object self) throws Throwable {
+    public static Object getPreviewCollapseLambda(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).o;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).previewCollapseLambda;
         return o0;
     }
 
     /** n()Lkotlin/jvm/functions/Function1; */
-    public static Object n(Object self) throws Throwable {
+    public static Object getPreviewExpandLambda(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).m;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).previewExpandLambda;
         return o0;
     }
 
     /** o()Lkotlin/jvm/functions/Function1; */
-    public static Object o(Object self) throws Throwable {
+    public static Object getShadowLambda(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).b;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).shadowLambda;
         return o0;
     }
 
     /** onInterceptTouchEvent(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/MotionEvent;)Z */
-    public static int onInterceptTouchEvent(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static int onInterceptTouchEvent(Object self, Object parent, Object child, Object event) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
         int block = 0;
@@ -581,18 +581,18 @@ public final class SuperBottomSheetBehavior {
             switch (block) {
                 case 0:
                     o0 = "parent";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(parent, o0);
                     o0 = "child";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(child, o0);
                     o0 = "event";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).j;
+                    api.kotlin.jvm.internal.Intrinsics.f(event, o0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).collapseOnExpandedAppBarDrag;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
-                    iA1 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$parent$onInterceptTouchEvent(arg1, arg2, arg3);
+                    iA1 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$parent$onInterceptTouchEvent(parent, child, event);
                     return iA1;
                 case 2:
-                    i0 = ((api.android.view.MotionEvent) arg3).getActionMasked();
+                    i0 = ((api.android.view.MotionEvent) event).getActionMasked();
                     i1 = 0;
                     o1 = null;
                     i2 = 0;
@@ -610,10 +610,10 @@ public final class SuperBottomSheetBehavior {
                 case 6:
                     block = 34; continue;
                 case 7:
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg3).getRawY());
-                    i4 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).u);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getRawY());
+                    i4 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).initialTouchY);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) - Float.intBitsToFloat(i4));
-                    i4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).t;
+                    i4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).touchSlop;
                     i4 = Float.floatToRawIntBits((float) i4);
                     i0 = bridge.Runtime.cmpl(Float.intBitsToFloat(i0), Float.intBitsToFloat(i4));
                     if (i0 <= 0) { block = 9; continue; }
@@ -628,7 +628,7 @@ public final class SuperBottomSheetBehavior {
                 case 11:
                     i2 = i3;
                 case 12:
-                    i4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).l;
+                    i4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).collapseScrollableChildId;
                     o4 = api.java.lang.Integer.valueOf(i4);
                     i5 = ((api.java.lang.Number) o4).intValue();
                     if (i5 == 0) { block = 14; continue; }
@@ -640,11 +640,11 @@ public final class SuperBottomSheetBehavior {
                     if (o4 == null) { block = 21; continue; }
                 case 16:
                     i4 = ((api.java.lang.Number) o4).intValue();
-                    o5 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A;
+                    o5 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content;
                     if (o5 != null) { block = 18; continue; }
                 case 17:
                     o5 = "content";
-                    api.kotlin.jvm.internal.p.w(o5);
+                    api.kotlin.jvm.internal.Intrinsics.w(o5);
                     block = 19; continue;
                 case 18:
                     o1 = o5;
@@ -658,7 +658,7 @@ public final class SuperBottomSheetBehavior {
                 case 21:
                     i1 = i3;
                 case 22:
-                    i4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).v;
+                    i4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).wasAppBarTouched;
                     if (i4 == 0) { block = 34; continue; }
                 case 23:
                     if (i0 == 0) { block = 34; continue; }
@@ -671,15 +671,15 @@ public final class SuperBottomSheetBehavior {
                     ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setState(iA1);
                     return i3;
                 case 27:
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).v = i2;
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).wasAppBarTouched = i2;
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).u = Float.intBitsToFloat(i0);
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).initialTouchY = Float.intBitsToFloat(i0);
                     block = 34; continue;
                 case 28:
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg3).getRawY());
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).u = Float.intBitsToFloat(i0);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).k;
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getRawY());
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).initialTouchY = Float.intBitsToFloat(i0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).collapseDragSourceId;
                     o0 = api.java.lang.Integer.valueOf(i0);
                     i3 = ((api.java.lang.Number) o0).intValue();
                     if (i3 == 0) { block = 30; continue; }
@@ -689,41 +689,41 @@ public final class SuperBottomSheetBehavior {
                     if (o1 == null) { block = 33; continue; }
                 case 31:
                     i0 = ((api.java.lang.Number) o1).intValue();
-                    o0 = ((api.android.view.View) arg2).findViewById(i0);
+                    o0 = ((api.android.view.View) child).findViewById(i0);
                     if (o0 == null) { block = 33; continue; }
                 case 32:
-                    i1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg3).getRawX());
+                    i1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getRawX());
                     i1 = (int) Float.intBitsToFloat(i1);
-                    i2 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg3).getRawY());
+                    i2 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getRawY());
                     i2 = (int) Float.intBitsToFloat(i2);
                     i2 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).p(o0, i1, i2);
                 case 33:
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).v = i2;
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).wasAppBarTouched = i2;
                 case 34:
-                    iA1 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$parent$onInterceptTouchEvent(arg1, arg2, arg3);
+                    iA1 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$parent$onInterceptTouchEvent(parent, child, event);
                     return iA1;
             }
         }
     }
 
     /** onLayoutChild(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)Z */
-    public static int onLayoutChild(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static int onLayoutChild(Object self, Object parent, Object child, int layoutDirection) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "parent";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(parent, o0);
         o0 = "child";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).I(arg1);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).G(arg1);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).F(arg1);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).J(arg1);
-        iA1 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$parent$onLayoutChild(arg1, arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.f(child, o0);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).I(parent);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).G(parent);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).F(parent);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).J(parent);
+        iA1 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).$parent$onLayoutChild(parent, child, layoutDirection);
         return iA1;
     }
 
     /** onRestoreInstanceState(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/os/Parcelable;)V */
-    public static void onRestoreInstanceState(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void onRestoreInstanceState(Object self, Object parent, Object child, Object state) throws Throwable {
         Object o0 = null;
         int iA1 = 0, iA3 = 0;
         int block = 0;
@@ -731,38 +731,38 @@ public final class SuperBottomSheetBehavior {
             switch (block) {
                 case 0:
                     o0 = "parent";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = "child";
-                    api.kotlin.jvm.internal.p.f(arg2, arg1);
-                    arg1 = "state";
-                    api.kotlin.jvm.internal.p.f(arg3, arg1);
-                    iA1 = (arg3 instanceof api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(parent, o0);
+                    parent = "child";
+                    api.kotlin.jvm.internal.Intrinsics.f(child, parent);
+                    parent = "state";
+                    api.kotlin.jvm.internal.Intrinsics.f(state, parent);
+                    iA1 = (state instanceof api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState ? 1 : 0);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
-                    arg3 = bridge.Runtime.cast(arg3, api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState.class);
+                    state = bridge.Runtime.cast(state, api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState.class);
                     block = 3; continue;
                 case 2:
                     iA3 = 0;
-                    arg3 = null;
+                    state = null;
                 case 3:
-                    if (arg3 == null) { block = 9; continue; }
+                    if (state == null) { block = 9; continue; }
                 case 4:
-                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState) arg3).a();
+                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState) state).a();
                     iA3 = 3;
                     if (iA1 != iA3) { block = 9; continue; }
                 case 5:
-                    iA1 = ((api.android.view.View) arg2).isLaidOut();
+                    iA1 = ((api.android.view.View) child).isLaidOut();
                     if (iA1 == 0) { block = 8; continue; }
                 case 6:
-                    iA1 = ((api.android.view.View) arg2).isLayoutRequested();
+                    iA1 = ((api.android.view.View) child).isLayoutRequested();
                     if (iA1 != 0) { block = 8; continue; }
                 case 7:
                     ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setState(iA3);
                     block = 9; continue;
                 case 8:
-                    arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$j.$allocate();
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$j) arg1).$init(self);
-                    ((api.android.view.View) arg2).addOnLayoutChangeListener(arg1);
+                    parent = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$j.$allocate();
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$j) parent).$init(self);
+                    ((api.android.view.View) child).addOnLayoutChangeListener(parent);
                 case 9:
                     return;
             }
@@ -770,17 +770,17 @@ public final class SuperBottomSheetBehavior {
     }
 
     /** onSaveInstanceState(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)Landroid/os/Parcelable; */
-    public static Object onSaveInstanceState(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object onSaveInstanceState(Object self, Object parent, Object child) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         o0 = "parent";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = "child";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
-        arg1 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.f(parent, o0);
+        parent = "child";
+        api.kotlin.jvm.internal.Intrinsics.f(child, parent);
+        parent = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState.$allocate();
         iA2 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).getState();
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState) arg1).$init(iA2);
-        return arg1;
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$SavedState) parent).$init(iA2);
+        return parent;
     }
 
     /** p(Landroid/view/View;II)Z */
@@ -819,13 +819,13 @@ public final class SuperBottomSheetBehavior {
     }
 
     /** q(Landroid/content/Context;)V */
-    public static void q(Object self, Object arg1) throws Throwable {
+    public static void q(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i3 = 0, i4 = 0, i6 = 0, i7 = 0;
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).a;
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).attributeSet;
         o2 = api.l2.i.m5;
         o0 = "SuperBottomSheetBehavior";
-        api.kotlin.jvm.internal.p.e(o2, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(o2, o0);
         o5 = api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$i.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior$i) o5).$init(self);
         i6 = 12;
@@ -835,105 +835,105 @@ public final class SuperBottomSheetBehavior {
         o3 = null;
         i4 = 0;
         o4 = null;
-        o0 = arg1;
-        api.B2.j.d(o0, o1, o2, i3, i4, o5, i6, o7);
+        o0 = context;
+        api.B2.ResourceExtensions.d(o0, o1, o2, i3, i4, o5, i6, o7);
         return;
     }
 
     /** r(I)V */
-    public static void r(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).k = arg1;
+    public static void setCollapseDragSourceId(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).collapseDragSourceId = arg1;
         return;
     }
 
     /** s(Z)V */
-    public static void s(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).j = arg1;
+    public static void setCollapseOnExpandedAppBarDrag(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).collapseOnExpandedAppBarDrag = arg1;
         return;
     }
 
     /** t(I)V */
-    public static void t(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).l = arg1;
+    public static void setCollapseScrollableChildId(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).collapseScrollableChildId = arg1;
         return;
     }
 
     /** u(I)V */
-    public static void u(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).d = arg1;
+    public static void setContentId(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).contentId = arg1;
         return;
     }
 
     /** v(Z)V */
-    public static void v(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).h = arg1;
+    public static void setExpandOnClick(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).expandOnClick = arg1;
         return;
     }
 
     /** w(II)V */
-    public static void w(Object self, int arg1, int arg2) throws Throwable {
+    public static void w(Object self, int contentHeight, int parentHeight) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, oA1 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).e;
-                    i1 = arg1 + i0;
-                    if (i1 >= arg2) { block = 4; continue; }
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).marginTop;
+                    i1 = contentHeight + i0;
+                    if (i1 >= parentHeight) { block = 4; continue; }
                 case 1:
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).s;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).expandToTopMargin;
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg2 = arg2 - arg1;
-                    ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setExpandedOffset(arg2);
+                    parentHeight = parentHeight - contentHeight;
+                    ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setExpandedOffset(parentHeight);
                     block = 16; continue;
                 case 4:
                     ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).setExpandedOffset(i0);
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A;
-                    arg2 = 0;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content;
+                    parentHeight = 0;
                     oA2 = null;
                     o0 = "content";
                     if (oA1 != null) { block = 6; continue; }
                 case 5:
-                    api.kotlin.jvm.internal.p.w(o0);
+                    api.kotlin.jvm.internal.Intrinsics.w(o0);
                     oA1 = oA2;
                 case 6:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content;
                     if (o1 != null) { block = 8; continue; }
                 case 7:
-                    api.kotlin.jvm.internal.p.w(o0);
+                    api.kotlin.jvm.internal.Intrinsics.w(o0);
                     o1 = oA2;
                 case 8:
                     i1 = ((api.android.view.View) o1).getPaddingLeft();
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content;
                     if (o2 != null) { block = 10; continue; }
                 case 9:
-                    api.kotlin.jvm.internal.p.w(o0);
+                    api.kotlin.jvm.internal.Intrinsics.w(o0);
                     o2 = oA2;
                 case 10:
                     i2 = ((api.android.view.View) o2).getPaddingTop();
-                    o3 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A;
+                    o3 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content;
                     if (o3 != null) { block = 12; continue; }
                 case 11:
-                    api.kotlin.jvm.internal.p.w(o0);
+                    api.kotlin.jvm.internal.Intrinsics.w(o0);
                     o3 = oA2;
                 case 12:
                     i3 = ((api.android.view.View) o3).getPaddingRight();
-                    o4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).A;
+                    o4 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).content;
                     if (o4 != null) { block = 14; continue; }
                 case 13:
-                    api.kotlin.jvm.internal.p.w(o0);
+                    api.kotlin.jvm.internal.Intrinsics.w(o0);
                     block = 15; continue;
                 case 14:
                     oA2 = o4;
                 case 15:
-                    arg2 = ((api.android.view.View) oA2).getPaddingBottom();
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).e;
-                    arg2 = arg2 + i0;
-                    ((api.android.view.View) oA1).setPadding(i1, i2, i3, arg2);
+                    parentHeight = ((api.android.view.View) oA2).getPaddingBottom();
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).marginTop;
+                    parentHeight = parentHeight + i0;
+                    ((api.android.view.View) oA1).setPadding(i1, i2, i3, parentHeight);
                 case 16:
                     return;
             }
@@ -941,21 +941,21 @@ public final class SuperBottomSheetBehavior {
     }
 
     /** x(F)V */
-    public static void x(Object self, float arg1) throws Throwable {
+    public static void setFadeRatio(Object self, float arg1) throws Throwable {
         int bits1 = Float.floatToRawIntBits(arg1);
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).x = Float.intBitsToFloat(bits1);
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).fadeRatio = Float.intBitsToFloat(bits1);
         return;
     }
 
     /** y(I)V */
-    public static void y(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).e = arg1;
+    public static void setMarginTop(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).marginTop = arg1;
         return;
     }
 
     /** z(I)V */
-    public static void z(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).c = arg1;
+    public static void setPreviewId(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior) self).previewId = arg1;
         return;
     }
 }

@@ -1,35 +1,35 @@
 package lowered.com.squareup.wire;
 
-/** com.squareup.wire.l */
+/** ProtoAdapter.kt (com.squareup.wire.l) */
 public final class l {
     /** Lcom/squareup/wire/k; */
-    public Object a;
+    public Object entryAdapter;
 
     /** <init>(Lcom/squareup/wire/q;Lcom/squareup/wire/q;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object keyAdapter, Object valueAdapter) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         int i4 = 0;
         o0 = "keyAdapter";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(keyAdapter, o0);
         o0 = "valueAdapter";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        o2 = api.com.squareup.wire.d.LENGTH_DELIMITED;
+        api.kotlin.jvm.internal.Intrinsics.f(valueAdapter, o0);
+        o2 = api.com.squareup.wire.FieldEncoding.LENGTH_DELIMITED;
         o0 = api.java.util.Map.class;
-        o3 = api.kotlin.jvm.internal.G.b(o0);
-        o5 = ((api.com.squareup.wire.q) arg2).getSyntax();
+        o3 = api.kotlin.jvm.internal.Reflection.b(o0);
+        o5 = ((api.com.squareup.wire.q) valueAdapter).getSyntax();
         o6 = api.n6.L.h();
         i4 = 0;
         o4 = null;
         o1 = self;
         ((api.com.squareup.wire.q) o1).$init(o2, o3, o4, o5, o6);
         o0 = api.com.squareup.wire.k.$allocate();
-        ((api.com.squareup.wire.k) o0).$init(arg1, arg2);
-        ((api.com.squareup.wire.l) self).a = o0;
+        ((api.com.squareup.wire.k) o0).$init(keyAdapter, valueAdapter);
+        ((api.com.squareup.wire.l) self).entryAdapter = o0;
         return;
     }
 
     /** a(Lcom/squareup/wire/t;)Ljava/util/Map; */
-    public static Object a(Object self, Object arg1) throws Throwable {
+    public static Object a(Object self, Object reader) throws Throwable {
         Object o0 = null, o1 = null;
         int i4 = 0, i5 = 0;
         long l2 = 0L;
@@ -38,16 +38,16 @@ public final class l {
             switch (block) {
                 case 0:
                     o0 = "reader";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.squareup.wire.l) self).a;
-                    o0 = ((api.com.squareup.wire.k) o0).e();
+                    api.kotlin.jvm.internal.Intrinsics.f(reader, o0);
+                    o0 = ((api.com.squareup.wire.l) self).entryAdapter;
+                    o0 = ((api.com.squareup.wire.k) o0).getKeyAdapter();
                     o0 = ((api.com.squareup.wire.q) o0).getIdentity();
-                    o1 = ((api.com.squareup.wire.l) self).a;
-                    o1 = ((api.com.squareup.wire.k) o1).f();
+                    o1 = ((api.com.squareup.wire.l) self).entryAdapter;
+                    o1 = ((api.com.squareup.wire.k) o1).getValueAdapter();
                     o1 = ((api.com.squareup.wire.q) o1).getIdentity();
-                    l2 = ((api.com.squareup.wire.t) arg1).e();
+                    l2 = ((api.com.squareup.wire.ProtoReader) reader).e();
                 case 1:
-                    i4 = ((api.com.squareup.wire.t) arg1).j();
+                    i4 = ((api.com.squareup.wire.ProtoReader) reader).j();
                     i5 = -1;
                     if (i4 == i5) { block = 7; continue; }
                 case 2:
@@ -59,68 +59,68 @@ public final class l {
                 case 4:
                     block = 1; continue;
                 case 5:
-                    o1 = ((api.com.squareup.wire.l) self).a;
-                    o1 = ((api.com.squareup.wire.k) o1).f();
-                    o1 = ((api.com.squareup.wire.q) o1).decode(arg1);
+                    o1 = ((api.com.squareup.wire.l) self).entryAdapter;
+                    o1 = ((api.com.squareup.wire.k) o1).getValueAdapter();
+                    o1 = ((api.com.squareup.wire.q) o1).decode(reader);
                     block = 1; continue;
                 case 6:
-                    o0 = ((api.com.squareup.wire.l) self).a;
-                    o0 = ((api.com.squareup.wire.k) o0).e();
-                    o0 = ((api.com.squareup.wire.q) o0).decode(arg1);
+                    o0 = ((api.com.squareup.wire.l) self).entryAdapter;
+                    o0 = ((api.com.squareup.wire.k) o0).getKeyAdapter();
+                    o0 = ((api.com.squareup.wire.q) o0).decode(reader);
                     block = 1; continue;
                 case 7:
-                    ((api.com.squareup.wire.t) arg1).f(l2);
+                    ((api.com.squareup.wire.ProtoReader) reader).f(l2);
                     if (o0 == null) { block = 11; continue; }
                 case 8:
                     if (o1 == null) { block = 10; continue; }
                 case 9:
-                    arg1 = api.m6.t.a(o0, o1);
-                    arg1 = api.n6.L.e(arg1);
-                    return arg1;
+                    reader = api.m6.Tuples$t.a(o0, o1);
+                    reader = api.n6.L.e(reader);
+                    return reader;
                 case 10:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    reader = api.java.lang.IllegalStateException.$allocate();
                     o0 = "Map entry with null value";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) reader).$init(o0);
+                    throw (Throwable) reader;
                 case 11:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    reader = api.java.lang.IllegalStateException.$allocate();
                     o0 = "Map entry with null key";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) reader).$init(o0);
+                    throw (Throwable) reader;
             }
         }
     }
 
     /** b(Lcom/squareup/wire/u;Ljava/util/Map;)V */
-    public static void b(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void b(Object self, Object writer, Object value) throws Throwable {
         Object o0 = null;
         o0 = "writer";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = "value";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
-        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
-        arg2 = "Repeated values can only be encoded with a tag.";
-        ((api.java.lang.UnsupportedOperationException) arg1).$init(arg2);
-        throw (Throwable) arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
+        writer = "value";
+        api.kotlin.jvm.internal.Intrinsics.f(value, writer);
+        writer = api.java.lang.UnsupportedOperationException.$allocate();
+        value = "Repeated values can only be encoded with a tag.";
+        ((api.java.lang.UnsupportedOperationException) writer).$init(value);
+        throw (Throwable) writer;
     }
 
     /** c(Lcom/squareup/wire/w;Ljava/util/Map;)V */
-    public static void c(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void c(Object self, Object writer, Object value) throws Throwable {
         Object o0 = null;
         o0 = "writer";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = "value";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
-        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
-        arg2 = "Repeated values can only be encoded with a tag.";
-        ((api.java.lang.UnsupportedOperationException) arg1).$init(arg2);
-        throw (Throwable) arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
+        writer = "value";
+        api.kotlin.jvm.internal.Intrinsics.f(value, writer);
+        writer = api.java.lang.UnsupportedOperationException.$allocate();
+        value = "Repeated values can only be encoded with a tag.";
+        ((api.java.lang.UnsupportedOperationException) writer).$init(value);
+        throw (Throwable) writer;
     }
 
     /** d(Lcom/squareup/wire/u;ILjava/util/Map;)V */
-    public static void d(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void d(Object self, Object writer, int tag, Object value) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -128,21 +128,21 @@ public final class l {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    if (arg3 != null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
+                    if (value != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    arg3 = ((api.java.util.Map) arg3).entrySet();
-                    arg3 = ((api.java.util.Set) arg3).iterator();
+                    value = ((api.java.util.Map) value).entrySet();
+                    value = ((api.java.util.Set) value).iterator();
                 case 3:
-                    i0 = ((api.java.util.Iterator) arg3).hasNext();
+                    i0 = ((api.java.util.Iterator) value).hasNext();
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
-                    o0 = ((api.java.util.Iterator) arg3).next();
+                    o0 = ((api.java.util.Iterator) value).next();
                     o0 = bridge.Runtime.cast(o0, api.java.util.Map$Entry.class);
-                    o1 = ((api.com.squareup.wire.l) self).a;
-                    ((api.com.squareup.wire.q) o1).encodeWithTag(arg1, arg2, o0);
+                    o1 = ((api.com.squareup.wire.l) self).entryAdapter;
+                    ((api.com.squareup.wire.q) o1).encodeWithTag(writer, tag, o0);
                     block = 3; continue;
                 case 5:
                     return;
@@ -157,7 +157,7 @@ public final class l {
     }
 
     /** e(Lcom/squareup/wire/w;ILjava/util/Map;)V */
-    public static void e(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void e(Object self, Object writer, int tag, Object value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -165,25 +165,25 @@ public final class l {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    if (arg3 != null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(writer, o0);
+                    if (value != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    arg3 = ((api.java.util.Map) arg3).entrySet();
+                    value = ((api.java.util.Map) value).entrySet();
                     i0 = 0;
                     o0 = null;
                     o1 = new api.java.util.Map$Entry[i0];
-                    arg3 = ((api.java.util.Collection) arg3).toArray(o1);
-                    arg3 = bridge.Runtime.cast(arg3, api.java.util.Map$Entry[].class);
-                    api.n6.i.f0(arg3);
-                    i1 = java.lang.reflect.Array.getLength(arg3);
+                    value = ((api.java.util.Collection) value).toArray(o1);
+                    value = bridge.Runtime.cast(value, api.java.util.Map$Entry[].class);
+                    api.n6.i.f0(value);
+                    i1 = java.lang.reflect.Array.getLength(value);
                 case 3:
                     if (i0 >= i1) { block = 5; continue; }
                 case 4:
-                    o2 = ((Object[]) arg3)[i0];
-                    o3 = ((api.com.squareup.wire.l) self).a;
-                    ((api.com.squareup.wire.q) o3).encodeWithTag$2(arg1, arg2, o2);
+                    o2 = ((Object[]) value)[i0];
+                    o3 = ((api.com.squareup.wire.l) self).entryAdapter;
+                    ((api.com.squareup.wire.q) o3).encodeWithTag2(writer, tag, o2);
                     i0 = i0 + 1;
                     block = 3; continue;
                 case 5:
@@ -236,18 +236,18 @@ public final class l {
     }
 
     /** f(Ljava/util/Map;)I */
-    public static int f(Object self, Object arg1) throws Throwable {
+    public static int f(Object self, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+        value = api.java.lang.UnsupportedOperationException.$allocate();
         o0 = "Repeated values can only be sized with a tag.";
-        ((api.java.lang.UnsupportedOperationException) arg1).$init(o0);
-        throw (Throwable) arg1;
+        ((api.java.lang.UnsupportedOperationException) value).$init(o0);
+        throw (Throwable) value;
     }
 
     /** g(ILjava/util/Map;)I */
-    public static int g(Object self, int arg1, Object arg2) throws Throwable {
+    public static int g(Object self, int tag, Object value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -256,20 +256,20 @@ public final class l {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg2 != null) { block = 2; continue; }
+                    if (value != null) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    arg2 = ((api.java.util.Map) arg2).entrySet();
-                    arg2 = ((api.java.util.Set) arg2).iterator();
+                    value = ((api.java.util.Map) value).entrySet();
+                    value = ((api.java.util.Set) value).iterator();
                 case 3:
-                    i1 = ((api.java.util.Iterator) arg2).hasNext();
+                    i1 = ((api.java.util.Iterator) value).hasNext();
                     if (i1 == 0) { block = 5; continue; }
                 case 4:
-                    o1 = ((api.java.util.Iterator) arg2).next();
+                    o1 = ((api.java.util.Iterator) value).next();
                     o1 = bridge.Runtime.cast(o1, api.java.util.Map$Entry.class);
-                    o2 = ((api.com.squareup.wire.l) self).a;
-                    i1 = ((api.com.squareup.wire.q) o2).encodedSizeWithTag(arg1, o1);
+                    o2 = ((api.com.squareup.wire.l) self).entryAdapter;
+                    i1 = ((api.com.squareup.wire.q) o2).encodedSizeWithTag(tag, o1);
                     i0 = i0 + i1;
                     block = 3; continue;
                 case 5:
@@ -279,12 +279,12 @@ public final class l {
     }
 
     /** h(Ljava/util/Map;)Ljava/util/Map; */
-    public static Object h(Object self, Object arg1) throws Throwable {
+    public static Object h(Object self, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = api.n6.L.h();
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+        value = api.n6.L.h();
+        return value;
     }
 
     /** redact(Ljava/lang/Object;)Ljava/lang/Object; */

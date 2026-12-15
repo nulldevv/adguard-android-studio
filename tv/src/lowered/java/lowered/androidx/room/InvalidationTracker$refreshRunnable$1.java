@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.InvalidationTracker$refreshRunnable$1 */
+/** InvalidationTracker.kt (androidx.room.InvalidationTracker$refreshRunnable$1) */
 public final class InvalidationTracker$refreshRunnable$1 {
     /** Landroidx/room/InvalidationTracker; */
     public Object this$0;
@@ -23,7 +23,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                 case 0:
                     o0 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
                     o1 = api.n6.V.b();
-                    o0 = ((api.androidx.room.InvalidationTracker) o0).getDatabase$room_runtime_release();
+                    o0 = ((api.androidx.room.InvalidationTracker) o0).getDatabase();
                     o2 = api.androidx.sqlite.db.SimpleSQLiteQuery.$allocate();
                     o3 = "SELECT * FROM room_table_modification_log WHERE invalidated = 1;";
                     ((api.androidx.sqlite.db.SimpleSQLiteQuery) o2).$init(o3);
@@ -61,25 +61,25 @@ public final class InvalidationTracker$refreshRunnable$1 {
                     }
                 case 4:
                     try {
-                        o2 = api.m6.E.a;
+                        o2 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 5:
-                    api.y6.c.a(o0, o4);
+                    api.y6.Closeable.a(o0, o4);
                     o0 = api.n6.V.a(o1);
                     i1 = ((api.java.util.Collection) o0).isEmpty();
                     i1 = i1 ^ 1;
                     if (i1 == 0) { block = 11; continue; }
                 case 6:
                     o1 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
-                    o1 = ((api.androidx.room.InvalidationTracker) o1).getCleanupStatement$room_runtime_release();
+                    o1 = ((api.androidx.room.InvalidationTracker) o1).getCleanupStatement();
                     o2 = "Required value was null.";
                     if (o1 == null) { block = 10; continue; }
                 case 7:
                     o1 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
-                    o1 = ((api.androidx.room.InvalidationTracker) o1).getCleanupStatement$room_runtime_release();
+                    o1 = ((api.androidx.room.InvalidationTracker) o1).getCleanupStatement();
                     if (o1 == null) { block = 9; continue; }
                 case 8:
                     ((api.androidx.sqlite.db.SupportSQLiteStatement) o1).executeUpdateDelete();
@@ -105,7 +105,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                     }
                 case 13:
                     o2 = caughtError;
-                    api.y6.c.a(o0, o1);
+                    api.y6.Closeable.a(o0, o1);
                     throw (Throwable) o2;
             }
         }
@@ -121,14 +121,14 @@ public final class InvalidationTracker$refreshRunnable$1 {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
-                    o0 = ((api.androidx.room.InvalidationTracker) o0).getDatabase$room_runtime_release();
-                    o0 = ((api.androidx.room.RoomDatabase) o0).getCloseLock$room_runtime_release();
+                    o0 = ((api.androidx.room.InvalidationTracker) o0).getDatabase();
+                    o0 = ((api.androidx.room.RoomDatabase) o0).getCloseLock();
                     ((api.java.util.concurrent.locks.Lock) o0).lock();
                     i1 = 1;
                 case 1:
                     try {
                         o2 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
-                        i2 = ((api.androidx.room.InvalidationTracker) o2).ensureInitialization$room_runtime_release();
+                        i2 = ((api.androidx.room.InvalidationTracker) o2).ensureInitialization();
                     } catch (caught.api.java.lang.IllegalStateException error) {
                         caughtError = error;
                         block = 23; continue;
@@ -181,7 +181,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                 case 11:
                     try {
                         o2 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
-                        o2 = ((api.androidx.room.InvalidationTracker) o2).getDatabase$room_runtime_release();
+                        o2 = ((api.androidx.room.InvalidationTracker) o2).getDatabase();
                         i2 = ((api.androidx.room.RoomDatabase) o2).inTransaction();
                     } catch (caught.api.java.lang.IllegalStateException error) {
                         caughtError = error;
@@ -207,7 +207,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                 case 16:
                     try {
                         o2 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
-                        o2 = ((api.androidx.room.InvalidationTracker) o2).getDatabase$room_runtime_release();
+                        o2 = ((api.androidx.room.InvalidationTracker) o2).getDatabase();
                         o2 = ((api.androidx.room.RoomDatabase) o2).getOpenHelper();
                         o2 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o2).getWritableDatabase();
                         ((api.androidx.sqlite.db.SupportSQLiteDatabase) o2).beginTransactionNonExclusive();
@@ -279,7 +279,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                     try {
                         o3 = "ROOM";
                         o4 = "Cannot run invalidation tracker. Is the db closed?";
-                        api.io.sentry.android.core.w0.e(o3, o4, o2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o4, o2);
                         o3 = api.n6.V.d();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -296,7 +296,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                     try {
                         o3 = "ROOM";
                         o4 = "Cannot run invalidation tracker. Is the db closed?";
-                        api.io.sentry.android.core.w0.e(o3, o4, o2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o4, o2);
                         o3 = api.n6.V.d();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -315,12 +315,12 @@ public final class InvalidationTracker$refreshRunnable$1 {
                     if (i0 == 0) { block = 41; continue; }
                 case 33:
                     o0 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
-                    o0 = ((api.androidx.room.InvalidationTracker) o0).getObserverMap$room_runtime_release();
+                    o0 = ((api.androidx.room.InvalidationTracker) o0).getObserverMap();
                     o1 = ((api.androidx.room.InvalidationTracker$refreshRunnable$1) self).this$0;
                     bridge.Runtime.lock(o0);
                 case 34:
                     try {
-                        o1 = ((api.androidx.room.InvalidationTracker) o1).getObserverMap$room_runtime_release();
+                        o1 = ((api.androidx.room.InvalidationTracker) o1).getObserverMap();
                         o1 = ((api.java.lang.Iterable) o1).iterator();
                     } catch (Throwable error) {
                         caughtError = error;
@@ -340,7 +340,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                         o2 = bridge.Runtime.cast(o2, api.java.util.Map$Entry.class);
                         o2 = ((api.java.util.Map$Entry) o2).getValue();
                         o2 = bridge.Runtime.cast(o2, api.androidx.room.InvalidationTracker$ObserverWrapper.class);
-                        ((api.androidx.room.InvalidationTracker$ObserverWrapper) o2).notifyByTableInvalidStatus$room_runtime_release(o3);
+                        ((api.androidx.room.InvalidationTracker$ObserverWrapper) o2).notifyByTableInvalidStatus(o3);
                         block = 35; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -356,7 +356,7 @@ public final class InvalidationTracker$refreshRunnable$1 {
                     }
                 case 38:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 37; continue;

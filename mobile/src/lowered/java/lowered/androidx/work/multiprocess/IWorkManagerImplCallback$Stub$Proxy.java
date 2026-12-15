@@ -1,6 +1,6 @@
 package lowered.androidx.work.multiprocess;
 
-/** androidx.work.multiprocess.IWorkManagerImplCallback$Stub$Proxy */
+/** IWorkManagerImplCallback.java (androidx.work.multiprocess.IWorkManagerImplCallback$Stub$Proxy) */
 public final class IWorkManagerImplCallback$Stub$Proxy {
     /** Landroid/os/IBinder; */
     public Object mRemote;

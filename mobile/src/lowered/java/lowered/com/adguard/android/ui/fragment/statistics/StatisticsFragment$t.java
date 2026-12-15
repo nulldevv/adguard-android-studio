@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.StatisticsFragment$t */
+/** StatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.StatisticsFragment$t) */
 public final class StatisticsFragment$t {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -49,7 +49,7 @@ public final class StatisticsFragment$t {
         api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$t.Dns = o0;
         o0 = api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$t.$values();
         api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$t.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$t.$ENTRIES = o0;
         return;
     }

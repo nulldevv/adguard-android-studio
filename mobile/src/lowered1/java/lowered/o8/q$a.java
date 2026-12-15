@@ -1,6 +1,6 @@
 package lowered.o8;
 
-/** o8.q$a */
+/** constantValues.kt (o8.q$a) */
 public final class q$a {
 
     /** <init>()V */
@@ -24,8 +24,8 @@ public final class q$a {
             switch (block) {
                 case 0:
                     o0 = "argumentType";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = api.A8.I.a(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    i0 = api.A8.KotlinType$I.a(arg1);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 2; continue; }
@@ -37,24 +37,24 @@ public final class q$a {
                     o2 = arg1;
                     i3 = i0;
                 case 3:
-                    i4 = api.G7.h.c0(o2);
+                    i4 = api.G7.KotlinBuiltIns.c0(o2);
                     if (i4 == 0) { block = 5; continue; }
                 case 4:
-                    o2 = ((api.A8.G) o2).H0();
+                    o2 = ((api.A8.KotlinType$G) o2).H0();
                     o2 = api.f7.q.M0(o2);
-                    o2 = bridge.Runtime.cast(o2, api.A8.l0.class);
-                    o2 = ((api.A8.l0) o2).getType();
+                    o2 = bridge.Runtime.cast(o2, api.A8.TypeProjection.class);
+                    o2 = ((api.A8.TypeProjection) o2).getType();
                     o4 = "getType(...)";
-                    api.kotlin.jvm.internal.p.f(o2, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o4);
                     i3 = i3 + 1;
                     block = 3; continue;
                 case 5:
-                    o2 = ((api.A8.G) o2).J0();
-                    o2 = ((api.A8.h0) o2).r();
-                    i4 = (o2 instanceof api.J7.e ? 1 : 0);
+                    o2 = ((api.A8.KotlinType$G) o2).J0();
+                    o2 = ((api.A8.TypeConstructor) o2).r();
+                    i4 = (o2 instanceof api.J7.ClassDescriptor ? 1 : 0);
                     if (i4 == 0) { block = 9; continue; }
                 case 6:
-                    o0 = api.q8.c.k(o2);
+                    o0 = api.q8.DescriptorUtils.k(o2);
                     if (o0 != null) { block = 8; continue; }
                 case 7:
                     o0 = api.o8.q.$allocate();
@@ -67,15 +67,15 @@ public final class q$a {
                     ((api.o8.q) o1).$init(o0, i3);
                     block = 11; continue;
                 case 9:
-                    iA1 = (o2 instanceof api.J7.g0 ? 1 : 0);
+                    iA1 = (o2 instanceof api.J7.TypeParameterDescriptor ? 1 : 0);
                     if (iA1 == 0) { block = 11; continue; }
                 case 10:
                     o1 = api.o8.q.$allocate();
-                    arg1 = api.G7.k$a.b;
-                    arg1 = ((api.i8.d) arg1).l();
-                    arg1 = api.i8.b.m(arg1);
+                    arg1 = api.G7.StandardNames$a.b;
+                    arg1 = ((api.i8.FqNameUnsafe) arg1).l();
+                    arg1 = api.i8.ClassId.m(arg1);
                     o2 = "topLevel(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o2);
                     ((api.o8.q) o1).$init(arg1, i0);
                 case 11:
                     return o1;

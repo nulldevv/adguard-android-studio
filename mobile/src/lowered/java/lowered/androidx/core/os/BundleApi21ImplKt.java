@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.BundleApi21ImplKt */
+/** Bundle.kt (androidx.core.os.BundleApi21ImplKt) */
 public final class BundleApi21ImplKt {
     /** Landroidx/core/os/BundleApi21ImplKt; */
     public static Object INSTANCE;
@@ -21,14 +21,14 @@ public final class BundleApi21ImplKt {
     }
 
     /** putSize(Landroid/os/Bundle;Ljava/lang/String;Landroid/util/Size;)V */
-    public static void putSize(Object arg1, Object arg2, Object arg3) throws Throwable {
-        ((api.android.os.Bundle) arg1).putSize(arg2, arg3);
+    public static void putSize(Object bundle, Object key, Object value) throws Throwable {
+        ((api.android.os.Bundle) bundle).putSize(key, value);
         return;
     }
 
     /** putSizeF(Landroid/os/Bundle;Ljava/lang/String;Landroid/util/SizeF;)V */
-    public static void putSizeF(Object arg1, Object arg2, Object arg3) throws Throwable {
-        ((api.android.os.Bundle) arg1).putSizeF(arg2, arg3);
+    public static void putSizeF(Object bundle, Object key, Object value) throws Throwable {
+        ((api.android.os.Bundle) bundle).putSizeF(key, value);
         return;
     }
 }

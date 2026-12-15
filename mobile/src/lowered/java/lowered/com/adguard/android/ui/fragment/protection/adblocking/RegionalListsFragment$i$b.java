@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b */
+/** RegionalListsFragment.kt (com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b) */
 public final class RegionalListsFragment$i$b {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class RegionalListsFragment$i$b {
         ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class RegionalListsFragment$i$b {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -34,10 +34,10 @@ public final class RegionalListsFragment$i$b {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b) self).e;
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.I2.X$a.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.I2.RegionalListsViewModel$a.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -46,9 +46,9 @@ public final class RegionalListsFragment$i$b {
                     o1 = api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment.F(o1);
                     if (o1 == null) { block = 4; continue; }
                 case 3:
-                    ((api.A2.b) o1).c();
+                    ((api.A2.TransitiveWarningHandler) o1).c();
                 case 4:
-                    o1 = ((api.I2.X$a) o0).d();
+                    o1 = ((api.I2.RegionalListsViewModel$a) o0).d();
                     o2 = ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b) self).i;
                     o3 = api.java.util.ArrayList.$allocate();
                     i4 = 10;
@@ -60,12 +60,12 @@ public final class RegionalListsFragment$i$b {
                     if (i4 == 0) { block = 7; continue; }
                 case 6:
                     o4 = ((api.java.util.Iterator) o1).next();
-                    o4 = bridge.Runtime.cast(o4, api.I2.X$b.class);
+                    o4 = bridge.Runtime.cast(o4, api.I2.RegionalListsViewModel$b.class);
                     o11 = api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$b.$allocate();
-                    o6 = ((api.I2.X$b) o4).c();
-                    o7 = ((api.I2.X$a) o0).b();
-                    o8 = ((api.I2.X$b) o4).b();
-                    o9 = ((api.I2.X$b) o4).a();
+                    o6 = ((api.I2.RegionalListsViewModel$b) o4).getTitle();
+                    o7 = ((api.I2.RegionalListsViewModel$a) o0).b();
+                    o8 = ((api.I2.RegionalListsViewModel$b) o4).getFilters();
+                    o9 = ((api.I2.RegionalListsViewModel$b) o4).getEnabled();
                     o10 = api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b$a.$allocate();
                     ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$i$b$a) o10).$init(o2, o4);
                     o5 = o11;

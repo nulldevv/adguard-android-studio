@@ -1,6 +1,6 @@
 package lowered.androidx.core.util;
 
-/** androidx.core.util.TimeUtils */
+/** TimeUtils.java (androidx.core.util.TimeUtils) */
 public final class TimeUtils {
     public static final int HUNDRED_DAY_FIELD_LEN = 19;
     public static final int SECONDS_PER_DAY = 86400;

@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.widget;
 
-/** androidx.viewpager2.widget.ViewPager2$3 */
+/** ViewPager2.java (androidx.viewpager2.widget.ViewPager2$3) */
 public final class ViewPager2$3 {
     /** Landroidx/viewpager2/widget/ViewPager2; */
     public Object this$0;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.base;
 
-/** com.fasterxml.jackson.core.base.ParserBase */
+/** ParserBase.java (com.fasterxml.jackson.core.base.ParserBase) */
 public abstract class ParserBase {
     /** Lcom/fasterxml/jackson/core/util/JacksonFeatureSet; */
     public static Object JSON_READ_CAPABILITIES;

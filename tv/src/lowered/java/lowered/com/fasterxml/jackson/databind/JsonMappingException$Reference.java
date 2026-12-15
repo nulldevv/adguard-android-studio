@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.JsonMappingException$Reference */
+/** JsonMappingException.java (com.fasterxml.jackson.databind.JsonMappingException$Reference) */
 public final class JsonMappingException$Reference {
     public static final long serialVersionUID = 2L;
     public String _desc;

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatCallback */
+/** AppCompatCallback.java (androidx.appcompat.app.AppCompatCallback) */
 public abstract class AppCompatCallback {
 
     /** onSupportActionModeFinished(Landroidx/appcompat/view/ActionMode;)V */

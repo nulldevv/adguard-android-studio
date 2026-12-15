@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$B$a */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$B$a) */
 public final class HomeFragment$B$a {
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object e;
@@ -16,7 +16,7 @@ public final class HomeFragment$B$a {
         ((api.com.adguard.android.ui.fragment.HomeFragment$B$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.HomeFragment$B$a) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -24,7 +24,7 @@ public final class HomeFragment$B$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.HomeFragment$B$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -40,7 +40,7 @@ public final class HomeFragment$B$a {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment$B$a) o0).e;
                     o2 = ((api.androidx.fragment.app.Fragment) o2).getActivity();
                     if (o2 != null) { block = 2; continue; }
@@ -48,7 +48,7 @@ public final class HomeFragment$B$a {
                     return;
                 case 2:
                     o3 = ((api.com.adguard.android.ui.fragment.HomeFragment$B$a) o0).i;
-                    o3 = ((api.C5.a) o3).a();
+                    o3 = ((api.C5.Holder) o3).a();
                     o3 = bridge.Runtime.cast(o3, api.java.lang.Iterable.class);
                     o4 = api.java.util.ArrayList.$allocate();
                     i5 = 10;
@@ -60,7 +60,7 @@ public final class HomeFragment$B$a {
                     if (i6 == 0) { block = 5; continue; }
                 case 4:
                     o6 = ((api.java.util.Iterator) o3).next();
-                    o6 = bridge.Runtime.cast(o6, api.I2.G$g.class);
+                    o6 = bridge.Runtime.cast(o6, api.I2.HomeViewModel$g.class);
                     ((api.java.util.Collection) o4).add(o6);
                     block = 3; continue;
                 case 5:
@@ -73,8 +73,8 @@ public final class HomeFragment$B$a {
                 case 7:
                     o6 = ((api.java.util.Iterator) o4).next();
                     o7 = o6;
-                    o7 = bridge.Runtime.cast(o7, api.I2.G$g.class);
-                    i7 = ((api.I2.G$g) o7).b();
+                    o7 = bridge.Runtime.cast(o7, api.I2.HomeViewModel$g.class);
+                    i7 = ((api.I2.HomeViewModel$g) o7).getShouldBeShown();
                     if (i7 == 0) { block = 6; continue; }
                 case 8:
                     ((api.java.util.Collection) o3).add(o6);
@@ -99,7 +99,7 @@ public final class HomeFragment$B$a {
                     if (i9 == 0) { block = 15; continue; }
                 case 13:
                     o9 = ((api.java.util.Iterator) o8).next();
-                    o9 = bridge.Runtime.cast(o9, api.I2.G$g.class);
+                    o9 = bridge.Runtime.cast(o9, api.I2.HomeViewModel$g.class);
                     o9 = api.com.adguard.android.ui.fragment.HomeFragment.Z(o6, o9);
                     if (o9 == null) { block = 12; continue; }
                 case 14:
@@ -115,7 +115,7 @@ public final class HomeFragment$B$a {
                     if (i10 == 0) { block = 19; continue; }
                 case 17:
                     o10 = ((api.java.util.Iterator) o9).next();
-                    o10 = bridge.Runtime.cast(o10, api.I2.G$g.class);
+                    o10 = bridge.Runtime.cast(o10, api.I2.HomeViewModel$g.class);
                     o10 = api.com.adguard.android.ui.fragment.HomeFragment.Y(o6, o10);
                     if (o10 == null) { block = 16; continue; }
                 case 18:
@@ -135,8 +135,8 @@ public final class HomeFragment$B$a {
                 case 21:
                     o8 = ((api.java.util.Iterator) o5).next();
                     o9 = o8;
-                    o9 = bridge.Runtime.cast(o9, api.s2.r.class);
-                    o9 = ((api.s2.r) o9).a();
+                    o9 = bridge.Runtime.cast(o9, api.s2.StoryArgs.class);
+                    o9 = ((api.s2.StoryArgs) o9).a();
                     o9 = ((api.java.lang.Enum) o9).name();
                     ((api.java.util.Map) o6).put(o9, o8);
                     block = 20; continue;
@@ -151,18 +151,18 @@ public final class HomeFragment$B$a {
                     if (i7 == 0) { block = 49; continue; }
                 case 24:
                     o7 = ((api.java.util.Iterator) o3).next();
-                    o7 = bridge.Runtime.cast(o7, api.I2.G$g.class);
-                    i8 = (o7 instanceof api.I2.G$g$d ? 1 : 0);
+                    o7 = bridge.Runtime.cast(o7, api.I2.HomeViewModel$g.class);
+                    i8 = (o7 instanceof api.I2.HomeViewModel$g$d ? 1 : 0);
                     if (i8 == 0) { block = 26; continue; }
                 case 25:
                     o8 = api.com.adguard.android.ui.fragment.HomeFragment$f.$allocate();
-                    o7 = bridge.Runtime.cast(o7, api.I2.G$g$d.class);
-                    i7 = ((api.I2.G$g$d) o7).c();
+                    o7 = bridge.Runtime.cast(o7, api.I2.HomeViewModel$g$d.class);
+                    i7 = ((api.I2.HomeViewModel$g$d) o7).c();
                     ((api.com.adguard.android.ui.fragment.HomeFragment$f) o8).$init(o6, i4, i7);
                     ((api.java.util.List) o1).add(o8);
                     block = 48; continue;
                 case 26:
-                    i8 = (o7 instanceof api.I2.G$g$a ? 1 : 0);
+                    i8 = (o7 instanceof api.I2.HomeViewModel$g$a ? 1 : 0);
                     if (i8 == 0) { block = 28; continue; }
                 case 27:
                     o7 = api.com.adguard.android.ui.fragment.HomeFragment$b.$allocate();
@@ -170,22 +170,22 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o7);
                     block = 48; continue;
                 case 28:
-                    i8 = (o7 instanceof api.I2.G$g$f$b ? 1 : 0);
+                    i8 = (o7 instanceof api.I2.HomeViewModel$g$f$b ? 1 : 0);
                     if (i8 == 0) { block = 30; continue; }
                 case 29:
                     o15 = api.com.adguard.android.ui.fragment.HomeFragment$m.$allocate();
                     i10 = api.e.l.cc;
-                    o16 = api.z5.a.$allocate();
-                    ((api.z5.a) o16).$init();
-                    o7 = bridge.Runtime.cast(o7, api.I2.G$g$f$b.class);
-                    l17 = ((api.I2.G$g$f) o7).c();
+                    o16 = api.z5.InformationQuantityConverter.$allocate();
+                    ((api.z5.InformationQuantityConverter) o16).$init();
+                    o7 = bridge.Runtime.cast(o7, api.I2.HomeViewModel$g$f$b.class);
+                    l17 = ((api.I2.HomeViewModel$g$f) o7).c();
                     i20 = 2;
                     i21 = 0;
                     o21 = null;
                     i19 = 0;
                     o19 = null;
-                    o7 = api.y5.b.b(o16, l17, i19, i20, o21);
-                    o11 = api.g.q.d(o7, o2);
+                    o7 = api.y5.DataConverter.b(o16, l17, i19, i20, o21);
+                    o11 = api.g.TupleDoubleDataUnitExtensions.d(o7, o2);
                     i12 = api.e.b.I;
                     i13 = api.e.e.B2;
                     o7 = api.com.adguard.android.model.Card.StatisticSavedDataUsage;
@@ -199,24 +199,24 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 30:
-                    i0 = (o7 instanceof api.I2.G$g$f$a ? 1 : 0);
+                    i0 = (o7 instanceof api.I2.HomeViewModel$g$f$a ? 1 : 0);
                     if (i0 == 0) { block = 32; continue; }
                 case 31:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$m.$allocate();
                     i10 = api.e.l.bc;
-                    o8 = api.Z2.a.a;
+                    o8 = api.Z2.DataConverters.a;
                     o9 = api.com.adguard.android.ui.fragment.HomeFragment.E(o6);
-                    o11 = api.Z2.a$a.SinceMillions;
-                    o12 = ((api.Z2.a) o8).a(o9, o11);
-                    o7 = bridge.Runtime.cast(o7, api.I2.G$g$f$a.class);
-                    l13 = ((api.I2.G$g$f) o7).c();
+                    o11 = api.Z2.DataConverters$a.SinceMillions;
+                    o12 = ((api.Z2.DataConverters) o8).a(o9, o11);
+                    o7 = bridge.Runtime.cast(o7, api.I2.HomeViewModel$g$f$a.class);
+                    l13 = ((api.I2.HomeViewModel$g$f) o7).c();
                     i16 = 2;
                     i17 = 0;
                     o17 = null;
                     i15 = 0;
                     o15 = null;
-                    o7 = api.y5.b.b(o12, l13, i15, i16, o17);
-                    o11 = api.g.q.b(o7, o2);
+                    o7 = api.y5.DataConverter.b(o12, l13, i15, i16, o17);
+                    o11 = api.g.TupleDoubleDataUnitExtensions.b(o7, o2);
                     i12 = api.e.b.G;
                     i13 = api.e.e.S;
                     o15 = api.com.adguard.android.model.Card.StatisticAdsBlocked;
@@ -228,24 +228,24 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 32:
-                    i0 = (o7 instanceof api.I2.G$g$f$c ? 1 : 0);
+                    i0 = (o7 instanceof api.I2.HomeViewModel$g$f$c ? 1 : 0);
                     if (i0 == 0) { block = 34; continue; }
                 case 33:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$m.$allocate();
                     i10 = api.e.l.ec;
-                    o8 = api.Z2.a.a;
+                    o8 = api.Z2.DataConverters.a;
                     o9 = api.com.adguard.android.ui.fragment.HomeFragment.E(o6);
-                    o11 = api.Z2.a$a.SinceMillions;
-                    o12 = ((api.Z2.a) o8).a(o9, o11);
-                    o7 = bridge.Runtime.cast(o7, api.I2.G$g$f$c.class);
-                    l13 = ((api.I2.G$g$f) o7).c();
+                    o11 = api.Z2.DataConverters$a.SinceMillions;
+                    o12 = ((api.Z2.DataConverters) o8).a(o9, o11);
+                    o7 = bridge.Runtime.cast(o7, api.I2.HomeViewModel$g$f$c.class);
+                    l13 = ((api.I2.HomeViewModel$g$f) o7).c();
                     i16 = 2;
                     i17 = 0;
                     o17 = null;
                     i15 = 0;
                     o15 = null;
-                    o7 = api.y5.b.b(o12, l13, i15, i16, o17);
-                    o11 = api.g.q.b(o7, o2);
+                    o7 = api.y5.DataConverter.b(o12, l13, i15, i16, o17);
+                    o11 = api.g.TupleDoubleDataUnitExtensions.b(o7, o2);
                     i12 = api.e.b.E;
                     i13 = api.e.e.Y2;
                     o15 = api.com.adguard.android.model.Card.StatisticTrackersBlocked;
@@ -257,7 +257,7 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 34:
-                    i0 = (o7 instanceof api.I2.G$g$g ? 1 : 0);
+                    i0 = (o7 instanceof api.I2.HomeViewModel$g$g ? 1 : 0);
                     if (i0 == 0) { block = 36; continue; }
                 case 35:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$g.$allocate();
@@ -272,7 +272,7 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 36:
-                    i0 = (o7 instanceof api.I2.G$g$c ? 1 : 0);
+                    i0 = (o7 instanceof api.I2.HomeViewModel$g$c ? 1 : 0);
                     if (i0 == 0) { block = 38; continue; }
                 case 37:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$g.$allocate();
@@ -287,7 +287,7 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 38:
-                    i0 = (o7 instanceof api.I2.G$g$h ? 1 : 0);
+                    i0 = (o7 instanceof api.I2.HomeViewModel$g$h ? 1 : 0);
                     if (i0 == 0) { block = 40; continue; }
                 case 39:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$g.$allocate();
@@ -302,7 +302,7 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 40:
-                    i0 = (o7 instanceof api.I2.G$g$e ? 1 : 0);
+                    i0 = (o7 instanceof api.I2.HomeViewModel$g$e ? 1 : 0);
                     if (i0 == 0) { block = 42; continue; }
                 case 41:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$k.$allocate();
@@ -310,30 +310,30 @@ public final class HomeFragment$B$a {
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 42:
-                    i0 = (o7 instanceof api.I2.G$g$b ? 1 : 0);
+                    i0 = (o7 instanceof api.I2.HomeViewModel$g$b ? 1 : 0);
                     if (i0 == 0) { block = 48; continue; }
                 case 43:
-                    o7 = bridge.Runtime.cast(o7, api.I2.G$g$b.class);
-                    o0 = ((api.I2.G$g$b) o7).c();
-                    i0 = ((api.J.l) o0).d();
+                    o7 = bridge.Runtime.cast(o7, api.I2.HomeViewModel$g$b.class);
+                    o0 = ((api.I2.HomeViewModel$g$b) o7).c();
+                    i0 = ((api.J.HttpsFilteringState) o0).getCertificateInstalled();
                     if (i0 == 0) { block = 46; continue; }
                 case 44:
-                    o0 = ((api.I2.G$g$b) o7).c();
-                    i0 = ((api.J.l) o0).f();
+                    o0 = ((api.I2.HomeViewModel$g$b) o7).c();
+                    i0 = ((api.J.HttpsFilteringState) o0).getHttpsFilteringEnabled();
                     if (i0 != 0) { block = 46; continue; }
                 case 45:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$d.$allocate();
-                    o7 = ((api.I2.G$g$b) o7).c();
+                    o7 = ((api.I2.HomeViewModel$g$b) o7).c();
                     ((api.com.adguard.android.ui.fragment.HomeFragment$d) o0).$init(o6, o7, i4);
                     ((api.java.util.List) o1).add(o0);
                     block = 48; continue;
                 case 46:
-                    o0 = ((api.I2.G$g$b) o7).c();
-                    i0 = ((api.J.l) o0).d();
+                    o0 = ((api.I2.HomeViewModel$g$b) o7).c();
+                    i0 = ((api.J.HttpsFilteringState) o0).getCertificateInstalled();
                     if (i0 != 0) { block = 48; continue; }
                 case 47:
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment$c.$allocate();
-                    o7 = ((api.I2.G$g$b) o7).c();
+                    o7 = ((api.I2.HomeViewModel$g$b) o7).c();
                     ((api.com.adguard.android.ui.fragment.HomeFragment$c) o0).$init(o6, o7, i4);
                     ((api.java.util.List) o1).add(o0);
                 case 48:

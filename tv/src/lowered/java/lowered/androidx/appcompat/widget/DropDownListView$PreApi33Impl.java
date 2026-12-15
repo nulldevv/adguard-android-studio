@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.DropDownListView$PreApi33Impl */
+/** DropDownListView.java (androidx.appcompat.widget.DropDownListView$PreApi33Impl) */
 public final class DropDownListView$PreApi33Impl {
     /** Ljava/lang/reflect/Field; */
     public static Object sIsChildViewEnabled;

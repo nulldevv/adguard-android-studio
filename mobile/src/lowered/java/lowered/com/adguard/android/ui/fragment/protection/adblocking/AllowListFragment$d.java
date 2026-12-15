@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d */
+/** AllowListFragment.kt (com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d) */
 public final class AllowListFragment$d {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructLEIT; */
     public Object e;
@@ -20,7 +20,7 @@ public final class AllowListFragment$d {
         ((api.com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d) self).k = arg4;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,7 +28,7 @@ public final class AllowListFragment$d {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -51,9 +51,9 @@ public final class AllowListFragment$d {
                     ((api.java.lang.ref.WeakReference) o1).$init(o2);
                     o2 = ((api.com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d) self).i;
                     o2 = api.com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment.H(o2);
-                    o2 = ((api.I2.g) o2).h(o0);
-                    o2 = ((api.m3.s) o2).c();
-                    o2 = bridge.Runtime.cast(o2, api.I2.g$a.class);
+                    o2 = ((api.I2.AllowListViewModel) o2).h(o0);
+                    o2 = ((api.m3.Future) o2).c();
+                    o2 = bridge.Runtime.cast(o2, api.I2.AllowListViewModel$a.class);
                     o3 = api.com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d$a.a;
                     i2 = ((api.java.lang.Enum) o2).ordinal();
                     i2 = ((int[]) o3)[i2];
@@ -95,10 +95,10 @@ public final class AllowListFragment$d {
                     o0 = api.com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment.F(o0);
                     if (o0 == null) { block = 12; continue; }
                 case 11:
-                    ((api.N4.Q) o0).a();
+                    ((api.N4.RecyclerAssistant) o0).a();
                 case 12:
                     o0 = ((api.com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d) self).k;
-                    ((api.y4.d) o0).dismiss();
+                    ((api.y4.DialogInterface) o0).dismiss();
                 case 13:
                     return;
             }

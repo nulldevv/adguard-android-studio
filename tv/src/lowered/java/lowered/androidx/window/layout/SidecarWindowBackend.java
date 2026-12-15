@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SidecarWindowBackend */
+/** SidecarWindowBackend.kt (androidx.window.layout.SidecarWindowBackend) */
 public final class SidecarWindowBackend {
     /** Landroidx/window/layout/SidecarWindowBackend$Companion; */
     public static Object Companion;
@@ -31,25 +31,25 @@ public final class SidecarWindowBackend {
     }
 
     /** <init>(Landroidx/window/layout/ExtensionInterfaceCompat;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object windowExtension) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     ((api.java.lang.Object) self).$init();
-                    ((api.androidx.window.layout.SidecarWindowBackend) self).windowExtension = arg1;
-                    arg1 = api.java.util.concurrent.CopyOnWriteArrayList.$allocate();
-                    ((api.java.util.concurrent.CopyOnWriteArrayList) arg1).$init();
-                    ((api.androidx.window.layout.SidecarWindowBackend) self).windowLayoutChangeCallbacks = arg1;
-                    arg1 = ((api.androidx.window.layout.SidecarWindowBackend) self).windowExtension;
-                    if (arg1 != null) { block = 2; continue; }
+                    ((api.androidx.window.layout.SidecarWindowBackend) self).windowExtension = windowExtension;
+                    windowExtension = api.java.util.concurrent.CopyOnWriteArrayList.$allocate();
+                    ((api.java.util.concurrent.CopyOnWriteArrayList) windowExtension).$init();
+                    ((api.androidx.window.layout.SidecarWindowBackend) self).windowLayoutChangeCallbacks = windowExtension;
+                    windowExtension = ((api.androidx.window.layout.SidecarWindowBackend) self).windowExtension;
+                    if (windowExtension != null) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
                     o0 = api.androidx.window.layout.SidecarWindowBackend$ExtensionListenerImpl.$allocate();
                     ((api.androidx.window.layout.SidecarWindowBackend$ExtensionListenerImpl) o0).$init(self);
-                    ((api.androidx.window.layout.ExtensionInterfaceCompat) arg1).setExtensionCallback(o0);
+                    ((api.androidx.window.layout.ExtensionInterfaceCompat) windowExtension).setExtensionCallback(o0);
                 case 3:
                     return;
             }
@@ -77,7 +77,7 @@ public final class SidecarWindowBackend {
     }
 
     /** callbackRemovedForActivity(Landroid/app/Activity;)V */
-    public static void callbackRemovedForActivity(Object self, Object arg1) throws Throwable {
+    public static void callbackRemovedForActivity(Object self, Object activity) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
@@ -101,7 +101,7 @@ public final class SidecarWindowBackend {
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.class);
                     o1 = ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) o1).getActivity();
-                    i1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, activity);
                     if (i1 == 0) { block = 4; continue; }
                 case 6:
                     return;
@@ -111,7 +111,7 @@ public final class SidecarWindowBackend {
                 case 8:
                     block = 10; continue;
                 case 9:
-                    ((api.androidx.window.layout.ExtensionInterfaceCompat) o0).onWindowLayoutChangeListenerRemoved(arg1);
+                    ((api.androidx.window.layout.ExtensionInterfaceCompat) o0).onWindowLayoutChangeListenerRemoved(activity);
                 case 10:
                     return;
             }
@@ -124,7 +124,7 @@ public final class SidecarWindowBackend {
     }
 
     /** isActivityRegistered(Landroid/app/Activity;)Z */
-    public static int isActivityRegistered(Object self, Object arg1) throws Throwable {
+    public static int isActivityRegistered(Object self, Object activity) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -150,7 +150,7 @@ public final class SidecarWindowBackend {
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.class);
                     o1 = ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) o1).getActivity();
-                    i1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, activity);
                     if (i1 == 0) { block = 4; continue; }
                 case 6:
                     i2 = 1;
@@ -175,7 +175,7 @@ public final class SidecarWindowBackend {
     }
 
     /** registerLayoutChangeCallback(Landroid/app/Activity;Ljava/util/concurrent/Executor;Landroidx/core/util/Consumer;)V */
-    public static void registerLayoutChangeCallback(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void registerLayoutChangeCallback(Object self, Object activity, Object executor, Object callback) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0, iA3 = 0;
         Throwable caughtError = null;
@@ -184,11 +184,11 @@ public final class SidecarWindowBackend {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(activity, o0);
                     o0 = "executor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(executor, o0);
                     o0 = "callback";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(callback, o0);
                     o0 = api.androidx.window.layout.SidecarWindowBackend.globalLock;
                     ((api.java.util.concurrent.locks.Lock) o0).lock();
                 case 1:
@@ -201,10 +201,10 @@ public final class SidecarWindowBackend {
                     }
                 case 2:
                     try {
-                        arg1 = api.androidx.window.layout.WindowLayoutInfo.$allocate();
-                        arg2 = api.n6.q.m();
-                        ((api.androidx.window.layout.WindowLayoutInfo) arg1).$init(arg2);
-                        ((api.androidx.core.util.Consumer) arg3).accept(arg1);
+                        activity = api.androidx.window.layout.WindowLayoutInfo.$allocate();
+                        executor = api.n6.q.m();
+                        ((api.androidx.window.layout.WindowLayoutInfo) activity).$init(executor);
+                        ((api.androidx.core.util.Consumer) callback).accept(activity);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -213,15 +213,15 @@ public final class SidecarWindowBackend {
                     ((api.java.util.concurrent.locks.Lock) o0).unlock();
                     return;
                 case 4:
-                    arg1 = caughtError;
+                    activity = caughtError;
                     block = 19; continue;
                 case 5:
                     try {
-                        i2 = ((api.androidx.window.layout.SidecarWindowBackend) self).isActivityRegistered(arg1);
+                        i2 = ((api.androidx.window.layout.SidecarWindowBackend) self).isActivityRegistered(activity);
                         o3 = api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.$allocate();
-                        ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) o3).$init(arg1, arg2, arg3);
-                        arg2 = ((api.androidx.window.layout.SidecarWindowBackend) self).getWindowLayoutChangeCallbacks();
-                        ((api.java.util.concurrent.CopyOnWriteArrayList) arg2).add(o3);
+                        ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) o3).$init(activity, executor, callback);
+                        executor = ((api.androidx.window.layout.SidecarWindowBackend) self).getWindowLayoutChangeCallbacks();
+                        ((api.java.util.concurrent.CopyOnWriteArrayList) executor).add(o3);
                         if (i2 != 0) { block = 7; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -229,7 +229,7 @@ public final class SidecarWindowBackend {
                     }
                 case 6:
                     try {
-                        ((api.androidx.window.layout.ExtensionInterfaceCompat) o1).onWindowLayoutChangeListenerAdded(arg1);
+                        ((api.androidx.window.layout.ExtensionInterfaceCompat) o1).onWindowLayoutChangeListenerAdded(activity);
                         block = 17; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -237,15 +237,15 @@ public final class SidecarWindowBackend {
                     }
                 case 7:
                     try {
-                        arg2 = ((api.androidx.window.layout.SidecarWindowBackend) self).getWindowLayoutChangeCallbacks();
-                        arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                        executor = ((api.androidx.window.layout.SidecarWindowBackend) self).getWindowLayoutChangeCallbacks();
+                        executor = ((api.java.lang.Iterable) executor).iterator();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
                     }
                 case 8:
                     try {
-                        iA3 = ((api.java.util.Iterator) arg2).hasNext();
+                        iA3 = ((api.java.util.Iterator) executor).hasNext();
                         i1 = 0;
                         o1 = null;
                         if (iA3 == 0) { block = 11; continue; }
@@ -255,11 +255,11 @@ public final class SidecarWindowBackend {
                     }
                 case 9:
                     try {
-                        arg3 = ((api.java.util.Iterator) arg2).next();
-                        o2 = arg3;
+                        callback = ((api.java.util.Iterator) executor).next();
+                        o2 = callback;
                         o2 = bridge.Runtime.cast(o2, api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.class);
                         o2 = ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) o2).getActivity();
-                        i2 = api.kotlin.jvm.internal.p.a(arg1, o2);
+                        i2 = api.kotlin.jvm.internal.Intrinsics.a(activity, o2);
                         if (i2 == 0) { block = 8; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -274,15 +274,15 @@ public final class SidecarWindowBackend {
                     }
                 case 11:
                     try {
-                        arg3 = o1;
+                        callback = o1;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
                     }
                 case 12:
                     try {
-                        arg3 = bridge.Runtime.cast(arg3, api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.class);
-                        if (arg3 != null) { block = 14; continue; }
+                        callback = bridge.Runtime.cast(callback, api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.class);
+                        if (callback != null) { block = 14; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -296,7 +296,7 @@ public final class SidecarWindowBackend {
                     }
                 case 14:
                     try {
-                        o1 = ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) arg3).getLastInfo();
+                        o1 = ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) callback).getLastInfo();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -317,7 +317,7 @@ public final class SidecarWindowBackend {
                     }
                 case 17:
                     try {
-                        arg1 = api.m6.E.a;
+                        activity = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -327,7 +327,7 @@ public final class SidecarWindowBackend {
                     return;
                 case 19:
                     ((api.java.util.concurrent.locks.Lock) o0).unlock();
-                    throw (Throwable) arg1;
+                    throw (Throwable) activity;
             }
         }
     }
@@ -339,7 +339,7 @@ public final class SidecarWindowBackend {
     }
 
     /** unregisterLayoutChangeCallback(Landroidx/core/util/Consumer;)V */
-    public static void unregisterLayoutChangeCallback(Object self, Object arg1) throws Throwable {
+    public static void unregisterLayoutChangeCallback(Object self, Object callback) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, i3 = 0;
         Throwable caughtError = null;
@@ -348,7 +348,7 @@ public final class SidecarWindowBackend {
             switch (block) {
                 case 0:
                     o0 = "callback";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(callback, o0);
                     o0 = api.androidx.window.layout.SidecarWindowBackend.globalLock;
                     bridge.Runtime.lock(o0);
                 case 1:
@@ -386,7 +386,7 @@ public final class SidecarWindowBackend {
                         o3 = ((api.java.util.Iterator) o2).next();
                         o3 = bridge.Runtime.cast(o3, api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.class);
                         o4 = ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) o3).getCallback();
-                        if (o4 != arg1) { block = 5; continue; }
+                        if (o4 != callback) { block = 5; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
@@ -394,7 +394,7 @@ public final class SidecarWindowBackend {
                 case 7:
                     try {
                         o4 = "callbackWrapper";
-                        api.kotlin.jvm.internal.p.e(o3, o4);
+                        api.kotlin.jvm.internal.Intrinsics.e(o3, o4);
                         ((api.java.util.List) o1).add(o3);
                         block = 5; continue;
                     } catch (Throwable error) {
@@ -403,7 +403,7 @@ public final class SidecarWindowBackend {
                     }
                 case 8:
                     try {
-                        arg1 = caughtError;
+                        callback = caughtError;
                         block = 14; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -411,16 +411,16 @@ public final class SidecarWindowBackend {
                     }
                 case 9:
                     try {
-                        arg1 = ((api.androidx.window.layout.SidecarWindowBackend) self).getWindowLayoutChangeCallbacks();
-                        ((api.java.util.concurrent.CopyOnWriteArrayList) arg1).removeAll(o1);
-                        arg1 = ((api.java.util.List) o1).iterator();
+                        callback = ((api.androidx.window.layout.SidecarWindowBackend) self).getWindowLayoutChangeCallbacks();
+                        ((api.java.util.concurrent.CopyOnWriteArrayList) callback).removeAll(o1);
+                        callback = ((api.java.util.List) o1).iterator();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
                     }
                 case 10:
                     try {
-                        i1 = ((api.java.util.Iterator) arg1).hasNext();
+                        i1 = ((api.java.util.Iterator) callback).hasNext();
                         if (i1 == 0) { block = 12; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -428,7 +428,7 @@ public final class SidecarWindowBackend {
                     }
                 case 11:
                     try {
-                        o1 = ((api.java.util.Iterator) arg1).next();
+                        o1 = ((api.java.util.Iterator) callback).next();
                         o1 = bridge.Runtime.cast(o1, api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper.class);
                         o1 = ((api.androidx.window.layout.SidecarWindowBackend$WindowLayoutChangeCallbackWrapper) o1).getActivity();
                         ((api.androidx.window.layout.SidecarWindowBackend) self).callbackRemovedForActivity(o1);
@@ -439,7 +439,7 @@ public final class SidecarWindowBackend {
                     }
                 case 12:
                     try {
-                        arg1 = api.m6.E.a;
+                        callback = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
@@ -449,7 +449,7 @@ public final class SidecarWindowBackend {
                     return;
                 case 14:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) callback;
             }
         }
     }

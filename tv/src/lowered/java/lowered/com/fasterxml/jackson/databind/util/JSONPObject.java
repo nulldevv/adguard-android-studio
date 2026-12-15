@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.JSONPObject */
+/** JSONPObject.java (com.fasterxml.jackson.databind.util.JSONPObject) */
 public final class JSONPObject {
     public String _function;
     /** Lcom/fasterxml/jackson/databind/JavaType; */

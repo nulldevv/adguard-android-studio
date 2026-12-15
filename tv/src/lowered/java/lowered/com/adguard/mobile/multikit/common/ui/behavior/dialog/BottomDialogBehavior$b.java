@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.behavior.dialog;
 
-/** com.adguard.mobile.multikit.common.ui.behavior.dialog.BottomDialogBehavior$b */
+/** BottomDialogBehavior.kt (com.adguard.mobile.multikit.common.ui.behavior.dialog.BottomDialogBehavior$b) */
 public final class BottomDialogBehavior$b {
     /** [I */
     public static int[] a;

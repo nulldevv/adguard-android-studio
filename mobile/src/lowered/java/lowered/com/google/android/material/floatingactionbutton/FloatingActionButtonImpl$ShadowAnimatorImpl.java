@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.FloatingActionButtonImpl$ShadowAnimatorImpl */
+/** FloatingActionButtonImpl.java (com.google.android.material.floatingactionbutton.FloatingActionButtonImpl$ShadowAnimatorImpl) */
 public abstract class FloatingActionButtonImpl$ShadowAnimatorImpl {
     public float shadowSizeEnd;
     public float shadowSizeStart;

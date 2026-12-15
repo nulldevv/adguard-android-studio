@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.UntypedObjectDeserializer$Vanilla */
+/** UntypedObjectDeserializer.java (com.fasterxml.jackson.databind.deser.std.UntypedObjectDeserializer$Vanilla) */
 public final class UntypedObjectDeserializer$Vanilla {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/deser/std/UntypedObjectDeserializer$Vanilla; */

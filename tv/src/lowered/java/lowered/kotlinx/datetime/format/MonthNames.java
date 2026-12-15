@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.MonthNames */
+/** LocalDateFormat.kt (kotlinx.datetime.format.MonthNames) */
 public final class MonthNames {
     /** Lkotlinx/datetime/format/MonthNames$Companion; */
     public static Object Companion;
@@ -58,35 +58,35 @@ public final class MonthNames {
     }
 
     /** <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6, Object arg7, Object arg8, Object arg9, Object arg10, Object arg11, Object arg12) throws Throwable {
+    public static void initialize(Object self, Object january, Object february, Object march, Object april, Object may, Object june, Object july, Object august, Object september, Object october, Object november, Object december) throws Throwable {
         Object o0 = null;
         o0 = "january";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(january, o0);
         o0 = "february";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(february, o0);
         o0 = "march";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(march, o0);
         o0 = "april";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(april, o0);
         o0 = "may";
-        api.kotlin.jvm.internal.p.f(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(may, o0);
         o0 = "june";
-        api.kotlin.jvm.internal.p.f(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(june, o0);
         o0 = "july";
-        api.kotlin.jvm.internal.p.f(arg7, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(july, o0);
         o0 = "august";
-        api.kotlin.jvm.internal.p.f(arg8, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(august, o0);
         o0 = "september";
-        api.kotlin.jvm.internal.p.f(arg9, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(september, o0);
         o0 = "october";
-        api.kotlin.jvm.internal.p.f(arg10, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(october, o0);
         o0 = "november";
-        api.kotlin.jvm.internal.p.f(arg11, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(november, o0);
         o0 = "december";
-        api.kotlin.jvm.internal.p.f(arg12, o0);
-        arg1 = new api.java.lang.String[] {(api.java.lang.String) arg1, (api.java.lang.String) arg2, (api.java.lang.String) arg3, (api.java.lang.String) arg4, (api.java.lang.String) arg5, (api.java.lang.String) arg6, (api.java.lang.String) arg7, (api.java.lang.String) arg8, (api.java.lang.String) arg9, (api.java.lang.String) arg10, (api.java.lang.String) arg11, (api.java.lang.String) arg12};
-        arg1 = api.n6.q.p(arg1);
-        ((api.kotlinx.datetime.format.MonthNames) self).$init(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(december, o0);
+        january = new api.java.lang.String[] {(api.java.lang.String) january, (api.java.lang.String) february, (api.java.lang.String) march, (api.java.lang.String) april, (api.java.lang.String) may, (api.java.lang.String) june, (api.java.lang.String) july, (api.java.lang.String) august, (api.java.lang.String) september, (api.java.lang.String) october, (api.java.lang.String) november, (api.java.lang.String) december};
+        january = api.n6.q.p(january);
+        ((api.kotlinx.datetime.format.MonthNames) self).$init(january);
         return;
     }
 
@@ -99,7 +99,7 @@ public final class MonthNames {
             switch (block) {
                 case 0:
                     o0 = "names";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     ((api.java.lang.Object) self).$init();
                     ((api.kotlinx.datetime.format.MonthNames) self).names = arg1;
                     i0 = ((api.java.util.List) arg1).size();
@@ -113,8 +113,8 @@ public final class MonthNames {
                     if (i0 == 0) { block = 10; continue; }
                 case 3:
                     o0 = arg1;
-                    o0 = bridge.Runtime.cast(o0, api.n6.I.class);
-                    i0 = ((api.n6.I) o0).nextInt();
+                    o0 = bridge.Runtime.cast(o0, api.n6.PrimitiveIterators$I.class);
+                    i0 = ((api.n6.PrimitiveIterators$I) o0).nextInt();
                     o1 = ((api.kotlinx.datetime.format.MonthNames) self).names;
                     o1 = ((api.java.util.List) o1).get(i0);
                     o1 = bridge.Runtime.cast(o1, api.java.lang.CharSequence.class);
@@ -130,7 +130,7 @@ public final class MonthNames {
                     o2 = ((api.java.util.List) o2).get(i0);
                     o3 = ((api.kotlinx.datetime.format.MonthNames) self).names;
                     o3 = ((api.java.util.List) o3).get(i1);
-                    i2 = api.kotlin.jvm.internal.p.a(o2, o3);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, o3);
                     i2 = i2 ^ 1;
                     if (i2 == 0) { block = 8; continue; }
                 case 7:
@@ -185,27 +185,27 @@ public final class MonthNames {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.MonthNames ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.MonthNames ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.MonthNames) self).names;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.MonthNames.class);
-                    arg1 = ((api.kotlinx.datetime.format.MonthNames) arg1).names;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.MonthNames.class);
+                    other = ((api.kotlinx.datetime.format.MonthNames) other).names;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     iA1 = 1;
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 4:
                     return iA1;
             }

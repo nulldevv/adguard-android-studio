@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.circularreveal;
 
-/** com.google.android.material.circularreveal.CircularRevealWidget$RevealInfo */
+/** CircularRevealWidget.java (com.google.android.material.circularreveal.CircularRevealWidget$RevealInfo) */
 public final class CircularRevealWidget$RevealInfo {
     public static final float INVALID_RADIUS = 0x1.fffffe0000000p+127f;
     public float centerX;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.DatabindContext */
+/** DatabindContext.java (com.fasterxml.jackson.databind.DatabindContext) */
 public abstract class DatabindContext {
     public static final int MAX_ERROR_STR_LEN = 500;
 

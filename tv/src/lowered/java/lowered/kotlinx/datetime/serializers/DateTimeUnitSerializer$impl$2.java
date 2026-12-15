@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.DateTimeUnitSerializer$impl$2 */
+/** DateTimeUnitSerializers.kt (kotlinx.datetime.serializers.DateTimeUnitSerializer$impl$2) */
 public final class DateTimeUnitSerializer$impl$2 {
     /** Lkotlinx/datetime/serializers/DateTimeUnitSerializer$impl$2; */
     public static Object INSTANCE;
@@ -20,7 +20,7 @@ public final class DateTimeUnitSerializer$impl$2 {
         int i0 = 0;
         i0 = 0;
         o0 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -37,13 +37,13 @@ public final class DateTimeUnitSerializer$impl$2 {
         int i2 = 0, i3 = 0, i5 = 0, i7 = 0;
         o0 = api.kotlinx.serialization.SealedClassSerializer.$allocate();
         o1 = api.kotlinx.datetime.DateTimeUnit.class;
-        o1 = api.kotlin.jvm.internal.G.b(o1);
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
         o2 = api.kotlinx.datetime.DateTimeUnit$DayBased.class;
-        o2 = api.kotlin.jvm.internal.G.b(o2);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
         o3 = api.kotlinx.datetime.DateTimeUnit$MonthBased.class;
-        o3 = api.kotlin.jvm.internal.G.b(o3);
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.kotlinx.datetime.DateTimeUnit$TimeBased.class;
-        o4 = api.kotlin.jvm.internal.G.b(o4);
+        o4 = api.kotlin.jvm.internal.Reflection.b(o4);
         i5 = 3;
         o6 = new api.kotlin.reflect.KClass[i5];
         i7 = 0;

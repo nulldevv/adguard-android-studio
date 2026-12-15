@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.StaticLayoutBuilderCompat$StaticLayoutBuilderCompatException */
+/** StaticLayoutBuilderCompat.java (com.google.android.material.internal.StaticLayoutBuilderCompat$StaticLayoutBuilderCompatException) */
 public final class StaticLayoutBuilderCompat$StaticLayoutBuilderCompatException {
 
     /** <init>(Ljava/lang/Throwable;)V */

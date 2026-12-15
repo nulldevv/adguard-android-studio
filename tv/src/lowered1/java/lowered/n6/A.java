@@ -1,6 +1,6 @@
 package lowered.n6;
 
-/** n6.A */
+/** _Collections.kt (n6.A) */
 public final class A {
 
     /** <init>()V */
@@ -18,9 +18,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "transform";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(arg1, i1);
@@ -49,7 +49,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 != 0) { block = 2; continue; }
@@ -86,7 +86,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 != 0) { block = 2; continue; }
@@ -123,10 +123,10 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "elements";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg2 = api.n6.x.E(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    arg2 = api.n6.MutableCollections.E(arg2);
                     i0 = ((api.java.util.Collection) arg2).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -161,7 +161,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(arg1, i1);
@@ -178,7 +178,7 @@ public final class A {
                     i4 = 1;
                     if (i2 != 0) { block = 5; continue; }
                 case 3:
-                    i5 = api.kotlin.jvm.internal.p.a(o3, arg2);
+                    i5 = api.kotlin.jvm.internal.Intrinsics.a(o3, arg2);
                     if (i5 == 0) { block = 5; continue; }
                 case 4:
                     i2 = i4;
@@ -203,9 +203,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "elements";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -231,7 +231,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -257,9 +257,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "elements";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = (arg2 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -286,7 +286,7 @@ public final class A {
         Object o0 = null;
         int i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.java.util.ArrayList.$allocate();
         i1 = ((api.java.util.Collection) arg1).size();
         i1 = i1 + 1;
@@ -305,14 +305,14 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "random";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = ((api.java.util.Collection) arg1).isEmpty();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     i0 = ((api.java.util.Collection) arg1).size();
-                    iA1 = ((api.F6.c) arg2).d(i0);
+                    iA1 = ((api.F6.Random$c) arg2).d(i0);
                     arg1 = api.n6.q.f0(arg1, iA1);
                     return arg1;
                 case 2:
@@ -333,7 +333,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
@@ -362,7 +362,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -402,7 +402,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.List) arg1).size();
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
@@ -436,7 +436,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -479,7 +479,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.List) arg1).size();
                     i1 = 1;
                     if (i0 != i1) { block = 2; continue; }
@@ -506,18 +506,18 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "indices";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.H6.h) arg2).isEmpty();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.H6.PrimitiveRanges$h) arg2).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     arg1 = api.n6.q.m();
                     return arg1;
                 case 2:
-                    o0 = ((api.H6.h) arg2).k();
+                    o0 = ((api.H6.PrimitiveRanges$h) arg2).getStart();
                     i0 = ((api.java.lang.Integer) o0).intValue();
-                    arg2 = ((api.H6.h) arg2).j();
+                    arg2 = ((api.H6.PrimitiveRanges$h) arg2).getEndInclusive();
                     iA1 = ((api.java.lang.Integer) arg2).intValue();
                     iA1 = iA1 + 1;
                     arg1 = ((api.java.util.List) arg1).subList(i0, iA1);
@@ -536,7 +536,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
@@ -570,7 +570,7 @@ public final class A {
     public static Object R0(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.q6.a.f();
         arg1 = api.n6.q.S0(arg1, o0);
         return arg1;
@@ -585,9 +585,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "comparator";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
@@ -624,7 +624,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                     i0 = 0;
                     o0 = null;
@@ -652,7 +652,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg2 < 0) { block = 12; continue; }
                 case 1:
                     if (arg2 != 0) { block = 3; continue; }
@@ -692,7 +692,7 @@ public final class A {
                     i2 = i2 + i1;
                     if (i2 != arg2) { block = 9; continue; }
                 case 11:
-                    arg1 = api.n6.s.t(o0);
+                    arg1 = api.n6.Collections$s.t(o0);
                     return arg1;
                 case 12:
                     arg1 = api.java.lang.StringBuilder.$allocate();
@@ -720,7 +720,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg2 < 0) { block = 15; continue; }
                 case 1:
                     if (arg2 != 0) { block = 3; continue; }
@@ -792,9 +792,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "destination";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                 case 1:
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
@@ -814,7 +814,7 @@ public final class A {
         Object o0 = null;
         int i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.java.util.HashSet.$allocate();
         i1 = 12;
         i1 = api.n6.q.x(arg1, i1);
@@ -834,9 +834,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "predicate";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     i1 = 1;
                     if (i0 == 0) { block = 3; continue; }
@@ -877,7 +877,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.Collection) arg1).size();
                     o0 = new int[i0];
                     arg1 = ((api.java.util.Collection) arg1).iterator();
@@ -904,9 +904,9 @@ public final class A {
     public static Object Z(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = api.n6.A$a.$allocate();
-        ((api.n6.A$a) o0).$init(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+        o0 = api.n6.Sequences$a.$allocate();
+        ((api.n6.Sequences$a) o0).$init(arg1);
         return o0;
     }
 
@@ -919,7 +919,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 10; continue; }
                 case 1:
@@ -954,7 +954,7 @@ public final class A {
                     return arg1;
                 case 10:
                     arg1 = api.n6.A.a1(arg1);
-                    arg1 = api.n6.s.t(arg1);
+                    arg1 = api.n6.Collections$s.t(arg1);
                     return arg1;
             }
         }
@@ -965,7 +965,7 @@ public final class A {
         Object o0 = null;
         int i0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i0 = 1;
         arg1 = api.n6.A.f1(arg1, arg2, arg2, i0);
         return arg1;
@@ -980,7 +980,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1006,7 +1006,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1032,7 +1032,7 @@ public final class A {
     public static Object b1(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.java.util.ArrayList.$allocate();
         ((api.java.util.ArrayList) o0).$init(arg1);
         return o0;
@@ -1042,7 +1042,7 @@ public final class A {
     public static Object c0(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = api.n6.q.c1(arg1);
         arg1 = api.n6.q.Z0(arg1);
         return arg1;
@@ -1057,7 +1057,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1086,7 +1086,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg2 < 0) { block = 24; continue; }
                 case 1:
                     if (arg2 != 0) { block = 3; continue; }
@@ -1163,7 +1163,7 @@ public final class A {
                     i0 = i0 + 1;
                     block = 19; continue;
                 case 23:
-                    arg1 = api.n6.s.t(o2);
+                    arg1 = api.n6.Collections$s.t(o2);
                     return arg1;
                 case 24:
                     arg1 = api.java.lang.StringBuilder.$allocate();
@@ -1191,7 +1191,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i0 == 0) { block = 10; continue; }
                 case 1:
@@ -1234,7 +1234,7 @@ public final class A {
                     ((api.java.util.LinkedHashSet) o0).$init();
                     arg1 = api.n6.A.W0(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.java.util.Set.class);
-                    arg1 = api.n6.X.h(arg1);
+                    arg1 = api.n6.Sets$X.h(arg1);
                     return arg1;
             }
         }
@@ -1249,7 +1249,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg2 < 0) { block = 2; continue; }
                 case 1:
                     i0 = ((api.java.util.List) arg1).size();
@@ -1280,9 +1280,9 @@ public final class A {
     public static Object e1(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "other";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         arg1 = api.n6.q.c1(arg1);
         api.n6.q.C(arg1, arg2);
         return arg1;
@@ -1297,7 +1297,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1322,8 +1322,8 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    api.n6.Z.a(arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    api.n6.SlidingWindow$Z.a(arg2, arg3);
                     i0 = (arg1 instanceof api.java.util.RandomAccess ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -1379,7 +1379,7 @@ public final class A {
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
-                    arg1 = api.n6.Z.b(arg1, arg2, arg3, arg4, i1);
+                    arg1 = api.n6.SlidingWindow$Z.b(arg1, arg2, arg3, arg4, i1);
                 case 16:
                     arg2 = ((api.java.util.Iterator) arg1).hasNext();
                     if (arg2 == 0) { block = 18; continue; }
@@ -1403,9 +1403,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "defaultValue";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     if (i0 == 0) { block = 6; continue; }
                 case 1:
@@ -1456,11 +1456,11 @@ public final class A {
     public static Object g1(Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = api.n6.G.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+        o0 = api.n6.Iterables$G.$allocate();
         o1 = api.n6.A$c.$allocate();
         ((api.n6.A$c) o1).$init(arg1);
-        ((api.n6.G) o0).$init(o1);
+        ((api.n6.Iterables$G) o0).$init(o1);
         return o0;
     }
 
@@ -1473,7 +1473,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1517,9 +1517,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "other";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = ((api.java.lang.Iterable) arg1).iterator();
                     o1 = ((api.java.lang.Iterable) arg2).iterator();
                     o2 = api.java.util.ArrayList.$allocate();
@@ -1537,7 +1537,7 @@ public final class A {
                 case 3:
                     arg1 = ((api.java.util.Iterator) o0).next();
                     arg2 = ((api.java.util.Iterator) o1).next();
-                    arg1 = api.m6.t.a(arg1, arg2);
+                    arg1 = api.m6.Tuples$t.a(arg1, arg2);
                     ((api.java.util.ArrayList) o2).add(arg1);
                     block = 1; continue;
                 case 4:
@@ -1555,9 +1555,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "predicate";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
@@ -1583,7 +1583,7 @@ public final class A {
     public static Object j0(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.java.util.ArrayList.$allocate();
         ((api.java.util.ArrayList) o0).$init();
         arg1 = api.n6.A.k0(arg1, o0);
@@ -1600,9 +1600,9 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "destination";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                 case 1:
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
@@ -1628,7 +1628,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1660,7 +1660,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.List) arg1).isEmpty();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -1686,7 +1686,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -1724,7 +1724,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.List) arg1).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1750,7 +1750,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     if (arg2 < 0) { block = 3; continue; }
                 case 1:
                     i0 = api.n6.q.o(arg1);
@@ -1776,7 +1776,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -1796,7 +1796,7 @@ public final class A {
                 case 5:
                     api.n6.q.w();
                 case 6:
-                    i1 = api.kotlin.jvm.internal.p.a(arg2, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(arg2, o1);
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
                     return i0;
@@ -1814,11 +1814,11 @@ public final class A {
     public static Object r0(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "other";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         arg1 = api.n6.q.c1(arg1);
-        api.n6.x.O(arg1, arg2);
+        api.n6.MutableCollections.O(arg1, arg2);
         return arg1;
     }
 
@@ -1831,17 +1831,17 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "buffer";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "separator";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "prefix";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                     o0 = "postfix";
-                    api.kotlin.jvm.internal.p.f(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg5, o0);
                     o0 = "truncated";
-                    api.kotlin.jvm.internal.p.f(arg7, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg7, o0);
                     ((api.java.lang.Appendable) arg2).append(arg4);
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                     iA3 = 0;
@@ -1952,15 +1952,15 @@ public final class A {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null, o8 = null;
         int i6 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "separator";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "prefix";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = "postfix";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         o0 = "truncated";
-        api.kotlin.jvm.internal.p.f(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg6, o0);
         o2 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o2).$init();
         o1 = arg1;
@@ -1974,7 +1974,7 @@ public final class A {
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.StringBuilder.class);
         arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
         arg2 = "toString(...)";
-        api.kotlin.jvm.internal.p.e(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
         return arg1;
     }
 
@@ -2048,7 +2048,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -2087,7 +2087,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.List) arg1).isEmpty();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -2112,7 +2112,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.List ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -2158,7 +2158,7 @@ public final class A {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.List) arg1).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.MaterialCalendarGridView */
+/** MaterialCalendarGridView.java (com.google.android.material.datepicker.MaterialCalendarGridView) */
 public final class MaterialCalendarGridView {
     /** Ljava/util/Calendar; */
     public Object dayCompute;

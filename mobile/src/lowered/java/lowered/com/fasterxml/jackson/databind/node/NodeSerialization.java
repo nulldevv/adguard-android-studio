@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.NodeSerialization */
+/** NodeSerialization.java (com.fasterxml.jackson.databind.node.NodeSerialization) */
 public final class NodeSerialization {
     public static final long serialVersionUID = 1L;
     /** [B */

@@ -1,6 +1,6 @@
 package lowered.o8;
 
-/** o8.g */
+/** constantValues.kt (o8.g) */
 public abstract class g {
     /** Ljava/lang/Object; */
     public Object a;
@@ -47,7 +47,7 @@ public abstract class g {
                 case 5:
                     o2 = ((api.o8.g) arg1).b();
                 case 6:
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, o2);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, o2);
                     if (iA1 == 0) { block = 8; continue; }
                 case 7:
                     block = 9; continue;

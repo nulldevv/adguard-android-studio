@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.ObjectReader */
+/** ObjectReader.java (com.fasterxml.jackson.databind.ObjectReader) */
 public final class ObjectReader {
     public static final long serialVersionUID = 2L;
     /** Lcom/fasterxml/jackson/databind/DeserializationConfig; */
@@ -822,7 +822,7 @@ public final class ObjectReader {
         Object o0 = null;
         o0 = api.java.io.FileInputStream.$allocate();
         ((api.java.io.FileInputStream) o0).$init(arg1);
-        arg1 = api.io.sentry.instrumentation.file.h$b.a(o0, arg1);
+        arg1 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o0, arg1);
         return arg1;
     }
 

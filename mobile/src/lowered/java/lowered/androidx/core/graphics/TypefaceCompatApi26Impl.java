@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.TypefaceCompatApi26Impl */
+/** TypefaceCompatApi26Impl.java (androidx.core.graphics.TypefaceCompatApi26Impl) */
 public final class TypefaceCompatApi26Impl {
     public static final String ABORT_CREATION_METHOD = "abortCreation";
     public static final String ADD_FONT_FROM_ASSET_MANAGER_METHOD = "addFontFromAssetManager";
@@ -68,7 +68,7 @@ public final class TypefaceCompatApi26Impl {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o2 = "TypefaceCompatApi26Impl";
-                    api.io.sentry.android.core.w0.e(o2, o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o1, o0);
                     i0 = 0;
                     o0 = null;
                     o1 = o0;
@@ -241,7 +241,7 @@ public final class TypefaceCompatApi26Impl {
                 case 1:
                     o0 = "TypefaceCompatApi26Impl";
                     o1 = "Unable to collect necessary private methods. Fallback to legacy implementation.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                 case 2:
                     o0 = ((api.androidx.core.graphics.TypefaceCompatApi26Impl) self).mAddFontFromAssetManager;
                     if (o0 == null) { block = 4; continue; }

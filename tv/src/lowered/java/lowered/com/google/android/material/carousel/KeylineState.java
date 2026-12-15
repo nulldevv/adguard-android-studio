@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.carousel;
 
-/** com.google.android.material.carousel.KeylineState */
+/** KeylineState.java (com.google.android.material.carousel.KeylineState) */
 public final class KeylineState {
     public int firstFocalKeylineIndex;
     public float itemSize;

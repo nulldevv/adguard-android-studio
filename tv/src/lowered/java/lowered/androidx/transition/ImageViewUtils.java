@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ImageViewUtils */
+/** ImageViewUtils.java (androidx.transition.ImageViewUtils) */
 public final class ImageViewUtils {
     /** Ljava/lang/reflect/Field; */
     public static Object sDrawMatrixField;

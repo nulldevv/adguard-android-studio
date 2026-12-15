@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.TextInputEditText */
+/** TextInputEditText.java (com.google.android.material.textfield.TextInputEditText) */
 public final class TextInputEditText {
     /** Landroid/graphics/Rect; */
     public Object parentRect;

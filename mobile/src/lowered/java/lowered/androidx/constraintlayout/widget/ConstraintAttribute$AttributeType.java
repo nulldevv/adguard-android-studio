@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintAttribute$AttributeType */
+/** ConstraintAttribute.java (androidx.constraintlayout.widget.ConstraintAttribute$AttributeType) */
 public final class ConstraintAttribute$AttributeType {
     /** [Landroidx/constraintlayout/widget/ConstraintAttribute$AttributeType; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.NullSerializer */
+/** NullSerializer.java (com.fasterxml.jackson.databind.ser.std.NullSerializer) */
 public final class NullSerializer {
     /** Lcom/fasterxml/jackson/databind/ser/std/NullSerializer; */
     public static Object instance;

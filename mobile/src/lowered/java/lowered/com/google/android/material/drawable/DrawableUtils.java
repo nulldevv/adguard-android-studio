@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.drawable;
 
-/** com.google.android.material.drawable.DrawableUtils */
+/** DrawableUtils.java (com.google.android.material.drawable.DrawableUtils) */
 public final class DrawableUtils {
 
     /** <init>()V */

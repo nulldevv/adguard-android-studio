@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ext;
 
-/** com.fasterxml.jackson.databind.ext.CoreXMLSerializers$XMLGregorianCalendarSerializer */
+/** CoreXMLSerializers.java (com.fasterxml.jackson.databind.ext.CoreXMLSerializers$XMLGregorianCalendarSerializer) */
 public final class CoreXMLSerializers$XMLGregorianCalendarSerializer {
     /** Lcom/fasterxml/jackson/databind/ext/CoreXMLSerializers$XMLGregorianCalendarSerializer; */
     public static Object instance;

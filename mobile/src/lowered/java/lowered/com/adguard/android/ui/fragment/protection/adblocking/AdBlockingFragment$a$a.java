@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a */
+/** AdBlockingFragment.kt (com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a) */
 public final class AdBlockingFragment$a$a {
     /** LX4/a; */
     public Object e;
@@ -15,7 +15,7 @@ public final class AdBlockingFragment$a$a {
         ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a) self).j = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,15 +28,15 @@ public final class AdBlockingFragment$a$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a) self).e;
                     iA3 = api.e.e.d;
                     i0 = api.e.e.e;
-                    api.X4.b.i(arg2, arg1, iA3, i0);
+                    api.X4.ViewColorStrategyExtensions.i(arg2, arg1, iA3, i0);
                     iA1 = api.e.l.u0;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) arg2).setMiddleTitle(iA1);
                     iA1 = api.e.l.p0;
@@ -61,7 +61,7 @@ public final class AdBlockingFragment$a$a {
                     ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a$a) arg3).$init(o0);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) arg2).w(iA1, arg3);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a) self).e;
-                    api.X4.b.h(arg2, arg1);
+                    api.X4.ViewColorStrategyExtensions.h(arg2, arg1);
                     return;
             }
         }
@@ -69,11 +69,11 @@ public final class AdBlockingFragment$a$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$a$a) self).a(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

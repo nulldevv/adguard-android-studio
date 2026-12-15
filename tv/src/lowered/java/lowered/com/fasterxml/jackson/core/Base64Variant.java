@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.Base64Variant */
+/** Base64Variant.java (com.fasterxml.jackson.core.Base64Variant) */
 public final class Base64Variant {
     public static final int BASE64_VALUE_INVALID = -1;
     public static final int BASE64_VALUE_PADDING = -2;

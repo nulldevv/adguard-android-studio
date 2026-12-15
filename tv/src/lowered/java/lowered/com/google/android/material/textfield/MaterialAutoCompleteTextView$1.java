@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.MaterialAutoCompleteTextView$1 */
+/** MaterialAutoCompleteTextView.java (com.google.android.material.textfield.MaterialAutoCompleteTextView$1) */
 public final class MaterialAutoCompleteTextView$1 {
     /** Lcom/google/android/material/textfield/MaterialAutoCompleteTextView; */
     public Object this$0;

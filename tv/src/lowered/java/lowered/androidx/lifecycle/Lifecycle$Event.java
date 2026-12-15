@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.Lifecycle$Event */
+/** Lifecycle.kt (androidx.lifecycle.Lifecycle$Event) */
 public final class Lifecycle$Event {
     /** [Landroidx/lifecycle/Lifecycle$Event; */
     public static Object[] $VALUES;

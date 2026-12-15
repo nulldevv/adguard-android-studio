@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.LiveData */
+/** LiveData.java (androidx.lifecycle.LiveData) */
 public final class LiveData {
     /** Ljava/lang/Object; */
     public static Object NOT_SET;

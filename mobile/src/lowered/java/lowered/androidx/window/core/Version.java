@@ -1,6 +1,6 @@
 package lowered.androidx.window.core;
 
-/** androidx.window.core.Version */
+/** Version.kt (androidx.window.core.Version) */
 public final class Version {
     /** Landroidx/window/core/Version; */
     public static Object CURRENT;
@@ -14,7 +14,7 @@ public final class Version {
     public static Object VERSION_1_0;
     public static final String VERSION_PATTERN_STRING = "(\\d+)(?:\\.(\\d+))(?:\\.(\\d+))(?:-(.+))?";
     /** Le7/g; */
-    public Object bigInteger$delegate;
+    public Object bigInteger;
     public String description;
     public int major;
     public int minor;
@@ -47,17 +47,17 @@ public final class Version {
     }
 
     /** <init>(IIILjava/lang/String;)V */
-    public static void initialize(Object self, int arg1, int arg2, int arg3, Object arg4) throws Throwable {
+    public static void initialize(Object self, int major, int minor, int patch, Object description) throws Throwable {
         Object oA1 = null;
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.window.core.Version) self).major = arg1;
-        ((api.androidx.window.core.Version) self).minor = arg2;
-        ((api.androidx.window.core.Version) self).patch = arg3;
-        ((api.androidx.window.core.Version) self).description = arg4;
+        ((api.androidx.window.core.Version) self).major = major;
+        ((api.androidx.window.core.Version) self).minor = minor;
+        ((api.androidx.window.core.Version) self).patch = patch;
+        ((api.androidx.window.core.Version) self).description = description;
         oA1 = api.androidx.window.core.Version$bigInteger$2.$allocate();
         ((api.androidx.window.core.Version$bigInteger$2) oA1).$init(self);
         oA1 = api.e7.h.b(oA1);
-        ((api.androidx.window.core.Version) self).bigInteger$delegate = oA1;
+        ((api.androidx.window.core.Version) self).bigInteger = oA1;
         return;
     }
 
@@ -98,10 +98,10 @@ public final class Version {
     /** getBigInteger()Ljava/math/BigInteger; */
     public static Object getBigInteger(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.androidx.window.core.Version) self).bigInteger$delegate;
-        o0 = ((api.e7.g) o0).getValue();
+        o0 = ((api.androidx.window.core.Version) self).bigInteger;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
         o1 = "<get-bigInteger>(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o0 = bridge.Runtime.cast(o0, api.java.math.BigInteger.class);
         return o0;
     }
@@ -115,14 +115,14 @@ public final class Version {
     }
 
     /** compareTo(Landroidx/window/core/Version;)I */
-    public static int compareTo(Object self, Object arg1) throws Throwable {
+    public static int compareTo(Object self, Object other) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "other";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(other, o0);
         o0 = ((api.androidx.window.core.Version) self).getBigInteger();
-        arg1 = ((api.androidx.window.core.Version) arg1).getBigInteger();
-        iA1 = ((api.java.math.BigInteger) o0).compareTo(arg1);
+        other = ((api.androidx.window.core.Version) other).getBigInteger();
+        iA1 = ((api.java.math.BigInteger) o0).compareTo(other);
         return iA1;
     }
 
@@ -135,14 +135,14 @@ public final class Version {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.androidx.window.core.Version ? 1 : 0);
+                    i0 = (other instanceof api.androidx.window.core.Version ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 != 0) { block = 2; continue; }
@@ -150,16 +150,16 @@ public final class Version {
                     return i1;
                 case 2:
                     i0 = ((api.androidx.window.core.Version) self).major;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.window.core.Version.class);
-                    i2 = ((api.androidx.window.core.Version) arg1).major;
+                    other = bridge.Runtime.cast(other, api.androidx.window.core.Version.class);
+                    i2 = ((api.androidx.window.core.Version) other).major;
                     if (i0 != i2) { block = 6; continue; }
                 case 3:
                     i0 = ((api.androidx.window.core.Version) self).minor;
-                    i2 = ((api.androidx.window.core.Version) arg1).minor;
+                    i2 = ((api.androidx.window.core.Version) other).minor;
                     if (i0 != i2) { block = 6; continue; }
                 case 4:
                     i0 = ((api.androidx.window.core.Version) self).patch;
-                    iA1 = ((api.androidx.window.core.Version) arg1).patch;
+                    iA1 = ((api.androidx.window.core.Version) other).patch;
                     if (i0 != iA1) { block = 6; continue; }
                 case 5:
                     i1 = 1;
@@ -227,7 +227,7 @@ public final class Version {
                 case 1:
                     o0 = "-";
                     o1 = ((api.androidx.window.core.Version) self).description;
-                    o0 = api.kotlin.jvm.internal.p.p(o0, o1);
+                    o0 = api.kotlin.jvm.internal.Intrinsics.p(o0, o1);
                     block = 3; continue;
                 case 2:
                     o0 = "";

@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g */
+/** SecurityCertificateFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) */
 public final class SecurityCertificateFragment$g {
-    public int g;
-    public int h;
+    public int title;
+    public int summary;
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment; */
     public Object i;
 
@@ -27,23 +27,23 @@ public final class SecurityCertificateFragment$g {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).h = arg3;
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).title = arg2;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).summary = arg3;
         return;
     }
 
     /** i()I */
-    public static int i(Object self) throws Throwable {
+    public static int getSummary(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).h;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).summary;
         return i0;
     }
 
     /** j()I */
-    public static int j(Object self) throws Throwable {
+    public static int getTitle(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).g;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) self).title;
         return i0;
     }
 }

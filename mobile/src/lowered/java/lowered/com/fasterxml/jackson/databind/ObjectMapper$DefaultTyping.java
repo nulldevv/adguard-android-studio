@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.ObjectMapper$DefaultTyping */
+/** ObjectMapper.java (com.fasterxml.jackson.databind.ObjectMapper$DefaultTyping) */
 public final class ObjectMapper$DefaultTyping {
     /** [Lcom/fasterxml/jackson/databind/ObjectMapper$DefaultTyping; */
     public static Object[] $VALUES;

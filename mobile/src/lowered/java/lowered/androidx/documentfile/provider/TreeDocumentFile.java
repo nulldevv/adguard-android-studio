@@ -1,6 +1,6 @@
 package lowered.androidx.documentfile.provider;
 
-/** androidx.documentfile.provider.TreeDocumentFile */
+/** TreeDocumentFile.java (androidx.documentfile.provider.TreeDocumentFile) */
 public final class TreeDocumentFile {
     /** Landroid/content/Context; */
     public Object mContext;
@@ -337,7 +337,7 @@ public final class TreeDocumentFile {
                         ((api.java.lang.StringBuilder) o3).append(o4);
                         ((api.java.lang.StringBuilder) o3).append$2(o1);
                         o1 = ((api.java.lang.StringBuilder) o3).$toString();
-                        api.io.sentry.android.core.w0.f(o2, o1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;

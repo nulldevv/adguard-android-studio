@@ -1,6 +1,6 @@
 package lowered.androidx.collection;
 
-/** androidx.collection.ArrayMapKt */
+/** ArrayMap.kt (androidx.collection.ArrayMapKt) */
 public final class ArrayMapKt {
 
     /** arrayMapOf()Landroidx/collection/ArrayMap; */
@@ -12,7 +12,7 @@ public final class ArrayMapKt {
     }
 
     /** arrayMapOf([Lm6/n;)Landroidx/collection/ArrayMap; */
-    public static Object arrayMapOf$2(Object arg1) throws Throwable {
+    public static Object arrayMapOf2(Object pairs) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -20,19 +20,19 @@ public final class ArrayMapKt {
             switch (block) {
                 case 0:
                     o0 = "pairs";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(pairs, o0);
                     o0 = api.androidx.collection.ArrayMap.$allocate();
-                    i1 = java.lang.reflect.Array.getLength(arg1);
+                    i1 = java.lang.reflect.Array.getLength(pairs);
                     ((api.androidx.collection.ArrayMap) o0).$init(i1);
-                    i1 = java.lang.reflect.Array.getLength(arg1);
+                    i1 = java.lang.reflect.Array.getLength(pairs);
                     i2 = 0;
                     o2 = null;
                 case 1:
                     if (i2 >= i1) { block = 3; continue; }
                 case 2:
-                    o3 = ((Object[]) arg1)[i2];
-                    o4 = ((api.m6.n) o3).c();
-                    o3 = ((api.m6.n) o3).d();
+                    o3 = ((Object[]) pairs)[i2];
+                    o4 = ((api.m6.Tuples$n) o3).c();
+                    o3 = ((api.m6.Tuples$n) o3).d();
                     ((api.java.util.Map) o0).put(o4, o3);
                     i2 = i2 + 1;
                     block = 1; continue;

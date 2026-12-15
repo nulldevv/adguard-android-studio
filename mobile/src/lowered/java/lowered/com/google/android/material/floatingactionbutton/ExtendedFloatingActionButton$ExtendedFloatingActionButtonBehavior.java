@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior */
+/** ExtendedFloatingActionButton.java (com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior) */
 public final class ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior {
     public static final boolean AUTO_HIDE_DEFAULT = false;
     public static final boolean AUTO_SHRINK_DEFAULT = true;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.DefaultIndenter */
+/** DefaultIndenter.java (com.fasterxml.jackson.core.util.DefaultIndenter) */
 public final class DefaultIndenter {
     public static final int INDENT_LEVELS = 16;
     /** Lcom/fasterxml/jackson/core/util/DefaultIndenter; */

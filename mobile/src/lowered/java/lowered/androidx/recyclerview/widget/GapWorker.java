@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.GapWorker */
+/** GapWorker.java (androidx.recyclerview.widget.GapWorker) */
 public final class GapWorker {
     /** Ljava/lang/ThreadLocal; */
     public static Object sGapWorker;

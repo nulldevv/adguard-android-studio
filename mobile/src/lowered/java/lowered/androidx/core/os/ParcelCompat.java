@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.ParcelCompat */
+/** ParcelCompat.java (androidx.core.os.ParcelCompat) */
 public final class ParcelCompat {
 
     /** <init>()V */

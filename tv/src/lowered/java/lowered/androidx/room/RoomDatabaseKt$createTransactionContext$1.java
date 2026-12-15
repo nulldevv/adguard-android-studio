@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomDatabaseKt$createTransactionContext$1 */
+/** RoomDatabaseExt.kt (androidx.room.RoomDatabaseKt$createTransactionContext$1) */
 public final class RoomDatabaseKt$createTransactionContext$1 {
     /** Ljava/lang/Object; */
     public Object L$0;
@@ -12,7 +12,7 @@ public final class RoomDatabaseKt$createTransactionContext$1 {
 
     /** <init>(Lr6/d;)V */
     public static void initialize(Object self, Object arg1) throws Throwable {
-        ((api.t6.d) self).$init(arg1);
+        ((api.t6.ContinuationImpl$d) self).$init(arg1);
         return;
     }
 

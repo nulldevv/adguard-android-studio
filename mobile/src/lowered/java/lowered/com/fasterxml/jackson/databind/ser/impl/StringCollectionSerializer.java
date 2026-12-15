@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.StringCollectionSerializer */
+/** StringCollectionSerializer.java (com.fasterxml.jackson.databind.ser.impl.StringCollectionSerializer) */
 public final class StringCollectionSerializer {
     /** Lcom/fasterxml/jackson/databind/ser/impl/StringCollectionSerializer; */
     public static Object instance;

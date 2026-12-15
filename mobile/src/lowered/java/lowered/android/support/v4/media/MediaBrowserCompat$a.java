@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.MediaBrowserCompat$a */
+/** MediaBrowserCompat.java (android.support.v4.media.MediaBrowserCompat$a) */
 public final class MediaBrowserCompat$a {
     /** Ljava/lang/ref/WeakReference; */
     public Object a;
@@ -89,7 +89,7 @@ public final class MediaBrowserCompat$a {
                         i3 = ((api.android.os.Message) arg1).arg1;
                         ((api.java.lang.StringBuilder) o1).append(i3);
                         o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                        api.io.sentry.android.core.w0.f(o0, o1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                         block = 16; continue;
                     } catch (caught.api.android.os.BadParcelableException error) {
                         caughtError = error;
@@ -140,7 +140,7 @@ public final class MediaBrowserCompat$a {
                     block = 16; continue;
                 case 14:
                     o1 = "Could not unparcel the data.";
-                    api.io.sentry.android.core.w0.d(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, o1);
                     iA1 = ((api.android.os.Message) arg1).what;
                     if (iA1 != i10) { block = 16; continue; }
                 case 15:

@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.LocaleListCompatWrapper */
+/** LocaleListCompatWrapper.java (androidx.core.os.LocaleListCompatWrapper) */
 public final class LocaleListCompatWrapper {
     /** Ljava/util/Locale; */
     public static Object EN_LATN;

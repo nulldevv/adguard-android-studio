@@ -1,6 +1,6 @@
 package lowered.androidx.core.provider;
 
-/** androidx.core.provider.FontRequestWorker$4 */
+/** FontRequestWorker.java (androidx.core.provider.FontRequestWorker$4) */
 public final class FontRequestWorker$4 {
     public String val$id;
 

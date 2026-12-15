@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.MediaMetadataCompat */
+/** MediaMetadataCompat.java (android.support.v4.media.MediaMetadataCompat) */
 public final class MediaMetadataCompat {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

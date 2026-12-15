@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.MigrationSplashActivity$d */
+/** MigrationSplashActivity.kt (com.adguard.android.ui.activity.MigrationSplashActivity$d) */
 public final class MigrationSplashActivity$d {
     /** Lcom/adguard/android/ui/activity/MigrationSplashActivity; */
     public Object e;
@@ -10,14 +10,14 @@ public final class MigrationSplashActivity$d {
         int iA1 = 0;
         ((api.com.adguard.android.ui.activity.MigrationSplashActivity$d) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.activity.MigrationSplashActivity$d) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -33,7 +33,7 @@ public final class MigrationSplashActivity$d {
                     o0 = null;
                     i1 = 1;
                     o2 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o2);
                     arg1 = ((api.com.adguard.android.ui.activity.MigrationSplashActivity$d) self).e;
                     arg1 = api.com.adguard.android.ui.activity.MigrationSplashActivity.u(arg1);
                     if (arg1 == null) { block = 2; continue; }
@@ -63,7 +63,7 @@ public final class MigrationSplashActivity$d {
                     o2 = ((api.android.content.Context) o2).getString(i3);
                     ((api.android.widget.TextView) arg1).setText(o2);
                 case 8:
-                    o3 = api.h5.a.a;
+                    o3 = api.h5.Animation.a;
                     arg1 = ((api.com.adguard.android.ui.activity.MigrationSplashActivity$d) self).e;
                     arg1 = api.com.adguard.android.ui.activity.MigrationSplashActivity.w(arg1);
                     o4 = new api.android.view.View[i1];
@@ -81,7 +81,7 @@ public final class MigrationSplashActivity$d {
                     o7 = null;
                     i8 = 0;
                     o8 = null;
-                    api.h5.a.r(o3, o4, i5, o6, i7, o8, i9, o10);
+                    api.h5.Animation.r(o3, o4, i5, o6, i7, o8, i9, o10);
                     return;
             }
         }

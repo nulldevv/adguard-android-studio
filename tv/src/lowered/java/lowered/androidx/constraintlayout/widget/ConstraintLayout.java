@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintLayout */
+/** ConstraintLayout.java (androidx.constraintlayout.widget.ConstraintLayout) */
 public final class ConstraintLayout {
     public static final boolean DEBUG = false;
     public static final boolean DEBUG_DRAW_CONSTRAINTS = false;

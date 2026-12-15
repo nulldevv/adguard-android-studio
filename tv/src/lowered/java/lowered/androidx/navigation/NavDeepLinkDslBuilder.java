@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDeepLinkDslBuilder */
+/** NavDeepLinkDslBuilder.kt (androidx.navigation.NavDeepLinkDslBuilder) */
 public final class NavDeepLinkDslBuilder {
     public String action;
     /** Landroidx/navigation/NavDeepLink$Builder; */
@@ -19,7 +19,7 @@ public final class NavDeepLinkDslBuilder {
     }
 
     /** build$navigation_common_release()Landroidx/navigation/NavDeepLink; */
-    public static Object build$navigation_common_release(Object self) throws Throwable {
+    public static Object build(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int block = 0;
         for (;;) {

@@ -46,7 +46,7 @@ public final class OnMarkerEvaluator {
                 case 4:
                     o2 = ((api.java.util.Iterator) o1).next();
                     o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
-                    i2 = ((api.r8.f) arg1).contains(o2);
+                    i2 = ((api.r8.Marker) arg1).contains(o2);
                     if (i2 == 0) { block = 3; continue; }
                 case 5:
                     iA1 = 1;

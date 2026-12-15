@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.DeveloperToolsFragment$l */
+/** DeveloperToolsFragment.kt (com.adguard.android.ui.fragment.preferences.DeveloperToolsFragment$l) */
 public final class DeveloperToolsFragment$l {
     /** Lcom/adguard/android/ui/fragment/preferences/DeveloperToolsFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class DeveloperToolsFragment$l {
         ((api.com.adguard.android.ui.fragment.preferences.DeveloperToolsFragment$l) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class DeveloperToolsFragment$l {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.DeveloperToolsFragment$l) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -32,9 +32,9 @@ public final class DeveloperToolsFragment$l {
         o2 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o2).$init();
         o3 = "user_filter_mode";
-        o4 = api.X2.a.DnsFilter;
+        o4 = api.X2.UserFilterType.DnsFilter;
         ((api.android.os.Bundle) o2).putSerializable(o3, o4);
-        o3 = api.e7.E.a;
+        o3 = api.e7.Unit.a;
         api.com.adguard.android.ui.fragment.preferences.DeveloperToolsFragment.H(o0, i1, o2);
         return;
     }

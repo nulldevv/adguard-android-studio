@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.LifecycleDispatcher */
+/** LifecycleDispatcher.kt (androidx.lifecycle.LifecycleDispatcher) */
 public final class LifecycleDispatcher {
     /** Landroidx/lifecycle/LifecycleDispatcher; */
     public static Object INSTANCE;
@@ -29,7 +29,7 @@ public final class LifecycleDispatcher {
     }
 
     /** init(Landroid/content/Context;)V */
-    public static void init(Object arg1) throws Throwable {
+    public static void init(Object context) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -37,7 +37,7 @@ public final class LifecycleDispatcher {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     o0 = api.androidx.lifecycle.LifecycleDispatcher.initialized;
                     i1 = 1;
                     i0 = ((api.java.util.concurrent.atomic.AtomicBoolean) o0).getAndSet(i1);
@@ -45,13 +45,13 @@ public final class LifecycleDispatcher {
                 case 1:
                     return;
                 case 2:
-                    arg1 = ((api.android.content.Context) arg1).getApplicationContext();
+                    context = ((api.android.content.Context) context).getApplicationContext();
                     o0 = "null cannot be cast to non-null type android.app.Application";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.android.app.Application.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(context, o0);
+                    context = bridge.Runtime.cast(context, api.android.app.Application.class);
                     o0 = api.androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback.$allocate();
                     ((api.androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback) o0).$init();
-                    ((api.android.app.Application) arg1).registerActivityLifecycleCallbacks(o0);
+                    ((api.android.app.Application) context).registerActivityLifecycleCallbacks(o0);
                     return;
             }
         }

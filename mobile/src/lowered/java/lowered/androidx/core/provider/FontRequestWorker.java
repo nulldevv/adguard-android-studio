@@ -1,6 +1,6 @@
 package lowered.androidx.core.provider;
 
-/** androidx.core.provider.FontRequestWorker */
+/** FontRequestWorker.java (androidx.core.provider.FontRequestWorker) */
 public final class FontRequestWorker {
     /** Ljava/util/concurrent/ExecutorService; */
     public static Object DEFAULT_EXECUTOR_SERVICE;

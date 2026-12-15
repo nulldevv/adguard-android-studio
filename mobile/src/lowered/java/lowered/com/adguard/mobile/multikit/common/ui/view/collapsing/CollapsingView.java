@@ -1,36 +1,36 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.collapsing;
 
-/** com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView */
+/** CollapsingView.kt (com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) */
 public final class CollapsingView {
     /** Ljava/util/HashMap; */
-    public Object e;
+    public Object views;
     /** Lcom/google/android/material/appbar/CollapsingToolbarLayout; */
-    public Object i;
+    public Object collapsingToolbarLayout;
     /** Landroidx/appcompat/widget/Toolbar; */
-    public Object j;
-    public int k;
-    public float l;
+    public Object toolbar;
+    public int toolbarVerticalAlign;
+    public float parallaxMultiplier;
     /** Landroid/widget/FrameLayout; */
-    public Object m;
+    public Object expandedStateWrapper;
     /** Landroid/widget/FrameLayout; */
-    public Object n;
+    public Object collapsedStateWrapper;
     /** Ljava/lang/Integer; */
-    public Object o;
+    public Object scrollFlags;
     /** Ljava/lang/Integer; */
-    public Object p;
+    public Object defaultScrollFlags;
     /** Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView$FadeStrategy; */
-    public Object q;
-    public int r;
-    public int s;
+    public Object fadeAnimationStrategy;
+    public int expandedStateLayoutId;
+    public int collapsedStateLayoutId;
     /** Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView$b; */
-    public Object t;
+    public Object offsetListener;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -46,28 +46,28 @@ public final class CollapsingView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.com.google.android.material.appbar.AppBarLayout) self).$init(arg1, arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.com.google.android.material.appbar.AppBarLayout) self).$init(context, attrs, defStyleAttr);
         o0 = api.java.util.HashMap.$allocate();
         ((api.java.util.HashMap) o0).$init();
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).e = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).views = o0;
         i0 = 48;
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).k = i0;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).toolbarVerticalAlign = i0;
         o0 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$FadeStrategy.FadeInFadeOut;
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).q = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).fadeAnimationStrategy = o0;
         o0 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o0).$init();
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t = o0;
-        o0 = api.android.view.LayoutInflater.from(arg1);
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener = o0;
+        o0 = api.android.view.LayoutInflater.from(context);
         i1 = api.i3.g.I;
         ((api.android.view.LayoutInflater) o0).inflate(i1, self);
         ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).p();
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).k(arg1, arg2, arg3, arg4);
-        api.kotlin.jvm.internal.p.d(o0);
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).k(context, attrs, defStyleAttr, defStyleRes);
+        api.kotlin.jvm.internal.Intrinsics.d(o0);
         ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).n(o0);
         ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).q();
         return;
@@ -107,38 +107,38 @@ public final class CollapsingView {
 
     /** c(Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView;I)V */
     public static void c(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).s = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).collapsedStateLayoutId = arg2;
         return;
     }
 
     /** d(Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView;I)V */
     public static void d(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).r = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).expandedStateLayoutId = arg2;
         return;
     }
 
     /** e(Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView;Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView$FadeStrategy;)V */
     public static void e(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).q = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).fadeAnimationStrategy = arg2;
         return;
     }
 
     /** f(Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView;F)V */
     public static void f(Object arg1, float arg2) throws Throwable {
         int bits1 = Float.floatToRawIntBits(arg2);
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).l = Float.intBitsToFloat(bits1);
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).parallaxMultiplier = Float.intBitsToFloat(bits1);
         return;
     }
 
     /** g(Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView;Ljava/lang/Integer;)V */
     public static void g(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).o = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).scrollFlags = arg2;
         return;
     }
 
     /** h(Lcom/adguard/mobile/multikit/common/ui/view/collapsing/CollapsingView;I)V */
     public static void h(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).k = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) arg1).toolbarVerticalAlign = arg2;
         return;
     }
 
@@ -150,7 +150,7 @@ public final class CollapsingView {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).expandedStateWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     i0 = Float.floatToRawIntBits(((api.android.view.View) o0).getY());
@@ -166,7 +166,7 @@ public final class CollapsingView {
     }
 
     /** i(Ljava/util/Map;Ljava/util/Map;)V */
-    public static void i(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void i(Object self, Object collapsingViewsStrategies, Object expandedViewsStrategies) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, iA2 = 0;
         int block = 0;
@@ -174,13 +174,13 @@ public final class CollapsingView {
             switch (block) {
                 case 0:
                     o0 = "collapsingViewsStrategies";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(collapsingViewsStrategies, o0);
                     o0 = "expandedViewsStrategies";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    arg1 = ((api.java.util.Map) arg1).entrySet();
-                    arg1 = ((api.java.util.Set) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(expandedViewsStrategies, o0);
+                    collapsingViewsStrategies = ((api.java.util.Map) collapsingViewsStrategies).entrySet();
+                    collapsingViewsStrategies = ((api.java.util.Set) collapsingViewsStrategies).iterator();
                 case 1:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) collapsingViewsStrategies).hasNext();
                     i1 = 1;
                     i2 = 0;
                     o2 = null;
@@ -189,7 +189,7 @@ public final class CollapsingView {
                     i5 = 10;
                     if (i0 == 0) { block = 13; continue; }
                 case 2:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) collapsingViewsStrategies).next();
                     o0 = bridge.Runtime.cast(o0, api.java.util.Map$Entry.class);
                     o6 = ((api.java.util.Map$Entry) o0).getKey();
                     o6 = bridge.Runtime.cast(o6, api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$FadeStrategy.class);
@@ -204,7 +204,7 @@ public final class CollapsingView {
                 case 4:
                     block = 1; continue;
                 case 5:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
                     o3 = api.f7.q.m();
                     o4 = api.java.util.ArrayList.$allocate();
                     i5 = api.f7.q.x(o0, i5);
@@ -226,7 +226,7 @@ public final class CollapsingView {
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o1).a(o0);
                     block = 1; continue;
                 case 9:
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
                     o3 = api.f7.q.m();
                     o4 = api.java.util.ArrayList.$allocate();
                     i5 = api.f7.q.x(o0, i5);
@@ -248,18 +248,18 @@ public final class CollapsingView {
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o2).a(o0);
                     block = 1; continue;
                 case 13:
-                    arg1 = ((api.java.util.Map) arg2).entrySet();
-                    arg1 = ((api.java.util.Set) arg1).iterator();
+                    collapsingViewsStrategies = ((api.java.util.Map) expandedViewsStrategies).entrySet();
+                    collapsingViewsStrategies = ((api.java.util.Set) collapsingViewsStrategies).iterator();
                 case 14:
-                    iA2 = ((api.java.util.Iterator) arg1).hasNext();
+                    iA2 = ((api.java.util.Iterator) collapsingViewsStrategies).hasNext();
                     if (iA2 == 0) { block = 26; continue; }
                 case 15:
-                    arg2 = ((api.java.util.Iterator) arg1).next();
-                    arg2 = bridge.Runtime.cast(arg2, api.java.util.Map$Entry.class);
-                    o0 = ((api.java.util.Map$Entry) arg2).getKey();
+                    expandedViewsStrategies = ((api.java.util.Iterator) collapsingViewsStrategies).next();
+                    expandedViewsStrategies = bridge.Runtime.cast(expandedViewsStrategies, api.java.util.Map$Entry.class);
+                    o0 = ((api.java.util.Map$Entry) expandedViewsStrategies).getKey();
                     o0 = bridge.Runtime.cast(o0, api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$FadeStrategy.class);
-                    arg2 = ((api.java.util.Map$Entry) arg2).getValue();
-                    arg2 = bridge.Runtime.cast(arg2, api.java.util.List.class);
+                    expandedViewsStrategies = ((api.java.util.Map$Entry) expandedViewsStrategies).getValue();
+                    expandedViewsStrategies = bridge.Runtime.cast(expandedViewsStrategies, api.java.util.List.class);
                     o6 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$c.a;
                     i0 = ((api.java.lang.Enum) o0).ordinal();
                     i0 = ((int[]) o6)[i0];
@@ -269,47 +269,47 @@ public final class CollapsingView {
                 case 17:
                     block = 14; continue;
                 case 18:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
                     o6 = api.java.util.ArrayList.$allocate();
-                    i7 = api.f7.q.x(arg2, i5);
+                    i7 = api.f7.q.x(expandedViewsStrategies, i5);
                     ((api.java.util.ArrayList) o6).$init(i7);
-                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                    expandedViewsStrategies = ((api.java.lang.Iterable) expandedViewsStrategies).iterator();
                 case 19:
-                    i7 = ((api.java.util.Iterator) arg2).hasNext();
+                    i7 = ((api.java.util.Iterator) expandedViewsStrategies).hasNext();
                     if (i7 == 0) { block = 21; continue; }
                 case 20:
-                    o7 = ((api.java.util.Iterator) arg2).next();
+                    o7 = ((api.java.util.Iterator) expandedViewsStrategies).next();
                     o7 = bridge.Runtime.cast(o7, api.java.lang.Number.class);
                     i7 = ((api.java.lang.Number) o7).intValue();
                     o7 = ((api.android.view.View) self).findViewById(i7);
                     ((api.java.util.Collection) o6).add(o7);
                     block = 19; continue;
                 case 21:
-                    arg2 = api.f7.q.m();
+                    expandedViewsStrategies = api.f7.q.m();
                     o7 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a.$allocate();
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) o7).$init(o6, arg2, i2);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) o7).$init(o6, expandedViewsStrategies, i2);
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o0).a(o7);
                     block = 14; continue;
                 case 22:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
                     o6 = api.java.util.ArrayList.$allocate();
-                    i7 = api.f7.q.x(arg2, i5);
+                    i7 = api.f7.q.x(expandedViewsStrategies, i5);
                     ((api.java.util.ArrayList) o6).$init(i7);
-                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                    expandedViewsStrategies = ((api.java.lang.Iterable) expandedViewsStrategies).iterator();
                 case 23:
-                    i7 = ((api.java.util.Iterator) arg2).hasNext();
+                    i7 = ((api.java.util.Iterator) expandedViewsStrategies).hasNext();
                     if (i7 == 0) { block = 25; continue; }
                 case 24:
-                    o7 = ((api.java.util.Iterator) arg2).next();
+                    o7 = ((api.java.util.Iterator) expandedViewsStrategies).next();
                     o7 = bridge.Runtime.cast(o7, api.java.lang.Number.class);
                     i7 = ((api.java.lang.Number) o7).intValue();
                     o7 = ((api.android.view.View) self).findViewById(i7);
                     ((api.java.util.Collection) o6).add(o7);
                     block = 23; continue;
                 case 25:
-                    arg2 = api.f7.q.m();
+                    expandedViewsStrategies = api.f7.q.m();
                     o7 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a.$allocate();
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) o7).$init(o6, arg2, i1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) o7).$init(o6, expandedViewsStrategies, i1);
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o0).a(o7);
                     block = 14; continue;
                 case 26:
@@ -319,34 +319,34 @@ public final class CollapsingView {
     }
 
     /** j(Lkotlin/jvm/functions/Function2;)V */
-    public static void j(Object self, Object arg1) throws Throwable {
+    public static void j(Object self, Object listener) throws Throwable {
         Object o0 = null;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
-        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o0).a(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
+        ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o0).a(listener);
         return;
     }
 
     /** k(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void k(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void k(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o5 = null;
         int i3 = 0, i4 = 0;
         o2 = api.i3.j.J;
         o0 = "CollapsingView";
-        api.kotlin.jvm.internal.p.f(o2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(o2, o0);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$d.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$d) o5).$init(self);
-        o0 = arg1;
-        o1 = arg2;
-        i3 = arg3;
-        i4 = arg4;
-        api.y3.j.d(o0, o1, o2, i3, i4, o5);
+        o0 = context;
+        o1 = attrs;
+        i3 = defStyleAttr;
+        i4 = defStyleRes;
+        api.y3.ResourceExtensions.d(o0, o1, o2, i3, i4, o5);
         return;
     }
 
     /** l(Landroid/view/LayoutInflater;I)V */
-    public static void l(Object self, Object arg1, int arg2) throws Throwable {
+    public static void l(Object self, Object inflater, int layoutId) throws Throwable {
         Object o0 = null, oA2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -355,21 +355,21 @@ public final class CollapsingView {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    arg1 = ((api.android.view.LayoutInflater) arg1).inflate(arg2, o0);
+                    inflater = ((api.android.view.LayoutInflater) inflater).inflate(layoutId, o0);
                     oA2 = api.com.google.android.material.appbar.AppBarLayout$LayoutParams.$allocate();
                     i0 = -1;
                     i1 = -2;
                     ((api.com.google.android.material.appbar.AppBarLayout$LayoutParams) oA2).$init(i0, i1);
-                    ((api.android.view.View) arg1).setLayoutParams(oA2);
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).n;
+                    ((api.android.view.View) inflater).setLayoutParams(oA2);
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsedStateWrapper;
                     if (oA2 == null) { block = 2; continue; }
                 case 1:
-                    ((api.android.view.ViewGroup) oA2).addView(arg1);
+                    ((api.android.view.ViewGroup) oA2).addView(inflater);
                 case 2:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).j;
-                    if (arg1 == null) { block = 4; continue; }
+                    inflater = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).toolbar;
+                    if (inflater == null) { block = 4; continue; }
                 case 3:
-                    ((api.android.view.View) arg1).requestLayout();
+                    ((api.android.view.View) inflater).requestLayout();
                 case 4:
                     return;
             }
@@ -377,7 +377,7 @@ public final class CollapsingView {
     }
 
     /** m(Landroid/view/LayoutInflater;I)V */
-    public static void m(Object self, Object arg1, int arg2) throws Throwable {
+    public static void m(Object self, Object inflater, int layoutId) throws Throwable {
         Object o0 = null, o1 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -386,21 +386,21 @@ public final class CollapsingView {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    arg1 = ((api.android.view.LayoutInflater) arg1).inflate(arg2, o0);
+                    inflater = ((api.android.view.LayoutInflater) inflater).inflate(layoutId, o0);
                     oA2 = api.com.google.android.material.appbar.AppBarLayout$LayoutParams.$allocate();
                     i1 = -1;
                     i2 = -2;
                     ((api.com.google.android.material.appbar.AppBarLayout$LayoutParams) oA2).$init(i1, i2);
-                    ((api.android.view.View) arg1).setLayoutParams(oA2);
-                    arg2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).l);
+                    ((api.android.view.View) inflater).setLayoutParams(oA2);
+                    layoutId = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).parallaxMultiplier);
                     i1 = 0;
                     o1 = null;
-                    arg2 = bridge.Runtime.cmpg(Float.intBitsToFloat(arg2), Float.intBitsToFloat(i1));
-                    if (arg2 != 0) { block = 2; continue; }
+                    layoutId = bridge.Runtime.cmpg(Float.intBitsToFloat(layoutId), Float.intBitsToFloat(i1));
+                    if (layoutId != 0) { block = 2; continue; }
                 case 1:
                     block = 10; continue;
                 case 2:
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).expandedStateWrapper;
                     if (oA2 == null) { block = 4; continue; }
                 case 3:
                     oA2 = ((api.android.view.View) oA2).getLayoutParams();
@@ -418,13 +418,13 @@ public final class CollapsingView {
                 case 8:
                     block = 10; continue;
                 case 9:
-                    arg2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).l);
-                    ((api.com.google.android.material.appbar.CollapsingToolbarLayout$LayoutParams) o0).setParallaxMultiplier(Float.intBitsToFloat(arg2));
+                    layoutId = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).parallaxMultiplier);
+                    ((api.com.google.android.material.appbar.CollapsingToolbarLayout$LayoutParams) o0).setParallaxMultiplier(Float.intBitsToFloat(layoutId));
                 case 10:
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).expandedStateWrapper;
                     if (oA2 == null) { block = 12; continue; }
                 case 11:
-                    ((api.android.view.ViewGroup) oA2).addView(arg1);
+                    ((api.android.view.ViewGroup) oA2).addView(inflater);
                 case 12:
                     return;
             }
@@ -432,7 +432,7 @@ public final class CollapsingView {
     }
 
     /** n(Landroid/view/LayoutInflater;)V */
-    public static void n(Object self, Object arg1) throws Throwable {
+    public static void n(Object self, Object inflater) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -442,7 +442,7 @@ public final class CollapsingView {
                     i0 = api.i3.f.g;
                     o0 = ((api.android.view.View) self).findViewById(i0);
                     o0 = bridge.Runtime.cast(o0, api.com.google.android.material.appbar.CollapsingToolbarLayout.class);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).i = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsingToolbarLayout = o0;
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
@@ -468,15 +468,15 @@ public final class CollapsingView {
                 case 8:
                     o0 = o1;
                 case 9:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).p = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).defaultScrollFlags = o0;
                     i0 = api.i3.f.p;
                     o0 = ((api.android.view.View) self).findViewById(i0);
                     o0 = bridge.Runtime.cast(o0, api.android.widget.FrameLayout.class);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).expandedStateWrapper = o0;
                     i0 = api.i3.f.f;
                     o0 = ((api.android.view.View) self).findViewById(i0);
                     o0 = bridge.Runtime.cast(o0, api.android.widget.FrameLayout.class);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).n = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsedStateWrapper = o0;
                     i0 = api.i3.f.d0;
                     o0 = ((api.android.view.View) self).findViewById(i0);
                     o0 = bridge.Runtime.cast(o0, api.androidx.appcompat.widget.Toolbar.class);
@@ -493,32 +493,32 @@ public final class CollapsingView {
                 case 13:
                     block = 15; continue;
                 case 14:
-                    i2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).k;
+                    i2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).toolbarVerticalAlign;
                     ((api.android.widget.FrameLayout$LayoutParams) o1).gravity = i2;
                 case 15:
                     o1 = o0;
                 case 16:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).j = o1;
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).r;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m(arg1, i0);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).s;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).l(arg1, i0);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).n;
-                    if (arg1 == null) { block = 21; continue; }
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).toolbar = o1;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).expandedStateLayoutId;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m(inflater, i0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsedStateLayoutId;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).l(inflater, i0);
+                    inflater = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsedStateWrapper;
+                    if (inflater == null) { block = 21; continue; }
                 case 17:
-                    i0 = ((api.android.view.View) arg1).isLaidOut();
+                    i0 = ((api.android.view.View) inflater).isLaidOut();
                     if (i0 == 0) { block = 20; continue; }
                 case 18:
-                    i0 = ((api.android.view.View) arg1).isLayoutRequested();
+                    i0 = ((api.android.view.View) inflater).isLayoutRequested();
                     if (i0 != 0) { block = 20; continue; }
                 case 19:
-                    i0 = ((api.android.view.View) arg1).getMeasuredHeight();
-                    ((api.android.view.View) arg1).setMinimumHeight(i0);
+                    i0 = ((api.android.view.View) inflater).getMeasuredHeight();
+                    ((api.android.view.View) inflater).setMinimumHeight(i0);
                     block = 21; continue;
                 case 20:
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$e.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$e) o0).$init();
-                    ((api.android.view.View) arg1).addOnLayoutChangeListener(o0);
+                    ((api.android.view.View) inflater).addOnLayoutChangeListener(o0);
                 case 21:
                     return;
             }
@@ -529,7 +529,7 @@ public final class CollapsingView {
     public static int o(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
         i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o0).c();
         return i0;
     }
@@ -543,11 +543,11 @@ public final class CollapsingView {
             switch (block) {
                 case 0:
                     ((api.com.google.android.material.appbar.AppBarLayout) self).$parent$onAttachedToWindow();
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).scrollFlags;
                     if (o0 == null) { block = 9; continue; }
                 case 1:
                     i0 = ((api.java.lang.Integer) o0).intValue();
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).i;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsingToolbarLayout;
                     i2 = 0;
                     o2 = null;
                     if (o1 == null) { block = 3; continue; }
@@ -596,7 +596,7 @@ public final class CollapsingView {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).q;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).fadeAnimationStrategy;
                     o1 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$c.a;
                     i0 = ((api.java.lang.Enum) o0).ordinal();
                     i0 = ((int[]) o1)[i0];
@@ -610,23 +610,23 @@ public final class CollapsingView {
                     if (i0 != i1) { block = 4; continue; }
                 case 3:
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a.$allocate();
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).expandedStateWrapper;
                     o1 = api.f7.q.e(o1);
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).n;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsedStateWrapper;
                     o2 = api.f7.q.e(o2);
                     i3 = 0;
                     o3 = null;
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) o0).$init(o1, o2, i3);
                     block = 7; continue;
                 case 4:
-                    o0 = api.e7.l.$allocate();
-                    ((api.e7.l) o0).$init();
+                    o0 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o0).$init();
                     throw (Throwable) o0;
                 case 5:
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a.$allocate();
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).m;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).expandedStateWrapper;
                     o2 = api.f7.q.e(o2);
-                    o3 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).n;
+                    o3 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsedStateWrapper;
                     o3 = api.f7.q.e(o3);
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) o0).$init(o2, o3, i1);
                     block = 7; continue;
@@ -636,10 +636,10 @@ public final class CollapsingView {
                 case 7:
                     if (o0 == null) { block = 9; continue; }
                 case 8:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$b) o1).a(o0);
                 case 9:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).t;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).offsetListener;
                     ((api.com.google.android.material.appbar.AppBarLayout) self).addOnOffsetChangedListener(o0);
                     return;
             }
@@ -647,14 +647,14 @@ public final class CollapsingView {
     }
 
     /** setCollapsible(Z)V */
-    public static void setCollapsible(Object self, int arg1) throws Throwable {
+    public static void setCollapsible(Object self, int collapsible) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).collapsingToolbarLayout;
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
@@ -674,19 +674,19 @@ public final class CollapsingView {
                 case 6:
                     return;
                 case 7:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).scrollFlags;
                     if (o0 == null) { block = 9; continue; }
                 case 8:
                     i0 = ((api.java.lang.Integer) o0).intValue();
                     block = 11; continue;
                 case 9:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView) self).defaultScrollFlags;
                     if (o0 == null) { block = 16; continue; }
                 case 10:
                     block = 8; continue;
                 case 11:
                     i2 = ((api.com.google.android.material.appbar.AppBarLayout$LayoutParams) o1).getScrollFlags();
-                    if (arg1 == 0) { block = 13; continue; }
+                    if (collapsible == 0) { block = 13; continue; }
                 case 12:
                     block = 14; continue;
                 case 13:
@@ -694,8 +694,8 @@ public final class CollapsingView {
                     o0 = null;
                 case 14:
                     ((api.com.google.android.material.appbar.AppBarLayout$LayoutParams) o1).setScrollFlags(i0);
-                    arg1 = ((api.com.google.android.material.appbar.AppBarLayout$LayoutParams) o1).getScrollFlags();
-                    if (i2 == arg1) { block = 16; continue; }
+                    collapsible = ((api.com.google.android.material.appbar.AppBarLayout$LayoutParams) o1).getScrollFlags();
+                    if (i2 == collapsible) { block = 16; continue; }
                 case 15:
                     ((api.android.view.View) self).requestLayout();
                 case 16:
@@ -705,16 +705,16 @@ public final class CollapsingView {
     }
 
     /** setExpanded(ZZ)V */
-    public static void setExpanded(Object self, int arg1, int arg2) throws Throwable {
+    public static void setExpanded(Object self, int expanded, int animate) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg2 == 0) { block = 2; continue; }
+                    if (animate == 0) { block = 2; continue; }
                 case 1:
                     ((api.android.view.View) self).requestLayout();
                 case 2:
-                    ((api.com.google.android.material.appbar.AppBarLayout) self).$parent$setExpanded(arg1, arg2);
+                    ((api.com.google.android.material.appbar.AppBarLayout) self).$parent$setExpanded(expanded, animate);
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ViewUtils */
+/** ViewUtils.java (androidx.appcompat.widget.ViewUtils) */
 public final class ViewUtils {
     public static final boolean SDK_LEVEL_SUPPORTS_AUTOSIZE = false;
     public static final String TAG = "ViewUtils";

@@ -1,11 +1,11 @@
 package lowered.androidx.annotation;
 
-/** androidx.annotation.RequiresExtension */
+/** RequiresExtension.kt (androidx.annotation.RequiresExtension) */
 public abstract class RequiresExtension {
 
     /** extension()I */
-    public abstract int extension();
+    public abstract int getExtension();
 
     /** version()I */
-    public abstract int version();
+    public abstract int getVersion();
 }

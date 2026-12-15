@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.EnumValues */
+/** EnumValues.java (com.fasterxml.jackson.databind.util.EnumValues) */
 public final class EnumValues {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/EnumMap; */

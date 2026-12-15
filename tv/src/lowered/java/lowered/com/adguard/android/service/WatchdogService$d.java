@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service;
 
-/** com.adguard.android.service.WatchdogService$d */
+/** WatchdogService.kt (com.adguard.android.service.WatchdogService$d) */
 public final class WatchdogService$d {
     /** Lcom/adguard/android/service/WatchdogService; */
     public Object e;
@@ -14,7 +14,7 @@ public final class WatchdogService$d {
         ((api.com.adguard.android.service.WatchdogService$d) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class WatchdogService$d {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.service.WatchdogService$d) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -53,10 +53,10 @@ public final class WatchdogService$d {
                     try {
                         o5 = api.com.adguard.android.service.WatchdogService$b.n(o3);
                         o6 = "Checking if application is alive and working";
-                        ((api.F2.a) o5).debug(o6);
-                        o5 = api.Z2.f.a;
-                        o6 = api.V1.a.a(o1);
-                        o5 = ((api.Z2.f) o5).g(o6);
+                        ((api.F2.AsyncLoggerDecorator) o5).debug(o6);
+                        o5 = api.Z2.Respawner.a;
+                        o6 = api.V1.ContextExtensions.a(o1);
+                        o5 = ((api.Z2.Respawner) o5).g(o6);
                         i6 = 1;
                         if (o5 == null) { block = 4; continue; }
                     } catch (Throwable error) {
@@ -88,7 +88,7 @@ public final class WatchdogService$d {
                     }
                 case 6:
                     try {
-                        ((api.p2.r) o5).c();
+                        ((api.p2.Future) o5).c();
                         block = 8; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -105,11 +105,11 @@ public final class WatchdogService$d {
                 case 8:
                     try {
                         o5 = api.com.adguard.android.service.WatchdogService.e(o1);
-                        i5 = ((api.U0.a) o5).d0();
+                        i5 = ((api.U0.SettingsManager) o5).d0();
                         o8 = api.com.adguard.android.service.WatchdogService.c(o1);
-                        i8 = ((api.N0.g) o8).z0();
+                        i8 = ((api.N0.ProtectionManager) o8).z0();
                         o9 = api.com.adguard.android.service.WatchdogService.d(o1);
-                        i9 = ((api.S0.a) o9).r();
+                        i9 = ((api.S0.ProtectionSettingsManager) o9).r();
                         o10 = api.com.adguard.android.service.WatchdogService$b.n(o3);
                         o11 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o11).$init();
@@ -126,7 +126,7 @@ public final class WatchdogService$d {
                         ((api.java.lang.StringBuilder) o11).append(o12);
                         ((api.java.lang.StringBuilder) o11).append$3(i9);
                         o11 = ((api.java.lang.StringBuilder) o11).$toString();
-                        ((api.F2.a) o10).debug(o11);
+                        ((api.F2.AsyncLoggerDecorator) o10).debug(o11);
                         o5 = ((api.com.adguard.android.service.WatchdogService$b) o3).o(i7, i5, i8, i9);
                         o3 = api.com.adguard.android.service.WatchdogService$b.n(o3);
                         o7 = ((api.com.adguard.android.service.WatchdogService$c) o5).getLoggerAction();
@@ -215,14 +215,14 @@ public final class WatchdogService$d {
                 case 19:
                     try {
                         o2 = "Error occurred while method running safe with sync";
-                        ((api.F2.n) o4).error(o2, o1);
+                        ((api.F2.Logger) o4).error(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 22; continue;
                     }
                 case 20:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 22; continue;

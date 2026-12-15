@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NavUtils */
+/** NavUtils.java (androidx.core.app.NavUtils) */
 public final class NavUtils {
     public static final String PARENT_ACTIVITY = "android.support.PARENT_ACTIVITY";
     public static final String TAG = "NavUtils";
@@ -71,7 +71,7 @@ public final class NavUtils {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     o0 = "NavUtils";
-                    api.io.sentry.android.core.w0.d(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, arg1);
                     return o1;
             }
         }

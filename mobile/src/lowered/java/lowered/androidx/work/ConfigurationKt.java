@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.ConfigurationKt */
+/** Configuration.kt (androidx.work.ConfigurationKt) */
 public final class ConfigurationKt {
     public static final int DEFAULT_CONTENT_URI_TRIGGERS_WORKERS_LIMIT = 8;
 
@@ -17,21 +17,21 @@ public final class ConfigurationKt {
     }
 
     /** createDefaultExecutor(Z)Ljava/util/concurrent/Executor; */
-    public static Object createDefaultExecutor(int arg1) throws Throwable {
+    public static Object createDefaultExecutor(int isTaskExecutor) throws Throwable {
         Object o0 = null, oA0 = null;
         int i1 = 0;
         o0 = api.androidx.work.ConfigurationKt$createDefaultExecutor$factory$1.$allocate();
-        ((api.androidx.work.ConfigurationKt$createDefaultExecutor$factory$1) o0).$init(arg1);
+        ((api.androidx.work.ConfigurationKt$createDefaultExecutor$factory$1) o0).$init(isTaskExecutor);
         oA0 = api.java.lang.Runtime.getRuntime();
-        arg1 = ((api.java.lang.Runtime) oA0).availableProcessors();
-        arg1 = arg1 + -1;
+        isTaskExecutor = ((api.java.lang.Runtime) oA0).availableProcessors();
+        isTaskExecutor = isTaskExecutor + -1;
         i1 = 4;
-        arg1 = api.java.lang.Math.min(arg1, i1);
+        isTaskExecutor = api.java.lang.Math.min(isTaskExecutor, i1);
         i1 = 2;
-        arg1 = api.java.lang.Math.max(i1, arg1);
-        oA0 = api.java.util.concurrent.Executors.newFixedThreadPool(arg1, o0);
+        isTaskExecutor = api.java.lang.Math.max(i1, isTaskExecutor);
+        oA0 = api.java.util.concurrent.Executors.newFixedThreadPool(isTaskExecutor, o0);
         o0 = "newFixedThreadPool(\n    \u2026)),\n        factory\n    )";
-        api.kotlin.jvm.internal.p.f(oA0, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(oA0, o0);
         return oA0;
     }
 

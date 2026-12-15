@@ -1,6 +1,6 @@
 package lowered.J7;
 
-/** J7.d */
+/** IntersectionType.kt (J7.d) */
 public final class d {
 
     /** a(Ljava/util/List;)LI7/w0; */
@@ -12,7 +12,7 @@ public final class d {
             switch (block) {
                 case 0:
                     o0 = "types";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.util.List) arg1).size();
                     if (i0 == 0) { block = 26; continue; }
                 case 1:
@@ -33,10 +33,10 @@ public final class d {
                     if (i7 == 0) { block = 17; continue; }
                 case 4:
                     o7 = ((api.java.util.Iterator) o3).next();
-                    o7 = bridge.Runtime.cast(o7, api.I7.w0.class);
+                    o7 = bridge.Runtime.cast(o7, api.I7.KotlinType$w0.class);
                     if (i5 != 0) { block = 8; continue; }
                 case 5:
-                    i5 = api.I7.I.a(o7);
+                    i5 = api.I7.KotlinType$I.a(o7);
                     if (i5 == 0) { block = 7; continue; }
                 case 6:
                     block = 8; continue;
@@ -46,13 +46,13 @@ public final class d {
                 case 8:
                     i5 = i1;
                 case 9:
-                    i8 = (o7 instanceof api.I7.O ? 1 : 0);
+                    i8 = (o7 instanceof api.I7.KotlinType$O ? 1 : 0);
                     if (i8 == 0) { block = 11; continue; }
                 case 10:
-                    o7 = bridge.Runtime.cast(o7, api.I7.O.class);
+                    o7 = bridge.Runtime.cast(o7, api.I7.KotlinType$O.class);
                     block = 15; continue;
                 case 11:
-                    i6 = (o7 instanceof api.I7.A ? 1 : 0);
+                    i6 = (o7 instanceof api.I7.KotlinType$A ? 1 : 0);
                     if (i6 == 0) { block = 16; continue; }
                 case 12:
                     i6 = api.I7.w.a(o7);
@@ -60,29 +60,29 @@ public final class d {
                 case 13:
                     return o7;
                 case 14:
-                    o7 = bridge.Runtime.cast(o7, api.I7.A.class);
-                    o7 = ((api.I7.A) o7).R0();
+                    o7 = bridge.Runtime.cast(o7, api.I7.KotlinType$A.class);
+                    o7 = ((api.I7.KotlinType$A) o7).R0();
                     i6 = i1;
                 case 15:
                     ((api.java.util.Collection) o0).add(o7);
                     block = 3; continue;
                 case 16:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
+                    arg1 = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 17:
                     if (i5 == 0) { block = 19; continue; }
                 case 18:
-                    o0 = api.K7.j.INTERSECTION_OF_ERROR_TYPES;
+                    o0 = api.K7.ErrorTypeKind.INTERSECTION_OF_ERROR_TYPES;
                     arg1 = ((api.java.lang.Object) arg1).$toString();
                     arg1 = new api.java.lang.String[] {(api.java.lang.String) arg1};
-                    arg1 = api.K7.k.d(o0, arg1);
+                    arg1 = api.K7.ErrorUtils.d(o0, arg1);
                     return arg1;
                 case 19:
                     if (i6 != 0) { block = 21; continue; }
                 case 20:
-                    arg1 = api.J7.w.a;
-                    arg1 = ((api.J7.w) arg1).c(o0);
+                    arg1 = api.J7.IntersectionType$w.a;
+                    arg1 = ((api.J7.IntersectionType$w) arg1).c(o0);
                     return arg1;
                 case 21:
                     o1 = api.java.util.ArrayList.$allocate();
@@ -94,19 +94,19 @@ public final class d {
                     if (i2 == 0) { block = 24; continue; }
                 case 23:
                     o2 = ((api.java.util.Iterator) arg1).next();
-                    o2 = bridge.Runtime.cast(o2, api.I7.w0.class);
+                    o2 = bridge.Runtime.cast(o2, api.I7.KotlinType$w0.class);
                     o2 = api.I7.D.d(o2);
                     ((api.java.util.Collection) o1).add(o2);
                     block = 22; continue;
                 case 24:
-                    arg1 = api.J7.w.a;
-                    o0 = ((api.J7.w) arg1).c(o0);
-                    arg1 = ((api.J7.w) arg1).c(o1);
-                    arg1 = api.I7.H.d(o0, arg1);
+                    arg1 = api.J7.IntersectionType$w.a;
+                    o0 = ((api.J7.IntersectionType$w) arg1).c(o0);
+                    arg1 = ((api.J7.IntersectionType$w) arg1).c(o1);
+                    arg1 = api.I7.KotlinTypeFactory$H.d(o0, arg1);
                     return arg1;
                 case 25:
                     arg1 = api.n6.q.M0(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.I7.w0.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.I7.KotlinType$w0.class);
                     return arg1;
                 case 26:
                     arg1 = api.java.lang.IllegalStateException.$allocate();

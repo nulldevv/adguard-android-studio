@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.JavaUtilCollectionsDeserializers */
+/** JavaUtilCollectionsDeserializers.java (com.fasterxml.jackson.databind.deser.impl.JavaUtilCollectionsDeserializers) */
 public final class JavaUtilCollectionsDeserializers {
     /** Ljava/lang/Class; */
     public static Object CLASS_AS_ARRAYS_LIST;

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion;
 
-/** androidx.constraintlayout.core.motion.CustomAttribute$AttributeType */
+/** CustomAttribute.java (androidx.constraintlayout.core.motion.CustomAttribute$AttributeType) */
 public final class CustomAttribute$AttributeType {
     /** [Landroidx/constraintlayout/core/motion/CustomAttribute$AttributeType; */
     public static Object[] $VALUES;

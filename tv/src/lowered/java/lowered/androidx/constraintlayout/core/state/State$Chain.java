@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state;
 
-/** androidx.constraintlayout.core.state.State$Chain */
+/** State.java (androidx.constraintlayout.core.state.State$Chain) */
 public final class State$Chain {
     /** [Landroidx/constraintlayout/core/state/State$Chain; */
     public static Object[] $VALUES;

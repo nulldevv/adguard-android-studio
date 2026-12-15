@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvAboutFragment$a */
+/** TvAboutFragment.kt (com.adguard.android.ui.fragment.tv.TvAboutFragment$a) */
 public final class TvAboutFragment$a {
     /** Lcom/adguard/android/ui/fragment/tv/TvAboutFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class TvAboutFragment$a {
         ((api.com.adguard.android.ui.fragment.tv.TvAboutFragment$a) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class TvAboutFragment$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.tv.TvAboutFragment$a) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -32,7 +32,7 @@ public final class TvAboutFragment$a {
         i2 = 0;
         o2 = null;
         i3 = 2;
-        api.W3.e.i(o0, i1, o2, i3, o2);
+        api.W3.NavigationFragment.i(o0, i1, o2, i3, o2);
         return;
     }
 }

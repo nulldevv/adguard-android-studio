@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.TypeBindings */
+/** TypeBindings.java (com.fasterxml.jackson.databind.type.TypeBindings) */
 public final class TypeBindings {
     /** Lcom/fasterxml/jackson/databind/type/TypeBindings; */
     public static Object EMPTY;

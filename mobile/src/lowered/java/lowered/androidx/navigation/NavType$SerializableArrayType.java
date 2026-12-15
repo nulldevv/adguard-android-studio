@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavType$SerializableArrayType */
+/** NavType.kt (androidx.navigation.NavType$SerializableArrayType) */
 public final class NavType$SerializableArrayType {
     /** Ljava/lang/Class; */
     public Object arrayType;
@@ -15,7 +15,7 @@ public final class NavType$SerializableArrayType {
             switch (block) {
                 case 0:
                     o0 = "type";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = 1;
                     ((api.androidx.navigation.NavType) self).$init(i0);
                     o0 = api.java.io.Serializable.class;
@@ -34,7 +34,7 @@ public final class NavType$SerializableArrayType {
                         arg1 = ((api.java.lang.StringBuilder) o0).$toString();
                         arg1 = api.java.lang.Class.forName(arg1);
                         o0 = "null cannot be cast to non-null type java.lang.Class<kotlin.Array<D of androidx.navigation.NavType.SerializableArrayType>>";
-                        api.kotlin.jvm.internal.p.e(arg1, o0);
+                        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     } catch (caught.api.java.lang.ClassNotFoundException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -63,35 +63,35 @@ public final class NavType$SerializableArrayType {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     return iA1;
                 case 2:
-                    if (arg1 == null) { block = 6; continue; }
+                    if (other == null) { block = 6; continue; }
                 case 3:
-                    o0 = ((api.java.lang.Object) arg1).$getClass();
+                    o0 = ((api.java.lang.Object) other).$getClass();
                     o1 = api.androidx.navigation.NavType$SerializableArrayType.class;
-                    i0 = api.kotlin.jvm.internal.p.b(o1, o0);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o1, o0);
                     if (i0 != 0) { block = 5; continue; }
                 case 4:
                     block = 6; continue;
                 case 5:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavType$SerializableArrayType.class);
+                    other = bridge.Runtime.cast(other, api.androidx.navigation.NavType$SerializableArrayType.class);
                     o0 = ((api.androidx.navigation.NavType$SerializableArrayType) self).arrayType;
-                    arg1 = ((api.androidx.navigation.NavType$SerializableArrayType) arg1).arrayType;
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = ((api.androidx.navigation.NavType$SerializableArrayType) other).arrayType;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                     return iA1;
                 case 6:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                     return iA1;
             }
         }
@@ -104,15 +104,15 @@ public final class NavType$SerializableArrayType {
     }
 
     /** get(Landroid/os/Bundle;Ljava/lang/String;)[Ljava/io/Serializable; */
-    public static Object get$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object get2(Object self, Object bundle, Object key) throws Throwable {
         Object o0 = null;
         o0 = "bundle";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(bundle, o0);
         o0 = "key";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg1 = ((api.android.os.BaseBundle) arg1).get(arg2);
-        arg1 = bridge.Runtime.cast(arg1, api.java.io.Serializable[].class);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(key, o0);
+        bundle = ((api.android.os.BaseBundle) bundle).get(key);
+        bundle = bridge.Runtime.cast(bundle, api.java.io.Serializable[].class);
+        return bundle;
     }
 
     /** getName()Ljava/lang/String; */
@@ -121,7 +121,7 @@ public final class NavType$SerializableArrayType {
         o0 = ((api.androidx.navigation.NavType$SerializableArrayType) self).arrayType;
         o0 = ((api.java.lang.Class) o0).getName();
         o1 = "arrayType.name";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 
@@ -141,14 +141,14 @@ public final class NavType$SerializableArrayType {
     }
 
     /** parseValue(Ljava/lang/String;)[Ljava/io/Serializable; */
-    public static Object parseValue$2(Object self, Object arg1) throws Throwable {
+    public static Object parseValue2(Object self, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = api.java.lang.UnsupportedOperationException.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.g(value, o0);
+        value = api.java.lang.UnsupportedOperationException.$allocate();
         o0 = "Arrays don\'t support default values.";
-        ((api.java.lang.UnsupportedOperationException) arg1).$init(o0);
-        throw (Throwable) arg1;
+        ((api.java.lang.UnsupportedOperationException) value).$init(o0);
+        throw (Throwable) value;
     }
 
     /** put(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Object;)V */
@@ -159,15 +159,15 @@ public final class NavType$SerializableArrayType {
     }
 
     /** put(Landroid/os/Bundle;Ljava/lang/String;[Ljava/io/Serializable;)V */
-    public static void put$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void put2(Object self, Object bundle, Object key, Object value) throws Throwable {
         Object o0 = null;
         o0 = "bundle";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(bundle, o0);
         o0 = "key";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(key, o0);
         o0 = ((api.androidx.navigation.NavType$SerializableArrayType) self).arrayType;
-        ((api.java.lang.Class) o0).cast(arg3);
-        ((api.android.os.Bundle) arg1).putSerializable(arg2, arg3);
+        ((api.java.lang.Class) o0).cast(value);
+        ((api.android.os.Bundle) bundle).putSerializable(key, value);
         return;
     }
 }

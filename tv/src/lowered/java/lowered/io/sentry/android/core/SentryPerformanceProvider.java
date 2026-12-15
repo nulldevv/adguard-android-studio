@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.SentryPerformanceProvider */
+/** SentryPerformanceProvider.java (io.sentry.android.core.SentryPerformanceProvider) */
 public final class SentryPerformanceProvider {
     public static long m;
     /** Landroid/app/Application; */
@@ -23,12 +23,12 @@ public final class SentryPerformanceProvider {
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        ((api.io.sentry.android.core.b0) self).$init();
-        o0 = api.io.sentry.android.core.u.$allocate();
-        ((api.io.sentry.android.core.u) o0).$init();
+        ((api.io.sentry.android.core.EmptySecureContentProvider) self).$init();
+        o0 = api.io.sentry.android.core.AndroidLogger.$allocate();
+        ((api.io.sentry.android.core.AndroidLogger) o0).$init();
         ((api.io.sentry.android.core.SentryPerformanceProvider) self).k = o0;
-        o1 = api.io.sentry.android.core.T.$allocate();
-        ((api.io.sentry.android.core.T) o1).$init(o0);
+        o1 = api.io.sentry.android.core.BuildInfoProvider.$allocate();
+        ((api.io.sentry.android.core.BuildInfoProvider) o1).$init(o0);
         ((api.io.sentry.android.core.SentryPerformanceProvider) self).l = o1;
         return;
     }
@@ -48,20 +48,20 @@ public final class SentryPerformanceProvider {
                     if (o1 != null) { block = 2; continue; }
                 case 1:
                     arg1 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                    o1 = api.io.sentry.h2.FATAL;
+                    o1 = api.io.sentry.SentryLevel.FATAL;
                     o2 = "App. Context from ContentProvider is null";
                     o0 = new api.java.lang.Object[i0];
                     ((api.io.sentry.ILogger) arg1).c(o1, o2, o0);
                     return;
                 case 2:
                     o2 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).l;
-                    i2 = ((api.io.sentry.android.core.T) o2).d();
+                    i2 = ((api.io.sentry.android.core.BuildInfoProvider) o2).d();
                     i3 = 21;
                     if (i2 >= i3) { block = 4; continue; }
                 case 3:
                     return;
                 case 4:
-                    o2 = api.io.sentry.android.core.z.d(o1);
+                    o2 = api.io.sentry.android.core.AndroidOptionsInitializer.d(o1);
                     o3 = api.java.io.File.$allocate();
                     o4 = "app_start_profiling_config";
                     ((api.java.io.File) o3).$init(o2, o4);
@@ -89,12 +89,12 @@ public final class SentryPerformanceProvider {
                     }
                 case 8:
                     try {
-                        o2 = api.io.sentry.s0.$allocate();
-                        o3 = api.io.sentry.q2.empty();
-                        ((api.io.sentry.s0) o2).$init(o3);
-                        o3 = api.io.sentry.s1.class;
-                        o2 = ((api.io.sentry.s0) o2).c(o9, o3);
-                        o2 = bridge.Runtime.cast(o2, api.io.sentry.s1.class);
+                        o2 = api.io.sentry.JsonSerializer.$allocate();
+                        o3 = api.io.sentry.SentryOptions.empty();
+                        ((api.io.sentry.JsonSerializer) o2).$init(o3);
+                        o3 = api.io.sentry.SentryAppStartProfilingOptions.class;
+                        o2 = ((api.io.sentry.JsonSerializer) o2).c(o9, o3);
+                        o2 = bridge.Runtime.cast(o2, api.io.sentry.SentryAppStartProfilingOptions.class);
                         if (o2 != null) { block = 15; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -103,7 +103,7 @@ public final class SentryPerformanceProvider {
                 case 9:
                     try {
                         arg1 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                        o1 = api.io.sentry.h2.WARNING;
+                        o1 = api.io.sentry.SentryLevel.WARNING;
                         o2 = "Unable to deserialize the SentryAppStartProfilingOptions. App start profiling will not start.";
                         o0 = new api.java.lang.Object[i0];
                         ((api.io.sentry.ILogger) arg1).c(o1, o2, o0);
@@ -134,7 +134,7 @@ public final class SentryPerformanceProvider {
                     block = 28; continue;
                 case 15:
                     try {
-                        i3 = ((api.io.sentry.s1) o2).f();
+                        i3 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).f();
                         if (i3 != 0) { block = 19; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -143,7 +143,7 @@ public final class SentryPerformanceProvider {
                 case 16:
                     try {
                         arg1 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                        o1 = api.io.sentry.h2.INFO;
+                        o1 = api.io.sentry.SentryLevel.INFO;
                         o2 = "Profiling is not enabled. App start profiling will not start.";
                         o0 = new api.java.lang.Object[i0];
                         ((api.io.sentry.ILogger) arg1).c(o1, o2, o0);
@@ -165,16 +165,16 @@ public final class SentryPerformanceProvider {
                     return;
                 case 19:
                     try {
-                        o3 = api.io.sentry.X2.$allocate();
-                        i4 = ((api.io.sentry.s1) o2).g();
+                        o3 = api.io.sentry.TracesSamplingDecision.$allocate();
+                        i4 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).g();
                         o4 = api.java.lang.Boolean.valueOf(i4);
-                        o5 = ((api.io.sentry.s1) o2).d();
-                        i6 = ((api.io.sentry.s1) o2).e();
+                        o5 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).d();
+                        i6 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).e();
                         o6 = api.java.lang.Boolean.valueOf(i6);
-                        o7 = ((api.io.sentry.s1) o2).a();
-                        ((api.io.sentry.X2) o3).$init(o4, o5, o6, o7);
-                        ((api.io.sentry.android.core.performance.e) arg1).t(o3);
-                        o4 = ((api.io.sentry.X2) o3).b();
+                        o7 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).a();
+                        ((api.io.sentry.TracesSamplingDecision) o3).$init(o4, o5, o6, o7);
+                        ((api.io.sentry.android.core.performance.AppStartMetrics) arg1).t(o3);
+                        o4 = ((api.io.sentry.TracesSamplingDecision) o3).b();
                         i4 = ((api.java.lang.Boolean) o4).booleanValue();
                         if (i4 == 0) { block = 25; continue; }
                     } catch (Throwable error) {
@@ -183,7 +183,7 @@ public final class SentryPerformanceProvider {
                     }
                 case 20:
                     try {
-                        o3 = ((api.io.sentry.X2) o3).d();
+                        o3 = ((api.io.sentry.TracesSamplingDecision) o3).d();
                         i3 = ((api.java.lang.Boolean) o3).booleanValue();
                         if (i3 != 0) { block = 22; continue; }
                     } catch (Throwable error) {
@@ -200,22 +200,22 @@ public final class SentryPerformanceProvider {
                 case 22:
                     try {
                         o3 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                        o4 = api.io.sentry.h2.DEBUG;
+                        o4 = api.io.sentry.SentryLevel.DEBUG;
                         o5 = "App start profiling started.";
                         o0 = new api.java.lang.Object[i0];
                         ((api.io.sentry.ILogger) o3).c(o4, o5, o0);
-                        o10 = api.io.sentry.android.core.D.$allocate();
+                        o10 = api.io.sentry.android.core.AndroidTransactionProfiler.$allocate();
                         o3 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).l;
-                        o4 = api.io.sentry.android.core.internal.util.u.$allocate();
+                        o4 = api.io.sentry.android.core.internal.util.SentryFrameMetricsCollector.$allocate();
                         o0 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
                         o5 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).l;
-                        ((api.io.sentry.android.core.internal.util.u) o4).$init(o1, o0, o5);
+                        ((api.io.sentry.android.core.internal.util.SentryFrameMetricsCollector) o4).$init(o1, o0, o5);
                         o5 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                        o6 = ((api.io.sentry.s1) o2).b();
-                        i7 = ((api.io.sentry.s1) o2).f();
-                        i8 = ((api.io.sentry.s1) o2).c();
-                        o11 = api.io.sentry.c2.$allocate();
-                        ((api.io.sentry.c2) o11).$init();
+                        o6 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).b();
+                        i7 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).f();
+                        i8 = ((api.io.sentry.SentryAppStartProfilingOptions) o2).c();
+                        o11 = api.io.sentry.SentryExecutorService.$allocate();
+                        ((api.io.sentry.SentryExecutorService) o11).$init();
                         o0 = o10;
                         o2 = o3;
                         o3 = o4;
@@ -224,9 +224,9 @@ public final class SentryPerformanceProvider {
                         i6 = i7;
                         i7 = i8;
                         o8 = o11;
-                        ((api.io.sentry.android.core.D) o0).$init(o1, o2, o3, o4, o5, i6, i7, o8);
-                        ((api.io.sentry.android.core.performance.e) arg1).s(o10);
-                        ((api.io.sentry.c0) o10).start();
+                        ((api.io.sentry.android.core.AndroidTransactionProfiler) o0).$init(o1, o2, o3, o4, o5, i6, i7, o8);
+                        ((api.io.sentry.android.core.performance.AppStartMetrics) arg1).s(o10);
+                        ((api.io.sentry.ITransactionProfiler) o10).start();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 14; continue;
@@ -246,7 +246,7 @@ public final class SentryPerformanceProvider {
                 case 25:
                     try {
                         arg1 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                        o1 = api.io.sentry.h2.DEBUG;
+                        o1 = api.io.sentry.SentryLevel.DEBUG;
                         o2 = "App start profiling was not sampled. It will not start.";
                         o0 = new api.java.lang.Object[i0];
                         ((api.io.sentry.ILogger) arg1).c(o1, o2, o0);
@@ -299,13 +299,13 @@ public final class SentryPerformanceProvider {
                     }
                 case 33:
                     o0 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                    o1 = api.io.sentry.h2.ERROR;
+                    o1 = api.io.sentry.SentryLevel.ERROR;
                     o2 = "Error reading app start profiling config file. ";
                     ((api.io.sentry.ILogger) o0).b(o1, o2, arg1);
                     block = 35; continue;
                 case 34:
                     o0 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).k;
-                    o1 = api.io.sentry.h2.ERROR;
+                    o1 = api.io.sentry.SentryLevel.ERROR;
                     o2 = "App start profiling config file not found. ";
                     ((api.io.sentry.ILogger) o0).b(o1, o2, arg1);
                 case 35:
@@ -348,11 +348,11 @@ public final class SentryPerformanceProvider {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.io.sentry.android.core.performance.e) arg2).o();
+                    o0 = ((api.io.sentry.android.core.performance.AppStartMetrics) arg2).o();
                     l1 = api.io.sentry.android.core.SentryPerformanceProvider.m;
-                    ((api.io.sentry.android.core.performance.f) o0).u(l1);
+                    ((api.io.sentry.android.core.performance.TimeSpan) o0).u(l1);
                     o0 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).l;
-                    i0 = ((api.io.sentry.android.core.T) o0).d();
+                    i0 = ((api.io.sentry.android.core.BuildInfoProvider) o0).d();
                     i1 = 24;
                     if (i0 >= i1) { block = 2; continue; }
                 case 1:
@@ -369,11 +369,11 @@ public final class SentryPerformanceProvider {
                 case 5:
                     return;
                 case 6:
-                    arg1 = ((api.io.sentry.android.core.performance.e) arg2).h();
+                    arg1 = ((api.io.sentry.android.core.performance.AppStartMetrics) arg2).h();
                     l0 = api.android.os.Process.getStartUptimeMillis();
-                    ((api.io.sentry.android.core.performance.f) arg1).u(l0);
+                    ((api.io.sentry.android.core.performance.TimeSpan) arg1).u(l0);
                     arg1 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).i;
-                    ((api.io.sentry.android.core.performance.e) arg2).r(arg1);
+                    ((api.io.sentry.android.core.performance.AppStartMetrics) arg2).r(arg1);
                     arg1 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
                     i0 = 0;
                     o0 = null;
@@ -399,11 +399,11 @@ public final class SentryPerformanceProvider {
                     bridge.Runtime.lock(self);
                 case 1:
                     try {
-                        o0 = api.io.sentry.android.core.performance.e.n();
-                        o1 = ((api.io.sentry.android.core.performance.e) o0).o();
-                        ((api.io.sentry.android.core.performance.f) o1).w();
-                        o0 = ((api.io.sentry.android.core.performance.e) o0).h();
-                        ((api.io.sentry.android.core.performance.f) o0).w();
+                        o0 = api.io.sentry.android.core.performance.AppStartMetrics.n();
+                        o1 = ((api.io.sentry.android.core.performance.AppStartMetrics) o0).o();
+                        ((api.io.sentry.android.core.performance.TimeSpan) o1).w();
+                        o0 = ((api.io.sentry.android.core.performance.AppStartMetrics) o0).h();
+                        ((api.io.sentry.android.core.performance.TimeSpan) o0).w();
                         o0 = ((api.io.sentry.android.core.SentryPerformanceProvider) self).i;
                         if (o0 == null) { block = 6; continue; }
                     } catch (Throwable error) {
@@ -452,7 +452,7 @@ public final class SentryPerformanceProvider {
     public static int onCreate(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
-        o0 = api.io.sentry.android.core.performance.e.n();
+        o0 = api.io.sentry.android.core.performance.AppStartMetrics.n();
         o1 = ((api.android.content.ContentProvider) self).getContext();
         ((api.io.sentry.android.core.SentryPerformanceProvider) self).b(o1, o0);
         ((api.io.sentry.android.core.SentryPerformanceProvider) self).a(o0);
@@ -468,12 +468,12 @@ public final class SentryPerformanceProvider {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.android.core.performance.e.n();
+                    o0 = api.io.sentry.android.core.performance.AppStartMetrics.n();
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
-                        o1 = api.io.sentry.android.core.performance.e.n();
-                        o1 = ((api.io.sentry.android.core.performance.e) o1).f();
+                        o1 = api.io.sentry.android.core.performance.AppStartMetrics.n();
+                        o1 = ((api.io.sentry.android.core.performance.AppStartMetrics) o1).f();
                         if (o1 == null) { block = 4; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -481,7 +481,7 @@ public final class SentryPerformanceProvider {
                     }
                 case 2:
                     try {
-                        ((api.io.sentry.c0) o1).close();
+                        ((api.io.sentry.ITransactionProfiler) o1).close();
                         block = 4; continue;
                     } catch (Throwable error) {
                         caughtError = error;

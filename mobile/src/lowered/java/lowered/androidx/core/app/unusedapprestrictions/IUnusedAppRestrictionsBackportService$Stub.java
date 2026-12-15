@@ -1,6 +1,6 @@
 package lowered.androidx.core.app.unusedapprestrictions;
 
-/** androidx.core.app.unusedapprestrictions.IUnusedAppRestrictionsBackportService$Stub */
+/** IUnusedAppRestrictionsBackportService.java (androidx.core.app.unusedapprestrictions.IUnusedAppRestrictionsBackportService$Stub) */
 public final class IUnusedAppRestrictionsBackportService$Stub {
     public static final int TRANSACTION_isPermissionRevocationEnabledForApp = 1;
 

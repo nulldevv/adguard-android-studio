@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2$1 */
+/** Emitters.kt (androidx.work.impl.model.WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2$1) */
 public final class WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2$1 {
     /** Ljava/lang/Object; */
     public Object L$0;
@@ -13,7 +13,7 @@ public final class WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$
     /** <init>(Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2;Lr6/d;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         ((api.androidx.work.impl.model.WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2$1) self).this$0 = arg1;
-        ((api.t6.d) self).$init(arg2);
+        ((api.t6.ContinuationImpl$d) self).$init(arg2);
         return;
     }
 

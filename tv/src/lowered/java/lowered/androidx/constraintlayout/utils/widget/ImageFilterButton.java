@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.utils.widget;
 
-/** androidx.constraintlayout.utils.widget.ImageFilterButton */
+/** ImageFilterButton.java (androidx.constraintlayout.utils.widget.ImageFilterButton) */
 public final class ImageFilterButton {
     /** Landroid/graphics/drawable/Drawable; */
     public Object mAltDrawable;

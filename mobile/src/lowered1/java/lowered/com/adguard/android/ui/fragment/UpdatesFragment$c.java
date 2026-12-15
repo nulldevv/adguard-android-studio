@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$c */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$c) */
 public final class UpdatesFragment$c {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -69,7 +69,7 @@ public final class UpdatesFragment$c {
         api.com.adguard.android.ui.fragment.UpdatesFragment$c.NotAvailable = o0;
         o0 = api.com.adguard.android.ui.fragment.UpdatesFragment$c.$values();
         api.com.adguard.android.ui.fragment.UpdatesFragment$c.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.UpdatesFragment$c.$ENTRIES = o0;
         return;
     }

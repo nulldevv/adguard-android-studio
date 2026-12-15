@@ -1,6 +1,6 @@
 package lowered.com.airbnb.lottie;
 
-/** com.airbnb.lottie.LottieAnimationView$b */
+/** LottieAnimationView.java (com.airbnb.lottie.LottieAnimationView$b) */
 public final class LottieAnimationView$b {
     /** [Lcom/airbnb/lottie/LottieAnimationView$b; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.search;
 
-/** com.google.android.material.search.SearchBarAnimationHelper */
+/** SearchBarAnimationHelper.java (com.google.android.material.search.SearchBarAnimationHelper) */
 public final class SearchBarAnimationHelper {
     public static final long COLLAPSE_DURATION_MS = 250L;
     public static final long COLLAPSE_FADE_IN_CHILDREN_DURATION_MS = 100L;

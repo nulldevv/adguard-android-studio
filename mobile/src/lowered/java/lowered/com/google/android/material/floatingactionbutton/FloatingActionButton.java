@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.FloatingActionButton */
+/** FloatingActionButton.java (com.google.android.material.floatingactionbutton.FloatingActionButton) */
 public final class FloatingActionButton {
     public static final int AUTO_MINI_LARGEST_SCREEN_WIDTH = 470;
     public static final int DEF_STYLE_RES = 0;

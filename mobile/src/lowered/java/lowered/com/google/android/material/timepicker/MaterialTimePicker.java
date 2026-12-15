@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.MaterialTimePicker */
+/** MaterialTimePicker.java (com.google.android.material.timepicker.MaterialTimePicker) */
 public final class MaterialTimePicker {
     public static final int INPUT_MODE_CLOCK = 0;
     public static final String INPUT_MODE_EXTRA = "TIME_PICKER_INPUT_MODE";

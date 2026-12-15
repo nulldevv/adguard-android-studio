@@ -1,6 +1,6 @@
 package lowered.M8;
 
-/** M8.p */
+/** _Sequences.kt (M8.p) */
 public final class p {
 
     /** <init>()V */
@@ -14,19 +14,19 @@ public final class p {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "elements";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         arg2 = api.f7.q.Z(arg2);
         i0 = 2;
-        o0 = new api.M8.h[i0];
+        o0 = new api.M8.Sequence[i0];
         i1 = 0;
         o1 = null;
         ((Object[]) o0)[i1] = arg1;
         iA0 = 1;
         ((Object[]) o0)[iA0] = arg2;
-        arg1 = api.M8.n.j(o0);
-        arg1 = api.M8.n.f(arg1);
+        arg1 = api.M8.Sequences$n.j(o0);
+        arg1 = api.M8.Sequences$n.f(arg1);
         return arg1;
     }
 
@@ -35,18 +35,18 @@ public final class p {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg2 = new api.java.lang.Object[] {(api.java.lang.Object) arg2};
-        arg2 = api.M8.n.j(arg2);
+        arg2 = api.M8.Sequences$n.j(arg2);
         i0 = 2;
-        o0 = new api.M8.h[i0];
+        o0 = new api.M8.Sequence[i0];
         i1 = 0;
         o1 = null;
         ((Object[]) o0)[i1] = arg1;
         iA0 = 1;
         ((Object[]) o0)[iA0] = arg2;
-        arg1 = api.M8.n.j(o0);
-        arg1 = api.M8.n.f(arg1);
+        arg1 = api.M8.Sequences$n.j(o0);
+        arg1 = api.M8.Sequences$n.f(arg1);
         return arg1;
     }
 
@@ -59,7 +59,7 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     if (arg2 < 0) { block = 7; continue; }
                 case 1:
                     if (arg2 != 0) { block = 3; continue; }
@@ -74,8 +74,8 @@ public final class p {
                     arg1 = ((api.M8.c) arg1).a(arg2);
                     block = 6; continue;
                 case 5:
-                    o0 = api.M8.r.$allocate();
-                    ((api.M8.r) o0).$init(arg1, arg2);
+                    o0 = api.M8.Sequences$r.$allocate();
+                    ((api.M8.Sequences$r) o0).$init(arg1, arg2);
                     arg1 = o0;
                 case 6:
                     return arg1;
@@ -100,11 +100,11 @@ public final class p {
     public static Object D(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "predicate";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o0 = api.M8.s.$allocate();
-        ((api.M8.s) o0).$init(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        o0 = api.M8.Sequences$s.$allocate();
+        ((api.M8.Sequences$s) o0).$init(arg1, arg2);
         return o0;
     }
 
@@ -117,10 +117,10 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "destination";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                 case 1:
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 == 0) { block = 3; continue; }
@@ -143,8 +143,8 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -178,7 +178,7 @@ public final class p {
     public static Object G(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.java.util.ArrayList.$allocate();
         ((api.java.util.ArrayList) o0).$init();
         arg1 = api.M8.p.E(arg1, o0);
@@ -195,8 +195,8 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -230,9 +230,9 @@ public final class p {
     public static Object k(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.M8.p$a.$allocate();
-        ((api.M8.p$a) o0).$init(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+        o0 = api.M8.Iterables$a.$allocate();
+        ((api.M8.Iterables$a) o0).$init(arg1);
         return o0;
     }
 
@@ -245,7 +245,7 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     iA0 = api.M8.p.t(arg1, arg2);
                     if (iA0 < 0) { block = 2; continue; }
                 case 1:
@@ -269,8 +269,8 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                     i0 = 0;
                     o0 = null;
                 case 1:
@@ -298,7 +298,7 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     if (arg2 < 0) { block = 7; continue; }
                 case 1:
                     if (arg2 != 0) { block = 3; continue; }
@@ -339,9 +339,9 @@ public final class p {
         Object o0 = null;
         int i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "predicate";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = api.M8.e.$allocate();
         i1 = 1;
         ((api.M8.e) o0).$init(arg1, i1, arg2);
@@ -353,9 +353,9 @@ public final class p {
         Object o0 = null, o1 = null;
         int i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "predicate";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = api.M8.e.$allocate();
         i1 = 0;
         o1 = null;
@@ -367,11 +367,11 @@ public final class p {
     public static Object q(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.M8.p$b.e;
         arg1 = api.M8.k.p(arg1, o0);
         o0 = "null cannot be cast to non-null type kotlin.sequences.Sequence<T of kotlin.sequences.SequencesKt___SequencesKt.filterNotNull>";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
         return arg1;
     }
 
@@ -384,8 +384,8 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -403,12 +403,12 @@ public final class p {
     public static Object s(Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "transform";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o0 = api.M8.f.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        o0 = api.M8.Sequences$f.$allocate();
         o1 = api.M8.p$c.e;
-        ((api.M8.f) o0).$init(arg1, arg2, o1);
+        ((api.M8.Sequences$f) o0).$init(arg1, arg2, o1);
         return o0;
     }
 
@@ -421,8 +421,8 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                     i0 = 0;
                     o0 = null;
                 case 1:
@@ -434,7 +434,7 @@ public final class p {
                 case 3:
                     api.f7.q.w();
                 case 4:
-                    i1 = api.kotlin.jvm.internal.p.b(arg2, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(arg2, o1);
                     if (i1 == 0) { block = 6; continue; }
                 case 5:
                     return i0;
@@ -457,19 +457,19 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "buffer";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "separator";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "prefix";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
                     o0 = "postfix";
-                    api.kotlin.jvm.internal.p.g(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
                     o0 = "truncated";
-                    api.kotlin.jvm.internal.p.g(arg7, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg7, o0);
                     ((api.java.lang.Appendable) arg2).append(arg4);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                     iA3 = 0;
                     arg4 = null;
                 case 1:
@@ -507,15 +507,15 @@ public final class p {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null, o8 = null;
         int i6 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "separator";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "prefix";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = "postfix";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
         o0 = "truncated";
-        api.kotlin.jvm.internal.p.g(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg6, o0);
         o2 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o2).$init();
         o1 = arg1;
@@ -529,7 +529,7 @@ public final class p {
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.StringBuilder.class);
         arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
         arg2 = "toString(...)";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
         return arg1;
     }
 
@@ -603,8 +603,8 @@ public final class p {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 == 0) { block = 5; continue; }
                 case 1:
@@ -630,11 +630,11 @@ public final class p {
     public static Object y(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "transform";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o0 = api.M8.t.$allocate();
-        ((api.M8.t) o0).$init(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        o0 = api.M8.Sequences$t.$allocate();
+        ((api.M8.Sequences$t) o0).$init(arg1, arg2);
         return o0;
     }
 
@@ -642,11 +642,11 @@ public final class p {
     public static Object z(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "transform";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o0 = api.M8.t.$allocate();
-        ((api.M8.t) o0).$init(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        o0 = api.M8.Sequences$t.$allocate();
+        ((api.M8.Sequences$t) o0).$init(arg1, arg2);
         arg1 = api.M8.k.q(o0);
         return arg1;
     }

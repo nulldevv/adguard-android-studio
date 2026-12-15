@@ -1,6 +1,6 @@
 package lowered.androidx.core.content;
 
-/** androidx.core.content.ContextCompat */
+/** ContextCompat.java (androidx.core.content.ContextCompat) */
 public final class ContextCompat {
     public static final String DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION_SUFFIX = ".DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION";
     public static final int RECEIVER_EXPORTED = 2;
@@ -140,7 +140,7 @@ public final class ContextCompat {
                         o3 = ((api.java.io.File) arg1).getPath();
                         ((api.java.lang.StringBuilder) o2).append(o3);
                         o2 = ((api.java.lang.StringBuilder) o2).$toString();
-                        api.io.sentry.android.core.w0.f(o1, o2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;

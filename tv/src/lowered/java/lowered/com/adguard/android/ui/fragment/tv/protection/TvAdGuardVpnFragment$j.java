@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.protection;
 
-/** com.adguard.android.ui.fragment.tv.protection.TvAdGuardVpnFragment$j */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.tv.protection.TvAdGuardVpnFragment$j) */
 public final class TvAdGuardVpnFragment$j {
     /** Lm6/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class TvAdGuardVpnFragment$j {
         ((api.com.adguard.android.ui.fragment.tv.protection.TvAdGuardVpnFragment$j) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

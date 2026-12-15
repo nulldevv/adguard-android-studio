@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.utils.widget;
 
-/** androidx.constraintlayout.utils.widget.MotionButton */
+/** MotionButton.java (androidx.constraintlayout.utils.widget.MotionButton) */
 public final class MotionButton {
     /** Landroid/graphics/Path; */
     public Object mPath;

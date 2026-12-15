@@ -1,12 +1,12 @@
 package lowered.com.adguard.mobile.multikit.common.ui.behavior;
 
-/** com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior */
+/** ShadowBehavior.kt (com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior) */
 public final class ShadowBehavior {
-    public float a;
+    public float shadowAlphaFactor;
 
     /** <init>(F)V */
-    public static void initialize(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void initialize(Object self, float shadowAlphaFactor) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(shadowAlphaFactor);
         Object o0 = null, oA1 = null;
         int i0 = 0;
         int block = 0;
@@ -14,7 +14,7 @@ public final class ShadowBehavior {
             switch (block) {
                 case 0:
                     ((api.androidx.coordinatorlayout.widget.CoordinatorLayout$Behavior) self).$init();
-                    ((api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior) self).a = Float.intBitsToFloat(bits1);
+                    ((api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior) self).shadowAlphaFactor = Float.intBitsToFloat(bits1);
                     i0 = 0;
                     o0 = null;
                     i0 = bridge.Runtime.cmpg(Float.intBitsToFloat(i0), Float.intBitsToFloat(bits1));
@@ -38,12 +38,12 @@ public final class ShadowBehavior {
     /** a(Lcom/adguard/mobile/multikit/common/ui/behavior/ShadowBehavior;)F */
     public static float a(Object arg1) throws Throwable {
         int iA0 = 0;
-        iA0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior) arg1).a);
+        iA0 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior) arg1).shadowAlphaFactor);
         return Float.intBitsToFloat(iA0);
     }
 
     /** layoutDependsOn(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;)Z */
-    public static int layoutDependsOn(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static int layoutDependsOn(Object self, Object parent, Object child, Object dependency) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         Throwable caughtError = null;
@@ -52,18 +52,18 @@ public final class ShadowBehavior {
             switch (block) {
                 case 0:
                     o0 = "parent";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = "child";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
-                    arg1 = "dependency";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(parent, o0);
+                    parent = "child";
+                    api.kotlin.jvm.internal.Intrinsics.g(child, parent);
+                    parent = "dependency";
+                    api.kotlin.jvm.internal.Intrinsics.g(dependency, parent);
                     iA1 = 0;
-                    arg1 = null;
+                    parent = null;
                 case 1:
                     try {
-                        arg3 = api.com.adguard.mobile.multikit.common.ui.behavior.a.a(arg3);
-                        arg3 = bridge.Runtime.cast(arg3, api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.class);
-                        if (arg3 == null) { block = 4; continue; }
+                        dependency = api.com.adguard.mobile.multikit.common.ui.behavior.Extensions.a(dependency);
+                        dependency = bridge.Runtime.cast(dependency, api.com.adguard.mobile.multikit.common.ui.behavior.SuperBottomSheetBehavior.class);
+                        if (dependency == null) { block = 4; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -71,8 +71,8 @@ public final class ShadowBehavior {
                 case 2:
                     try {
                         o0 = api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior$a.$allocate();
-                        ((api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior$a) o0).$init(self, arg2);
-                        ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) arg3).addBottomSheetCallback(o0);
+                        ((api.com.adguard.mobile.multikit.common.ui.behavior.ShadowBehavior$a) o0).$init(self, child);
+                        ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) dependency).addBottomSheetCallback(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ActivityCompat$1 */
+/** ActivityCompat.java (androidx.core.app.ActivityCompat$1) */
 public final class ActivityCompat$1 {
     /** Landroid/app/Activity; */
     public Object val$activity;

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.CascadingMenuPopup$3 */
+/** CascadingMenuPopup.java (androidx.appcompat.view.menu.CascadingMenuPopup$3) */
 public final class CascadingMenuPopup$3 {
     /** Landroidx/appcompat/view/menu/CascadingMenuPopup; */
     public Object this$0;

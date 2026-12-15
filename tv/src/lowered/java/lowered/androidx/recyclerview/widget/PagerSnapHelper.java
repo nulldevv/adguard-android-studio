@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.PagerSnapHelper */
+/** PagerSnapHelper.java (androidx.recyclerview.widget.PagerSnapHelper) */
 public final class PagerSnapHelper {
     public static final int MAX_SCROLL_ON_FLING_DURATION = 100;
     /** Landroidx/recyclerview/widget/OrientationHelper; */

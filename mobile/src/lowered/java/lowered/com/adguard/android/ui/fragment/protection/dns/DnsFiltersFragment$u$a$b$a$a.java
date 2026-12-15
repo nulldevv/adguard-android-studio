@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a */
+/** DnsFiltersFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) */
 public final class DnsFiltersFragment$u$a$b$a$a {
     /** Lkotlin/jvm/internal/G; */
     public Object e;
@@ -30,7 +30,7 @@ public final class DnsFiltersFragment$u$a$b$a$a {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).o = arg8;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -49,8 +49,8 @@ public final class DnsFiltersFragment$u$a$b$a$a {
             switch (block) {
                 case 0:
                     o0 = "$input";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.kotlin.jvm.internal.G) arg1).e;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    arg1 = ((api.kotlin.jvm.internal.Ref$G) arg1).e;
                     arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT.class);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
@@ -67,7 +67,7 @@ public final class DnsFiltersFragment$u$a$b$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -83,16 +83,16 @@ public final class DnsFiltersFragment$u$a$b$a$a {
                     o1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).i;
                     o2 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).j;
                     o1 = ((api.kotlin.jvm.functions.Function1) o1).invoke(o2);
-                    ((api.kotlin.jvm.internal.G) o0).e = o1;
+                    ((api.kotlin.jvm.internal.Ref$G) o0).e = o1;
                     o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).k;
-                    ((api.D4.j) o0).stop();
+                    ((api.D4.DialogProgressAnimation$j) o0).stop();
                     o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).e;
-                    o0 = ((api.kotlin.jvm.internal.G) o0).e;
+                    o0 = ((api.kotlin.jvm.internal.Ref$G) o0).e;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).l;
                     i1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).m;
-                    ((api.y4.p) o0).e(i1);
+                    ((api.y4.SceneDialog$p) o0).e(i1);
                     block = 4; continue;
                 case 2:
                     o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$a$b$a$a) self).n;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ActivityRecreator$3 */
+/** ActivityRecreator.java (androidx.core.app.ActivityRecreator$3) */
 public final class ActivityRecreator$3 {
     /** Ljava/lang/Object; */
     public Object val$activityThread;
@@ -92,7 +92,7 @@ public final class ActivityRecreator$3 {
                 case 6:
                     o1 = "ActivityRecreator";
                     o2 = "Exception while invoking performStopActivity";
-                    api.io.sentry.android.core.w0.e(o1, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                     block = 12; continue;
                 case 7:
                     o1 = ((api.java.lang.Object) o0).$getClass();

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.YearGridAdapter */
+/** YearGridAdapter.java (com.google.android.material.datepicker.YearGridAdapter) */
 public final class YearGridAdapter {
     /** Lcom/google/android/material/datepicker/MaterialCalendar; */
     public Object materialCalendar;

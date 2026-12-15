@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ViewModel */
+/** ViewModel.java (androidx.lifecycle.ViewModel) */
 public final class ViewModel {
     /** Ljava/util/Map; */
     public Object mBagOfTags;

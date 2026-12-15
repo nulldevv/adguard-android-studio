@@ -1,0 +1,30 @@
+package lowered.y1;
+
+/** StrategiesForNativeStack.kt (y1.i$l) */
+public final class StrategiesForNativeStack$l {
+    /** Ly1/i$l; */
+    public static Object c;
+
+    /** <clinit>()V */
+    public static void initializeClass() throws Throwable {
+        Object o0 = null;
+        o0 = api.y1.StrategiesForNativeStack$l.$allocate();
+        ((api.y1.StrategiesForNativeStack$l) o0).$init();
+        api.y1.StrategiesForNativeStack$l.c = o0;
+        return;
+    }
+
+    /** <init>()V */
+    public static void initialize(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null;
+        int i2 = 0;
+        o0 = api.com.adguard.corelibs.tcpip.ConnectionRequestResult.REJECT;
+        o1 = "REJECT";
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
+        o1 = "Open connections limit is maxed out";
+        i2 = 0;
+        o2 = null;
+        ((api.y1.StrategiesForNativeStack) self).$init(o0, o1, o2);
+        return;
+    }
+}

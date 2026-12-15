@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.InvalidationTracker */
+/** InvalidationTracker.kt (androidx.room.InvalidationTracker) */
 public final class InvalidationTracker {
     public static final String CREATE_TRACKING_TABLE_SQL = "CREATE TEMP TABLE room_table_modification_log (table_id INTEGER PRIMARY KEY, invalidated INTEGER NOT NULL DEFAULT 0)";
     /** Landroidx/room/InvalidationTracker$Companion; */
@@ -62,7 +62,7 @@ public final class InvalidationTracker {
     }
 
     /** <init>(Landroidx/room/RoomDatabase;Ljava/util/Map;Ljava/util/Map;[Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize(Object self, Object database, Object shadowTablesMap, Object viewTables, Object tableNames) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0, iA2 = 0, iA3 = 0;
         int block = 0;
@@ -70,65 +70,65 @@ public final class InvalidationTracker {
             switch (block) {
                 case 0:
                     o0 = "database";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(database, o0);
                     o0 = "shadowTablesMap";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(shadowTablesMap, o0);
                     o0 = "viewTables";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(viewTables, o0);
                     o0 = "tableNames";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(tableNames, o0);
                     ((api.java.lang.Object) self).$init();
-                    ((api.androidx.room.InvalidationTracker) self).database = arg1;
-                    ((api.androidx.room.InvalidationTracker) self).shadowTablesMap = arg2;
-                    ((api.androidx.room.InvalidationTracker) self).viewTables = arg3;
-                    arg2 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
+                    ((api.androidx.room.InvalidationTracker) self).database = database;
+                    ((api.androidx.room.InvalidationTracker) self).shadowTablesMap = shadowTablesMap;
+                    ((api.androidx.room.InvalidationTracker) self).viewTables = viewTables;
+                    shadowTablesMap = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
                     iA3 = 0;
-                    arg3 = null;
-                    ((api.java.util.concurrent.atomic.AtomicBoolean) arg2).$init(iA3);
-                    ((api.androidx.room.InvalidationTracker) self).pendingRefresh = arg2;
-                    arg2 = api.androidx.room.InvalidationTracker$ObservedTableTracker.$allocate();
-                    i0 = java.lang.reflect.Array.getLength(arg4);
-                    ((api.androidx.room.InvalidationTracker$ObservedTableTracker) arg2).$init(i0);
-                    ((api.androidx.room.InvalidationTracker) self).observedTableTracker = arg2;
-                    arg2 = api.androidx.room.InvalidationLiveDataContainer.$allocate();
-                    ((api.androidx.room.InvalidationLiveDataContainer) arg2).$init(arg1);
-                    ((api.androidx.room.InvalidationTracker) self).invalidationLiveDataContainer = arg2;
-                    arg1 = api.androidx.arch.core.internal.SafeIterableMap.$allocate();
-                    ((api.androidx.arch.core.internal.SafeIterableMap) arg1).$init();
-                    ((api.androidx.room.InvalidationTracker) self).observerMap = arg1;
-                    arg1 = api.java.lang.Object.$allocate();
-                    ((api.java.lang.Object) arg1).$init();
-                    ((api.androidx.room.InvalidationTracker) self).syncTriggersLock = arg1;
-                    arg1 = api.java.lang.Object.$allocate();
-                    ((api.java.lang.Object) arg1).$init();
-                    ((api.androidx.room.InvalidationTracker) self).trackerLock = arg1;
-                    arg1 = api.java.util.LinkedHashMap.$allocate();
-                    ((api.java.util.LinkedHashMap) arg1).$init();
-                    ((api.androidx.room.InvalidationTracker) self).tableIdLookup = arg1;
-                    iA1 = java.lang.reflect.Array.getLength(arg4);
-                    arg2 = new api.java.lang.String[iA1];
+                    viewTables = null;
+                    ((api.java.util.concurrent.atomic.AtomicBoolean) shadowTablesMap).$init(iA3);
+                    ((api.androidx.room.InvalidationTracker) self).pendingRefresh = shadowTablesMap;
+                    shadowTablesMap = api.androidx.room.InvalidationTracker$ObservedTableTracker.$allocate();
+                    i0 = java.lang.reflect.Array.getLength(tableNames);
+                    ((api.androidx.room.InvalidationTracker$ObservedTableTracker) shadowTablesMap).$init(i0);
+                    ((api.androidx.room.InvalidationTracker) self).observedTableTracker = shadowTablesMap;
+                    shadowTablesMap = api.androidx.room.InvalidationLiveDataContainer.$allocate();
+                    ((api.androidx.room.InvalidationLiveDataContainer) shadowTablesMap).$init(database);
+                    ((api.androidx.room.InvalidationTracker) self).invalidationLiveDataContainer = shadowTablesMap;
+                    database = api.androidx.arch.core.internal.SafeIterableMap.$allocate();
+                    ((api.androidx.arch.core.internal.SafeIterableMap) database).$init();
+                    ((api.androidx.room.InvalidationTracker) self).observerMap = database;
+                    database = api.java.lang.Object.$allocate();
+                    ((api.java.lang.Object) database).$init();
+                    ((api.androidx.room.InvalidationTracker) self).syncTriggersLock = database;
+                    database = api.java.lang.Object.$allocate();
+                    ((api.java.lang.Object) database).$init();
+                    ((api.androidx.room.InvalidationTracker) self).trackerLock = database;
+                    database = api.java.util.LinkedHashMap.$allocate();
+                    ((api.java.util.LinkedHashMap) database).$init();
+                    ((api.androidx.room.InvalidationTracker) self).tableIdLookup = database;
+                    iA1 = java.lang.reflect.Array.getLength(tableNames);
+                    shadowTablesMap = new api.java.lang.String[iA1];
                 case 1:
                     o0 = "this as java.lang.String).toLowerCase(locale)";
                     o1 = "US";
                     if (iA3 >= iA1) { block = 9; continue; }
                 case 2:
-                    o2 = ((Object[]) arg4)[iA3];
+                    o2 = ((Object[]) tableNames)[iA3];
                     o3 = api.java.util.Locale.US;
-                    api.kotlin.jvm.internal.p.e(o3, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o1);
                     o2 = ((api.java.lang.String) o2).toLowerCase(o3);
-                    api.kotlin.jvm.internal.p.e(o2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o0);
                     o4 = api.java.lang.Integer.valueOf(iA3);
                     o5 = ((api.androidx.room.InvalidationTracker) self).tableIdLookup;
                     ((api.java.util.Map) o5).put(o2, o4);
                     o4 = ((api.androidx.room.InvalidationTracker) self).shadowTablesMap;
-                    o5 = ((Object[]) arg4)[iA3];
+                    o5 = ((Object[]) tableNames)[iA3];
                     o4 = ((api.java.util.Map) o4).get(o5);
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
                     if (o4 == null) { block = 4; continue; }
                 case 3:
-                    api.kotlin.jvm.internal.p.e(o3, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o1);
                     o1 = ((api.java.lang.String) o4).toLowerCase(o3);
-                    api.kotlin.jvm.internal.p.e(o1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o0);
                     block = 5; continue;
                 case 4:
                     i1 = 0;
@@ -140,62 +140,62 @@ public final class InvalidationTracker {
                 case 7:
                     o2 = o1;
                 case 8:
-                    ((Object[]) arg2)[iA3] = o2;
+                    ((Object[]) shadowTablesMap)[iA3] = o2;
                     iA3 = iA3 + 1;
                     block = 1; continue;
                 case 9:
-                    ((api.androidx.room.InvalidationTracker) self).tablesNames = arg2;
-                    arg1 = ((api.androidx.room.InvalidationTracker) self).shadowTablesMap;
-                    arg1 = ((api.java.util.Map) arg1).entrySet();
-                    arg1 = ((api.java.util.Set) arg1).iterator();
+                    ((api.androidx.room.InvalidationTracker) self).tablesNames = shadowTablesMap;
+                    database = ((api.androidx.room.InvalidationTracker) self).shadowTablesMap;
+                    database = ((api.java.util.Map) database).entrySet();
+                    database = ((api.java.util.Set) database).iterator();
                 case 10:
-                    iA2 = ((api.java.util.Iterator) arg1).hasNext();
+                    iA2 = ((api.java.util.Iterator) database).hasNext();
                     if (iA2 == 0) { block = 13; continue; }
                 case 11:
-                    arg2 = ((api.java.util.Iterator) arg1).next();
-                    arg2 = bridge.Runtime.cast(arg2, api.java.util.Map$Entry.class);
-                    arg3 = ((api.java.util.Map$Entry) arg2).getValue();
-                    arg3 = bridge.Runtime.cast(arg3, api.java.lang.String.class);
-                    arg4 = api.java.util.Locale.US;
-                    api.kotlin.jvm.internal.p.e(arg4, o1);
-                    arg3 = ((api.java.lang.String) arg3).toLowerCase(arg4);
-                    api.kotlin.jvm.internal.p.e(arg3, o0);
+                    shadowTablesMap = ((api.java.util.Iterator) database).next();
+                    shadowTablesMap = bridge.Runtime.cast(shadowTablesMap, api.java.util.Map$Entry.class);
+                    viewTables = ((api.java.util.Map$Entry) shadowTablesMap).getValue();
+                    viewTables = bridge.Runtime.cast(viewTables, api.java.lang.String.class);
+                    tableNames = api.java.util.Locale.US;
+                    api.kotlin.jvm.internal.Intrinsics.e(tableNames, o1);
+                    viewTables = ((api.java.lang.String) viewTables).toLowerCase(tableNames);
+                    api.kotlin.jvm.internal.Intrinsics.e(viewTables, o0);
                     o2 = ((api.androidx.room.InvalidationTracker) self).tableIdLookup;
-                    i2 = ((api.java.util.Map) o2).containsKey(arg3);
+                    i2 = ((api.java.util.Map) o2).containsKey(viewTables);
                     if (i2 == 0) { block = 10; continue; }
                 case 12:
-                    arg2 = ((api.java.util.Map$Entry) arg2).getKey();
-                    arg2 = bridge.Runtime.cast(arg2, api.java.lang.String.class);
-                    api.kotlin.jvm.internal.p.e(arg4, o1);
-                    arg2 = ((api.java.lang.String) arg2).toLowerCase(arg4);
-                    api.kotlin.jvm.internal.p.e(arg2, o0);
-                    arg4 = ((api.androidx.room.InvalidationTracker) self).tableIdLookup;
-                    arg3 = api.n6.L.i(arg4, arg3);
-                    ((api.java.util.Map) arg4).put(arg2, arg3);
+                    shadowTablesMap = ((api.java.util.Map$Entry) shadowTablesMap).getKey();
+                    shadowTablesMap = bridge.Runtime.cast(shadowTablesMap, api.java.lang.String.class);
+                    api.kotlin.jvm.internal.Intrinsics.e(tableNames, o1);
+                    shadowTablesMap = ((api.java.lang.String) shadowTablesMap).toLowerCase(tableNames);
+                    api.kotlin.jvm.internal.Intrinsics.e(shadowTablesMap, o0);
+                    tableNames = ((api.androidx.room.InvalidationTracker) self).tableIdLookup;
+                    viewTables = api.n6.L.i(tableNames, viewTables);
+                    ((api.java.util.Map) tableNames).put(shadowTablesMap, viewTables);
                     block = 10; continue;
                 case 13:
-                    arg1 = api.androidx.room.InvalidationTracker$refreshRunnable$1.$allocate();
-                    ((api.androidx.room.InvalidationTracker$refreshRunnable$1) arg1).$init(self);
-                    ((api.androidx.room.InvalidationTracker) self).refreshRunnable = arg1;
+                    database = api.androidx.room.InvalidationTracker$refreshRunnable$1.$allocate();
+                    ((api.androidx.room.InvalidationTracker$refreshRunnable$1) database).$init(self);
+                    ((api.androidx.room.InvalidationTracker) self).refreshRunnable = database;
                     return;
             }
         }
     }
 
     /** <init>(Landroidx/room/RoomDatabase;[Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$2(Object self, Object database, Object tableNames) throws Throwable {
         Object o0 = null, o1 = null;
         int i2 = 0;
         o0 = "database";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(database, o0);
         o0 = "tableNames";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(tableNames, o0);
         o0 = api.n6.L.h();
         o1 = api.n6.L.h();
-        i2 = java.lang.reflect.Array.getLength(arg2);
-        arg2 = api.java.util.Arrays.copyOf$2(arg2, i2);
-        arg2 = bridge.Runtime.cast(arg2, api.java.lang.String[].class);
-        ((api.androidx.room.InvalidationTracker) self).$init(arg1, o0, o1, arg2);
+        i2 = java.lang.reflect.Array.getLength(tableNames);
+        tableNames = api.java.util.Arrays.copyOf$2(tableNames, i2);
+        tableNames = bridge.Runtime.cast(tableNames, api.java.lang.String[].class);
+        ((api.androidx.room.InvalidationTracker) self).$init(database, o0, o1, tableNames);
         return;
     }
 
@@ -211,7 +211,7 @@ public final class InvalidationTracker {
     }
 
     /** resolveViews([Ljava/lang/String;)[Ljava/lang/String; */
-    public static Object resolveViews(Object self, Object arg1) throws Throwable {
+    public static Object resolveViews(Object self, Object names) throws Throwable {
         Object o0 = null, o2 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
         int i1 = 0, i2 = 0, i3 = 0, i5 = 0;
         int block = 0;
@@ -219,30 +219,30 @@ public final class InvalidationTracker {
             switch (block) {
                 case 0:
                     o0 = api.n6.V.b();
-                    i1 = java.lang.reflect.Array.getLength(arg1);
+                    i1 = java.lang.reflect.Array.getLength(names);
                     i2 = 0;
                     o2 = null;
                     i3 = i2;
                 case 1:
                     if (i3 >= i1) { block = 6; continue; }
                 case 2:
-                    o4 = ((Object[]) arg1)[i3];
+                    o4 = ((Object[]) names)[i3];
                     o5 = ((api.androidx.room.InvalidationTracker) self).viewTables;
                     o6 = api.java.util.Locale.US;
                     o7 = "US";
-                    api.kotlin.jvm.internal.p.e(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.e(o6, o7);
                     o8 = ((api.java.lang.String) o4).toLowerCase(o6);
                     o9 = "this as java.lang.String).toLowerCase(locale)";
-                    api.kotlin.jvm.internal.p.e(o8, o9);
+                    api.kotlin.jvm.internal.Intrinsics.e(o8, o9);
                     i5 = ((api.java.util.Map) o5).containsKey(o8);
                     if (i5 == 0) { block = 4; continue; }
                 case 3:
                     o5 = ((api.androidx.room.InvalidationTracker) self).viewTables;
-                    api.kotlin.jvm.internal.p.e(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.e(o6, o7);
                     o4 = ((api.java.lang.String) o4).toLowerCase(o6);
-                    api.kotlin.jvm.internal.p.e(o4, o9);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o9);
                     o4 = ((api.java.util.Map) o5).get(o4);
-                    api.kotlin.jvm.internal.p.c(o4);
+                    api.kotlin.jvm.internal.Intrinsics.c(o4);
                     o4 = bridge.Runtime.cast(o4, api.java.util.Collection.class);
                     ((api.java.util.Set) o0).addAll(o4);
                     block = 5; continue;
@@ -252,19 +252,19 @@ public final class InvalidationTracker {
                     i3 = i3 + 1;
                     block = 1; continue;
                 case 6:
-                    arg1 = api.n6.V.a(o0);
+                    names = api.n6.V.a(o0);
                     o0 = new api.java.lang.String[i2];
-                    arg1 = ((api.java.util.Collection) arg1).toArray(o0);
+                    names = ((api.java.util.Collection) names).toArray(o0);
                     o0 = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.String[].class);
-                    return arg1;
+                    api.kotlin.jvm.internal.Intrinsics.d(names, o0);
+                    names = bridge.Runtime.cast(names, api.java.lang.String[].class);
+                    return names;
             }
         }
     }
 
     /** startTrackingTable(Landroidx/sqlite/db/SupportSQLiteDatabase;I)V */
-    public static void startTrackingTable(Object self, Object arg1, int arg2) throws Throwable {
+    public static void startTrackingTable(Object self, Object db, int tableId) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         int i2 = 0, i3 = 0;
         int block = 0;
@@ -275,13 +275,13 @@ public final class InvalidationTracker {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "INSERT OR IGNORE INTO room_table_modification_log VALUES(";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
+                    ((api.java.lang.StringBuilder) o0).append(tableId);
                     o1 = ", 0)";
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).execSQL(o0);
+                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).execSQL(o0);
                     o0 = ((api.androidx.room.InvalidationTracker) self).tablesNames;
-                    o0 = ((Object[]) o0)[arg2];
+                    o0 = ((Object[]) o0)[tableId];
                     o1 = api.androidx.room.InvalidationTracker.TRIGGERS;
                     i2 = java.lang.reflect.Array.getLength(o1);
                     i3 = 0;
@@ -319,7 +319,7 @@ public final class InvalidationTracker {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     o6 = " = ";
                     ((api.java.lang.StringBuilder) o5).append(o6);
-                    ((api.java.lang.StringBuilder) o5).append(arg2);
+                    ((api.java.lang.StringBuilder) o5).append(tableId);
                     o6 = " AND ";
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append(o4);
@@ -329,8 +329,8 @@ public final class InvalidationTracker {
                     ((api.java.lang.StringBuilder) o5).append(o4);
                     o4 = ((api.java.lang.StringBuilder) o5).$toString();
                     o5 = "StringBuilder().apply(builderAction).toString()";
-                    api.kotlin.jvm.internal.p.e(o4, o5);
-                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).execSQL(o4);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
+                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).execSQL(o4);
                     i3 = i3 + 1;
                     block = 1; continue;
                 case 3:
@@ -340,7 +340,7 @@ public final class InvalidationTracker {
     }
 
     /** stopTrackingTable(Landroidx/sqlite/db/SupportSQLiteDatabase;I)V */
-    public static void stopTrackingTable(Object self, Object arg1, int arg2) throws Throwable {
+    public static void stopTrackingTable(Object self, Object db, int tableId) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, o4 = null, o5 = null, oA2 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -348,7 +348,7 @@ public final class InvalidationTracker {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.room.InvalidationTracker) self).tablesNames;
-                    oA2 = ((Object[]) o0)[arg2];
+                    oA2 = ((Object[]) o0)[tableId];
                     o0 = api.androidx.room.InvalidationTracker.TRIGGERS;
                     i1 = java.lang.reflect.Array.getLength(o0);
                     i2 = 0;
@@ -366,8 +366,8 @@ public final class InvalidationTracker {
                     ((api.java.lang.StringBuilder) o4).append(o3);
                     o3 = ((api.java.lang.StringBuilder) o4).$toString();
                     o4 = "StringBuilder().apply(builderAction).toString()";
-                    api.kotlin.jvm.internal.p.e(o3, o4);
-                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).execSQL(o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o4);
+                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).execSQL(o3);
                     i2 = i2 + 1;
                     block = 1; continue;
                 case 3:
@@ -377,52 +377,52 @@ public final class InvalidationTracker {
     }
 
     /** validateAndResolveTableNames([Ljava/lang/String;)[Ljava/lang/String; */
-    public static Object validateAndResolveTableNames(Object self, Object arg1) throws Throwable {
+    public static Object validateAndResolveTableNames(Object self, Object tableNames) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.androidx.room.InvalidationTracker) self).resolveViews(arg1);
-                    i0 = java.lang.reflect.Array.getLength(arg1);
+                    tableNames = ((api.androidx.room.InvalidationTracker) self).resolveViews(tableNames);
+                    i0 = java.lang.reflect.Array.getLength(tableNames);
                     i1 = 0;
                     o1 = null;
                 case 1:
                     if (i1 >= i0) { block = 5; continue; }
                 case 2:
-                    o2 = ((Object[]) arg1)[i1];
+                    o2 = ((Object[]) tableNames)[i1];
                     o3 = ((api.androidx.room.InvalidationTracker) self).tableIdLookup;
                     o4 = api.java.util.Locale.US;
                     o5 = "US";
-                    api.kotlin.jvm.internal.p.e(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
                     o4 = ((api.java.lang.String) o2).toLowerCase(o4);
                     o5 = "this as java.lang.String).toLowerCase(locale)";
-                    api.kotlin.jvm.internal.p.e(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
                     i3 = ((api.java.util.Map) o3).containsKey(o4);
                     if (i3 == 0) { block = 4; continue; }
                 case 3:
                     i1 = i1 + 1;
                     block = 1; continue;
                 case 4:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
+                    tableNames = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) tableNames).$init();
                     o0 = "There is no table with name ";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
-                    ((api.java.lang.StringBuilder) arg1).append(o2);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    ((api.java.lang.StringBuilder) tableNames).append(o0);
+                    ((api.java.lang.StringBuilder) tableNames).append(o2);
+                    tableNames = ((api.java.lang.StringBuilder) tableNames).$toString();
                     o0 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
+                    tableNames = ((api.java.lang.Object) tableNames).$toString();
+                    ((api.java.lang.IllegalArgumentException) o0).$init(tableNames);
                     throw (Throwable) o0;
                 case 5:
-                    return arg1;
+                    return tableNames;
             }
         }
     }
 
     /** addObserver(Landroidx/room/InvalidationTracker$Observer;)V */
-    public static void addObserver(Object self, Object arg1) throws Throwable {
+    public static void addObserver(Object self, Object observer) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i0 = 0, i2 = 0, i3 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -431,8 +431,8 @@ public final class InvalidationTracker {
             switch (block) {
                 case 0:
                     o0 = "observer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.androidx.room.InvalidationTracker$Observer) arg1).getTables$room_runtime_release();
+                    api.kotlin.jvm.internal.Intrinsics.f(observer, o0);
+                    o0 = ((api.androidx.room.InvalidationTracker$Observer) observer).getTables();
                     o0 = ((api.androidx.room.InvalidationTracker) self).resolveViews(o0);
                     o1 = api.java.util.ArrayList.$allocate();
                     i2 = java.lang.reflect.Array.getLength(o0);
@@ -447,10 +447,10 @@ public final class InvalidationTracker {
                     o5 = ((api.androidx.room.InvalidationTracker) self).tableIdLookup;
                     o6 = api.java.util.Locale.US;
                     o7 = "US";
-                    api.kotlin.jvm.internal.p.e(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.e(o6, o7);
                     o6 = ((api.java.lang.String) o4).toLowerCase(o6);
                     o7 = "this as java.lang.String).toLowerCase(locale)";
-                    api.kotlin.jvm.internal.p.e(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.e(o6, o7);
                     o5 = ((api.java.util.Map) o5).get(o6);
                     o5 = bridge.Runtime.cast(o5, api.java.lang.Integer.class);
                     if (o5 == null) { block = 4; continue; }
@@ -459,91 +459,91 @@ public final class InvalidationTracker {
                     i3 = i3 + 1;
                     block = 1; continue;
                 case 4:
-                    arg1 = api.java.lang.IllegalArgumentException.$allocate();
+                    observer = api.java.lang.IllegalArgumentException.$allocate();
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "There is no table with name ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     ((api.java.lang.StringBuilder) o0).append(o4);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalArgumentException) observer).$init(o0);
+                    throw (Throwable) observer;
                 case 5:
                     o1 = api.n6.q.Y0(o1);
                     o2 = api.androidx.room.InvalidationTracker$ObserverWrapper.$allocate();
-                    ((api.androidx.room.InvalidationTracker$ObserverWrapper) o2).$init(arg1, o1, o0);
+                    ((api.androidx.room.InvalidationTracker$ObserverWrapper) o2).$init(observer, o1, o0);
                     o0 = ((api.androidx.room.InvalidationTracker) self).observerMap;
                     bridge.Runtime.lock(o0);
                 case 6:
                     try {
                         o3 = ((api.androidx.room.InvalidationTracker) self).observerMap;
-                        arg1 = ((api.androidx.arch.core.internal.SafeIterableMap) o3).putIfAbsent(arg1, o2);
-                        arg1 = bridge.Runtime.cast(arg1, api.androidx.room.InvalidationTracker$ObserverWrapper.class);
+                        observer = ((api.androidx.arch.core.internal.SafeIterableMap) o3).putIfAbsent(observer, o2);
+                        observer = bridge.Runtime.cast(observer, api.androidx.room.InvalidationTracker$ObserverWrapper.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
                     }
                 case 7:
                     bridge.Runtime.unlock(o0);
-                    if (arg1 != null) { block = 10; continue; }
+                    if (observer != null) { block = 10; continue; }
                 case 8:
-                    arg1 = ((api.androidx.room.InvalidationTracker) self).observedTableTracker;
+                    observer = ((api.androidx.room.InvalidationTracker) self).observedTableTracker;
                     i0 = java.lang.reflect.Array.getLength(o1);
                     o0 = api.java.util.Arrays.copyOf$4(o1, i0);
-                    iA1 = ((api.androidx.room.InvalidationTracker$ObservedTableTracker) arg1).onAdded(o0);
+                    iA1 = ((api.androidx.room.InvalidationTracker$ObservedTableTracker) observer).onAdded(o0);
                     if (iA1 == 0) { block = 10; continue; }
                 case 9:
-                    ((api.androidx.room.InvalidationTracker) self).syncTriggers$room_runtime_release();
+                    ((api.androidx.room.InvalidationTracker) self).syncTriggers();
                 case 10:
                     return;
                 case 11:
-                    arg1 = caughtError;
+                    observer = caughtError;
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) observer;
             }
         }
     }
 
     /** addWeakObserver(Landroidx/room/InvalidationTracker$Observer;)V */
-    public static void addWeakObserver(Object self, Object arg1) throws Throwable {
+    public static void addWeakObserver(Object self, Object observer) throws Throwable {
         Object o0 = null;
         o0 = "observer";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(observer, o0);
         o0 = api.androidx.room.InvalidationTracker$WeakObserver.$allocate();
-        ((api.androidx.room.InvalidationTracker$WeakObserver) o0).$init(self, arg1);
+        ((api.androidx.room.InvalidationTracker$WeakObserver) o0).$init(self, observer);
         ((api.androidx.room.InvalidationTracker) self).addObserver(o0);
         return;
     }
 
     /** createLiveData([Ljava/lang/String;Ljava/util/concurrent/Callable;)Landroidx/lifecycle/LiveData; */
-    public static Object createLiveData(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createLiveData(Object self, Object tableNames, Object computeFunction) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "tableNames";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(tableNames, o0);
         o0 = "computeFunction";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(computeFunction, o0);
         i0 = 0;
         o0 = null;
-        arg1 = ((api.androidx.room.InvalidationTracker) self).createLiveData(arg1, i0, arg2);
-        return arg1;
+        tableNames = ((api.androidx.room.InvalidationTracker) self).createLiveData(tableNames, i0, computeFunction);
+        return tableNames;
     }
 
     /** createLiveData([Ljava/lang/String;ZLjava/util/concurrent/Callable;)Landroidx/lifecycle/LiveData; */
-    public static Object createLiveData$2(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static Object createLiveData2(Object self, Object tableNames, int inTransaction, Object computeFunction) throws Throwable {
         Object o0 = null;
         o0 = "tableNames";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(tableNames, o0);
         o0 = "computeFunction";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(computeFunction, o0);
         o0 = ((api.androidx.room.InvalidationTracker) self).invalidationLiveDataContainer;
-        arg1 = ((api.androidx.room.InvalidationTracker) self).validateAndResolveTableNames(arg1);
-        arg1 = ((api.androidx.room.InvalidationLiveDataContainer) o0).create(arg1, arg2, arg3);
-        return arg1;
+        tableNames = ((api.androidx.room.InvalidationTracker) self).validateAndResolveTableNames(tableNames);
+        tableNames = ((api.androidx.room.InvalidationLiveDataContainer) o0).create(tableNames, inTransaction, computeFunction);
+        return tableNames;
     }
 
     /** ensureInitialization$room_runtime_release()Z */
-    public static int ensureInitialization$room_runtime_release(Object self) throws Throwable {
+    public static int ensureInitialization(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -570,7 +570,7 @@ public final class InvalidationTracker {
                 case 5:
                     o0 = "ROOM";
                     o2 = "database is not initialized even though it is open";
-                    api.io.sentry.android.core.w0.d(o0, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, o2);
                     return i1;
                 case 6:
                     i0 = 1;
@@ -580,21 +580,21 @@ public final class InvalidationTracker {
     }
 
     /** getCleanupStatement$room_runtime_release()Landroidx/sqlite/db/SupportSQLiteStatement; */
-    public static Object getCleanupStatement$room_runtime_release(Object self) throws Throwable {
+    public static Object getCleanupStatement(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.InvalidationTracker) self).cleanupStatement;
         return o0;
     }
 
     /** getDatabase$room_runtime_release()Landroidx/room/RoomDatabase; */
-    public static Object getDatabase$room_runtime_release(Object self) throws Throwable {
+    public static Object getDatabase(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.InvalidationTracker) self).database;
         return o0;
     }
 
     /** getObserverMap$room_runtime_release()Landroidx/arch/core/internal/SafeIterableMap; */
-    public static Object getObserverMap$room_runtime_release(Object self) throws Throwable {
+    public static Object getObserverMap(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.InvalidationTracker) self).observerMap;
         return o0;
@@ -608,21 +608,21 @@ public final class InvalidationTracker {
     }
 
     /** getTableIdLookup$room_runtime_release()Ljava/util/Map; */
-    public static Object getTableIdLookup$room_runtime_release(Object self) throws Throwable {
+    public static Object getTableIdLookup(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.InvalidationTracker) self).tableIdLookup;
         return o0;
     }
 
     /** getTablesNames$room_runtime_release()[Ljava/lang/String; */
-    public static Object getTablesNames$room_runtime_release(Object self) throws Throwable {
+    public static Object getTablesNames(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.InvalidationTracker) self).tablesNames;
         return o0;
     }
 
     /** internalInit$room_runtime_release(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void internalInit$room_runtime_release(Object self, Object arg1) throws Throwable {
+    public static void internalInit(Object self, Object database) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -631,7 +631,7 @@ public final class InvalidationTracker {
             switch (block) {
                 case 0:
                     o0 = "database";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(database, o0);
                     o0 = ((api.androidx.room.InvalidationTracker) self).trackerLock;
                     bridge.Runtime.lock(o0);
                 case 1:
@@ -644,9 +644,9 @@ public final class InvalidationTracker {
                     }
                 case 2:
                     try {
-                        arg1 = "ROOM";
+                        database = "ROOM";
                         o1 = "Invalidation tracker is initialized twice :/.";
-                        api.io.sentry.android.core.w0.d(arg1, o1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(database, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -655,23 +655,23 @@ public final class InvalidationTracker {
                     bridge.Runtime.unlock(o0);
                     return;
                 case 4:
-                    arg1 = caughtError;
+                    database = caughtError;
                     block = 7; continue;
                 case 5:
                     try {
                         o1 = "PRAGMA temp_store = MEMORY;";
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).execSQL(o1);
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).execSQL(o1);
                         o1 = "PRAGMA recursive_triggers=\'ON\';";
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).execSQL(o1);
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).execSQL(o1);
                         o1 = "CREATE TEMP TABLE room_table_modification_log (table_id INTEGER PRIMARY KEY, invalidated INTEGER NOT NULL DEFAULT 0)";
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).execSQL(o1);
-                        ((api.androidx.room.InvalidationTracker) self).syncTriggers$room_runtime_release(arg1);
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).execSQL(o1);
+                        ((api.androidx.room.InvalidationTracker) self).syncTriggers(database);
                         o1 = "UPDATE room_table_modification_log SET invalidated = 0 WHERE invalidated = 1";
-                        arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).compileStatement(o1);
-                        ((api.androidx.room.InvalidationTracker) self).cleanupStatement = arg1;
+                        database = ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).compileStatement(o1);
+                        ((api.androidx.room.InvalidationTracker) self).cleanupStatement = database;
                         iA1 = 1;
                         ((api.androidx.room.InvalidationTracker) self).initialized = iA1;
-                        arg1 = api.m6.E.a;
+                        database = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -681,13 +681,13 @@ public final class InvalidationTracker {
                     return;
                 case 7:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) database;
             }
         }
     }
 
     /** notifyObserversByTableNames([Ljava/lang/String;)V */
-    public static void notifyObserversByTableNames(Object self, Object arg1) throws Throwable {
+    public static void notifyObserversByTableNames(Object self, Object tables) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i2 = 0, i3 = 0;
         Throwable caughtError = null;
@@ -696,7 +696,7 @@ public final class InvalidationTracker {
             switch (block) {
                 case 0:
                     o0 = "tables";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(tables, o0);
                     o0 = ((api.androidx.room.InvalidationTracker) self).observerMap;
                     bridge.Runtime.lock(o0);
                 case 1:
@@ -720,12 +720,12 @@ public final class InvalidationTracker {
                         o2 = ((api.java.util.Iterator) o1).next();
                         o2 = bridge.Runtime.cast(o2, api.java.util.Map$Entry.class);
                         o3 = "(observer, wrapper)";
-                        api.kotlin.jvm.internal.p.e(o2, o3);
+                        api.kotlin.jvm.internal.Intrinsics.e(o2, o3);
                         o3 = ((api.java.util.Map$Entry) o2).getKey();
                         o3 = bridge.Runtime.cast(o3, api.androidx.room.InvalidationTracker$Observer.class);
                         o2 = ((api.java.util.Map$Entry) o2).getValue();
                         o2 = bridge.Runtime.cast(o2, api.androidx.room.InvalidationTracker$ObserverWrapper.class);
-                        i3 = ((api.androidx.room.InvalidationTracker$Observer) o3).isRemote$room_runtime_release();
+                        i3 = ((api.androidx.room.InvalidationTracker$Observer) o3).isRemote();
                         if (i3 != 0) { block = 2; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -733,7 +733,7 @@ public final class InvalidationTracker {
                     }
                 case 4:
                     try {
-                        ((api.androidx.room.InvalidationTracker$ObserverWrapper) o2).notifyByTableNames$room_runtime_release(arg1);
+                        ((api.androidx.room.InvalidationTracker$ObserverWrapper) o2).notifyByTableNames(tables);
                         block = 2; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -741,7 +741,7 @@ public final class InvalidationTracker {
                     }
                 case 5:
                     try {
-                        arg1 = caughtError;
+                        tables = caughtError;
                         block = 8; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -749,7 +749,7 @@ public final class InvalidationTracker {
                     }
                 case 6:
                     try {
-                        arg1 = api.m6.E.a;
+                        tables = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -759,13 +759,13 @@ public final class InvalidationTracker {
                     return;
                 case 8:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) tables;
             }
         }
     }
 
     /** onAutoCloseCallback$room_runtime_release()V */
-    public static void onAutoCloseCallback$room_runtime_release(Object self) throws Throwable {
+    public static void onAutoCloseCallback(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         Throwable caughtError = null;
@@ -782,7 +782,7 @@ public final class InvalidationTracker {
                         ((api.androidx.room.InvalidationTracker) self).initialized = i1;
                         o1 = ((api.androidx.room.InvalidationTracker) self).observedTableTracker;
                         ((api.androidx.room.InvalidationTracker$ObservedTableTracker) o1).resetTriggerState();
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -840,7 +840,7 @@ public final class InvalidationTracker {
                 case 1:
                     ((api.androidx.room.AutoCloser) o0).incrementCountAndEnsureDbIsOpen();
                 case 2:
-                    ((api.androidx.room.InvalidationTracker) self).syncTriggers$room_runtime_release();
+                    ((api.androidx.room.InvalidationTracker) self).syncTriggers();
                     o0 = ((api.androidx.room.InvalidationTracker) self).refreshRunnable;
                     ((api.java.lang.Runnable) o0).run();
                     return;
@@ -849,7 +849,7 @@ public final class InvalidationTracker {
     }
 
     /** removeObserver(Landroidx/room/InvalidationTracker$Observer;)V */
-    public static void removeObserver(Object self, Object arg1) throws Throwable {
+    public static void removeObserver(Object self, Object observer) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -858,74 +858,74 @@ public final class InvalidationTracker {
             switch (block) {
                 case 0:
                     o0 = "observer";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(observer, o0);
                     o0 = ((api.androidx.room.InvalidationTracker) self).observerMap;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = ((api.androidx.room.InvalidationTracker) self).observerMap;
-                        arg1 = ((api.androidx.arch.core.internal.SafeIterableMap) o1).remove(arg1);
-                        arg1 = bridge.Runtime.cast(arg1, api.androidx.room.InvalidationTracker$ObserverWrapper.class);
+                        observer = ((api.androidx.arch.core.internal.SafeIterableMap) o1).remove(observer);
+                        observer = bridge.Runtime.cast(observer, api.androidx.room.InvalidationTracker$ObserverWrapper.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
                     }
                 case 2:
                     bridge.Runtime.unlock(o0);
-                    if (arg1 == null) { block = 5; continue; }
+                    if (observer == null) { block = 5; continue; }
                 case 3:
                     o0 = ((api.androidx.room.InvalidationTracker) self).observedTableTracker;
-                    arg1 = ((api.androidx.room.InvalidationTracker$ObserverWrapper) arg1).getTableIds$room_runtime_release();
-                    i1 = java.lang.reflect.Array.getLength(arg1);
-                    arg1 = api.java.util.Arrays.copyOf$4(arg1, i1);
-                    iA1 = ((api.androidx.room.InvalidationTracker$ObservedTableTracker) o0).onRemoved(arg1);
+                    observer = ((api.androidx.room.InvalidationTracker$ObserverWrapper) observer).getTableIds();
+                    i1 = java.lang.reflect.Array.getLength(observer);
+                    observer = api.java.util.Arrays.copyOf$4(observer, i1);
+                    iA1 = ((api.androidx.room.InvalidationTracker$ObservedTableTracker) o0).onRemoved(observer);
                     if (iA1 == 0) { block = 5; continue; }
                 case 4:
-                    ((api.androidx.room.InvalidationTracker) self).syncTriggers$room_runtime_release();
+                    ((api.androidx.room.InvalidationTracker) self).syncTriggers();
                 case 5:
                     return;
                 case 6:
-                    arg1 = caughtError;
+                    observer = caughtError;
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) observer;
             }
         }
     }
 
     /** setAutoCloser$room_runtime_release(Landroidx/room/AutoCloser;)V */
-    public static void setAutoCloser$room_runtime_release(Object self, Object arg1) throws Throwable {
+    public static void setAutoCloser(Object self, Object autoCloser) throws Throwable {
         Object o0 = null;
         o0 = "autoCloser";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.room.InvalidationTracker) self).autoCloser = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(autoCloser, o0);
+        ((api.androidx.room.InvalidationTracker) self).autoCloser = autoCloser;
         o0 = api.androidx.room.c.$allocate();
         ((api.androidx.room.c) o0).$init(self);
-        ((api.androidx.room.AutoCloser) arg1).setAutoCloseCallback(o0);
+        ((api.androidx.room.AutoCloser) autoCloser).setAutoCloseCallback(o0);
         return;
     }
 
     /** setCleanupStatement$room_runtime_release(Landroidx/sqlite/db/SupportSQLiteStatement;)V */
-    public static void setCleanupStatement$room_runtime_release(Object self, Object arg1) throws Throwable {
+    public static void setCleanupStatement(Object self, Object arg1) throws Throwable {
         ((api.androidx.room.InvalidationTracker) self).cleanupStatement = arg1;
         return;
     }
 
     /** startMultiInstanceInvalidation$room_runtime_release(Landroid/content/Context;Ljava/lang/String;Landroid/content/Intent;)V */
-    public static void startMultiInstanceInvalidation$room_runtime_release(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void startMultiInstanceInvalidation(Object self, Object context, Object name, Object serviceIntent) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(name, o0);
         o0 = "serviceIntent";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(serviceIntent, o0);
         o0 = api.androidx.room.MultiInstanceInvalidationClient.$allocate();
         o1 = ((api.androidx.room.InvalidationTracker) self).database;
         o6 = ((api.androidx.room.RoomDatabase) o1).getQueryExecutor();
         o1 = o0;
-        o2 = arg1;
-        o3 = arg2;
-        o4 = arg3;
+        o2 = context;
+        o3 = name;
+        o4 = serviceIntent;
         o5 = self;
         ((api.androidx.room.MultiInstanceInvalidationClient) o1).$init(o2, o3, o4, o5, o6);
         ((api.androidx.room.InvalidationTracker) self).multiInstanceInvalidationClient = o0;
@@ -933,7 +933,7 @@ public final class InvalidationTracker {
     }
 
     /** stopMultiInstanceInvalidation$room_runtime_release()V */
-    public static void stopMultiInstanceInvalidation$room_runtime_release(Object self) throws Throwable {
+    public static void stopMultiInstanceInvalidation(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -954,7 +954,7 @@ public final class InvalidationTracker {
     }
 
     /** syncTriggers$room_runtime_release()V */
-    public static void syncTriggers$room_runtime_release(Object self) throws Throwable {
+    public static void syncTriggers(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -970,14 +970,14 @@ public final class InvalidationTracker {
                     o0 = ((api.androidx.room.InvalidationTracker) self).database;
                     o0 = ((api.androidx.room.RoomDatabase) o0).getOpenHelper();
                     o0 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper) o0).getWritableDatabase();
-                    ((api.androidx.room.InvalidationTracker) self).syncTriggers$room_runtime_release(o0);
+                    ((api.androidx.room.InvalidationTracker) self).syncTriggers(o0);
                     return;
             }
         }
     }
 
     /** syncTriggers$room_runtime_release(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void syncTriggers$room_runtime_release$2(Object self, Object arg1) throws Throwable {
+    public static void syncTriggers2(Object self, Object database) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         Throwable caughtError = null;
@@ -987,15 +987,15 @@ public final class InvalidationTracker {
                 case 0:
                     i0 = 1;
                     o1 = "database";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
-                    i1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).inTransaction();
+                    api.kotlin.jvm.internal.Intrinsics.f(database, o1);
+                    i1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).inTransaction();
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     try {
                         o1 = ((api.androidx.room.InvalidationTracker) self).database;
-                        o1 = ((api.androidx.room.RoomDatabase) o1).getCloseLock$room_runtime_release();
+                        o1 = ((api.androidx.room.RoomDatabase) o1).getCloseLock();
                         ((api.java.util.concurrent.locks.Lock) o1).lock();
                     } catch (caught.api.java.lang.IllegalStateException error) {
                         caughtError = error;
@@ -1042,18 +1042,18 @@ public final class InvalidationTracker {
                 case 8:
                     return;
                 case 9:
-                    arg1 = caughtError;
+                    database = caughtError;
                     block = 31; continue;
                 case 10:
-                    arg1 = caughtError;
+                    database = caughtError;
                     block = 32; continue;
                 case 11:
-                    arg1 = caughtError;
+                    database = caughtError;
                     block = 30; continue;
                 case 12:
                     try {
                         o4 = api.androidx.room.InvalidationTracker.Companion;
-                        ((api.androidx.room.InvalidationTracker$Companion) o4).beginTransactionInternal$room_runtime_release(arg1);
+                        ((api.androidx.room.InvalidationTracker$Companion) o4).beginTransactionInternal$room_runtime_release(database);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 27; continue;
@@ -1101,7 +1101,7 @@ public final class InvalidationTracker {
                     }
                 case 18:
                     try {
-                        ((api.androidx.room.InvalidationTracker) self).stopTrackingTable(arg1, i6);
+                        ((api.androidx.room.InvalidationTracker) self).stopTrackingTable(database, i6);
                         block = 21; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1117,7 +1117,7 @@ public final class InvalidationTracker {
                     }
                 case 20:
                     try {
-                        ((api.androidx.room.InvalidationTracker) self).startTrackingTable(arg1, i6);
+                        ((api.androidx.room.InvalidationTracker) self).startTrackingTable(database, i6);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 19; continue;
@@ -1133,15 +1133,15 @@ public final class InvalidationTracker {
                     }
                 case 22:
                     try {
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).setTransactionSuccessful();
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).setTransactionSuccessful();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 19; continue;
                     }
                 case 23:
                     try {
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).endTransaction();
-                        arg1 = api.m6.E.a;
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).endTransaction();
+                        database = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 27; continue;
@@ -1166,11 +1166,11 @@ public final class InvalidationTracker {
                 case 26:
                     block = 33; continue;
                 case 27:
-                    arg1 = caughtError;
+                    database = caughtError;
                     block = 29; continue;
                 case 28:
                     try {
-                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).endTransaction();
+                        ((api.androidx.sqlite.db.SupportSQLiteDatabase) database).endTransaction();
                         throw (Throwable) o0;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1179,7 +1179,7 @@ public final class InvalidationTracker {
                 case 29:
                     try {
                         bridge.Runtime.unlock(o2);
-                        throw (Throwable) arg1;
+                        throw (Throwable) database;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
@@ -1187,7 +1187,7 @@ public final class InvalidationTracker {
                 case 30:
                     try {
                         ((api.java.util.concurrent.locks.Lock) o1).unlock();
-                        throw (Throwable) arg1;
+                        throw (Throwable) database;
                     } catch (caught.api.java.lang.IllegalStateException error) {
                         caughtError = error;
                         block = 10; continue;
@@ -1198,12 +1198,12 @@ public final class InvalidationTracker {
                 case 31:
                     o0 = "ROOM";
                     o1 = "Cannot run invalidation tracker. Is the db closed?";
-                    api.io.sentry.android.core.w0.e(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, o1, database);
                     block = 33; continue;
                 case 32:
                     o0 = "ROOM";
                     o1 = "Cannot run invalidation tracker. Is the db closed?";
-                    api.io.sentry.android.core.w0.e(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, o1, database);
                 case 33:
                     return;
             }

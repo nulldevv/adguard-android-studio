@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transformation;
 
-/** com.google.android.material.transformation.FabTransformationBehavior */
+/** FabTransformationBehavior.java (com.google.android.material.transformation.FabTransformationBehavior) */
 public abstract class FabTransformationBehavior {
     public float dependencyOriginalTranslationX;
     public float dependencyOriginalTranslationY;

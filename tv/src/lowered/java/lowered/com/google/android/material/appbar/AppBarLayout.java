@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.appbar;
 
-/** com.google.android.material.appbar.AppBarLayout */
+/** AppBarLayout.java (com.google.android.material.appbar.AppBarLayout) */
 public final class AppBarLayout {
     public static final int DEF_STYLE_RES = 0;
     public static final int INVALID_SCROLL_RANGE = -1;

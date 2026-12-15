@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.FragmentTransitionSupport */
+/** FragmentTransitionSupport.java (androidx.transition.FragmentTransitionSupport) */
 public final class FragmentTransitionSupport {
 
     /** <init>()V */

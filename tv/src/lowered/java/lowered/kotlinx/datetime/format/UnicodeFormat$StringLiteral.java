@@ -1,16 +1,16 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.UnicodeFormat$StringLiteral */
+/** Unicode.kt (kotlinx.datetime.format.UnicodeFormat$StringLiteral) */
 public final class UnicodeFormat$StringLiteral {
     public String literal;
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object literal) throws Throwable {
         Object o0 = null;
         o0 = "literal";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(literal, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) self).literal = arg1;
+        ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) self).literal = literal;
         return;
     }
 
@@ -39,17 +39,17 @@ public final class UnicodeFormat$StringLiteral {
     }
 
     /** copy(Ljava/lang/String;)Lkotlinx/datetime/format/UnicodeFormat$StringLiteral; */
-    public static Object copy(Object self, Object arg1) throws Throwable {
+    public static Object copy(Object self, Object literal) throws Throwable {
         Object o0 = null;
         o0 = "literal";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(literal, o0);
         o0 = api.kotlinx.datetime.format.UnicodeFormat$StringLiteral.$allocate();
-        ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) o0).$init(arg1);
+        ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) o0).$init(literal);
         return o0;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -57,21 +57,21 @@ public final class UnicodeFormat$StringLiteral {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.kotlinx.datetime.format.UnicodeFormat$StringLiteral ? 1 : 0);
+                    i1 = (other instanceof api.kotlinx.datetime.format.UnicodeFormat$StringLiteral ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     return i2;
                 case 4:
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.UnicodeFormat$StringLiteral.class);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.UnicodeFormat$StringLiteral.class);
                     o1 = ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) self).literal;
-                    arg1 = ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) arg1).literal;
-                    iA1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    other = ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) other).literal;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o1, other);
                     if (iA1 != 0) { block = 6; continue; }
                 case 5:
                     return i2;
@@ -107,7 +107,7 @@ public final class UnicodeFormat$StringLiteral {
                 case 0:
                     o0 = ((api.kotlinx.datetime.format.UnicodeFormat$StringLiteral) self).literal;
                     o1 = "\'";
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = "\'\'";

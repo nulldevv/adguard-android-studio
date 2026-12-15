@@ -1,6 +1,6 @@
 package lowered.androidx.print;
 
-/** androidx.print.PrintHelper$1 */
+/** PrintHelper.java (androidx.print.PrintHelper$1) */
 public final class PrintHelper$1 {
     /** Landroidx/print/PrintHelper; */
     public Object this$0;
@@ -225,7 +225,7 @@ public final class PrintHelper$1 {
                         o3 = ((api.androidx.print.PrintHelper$1) self).val$fileDescriptor;
                         o3 = ((api.android.os.ParcelFileDescriptor) o3).getFileDescriptor();
                         ((api.java.io.FileOutputStream) o2).$init$2(o3);
-                        o2 = api.io.sentry.instrumentation.file.l$b.c(o2, o3);
+                        o2 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.c(o2, o3);
                         ((api.android.graphics.pdf.PdfDocument) arg1).writeTo(o2);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -354,7 +354,7 @@ public final class PrintHelper$1 {
                 case 4:
                     o0 = "PrintHelper";
                     o1 = "Error writing printed content";
-                    api.io.sentry.android.core.w0.e(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, o1, arg1);
                     arg1 = ((api.androidx.print.PrintHelper$1) self).val$writeResultCallback;
                     i0 = 0;
                     o0 = null;

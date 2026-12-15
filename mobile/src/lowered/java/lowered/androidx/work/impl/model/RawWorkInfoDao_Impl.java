@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.RawWorkInfoDao_Impl */
+/** RawWorkInfoDao_Impl.java (androidx.work.impl.model.RawWorkInfoDao_Impl) */
 public final class RawWorkInfoDao_Impl {
     /** Landroidx/room/RoomDatabase; */
     public Object __db;
@@ -363,14 +363,14 @@ public final class RawWorkInfoDao_Impl {
             switch (block) {
                 case 0:
                     o1 = self;
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     i2 = 0;
                     o2 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o3 = "db";
                     o4 = "androidx.work.impl.model.RawWorkInfoDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o3, o4);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o3, o4);
                     o3 = o0;
                     block = 3; continue;
                 case 2:
@@ -1723,9 +1723,9 @@ public final class RawWorkInfoDao_Impl {
                     ((api.android.database.Cursor) o5).close();
                     if (o16 == null) { block = 119; continue; }
                 case 118:
-                    o0 = api.io.sentry.P2.OK;
+                    o0 = api.io.sentry.SpanStatus.OK;
                     o2 = o16;
-                    ((api.io.sentry.a0) o2).h(o0);
+                    ((api.io.sentry.ISpan) o2).h(o0);
                 case 119:
                     return o15;
                 case 120:
@@ -1739,9 +1739,9 @@ public final class RawWorkInfoDao_Impl {
                     if (o2 == null) { block = 125; continue; }
                 case 123:
                     try {
-                        o1 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o2).a(o1);
-                        ((api.io.sentry.a0) o2).g(o0);
+                        o1 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o2).a(o1);
+                        ((api.io.sentry.ISpan) o2).g(o0);
                         block = 125; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1766,7 +1766,7 @@ public final class RawWorkInfoDao_Impl {
                     ((api.android.database.Cursor) o5).close();
                     if (o2 == null) { block = 128; continue; }
                 case 127:
-                    ((api.io.sentry.a0) o2).j();
+                    ((api.io.sentry.ISpan) o2).j();
                 case 128:
                     throw (Throwable) o0;
             }

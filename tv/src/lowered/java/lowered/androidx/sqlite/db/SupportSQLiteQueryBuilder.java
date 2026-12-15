@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteQueryBuilder */
+/** SupportSQLiteQueryBuilder.kt (androidx.sqlite.db.SupportSQLiteQueryBuilder) */
 public final class SupportSQLiteQueryBuilder {
     /** Landroidx/sqlite/db/SupportSQLiteQueryBuilder$Companion; */
     public static Object Companion;
@@ -34,9 +34,9 @@ public final class SupportSQLiteQueryBuilder {
     }
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object table) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).table = arg1;
+        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).table = table;
         return;
     }
 
@@ -108,8 +108,8 @@ public final class SupportSQLiteQueryBuilder {
     }
 
     /** columns([Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteQueryBuilder; */
-    public static Object columns(Object self, Object arg1) throws Throwable {
-        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).columns = arg1;
+    public static Object columns(Object self, Object columns) throws Throwable {
+        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).columns = columns;
         return self;
     }
 
@@ -160,7 +160,7 @@ public final class SupportSQLiteQueryBuilder {
                 case 10:
                     block = 12; continue;
                 case 11:
-                    api.kotlin.jvm.internal.p.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
                     ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).appendColumns(o0, o1);
                     block = 13; continue;
                 case 12:
@@ -188,7 +188,7 @@ public final class SupportSQLiteQueryBuilder {
                     ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).appendClause(o0, o1, o2);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "StringBuilder(capacity).\u2026builderAction).toString()";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o1 = api.androidx.sqlite.db.SimpleSQLiteQuery.$allocate();
                     o2 = ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).bindArgs;
                     ((api.androidx.sqlite.db.SimpleSQLiteQuery) o1).$init(o0, o2);
@@ -206,19 +206,19 @@ public final class SupportSQLiteQueryBuilder {
     }
 
     /** groupBy(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteQueryBuilder; */
-    public static Object groupBy(Object self, Object arg1) throws Throwable {
-        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).groupBy = arg1;
+    public static Object groupBy(Object self, Object groupBy) throws Throwable {
+        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).groupBy = groupBy;
         return self;
     }
 
     /** having(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteQueryBuilder; */
-    public static Object having(Object self, Object arg1) throws Throwable {
-        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).having = arg1;
+    public static Object having(Object self, Object having) throws Throwable {
+        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).having = having;
         return self;
     }
 
     /** limit(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteQueryBuilder; */
-    public static Object limit(Object self, Object arg1) throws Throwable {
+    public static Object limit(Object self, Object limit) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -226,44 +226,44 @@ public final class SupportSQLiteQueryBuilder {
             switch (block) {
                 case 0:
                     o0 = "limit";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(limit, o0);
                     o0 = api.androidx.sqlite.db.SupportSQLiteQueryBuilder.limitPattern;
-                    o0 = ((api.java.util.regex.Pattern) o0).matcher(arg1);
+                    o0 = ((api.java.util.regex.Pattern) o0).matcher(limit);
                     i0 = ((api.java.util.regex.Matcher) o0).matches();
-                    i1 = ((api.java.lang.CharSequence) arg1).length();
+                    i1 = ((api.java.lang.CharSequence) limit).length();
                     if (i1 != 0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).limit = arg1;
+                    ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).limit = limit;
                     return self;
                 case 4:
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "invalid LIMIT clauses:";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.lang.StringBuilder) o0).append(limit);
+                    limit = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
+                    limit = ((api.java.lang.Object) limit).$toString();
+                    ((api.java.lang.IllegalArgumentException) o0).$init(limit);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** orderBy(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteQueryBuilder; */
-    public static Object orderBy(Object self, Object arg1) throws Throwable {
-        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).orderBy = arg1;
+    public static Object orderBy(Object self, Object orderBy) throws Throwable {
+        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).orderBy = orderBy;
         return self;
     }
 
     /** selection(Ljava/lang/String;[Ljava/lang/Object;)Landroidx/sqlite/db/SupportSQLiteQueryBuilder; */
-    public static Object selection(Object self, Object arg1, Object arg2) throws Throwable {
-        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).selection = arg1;
-        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).bindArgs = arg2;
+    public static Object selection(Object self, Object selection, Object bindArgs) throws Throwable {
+        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).selection = selection;
+        ((api.androidx.sqlite.db.SupportSQLiteQueryBuilder) self).bindArgs = bindArgs;
         return self;
     }
 }

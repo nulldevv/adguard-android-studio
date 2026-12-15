@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.AsyncDifferConfig$Builder */
+/** AsyncDifferConfig.java (androidx.recyclerview.widget.AsyncDifferConfig$Builder) */
 public final class AsyncDifferConfig$Builder {
     /** Ljava/util/concurrent/Executor; */
     public static Object sDiffExecutor;

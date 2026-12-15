@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.SplitController$Companion */
+/** SplitController.kt (androidx.window.embedding.SplitController$Companion) */
 public final class SplitController$Companion {
 
     /** <init>()V */
@@ -59,7 +59,7 @@ public final class SplitController$Companion {
                     }
                 case 5:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -72,30 +72,30 @@ public final class SplitController$Companion {
                     throw (Throwable) o1;
                 case 8:
                     o0 = api.androidx.window.embedding.SplitController.access$getGlobalInstance$cp();
-                    api.kotlin.jvm.internal.p.c(o0);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
                     return o0;
             }
         }
     }
 
     /** initialize(Landroid/content/Context;I)V */
-    public static void initialize$3(Object self, Object arg1, int arg2) throws Throwable {
+    public static void initialize2(Object self, Object context, int staticRuleResourceId) throws Throwable {
         Object o0 = null, oA2 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     o0 = api.androidx.window.embedding.SplitRuleParser.$allocate();
                     ((api.androidx.window.embedding.SplitRuleParser) o0).$init();
-                    arg1 = ((api.androidx.window.embedding.SplitRuleParser) o0).parseSplitRules$window_release(arg1, arg2);
+                    context = ((api.androidx.window.embedding.SplitRuleParser) o0).parseSplitRules(context, staticRuleResourceId);
                     oA2 = ((api.androidx.window.embedding.SplitController$Companion) self).getInstance();
-                    if (arg1 != null) { block = 2; continue; }
+                    if (context != null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.n6.V.d();
+                    context = api.n6.V.d();
                 case 2:
-                    api.androidx.window.embedding.SplitController.access$setStaticSplitRules(oA2, arg1);
+                    api.androidx.window.embedding.SplitController.access$setStaticSplitRules(oA2, context);
                     return;
             }
         }

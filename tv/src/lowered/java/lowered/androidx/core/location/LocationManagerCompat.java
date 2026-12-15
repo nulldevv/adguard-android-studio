@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.LocationManagerCompat */
+/** LocationManagerCompat.java (androidx.core.location.LocationManagerCompat) */
 public final class LocationManagerCompat {
     public static final long GET_CURRENT_LOCATION_TIMEOUT_MS = 30000L;
     public static final long MAX_CURRENT_LOCATION_AGE_MS = 10000L;

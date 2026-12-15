@@ -1,6 +1,6 @@
 package lowered.w7;
 
-/** w7.z */
+/** constantValues.kt (w7.z) */
 public final class z {
 
     /** <init>(J)V */
@@ -20,12 +20,12 @@ public final class z {
             switch (block) {
                 case 0:
                     o0 = "module";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = api.O6.k$a.D0;
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    o0 = api.O6.StandardNames$a.D0;
                     arg1 = api.R6.x.a(arg1, o0);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.R6.e) arg1).r();
+                    arg1 = ((api.R6.ClassDescriptor) arg1).r();
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
@@ -33,10 +33,10 @@ public final class z {
                 case 3:
                     if (arg1 != null) { block = 5; continue; }
                 case 4:
-                    arg1 = api.K7.j.NOT_FOUND_UNSIGNED_TYPE;
+                    arg1 = api.K7.ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE;
                     o0 = "ULong";
                     o0 = new api.java.lang.String[] {(api.java.lang.String) o0};
-                    arg1 = api.K7.k.d(arg1, o0);
+                    arg1 = api.K7.ErrorUtils.d(arg1, o0);
                 case 5:
                     return arg1;
             }

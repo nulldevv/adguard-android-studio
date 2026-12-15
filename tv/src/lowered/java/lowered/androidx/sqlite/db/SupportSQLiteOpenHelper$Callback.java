@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteOpenHelper$Callback */
+/** SupportSQLiteOpenHelper.kt (androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) */
 public abstract class SupportSQLiteOpenHelper$Callback {
     /** Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback$Companion; */
     public static Object Companion;
@@ -8,10 +8,10 @@ public abstract class SupportSQLiteOpenHelper$Callback {
     public int version;
 
     /** onCreate(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public abstract void onCreate(Object arg1);
+    public abstract void onCreate(Object db);
 
     /** onUpgrade(Landroidx/sqlite/db/SupportSQLiteDatabase;II)V */
-    public abstract void onUpgrade(Object arg1, int arg2, int arg3);
+    public abstract void onUpgrade(Object db, int oldVersion, int newVersion);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -26,14 +26,14 @@ public abstract class SupportSQLiteOpenHelper$Callback {
     }
 
     /** <init>(I)V */
-    public static void initialize(Object self, int arg1) throws Throwable {
+    public static void initialize(Object self, int version) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).version = arg1;
+        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).version = version;
         return;
     }
 
     /** deleteDatabaseFile(Ljava/lang/String;)V */
-    public static void deleteDatabaseFile(Object self, Object arg1) throws Throwable {
+    public static void deleteDatabaseFile(Object self, Object fileName) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0;
         Throwable caughtError = null;
@@ -43,10 +43,10 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                 case 0:
                     o0 = ":memory:";
                     i1 = 1;
-                    i0 = api.V7.o.x(arg1, o0, i1);
+                    i0 = api.V7.o.x(fileName, o0, i1);
                     if (i0 != 0) { block = 22; continue; }
                 case 1:
-                    i0 = ((api.java.lang.CharSequence) arg1).length();
+                    i0 = ((api.java.lang.CharSequence) fileName).length();
                     i0 = i0 - i1;
                     i2 = 0;
                     o2 = null;
@@ -62,9 +62,9 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                 case 5:
                     i5 = i0;
                 case 6:
-                    i5 = ((api.java.lang.CharSequence) arg1).charAt(i5);
+                    i5 = ((api.java.lang.CharSequence) fileName).charAt(i5);
                     i6 = 32;
-                    i5 = api.kotlin.jvm.internal.p.h(i5, i6);
+                    i5 = api.kotlin.jvm.internal.Intrinsics.h(i5, i6);
                     if (i5 > 0) { block = 8; continue; }
                 case 7:
                     i5 = i1;
@@ -90,7 +90,7 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                     block = 2; continue;
                 case 16:
                     i0 = i0 + i1;
-                    o0 = ((api.java.lang.CharSequence) arg1).subSequence(i3, i0);
+                    o0 = ((api.java.lang.CharSequence) fileName).subSequence(i3, i0);
                     o0 = ((api.java.lang.Object) o0).$toString();
                     i0 = ((api.java.lang.CharSequence) o0).length();
                     if (i0 != 0) { block = 18; continue; }
@@ -101,14 +101,14 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "deleting the database file: ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
+                    ((api.java.lang.StringBuilder) o0).append(fileName);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "SupportSQLite";
-                    api.io.sentry.android.core.w0.f(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o0);
                 case 19:
                     try {
                         o0 = api.java.io.File.$allocate();
-                        ((api.java.io.File) o0).$init(arg1);
+                        ((api.java.io.File) o0).$init(fileName);
                         api.androidx.sqlite.db.SupportSQLiteCompat$Api16Impl.deleteDatabase(o0);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -117,9 +117,9 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                 case 20:
                     block = 22; continue;
                 case 21:
-                    arg1 = caughtError;
+                    fileName = caughtError;
                     o0 = "delete failed: ";
-                    api.io.sentry.android.core.w0.g(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o1, o0, fileName);
                 case 22:
                     return;
             }
@@ -127,15 +127,15 @@ public abstract class SupportSQLiteOpenHelper$Callback {
     }
 
     /** onConfigure(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void onConfigure(Object self, Object arg1) throws Throwable {
+    public static void onConfigure(Object self, Object db) throws Throwable {
         Object o0 = null;
         o0 = "db";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(db, o0);
         return;
     }
 
     /** onCorruption(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void onCorruption(Object self, Object arg1) throws Throwable {
+    public static void onCorruption(Object self, Object db) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         Throwable caughtError = null;
@@ -145,24 +145,24 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                 case 0:
                     o0 = "p.second";
                     o1 = "db";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(db, o1);
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Corruption reported by sqlite on database: ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append$2(arg1);
+                    ((api.java.lang.StringBuilder) o1).append$2(db);
                     o2 = ".path";
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o2 = "SupportSQLite";
-                    api.io.sentry.android.core.w0.d(o2, o1);
-                    i1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).isOpen();
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o1);
+                    i1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).isOpen();
                     if (i1 != 0) { block = 4; continue; }
                 case 1:
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).getPath();
-                    if (arg1 == null) { block = 3; continue; }
+                    db = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).getPath();
+                    if (db == null) { block = 3; continue; }
                 case 2:
-                    ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(arg1);
+                    ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(db);
                 case 3:
                     return;
                 case 4:
@@ -170,7 +170,7 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                     o1 = null;
                 case 5:
                     try {
-                        o1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).getAttachedDbs();
+                        o1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).getAttachedDbs();
                     } catch (caught.api.android.database.sqlite.SQLiteException error) {
                         caughtError = error;
                         block = 8; continue;
@@ -185,7 +185,7 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                     block = 10; continue;
                 case 8:
                     try {
-                        ((api.java.io.Closeable) arg1).close();
+                        ((api.java.io.Closeable) db).close();
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;
                         block = 17; continue;
@@ -198,45 +198,45 @@ public abstract class SupportSQLiteOpenHelper$Callback {
                 case 10:
                     if (o1 == null) { block = 14; continue; }
                 case 11:
-                    arg1 = ((api.java.lang.Iterable) o1).iterator();
+                    db = ((api.java.lang.Iterable) o1).iterator();
                 case 12:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) db).hasNext();
                     if (i1 == 0) { block = 16; continue; }
                 case 13:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) db).next();
                     o1 = bridge.Runtime.cast(o1, api.android.util.Pair.class);
                     o1 = ((api.android.util.Pair) o1).second;
-                    api.kotlin.jvm.internal.p.e(o1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o0);
                     o1 = bridge.Runtime.cast(o1, api.java.lang.String.class);
                     ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(o1);
                     block = 12; continue;
                 case 14:
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).getPath();
-                    if (arg1 == null) { block = 16; continue; }
+                    db = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).getPath();
+                    if (db == null) { block = 16; continue; }
                 case 15:
-                    ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(arg1);
+                    ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(db);
                 case 16:
                     throw (Throwable) o2;
                 case 17:
                     if (o1 == null) { block = 21; continue; }
                 case 18:
-                    arg1 = ((api.java.lang.Iterable) o1).iterator();
+                    db = ((api.java.lang.Iterable) o1).iterator();
                 case 19:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) db).hasNext();
                     if (i1 == 0) { block = 23; continue; }
                 case 20:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) db).next();
                     o1 = bridge.Runtime.cast(o1, api.android.util.Pair.class);
                     o1 = ((api.android.util.Pair) o1).second;
-                    api.kotlin.jvm.internal.p.e(o1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o0);
                     o1 = bridge.Runtime.cast(o1, api.java.lang.String.class);
                     ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(o1);
                     block = 19; continue;
                 case 21:
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).getPath();
-                    if (arg1 == null) { block = 23; continue; }
+                    db = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).getPath();
+                    if (db == null) { block = 23; continue; }
                 case 22:
-                    ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(arg1);
+                    ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) self).deleteDatabaseFile(db);
                 case 23:
                     return;
             }
@@ -244,29 +244,29 @@ public abstract class SupportSQLiteOpenHelper$Callback {
     }
 
     /** onDowngrade(Landroidx/sqlite/db/SupportSQLiteDatabase;II)V */
-    public static void onDowngrade(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void onDowngrade(Object self, Object db, int oldVersion, int newVersion) throws Throwable {
         Object o0 = null, o1 = null, oA2 = null;
         o0 = "db";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = api.android.database.sqlite.SQLiteException.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.f(db, o0);
+        db = api.android.database.sqlite.SQLiteException.$allocate();
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         o1 = "Can\'t downgrade database from version ";
         ((api.java.lang.StringBuilder) o0).append(o1);
-        ((api.java.lang.StringBuilder) o0).append(arg2);
+        ((api.java.lang.StringBuilder) o0).append(oldVersion);
         oA2 = " to ";
         ((api.java.lang.StringBuilder) o0).append(oA2);
-        ((api.java.lang.StringBuilder) o0).append(arg3);
+        ((api.java.lang.StringBuilder) o0).append(newVersion);
         oA2 = ((api.java.lang.StringBuilder) o0).$toString();
-        ((api.android.database.sqlite.SQLiteException) arg1).$init(oA2);
-        throw (Throwable) arg1;
+        ((api.android.database.sqlite.SQLiteException) db).$init(oA2);
+        throw (Throwable) db;
     }
 
     /** onOpen(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void onOpen(Object self, Object arg1) throws Throwable {
+    public static void onOpen(Object self, Object db) throws Throwable {
         Object o0 = null;
         o0 = "db";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(db, o0);
         return;
     }
 }

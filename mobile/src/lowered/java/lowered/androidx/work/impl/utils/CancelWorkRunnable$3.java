@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.CancelWorkRunnable$3 */
+/** CancelWorkRunnable.java (androidx.work.impl.utils.CancelWorkRunnable$3) */
 public final class CancelWorkRunnable$3 {
     public boolean val$allowReschedule;
     public String val$name;

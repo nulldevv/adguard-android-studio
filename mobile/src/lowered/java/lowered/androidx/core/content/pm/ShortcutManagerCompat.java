@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.pm;
 
-/** androidx.core.content.pm.ShortcutManagerCompat */
+/** ShortcutManagerCompat.java (androidx.core.content.pm.ShortcutManagerCompat) */
 public final class ShortcutManagerCompat {
     public static final String ACTION_INSTALL_SHORTCUT = "com.android.launcher.action.INSTALL_SHORTCUT";
     public static final int DEFAULT_MAX_ICON_DIMENSION_DP = 96;

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.parser;
 
-/** androidx.constraintlayout.core.parser.CLParser$TYPE */
+/** CLParser.java (androidx.constraintlayout.core.parser.CLParser$TYPE) */
 public final class CLParser$TYPE {
     /** [Landroidx/constraintlayout/core/parser/CLParser$TYPE; */
     public static Object[] $VALUES;

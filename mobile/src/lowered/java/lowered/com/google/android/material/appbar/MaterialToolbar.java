@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.appbar;
 
-/** com.google.android.material.appbar.MaterialToolbar */
+/** MaterialToolbar.java (com.google.android.material.appbar.MaterialToolbar) */
 public final class MaterialToolbar {
     public static int DEF_STYLE_RES;
     /** [Landroid/widget/ImageView$ScaleType; */

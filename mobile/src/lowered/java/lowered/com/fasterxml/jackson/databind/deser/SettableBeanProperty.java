@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.SettableBeanProperty */
+/** SettableBeanProperty.java (com.fasterxml.jackson.databind.deser.SettableBeanProperty) */
 public abstract class SettableBeanProperty {
     /** Lcom/fasterxml/jackson/databind/JsonDeserializer; */
     public static Object MISSING_VALUE_DESERIALIZER;

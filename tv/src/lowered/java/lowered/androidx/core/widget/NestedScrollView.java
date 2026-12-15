@@ -1,6 +1,6 @@
 package lowered.androidx.core.widget;
 
-/** androidx.core.widget.NestedScrollView */
+/** NestedScrollView.java (androidx.core.widget.NestedScrollView) */
 public final class NestedScrollView {
     /** Landroidx/core/widget/NestedScrollView$AccessibilityDelegate; */
     public static Object ACCESSIBILITY_DELEGATE;
@@ -2666,7 +2666,7 @@ public final class NestedScrollView {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     o0 = "NestedScrollView";
-                    api.io.sentry.android.core.w0.d(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, arg1);
                     block = 32; continue;
                 case 14:
                     i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY(i5));
@@ -3296,7 +3296,7 @@ public final class NestedScrollView {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     o0 = "NestedScrollView";
-                    api.io.sentry.android.core.w0.d(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, arg1);
                     block = 42; continue;
                 case 18:
                     i4 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY(i0));

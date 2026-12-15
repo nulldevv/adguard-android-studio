@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ProcessLifecycleOwner */
+/** ProcessLifecycleOwner.kt (androidx.lifecycle.ProcessLifecycleOwner) */
 public final class ProcessLifecycleOwner {
     /** Landroidx/lifecycle/ProcessLifecycleOwner$Companion; */
     public static Object Companion;
@@ -78,9 +78,9 @@ public final class ProcessLifecycleOwner {
     public static void delayedPauseRunnable$lambda$0(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.lifecycle.ProcessLifecycleOwner) arg1).dispatchPauseIfNeeded$lifecycle_process_release();
-        ((api.androidx.lifecycle.ProcessLifecycleOwner) arg1).dispatchStopIfNeeded$lifecycle_process_release();
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+        ((api.androidx.lifecycle.ProcessLifecycleOwner) arg1).dispatchPauseIfNeeded();
+        ((api.androidx.lifecycle.ProcessLifecycleOwner) arg1).dispatchStopIfNeeded();
         return;
     }
 
@@ -96,12 +96,12 @@ public final class ProcessLifecycleOwner {
     public static void init$lifecycle_process_release(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.lifecycle.ProcessLifecycleOwner.Companion;
-        ((api.androidx.lifecycle.ProcessLifecycleOwner$Companion) o0).init$lifecycle_process_release(arg1);
+        ((api.androidx.lifecycle.ProcessLifecycleOwner$Companion) o0).init(arg1);
         return;
     }
 
     /** activityPaused$lifecycle_process_release()V */
-    public static void activityPaused$lifecycle_process_release(Object self) throws Throwable {
+    public static void activityPaused(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         long l2 = 0L;
@@ -115,7 +115,7 @@ public final class ProcessLifecycleOwner {
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.lifecycle.ProcessLifecycleOwner) self).handler;
-                    api.kotlin.jvm.internal.p.c(o0);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
                     o1 = ((api.androidx.lifecycle.ProcessLifecycleOwner) self).delayedPauseRunnable;
                     l2 = 700L;
                     ((api.android.os.Handler) o0).postDelayed(o1, l2);
@@ -126,7 +126,7 @@ public final class ProcessLifecycleOwner {
     }
 
     /** activityResumed$lifecycle_process_release()V */
-    public static void activityResumed$lifecycle_process_release(Object self) throws Throwable {
+    public static void activityResumed(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -151,7 +151,7 @@ public final class ProcessLifecycleOwner {
                     block = 4; continue;
                 case 3:
                     o0 = ((api.androidx.lifecycle.ProcessLifecycleOwner) self).handler;
-                    api.kotlin.jvm.internal.p.c(o0);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
                     o1 = ((api.androidx.lifecycle.ProcessLifecycleOwner) self).delayedPauseRunnable;
                     ((api.android.os.Handler) o0).removeCallbacks(o1);
                 case 4:
@@ -161,7 +161,7 @@ public final class ProcessLifecycleOwner {
     }
 
     /** activityStarted$lifecycle_process_release()V */
-    public static void activityStarted$lifecycle_process_release(Object self) throws Throwable {
+    public static void activityStarted(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -190,38 +190,38 @@ public final class ProcessLifecycleOwner {
     }
 
     /** activityStopped$lifecycle_process_release()V */
-    public static void activityStopped$lifecycle_process_release(Object self) throws Throwable {
+    public static void activityStopped(Object self) throws Throwable {
         int i0 = 0;
         i0 = ((api.androidx.lifecycle.ProcessLifecycleOwner) self).startedCounter;
         i0 = i0 + -1;
         ((api.androidx.lifecycle.ProcessLifecycleOwner) self).startedCounter = i0;
-        ((api.androidx.lifecycle.ProcessLifecycleOwner) self).dispatchStopIfNeeded$lifecycle_process_release();
+        ((api.androidx.lifecycle.ProcessLifecycleOwner) self).dispatchStopIfNeeded();
         return;
     }
 
     /** attach$lifecycle_process_release(Landroid/content/Context;)V */
-    public static void attach$lifecycle_process_release(Object self, Object arg1) throws Throwable {
+    public static void attach(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = api.android.os.Handler.$allocate();
         ((api.android.os.Handler) o0).$init();
         ((api.androidx.lifecycle.ProcessLifecycleOwner) self).handler = o0;
         o0 = ((api.androidx.lifecycle.ProcessLifecycleOwner) self).registry;
         o1 = api.androidx.lifecycle.Lifecycle$Event.ON_CREATE;
         ((api.androidx.lifecycle.LifecycleRegistry) o0).handleLifecycleEvent(o1);
-        arg1 = ((api.android.content.Context) arg1).getApplicationContext();
+        context = ((api.android.content.Context) context).getApplicationContext();
         o0 = "null cannot be cast to non-null type android.app.Application";
-        api.kotlin.jvm.internal.p.d(arg1, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.android.app.Application.class);
+        api.kotlin.jvm.internal.Intrinsics.d(context, o0);
+        context = bridge.Runtime.cast(context, api.android.app.Application.class);
         o0 = api.androidx.lifecycle.ProcessLifecycleOwner$attach$1.$allocate();
         ((api.androidx.lifecycle.ProcessLifecycleOwner$attach$1) o0).$init(self);
-        ((api.android.app.Application) arg1).registerActivityLifecycleCallbacks(o0);
+        ((api.android.app.Application) context).registerActivityLifecycleCallbacks(o0);
         return;
     }
 
     /** dispatchPauseIfNeeded$lifecycle_process_release()V */
-    public static void dispatchPauseIfNeeded$lifecycle_process_release(Object self) throws Throwable {
+    public static void dispatchPauseIfNeeded(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -243,7 +243,7 @@ public final class ProcessLifecycleOwner {
     }
 
     /** dispatchStopIfNeeded$lifecycle_process_release()V */
-    public static void dispatchStopIfNeeded$lifecycle_process_release(Object self) throws Throwable {
+    public static void dispatchStopIfNeeded(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;

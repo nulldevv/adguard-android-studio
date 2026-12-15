@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonFactory$Feature */
+/** JsonFactory.java (com.fasterxml.jackson.core.JsonFactory$Feature) */
 public final class JsonFactory$Feature {
     /** [Lcom/fasterxml/jackson/core/JsonFactory$Feature; */
     public static Object[] $VALUES;

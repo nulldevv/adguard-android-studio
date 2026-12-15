@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatSpinner$DropdownPopup */
+/** AppCompatSpinner.java (androidx.appcompat.widget.AppCompatSpinner$DropdownPopup) */
 public final class AppCompatSpinner$DropdownPopup {
     /** Landroid/widget/ListAdapter; */
     public Object mAdapter;

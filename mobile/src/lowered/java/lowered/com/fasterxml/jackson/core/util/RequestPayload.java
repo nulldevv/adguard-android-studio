@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.RequestPayload */
+/** RequestPayload.java (com.fasterxml.jackson.core.util.RequestPayload) */
 public final class RequestPayload {
     public static final long serialVersionUID = 1L;
     public String _charset;

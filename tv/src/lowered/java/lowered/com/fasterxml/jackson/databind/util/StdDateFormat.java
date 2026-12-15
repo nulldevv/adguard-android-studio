@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.StdDateFormat */
+/** StdDateFormat.java (com.fasterxml.jackson.databind.util.StdDateFormat) */
 public final class StdDateFormat {
     /** [Ljava/lang/String; */
     public static String[] ALL_FORMATS;

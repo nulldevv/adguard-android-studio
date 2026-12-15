@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.Logger */
+/** Logger.java (androidx.work.Logger) */
 public abstract class Logger {
     public static final int MAX_PREFIXED_TAG_LENGTH = 20;
     public static final int MAX_TAG_LENGTH = 23;

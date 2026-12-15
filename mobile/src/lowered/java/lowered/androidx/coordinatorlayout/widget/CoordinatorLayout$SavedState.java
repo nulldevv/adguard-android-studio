@@ -1,6 +1,6 @@
 package lowered.androidx.coordinatorlayout.widget;
 
-/** androidx.coordinatorlayout.widget.CoordinatorLayout$SavedState */
+/** CoordinatorLayout.java (androidx.coordinatorlayout.widget.CoordinatorLayout$SavedState) */
 public final class CoordinatorLayout$SavedState {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

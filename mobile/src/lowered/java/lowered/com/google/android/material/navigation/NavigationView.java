@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.navigation;
 
-/** com.google.android.material.navigation.NavigationView */
+/** NavigationView.java (com.google.android.material.navigation.NavigationView) */
 public final class NavigationView {
     /** [I */
     public static int[] CHECKED_STATE_SET;

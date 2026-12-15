@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.progressindicator;
 
-/** com.google.android.material.progressindicator.LinearIndeterminateDisjointAnimatorDelegate */
+/** LinearIndeterminateDisjointAnimatorDelegate.java (com.google.android.material.progressindicator.LinearIndeterminateDisjointAnimatorDelegate) */
 public final class LinearIndeterminateDisjointAnimatorDelegate {
     /** Landroid/util/Property; */
     public static Object ANIMATION_FRACTION;

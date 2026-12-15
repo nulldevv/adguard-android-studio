@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state;
 
-/** androidx.constraintlayout.core.state.State$Helper */
+/** State.java (androidx.constraintlayout.core.state.State$Helper) */
 public final class State$Helper {
     /** [Landroidx/constraintlayout/core/state/State$Helper; */
     public static Object[] $VALUES;

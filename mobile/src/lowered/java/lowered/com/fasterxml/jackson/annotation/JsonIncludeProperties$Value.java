@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonIncludeProperties$Value */
+/** JsonIncludeProperties.java (com.fasterxml.jackson.annotation.JsonIncludeProperties$Value) */
 public final class JsonIncludeProperties$Value {
     /** Lcom/fasterxml/jackson/annotation/JsonIncludeProperties$Value; */
     public static Object ALL;

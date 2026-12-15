@@ -1,8 +1,8 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.LicenseOrTrialSuccessActivationActivity */
+/** LicenseOrTrialSuccessActivationActivity.kt (com.adguard.android.ui.activity.LicenseOrTrialSuccessActivationActivity) */
 public final class LicenseOrTrialSuccessActivationActivity {
-    public boolean v;
+    public boolean shouldConfigureEdgeToEdge;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
@@ -14,14 +14,14 @@ public final class LicenseOrTrialSuccessActivationActivity {
         o2 = null;
         i3 = 0;
         o3 = null;
-        ((api.Z4.l) self).$init(i0, i3, i1, o2);
+        ((api.Z4.NavigationFragmentActivity) self).$init(i0, i3, i1, o2);
         return;
     }
 
     /** D()Z */
-    public static int D(Object self) throws Throwable {
+    public static int getShouldConfigureEdgeToEdge(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.activity.LicenseOrTrialSuccessActivationActivity) self).v;
+        i0 = ((api.com.adguard.android.ui.activity.LicenseOrTrialSuccessActivationActivity) self).shouldConfigureEdgeToEdge;
         return i0;
     }
 
@@ -38,12 +38,12 @@ public final class LicenseOrTrialSuccessActivationActivity {
     }
 
     /** r(Landroid/os/Bundle;)V */
-    public static void r(Object self, Object arg1) throws Throwable {
+    public static void r(Object self, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
-        ((api.T4.d) self).$parent$r(arg1);
+        ((api.T4.SymbioticActivity) self).$parent$r(savedInstanceState);
         iA1 = api.e.g.d;
-        ((api.T4.d) self).setContentView(iA1);
+        ((api.T4.SymbioticActivity) self).setContentView(iA1);
         iA1 = 0x10a0000;
         i0 = 0;
         o0 = null;

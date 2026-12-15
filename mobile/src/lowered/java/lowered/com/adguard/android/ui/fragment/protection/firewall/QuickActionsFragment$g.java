@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g */
+/** QuickActionsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) */
 public final class QuickActionsFragment$g {
     /** Landroid/widget/ImageView; */
     public Object e;
@@ -36,7 +36,7 @@ public final class QuickActionsFragment$g {
         ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).p = arg9;
         ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).q = arg10;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -51,38 +51,38 @@ public final class QuickActionsFragment$g {
                     i0 = 0;
                     o0 = null;
                     o1 = "configuration";
-                    api.kotlin.jvm.internal.p.g(arg1, o1);
-                    o1 = ((api.C5.b) arg1).a();
-                    o1 = bridge.Runtime.cast(o1, api.I2.W$e.class);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o1);
+                    o1 = ((api.C5.OptionalHolder) arg1).a();
+                    o1 = bridge.Runtime.cast(o1, api.I2.QuickActionsViewModel$e.class);
                     if (o1 == null) { block = 2; continue; }
                 case 1:
-                    i1 = ((api.I2.W$e) o1).e();
+                    i1 = ((api.I2.QuickActionsViewModel$e) o1).e();
                     block = 3; continue;
                 case 2:
                     i1 = i0;
                 case 3:
                     o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).e;
                     o3 = "$icon";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
-                    o3 = ((api.C5.b) arg1).a();
-                    o3 = bridge.Runtime.cast(o3, api.I2.W$e.class);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
+                    o3 = ((api.C5.OptionalHolder) arg1).a();
+                    o3 = bridge.Runtime.cast(o3, api.I2.QuickActionsViewModel$e.class);
                     if (o3 == null) { block = 5; continue; }
                 case 4:
-                    o3 = ((api.I2.W$e) o3).d();
+                    o3 = ((api.I2.QuickActionsViewModel$e) o3).d();
                     block = 6; continue;
                 case 5:
                     i3 = 0;
                     o3 = null;
                 case 6:
-                    api.X4.b.g(o2, o3);
+                    api.X4.ViewColorStrategyExtensions.g(o2, o3);
                     o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).i;
                     o2 = api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment.G(o2);
                     if (o2 == null) { block = 8; continue; }
                 case 7:
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).i;
                     o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).p;
-                    ((api.N4.Q) o2).a();
-                    api.kotlin.jvm.internal.p.d(o0);
+                    ((api.N4.RecyclerAssistant) o2).a();
+                    api.kotlin.jvm.internal.Intrinsics.d(o0);
                     api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment.N(arg1, o0, i1);
                     return;
                 case 8:
@@ -91,10 +91,10 @@ public final class QuickActionsFragment$g {
                     o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).i;
                     o3 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).j;
                     o4 = "$recyclerView";
-                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o4);
                     o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).k;
                     o5 = "$search";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     arg1 = api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment.O(o2, o3, o4, arg1);
                     api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment.M(o2, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).l;
@@ -103,10 +103,10 @@ public final class QuickActionsFragment$g {
                     o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).k;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) o2).setText(arg1);
                 case 10:
-                    o3 = api.h5.a.a;
+                    o3 = api.h5.Animation.a;
                     o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).m;
                     arg1 = "$preloader";
-                    api.kotlin.jvm.internal.p.f(o4, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).n;
                     o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).j;
                     o5 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).o;
@@ -124,13 +124,13 @@ public final class QuickActionsFragment$g {
                     arg1 = null;
                     o5 = o6;
                     o6 = arg1;
-                    api.h5.a.q(o3, o4, o5, o6, i7, o8);
+                    api.h5.Animation.q(o3, o4, o5, o6, i7, o8);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).i;
                     o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).p;
                     o2 = "$counter";
-                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o2);
                     api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment.N(arg1, o0, i1);
-                    o3 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.a.a;
+                    o3 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingViewOrchestrator.a;
                     o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).o;
                     o5 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).k;
                     o6 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).q;
@@ -145,7 +145,7 @@ public final class QuickActionsFragment$g {
                     o7 = api.java.lang.Integer.valueOf(i7);
                     o0 = new api.java.lang.Integer[] {(api.java.lang.Integer) o0, (api.java.lang.Integer) o1, (api.java.lang.Integer) o2, (api.java.lang.Integer) o7};
                     o0 = api.f7.q.p(o0);
-                    o0 = api.e7.t.a(arg1, o0);
+                    o0 = api.e7.Tuples$t.a(arg1, o0);
                     o7 = api.f7.L.e(o0);
                     i0 = api.e.f.k2;
                     o0 = api.java.lang.Integer.valueOf(i0);
@@ -153,9 +153,9 @@ public final class QuickActionsFragment$g {
                     o1 = api.java.lang.Integer.valueOf(i1);
                     o0 = new api.java.lang.Integer[] {(api.java.lang.Integer) o0, (api.java.lang.Integer) o1};
                     o0 = api.f7.q.p(o0);
-                    arg1 = api.e7.t.a(arg1, o0);
+                    arg1 = api.e7.Tuples$t.a(arg1, o0);
                     o8 = api.f7.L.e(arg1);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.a) o3).a(o4, o5, o6, o7, o8);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingViewOrchestrator) o3).a(o4, o5, o6, o7, o8);
                     return;
             }
         }
@@ -163,9 +163,9 @@ public final class QuickActionsFragment$g {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.C5.b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.C5.OptionalHolder.class);
         ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$g) self).a(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

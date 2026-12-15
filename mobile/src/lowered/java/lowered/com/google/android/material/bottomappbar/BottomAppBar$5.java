@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomappbar;
 
-/** com.google.android.material.bottomappbar.BottomAppBar$5 */
+/** BottomAppBar.java (com.google.android.material.bottomappbar.BottomAppBar$5) */
 public final class BottomAppBar$5 {
     /** Lcom/google/android/material/bottomappbar/BottomAppBar; */
     public Object this$0;

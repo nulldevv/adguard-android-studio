@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.proxy;
 
-/** com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a */
+/** ProxyServerFragment.kt (com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a) */
 public final class ProxyServerFragment$g$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class ProxyServerFragment$g$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class ProxyServerFragment$g$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -34,10 +34,10 @@ public final class ProxyServerFragment$g$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a) self).e;
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.I2.V$a.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.I2.ProxyServerViewModel$a.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -46,7 +46,7 @@ public final class ProxyServerFragment$g$a {
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a) self).i;
                     ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$a) o1).$init(o2);
                     ((api.java.util.List) arg1).add(o1);
-                    o1 = ((api.I2.V$a) o0).c();
+                    o1 = ((api.I2.ProxyServerViewModel$a) o0).c();
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$g$a) self).i;
                     o3 = api.java.util.ArrayList.$allocate();
                     i4 = 10;
@@ -58,20 +58,20 @@ public final class ProxyServerFragment$g$a {
                     if (i4 == 0) { block = 8; continue; }
                 case 4:
                     o4 = ((api.java.util.Iterator) o1).next();
-                    o4 = bridge.Runtime.cast(o4, api.I0.c.class);
+                    o4 = bridge.Runtime.cast(o4, api.I0.OutboundProxy.class);
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$b.$allocate();
-                    o6 = ((api.I2.V$a) o0).d();
+                    o6 = ((api.I2.ProxyServerViewModel$a) o0).d();
                     if (o6 == null) { block = 6; continue; }
                 case 5:
-                    o6 = ((api.I0.c) o6).e();
+                    o6 = ((api.I0.OutboundProxy) o6).getId();
                     block = 7; continue;
                 case 6:
                     i6 = 0;
                     o6 = null;
                 case 7:
-                    o7 = ((api.I0.c) o4).e();
-                    i6 = api.kotlin.jvm.internal.p.b(o6, o7);
-                    o7 = ((api.I2.V$a) o0).a();
+                    o7 = ((api.I0.OutboundProxy) o4).getId();
+                    i6 = api.kotlin.jvm.internal.Intrinsics.b(o6, o7);
+                    o7 = ((api.I2.ProxyServerViewModel$a) o0).a();
                     ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerFragment$b) o5).$init(o2, o4, i6, o7);
                     ((api.java.util.Collection) o3).add(o5);
                     block = 3; continue;

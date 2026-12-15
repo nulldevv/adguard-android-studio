@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.appbar;
 
-/** com.google.android.material.appbar.CollapsingToolbarLayout */
+/** CollapsingToolbarLayout.java (com.google.android.material.appbar.CollapsingToolbarLayout) */
 public final class CollapsingToolbarLayout {
     public static final int DEFAULT_SCRIM_ANIMATION_DURATION = 600;
     public static final int DEF_STYLE_RES = 0;

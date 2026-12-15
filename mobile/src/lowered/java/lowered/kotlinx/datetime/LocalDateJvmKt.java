@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.LocalDateJvmKt */
+/** LocalDate.kt (kotlinx.datetime.LocalDateJvmKt) */
 public final class LocalDateJvmKt {
     public static long maxEpochDay;
     public static long minEpochDay;
@@ -24,11 +24,11 @@ public final class LocalDateJvmKt {
         int iA0 = 0;
         long lA0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "other";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
-        arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue$kotlinx_datetime();
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
+        arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue();
         o0 = api.java.time.temporal.ChronoUnit.DAYS;
         lA0 = ((api.java.time.LocalDate) arg1).until(arg2, o0);
         iA0 = api.kotlinx.datetime.internal.MathKt.clampToInt(lA0);
@@ -40,9 +40,9 @@ public final class LocalDateJvmKt {
         Object o0 = null;
         long l0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "unit";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         l0 = (long) arg2;
         l0 = -l0;
         arg1 = api.kotlinx.datetime.LocalDateJvmKt.plus(arg1, l0, arg3);
@@ -55,11 +55,11 @@ public final class LocalDateJvmKt {
         int iA0 = 0;
         long lA0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "other";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
-        arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue$kotlinx_datetime();
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
+        arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue();
         o0 = api.java.time.temporal.ChronoUnit.MONTHS;
         lA0 = ((api.java.time.LocalDate) arg1).until(arg2, o0);
         iA0 = api.kotlinx.datetime.internal.MathKt.clampToInt(lA0);
@@ -67,7 +67,7 @@ public final class LocalDateJvmKt {
     }
 
     /** ofEpochDayChecked(J)Ljava/time/LocalDate; */
-    public static Object ofEpochDayChecked(long arg1) throws Throwable {
+    public static Object ofEpochDayChecked(long epochDay) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA0 = null, oA1 = null;
         int i0 = 0, i2 = 0;
         long l0 = 0L, l2 = 0L;
@@ -77,15 +77,15 @@ public final class LocalDateJvmKt {
                 case 0:
                     l0 = api.kotlinx.datetime.LocalDateJvmKt.minEpochDay;
                     l2 = api.kotlinx.datetime.LocalDateJvmKt.maxEpochDay;
-                    i2 = Long.compare(arg1, l2);
+                    i2 = Long.compare(epochDay, l2);
                     if (i2 > 0) { block = 3; continue; }
                 case 1:
-                    i0 = Long.compare(l0, arg1);
+                    i0 = Long.compare(l0, epochDay);
                     if (i0 > 0) { block = 3; continue; }
                 case 2:
-                    oA0 = api.java.time.LocalDate.ofEpochDay(arg1);
+                    oA0 = api.java.time.LocalDate.ofEpochDay(epochDay);
                     oA1 = "ofEpochDay(...)";
-                    api.kotlin.jvm.internal.p.f(oA0, oA1);
+                    api.kotlin.jvm.internal.Intrinsics.f(oA0, oA1);
                     return oA0;
                 case 3:
                     o0 = api.java.time.DateTimeException.$allocate();
@@ -93,7 +93,7 @@ public final class LocalDateJvmKt {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "The resulting day ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    ((api.java.lang.StringBuilder) o1).append(epochDay);
                     oA0 = " is out of supported LocalDate range.";
                     ((api.java.lang.StringBuilder) o1).append(oA0);
                     oA0 = ((api.java.lang.StringBuilder) o1).$toString();
@@ -113,16 +113,16 @@ public final class LocalDateJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "other";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    o0 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
-                    o1 = ((api.kotlinx.datetime.LocalDate) arg2).getValue$kotlinx_datetime();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+                    o0 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
+                    o1 = ((api.kotlinx.datetime.LocalDate) arg2).getValue();
                     o2 = api.java.time.temporal.ChronoUnit.MONTHS;
                     l2 = ((api.java.time.LocalDate) o0).until(o1, o2);
                     o0 = ((api.java.time.LocalDate) o0).plusMonths(l2);
                     o4 = "plusMonths(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o4);
                     o4 = api.java.time.temporal.ChronoUnit.DAYS;
                     l0 = ((api.java.time.LocalDate) o0).until(o1, o4);
                     l4 = 2147483647L;
@@ -162,16 +162,16 @@ public final class LocalDateJvmKt {
         Object o0 = null;
         long l0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "unit";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         l0 = (long) arg2;
         arg1 = api.kotlinx.datetime.LocalDateJvmKt.plus(arg1, l0, arg3);
         return arg1;
     }
 
     /** plus(Lkotlinx/datetime/LocalDate;JLkotlinx/datetime/DateTimeUnit$DateBased;)Lkotlinx/datetime/LocalDate; */
-    public static Object plus$2(Object arg1, long arg2, Object arg3) throws Throwable {
+    public static Object plus2(Object arg1, long arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, oA1 = null;
         int i0 = 0, i1 = 0;
         long l0 = 0L, l1 = 0L, l2 = 0L;
@@ -181,9 +181,9 @@ public final class LocalDateJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "unit";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                 case 1:
                     try {
                         i0 = (arg3 instanceof api.kotlinx.datetime.DateTimeUnit$DayBased ? 1 : 0);
@@ -199,7 +199,7 @@ public final class LocalDateJvmKt {
                         i0 = ((api.kotlinx.datetime.DateTimeUnit$DayBased) o0).getDays();
                         l0 = (long) i0;
                         l0 = api.kotlinx.datetime.internal.MathJvmKt.safeMultiply(arg2, l0);
-                        o2 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
+                        o2 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
                         l2 = ((api.java.time.LocalDate) o2).toEpochDay();
                         l0 = api.kotlinx.datetime.internal.MathJvmKt.safeAdd(l2, l0);
                         o0 = api.kotlinx.datetime.LocalDateJvmKt.ofEpochDayChecked(l0);
@@ -226,7 +226,7 @@ public final class LocalDateJvmKt {
                     }
                 case 5:
                     try {
-                        o0 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
+                        o0 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
                         o1 = arg3;
                         o1 = bridge.Runtime.cast(o1, api.kotlinx.datetime.DateTimeUnit$MonthBased.class);
                         i1 = ((api.kotlinx.datetime.DateTimeUnit$MonthBased) o1).getMonths();
@@ -248,8 +248,8 @@ public final class LocalDateJvmKt {
                     }
                 case 7:
                     try {
-                        o0 = api.e7.l.$allocate();
-                        ((api.e7.l) o0).$init();
+                        o0 = api.e7.NoWhenBranchMatchedException.$allocate();
+                        ((api.e7.NoWhenBranchMatchedException) o0).$init();
                         throw (Throwable) o0;
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -286,7 +286,7 @@ public final class LocalDateJvmKt {
     }
 
     /** plus(Lkotlinx/datetime/LocalDate;Lkotlinx/datetime/DatePeriod;)Lkotlinx/datetime/LocalDate; */
-    public static Object plus$3(Object arg1, Object arg2) throws Throwable {
+    public static Object plus3(Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         long l1 = 0L;
@@ -296,13 +296,13 @@ public final class LocalDateJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "period";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                 case 1:
                     try {
-                        o0 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
-                        i1 = ((api.kotlinx.datetime.DatePeriod) arg2).getTotalMonths$kotlinx_datetime();
+                        o0 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
+                        i1 = ((api.kotlinx.datetime.DatePeriod) arg2).getTotalMonths();
                         if (i1 == 0) { block = 3; continue; }
                     } catch (caught.api.java.time.DateTimeException error) {
                         caughtError = error;
@@ -310,7 +310,7 @@ public final class LocalDateJvmKt {
                     }
                 case 2:
                     try {
-                        i1 = ((api.kotlinx.datetime.DatePeriod) arg2).getTotalMonths$kotlinx_datetime();
+                        i1 = ((api.kotlinx.datetime.DatePeriod) arg2).getTotalMonths();
                         l1 = (long) i1;
                         o0 = ((api.java.time.LocalDate) o0).plusMonths(l1);
                     } catch (caught.api.java.time.DateTimeException error) {
@@ -350,7 +350,7 @@ public final class LocalDateJvmKt {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "The result of adding ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    o1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
+                    o1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o1 = " to ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
@@ -365,13 +365,13 @@ public final class LocalDateJvmKt {
     }
 
     /** plus(Lkotlinx/datetime/LocalDate;Lkotlinx/datetime/DateTimeUnit$DateBased;)Lkotlinx/datetime/LocalDate; */
-    public static Object plus$4(Object arg1, Object arg2) throws Throwable {
+    public static Object plus4(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         long l0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "unit";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         l0 = 1L;
         arg1 = api.kotlinx.datetime.LocalDateJvmKt.plus(arg1, l0, arg2);
         return arg1;
@@ -387,16 +387,16 @@ public final class LocalDateJvmKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "other";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "unit";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     i0 = (arg3 instanceof api.kotlinx.datetime.DateTimeUnit$MonthBased ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
-                    arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue$kotlinx_datetime();
+                    arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
+                    arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue();
                     o0 = api.java.time.temporal.ChronoUnit.MONTHS;
                     lA0 = ((api.java.time.LocalDate) arg1).until(arg2, o0);
                     arg3 = bridge.Runtime.cast(arg3, api.kotlinx.datetime.DateTimeUnit$MonthBased.class);
@@ -409,8 +409,8 @@ public final class LocalDateJvmKt {
                     i0 = (arg3 instanceof api.kotlinx.datetime.DateTimeUnit$DayBased ? 1 : 0);
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
-                    arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue$kotlinx_datetime();
+                    arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
+                    arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue();
                     o0 = api.java.time.temporal.ChronoUnit.DAYS;
                     lA0 = ((api.java.time.LocalDate) arg1).until(arg2, o0);
                     arg3 = bridge.Runtime.cast(arg3, api.kotlinx.datetime.DateTimeUnit$DayBased.class);
@@ -421,8 +421,8 @@ public final class LocalDateJvmKt {
                 case 4:
                     return iA0;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
@@ -434,11 +434,11 @@ public final class LocalDateJvmKt {
         int iA0 = 0;
         long lA0 = 0L;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "other";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue$kotlinx_datetime();
-        arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue$kotlinx_datetime();
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        arg1 = ((api.kotlinx.datetime.LocalDate) arg1).getValue();
+        arg2 = ((api.kotlinx.datetime.LocalDate) arg2).getValue();
         o0 = api.java.time.temporal.ChronoUnit.YEARS;
         lA0 = ((api.java.time.LocalDate) arg1).until(arg2, o0);
         iA0 = api.kotlinx.datetime.internal.MathKt.clampToInt(lA0);

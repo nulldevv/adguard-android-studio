@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.FeedbackFragment$b */
+/** FeedbackFragment.kt (com.adguard.android.ui.fragment.preferences.FeedbackFragment$b) */
 public final class FeedbackFragment$b {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -37,7 +37,7 @@ public final class FeedbackFragment$b {
         api.com.adguard.android.ui.fragment.preferences.FeedbackFragment$b.ActivationInProgress = o0;
         o0 = api.com.adguard.android.ui.fragment.preferences.FeedbackFragment$b.$values();
         api.com.adguard.android.ui.fragment.preferences.FeedbackFragment$b.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.preferences.FeedbackFragment$b.$ENTRIES = o0;
         return;
     }

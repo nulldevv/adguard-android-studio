@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.MediaBrowserCompat$k */
+/** MediaBrowserCompat.java (android.support.v4.media.MediaBrowserCompat$k) */
 public final class MediaBrowserCompat$k {
     /** Landroid/os/Messenger; */
     public Object a;

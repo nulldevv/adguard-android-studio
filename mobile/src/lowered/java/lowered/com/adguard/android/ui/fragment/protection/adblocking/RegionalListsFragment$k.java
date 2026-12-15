@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$k */
+/** RegionalListsFragment.kt (com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$k) */
 public final class RegionalListsFragment$k {
     /** Lcom/adguard/android/ui/fragment/protection/adblocking/RegionalListsFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class RegionalListsFragment$k {
         ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$k) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class RegionalListsFragment$k {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$k) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -33,7 +33,7 @@ public final class RegionalListsFragment$k {
         ((api.android.os.Bundle) o2).$init();
         o3 = ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment$k) self).e;
         o3 = ((api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment) o3).M();
-        o2 = api.x3.c.i(o2, o3);
+        o2 = api.x3.BundleExtensions.i(o2, o3);
         api.com.adguard.android.ui.fragment.protection.adblocking.RegionalListsFragment.H(o0, i1, o2);
         return;
     }

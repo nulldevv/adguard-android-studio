@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ext;
 
-/** com.fasterxml.jackson.databind.ext.OptionalHandlerFactory */
+/** OptionalHandlerFactory.java (com.fasterxml.jackson.databind.ext.OptionalHandlerFactory) */
 public final class OptionalHandlerFactory {
     /** Ljava/lang/Class; */
     public static Object CLASS_DOM_DOCUMENT;

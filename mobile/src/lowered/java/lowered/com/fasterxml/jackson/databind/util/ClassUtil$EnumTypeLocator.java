@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.ClassUtil$EnumTypeLocator */
+/** ClassUtil.java (com.fasterxml.jackson.databind.util.ClassUtil$EnumTypeLocator) */
 public final class ClassUtil$EnumTypeLocator {
     /** Lcom/fasterxml/jackson/databind/util/ClassUtil$EnumTypeLocator; */
     public static Object instance;

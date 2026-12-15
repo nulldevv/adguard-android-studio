@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result.contract;
 
-/** androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion */
+/** ActivityResultContracts.kt (androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) */
 public final class ActivityResultContracts$PickVisualMedia$Companion {
 
     /** <init>()V */
@@ -26,37 +26,37 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
     }
 
     /** getGmsPicker$activity_release(Landroid/content/Context;)Landroid/content/pm/ResolveInfo; */
-    public static Object getGmsPicker$activity_release(Object self, Object arg1) throws Throwable {
+    public static Object getGmsPicker(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = ((api.android.content.Context) arg1).getPackageManager();
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        context = ((api.android.content.Context) context).getPackageManager();
         o0 = api.android.content.Intent.$allocate();
         o1 = "com.google.android.gms.provider.action.PICK_IMAGES";
         ((api.android.content.Intent) o0).$init(o1);
         i1 = 0x110000;
-        arg1 = ((api.android.content.pm.PackageManager) arg1).resolveActivity(o0, i1);
-        return arg1;
+        context = ((api.android.content.pm.PackageManager) context).resolveActivity(o0, i1);
+        return context;
     }
 
     /** getSystemFallbackPicker$activity_release(Landroid/content/Context;)Landroid/content/pm/ResolveInfo; */
-    public static Object getSystemFallbackPicker$activity_release(Object self, Object arg1) throws Throwable {
+    public static Object getSystemFallbackPicker(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = ((api.android.content.Context) arg1).getPackageManager();
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        context = ((api.android.content.Context) context).getPackageManager();
         o0 = api.android.content.Intent.$allocate();
         o1 = "androidx.activity.result.contract.action.PICK_IMAGES";
         ((api.android.content.Intent) o0).$init(o1);
         i1 = 0x110000;
-        arg1 = ((api.android.content.pm.PackageManager) arg1).resolveActivity(o0, i1);
-        return arg1;
+        context = ((api.android.content.pm.PackageManager) context).resolveActivity(o0, i1);
+        return context;
     }
 
     /** getVisualMimeType$activity_release(Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$VisualMediaType;)Ljava/lang/String; */
-    public static Object getVisualMimeType$activity_release(Object self, Object arg1) throws Throwable {
+    public static Object getVisualMimeType(Object self, Object input) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -64,43 +64,43 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
             switch (block) {
                 case 0:
                     o0 = "input";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$ImageOnly ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(input, o0);
+                    i0 = (input instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$ImageOnly ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = "image/*";
+                    input = "image/*";
                     block = 8; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$VideoOnly ? 1 : 0);
+                    i0 = (input instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$VideoOnly ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    arg1 = "video/*";
+                    input = "video/*";
                     block = 8; continue;
                 case 4:
-                    i0 = (arg1 instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$SingleMimeType ? 1 : 0);
+                    i0 = (input instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$SingleMimeType ? 1 : 0);
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$SingleMimeType.class);
-                    arg1 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$SingleMimeType) arg1).getMimeType();
+                    input = bridge.Runtime.cast(input, api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$SingleMimeType.class);
+                    input = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$SingleMimeType) input).getMimeType();
                     block = 8; continue;
                 case 6:
-                    iA1 = (arg1 instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$ImageAndVideo ? 1 : 0);
+                    iA1 = (input instanceof api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$ImageAndVideo ? 1 : 0);
                     if (iA1 == 0) { block = 9; continue; }
                 case 7:
                     iA1 = 0;
-                    arg1 = null;
+                    input = null;
                 case 8:
-                    return arg1;
+                    return input;
                 case 9:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    input = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) input).$init();
+                    throw (Throwable) input;
             }
         }
     }
 
     /** isGmsPickerAvailable$activity_release(Landroid/content/Context;)Z */
-    public static int isGmsPickerAvailable$activity_release(Object self, Object arg1) throws Throwable {
+    public static int isGmsPickerAvailable(Object self, Object context) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -108,15 +108,15 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).getGmsPicker$activity_release(arg1);
-                    if (arg1 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+                    context = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).getGmsPicker(context);
+                    if (context == null) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    context = null;
                 case 3:
                     return iA1;
             }
@@ -126,12 +126,12 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
     /** isPhotoPickerAvailable()Z */
     public static int isPhotoPickerAvailable(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isSystemPickerAvailable$activity_release();
+        i0 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isSystemPickerAvailable();
         return i0;
     }
 
     /** isPhotoPickerAvailable(Landroid/content/Context;)Z */
-    public static int isPhotoPickerAvailable$2(Object self, Object arg1) throws Throwable {
+    public static int isPhotoPickerAvailable2(Object self, Object context) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -139,20 +139,20 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isSystemPickerAvailable$activity_release();
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+                    i0 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isSystemPickerAvailable();
                     if (i0 != 0) { block = 5; continue; }
                 case 1:
-                    i0 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isSystemFallbackPickerAvailable$activity_release(arg1);
+                    i0 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isSystemFallbackPickerAvailable(context);
                     if (i0 != 0) { block = 5; continue; }
                 case 2:
-                    iA1 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isGmsPickerAvailable$activity_release(arg1);
+                    iA1 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).isGmsPickerAvailable(context);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    context = null;
                     block = 6; continue;
                 case 5:
                     iA1 = 1;
@@ -163,7 +163,7 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
     }
 
     /** isSystemFallbackPickerAvailable$activity_release(Landroid/content/Context;)Z */
-    public static int isSystemFallbackPickerAvailable$activity_release(Object self, Object arg1) throws Throwable {
+    public static int isSystemFallbackPickerAvailable(Object self, Object context) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -171,15 +171,15 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).getSystemFallbackPicker$activity_release(arg1);
-                    if (arg1 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+                    context = ((api.androidx.activity.result.contract.ActivityResultContracts$PickVisualMedia$Companion) self).getSystemFallbackPicker(context);
+                    if (context == null) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    context = null;
                 case 3:
                     return iA1;
             }
@@ -187,7 +187,7 @@ public final class ActivityResultContracts$PickVisualMedia$Companion {
     }
 
     /** isSystemPickerAvailable$activity_release()Z */
-    public static int isSystemPickerAvailable$activity_release(Object self) throws Throwable {
+    public static int isSystemPickerAvailable(Object self) throws Throwable {
         Object o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;

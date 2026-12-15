@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.ColorResourcesTableCreator$TypeSpecChunk */
+/** ColorResourcesTableCreator.java (com.google.android.material.color.ColorResourcesTableCreator$TypeSpecChunk) */
 public final class ColorResourcesTableCreator$TypeSpecChunk {
     public static final short HEADER_SIZE = 16;
     public static final int SPEC_PUBLIC = 1073741824;

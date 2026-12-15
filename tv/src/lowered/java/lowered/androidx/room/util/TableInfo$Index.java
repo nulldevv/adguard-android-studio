@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.TableInfo$Index */
+/** TableInfo.kt (androidx.room.util.TableInfo$Index) */
 public final class TableInfo$Index {
     /** Landroidx/room/util/TableInfo$Index$Companion; */
     public static Object Companion;
@@ -25,7 +25,7 @@ public final class TableInfo$Index {
     }
 
     /** <init>(Ljava/lang/String;ZLjava/util/List;)V */
-    public static void initialize(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object name, int unique, Object columns) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i2 = 0;
         int block = 0;
@@ -33,10 +33,10 @@ public final class TableInfo$Index {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(name, o0);
                     o0 = "columns";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
-                    i0 = ((api.java.util.List) arg3).size();
+                    api.kotlin.jvm.internal.Intrinsics.f(columns, o0);
+                    i0 = ((api.java.util.List) columns).size();
                     o1 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o1).$init(i0);
                     i2 = 0;
@@ -50,14 +50,14 @@ public final class TableInfo$Index {
                     i2 = i2 + 1;
                     block = 1; continue;
                 case 3:
-                    ((api.androidx.room.util.TableInfo$Index) self).$init(arg1, arg2, arg3, o1);
+                    ((api.androidx.room.util.TableInfo$Index) self).$init(name, unique, columns, o1);
                     return;
             }
         }
     }
 
     /** <init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V */
-    public static void initialize$2(Object self, Object arg1, int arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize$2(Object self, Object name, int unique, Object columns, Object orders) throws Throwable {
         Object o0 = null, oA2 = null;
         int iA1 = 0;
         int block = 0;
@@ -65,53 +65,53 @@ public final class TableInfo$Index {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(name, o0);
                     o0 = "columns";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(columns, o0);
                     o0 = "orders";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(orders, o0);
                     ((api.java.lang.Object) self).$init();
-                    ((api.androidx.room.util.TableInfo$Index) self).name = arg1;
-                    ((api.androidx.room.util.TableInfo$Index) self).unique = arg2;
-                    ((api.androidx.room.util.TableInfo$Index) self).columns = arg3;
-                    ((api.androidx.room.util.TableInfo$Index) self).orders = arg4;
-                    iA1 = ((api.java.util.Collection) arg4).isEmpty();
+                    ((api.androidx.room.util.TableInfo$Index) self).name = name;
+                    ((api.androidx.room.util.TableInfo$Index) self).unique = unique;
+                    ((api.androidx.room.util.TableInfo$Index) self).columns = columns;
+                    ((api.androidx.room.util.TableInfo$Index) self).orders = orders;
+                    iA1 = ((api.java.util.Collection) orders).isEmpty();
                     if (iA1 == 0) { block = 4; continue; }
                 case 1:
-                    iA1 = ((api.java.util.List) arg3).size();
-                    arg4 = api.java.util.ArrayList.$allocate();
-                    ((api.java.util.ArrayList) arg4).$init(iA1);
-                    arg2 = 0;
+                    iA1 = ((api.java.util.List) columns).size();
+                    orders = api.java.util.ArrayList.$allocate();
+                    ((api.java.util.ArrayList) orders).$init(iA1);
+                    unique = 0;
                     oA2 = null;
                 case 2:
-                    if (arg2 >= iA1) { block = 4; continue; }
+                    if (unique >= iA1) { block = 4; continue; }
                 case 3:
-                    arg3 = api.androidx.room.Index$Order.ASC;
-                    arg3 = ((api.java.lang.Enum) arg3).name();
-                    ((api.java.util.ArrayList) arg4).add(arg3);
-                    arg2 = arg2 + 1;
+                    columns = api.androidx.room.Index$Order.ASC;
+                    columns = ((api.java.lang.Enum) columns).name();
+                    ((api.java.util.ArrayList) orders).add(columns);
+                    unique = unique + 1;
                     block = 2; continue;
                 case 4:
-                    ((api.androidx.room.util.TableInfo$Index) self).orders = arg4;
+                    ((api.androidx.room.util.TableInfo$Index) self).orders = orders;
                     return;
             }
         }
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     return iA1;
                 case 2:
-                    i0 = (arg1 instanceof api.androidx.room.util.TableInfo$Index ? 1 : 0);
+                    i0 = (other instanceof api.androidx.room.util.TableInfo$Index ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 != 0) { block = 4; continue; }
@@ -119,22 +119,22 @@ public final class TableInfo$Index {
                     return i1;
                 case 4:
                     i0 = ((api.androidx.room.util.TableInfo$Index) self).unique;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.room.util.TableInfo$Index.class);
-                    i2 = ((api.androidx.room.util.TableInfo$Index) arg1).unique;
+                    other = bridge.Runtime.cast(other, api.androidx.room.util.TableInfo$Index.class);
+                    i2 = ((api.androidx.room.util.TableInfo$Index) other).unique;
                     if (i0 == i2) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
                     o0 = ((api.androidx.room.util.TableInfo$Index) self).columns;
-                    o2 = ((api.androidx.room.util.TableInfo$Index) arg1).columns;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o2);
+                    o2 = ((api.androidx.room.util.TableInfo$Index) other).columns;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o2);
                     if (i0 != 0) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
                     o0 = ((api.androidx.room.util.TableInfo$Index) self).orders;
-                    o2 = ((api.androidx.room.util.TableInfo$Index) arg1).orders;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o2);
+                    o2 = ((api.androidx.room.util.TableInfo$Index) other).orders;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o2);
                     if (i0 != 0) { block = 10; continue; }
                 case 9:
                     return i1;
@@ -147,13 +147,13 @@ public final class TableInfo$Index {
                     i0 = api.V7.o.K(o0, o2, i1, i3, o4);
                     if (i0 == 0) { block = 12; continue; }
                 case 11:
-                    arg1 = ((api.androidx.room.util.TableInfo$Index) arg1).name;
-                    iA1 = api.V7.o.K(arg1, o2, i1, i3, o4);
+                    other = ((api.androidx.room.util.TableInfo$Index) other).name;
+                    iA1 = api.V7.o.K(other, o2, i1, i3, o4);
                     block = 13; continue;
                 case 12:
                     o0 = ((api.androidx.room.util.TableInfo$Index) self).name;
-                    arg1 = ((api.androidx.room.util.TableInfo$Index) arg1).name;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = ((api.androidx.room.util.TableInfo$Index) other).name;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                 case 13:
                     return iA1;
             }

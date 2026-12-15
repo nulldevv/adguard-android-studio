@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.AnrV2Integration */
+/** AnrV2Integration.java (io.sentry.android.core.AnrV2Integration) */
 public final class AnrV2Integration {
     public static long k;
     /** Landroid/content/Context; */
@@ -24,7 +24,7 @@ public final class AnrV2Integration {
     /** <init>(Landroid/content/Context;)V */
     public static void initialize(Object self, Object arg1) throws Throwable {
         Object o0 = null;
-        o0 = api.io.sentry.transport.n.b();
+        o0 = api.io.sentry.transport.CurrentDateProvider.b();
         ((api.io.sentry.android.core.AnrV2Integration) self).$init(arg1, o0);
         return;
     }
@@ -32,7 +32,7 @@ public final class AnrV2Integration {
     /** <init>(Landroid/content/Context;Lio/sentry/transport/p;)V */
     public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        arg1 = api.io.sentry.android.core.W.a(arg1);
+        arg1 = api.io.sentry.android.core.ContextUtils.a(arg1);
         ((api.io.sentry.android.core.AnrV2Integration) self).e = arg1;
         ((api.io.sentry.android.core.AnrV2Integration) self).i = arg2;
         return;
@@ -49,8 +49,8 @@ public final class AnrV2Integration {
                     o0 = ((api.io.sentry.android.core.AnrV2Integration) self).j;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     i2 = 0;
                     o2 = null;
                     o2 = new api.java.lang.Object[i2];
@@ -82,11 +82,11 @@ public final class AnrV2Integration {
                     o0 = null;
                 case 3:
                     o1 = "SentryAndroidOptions is required";
-                    o0 = api.io.sentry.util.p.c(o0, o1);
+                    o0 = api.io.sentry.util.Objects.c(o0, o1);
                     o0 = bridge.Runtime.cast(o0, api.io.sentry.android.core.SentryAndroidOptions.class);
                     ((api.io.sentry.android.core.AnrV2Integration) self).j = o0;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o2 = ((api.io.sentry.android.core.AnrV2Integration) self).j;
                     i2 = ((api.io.sentry.android.core.SentryAndroidOptions) o2).isAnrEnabled();
                     o2 = api.java.lang.Boolean.valueOf(i2);
@@ -94,14 +94,14 @@ public final class AnrV2Integration {
                     o3 = "AnrIntegration enabled: %s";
                     ((api.io.sentry.ILogger) o0).c(o1, o3, o2);
                     o0 = ((api.io.sentry.android.core.AnrV2Integration) self).j;
-                    o0 = ((api.io.sentry.q2) o0).getCacheDirPath();
+                    o0 = ((api.io.sentry.SentryOptions) o0).getCacheDirPath();
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 5; continue; }
                 case 4:
                     arg1 = ((api.io.sentry.android.core.AnrV2Integration) self).j;
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    arg2 = api.io.sentry.h2.INFO;
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    arg2 = api.io.sentry.SentryLevel.INFO;
                     o0 = "Cache dir is not set, unable to process ANRs";
                     o1 = new api.java.lang.Object[i1];
                     ((api.io.sentry.ILogger) arg1).c(arg2, o0, o1);
@@ -112,13 +112,13 @@ public final class AnrV2Integration {
                     if (i0 == 0) { block = 10; continue; }
                 case 6:
                     try {
-                        o0 = ((api.io.sentry.q2) arg2).getExecutorService();
+                        o0 = ((api.io.sentry.SentryOptions) arg2).getExecutorService();
                         o2 = api.io.sentry.android.core.AnrV2Integration$a.$allocate();
                         o3 = ((api.io.sentry.android.core.AnrV2Integration) self).e;
                         o4 = ((api.io.sentry.android.core.AnrV2Integration) self).j;
                         o5 = ((api.io.sentry.android.core.AnrV2Integration) self).i;
                         ((api.io.sentry.android.core.AnrV2Integration$a) o2).$init(o3, arg1, o4, o5);
-                        ((api.io.sentry.Y) o0).submit(o2);
+                        ((api.io.sentry.ISentryExecutorService) o0).submit(o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
@@ -127,18 +127,18 @@ public final class AnrV2Integration {
                     block = 9; continue;
                 case 8:
                     arg1 = caughtError;
-                    o0 = ((api.io.sentry.q2) arg2).getLogger();
-                    o2 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o2 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "Failed to start AnrProcessor.";
                     ((api.io.sentry.ILogger) o0).b(o2, o3, arg1);
                 case 9:
-                    arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                    arg2 = api.io.sentry.h2.DEBUG;
+                    arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    arg2 = api.io.sentry.SentryLevel.DEBUG;
                     o0 = "AnrV2Integration installed.";
                     o1 = new api.java.lang.Object[i1];
                     ((api.io.sentry.ILogger) arg1).c(arg2, o0, o1);
                     arg1 = "AnrV2";
-                    api.io.sentry.util.k.a(arg1);
+                    api.io.sentry.util.IntegrationUtils.a(arg1);
                 case 10:
                     return;
             }

@@ -1,6 +1,6 @@
 package lowered.z8;
 
-/** z8.d */
+/** locks.kt (z8.d) */
 public final class d {
     /** Ljava/util/concurrent/locks/Lock; */
     public Object b;
@@ -20,7 +20,7 @@ public final class d {
     public static void initialize$2(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "lock";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.java.lang.Object) self).$init();
         ((api.z8.d) self).b = arg1;
         return;

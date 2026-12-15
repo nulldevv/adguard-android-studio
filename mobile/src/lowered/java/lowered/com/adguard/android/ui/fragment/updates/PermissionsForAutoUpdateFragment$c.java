@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.updates;
 
-/** com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$c */
+/** PermissionsForAutoUpdateFragment.kt (com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$c) */
 public final class PermissionsForAutoUpdateFragment$c {
     /** [I */
     public static int[] a;

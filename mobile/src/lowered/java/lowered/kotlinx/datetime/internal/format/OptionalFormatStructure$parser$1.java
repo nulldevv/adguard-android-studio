@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.OptionalFormatStructure$parser$1 */
+/** FormatStructure.kt (kotlinx.datetime.internal.format.OptionalFormatStructure$parser$1) */
 public final class OptionalFormatStructure$parser$1 {
     /** Lkotlinx/datetime/internal/format/OptionalFormatStructure; */
     public Object this$0;
@@ -10,14 +10,14 @@ public final class OptionalFormatStructure$parser$1 {
         int iA1 = 0;
         ((api.kotlinx.datetime.internal.format.OptionalFormatStructure$parser$1) self).this$0 = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.kotlinx.datetime.internal.format.OptionalFormatStructure$parser$1) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 

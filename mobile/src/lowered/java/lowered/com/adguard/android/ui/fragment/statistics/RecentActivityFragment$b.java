@@ -1,16 +1,16 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b */
+/** RecentActivityFragment.kt (com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) */
 public final class RecentActivityFragment$b {
-    public long g;
-    public String h;
-    public String i;
-    public String j;
+    public long eventId;
+    public String packageName;
+    public String title;
+    public String summary;
     /** LV2/l$j; */
-    public Object k;
-    public long l;
-    public boolean m;
-    public boolean n;
+    public Object viewState;
+    public long startedTime;
+    public boolean highContrastTheme;
+    public boolean isFailed;
     /** Lcom/adguard/android/ui/fragment/statistics/RecentActivityFragment; */
     public Object o;
 
@@ -24,9 +24,9 @@ public final class RecentActivityFragment$b {
         o6 = arg3;
         o5 = arg6;
         o0 = "packageName";
-        api.kotlin.jvm.internal.p.g(o6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o0);
         o0 = "viewState";
-        api.kotlin.jvm.internal.p.g(o5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o0);
         o0 = arg1;
         ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).o = o0;
         i1 = api.e.g.a4;
@@ -67,77 +67,77 @@ public final class RecentActivityFragment$b {
         i6 = i12;
         i7 = i10;
         o8 = o11;
-        ((api.N4.C) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$C) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         l0 = arg2;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).g = l0;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).h = o14;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).eventId = l0;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).packageName = o14;
         o0 = arg4;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).i = o0;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).title = o0;
         o0 = arg5;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).j = o0;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).k = o13;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).summary = o0;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).viewState = o13;
         l0 = arg7;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).l = l0;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).startedTime = l0;
         i0 = arg8;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).m = i0;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).highContrastTheme = i0;
         i0 = arg9;
-        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).n = i0;
+        ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) o9).isFailed = i0;
         return;
     }
 
     /** i()J */
-    public static long i(Object self) throws Throwable {
+    public static long getEventId(Object self) throws Throwable {
         long l0 = 0L;
-        l0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).g;
+        l0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).eventId;
         return l0;
     }
 
     /** j()Z */
-    public static int j(Object self) throws Throwable {
+    public static int getHighContrastTheme(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).m;
+        i0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).highContrastTheme;
         return i0;
     }
 
     /** k()Ljava/lang/String; */
-    public static Object k(Object self) throws Throwable {
+    public static Object getPackageName(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).h;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).packageName;
         return o0;
     }
 
     /** l()J */
-    public static long l(Object self) throws Throwable {
+    public static long getStartedTime(Object self) throws Throwable {
         long l0 = 0L;
-        l0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).l;
+        l0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).startedTime;
         return l0;
     }
 
     /** m()Ljava/lang/String; */
-    public static Object m(Object self) throws Throwable {
+    public static Object getSummary(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).j;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).summary;
         return o0;
     }
 
     /** n()Ljava/lang/String; */
-    public static Object n(Object self) throws Throwable {
+    public static Object getTitle(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).i;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).title;
         return o0;
     }
 
     /** o()LV2/l$j; */
-    public static Object o(Object self) throws Throwable {
+    public static Object getViewState(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).k;
+        o0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).viewState;
         return o0;
     }
 
     /** p()Z */
-    public static int p(Object self) throws Throwable {
+    public static int isFailed(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).n;
+        i0 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b) self).isFailed;
         return i0;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.chip;
 
-/** com.google.android.material.chip.Chip */
+/** Chip.java (com.google.android.material.chip.Chip) */
 public final class Chip {
     public static final String BUTTON_ACCESSIBILITY_CLASS_NAME = "android.widget.Button";
     /** [I */
@@ -753,7 +753,7 @@ public final class Chip {
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     o0 = "Do not set the background; Chip manages its own background drawable.";
-                    api.io.sentry.android.core.w0.f(o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o2, o0);
                 case 4:
                     o0 = "drawableLeft";
                     o0 = ((api.android.util.AttributeSet) arg1).getAttributeValue(o1, o0);
@@ -795,7 +795,7 @@ public final class Chip {
                     if (iA1 == i3) { block = 14; continue; }
                 case 13:
                     arg1 = "Chip text must be vertically center and start aligned";
-                    api.io.sentry.android.core.w0.f(o2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o2, arg1);
                 case 14:
                     return;
                 case 15:
@@ -2132,7 +2132,7 @@ public final class Chip {
                 case 2:
                     arg1 = "Chip";
                     o0 = "Do not set the background; Chip manages its own background drawable.";
-                    api.io.sentry.android.core.w0.f(arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, o0);
                     block = 4; continue;
                 case 3:
                     ((api.android.view.View) self).$parent$setBackground(arg1);
@@ -2147,7 +2147,7 @@ public final class Chip {
         Object o0 = null, oA1 = null;
         oA1 = "Chip";
         o0 = "Do not set the background color; Chip manages its own background drawable.";
-        api.io.sentry.android.core.w0.f(oA1, o0);
+        api.io.sentry.android.core.SentryLogcatAdapter.f(oA1, o0);
         return;
     }
 
@@ -2166,7 +2166,7 @@ public final class Chip {
                 case 2:
                     arg1 = "Chip";
                     o0 = "Do not set the background drawable; Chip manages its own background drawable.";
-                    api.io.sentry.android.core.w0.f(arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, o0);
                     block = 4; continue;
                 case 3:
                     ((api.androidx.appcompat.widget.AppCompatCheckBox) self).$parent$setBackgroundDrawable(arg1);
@@ -2181,7 +2181,7 @@ public final class Chip {
         Object o0 = null, oA1 = null;
         oA1 = "Chip";
         o0 = "Do not set the background resource; Chip manages its own background drawable.";
-        api.io.sentry.android.core.w0.f(oA1, o0);
+        api.io.sentry.android.core.SentryLogcatAdapter.f(oA1, o0);
         return;
     }
 
@@ -2190,7 +2190,7 @@ public final class Chip {
         Object o0 = null;
         arg1 = "Chip";
         o0 = "Do not set the background tint list; Chip manages its own background drawable.";
-        api.io.sentry.android.core.w0.f(arg1, o0);
+        api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, o0);
         return;
     }
 
@@ -2199,7 +2199,7 @@ public final class Chip {
         Object o0 = null;
         arg1 = "Chip";
         o0 = "Do not set the background tint mode; Chip manages its own background drawable.";
-        api.io.sentry.android.core.w0.f(arg1, o0);
+        api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, o0);
         return;
     }
 
@@ -3268,7 +3268,7 @@ public final class Chip {
                 case 1:
                     oA1 = "Chip";
                     o0 = "Chip text must be vertically center and start aligned";
-                    api.io.sentry.android.core.w0.f(oA1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(oA1, o0);
                     block = 3; continue;
                 case 2:
                     ((api.android.widget.TextView) self).$parent$setGravity(arg1);

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.shape;
 
-/** com.google.android.material.shape.ShapePath */
+/** ShapePath.java (com.google.android.material.shape.ShapePath) */
 public final class ShapePath {
     public static final float ANGLE_LEFT = 0x1.6800000000000p+7f;
     public static final float ANGLE_UP = 0x1.0e00000000000p+8f;

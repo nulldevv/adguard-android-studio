@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.HandlerCompat */
+/** HandlerCompat.java (androidx.core.os.HandlerCompat) */
 public final class HandlerCompat {
     public static final String TAG = "HandlerCompat";
 

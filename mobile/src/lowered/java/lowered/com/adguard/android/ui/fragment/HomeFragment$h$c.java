@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$h$c */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$h$c) */
 public final class HomeFragment$h$c {
     /** Lcom/adguard/android/ui/fragment/HomeFragment$h; */
     public Object e;
@@ -14,7 +14,7 @@ public final class HomeFragment$h$c {
         ((api.com.adguard.android.ui.fragment.HomeFragment$h$c) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class HomeFragment$h$c {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.HomeFragment$h$c) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -37,7 +37,7 @@ public final class HomeFragment$h$c {
         ((api.android.os.Bundle) o3).$init();
         o4 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$c) self).i;
         o4 = ((api.com.adguard.android.ui.fragment.HomeFragment) o4).f0();
-        o3 = api.x3.c.i(o3, o4);
+        o3 = api.x3.BundleExtensions.i(o3, o4);
         api.com.adguard.android.ui.fragment.HomeFragment$h.k(o0, i1, i2, o3);
         return;
     }

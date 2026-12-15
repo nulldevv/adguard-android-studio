@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils.futures;
 
-/** androidx.work.impl.utils.futures.AbstractFuture$SynchronizedHelper */
+/** AbstractFuture.java (androidx.work.impl.utils.futures.AbstractFuture$SynchronizedHelper) */
 public final class AbstractFuture$SynchronizedHelper {
 
     /** <init>()V */

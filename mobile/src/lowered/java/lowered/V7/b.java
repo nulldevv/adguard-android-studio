@@ -1,6 +1,6 @@
 package lowered.V7;
 
-/** V7.b */
+/** context.kt (V7.b) */
 public final class b {
     /** Lz8/n; */
     public Object a;
@@ -72,62 +72,62 @@ public final class b {
         o15 = arg15;
         o0 = arg16;
         o0 = "storageManager";
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "finder";
-        api.kotlin.jvm.internal.p.g(o2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o2, o0);
         o0 = "kotlinClassFinder";
-        api.kotlin.jvm.internal.p.g(o3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o3, o0);
         o0 = "deserializedDescriptorResolver";
-        api.kotlin.jvm.internal.p.g(o4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o4, o0);
         o0 = "signaturePropagator";
-        api.kotlin.jvm.internal.p.g(o5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o0);
         o0 = "errorReporter";
-        api.kotlin.jvm.internal.p.g(o6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o0);
         o0 = "javaResolverCache";
-        api.kotlin.jvm.internal.p.g(o7, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o0);
         o0 = "javaPropertyInitializerEvaluator";
-        api.kotlin.jvm.internal.p.g(o8, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o0);
         o0 = "samConversionResolver";
-        api.kotlin.jvm.internal.p.g(o9, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o0);
         o0 = "sourceElementFactory";
-        api.kotlin.jvm.internal.p.g(o10, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o0);
         o0 = "moduleClassResolver";
-        api.kotlin.jvm.internal.p.g(o11, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o11, o0);
         o0 = "packagePartProvider";
-        api.kotlin.jvm.internal.p.g(o12, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o0);
         o0 = "supertypeLoopChecker";
-        api.kotlin.jvm.internal.p.g(o13, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o0);
         o0 = "lookupTracker";
-        api.kotlin.jvm.internal.p.g(o14, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o14, o0);
         o0 = "module";
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "reflectionTypes";
         o15 = arg16;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "annotationTypeQualifierResolver";
         o15 = arg17;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "signatureEnhancement";
         o15 = arg18;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "javaClassesTracker";
         o15 = arg19;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "settings";
         o15 = arg20;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "kotlinTypeChecker";
         o15 = arg21;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "javaTypeEnhancementState";
         o15 = arg22;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "javaModuleResolver";
         o15 = arg23;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "syntheticPartsProvider";
         o15 = arg24;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         ((api.java.lang.Object) self).$init();
         o0 = self;
         o15 = arg16;
@@ -179,8 +179,8 @@ public final class b {
                     i0 = arg25 & i0;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = api.r8.f.a;
-                    o0 = ((api.r8.f$a) o0).a();
+                    o0 = api.r8.SyntheticJavaPartsProvider$f.a;
+                    o0 = ((api.r8.SyntheticJavaPartsProvider$a) o0).a();
                     o25 = o0;
                     block = 3; continue;
                 case 2:
@@ -385,7 +385,7 @@ public final class b {
         o8 = arg1;
         o1 = "javaResolverCache";
         o2 = arg1;
-        api.kotlin.jvm.internal.p.g(o2, o1);
+        api.kotlin.jvm.internal.Intrinsics.g(o2, o1);
         o28 = api.V7.b.$allocate();
         o1 = o28;
         o2 = ((api.V7.b) o0).a;

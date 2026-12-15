@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.TokenBuffer$Parser */
+/** TokenBuffer.java (com.fasterxml.jackson.databind.util.TokenBuffer$Parser) */
 public final class TokenBuffer$Parser {
     /** Lcom/fasterxml/jackson/core/util/ByteArrayBuilder; */
     public transient Object _byteBuilder;

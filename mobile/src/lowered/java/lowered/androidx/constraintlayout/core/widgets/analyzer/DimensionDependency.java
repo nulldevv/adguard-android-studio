@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.DimensionDependency */
+/** DimensionDependency.java (androidx.constraintlayout.core.widgets.analyzer.DimensionDependency) */
 public final class DimensionDependency {
     public int wrapValue;
 

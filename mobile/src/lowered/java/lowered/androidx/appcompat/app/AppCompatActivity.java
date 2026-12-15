@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatActivity */
+/** AppCompatActivity.java (androidx.appcompat.app.AppCompatActivity) */
 public final class AppCompatActivity {
     public static final String DELEGATE_TAG = "androidx:appcompat";
     /** Landroidx/appcompat/app/AppCompatDelegate; */
@@ -110,7 +110,7 @@ public final class AppCompatActivity {
                     iA1 = 1;
                     return iA1;
                 case 4:
-                    iA1 = ((api.androidx.core.app.ComponentActivity) self).$parent$dispatchKeyEvent(arg1);
+                    iA1 = ((api.androidx.core.app.ComponentActivity) self).dispatchKeyEvent(arg1);
                     return iA1;
             }
         }

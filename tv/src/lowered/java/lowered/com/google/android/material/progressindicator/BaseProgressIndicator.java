@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.progressindicator;
 
-/** com.google.android.material.progressindicator.BaseProgressIndicator */
+/** BaseProgressIndicator.java (com.google.android.material.progressindicator.BaseProgressIndicator) */
 public abstract class BaseProgressIndicator {
     public static final float DEFAULT_OPACITY = 0x1.99999a0000000p-3f;
     public static final int DEF_STYLE_RES = 0;

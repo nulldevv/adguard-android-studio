@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$d$a */
+/** ImportSettingsByLinkFragment.kt (com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$d$a) */
 public final class ImportSettingsByLinkFragment$d$a {
     public boolean e;
     /** Lcom/adguard/android/ui/fragment/ImportSettingsByLinkFragment; */
@@ -13,7 +13,7 @@ public final class ImportSettingsByLinkFragment$d$a {
         ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$d$a) self).i = arg2;
         arg1 = 0;
         oA1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class ImportSettingsByLinkFragment$d$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.ImportSettingsByLinkFragment$d$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -41,7 +41,7 @@ public final class ImportSettingsByLinkFragment$d$a {
                     if (o0 != null) { block = 3; continue; }
                 case 2:
                     o0 = "button";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                 case 3:

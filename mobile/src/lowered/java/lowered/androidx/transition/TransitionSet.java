@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.TransitionSet */
+/** TransitionSet.java (androidx.transition.TransitionSet) */
 public final class TransitionSet {
     public static final int FLAG_CHANGE_EPICENTER = 8;
     public static final int FLAG_CHANGE_INTERPOLATOR = 1;

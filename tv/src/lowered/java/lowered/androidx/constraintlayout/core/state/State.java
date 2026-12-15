@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state;
 
-/** androidx.constraintlayout.core.state.State */
+/** State.java (androidx.constraintlayout.core.state.State) */
 public final class State {
     public static final int CONSTRAINT_RATIO = 2;
     public static final int CONSTRAINT_SPREAD = 0;

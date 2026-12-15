@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.DateDeserializers$DateDeserializer */
+/** DateDeserializers.java (com.fasterxml.jackson.databind.deser.std.DateDeserializers$DateDeserializer) */
 public final class DateDeserializers$DateDeserializer {
     /** Lcom/fasterxml/jackson/databind/deser/std/DateDeserializers$DateDeserializer; */
     public static Object instance;

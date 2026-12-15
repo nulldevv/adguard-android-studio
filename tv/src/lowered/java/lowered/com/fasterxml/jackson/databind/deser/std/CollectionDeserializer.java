@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.CollectionDeserializer */
+/** CollectionDeserializer.java (com.fasterxml.jackson.databind.deser.std.CollectionDeserializer) */
 public final class CollectionDeserializer {
     public static final long serialVersionUID = -1L;
     /** Lcom/fasterxml/jackson/databind/JsonDeserializer; */

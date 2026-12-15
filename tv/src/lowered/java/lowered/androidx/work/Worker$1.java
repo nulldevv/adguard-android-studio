@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.Worker$1 */
+/** Worker.java (androidx.work.Worker$1) */
 public final class Worker$1 {
     /** Landroidx/work/Worker; */
     public Object this$0;

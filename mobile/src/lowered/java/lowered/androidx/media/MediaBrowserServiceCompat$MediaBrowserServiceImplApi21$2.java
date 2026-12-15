@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat$MediaBrowserServiceImplApi21$2 */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat$MediaBrowserServiceImplApi21$2) */
 public final class MediaBrowserServiceCompat$MediaBrowserServiceImplApi21$2 {
     /** Landroidx/media/MediaBrowserServiceCompat$MediaBrowserServiceImplApi21; */
     public Object this$1;

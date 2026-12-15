@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$N$a */
+/** TrackingProtectionFragment.kt (com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$N$a) */
 public final class TrackingProtectionFragment$N$a {
     public int e;
     /** Lcom/adguard/android/ui/fragment/protection/TrackingProtectionFragment; */
@@ -11,7 +11,7 @@ public final class TrackingProtectionFragment$N$a {
         ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$N$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$N$a) self).i = arg2;
         arg1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -36,11 +36,11 @@ public final class TrackingProtectionFragment$N$a {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "dialog";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
                     i0 = api.e.f.d6;
                     o0 = ((api.android.view.View) arg3).findViewById(i0);
                     o0 = bridge.Runtime.cast(o0, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT.class);
@@ -84,9 +84,9 @@ public final class TrackingProtectionFragment$N$a {
             switch (block) {
                 case 0:
                     arg4 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg2, arg4);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg4);
                     arg4 = "$dialog";
-                    api.kotlin.jvm.internal.p.g(arg3, arg4);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg4);
                     if (arg1 == null) { block = 6; continue; }
                 case 1:
                     arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).getTrimmedText();
@@ -97,22 +97,22 @@ public final class TrackingProtectionFragment$N$a {
                 case 3:
                     iA0 = ((api.java.lang.Integer) arg1).intValue();
                     arg4 = api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment.M(arg2);
-                    ((api.I2.b0) arg4).C(iA0);
-                    ((api.y4.d) arg3).dismiss();
-                    arg1 = api.a5.h.$allocate();
+                    ((api.I2.TrackingProtectionViewModel) arg4).C(iA0);
+                    ((api.y4.DialogInterface) arg3).dismiss();
+                    arg1 = api.a5.Snack$h.$allocate();
                     arg2 = ((api.androidx.fragment.app.Fragment) arg2).getView();
                     if (arg2 != null) { block = 5; continue; }
                 case 4:
                     return;
                 case 5:
-                    ((api.a5.h) arg1).$init(arg2);
+                    ((api.a5.Snack$h) arg1).$init(arg2);
                     iA1 = api.e.l.IB;
-                    arg1 = ((api.a5.b) arg1).r(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.a5.h.class);
+                    arg1 = ((api.a5.AbstractSnackBuilder) arg1).r(iA1);
+                    arg1 = bridge.Runtime.cast(arg1, api.a5.Snack$h.class);
                     iA1 = -1;
-                    arg1 = ((api.a5.b) arg1).k(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.a5.h.class);
-                    ((api.a5.b) arg1).y();
+                    arg1 = ((api.a5.AbstractSnackBuilder) arg1).k(iA1);
+                    arg1 = bridge.Runtime.cast(arg1, api.a5.Snack$h.class);
+                    ((api.a5.AbstractSnackBuilder) arg1).y();
                 case 6:
                     return;
             }
@@ -124,20 +124,20 @@ public final class TrackingProtectionFragment$N$a {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0;
         o0 = "$this$customView";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$N$a) self).e;
         o1 = ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$N$a) self).i;
         o2 = api.d2.q.$allocate();
         ((api.d2.q) o2).$init(i0, o1);
-        ((api.D4.s) arg1).a(o2);
+        ((api.D4.ViewConfiguration$s) arg1).a(o2);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.D4.s.class);
+        arg1 = bridge.Runtime.cast(arg1, api.D4.ViewConfiguration$s.class);
         ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$N$a) self).c(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

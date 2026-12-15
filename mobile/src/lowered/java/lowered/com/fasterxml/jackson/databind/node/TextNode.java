@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.TextNode */
+/** TextNode.java (com.fasterxml.jackson.databind.node.TextNode) */
 public final class TextNode {
     /** Lcom/fasterxml/jackson/databind/node/TextNode; */
     public static Object EMPTY_STRING_NODE;

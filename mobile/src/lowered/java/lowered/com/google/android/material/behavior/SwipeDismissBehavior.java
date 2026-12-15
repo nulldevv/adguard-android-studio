@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.behavior;
 
-/** com.google.android.material.behavior.SwipeDismissBehavior */
+/** SwipeDismissBehavior.java (com.google.android.material.behavior.SwipeDismissBehavior) */
 public final class SwipeDismissBehavior {
     public static final float DEFAULT_ALPHA_END_DISTANCE = 0x1.0000000000000p-1f;
     public static final float DEFAULT_ALPHA_START_DISTANCE = 0x0.0p+0f;

@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.PackageIdentityUtils */
+/** PackageIdentityUtils.java (androidx.browser.trusted.PackageIdentityUtils) */
 public final class PackageIdentityUtils {
     public static final String TAG = "PackageIdentity";
 
@@ -60,7 +60,7 @@ public final class PackageIdentityUtils {
                     arg1 = caughtError;
                     arg2 = "PackageIdentity";
                     o0 = "Could not get fingerprint for package.";
-                    api.io.sentry.android.core.w0.e(arg2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(arg2, o0, arg1);
                     iA0 = 0;
                     arg1 = null;
                     return arg1;
@@ -105,7 +105,7 @@ public final class PackageIdentityUtils {
                 case 4:
                     arg2 = "PackageIdentity";
                     arg3 = "Could not check if package matches token.";
-                    api.io.sentry.android.core.w0.e(arg2, arg3, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(arg2, arg3, arg1);
                     iA0 = 0;
                     arg1 = null;
                     return iA0;

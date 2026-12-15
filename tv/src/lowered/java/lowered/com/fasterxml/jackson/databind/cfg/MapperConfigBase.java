@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.cfg;
 
-/** com.fasterxml.jackson.databind.cfg.MapperConfigBase */
+/** MapperConfigBase.java (com.fasterxml.jackson.databind.cfg.MapperConfigBase) */
 public abstract class MapperConfigBase {
     public static int AUTO_DETECT_MASK;
     public static int DEFAULT_MAPPER_FEATURES;

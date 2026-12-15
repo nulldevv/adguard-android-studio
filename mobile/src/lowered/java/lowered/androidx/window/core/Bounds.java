@@ -1,6 +1,6 @@
 package lowered.androidx.window.core;
 
-/** androidx.window.core.Bounds */
+/** Bounds.kt (androidx.window.core.Bounds) */
 public final class Bounds {
     public int bottom;
     public int left;
@@ -8,31 +8,31 @@ public final class Bounds {
     public int top;
 
     /** <init>(IIII)V */
-    public static void initialize(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize(Object self, int left, int top, int right, int bottom) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.window.core.Bounds) self).left = arg1;
-        ((api.androidx.window.core.Bounds) self).top = arg2;
-        ((api.androidx.window.core.Bounds) self).right = arg3;
-        ((api.androidx.window.core.Bounds) self).bottom = arg4;
+        ((api.androidx.window.core.Bounds) self).left = left;
+        ((api.androidx.window.core.Bounds) self).top = top;
+        ((api.androidx.window.core.Bounds) self).right = right;
+        ((api.androidx.window.core.Bounds) self).bottom = bottom;
         return;
     }
 
     /** <init>(Landroid/graphics/Rect;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object rect) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         o0 = "rect";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        i0 = ((api.android.graphics.Rect) arg1).left;
-        i1 = ((api.android.graphics.Rect) arg1).top;
-        i2 = ((api.android.graphics.Rect) arg1).right;
-        iA1 = ((api.android.graphics.Rect) arg1).bottom;
+        api.kotlin.jvm.internal.Intrinsics.g(rect, o0);
+        i0 = ((api.android.graphics.Rect) rect).left;
+        i1 = ((api.android.graphics.Rect) rect).top;
+        i2 = ((api.android.graphics.Rect) rect).right;
+        iA1 = ((api.android.graphics.Rect) rect).bottom;
         ((api.androidx.window.core.Bounds) self).$init(i0, i1, i2, iA1);
         return;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -40,59 +40,59 @@ public final class Bounds {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    if (arg1 != null) { block = 4; continue; }
+                    if (other != null) { block = 4; continue; }
                 case 3:
                     i1 = 0;
                     o1 = null;
                     block = 5; continue;
                 case 4:
-                    o1 = ((api.java.lang.Object) arg1).$getClass();
+                    o1 = ((api.java.lang.Object) other).$getClass();
                 case 5:
                     o2 = api.androidx.window.core.Bounds.class;
-                    i1 = api.kotlin.jvm.internal.p.b(o2, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o2, o1);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 7; continue; }
                 case 6:
                     return i2;
                 case 7:
-                    if (arg1 == null) { block = 17; continue; }
+                    if (other == null) { block = 17; continue; }
                 case 8:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.window.core.Bounds.class);
+                    other = bridge.Runtime.cast(other, api.androidx.window.core.Bounds.class);
                     i1 = ((api.androidx.window.core.Bounds) self).left;
-                    i3 = ((api.androidx.window.core.Bounds) arg1).left;
+                    i3 = ((api.androidx.window.core.Bounds) other).left;
                     if (i1 == i3) { block = 10; continue; }
                 case 9:
                     return i2;
                 case 10:
                     i1 = ((api.androidx.window.core.Bounds) self).top;
-                    i3 = ((api.androidx.window.core.Bounds) arg1).top;
+                    i3 = ((api.androidx.window.core.Bounds) other).top;
                     if (i1 == i3) { block = 12; continue; }
                 case 11:
                     return i2;
                 case 12:
                     i1 = ((api.androidx.window.core.Bounds) self).right;
-                    i3 = ((api.androidx.window.core.Bounds) arg1).right;
+                    i3 = ((api.androidx.window.core.Bounds) other).right;
                     if (i1 == i3) { block = 14; continue; }
                 case 13:
                     return i2;
                 case 14:
                     i1 = ((api.androidx.window.core.Bounds) self).bottom;
-                    iA1 = ((api.androidx.window.core.Bounds) arg1).bottom;
+                    iA1 = ((api.androidx.window.core.Bounds) other).bottom;
                     if (i1 == iA1) { block = 16; continue; }
                 case 15:
                     return i2;
                 case 16:
                     return i0;
                 case 17:
-                    arg1 = api.java.lang.NullPointerException.$allocate();
+                    other = api.java.lang.NullPointerException.$allocate();
                     o0 = "null cannot be cast to non-null type androidx.window.core.Bounds";
-                    ((api.java.lang.NullPointerException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.NullPointerException) other).$init(o0);
+                    throw (Throwable) other;
             }
         }
     }

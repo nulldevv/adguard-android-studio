@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a */
+/** AboutAppFragment.kt (com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) */
 public final class AboutAppFragment$e$a$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class AboutAppFragment$e$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class AboutAppFragment$e$a$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -34,10 +34,10 @@ public final class AboutAppFragment$e$a$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) self).e;
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.I2.a$a.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.I2.AboutAppViewModel$a.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -48,17 +48,17 @@ public final class AboutAppFragment$e$a$a {
                 case 3:
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) self).i;
                     o2 = api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$b$a.$allocate();
-                    o3 = ((api.I2.a$a) o0).c();
+                    o3 = ((api.I2.AboutAppViewModel$a) o0).c();
                     ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$b$a) o2).$init(o3);
                     api.com.adguard.android.ui.fragment.preferences.AboutAppFragment.H(o1, o2);
                 case 4:
                     o1 = api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$a.$allocate();
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) self).i;
-                    o3 = ((api.I2.a$a) o0).c();
-                    o4 = ((api.I2.a$a) o0).a();
+                    o3 = ((api.I2.AboutAppViewModel$a) o0).c();
+                    o4 = ((api.I2.AboutAppViewModel$a) o0).a();
                     ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$a) o1).$init(o2, o3, o4);
                     o1 = api.f7.q.e(o1);
-                    o0 = ((api.I2.a$a) o0).b();
+                    o0 = ((api.I2.AboutAppViewModel$a) o0).b();
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.AboutAppFragment$e$a$a) self).i;
                     o3 = api.java.util.ArrayList.$allocate();
                     i4 = 10;
@@ -70,11 +70,11 @@ public final class AboutAppFragment$e$a$a {
                     if (i4 == 0) { block = 7; continue; }
                 case 6:
                     o4 = ((api.java.util.Iterator) o0).next();
-                    o4 = bridge.Runtime.cast(o4, api.o2.k.class);
-                    o5 = ((api.o2.k) o4).a();
+                    o4 = bridge.Runtime.cast(o4, api.o2.CatalogRow.class);
+                    o5 = ((api.o2.CatalogRow) o4).a();
                     o6 = api.com.adguard.android.ui.fragment.preferences.AboutAppFragment.C(o2);
-                    o4 = ((api.o2.k) o4).b();
-                    o4 = api.o2.q.a(o5, o6, o4);
+                    o4 = ((api.o2.CatalogRow) o4).b();
+                    o4 = api.o2.EntityAdapter.a(o5, o6, o4);
                     ((api.java.util.Collection) o3).add(o4);
                     block = 5; continue;
                 case 7:

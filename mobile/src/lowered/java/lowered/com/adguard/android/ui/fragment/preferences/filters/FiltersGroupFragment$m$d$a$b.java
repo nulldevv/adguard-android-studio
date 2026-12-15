@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$m$d$a$b */
+/** FiltersGroupFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$m$d$a$b) */
 public final class FiltersGroupFragment$m$d$a$b {
     /** LC5/b; */
     public Object e;
@@ -22,7 +22,7 @@ public final class FiltersGroupFragment$m$d$a$b {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$m$d$a$b) self).k = arg4;
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$m$d$a$b) self).l = arg5;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -35,7 +35,7 @@ public final class FiltersGroupFragment$m$d$a$b {
             switch (block) {
                 case 0:
                     o0 = "$this$action";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = (arg1 instanceof api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$c ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -55,12 +55,12 @@ public final class FiltersGroupFragment$m$d$a$b {
                     o5 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$m$d$a$b) self).l;
                     o2 = ((api.android.view.View) o2).getContext();
                     o6 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o2, o6);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o6);
                     i6 = api.e.l.a7;
                     o7 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment.E(o3);
                     o8 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$c) arg1).k();
-                    o8 = ((api.p1.d) o8).a();
-                    o7 = ((api.I2.z) o7).l(o8);
+                    o8 = ((api.p1.FilterWithMeta) o8).a();
+                    o7 = ((api.I2.FiltersGroupViewModel) o7).l(o8);
                     o7 = new api.java.lang.Object[] {(api.java.lang.Object) o7};
                     if (i6 != 0) { block = 6; continue; }
                 case 5:
@@ -72,14 +72,14 @@ public final class FiltersGroupFragment$m$d$a$b {
                     i2 = 63;
                     o1 = api.androidx.core.text.HtmlCompat.fromHtml(o1, i2);
                 case 7:
-                    ((api.C5.b) o0).e(o1);
+                    ((api.C5.OptionalHolder) o0).e(o1);
                     o0 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment.E(o3);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$c) arg1).k();
-                    arg1 = ((api.I2.z) o0).r(arg1);
-                    i0 = ((api.D.c) arg1).b();
-                    ((api.kotlin.jvm.internal.E) o4).e = i0;
-                    arg1 = ((api.D.c) arg1).a();
-                    ((api.kotlin.jvm.internal.G) o5).e = arg1;
+                    arg1 = ((api.I2.FiltersGroupViewModel) o0).r(arg1);
+                    i0 = ((api.D.FilterRemovalResult) arg1).b();
+                    ((api.kotlin.jvm.internal.Ref$E) o4).e = i0;
+                    arg1 = ((api.D.FilterRemovalResult) arg1).a();
+                    ((api.kotlin.jvm.internal.Ref$G) o5).e = arg1;
                 case 8:
                     return;
             }
@@ -88,9 +88,9 @@ public final class FiltersGroupFragment$m$d$a$b {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.S.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.RecyclerEntities$S.class);
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$m$d$a$b) self).a(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

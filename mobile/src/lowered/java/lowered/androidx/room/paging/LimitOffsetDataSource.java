@@ -1,6 +1,6 @@
 package lowered.androidx.room.paging;
 
-/** androidx.room.paging.LimitOffsetDataSource */
+/** LimitOffsetDataSource.java (androidx.room.paging.LimitOffsetDataSource) */
 public abstract class LimitOffsetDataSource {
     public String mCountQuery;
     /** Landroidx/room/RoomDatabase; */

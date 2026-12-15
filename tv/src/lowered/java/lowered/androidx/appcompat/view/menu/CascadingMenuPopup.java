@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.CascadingMenuPopup */
+/** CascadingMenuPopup.java (androidx.appcompat.view.menu.CascadingMenuPopup) */
 public final class CascadingMenuPopup {
     public static final int HORIZ_POSITION_LEFT = 0;
     public static final int HORIZ_POSITION_RIGHT = 1;

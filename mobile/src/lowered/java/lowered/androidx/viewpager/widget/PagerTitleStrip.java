@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager.widget;
 
-/** androidx.viewpager.widget.PagerTitleStrip */
+/** PagerTitleStrip.java (androidx.viewpager.widget.PagerTitleStrip) */
 public final class PagerTitleStrip {
     /** [I */
     public static int[] ATTRS;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.TypeBindings$AsKey */
+/** TypeBindings.java (com.fasterxml.jackson.databind.type.TypeBindings$AsKey) */
 public final class TypeBindings$AsKey {
     public int _hash;
     /** [Lcom/fasterxml/jackson/databind/JavaType; */

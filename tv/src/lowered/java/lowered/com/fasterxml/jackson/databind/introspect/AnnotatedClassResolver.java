@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotatedClassResolver */
+/** AnnotatedClassResolver.java (com.fasterxml.jackson.databind.introspect.AnnotatedClassResolver) */
 public final class AnnotatedClassResolver {
     /** Ljava/lang/Class; */
     public static Object CLS_ENUM;

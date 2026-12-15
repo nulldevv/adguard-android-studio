@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
 
-/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$o */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$o) */
 public final class TrackingProtectionProtectAgainstDpiFragment$o {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$o {
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$o) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

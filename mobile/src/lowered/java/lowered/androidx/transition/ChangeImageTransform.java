@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ChangeImageTransform */
+/** ChangeImageTransform.java (androidx.transition.ChangeImageTransform) */
 public final class ChangeImageTransform {
     /** Landroid/util/Property; */
     public static Object ANIMATED_TRANSFORM_PROPERTY;

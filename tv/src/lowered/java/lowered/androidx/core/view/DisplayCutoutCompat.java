@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.DisplayCutoutCompat */
+/** DisplayCutoutCompat.java (androidx.core.view.DisplayCutoutCompat) */
 public final class DisplayCutoutCompat {
     /** Landroid/view/DisplayCutout; */
     public Object mDisplayCutout;

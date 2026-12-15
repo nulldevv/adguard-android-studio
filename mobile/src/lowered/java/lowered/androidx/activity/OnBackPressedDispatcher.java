@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.OnBackPressedDispatcher */
+/** OnBackPressedDispatcher.kt (androidx.activity.OnBackPressedDispatcher) */
 public final class OnBackPressedDispatcher {
     public boolean backInvokedCallbackRegistered;
     /** Ljava/lang/Runnable; */
@@ -29,12 +29,12 @@ public final class OnBackPressedDispatcher {
     }
 
     /** <init>(Ljava/lang/Runnable;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object fallbackOnBackPressed) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         i0 = 0;
         o0 = null;
-        ((api.androidx.activity.OnBackPressedDispatcher) self).$init(arg1, o0);
+        ((api.androidx.activity.OnBackPressedDispatcher) self).$init(fallbackOnBackPressed, o0);
         return;
     }
 
@@ -58,7 +58,7 @@ public final class OnBackPressedDispatcher {
     }
 
     /** <init>(Ljava/lang/Runnable;Landroidx/core/util/Consumer;)V */
-    public static void initialize$4(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$4(Object self, Object fallbackOnBackPressed, Object onHasEnabledCallbacksChanged) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int iA1 = 0, iA2 = 0;
         int block = 0;
@@ -66,11 +66,11 @@ public final class OnBackPressedDispatcher {
             switch (block) {
                 case 0:
                     ((api.java.lang.Object) self).$init();
-                    ((api.androidx.activity.OnBackPressedDispatcher) self).fallbackOnBackPressed = arg1;
-                    ((api.androidx.activity.OnBackPressedDispatcher) self).onHasEnabledCallbacksChanged = arg2;
-                    arg1 = api.f7.h.$allocate();
-                    ((api.f7.h) arg1).$init();
-                    ((api.androidx.activity.OnBackPressedDispatcher) self).onBackPressedCallbacks = arg1;
+                    ((api.androidx.activity.OnBackPressedDispatcher) self).fallbackOnBackPressed = fallbackOnBackPressed;
+                    ((api.androidx.activity.OnBackPressedDispatcher) self).onHasEnabledCallbacksChanged = onHasEnabledCallbacksChanged;
+                    fallbackOnBackPressed = api.f7.ArrayDeque.$allocate();
+                    ((api.f7.ArrayDeque) fallbackOnBackPressed).$init();
+                    ((api.androidx.activity.OnBackPressedDispatcher) self).onBackPressedCallbacks = fallbackOnBackPressed;
                     iA1 = api.android.os.Build$VERSION.SDK_INT;
                     iA2 = 33;
                     if (iA1 < iA2) { block = 5; continue; }
@@ -78,24 +78,24 @@ public final class OnBackPressedDispatcher {
                     iA2 = 34;
                     if (iA1 < iA2) { block = 3; continue; }
                 case 2:
-                    arg1 = api.androidx.activity.OnBackPressedDispatcher$Api34Impl.INSTANCE;
-                    arg2 = api.androidx.activity.OnBackPressedDispatcher$1.$allocate();
-                    ((api.androidx.activity.OnBackPressedDispatcher$1) arg2).$init(self);
+                    fallbackOnBackPressed = api.androidx.activity.OnBackPressedDispatcher$Api34Impl.INSTANCE;
+                    onHasEnabledCallbacksChanged = api.androidx.activity.OnBackPressedDispatcher$1.$allocate();
+                    ((api.androidx.activity.OnBackPressedDispatcher$1) onHasEnabledCallbacksChanged).$init(self);
                     o0 = api.androidx.activity.OnBackPressedDispatcher$2.$allocate();
                     ((api.androidx.activity.OnBackPressedDispatcher$2) o0).$init(self);
                     o1 = api.androidx.activity.OnBackPressedDispatcher$3.$allocate();
                     ((api.androidx.activity.OnBackPressedDispatcher$3) o1).$init(self);
                     o2 = api.androidx.activity.OnBackPressedDispatcher$4.$allocate();
                     ((api.androidx.activity.OnBackPressedDispatcher$4) o2).$init(self);
-                    arg1 = ((api.androidx.activity.OnBackPressedDispatcher$Api34Impl) arg1).createOnBackAnimationCallback(arg2, o0, o1, o2);
+                    fallbackOnBackPressed = ((api.androidx.activity.OnBackPressedDispatcher$Api34Impl) fallbackOnBackPressed).createOnBackAnimationCallback(onHasEnabledCallbacksChanged, o0, o1, o2);
                     block = 4; continue;
                 case 3:
-                    arg1 = api.androidx.activity.OnBackPressedDispatcher$Api33Impl.INSTANCE;
-                    arg2 = api.androidx.activity.OnBackPressedDispatcher$5.$allocate();
-                    ((api.androidx.activity.OnBackPressedDispatcher$5) arg2).$init(self);
-                    arg1 = ((api.androidx.activity.OnBackPressedDispatcher$Api33Impl) arg1).createOnBackInvokedCallback(arg2);
+                    fallbackOnBackPressed = api.androidx.activity.OnBackPressedDispatcher$Api33Impl.INSTANCE;
+                    onHasEnabledCallbacksChanged = api.androidx.activity.OnBackPressedDispatcher$5.$allocate();
+                    ((api.androidx.activity.OnBackPressedDispatcher$5) onHasEnabledCallbacksChanged).$init(self);
+                    fallbackOnBackPressed = ((api.androidx.activity.OnBackPressedDispatcher$Api33Impl) fallbackOnBackPressed).createOnBackInvokedCallback(onHasEnabledCallbacksChanged);
                 case 4:
-                    ((api.androidx.activity.OnBackPressedDispatcher) self).onBackInvokedCallback = arg1;
+                    ((api.androidx.activity.OnBackPressedDispatcher) self).onBackInvokedCallback = fallbackOnBackPressed;
                 case 5:
                     return;
             }
@@ -183,7 +183,7 @@ public final class OnBackPressedDispatcher {
     }
 
     /** onBackProgressed(Landroidx/activity/BackEventCompat;)V */
-    public static void onBackProgressed(Object self, Object arg1) throws Throwable {
+    public static void onBackProgressed(Object self, Object backEvent) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -211,7 +211,7 @@ public final class OnBackPressedDispatcher {
                     o1 = bridge.Runtime.cast(o1, api.androidx.activity.OnBackPressedCallback.class);
                     if (o1 == null) { block = 7; continue; }
                 case 6:
-                    ((api.androidx.activity.OnBackPressedCallback) o1).handleOnBackProgressed(arg1);
+                    ((api.androidx.activity.OnBackPressedCallback) o1).handleOnBackProgressed(backEvent);
                 case 7:
                     return;
             }
@@ -219,7 +219,7 @@ public final class OnBackPressedDispatcher {
     }
 
     /** onBackStarted(Landroidx/activity/BackEventCompat;)V */
-    public static void onBackStarted(Object self, Object arg1) throws Throwable {
+    public static void onBackStarted(Object self, Object backEvent) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -248,7 +248,7 @@ public final class OnBackPressedDispatcher {
                     ((api.androidx.activity.OnBackPressedDispatcher) self).inProgressCallback = o1;
                     if (o1 == null) { block = 7; continue; }
                 case 6:
-                    ((api.androidx.activity.OnBackPressedCallback) o1).handleOnBackStarted(arg1);
+                    ((api.androidx.activity.OnBackPressedCallback) o1).handleOnBackStarted(backEvent);
                 case 7:
                     return;
             }
@@ -256,7 +256,7 @@ public final class OnBackPressedDispatcher {
     }
 
     /** updateBackInvokedCallbackState(Z)V */
-    public static void updateBackInvokedCallbackState(Object self, int arg1) throws Throwable {
+    public static void updateBackInvokedCallbackState(Object self, int shouldBeRegistered) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA1 = null;
         int i2 = 0, i3 = 0;
         int block = 0;
@@ -271,21 +271,21 @@ public final class OnBackPressedDispatcher {
                 case 2:
                     i2 = 0;
                     o2 = null;
-                    if (arg1 == 0) { block = 5; continue; }
+                    if (shouldBeRegistered == 0) { block = 5; continue; }
                 case 3:
                     i3 = ((api.androidx.activity.OnBackPressedDispatcher) self).backInvokedCallbackRegistered;
                     if (i3 != 0) { block = 5; continue; }
                 case 4:
                     oA1 = api.androidx.activity.OnBackPressedDispatcher$Api33Impl.INSTANCE;
                     ((api.androidx.activity.OnBackPressedDispatcher$Api33Impl) oA1).registerOnBackInvokedCallback(o0, i2, o1);
-                    arg1 = 1;
-                    ((api.androidx.activity.OnBackPressedDispatcher) self).backInvokedCallbackRegistered = arg1;
+                    shouldBeRegistered = 1;
+                    ((api.androidx.activity.OnBackPressedDispatcher) self).backInvokedCallbackRegistered = shouldBeRegistered;
                     block = 8; continue;
                 case 5:
-                    if (arg1 != 0) { block = 8; continue; }
+                    if (shouldBeRegistered != 0) { block = 8; continue; }
                 case 6:
-                    arg1 = ((api.androidx.activity.OnBackPressedDispatcher) self).backInvokedCallbackRegistered;
-                    if (arg1 == 0) { block = 8; continue; }
+                    shouldBeRegistered = ((api.androidx.activity.OnBackPressedDispatcher) self).backInvokedCallbackRegistered;
+                    if (shouldBeRegistered == 0) { block = 8; continue; }
                 case 7:
                     oA1 = api.androidx.activity.OnBackPressedDispatcher$Api33Impl.INSTANCE;
                     ((api.androidx.activity.OnBackPressedDispatcher$Api33Impl) oA1).unregisterOnBackInvokedCallback(o0, o1);
@@ -349,58 +349,58 @@ public final class OnBackPressedDispatcher {
     }
 
     /** addCallback(Landroidx/activity/OnBackPressedCallback;)V */
-    public static void addCallback(Object self, Object arg1) throws Throwable {
+    public static void addCallback(Object self, Object onBackPressedCallback) throws Throwable {
         Object o0 = null;
         o0 = "onBackPressedCallback";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.activity.OnBackPressedDispatcher) self).addCancellableCallback$activity_release(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(onBackPressedCallback, o0);
+        ((api.androidx.activity.OnBackPressedDispatcher) self).addCancellableCallback(onBackPressedCallback);
         return;
     }
 
     /** addCallback(Landroidx/lifecycle/LifecycleOwner;Landroidx/activity/OnBackPressedCallback;)V */
-    public static void addCallback$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void addCallback2(Object self, Object owner, Object onBackPressedCallback) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "owner";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(owner, o0);
                     o0 = "onBackPressedCallback";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    arg1 = ((api.androidx.lifecycle.LifecycleOwner) arg1).getLifecycle();
-                    o0 = ((api.androidx.lifecycle.Lifecycle) arg1).getCurrentState();
+                    api.kotlin.jvm.internal.Intrinsics.g(onBackPressedCallback, o0);
+                    owner = ((api.androidx.lifecycle.LifecycleOwner) owner).getLifecycle();
+                    o0 = ((api.androidx.lifecycle.Lifecycle) owner).getCurrentState();
                     o1 = api.androidx.lifecycle.Lifecycle$State.DESTROYED;
                     if (o0 != o1) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     o0 = api.androidx.activity.OnBackPressedDispatcher$LifecycleOnBackPressedCancellable.$allocate();
-                    ((api.androidx.activity.OnBackPressedDispatcher$LifecycleOnBackPressedCancellable) o0).$init(self, arg1, arg2);
-                    ((api.androidx.activity.OnBackPressedCallback) arg2).addCancellable(o0);
+                    ((api.androidx.activity.OnBackPressedDispatcher$LifecycleOnBackPressedCancellable) o0).$init(self, owner, onBackPressedCallback);
+                    ((api.androidx.activity.OnBackPressedCallback) onBackPressedCallback).addCancellable(o0);
                     ((api.androidx.activity.OnBackPressedDispatcher) self).updateEnabledCallbacks();
-                    arg1 = api.androidx.activity.OnBackPressedDispatcher$addCallback$1.$allocate();
-                    ((api.androidx.activity.OnBackPressedDispatcher$addCallback$1) arg1).$init(self);
-                    ((api.androidx.activity.OnBackPressedCallback) arg2).setEnabledChangedCallback$activity_release(arg1);
+                    owner = api.androidx.activity.OnBackPressedDispatcher$addCallback$1.$allocate();
+                    ((api.androidx.activity.OnBackPressedDispatcher$addCallback$1) owner).$init(self);
+                    ((api.androidx.activity.OnBackPressedCallback) onBackPressedCallback).setEnabledChangedCallback(owner);
                     return;
             }
         }
     }
 
     /** addCancellableCallback$activity_release(Landroidx/activity/OnBackPressedCallback;)Landroidx/activity/Cancellable; */
-    public static Object addCancellableCallback$activity_release(Object self, Object arg1) throws Throwable {
+    public static Object addCancellableCallback(Object self, Object onBackPressedCallback) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "onBackPressedCallback";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(onBackPressedCallback, o0);
         o0 = ((api.androidx.activity.OnBackPressedDispatcher) self).onBackPressedCallbacks;
-        ((api.f7.h) o0).add(arg1);
+        ((api.f7.ArrayDeque) o0).add(onBackPressedCallback);
         o0 = api.androidx.activity.OnBackPressedDispatcher$OnBackPressedCancellable.$allocate();
-        ((api.androidx.activity.OnBackPressedDispatcher$OnBackPressedCancellable) o0).$init(self, arg1);
-        ((api.androidx.activity.OnBackPressedCallback) arg1).addCancellable(o0);
+        ((api.androidx.activity.OnBackPressedDispatcher$OnBackPressedCancellable) o0).$init(self, onBackPressedCallback);
+        ((api.androidx.activity.OnBackPressedCallback) onBackPressedCallback).addCancellable(o0);
         ((api.androidx.activity.OnBackPressedDispatcher) self).updateEnabledCallbacks();
         o1 = api.androidx.activity.OnBackPressedDispatcher$addCancellableCallback$1.$allocate();
         ((api.androidx.activity.OnBackPressedDispatcher$addCancellableCallback$1) o1).$init(self);
-        ((api.androidx.activity.OnBackPressedCallback) arg1).setEnabledChangedCallback$activity_release(o1);
+        ((api.androidx.activity.OnBackPressedCallback) onBackPressedCallback).setEnabledChangedCallback(o1);
         return o0;
     }
 
@@ -411,20 +411,20 @@ public final class OnBackPressedDispatcher {
     }
 
     /** dispatchOnBackProgressed(Landroidx/activity/BackEventCompat;)V */
-    public static void dispatchOnBackProgressed(Object self, Object arg1) throws Throwable {
+    public static void dispatchOnBackProgressed(Object self, Object backEvent) throws Throwable {
         Object o0 = null;
         o0 = "backEvent";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.activity.OnBackPressedDispatcher) self).onBackProgressed(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(backEvent, o0);
+        ((api.androidx.activity.OnBackPressedDispatcher) self).onBackProgressed(backEvent);
         return;
     }
 
     /** dispatchOnBackStarted(Landroidx/activity/BackEventCompat;)V */
-    public static void dispatchOnBackStarted(Object self, Object arg1) throws Throwable {
+    public static void dispatchOnBackStarted(Object self, Object backEvent) throws Throwable {
         Object o0 = null;
         o0 = "backEvent";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.activity.OnBackPressedDispatcher) self).onBackStarted(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(backEvent, o0);
+        ((api.androidx.activity.OnBackPressedDispatcher) self).onBackStarted(backEvent);
         return;
     }
 
@@ -480,12 +480,12 @@ public final class OnBackPressedDispatcher {
     }
 
     /** setOnBackInvokedDispatcher(Landroid/window/OnBackInvokedDispatcher;)V */
-    public static void setOnBackInvokedDispatcher(Object self, Object arg1) throws Throwable {
+    public static void setOnBackInvokedDispatcher(Object self, Object invoker) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "invoker";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.activity.OnBackPressedDispatcher) self).invokedDispatcher = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(invoker, o0);
+        ((api.androidx.activity.OnBackPressedDispatcher) self).invokedDispatcher = invoker;
         iA1 = ((api.androidx.activity.OnBackPressedDispatcher) self).hasEnabledCallbacks;
         ((api.androidx.activity.OnBackPressedDispatcher) self).updateBackInvokedCallbackState(iA1);
         return;

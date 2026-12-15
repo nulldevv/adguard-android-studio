@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.WindowInsetsCompat$Api21ReflectionHolder */
+/** WindowInsetsCompat.java (androidx.core.view.WindowInsetsCompat$Api21ReflectionHolder) */
 public final class WindowInsetsCompat$Api21ReflectionHolder {
     /** Ljava/lang/reflect/Field; */
     public static Object sContentInsets;
@@ -53,7 +53,7 @@ public final class WindowInsetsCompat$Api21ReflectionHolder {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o2 = "WindowInsetsCompat";
-                    api.io.sentry.android.core.w0.g(o2, o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o2, o1, o0);
                 case 3:
                     return;
             }
@@ -143,7 +143,7 @@ public final class WindowInsetsCompat$Api21ReflectionHolder {
                     ((api.java.lang.StringBuilder) o0).append(o2);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o2 = "WindowInsetsCompat";
-                    api.io.sentry.android.core.w0.g(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o2, o0, arg1);
                 case 10:
                     return o1;
             }

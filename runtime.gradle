@@ -35,7 +35,7 @@ def toolCommand = { String memory, String tool ->
 }
 def headerTask = tasks.register('generatePortedHeaders', Exec) {
     dependsOn tools
-    inputs.files(toolPath, symbols, functions, definitions)
+    inputs.files(toolPath, symbols, functions, definitions, file("compile-api.jsonl"))
     outputs.file(headers)
     doFirst {
         commandLine(toolCommand('840','AndroidLinker') +
@@ -129,14 +129,15 @@ afterEvaluate {
         def jar = layout.buildDirectory.file('generated/lowered/Debug/classes.jar')
         doFirst { commandLine(toolCommand('720','VerifyLinked') + [jar.get().asFile]) }
     }
-    def checks = tasks.register('checkLoweredJava', Exec) {
+    def compiler = tasks.named('compileDebugJavaWithJavac', JavaCompile)
+    def checks = tasks.register('checkReadableJava', Exec) {
         group = 'verification'
-        dependsOn 'linkDebugJava', 'compileDebugPortedJava'
-        def jars = project.files(layout.buildDirectory.file('generated/lowered/Debug/classes.jar'),
+        dependsOn compiler, 'compileDebugPortedJava'
+        // Run without the linker or its output on the classpath.
+        def jars = project.files(compiler.flatMap { it.destinationDirectory },
                 layout.buildDirectory.file('generated/ported/Debug/classes.jar'))
         commandLine javaCommand, '-cp', jars.asPath, rootProject.file('tools/LoweredChecks.java')
     }
-    def compiler = tasks.named('compileDebugJavaWithJavac', JavaCompile)
     tasks.register('checkSource', Exec) {
         group = 'verification'
         description = 'Exercise recovered Java implementations on the desktop JVM.'

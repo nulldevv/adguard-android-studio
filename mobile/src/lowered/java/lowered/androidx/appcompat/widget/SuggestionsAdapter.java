@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.SuggestionsAdapter */
+/** SuggestionsAdapter.java (androidx.appcompat.widget.SuggestionsAdapter) */
 public final class SuggestionsAdapter {
     public static final boolean DBG = false;
     public static final int INVALID_INDEX = -1;
@@ -172,14 +172,14 @@ public final class SuggestionsAdapter {
                     arg1 = ((api.android.content.ComponentName) arg1).flattenToShortString();
                     ((api.java.lang.StringBuilder) o1).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.f(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, arg1);
                     return o3;
                 case 6:
                     return o1;
                 case 7:
                     arg1 = caughtError;
                     arg1 = ((api.java.lang.Object) arg1).$toString();
-                    api.io.sentry.android.core.w0.f(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, arg1);
                     return o3;
             }
         }
@@ -347,7 +347,7 @@ public final class SuggestionsAdapter {
                         ((api.java.lang.StringBuilder) o5).append(o0);
                         ((api.java.lang.StringBuilder) o5).append$2(arg1);
                         o0 = ((api.java.lang.StringBuilder) o5).$toString();
-                        api.io.sentry.android.core.w0.e(o1, o0, o3);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, o3);
                     } catch (caught.api.java.io.FileNotFoundException error) {
                         caughtError = error;
                         block = 5; continue;
@@ -374,7 +374,7 @@ public final class SuggestionsAdapter {
                         ((api.java.lang.StringBuilder) o5).append(o0);
                         ((api.java.lang.StringBuilder) o5).append$2(arg1);
                         o0 = ((api.java.lang.StringBuilder) o5).$toString();
-                        api.io.sentry.android.core.w0.e(o1, o0, o3);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, o3);
                     } catch (caught.api.java.io.FileNotFoundException error) {
                         caughtError = error;
                         block = 5; continue;
@@ -412,7 +412,7 @@ public final class SuggestionsAdapter {
                     arg1 = ((api.java.lang.Throwable) o0).getMessage();
                     ((api.java.lang.StringBuilder) o3).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o3).$toString();
-                    api.io.sentry.android.core.w0.f(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, arg1);
                     return o2;
             }
         }
@@ -494,7 +494,7 @@ public final class SuggestionsAdapter {
                     ((api.java.lang.StringBuilder) o1).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o1 = "SuggestionsAdapter";
-                    api.io.sentry.android.core.w0.f(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, arg1);
                     return o0;
                 case 9:
                     o0 = ((api.androidx.appcompat.widget.SuggestionsAdapter) self).checkIconCache(arg1);
@@ -588,7 +588,7 @@ public final class SuggestionsAdapter {
                     arg1 = caughtError;
                     oA1 = "SuggestionsAdapter";
                     o0 = "unexpected error retrieving valid column from cursor, did the remote process die?";
-                    api.io.sentry.android.core.w0.e(oA1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA1, o0, arg1);
                     return o1;
             }
         }
@@ -809,7 +809,7 @@ public final class SuggestionsAdapter {
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = "Tried to change cursor after adapter was closed.";
-                    api.io.sentry.android.core.w0.f(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o0);
                     if (arg1 == null) { block = 3; continue; }
                 case 2:
                     ((api.android.database.Cursor) arg1).close();
@@ -852,7 +852,7 @@ public final class SuggestionsAdapter {
                 case 7:
                     arg1 = caughtError;
                     o0 = "error changing cursor and caching columns";
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                 case 8:
                     return;
             }
@@ -1055,7 +1055,7 @@ public final class SuggestionsAdapter {
                     oA1 = caughtError;
                     arg2 = "SuggestionsAdapter";
                     o0 = "Search suggestions cursor threw exception.";
-                    api.io.sentry.android.core.w0.g(arg2, o0, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(arg2, o0, oA1);
                     arg2 = ((api.androidx.appcompat.widget.SuggestionsAdapter) self).mProviderContext;
                     o0 = ((api.androidx.cursoradapter.widget.CursorAdapter) self).getCursor();
                     arg2 = ((api.androidx.cursoradapter.widget.ResourceCursorAdapter) self).newDropDownView(arg2, o0, arg3);
@@ -1167,7 +1167,7 @@ public final class SuggestionsAdapter {
                     oA1 = caughtError;
                     arg2 = "SuggestionsAdapter";
                     o0 = "Search suggestions cursor threw exception.";
-                    api.io.sentry.android.core.w0.g(arg2, o0, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(arg2, o0, oA1);
                     arg2 = ((api.androidx.appcompat.widget.SuggestionsAdapter) self).mProviderContext;
                     o0 = ((api.androidx.cursoradapter.widget.CursorAdapter) self).getCursor();
                     arg2 = ((api.androidx.appcompat.widget.SuggestionsAdapter) self).newView(arg2, o0, arg3);
@@ -1297,7 +1297,7 @@ public final class SuggestionsAdapter {
                     arg1 = caughtError;
                     o0 = "SuggestionsAdapter";
                     o2 = "Search suggestions query threw an exception.";
-                    api.io.sentry.android.core.w0.g(o0, o2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, o2, arg1);
                 case 10:
                     return o1;
             }

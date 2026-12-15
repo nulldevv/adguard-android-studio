@@ -1,6 +1,6 @@
 package lowered.androidx.loader.app;
 
-/** androidx.loader.app.LoaderManagerImpl */
+/** LoaderManagerImpl.java (androidx.loader.app.LoaderManagerImpl) */
 public final class LoaderManagerImpl {
     public static boolean DEBUG;
     public static final String TAG = "LoaderManager";

@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.pm;
 
-/** androidx.core.content.pm.ShortcutInfoCompat$Builder */
+/** ShortcutInfoCompat.java (androidx.core.content.pm.ShortcutInfoCompat$Builder) */
 public final class ShortcutInfoCompat$Builder {
     /** Ljava/util/Map; */
     public Object mCapabilityBindingParams;

@@ -1,8 +1,8 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$k */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$k) */
 public final class RequestDetailsFragment$k {
-    public int g;
+    public int titleId;
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object h;
 
@@ -26,8 +26,8 @@ public final class RequestDetailsFragment$k {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$k) self).g = arg2;
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$k) self).titleId = arg2;
         return;
     }
 }

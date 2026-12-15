@@ -1,6 +1,6 @@
 package lowered.androidx.collection;
 
-/** androidx.collection.SimpleArrayMap */
+/** SimpleArrayMap.java (androidx.collection.SimpleArrayMap) */
 public final class SimpleArrayMap {
     public static final int BASE_SIZE = 4;
     public static final int CACHE_SIZE = 10;

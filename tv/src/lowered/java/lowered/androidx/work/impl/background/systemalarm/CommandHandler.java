@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.background.systemalarm;
 
-/** androidx.work.impl.background.systemalarm.CommandHandler */
+/** CommandHandler.java (androidx.work.impl.background.systemalarm.CommandHandler) */
 public final class CommandHandler {
     public static final String ACTION_CONSTRAINTS_CHANGED = "ACTION_CONSTRAINTS_CHANGED";
     public static final String ACTION_DELAY_MET = "ACTION_DELAY_MET";
@@ -471,7 +471,7 @@ public final class CommandHandler {
                     block = 4; continue;
                 case 3:
                     arg1 = ((api.androidx.work.impl.background.systemalarm.CommandHandler) self).mStartStopTokens;
-                    o1 = ((api.androidx.work.impl.StartStopTokens) arg1).remove$2(o0);
+                    o1 = ((api.androidx.work.impl.StartStopTokens) arg1).remove2(o0);
                 case 4:
                     arg1 = ((api.java.util.List) o1).iterator();
                 case 5:

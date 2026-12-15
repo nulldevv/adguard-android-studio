@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.ThreadLocalBufferManager */
+/** ThreadLocalBufferManager.java (com.fasterxml.jackson.core.util.ThreadLocalBufferManager) */
 public final class ThreadLocalBufferManager {
     /** Ljava/lang/Object; */
     public Object RELEASE_LOCK;

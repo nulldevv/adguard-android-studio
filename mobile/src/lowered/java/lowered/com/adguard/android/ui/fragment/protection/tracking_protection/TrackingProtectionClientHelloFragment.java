@@ -1,31 +1,31 @@
 package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
 
-/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment */
+/** TrackingProtectionClientHelloFragment.kt (com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) */
 public final class TrackingProtectionClientHelloFragment {
     /** Le7/g; */
     public Object m;
     /** LN4/Q; */
-    public Object n;
+    public Object assistant;
     /** LA2/b; */
-    public Object o;
+    public Object transitiveWarningHandler;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.P1.j) self).$init();
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$n.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$n) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$o.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$o) o2).$init(self);
-        o3 = api.e7.k.NONE;
+        o3 = api.e7.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$p.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$p) o4).$init(o2);
         o2 = api.e7.h.a(o3, o4);
-        o3 = api.I2.Z.class;
-        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o3 = api.I2.TrackingProtectionClientHelloViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$q.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$q) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$r.$allocate();
@@ -37,7 +37,7 @@ public final class TrackingProtectionClientHelloFragment {
 
     /** B(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionClientHelloFragment;)LN4/Q; */
     public static Object B(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).n;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).assistant;
         return arg1;
     }
 
@@ -49,19 +49,19 @@ public final class TrackingProtectionClientHelloFragment {
 
     /** D(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionClientHelloFragment;)LA2/b; */
     public static Object D(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).o;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).transitiveWarningHandler;
         return arg1;
     }
 
     /** E(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionClientHelloFragment;)LI2/Z; */
     public static Object E(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).J();
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).getVm();
         return arg1;
     }
 
     /** F(Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionClientHelloFragment;LN4/Q;)V */
     public static void F(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).n = arg2;
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) arg1).assistant = arg2;
         return;
     }
 
@@ -78,16 +78,16 @@ public final class TrackingProtectionClientHelloFragment {
     }
 
     /** K(Landroidx/recyclerview/widget/RecyclerView;LC5/b;)LN4/Q; */
-    public static Object K(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object K(Object self, Object recyclerView, Object configurationHolder) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA2 = 0;
         o0 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$g.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$g) o0).$init(arg2, self);
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$g) o0).$init(configurationHolder, self);
         iA2 = 2;
         i1 = 0;
         o1 = null;
-        arg1 = api.N4.K.d(arg1, o1, o0, iA2, o1);
-        return arg1;
+        recyclerView = api.N4.LinearRecyclerPackager$K.d(recyclerView, o1, o0, iA2, o1);
+        return recyclerView;
     }
 
     /** L(Landroid/view/View;LC5/b;)V */
@@ -101,15 +101,15 @@ public final class TrackingProtectionClientHelloFragment {
                     o0 = self;
                     o1 = arg1;
                     o2 = arg2;
-                    o3 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) o0).o;
+                    o3 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) o0).transitiveWarningHandler;
                     if (o3 == null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o3 = api.A2.a.$allocate();
+                    o3 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.android.view.View) arg1).getContext();
                     o15 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o4, o15);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o15);
                     i5 = api.e.l.UB;
                     i14 = 0;
                     o14 = null;
@@ -155,11 +155,11 @@ public final class TrackingProtectionClientHelloFragment {
                     o21 = o15;
                     i15 = i16;
                     o16 = o18;
-                    ((api.A2.a) o4).$init(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
-                    o4 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o4).$init(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
+                    o4 = api.A2.TransitiveWarningBundle.$allocate();
                     o5 = ((api.android.view.View) arg1).getContext();
                     o6 = o21;
-                    api.kotlin.jvm.internal.p.f(o5, o6);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o6);
                     i6 = api.e.l.dC;
                     i7 = 0;
                     o7 = null;
@@ -201,19 +201,19 @@ public final class TrackingProtectionClientHelloFragment {
                     o25 = o5;
                     o26 = o6;
                     o27 = o7;
-                    ((api.A2.a) o22).$init(o23, o24, o25, o26, o27, o28, o29, i30, i31, i32, i33, o34);
-                    o2 = new api.A2.a[] {(api.A2.a) o3, (api.A2.a) o4};
+                    ((api.A2.TransitiveWarningBundle) o22).$init(o23, o24, o25, o26, o27, o28, o29, i30, i31, i32, i33, o34);
+                    o2 = new api.A2.TransitiveWarningBundle[] {(api.A2.TransitiveWarningBundle) o3, (api.A2.TransitiveWarningBundle) o4};
                     o2 = api.f7.q.p(o2);
-                    o3 = api.A2.b.$allocate();
-                    ((api.A2.b) o3).$init(o1, o2);
-                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) o0).o = o3;
+                    o3 = api.A2.TransitiveWarningHandler.$allocate();
+                    ((api.A2.TransitiveWarningHandler) o3).$init(o1, o2);
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) o0).transitiveWarningHandler = o3;
                     return;
             }
         }
     }
 
     /** I(Lcom/adguard/android/management/filtering/ClientHelloSplitStrategy;)Ljava/lang/String; */
-    public static Object I(Object self, Object arg1) throws Throwable {
+    public static Object I(Object self, Object strategy) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, o5 = null;
         int i1 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
         int block = 0;
@@ -221,7 +221,7 @@ public final class TrackingProtectionClientHelloFragment {
             switch (block) {
                 case 0:
                     o0 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$d.a;
-                    iA1 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA1 = ((api.java.lang.Enum) strategy).ordinal();
                     iA1 = ((int[]) o0)[iA1];
                     switch (iA1) {
                         case 1: block = 8; continue;
@@ -232,9 +232,9 @@ public final class TrackingProtectionClientHelloFragment {
                         case 6: block = 2; continue;
                     }
                 case 1:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    strategy = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) strategy).$init();
+                    throw (Throwable) strategy;
                 case 2:
                     iA1 = api.e.l.PB;
                 case 3:
@@ -257,7 +257,7 @@ public final class TrackingProtectionClientHelloFragment {
                     block = 3; continue;
                 case 9:
                     iA1 = 0;
-                    arg1 = null;
+                    strategy = null;
                     o2 = new api.java.lang.Object[iA1];
                     i4 = 4;
                     i5 = 0;
@@ -265,32 +265,32 @@ public final class TrackingProtectionClientHelloFragment {
                     i3 = 0;
                     o3 = null;
                     o0 = self;
-                    arg1 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o0, i1, o2, o3, i4, o5);
-                    return arg1;
+                    strategy = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o0, i1, o2, o3, i4, o5);
+                    return strategy;
             }
         }
     }
 
     /** J()LI2/Z; */
-    public static Object J(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).m;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.I2.Z.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.I2.TrackingProtectionClientHelloViewModel.class);
         return o0;
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.k2;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onDestroyView()V */
@@ -302,17 +302,17 @@ public final class TrackingProtectionClientHelloFragment {
             switch (block) {
                 case 0:
                     ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
-                    o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).J();
-                    ((api.I2.Z) o0).e();
-                    o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).o;
+                    o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).getVm();
+                    ((api.I2.TrackingProtectionClientHelloViewModel) o0).e();
+                    o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).transitiveWarningHandler;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.A2.b) o0).b();
+                    ((api.A2.TransitiveWarningHandler) o0).b();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).o = o0;
-                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).n = o0;
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).transitiveWarningHandler = o0;
+                    ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).assistant = o0;
                     return;
             }
         }
@@ -322,34 +322,34 @@ public final class TrackingProtectionClientHelloFragment {
     public static void onResume(Object self) throws Throwable {
         Object o0 = null;
         ((api.androidx.fragment.app.Fragment) self).$parent$onResume();
-        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).J();
-        ((api.I2.Z) o0).g();
+        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).getVm();
+        ((api.I2.TrackingProtectionClientHelloViewModel) o0).g();
         return;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, iA2 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.P1.j) self).$parent$onViewCreated(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
         iA2 = api.e.f.U7;
-        arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-        arg2 = bridge.Runtime.cast(arg2, api.androidx.recyclerview.widget.RecyclerView.class);
+        savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+        savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.androidx.recyclerview.widget.RecyclerView.class);
         i0 = api.e.f.u7;
-        o0 = ((api.android.view.View) arg1).findViewById(i0);
+        o0 = ((api.android.view.View) view).findViewById(i0);
         o0 = bridge.Runtime.cast(o0, api.com.adguard.mobile.multikit.common.ui.view.AnimationView.class);
-        o1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).J();
-        o1 = ((api.I2.Z) o1).f();
+        o1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment) self).getVm();
+        o1 = ((api.I2.TrackingProtectionClientHelloViewModel) o1).f();
         o2 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o3 = "getViewLifecycleOwner(...)";
-        api.kotlin.jvm.internal.p.f(o2, o3);
+        api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
         o3 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$e.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$e) o3).$init(self, arg1, arg2, o0);
-        arg1 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$f.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$f) arg1).$init(o3);
-        ((api.g5.l) o1).observe(o2, arg1);
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$e) o3).$init(self, view, savedInstanceState, o0);
+        view = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$f.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$f) view).$init(o3);
+        ((api.g5.RealTimeLiveData) o1).observe(o2, view);
         return;
     }
 }

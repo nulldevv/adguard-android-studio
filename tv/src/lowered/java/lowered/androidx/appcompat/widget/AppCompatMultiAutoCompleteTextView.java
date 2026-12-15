@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView */
+/** AppCompatMultiAutoCompleteTextView.java (androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView) */
 public final class AppCompatMultiAutoCompleteTextView {
     /** [I */
     public static int[] TINT_ATTRS;

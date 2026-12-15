@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotationCollector$NCollector */
+/** AnnotationCollector.java (com.fasterxml.jackson.databind.introspect.AnnotationCollector$NCollector) */
 public final class AnnotationCollector$NCollector {
     /** Ljava/util/HashMap; */
     public Object _annotations;

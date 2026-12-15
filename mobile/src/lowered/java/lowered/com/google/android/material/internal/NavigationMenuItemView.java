@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.NavigationMenuItemView */
+/** NavigationMenuItemView.java (com.google.android.material.internal.NavigationMenuItemView) */
 public final class NavigationMenuItemView {
     /** [I */
     public static int[] CHECKED_STATE_SET;

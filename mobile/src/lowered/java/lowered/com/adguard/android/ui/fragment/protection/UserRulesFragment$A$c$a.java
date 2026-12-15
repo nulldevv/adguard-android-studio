@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.UserRulesFragment$A$c$a */
+/** UserRulesFragment.kt (com.adguard.android.ui.fragment.protection.UserRulesFragment$A$c$a) */
 public final class UserRulesFragment$A$c$a {
     /** Lcom/adguard/android/ui/fragment/protection/UserRulesFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class UserRulesFragment$A$c$a {
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$A$c$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class UserRulesFragment$A$c$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$A$c$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -37,7 +37,7 @@ public final class UserRulesFragment$A$c$a {
         o3 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$A$c$a) self).i;
         o4 = "user_filter_mode";
         ((api.android.os.Bundle) o2).putSerializable(o4, o3);
-        o3 = api.e7.E.a;
+        o3 = api.e7.Unit.a;
         api.com.adguard.android.ui.fragment.protection.UserRulesFragment.O(o0, i1, o2);
         return;
     }

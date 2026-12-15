@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b */
+/** OnboardingAnnoyancesFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b) */
 public final class OnboardingAnnoyancesFragment$b$b {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingAnnoyancesFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class OnboardingAnnoyancesFragment$b$b {
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class OnboardingAnnoyancesFragment$b$b {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -27,17 +27,17 @@ public final class OnboardingAnnoyancesFragment$b$b {
     public static void invoke$2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b) self).e;
-        o0 = ((api.U1.a) o0).H();
-        o1 = api.z.d.EnableAnnoyanceFilterClick;
+        o0 = ((api.U1.AnimationOnboardingFragment) o0).getSharedVm();
+        o1 = api.z.EventName.EnableAnnoyanceFilterClick;
         o2 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b) self).e;
         o2 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment) o2).P();
-        ((api.M5.a) o0).a(o1, o2);
+        ((api.M5.TelemetryViewModel) o0).a(o1, o2);
         o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b) self).e;
-        o0 = ((api.U1.a) o0).H();
-        ((api.com.adguard.android.ui.viewmodel.onboarding.a) o0).i();
+        o0 = ((api.U1.AnimationOnboardingFragment) o0).getSharedVm();
+        ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) o0).i();
         o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b) self).e;
-        o0 = ((api.U1.a) o0).H();
-        ((api.com.adguard.android.ui.viewmodel.onboarding.a) o0).C();
+        o0 = ((api.U1.AnimationOnboardingFragment) o0).getSharedVm();
+        ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) o0).C();
         return;
     }
 }

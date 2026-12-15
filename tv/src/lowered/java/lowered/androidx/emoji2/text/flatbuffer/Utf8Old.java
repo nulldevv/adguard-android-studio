@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text.flatbuffer;
 
-/** androidx.emoji2.text.flatbuffer.Utf8Old */
+/** Utf8Old.java (androidx.emoji2.text.flatbuffer.Utf8Old) */
 public final class Utf8Old {
     /** Ljava/lang/ThreadLocal; */
     public static Object CACHE;

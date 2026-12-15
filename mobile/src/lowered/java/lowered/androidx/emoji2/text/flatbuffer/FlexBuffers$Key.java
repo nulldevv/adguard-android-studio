@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text.flatbuffer;
 
-/** androidx.emoji2.text.flatbuffer.FlexBuffers$Key */
+/** FlexBuffers.java (androidx.emoji2.text.flatbuffer.FlexBuffers$Key) */
 public final class FlexBuffers$Key {
     /** Landroidx/emoji2/text/flatbuffer/FlexBuffers$Key; */
     public static Object EMPTY;

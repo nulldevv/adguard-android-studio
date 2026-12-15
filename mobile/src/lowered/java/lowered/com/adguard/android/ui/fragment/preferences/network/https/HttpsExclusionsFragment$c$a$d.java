@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$c$a$d */
+/** HttpsExclusionsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$c$a$d) */
 public final class HttpsExclusionsFragment$c$a$d {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructHTI; */
     public Object e;
@@ -10,7 +10,7 @@ public final class HttpsExclusionsFragment$c$a$d {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$c$a$d) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -35,7 +35,7 @@ public final class HttpsExclusionsFragment$c$a$d {
                     o2 = null;
                     i3 = 0;
                     o3 = null;
-                    api.p5.d$a.a(o0, arg1, i3, i1, o2);
+                    api.p5.EndImage$a.a(o0, arg1, i3, i1, o2);
                     return;
             }
         }
@@ -47,7 +47,7 @@ public final class HttpsExclusionsFragment$c$a$d {
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
         iA1 = ((api.java.lang.Boolean) arg1).booleanValue();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$c$a$d) self).a(iA1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

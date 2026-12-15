@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.HorizontalWidgetRun */
+/** HorizontalWidgetRun.java (androidx.constraintlayout.core.widgets.analyzer.HorizontalWidgetRun) */
 public final class HorizontalWidgetRun {
     /** [I */
     public static int[] tempDimensions;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.StaticLayoutBuilderCompat */
+/** StaticLayoutBuilderCompat.java (com.google.android.material.internal.StaticLayoutBuilderCompat) */
 public final class StaticLayoutBuilderCompat {
     public static final int DEFAULT_HYPHENATION_FREQUENCY = 0;
     public static final float DEFAULT_LINE_SPACING_ADD = 0x0.0p+0f;

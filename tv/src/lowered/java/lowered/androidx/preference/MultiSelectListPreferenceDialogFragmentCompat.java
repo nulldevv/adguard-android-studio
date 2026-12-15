@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.MultiSelectListPreferenceDialogFragmentCompat */
+/** MultiSelectListPreferenceDialogFragmentCompat.java (androidx.preference.MultiSelectListPreferenceDialogFragmentCompat) */
 public final class MultiSelectListPreferenceDialogFragmentCompat {
     public static final String SAVE_STATE_CHANGED = "MultiSelectListPreferenceDialogFragmentCompat.changed";
     public static final String SAVE_STATE_ENTRIES = "MultiSelectListPreferenceDialogFragmentCompat.entries";

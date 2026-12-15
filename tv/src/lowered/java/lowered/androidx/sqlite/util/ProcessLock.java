@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.util;
 
-/** androidx.sqlite.util.ProcessLock */
+/** ProcessLock.kt (androidx.sqlite.util.ProcessLock) */
 public final class ProcessLock {
     /** Landroidx/sqlite/util/ProcessLock$Companion; */
     public static Object Companion;
@@ -31,29 +31,29 @@ public final class ProcessLock {
     }
 
     /** <init>(Ljava/lang/String;Ljava/io/File;Z)V */
-    public static void initialize(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize(Object self, Object name, Object lockDir, int processLock) throws Throwable {
         Object o0 = null, oA3 = null;
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(name, o0);
         o0 = "lockDir";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(lockDir, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.sqlite.util.ProcessLock) self).processLock = arg3;
+        ((api.androidx.sqlite.util.ProcessLock) self).processLock = processLock;
         oA3 = api.java.io.File.$allocate();
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
-        ((api.java.lang.StringBuilder) o0).append(arg1);
-        arg1 = ".lck";
-        ((api.java.lang.StringBuilder) o0).append(arg1);
-        arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-        ((api.java.io.File) oA3).$init(arg2, arg1);
+        ((api.java.lang.StringBuilder) o0).append(name);
+        name = ".lck";
+        ((api.java.lang.StringBuilder) o0).append(name);
+        name = ((api.java.lang.StringBuilder) o0).$toString();
+        ((api.java.io.File) oA3).$init(lockDir, name);
         ((api.androidx.sqlite.util.ProcessLock) self).lockFile = oA3;
-        arg1 = api.androidx.sqlite.util.ProcessLock.Companion;
-        arg2 = ((api.java.io.File) oA3).getAbsolutePath();
+        name = api.androidx.sqlite.util.ProcessLock.Companion;
+        lockDir = ((api.java.io.File) oA3).getAbsolutePath();
         oA3 = "lockFile.absolutePath";
-        api.kotlin.jvm.internal.p.e(arg2, oA3);
-        arg1 = api.androidx.sqlite.util.ProcessLock$Companion.access$getThreadLock(arg1, arg2);
-        ((api.androidx.sqlite.util.ProcessLock) self).threadLock = arg1;
+        api.kotlin.jvm.internal.Intrinsics.e(lockDir, oA3);
+        name = api.androidx.sqlite.util.ProcessLock$Companion.access$getThreadLock(name, lockDir);
+        ((api.androidx.sqlite.util.ProcessLock) self).threadLock = name;
         return;
     }
 
@@ -82,7 +82,7 @@ public final class ProcessLock {
     }
 
     /** lock(Z)V */
-    public static void lock(Object self, int arg1) throws Throwable {
+    public static void lock(Object self, int processLock) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0;
         Throwable caughtError = null;
@@ -92,7 +92,7 @@ public final class ProcessLock {
                 case 0:
                     o0 = ((api.androidx.sqlite.util.ProcessLock) self).threadLock;
                     ((api.java.util.concurrent.locks.Lock) o0).lock();
-                    if (arg1 == 0) { block = 7; continue; }
+                    if (processLock == 0) { block = 7; continue; }
                 case 1:
                     try {
                         oA1 = ((api.androidx.sqlite.util.ProcessLock) self).lockFile;
@@ -123,7 +123,7 @@ public final class ProcessLock {
                         oA1 = api.java.io.FileOutputStream.$allocate();
                         o0 = ((api.androidx.sqlite.util.ProcessLock) self).lockFile;
                         ((api.java.io.FileOutputStream) oA1).$init(o0);
-                        oA1 = api.io.sentry.instrumentation.file.l$b.a(oA1, o0);
+                        oA1 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.a(oA1, o0);
                         oA1 = ((api.java.io.FileOutputStream) oA1).getChannel();
                         ((api.java.nio.channels.FileChannel) oA1).lock();
                         ((api.androidx.sqlite.util.ProcessLock) self).lockChannel = oA1;
@@ -139,7 +139,7 @@ public final class ProcessLock {
                     ((api.androidx.sqlite.util.ProcessLock) self).lockChannel = o0;
                     o0 = "SupportSQLiteLock";
                     o1 = "Unable to grab file lock.";
-                    api.io.sentry.android.core.w0.g(o0, o1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, o1, oA1);
                 case 7:
                     return;
             }

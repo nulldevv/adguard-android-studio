@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.ContentInfoCompat */
+/** ContentInfoCompat.java (androidx.core.view.ContentInfoCompat) */
 public final class ContentInfoCompat {
     public static final int FLAG_CONVERT_TO_PLAIN_TEXT = 1;
     public static final int SOURCE_APP = 0;

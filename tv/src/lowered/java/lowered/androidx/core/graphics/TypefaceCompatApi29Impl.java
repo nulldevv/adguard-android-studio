@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.TypefaceCompatApi29Impl */
+/** TypefaceCompatApi29Impl.java (androidx.core.graphics.TypefaceCompatApi29Impl) */
 public final class TypefaceCompatApi29Impl {
 
     /** <init>()V */

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d$a */
+/** AllowListFragment.kt (com.adguard.android.ui.fragment.protection.adblocking.AllowListFragment$d$a) */
 public final class AllowListFragment$d$a {
     /** [I */
     public static int[] a;
@@ -14,12 +14,12 @@ public final class AllowListFragment$d$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.I2.g$a.values();
+                    o0 = api.I2.AllowListViewModel$a.values();
                     i0 = java.lang.reflect.Array.getLength(o0);
                     o0 = new int[i0];
                 case 1:
                     try {
-                        o1 = api.I2.g$a.Added;
+                        o1 = api.I2.AllowListViewModel$a.Added;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 1;
                         ((int[]) o0)[i1] = i2;
@@ -29,7 +29,7 @@ public final class AllowListFragment$d$a {
                     }
                 case 2:
                     try {
-                        o1 = api.I2.g$a.NotValidError;
+                        o1 = api.I2.AllowListViewModel$a.NotValidError;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 2;
                         ((int[]) o0)[i1] = i2;
@@ -39,7 +39,7 @@ public final class AllowListFragment$d$a {
                     }
                 case 3:
                     try {
-                        o1 = api.I2.g$a.DuplicateError;
+                        o1 = api.I2.AllowListViewModel$a.DuplicateError;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 3;
                         ((int[]) o0)[i1] = i2;
@@ -49,7 +49,7 @@ public final class AllowListFragment$d$a {
                     }
                 case 4:
                     try {
-                        o1 = api.I2.g$a.EmptyFieldError;
+                        o1 = api.I2.AllowListViewModel$a.EmptyFieldError;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 4;
                         ((int[]) o0)[i1] = i2;

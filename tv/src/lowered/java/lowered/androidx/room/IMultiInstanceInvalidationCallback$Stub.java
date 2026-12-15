@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.IMultiInstanceInvalidationCallback$Stub */
+/** IMultiInstanceInvalidationCallback.java (androidx.room.IMultiInstanceInvalidationCallback$Stub) */
 public final class IMultiInstanceInvalidationCallback$Stub {
     public static final int TRANSACTION_onInvalidation = 1;
 

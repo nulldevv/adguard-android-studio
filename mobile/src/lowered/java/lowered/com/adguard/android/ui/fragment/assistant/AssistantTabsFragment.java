@@ -1,11 +1,11 @@
 package lowered.com.adguard.android.ui.fragment.assistant;
 
-/** com.adguard.android.ui.fragment.assistant.AssistantTabsFragment */
+/** AssistantTabsFragment.kt (com.adguard.android.ui.fragment.assistant.AssistantTabsFragment) */
 public final class AssistantTabsFragment {
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
-        ((api.Z4.m) self).$init();
+        ((api.Z4.NavigationTelemetryTrackingFragment) self).$init();
         return;
     }
 
@@ -18,9 +18,9 @@ public final class AssistantTabsFragment {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "tab";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment) arg1).D(arg3);
                     oA2 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$c.a;
                     iA0 = ((api.java.lang.Enum) arg1).ordinal();
@@ -34,8 +34,8 @@ public final class AssistantTabsFragment {
                     iA0 = api.e.l.g3;
                     block = 5; continue;
                 case 3:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 4:
                     iA0 = api.e.l.f3;
@@ -67,14 +67,14 @@ public final class AssistantTabsFragment {
     }
 
     /** A(Lcom/google/android/material/tabs/TabLayout;D)I */
-    public static int A(Object self, Object arg1, double arg2) throws Throwable {
-        long bits2 = Double.doubleToRawLongBits(arg2);
+    public static int A(Object self, Object tabLayout, double screenPercentage) throws Throwable {
+        long bits2 = Double.doubleToRawLongBits(screenPercentage);
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0, iA2 = 0;
         long l0 = 0L;
         o0 = api.android.graphics.Rect.$allocate();
         ((api.android.graphics.Rect) o0).$init();
-        ((api.android.view.View) arg1).getLocalVisibleRect(o0);
+        ((api.android.view.View) tabLayout).getLocalVisibleRect(o0);
         iA1 = ((api.android.graphics.Rect) o0).bottom;
         o0 = api.android.util.DisplayMetrics.$allocate();
         ((api.android.util.DisplayMetrics) o0).$init();
@@ -114,7 +114,7 @@ public final class AssistantTabsFragment {
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.Companion;
-                    oA1 = ((api.x5.e$a) o1).ofOrNull(arg1, o0);
+                    oA1 = ((api.x5.Countable$a) o1).ofOrNull(arg1, o0);
                     oA1 = bridge.Runtime.cast(oA1, api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.class);
                     if (oA1 != null) { block = 2; continue; }
                 case 1:
@@ -127,20 +127,20 @@ public final class AssistantTabsFragment {
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.n0;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -148,41 +148,41 @@ public final class AssistantTabsFragment {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.Z4.m) self).$parent$onViewCreated(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+                    ((api.Z4.NavigationTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
                     iA2 = api.e.f.p9;
-                    arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-                    arg2 = bridge.Runtime.cast(arg2, api.com.google.android.material.tabs.TabLayout.class);
+                    savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.com.google.android.material.tabs.TabLayout.class);
                     i0 = api.e.f.T9;
-                    o0 = ((api.android.view.View) arg1).findViewById(i0);
+                    o0 = ((api.android.view.View) view).findViewById(i0);
                     o0 = bridge.Runtime.cast(o0, api.androidx.viewpager2.widget.ViewPager2.class);
                     o1 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$d.$allocate();
-                    ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$d) o1).$init(self, arg2);
-                    api.W4.f.b(arg1, o1);
-                    arg1 = ((api.androidx.fragment.app.Fragment) self).getArguments();
-                    if (arg1 == null) { block = 2; continue; }
+                    ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$d) o1).$init(self, savedInstanceState);
+                    api.W4.ListenerExtensions.b(view, o1);
+                    view = ((api.androidx.fragment.app.Fragment) self).getArguments();
+                    if (view == null) { block = 2; continue; }
                 case 1:
                     o1 = "navigate strategy";
-                    arg1 = ((api.android.os.Bundle) arg1).getSerializable(o1);
+                    view = ((api.android.os.Bundle) view).getSerializable(o1);
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    view = null;
                 case 3:
                     o1 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$b.$allocate();
                     o2 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$e.$allocate();
                     ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$e) o2).$init(self);
-                    ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$b) o1).$init(arg1, self, o2);
+                    ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$b) o1).$init(view, self, o2);
                     ((api.androidx.viewpager2.widget.ViewPager2) o0).setAdapter(o1);
-                    arg1 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.App;
-                    iA1 = ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode) arg1).getPosition();
+                    view = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.App;
+                    iA1 = ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode) view).getPosition();
                     i1 = 0;
                     o1 = null;
                     ((api.androidx.viewpager2.widget.ViewPager2) o0).setCurrentItem(iA1, i1);
-                    arg1 = api.com.google.android.material.tabs.TabLayoutMediator.$allocate();
+                    view = api.com.google.android.material.tabs.TabLayoutMediator.$allocate();
                     o1 = ((api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment) self).B();
-                    ((api.com.google.android.material.tabs.TabLayoutMediator) arg1).$init(arg2, o0, o1);
-                    ((api.com.google.android.material.tabs.TabLayoutMediator) arg1).attach();
+                    ((api.com.google.android.material.tabs.TabLayoutMediator) view).$init(savedInstanceState, o0, o1);
+                    ((api.com.google.android.material.tabs.TabLayoutMediator) view).attach();
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.behavior;
 
-/** com.google.android.material.behavior.SwipeDismissBehavior$2 */
+/** SwipeDismissBehavior.java (com.google.android.material.behavior.SwipeDismissBehavior$2) */
 public final class SwipeDismissBehavior$2 {
     /** Lcom/google/android/material/behavior/SwipeDismissBehavior; */
     public Object this$0;

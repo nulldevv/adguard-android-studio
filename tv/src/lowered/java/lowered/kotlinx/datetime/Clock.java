@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.Clock */
+/** Clock.kt (kotlinx.datetime.Clock) */
 public abstract class Clock {
     /** Lkotlinx/datetime/Clock$Companion; */
     public static Object Companion;

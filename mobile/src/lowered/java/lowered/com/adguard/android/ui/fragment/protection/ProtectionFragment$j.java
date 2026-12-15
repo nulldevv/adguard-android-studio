@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.ProtectionFragment$j */
+/** ProtectionFragment.kt (com.adguard.android.ui.fragment.protection.ProtectionFragment$j) */
 public final class ProtectionFragment$j {
     /** Lcom/adguard/android/ui/fragment/protection/ProtectionFragment; */
     public Object e;
@@ -13,7 +13,7 @@ public final class ProtectionFragment$j {
         ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -32,9 +32,9 @@ public final class ProtectionFragment$j {
     /** d(Lcom/adguard/android/ui/fragment/protection/ProtectionFragment$a;Landroid/view/View;)V */
     public static void d(Object arg1, Object arg2) throws Throwable {
         arg2 = "$integrationViewConfiguration";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         arg1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a) arg1).d();
-        ((api.t7.a) arg1).invoke();
+        ((api.t7.Functions$a) arg1).invoke();
         return;
     }
 
@@ -43,12 +43,12 @@ public final class ProtectionFragment$j {
         Object o0 = null, o1 = null;
         int iA1 = 0;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         iA1 = api.e.f.s0;
         o0 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o0).$init();
         o1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment) arg1).R();
-        o0 = api.x3.c.i(o0, o1);
+        o0 = api.x3.BundleExtensions.i(o0, o1);
         api.com.adguard.android.ui.fragment.protection.ProtectionFragment.I(arg1, iA1, o0);
         return;
     }
@@ -62,19 +62,19 @@ public final class ProtectionFragment$j {
             switch (block) {
                 case 0:
                     o0 = "configuration";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.I2.U$b) arg1).f();
-                    i1 = (o0 instanceof api.e3.d$f ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    o0 = ((api.I2.ProtectionViewModel$b) arg1).getIntegrationInfo();
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$f ? 1 : 0);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     block = 5; continue;
                 case 2:
-                    i1 = (o0 instanceof api.e3.d$g ? 1 : 0);
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$g ? 1 : 0);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
-                    i1 = (o0 instanceof api.e3.d$b ? 1 : 0);
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$b ? 1 : 0);
                     if (i1 == 0) { block = 6; continue; }
                 case 5:
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$d.$allocate();
@@ -86,12 +86,12 @@ public final class ProtectionFragment$j {
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$d) o0).$init(o1, o2);
                     block = 18; continue;
                 case 6:
-                    i1 = (o0 instanceof api.e3.d$e ? 1 : 0);
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$e ? 1 : 0);
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
                     block = 9; continue;
                 case 8:
-                    i1 = (o0 instanceof api.e3.d$h ? 1 : 0);
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$h ? 1 : 0);
                     if (i1 == 0) { block = 10; continue; }
                 case 9:
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$e.$allocate();
@@ -103,7 +103,7 @@ public final class ProtectionFragment$j {
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$e) o0).$init(o1, o2);
                     block = 18; continue;
                 case 10:
-                    i1 = (o0 instanceof api.e3.d$a ? 1 : 0);
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$a ? 1 : 0);
                     if (i1 == 0) { block = 12; continue; }
                 case 11:
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$a.$allocate();
@@ -114,7 +114,7 @@ public final class ProtectionFragment$j {
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$a) o0).$init(o1);
                     block = 18; continue;
                 case 12:
-                    i1 = (o0 instanceof api.e3.d$c ? 1 : 0);
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$c ? 1 : 0);
                     if (i1 == 0) { block = 14; continue; }
                 case 13:
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$b.$allocate();
@@ -126,7 +126,7 @@ public final class ProtectionFragment$j {
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$b) o0).$init(o1, o2);
                     block = 18; continue;
                 case 14:
-                    i1 = (o0 instanceof api.e3.d$d ? 1 : 0);
+                    i1 = (o0 instanceof api.e3.IntegrationInfo$d ? 1 : 0);
                     if (i1 == 0) { block = 16; continue; }
                 case 15:
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$c.$allocate();
@@ -138,7 +138,7 @@ public final class ProtectionFragment$j {
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$c) o0).$init(o1, o2);
                     block = 18; continue;
                 case 16:
-                    i0 = (o0 instanceof api.e3.d$i ? 1 : 0);
+                    i0 = (o0 instanceof api.e3.IntegrationInfo$i ? 1 : 0);
                     if (i0 == 0) { block = 50; continue; }
                 case 17:
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$e.$allocate();
@@ -149,7 +149,7 @@ public final class ProtectionFragment$j {
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$j) o2).$init(o3);
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a$e) o0).$init(o1, o2);
                 case 18:
-                    i1 = ((api.I2.U$b) arg1).h();
+                    i1 = ((api.I2.ProtectionViewModel$b) arg1).getSecurityRelatedFeaturesAllowed();
                     i2 = 0;
                     o2 = null;
                     i3 = 0;
@@ -160,13 +160,13 @@ public final class ProtectionFragment$j {
                     o1 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment.A(o1);
                     if (o1 == null) { block = 21; continue; }
                 case 20:
-                    api.W4.r.c(o1);
+                    api.W4.VisibilityExtensions.c(o1);
                 case 21:
                     o1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
                     o1 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment.B(o1);
                     if (o1 == null) { block = 27; continue; }
                 case 22:
-                    api.W4.r.c(o1);
+                    api.W4.VisibilityExtensions.c(o1);
                     block = 27; continue;
                 case 23:
                     o1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
@@ -174,15 +174,15 @@ public final class ProtectionFragment$j {
                     i4 = 1;
                     if (o1 == null) { block = 25; continue; }
                 case 24:
-                    api.W4.r.b(o1, i3, i4, o2);
+                    api.W4.VisibilityExtensions.b(o1, i3, i4, o2);
                 case 25:
                     o1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
                     o1 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment.B(o1);
                     if (o1 == null) { block = 27; continue; }
                 case 26:
-                    api.W4.r.b(o1, i3, i4, o2);
+                    api.W4.VisibilityExtensions.b(o1, i3, i4, o2);
                 case 27:
-                    i1 = ((api.I2.U$b) arg1).a();
+                    i1 = ((api.I2.ProtectionViewModel$b) arg1).getAdGuardVpnPromotionAllowed();
                     i4 = 8;
                     if (i1 == 0) { block = 33; continue; }
                 case 28:
@@ -192,9 +192,9 @@ public final class ProtectionFragment$j {
                 case 29:
                     i5 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a) o0).e();
                     i6 = 2;
-                    api.p5.l$a.a(o1, i5, i3, i6, o2);
+                    api.p5.StartImage$a.a(o1, i5, i3, i6, o2);
                     i5 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a) o0).a();
-                    api.p5.d$a.a(o1, i5, i3, i6, o2);
+                    api.p5.EndImage$a.a(o1, i5, i3, i6, o2);
                     i2 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a) o0).c();
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o1).setMiddleNote(i2);
                     i2 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$a) o0).b();
@@ -228,7 +228,7 @@ public final class ProtectionFragment$j {
                 case 38:
                     ((api.android.view.View) o0).setVisibility(i4);
                 case 39:
-                    i0 = ((api.I2.U$b) arg1).e();
+                    i0 = ((api.I2.ProtectionViewModel$b) arg1).getFullFunctionalityAvailable();
                     if (i0 == 0) { block = 41; continue; }
                 case 40:
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$b.FullFunctionalityAvailable;
@@ -240,11 +240,11 @@ public final class ProtectionFragment$j {
                     o1 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment.F(o1);
                     if (o1 == null) { block = 44; continue; }
                 case 43:
-                    ((api.J5.a) o1).a(o0);
+                    ((api.J5.StateBox) o1).a(o0);
                 case 44:
                     o0 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).i;
-                    i2 = ((api.I2.U$b) arg1).i();
+                    i2 = ((api.I2.ProtectionViewModel$b) arg1).getShowProtectionLevelBadge();
                     api.com.adguard.android.ui.fragment.protection.ProtectionFragment.N(o0, o1, i2);
                     o5 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
                     o6 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).i;
@@ -257,11 +257,11 @@ public final class ProtectionFragment$j {
                     o12 = null;
                     i9 = 0;
                     o9 = null;
-                    o0 = api.Z4.k.m(o5, o6, i7, i8, o9, o10, i11, o12);
+                    o0 = api.Z4.NavigationFragment.m(o5, o6, i7, i8, o9, o10, i11, o12);
                     o1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
                     o0 = bridge.Runtime.cast(o0, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITDS.class);
                     o2 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment.H(o1);
-                    i2 = ((api.I2.U) o2).n();
+                    i2 = ((api.I2.ProtectionViewModel) o2).getAnnoyanceBlockingEnabled();
                     o5 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b.$allocate();
                     ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b) o5).$init(arg1, o1, o0);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITDS) o0).u(i2, o5);
@@ -277,7 +277,7 @@ public final class ProtectionFragment$j {
                     i10 = 0;
                     o10 = null;
                     o6 = o0;
-                    o1 = api.Z4.k.m(o6, o7, i8, i9, o10, o11, i12, o13);
+                    o1 = api.Z4.NavigationFragment.m(o6, o7, i8, i9, o10, o11, i12, o13);
                     o1 = bridge.Runtime.cast(o1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
                     api.com.adguard.android.ui.fragment.protection.ProtectionFragment.J(o0, o1);
                     o0 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
@@ -286,7 +286,7 @@ public final class ProtectionFragment$j {
                 case 45:
                     block = 49; continue;
                 case 46:
-                    i1 = ((api.I2.U$b) arg1).c();
+                    i1 = ((api.I2.ProtectionViewModel$b) arg1).getDisableYoutubePlayer();
                     if (i1 == 0) { block = 48; continue; }
                 case 47:
                     i3 = i4;
@@ -306,13 +306,13 @@ public final class ProtectionFragment$j {
                     ((api.d2.c) o2).$init(o1);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) o0).setOnClickListener(o2);
                     o0 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).e;
-                    i1 = ((api.I2.U$b) arg1).j();
-                    arg1 = ((api.I2.U$b) arg1).g();
+                    i1 = ((api.I2.ProtectionViewModel$b) arg1).getUsageAccessGiven();
+                    arg1 = ((api.I2.ProtectionViewModel$b) arg1).getPrivacyUrl();
                     api.com.adguard.android.ui.fragment.protection.ProtectionFragment.K(o0, i1, arg1);
                     return;
                 case 50:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
@@ -320,9 +320,9 @@ public final class ProtectionFragment$j {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.I2.U$b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.I2.ProtectionViewModel$b.class);
         ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j) self).c(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

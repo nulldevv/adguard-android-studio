@@ -1,6 +1,6 @@
 package lowered.androidx.core.provider;
 
-/** androidx.core.provider.SelfDestructiveThread$2 */
+/** SelfDestructiveThread.java (androidx.core.provider.SelfDestructiveThread$2) */
 public final class SelfDestructiveThread$2 {
     /** Landroidx/core/provider/SelfDestructiveThread; */
     public Object this$0;

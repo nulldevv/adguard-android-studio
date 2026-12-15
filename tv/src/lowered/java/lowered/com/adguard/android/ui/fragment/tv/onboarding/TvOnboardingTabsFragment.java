@@ -1,13 +1,13 @@
 package lowered.com.adguard.android.ui.fragment.tv.onboarding;
 
-/** com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment */
+/** TvOnboardingTabsFragment.kt (com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) */
 public final class TvOnboardingTabsFragment {
     /** Lcom/adguard/mobile/multikit/common/ui/view/tv/TvNavigationTabView; */
-    public Object j;
+    public Object tabNavigation;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
-        ((api.G1.J) self).$init();
+        ((api.G1.TvFocusableNavigationFragment) self).$init();
         return;
     }
 
@@ -19,7 +19,7 @@ public final class TvOnboardingTabsFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).j;
+                    o0 = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).tabNavigation;
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 3; continue; }
@@ -38,25 +38,25 @@ public final class TvOnboardingTabsFragment {
     /** m()Landroid/view/View; */
     public static Object m(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).j;
+        o0 = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).tabNavigation;
         return o0;
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.f(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.f(inflater, savedInstanceState);
         iA3 = api.e.f.Z;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         int block = 0;
@@ -64,38 +64,38 @@ public final class TvOnboardingTabsFragment {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(view, o0);
+                    ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(view, savedInstanceState);
                     iA2 = api.e.e.C1;
-                    arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-                    arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationTabView.class);
-                    if (arg2 != null) { block = 2; continue; }
+                    savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationTabView.class);
+                    if (savedInstanceState != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).j = arg2;
+                    ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).tabNavigation = savedInstanceState;
                     iA2 = api.e.e.Y0;
-                    arg1 = ((api.android.view.View) arg1).findViewById(iA2);
-                    if (arg1 != null) { block = 4; continue; }
+                    view = ((api.android.view.View) view).findViewById(iA2);
+                    if (view != null) { block = 4; continue; }
                 case 3:
                     return;
                 case 4:
-                    arg1 = api.T3.g.a(arg1);
-                    if (arg1 != null) { block = 6; continue; }
+                    view = api.T3.NavigationExtensions.a(view);
+                    if (view != null) { block = 6; continue; }
                 case 5:
                     return;
                 case 6:
                     iA2 = api.e.g.B;
-                    ((api.androidx.navigation.NavController) arg1).setGraph(iA2);
-                    arg2 = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).j;
-                    if (arg2 == null) { block = 8; continue; }
+                    ((api.androidx.navigation.NavController) view).setGraph(iA2);
+                    savedInstanceState = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).tabNavigation;
+                    if (savedInstanceState == null) { block = 8; continue; }
                 case 7:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationTabView) arg2).x(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvNavigationTabView) savedInstanceState).x(view);
                 case 8:
-                    arg1 = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).j;
-                    if (arg1 == null) { block = 10; continue; }
+                    view = ((api.com.adguard.android.ui.fragment.tv.onboarding.TvOnboardingTabsFragment) self).tabNavigation;
+                    if (view == null) { block = 10; continue; }
                 case 9:
-                    ((api.android.view.View) arg1).requestFocus();
+                    ((api.android.view.View) view).requestFocus();
                 case 10:
                     return;
             }

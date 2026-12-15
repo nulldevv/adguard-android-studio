@@ -1,6 +1,6 @@
 package lowered.androidx.core.splashscreen;
 
-/** androidx.core.splashscreen.SplashScreen */
+/** SplashScreen.kt (androidx.core.splashscreen.SplashScreen) */
 public final class SplashScreen {
     /** Landroidx/core/splashscreen/SplashScreen$Companion; */
     public static Object Companion;
@@ -21,7 +21,7 @@ public final class SplashScreen {
     }
 
     /** <init>(Landroid/app/Activity;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object activity) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -34,11 +34,11 @@ public final class SplashScreen {
                     if (i0 < i1) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.core.splashscreen.SplashScreen$Impl31.$allocate();
-                    ((api.androidx.core.splashscreen.SplashScreen$Impl31) o0).$init(arg1);
+                    ((api.androidx.core.splashscreen.SplashScreen$Impl31) o0).$init(activity);
                     block = 3; continue;
                 case 2:
                     o0 = api.androidx.core.splashscreen.SplashScreen$Impl.$allocate();
-                    ((api.androidx.core.splashscreen.SplashScreen$Impl) o0).$init(arg1);
+                    ((api.androidx.core.splashscreen.SplashScreen$Impl) o0).$init(activity);
                 case 3:
                     ((api.androidx.core.splashscreen.SplashScreen) self).impl = o0;
                     return;
@@ -75,22 +75,22 @@ public final class SplashScreen {
     }
 
     /** setKeepOnScreenCondition(Landroidx/core/splashscreen/SplashScreen$KeepOnScreenCondition;)V */
-    public static void setKeepOnScreenCondition(Object self, Object arg1) throws Throwable {
+    public static void setKeepOnScreenCondition(Object self, Object condition) throws Throwable {
         Object o0 = null;
         o0 = "condition";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(condition, o0);
         o0 = ((api.androidx.core.splashscreen.SplashScreen) self).impl;
-        ((api.androidx.core.splashscreen.SplashScreen$Impl) o0).setKeepOnScreenCondition(arg1);
+        ((api.androidx.core.splashscreen.SplashScreen$Impl) o0).setKeepOnScreenCondition(condition);
         return;
     }
 
     /** setOnExitAnimationListener(Landroidx/core/splashscreen/SplashScreen$OnExitAnimationListener;)V */
-    public static void setOnExitAnimationListener(Object self, Object arg1) throws Throwable {
+    public static void setOnExitAnimationListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
         o0 = ((api.androidx.core.splashscreen.SplashScreen) self).impl;
-        ((api.androidx.core.splashscreen.SplashScreen$Impl) o0).setOnExitAnimationListener(arg1);
+        ((api.androidx.core.splashscreen.SplashScreen$Impl) o0).setOnExitAnimationListener(listener);
         return;
     }
 }

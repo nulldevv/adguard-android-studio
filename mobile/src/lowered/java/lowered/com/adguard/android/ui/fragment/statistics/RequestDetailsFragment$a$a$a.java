@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a) */
 public final class RequestDetailsFragment$a$a$a {
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class RequestDetailsFragment$a$a$a {
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class RequestDetailsFragment$a$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -40,14 +40,14 @@ public final class RequestDetailsFragment$a$a$a {
                     i2 = 0;
                     o2 = null;
                     i3 = 2;
-                    api.Z4.k.p(o0, i1, o2, i3, o2);
+                    api.Z4.NavigationFragment.p(o0, i1, o2, i3, o2);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a) self).e;
                     o1 = api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment.x(o0);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a) self).e;
                     o0 = api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment.M(o0);
-                    o2 = ((api.m3.N) o0).getBackground();
-                    o0 = api.l2.c.class;
-                    o0 = api.kotlin.jvm.internal.H.b(o0);
+                    o2 = ((api.m3.Threading) o0).getBackground();
+                    o0 = api.l2.AddFilterRuleFragmentSetUpEvent.class;
+                    o0 = api.kotlin.jvm.internal.Reflection.b(o0);
                     i3 = 1;
                     o5 = new api.kotlin.reflect.KClass[i3];
                     i3 = 0;
@@ -66,18 +66,18 @@ public final class RequestDetailsFragment$a$a$a {
                     o8 = null;
                     i9 = 0;
                     o9 = null;
-                    o0 = api.m3.h.b(o1, o2, l3, o5, o6, i7, i8, o9, o10, i11, o12);
-                    o0 = bridge.Runtime.cast(o0, api.l2.c.class);
+                    o0 = api.m3.ChannelExtensions.b(o1, o2, l3, o5, o6, i7, i8, o9, o10, i11, o12);
+                    o0 = bridge.Runtime.cast(o0, api.l2.AddFilterRuleFragmentSetUpEvent.class);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a$a$a) self).i;
                     o0 = api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment.x(o0);
-                    o2 = api.l2.X.$allocate();
-                    ((api.l2.X) o2).$init(o1);
-                    o1 = api.l2.X.class;
-                    o1 = api.kotlin.jvm.internal.H.b(o1);
-                    ((api.m3.e) o0).a(o1, o2);
+                    o2 = api.l2.FilterRuleActionSentEvent.$allocate();
+                    ((api.l2.FilterRuleActionSentEvent) o2).$init(o1);
+                    o1 = api.l2.FilterRuleActionSentEvent.class;
+                    o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+                    ((api.m3.Bus$e) o0).a(o1, o2);
                 case 2:
                     return;
             }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.BeanDeserializerBuilder */
+/** BeanDeserializerBuilder.java (com.fasterxml.jackson.databind.deser.BeanDeserializerBuilder) */
 public final class BeanDeserializerBuilder {
     /** Lcom/fasterxml/jackson/databind/deser/SettableAnyProperty; */
     public Object _anySetter;

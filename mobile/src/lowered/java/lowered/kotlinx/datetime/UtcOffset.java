@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.UtcOffset */
+/** UtcOffsetJvm.kt (kotlinx.datetime.UtcOffset) */
 public final class UtcOffset {
     /** Lkotlinx/datetime/UtcOffset$Companion; */
     public static Object Companion;
@@ -21,19 +21,19 @@ public final class UtcOffset {
         o0 = api.kotlinx.datetime.UtcOffset.$allocate();
         o1 = api.java.time.ZoneOffset.UTC;
         o2 = "UTC";
-        api.kotlin.jvm.internal.p.f(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
         ((api.kotlinx.datetime.UtcOffset) o0).$init(o1);
         api.kotlinx.datetime.UtcOffset.ZERO = o0;
         return;
     }
 
     /** <init>(Ljava/time/ZoneOffset;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object zoneOffset) throws Throwable {
         Object o0 = null;
         o0 = "zoneOffset";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(zoneOffset, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.UtcOffset) self).zoneOffset = arg1;
+        ((api.kotlinx.datetime.UtcOffset) self).zoneOffset = zoneOffset;
         return;
     }
 
@@ -45,27 +45,27 @@ public final class UtcOffset {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.UtcOffset ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.UtcOffset ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.UtcOffset) self).zoneOffset;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.UtcOffset.class);
-                    arg1 = ((api.kotlinx.datetime.UtcOffset) arg1).zoneOffset;
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.UtcOffset.class);
+                    other = ((api.kotlinx.datetime.UtcOffset) other).zoneOffset;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     iA1 = 1;
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 4:
                     return iA1;
             }
@@ -82,7 +82,7 @@ public final class UtcOffset {
     }
 
     /** getZoneOffset$kotlinx_datetime()Ljava/time/ZoneOffset; */
-    public static Object getZoneOffset$kotlinx_datetime(Object self) throws Throwable {
+    public static Object getZoneOffset(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.kotlinx.datetime.UtcOffset) self).zoneOffset;
         return o0;
@@ -103,7 +103,7 @@ public final class UtcOffset {
         o0 = ((api.kotlinx.datetime.UtcOffset) self).zoneOffset;
         o0 = ((api.java.time.ZoneOffset) o0).$toString();
         o1 = "toString(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 }

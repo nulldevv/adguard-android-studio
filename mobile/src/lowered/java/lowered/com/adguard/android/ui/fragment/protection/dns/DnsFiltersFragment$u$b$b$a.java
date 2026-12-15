@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a */
+/** DnsFiltersFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a) */
 public final class DnsFiltersFragment$u$b$b$a {
     /** Lkotlin/jvm/internal/G; */
     public Object e;
@@ -22,7 +22,7 @@ public final class DnsFiltersFragment$u$b$b$a {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a) self).k = arg4;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a) self).l = arg5;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -41,20 +41,20 @@ public final class DnsFiltersFragment$u$b$b$a {
             switch (block) {
                 case 0:
                     o0 = "$input";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$filterInfo";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "$addCustomFilter";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
                     o0 = "$showErrorSnack";
-                    api.kotlin.jvm.internal.p.g(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
                     o0 = "dialog";
-                    api.kotlin.jvm.internal.p.g(arg6, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg6, o0);
                     o0 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg7, o0);
-                    arg7 = ((api.kotlin.jvm.internal.G) arg1).e;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg7, o0);
+                    arg7 = ((api.kotlin.jvm.internal.Ref$G) arg1).e;
                     arg7 = bridge.Runtime.cast(arg7, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT.class);
                     if (arg7 == null) { block = 11; continue; }
                 case 1:
@@ -66,7 +66,7 @@ public final class DnsFiltersFragment$u$b$b$a {
                     iA6 = api.N8.o.y(arg3);
                     if (iA6 == 0) { block = 6; continue; }
                 case 3:
-                    arg1 = ((api.kotlin.jvm.internal.G) arg1).e;
+                    arg1 = ((api.kotlin.jvm.internal.Ref$G) arg1).e;
                     arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT.class);
                     if (arg1 == null) { block = 5; continue; }
                 case 4:
@@ -79,19 +79,19 @@ public final class DnsFiltersFragment$u$b$b$a {
                 case 6:
                     if (arg3 == null) { block = 11; continue; }
                 case 7:
-                    arg1 = ((api.kotlin.jvm.internal.G) arg2).e;
-                    arg1 = bridge.Runtime.cast(arg1, api.y.b.class);
+                    arg1 = ((api.kotlin.jvm.internal.Ref$G) arg2).e;
+                    arg1 = bridge.Runtime.cast(arg1, api.y.DnsFilterInfo.class);
                     if (arg1 == null) { block = 10; continue; }
                 case 8:
-                    ((api.y.b) arg1).f(arg3);
+                    ((api.y.DnsFilterInfo) arg1).setTitle(arg3);
                     arg1 = ((api.kotlin.jvm.functions.Function1) arg4).invoke(arg1);
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     iA0 = ((api.java.lang.Boolean) arg1).booleanValue();
                     if (iA0 != 0) { block = 10; continue; }
                 case 9:
-                    ((api.t7.a) arg5).invoke();
+                    ((api.t7.Functions$a) arg5).invoke();
                 case 10:
-                    ((api.y4.d) arg6).dismiss();
+                    ((api.y4.DialogInterface) arg6).dismiss();
                 case 11:
                     return;
             }
@@ -103,10 +103,10 @@ public final class DnsFiltersFragment$u$b$b$a {
         Object o0 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i1 = 0;
         o0 = "$this$positive";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.E4.i) arg1).c();
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+        o0 = ((api.E4.ActButtons$i) arg1).c();
         i1 = api.e.l.Xt;
-        ((api.i5.d) o0).h(i1);
+        ((api.i5.TextLambdaHolder) o0).h(i1);
         o3 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a) self).e;
         o4 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a) self).i;
         o5 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a) self).j;
@@ -115,15 +115,15 @@ public final class DnsFiltersFragment$u$b$b$a {
         o0 = api.h2.C.$allocate();
         o2 = o0;
         ((api.h2.C) o2).$init(o3, o4, o5, o6, o7);
-        ((api.E4.i) arg1).d(o0);
+        ((api.E4.ActButtons$i) arg1).d(o0);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.E4.i.class);
+        arg1 = bridge.Runtime.cast(arg1, api.E4.ActButtons$i.class);
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$u$b$b$a) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.DateDeserializers$DateBasedDeserializer */
+/** DateDeserializers.java (com.fasterxml.jackson.databind.deser.std.DateDeserializers$DateBasedDeserializer) */
 public abstract class DateDeserializers$DateBasedDeserializer {
     /** Ljava/text/DateFormat; */
     public Object _customFormat;

@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.DispatchQueue */
+/** DispatchQueue.kt (androidx.lifecycle.DispatchQueue) */
 public final class DispatchQueue {
     public boolean finished;
     public boolean isDraining;
@@ -31,15 +31,15 @@ public final class DispatchQueue {
     public static void dispatchAndEnqueue$lambda$2$lambda$1(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "$runnable";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         ((api.androidx.lifecycle.DispatchQueue) arg1).enqueue(arg2);
         return;
     }
 
     /** enqueue(Ljava/lang/Runnable;)V */
-    public static void enqueue(Object self, Object arg1) throws Throwable {
+    public static void enqueue(Object self, Object runnable) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -47,17 +47,17 @@ public final class DispatchQueue {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.lifecycle.DispatchQueue) self).queue;
-                    iA1 = ((api.java.util.Queue) o0).offer(arg1);
+                    iA1 = ((api.java.util.Queue) o0).offer(runnable);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
                     ((api.androidx.lifecycle.DispatchQueue) self).drainQueue();
                     return;
                 case 2:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    runnable = api.java.lang.IllegalStateException.$allocate();
                     o0 = "cannot enqueue any more runnables";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) runnable).$init(o0);
+                    throw (Throwable) runnable;
             }
         }
     }
@@ -90,7 +90,7 @@ public final class DispatchQueue {
     }
 
     /** dispatchAndEnqueue(Lj7/g;Ljava/lang/Runnable;)V */
-    public static void dispatchAndEnqueue(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void dispatchAndEnqueue(Object self, Object context, Object runnable) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
@@ -98,12 +98,12 @@ public final class DispatchQueue {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
                     o0 = "runnable";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    o0 = api.P8.T.c();
-                    o0 = ((api.P8.x0) o0).N();
-                    i1 = ((api.P8.D) o0).isDispatchNeeded(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(runnable, o0);
+                    o0 = api.P8.Dispatchers.c();
+                    o0 = ((api.P8.MainCoroutineDispatcher) o0).getImmediate();
+                    i1 = ((api.P8.CoroutineDispatcher) o0).isDispatchNeeded(context);
                     if (i1 != 0) { block = 4; continue; }
                 case 1:
                     i1 = ((api.androidx.lifecycle.DispatchQueue) self).canRun();
@@ -111,12 +111,12 @@ public final class DispatchQueue {
                 case 2:
                     block = 4; continue;
                 case 3:
-                    ((api.androidx.lifecycle.DispatchQueue) self).enqueue(arg2);
+                    ((api.androidx.lifecycle.DispatchQueue) self).enqueue(runnable);
                     block = 5; continue;
                 case 4:
                     o1 = api.androidx.lifecycle.c.$allocate();
-                    ((api.androidx.lifecycle.c) o1).$init(self, arg2);
-                    ((api.P8.D) o0).dispatch(arg1, o1);
+                    ((api.androidx.lifecycle.c) o1).$init(self, runnable);
+                    ((api.P8.CoroutineDispatcher) o0).dispatch(context, o1);
                 case 5:
                     return;
             }

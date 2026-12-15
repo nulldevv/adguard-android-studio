@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.ViewCompat */
+/** ViewCompat.java (androidx.core.view.ViewCompat) */
 public final class ViewCompat {
     /** [I */
     public static int[] ACCESSIBILITY_ACTIONS_RESOURCE_IDS;
@@ -241,7 +241,7 @@ public final class ViewCompat {
                     o0 = caughtError;
                     o1 = "ViewCompat";
                     o2 = "Couldn\'t find method";
-                    api.io.sentry.android.core.w0.e(o1, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                 case 4:
                     i0 = 1;
                     api.androidx.core.view.ViewCompat.sTempDetachBound = i0;
@@ -1588,7 +1588,7 @@ public final class ViewCompat {
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "ViewCompat";
-                    api.io.sentry.android.core.w0.e(o0, arg1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, arg1, oA1);
                     block = 23; continue;
                 case 17:
                     o0 = api.android.view.accessibility.AccessibilityEvent.obtain();
@@ -2086,7 +2086,7 @@ public final class ViewCompat {
                 case 3:
                     o1 = caughtError;
                     o3 = "Unable to find childrenDrawingOrderEnabled";
-                    api.io.sentry.android.core.w0.e(o2, o3, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o3, o1);
                 case 4:
                     o1 = api.androidx.core.view.ViewCompat.sChildrenDrawingOrderMethod;
                     i3 = 1;
@@ -2119,13 +2119,13 @@ public final class ViewCompat {
                     arg1 = caughtError;
                     block = 12; continue;
                 case 10:
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                     block = 13; continue;
                 case 11:
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                     block = 13; continue;
                 case 12:
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                 case 13:
                     return;
             }

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkManagerImpl */
+/** WorkManagerImpl.java (androidx.work.impl.WorkManagerImpl) */
 public final class WorkManagerImpl {
     public static final int CONTENT_URI_TRIGGER_API_LEVEL = 24;
     public static final int MAX_PRE_JOB_SCHEDULER_API_LEVEL = 22;
@@ -304,7 +304,7 @@ public final class WorkManagerImpl {
                     }
                 case 8:
                     try {
-                        arg1 = api.androidx.work.impl.WorkManagerImplExtKt.createWorkManager(arg1, arg2);
+                        arg1 = api.androidx.work.impl.WorkManagerImplExtKt.WorkManagerImpl(arg1, arg2);
                         api.androidx.work.impl.WorkManagerImpl.sDefaultInstance = arg1;
                     } catch (Throwable error) {
                         caughtError = error;

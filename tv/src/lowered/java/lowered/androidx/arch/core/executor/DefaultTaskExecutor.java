@@ -1,6 +1,6 @@
 package lowered.androidx.arch.core.executor;
 
-/** androidx.arch.core.executor.DefaultTaskExecutor */
+/** DefaultTaskExecutor.java (androidx.arch.core.executor.DefaultTaskExecutor) */
 public final class DefaultTaskExecutor {
     /** Ljava/util/concurrent/ExecutorService; */
     public Object mDiskIO;

@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.Configuration */
+/** Configuration.kt (androidx.work.Configuration) */
 public final class Configuration {
     /** Landroidx/work/Configuration$Companion; */
     public static Object Companion;
@@ -42,7 +42,7 @@ public final class Configuration {
     }
 
     /** <init>(Landroidx/work/Configuration$Builder;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object builder) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -50,9 +50,9 @@ public final class Configuration {
             switch (block) {
                 case 0:
                     o0 = "builder";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(builder, o0);
                     ((api.java.lang.Object) self).$init();
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getExecutor$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getExecutor$work_runtime_release();
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
@@ -60,62 +60,62 @@ public final class Configuration {
                     o0 = api.androidx.work.ConfigurationKt.access$createDefaultExecutor(i1);
                 case 2:
                     ((api.androidx.work.Configuration) self).executor = o0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getTaskExecutor$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getTaskExecutor$work_runtime_release();
                     i2 = 1;
                     if (o0 != null) { block = 4; continue; }
                 case 3:
                     i1 = i2;
                 case 4:
                     ((api.androidx.work.Configuration) self).isUsingDefaultTaskExecutor = i1;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getTaskExecutor$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getTaskExecutor$work_runtime_release();
                     if (o0 != null) { block = 6; continue; }
                 case 5:
                     o0 = api.androidx.work.ConfigurationKt.access$createDefaultExecutor(i2);
                 case 6:
                     ((api.androidx.work.Configuration) self).taskExecutor = o0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getClock$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getClock$work_runtime_release();
                     if (o0 != null) { block = 8; continue; }
                 case 7:
                     o0 = api.androidx.work.SystemClock.$allocate();
                     ((api.androidx.work.SystemClock) o0).$init();
                 case 8:
                     ((api.androidx.work.Configuration) self).clock = o0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getWorkerFactory$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getWorkerFactory$work_runtime_release();
                     if (o0 != null) { block = 10; continue; }
                 case 9:
                     o0 = api.androidx.work.WorkerFactory.getDefaultWorkerFactory();
                     o1 = "getDefaultWorkerFactory()";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                 case 10:
                     ((api.androidx.work.Configuration) self).workerFactory = o0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getInputMergerFactory$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getInputMergerFactory$work_runtime_release();
                     if (o0 != null) { block = 12; continue; }
                 case 11:
                     o0 = api.androidx.work.NoOpInputMergerFactory.INSTANCE;
                 case 12:
                     ((api.androidx.work.Configuration) self).inputMergerFactory = o0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getRunnableScheduler$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getRunnableScheduler$work_runtime_release();
                     if (o0 != null) { block = 14; continue; }
                 case 13:
                     o0 = api.androidx.work.impl.DefaultRunnableScheduler.$allocate();
                     ((api.androidx.work.impl.DefaultRunnableScheduler) o0).$init();
                 case 14:
                     ((api.androidx.work.Configuration) self).runnableScheduler = o0;
-                    i0 = ((api.androidx.work.Configuration$Builder) arg1).getLoggingLevel$work_runtime_release();
+                    i0 = ((api.androidx.work.Configuration$Builder) builder).getLoggingLevel$work_runtime_release();
                     ((api.androidx.work.Configuration) self).minimumLoggingLevel = i0;
-                    i0 = ((api.androidx.work.Configuration$Builder) arg1).getMinJobSchedulerId$work_runtime_release();
+                    i0 = ((api.androidx.work.Configuration$Builder) builder).getMinJobSchedulerId$work_runtime_release();
                     ((api.androidx.work.Configuration) self).minJobSchedulerId = i0;
-                    i0 = ((api.androidx.work.Configuration$Builder) arg1).getMaxJobSchedulerId$work_runtime_release();
+                    i0 = ((api.androidx.work.Configuration$Builder) builder).getMaxJobSchedulerId$work_runtime_release();
                     ((api.androidx.work.Configuration) self).maxJobSchedulerId = i0;
-                    i0 = ((api.androidx.work.Configuration$Builder) arg1).getMaxSchedulerLimit$work_runtime_release();
+                    i0 = ((api.androidx.work.Configuration$Builder) builder).getMaxSchedulerLimit$work_runtime_release();
                     ((api.androidx.work.Configuration) self).maxSchedulerLimit = i0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getInitializationExceptionHandler$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getInitializationExceptionHandler$work_runtime_release();
                     ((api.androidx.work.Configuration) self).initializationExceptionHandler = o0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getSchedulingExceptionHandler$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getSchedulingExceptionHandler$work_runtime_release();
                     ((api.androidx.work.Configuration) self).schedulingExceptionHandler = o0;
-                    o0 = ((api.androidx.work.Configuration$Builder) arg1).getDefaultProcessName$work_runtime_release();
+                    o0 = ((api.androidx.work.Configuration$Builder) builder).getDefaultProcessName$work_runtime_release();
                     ((api.androidx.work.Configuration) self).defaultProcessName = o0;
-                    iA1 = ((api.androidx.work.Configuration$Builder) arg1).getContentUriTriggerWorkersLimit$work_runtime_release();
+                    iA1 = ((api.androidx.work.Configuration$Builder) builder).getContentUriTriggerWorkersLimit$work_runtime_release();
                     ((api.androidx.work.Configuration) self).contentUriTriggerWorkersLimit = iA1;
                     return;
             }

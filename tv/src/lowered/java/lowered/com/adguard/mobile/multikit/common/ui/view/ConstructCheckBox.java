@@ -1,16 +1,16 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view;
 
-/** com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox */
+/** ConstructCheckBox.kt (com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox) */
 public final class ConstructCheckBox {
     /** LB6/a; */
-    public Object e;
+    public Object listener;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -24,14 +24,14 @@ public final class ConstructCheckBox {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.com.google.android.material.checkbox.MaterialCheckBox) self).$init(arg1, arg2, arg3);
-        arg1 = ((api.android.view.View) self).getRootView();
-        arg2 = "";
-        api.androidx.core.view.ViewCompat.setStateDescription(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.com.google.android.material.checkbox.MaterialCheckBox) self).$init(context, attrs, defStyleAttr);
+        context = ((api.android.view.View) self).getRootView();
+        attrs = "";
+        api.androidx.core.view.ViewCompat.setStateDescription(context, attrs);
         return;
     }
 
@@ -60,29 +60,29 @@ public final class ConstructCheckBox {
     }
 
     /** dispatchRestoreInstanceState(Landroid/util/SparseArray;)V */
-    public static void dispatchRestoreInstanceState(Object self, Object arg1) throws Throwable {
+    public static void dispatchRestoreInstanceState(Object self, Object container) throws Throwable {
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 2; continue; }
+                    if (container == null) { block = 2; continue; }
                 case 1:
                     i0 = ((api.android.view.View) self).getId();
-                    ((api.android.util.SparseArray) arg1).remove(i0);
+                    ((api.android.util.SparseArray) container).remove(i0);
                 case 2:
-                    ((api.android.view.View) self).$parent$dispatchRestoreInstanceState(arg1);
+                    ((api.android.view.View) self).$parent$dispatchRestoreInstanceState(container);
                     return;
             }
         }
     }
 
     /** setOnToggleListener(LB6/a;)V */
-    public static void setOnToggleListener(Object self, Object arg1) throws Throwable {
+    public static void setOnToggleListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox) self).e = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
+        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox) self).listener = listener;
         return;
     }
 
@@ -94,11 +94,11 @@ public final class ConstructCheckBox {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructCheckBox) self).listener;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.B6.a) o0).invoke();
-                    o0 = api.m6.E.a;
+                    ((api.B6.Functions$a) o0).invoke();
+                    o0 = api.m6.Unit.a;
                     block = 3; continue;
                 case 2:
                     i0 = 0;

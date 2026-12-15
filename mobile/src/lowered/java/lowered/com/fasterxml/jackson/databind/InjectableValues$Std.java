@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.InjectableValues$Std */
+/** InjectableValues.java (com.fasterxml.jackson.databind.InjectableValues$Std) */
 public final class InjectableValues$Std {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/Map; */

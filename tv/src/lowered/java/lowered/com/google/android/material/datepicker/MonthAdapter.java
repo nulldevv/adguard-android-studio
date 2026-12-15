@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.MonthAdapter */
+/** MonthAdapter.java (com.google.android.material.datepicker.MonthAdapter) */
 public final class MonthAdapter {
     public static final int MAXIMUM_GRID_CELLS = 0;
     public static final int MAXIMUM_WEEKS = 0;

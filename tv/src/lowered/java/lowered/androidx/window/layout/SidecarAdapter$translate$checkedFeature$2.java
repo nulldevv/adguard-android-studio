@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SidecarAdapter$translate$checkedFeature$2 */
+/** SidecarAdapter.kt (androidx.window.layout.SidecarAdapter$translate$checkedFeature$2) */
 public final class SidecarAdapter$translate$checkedFeature$2 {
     /** Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$2; */
     public static Object INSTANCE;
@@ -18,7 +18,7 @@ public final class SidecarAdapter$translate$checkedFeature$2 {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -31,7 +31,7 @@ public final class SidecarAdapter$translate$checkedFeature$2 {
             switch (block) {
                 case 0:
                     o0 = "$this$require";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.androidx.window.sidecar.SidecarDisplayFeature) arg1).getRect();
                     i0 = ((api.android.graphics.Rect) o0).width();
                     if (i0 != 0) { block = 4; continue; }

@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$2 */
+/** NavGraphViewModelLazy.kt (androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$2) */
 public final class NavGraphViewModelLazyKt$navGraphViewModels$2 {
     /** Le7/g; */
     public Object $backStackEntry$delegate;
@@ -11,7 +11,7 @@ public final class NavGraphViewModelLazyKt$navGraphViewModels$2 {
         ((api.androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$2) self).$backStackEntry$delegate = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

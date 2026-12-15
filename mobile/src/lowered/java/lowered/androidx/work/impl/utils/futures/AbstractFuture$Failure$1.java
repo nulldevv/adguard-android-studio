@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils.futures;
 
-/** androidx.work.impl.utils.futures.AbstractFuture$Failure$1 */
+/** AbstractFuture.java (androidx.work.impl.utils.futures.AbstractFuture$Failure$1) */
 public final class AbstractFuture$Failure$1 {
 
     /** <init>(Ljava/lang/String;)V */

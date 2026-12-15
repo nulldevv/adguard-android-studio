@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat) */
 public abstract class MediaBrowserServiceCompat {
     public static final boolean DEBUG = false;
     public static final float EPSILON = 0x1.4f8b580000000p-17f;

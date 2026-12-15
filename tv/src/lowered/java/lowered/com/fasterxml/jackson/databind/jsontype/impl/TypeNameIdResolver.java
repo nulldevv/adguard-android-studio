@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.TypeNameIdResolver */
+/** TypeNameIdResolver.java (com.fasterxml.jackson.databind.jsontype.impl.TypeNameIdResolver) */
 public final class TypeNameIdResolver {
     public boolean _caseInsensitive;
     /** Lcom/fasterxml/jackson/databind/cfg/MapperConfig; */

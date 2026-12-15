@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$Style */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$Style) */
 public final class NotificationCompat$Style {
     /** Ljava/lang/CharSequence; */
     public Object mBigContentTitle;

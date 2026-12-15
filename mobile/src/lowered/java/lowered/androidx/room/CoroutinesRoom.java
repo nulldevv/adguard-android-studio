@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.CoroutinesRoom */
+/** CoroutinesRoom.kt (androidx.room.CoroutinesRoom) */
 public final class CoroutinesRoom {
     /** Landroidx/room/CoroutinesRoom$Companion; */
     public static Object Companion;

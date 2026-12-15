@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.EndCompoundLayout */
+/** EndCompoundLayout.java (com.google.android.material.textfield.EndCompoundLayout) */
 public final class EndCompoundLayout {
     /** Landroid/view/accessibility/AccessibilityManager; */
     public Object accessibilityManager;

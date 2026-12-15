@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.OptBoolean */
+/** OptBoolean.java (com.fasterxml.jackson.annotation.OptBoolean) */
 public final class OptBoolean {
     /** [Lcom/fasterxml/jackson/annotation/OptBoolean; */
     public static Object[] $VALUES;

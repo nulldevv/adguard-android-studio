@@ -1,6 +1,6 @@
 package lowered.androidx.core.splashscreen;
 
-/** androidx.core.splashscreen.SplashScreen$Impl */
+/** SplashScreen.kt (androidx.core.splashscreen.SplashScreen$Impl) */
 public final class SplashScreen$Impl {
     /** Landroid/app/Activity; */
     public Object activity;
@@ -20,15 +20,15 @@ public final class SplashScreen$Impl {
     public Object splashScreenWaitPredicate;
 
     /** <init>(Landroid/app/Activity;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object activity) throws Throwable {
         Object o0 = null;
         o0 = "activity";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.core.splashscreen.SplashScreen$Impl) self).activity = arg1;
-        arg1 = api.androidx.core.splashscreen.a.$allocate();
-        ((api.androidx.core.splashscreen.a) arg1).$init();
-        ((api.androidx.core.splashscreen.SplashScreen$Impl) self).splashScreenWaitPredicate = arg1;
+        ((api.androidx.core.splashscreen.SplashScreen$Impl) self).activity = activity;
+        activity = api.androidx.core.splashscreen.a.$allocate();
+        ((api.androidx.core.splashscreen.a) activity).$init();
+        ((api.androidx.core.splashscreen.SplashScreen$Impl) self).splashScreenWaitPredicate = activity;
         return;
     }
 
@@ -61,9 +61,9 @@ public final class SplashScreen$Impl {
     public static void dispatchOnExitAnimation$lambda$u002d3(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "$splashScreenViewProvider";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "$finalListener";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = ((api.androidx.core.splashscreen.SplashScreenViewProvider) arg1).getView();
         ((api.android.view.View) o0).bringToFront();
         ((api.androidx.core.splashscreen.SplashScreen$OnExitAnimationListener) arg2).onSplashScreenExit(arg1);
@@ -71,7 +71,7 @@ public final class SplashScreen$Impl {
     }
 
     /** displaySplashScreenIcon(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V */
-    public static void displaySplashScreenIcon(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void displaySplashScreenIcon(Object self, Object splashScreenView, Object icon) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -79,16 +79,16 @@ public final class SplashScreen$Impl {
             switch (block) {
                 case 0:
                     i0 = api.androidx.core.splashscreen.R$id.splashscreen_icon_view;
-                    arg1 = ((api.android.view.View) arg1).findViewById(i0);
-                    arg1 = bridge.Runtime.cast(arg1, api.android.widget.ImageView.class);
+                    splashScreenView = ((api.android.view.View) splashScreenView).findViewById(i0);
+                    splashScreenView = bridge.Runtime.cast(splashScreenView, api.android.widget.ImageView.class);
                     i0 = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).hasBackground;
                     i1 = 0x3f2aaaab;
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
-                    o0 = ((api.android.view.View) arg1).getContext();
+                    o0 = ((api.android.view.View) splashScreenView).getContext();
                     i2 = api.androidx.core.splashscreen.R$drawable.icon_background;
                     o0 = ((api.android.content.Context) o0).getDrawable(i2);
-                    o2 = ((api.android.view.View) arg1).getResources();
+                    o2 = ((api.android.view.View) splashScreenView).getResources();
                     i3 = api.androidx.core.splashscreen.R$dimen.splashscreen_icon_size_with_background;
                     i2 = Float.floatToRawIntBits(((api.android.content.res.Resources) o2).getDimension(i3));
                     i2 = Float.floatToRawIntBits(Float.intBitsToFloat(i2) * Float.intBitsToFloat(i1));
@@ -96,17 +96,17 @@ public final class SplashScreen$Impl {
                 case 2:
                     o1 = api.androidx.core.splashscreen.MaskedDrawable.$allocate();
                     ((api.androidx.core.splashscreen.MaskedDrawable) o1).$init(o0, Float.intBitsToFloat(i2));
-                    ((api.android.view.View) arg1).setBackground(o1);
+                    ((api.android.view.View) splashScreenView).setBackground(o1);
                     block = 4; continue;
                 case 3:
-                    o0 = ((api.android.view.View) arg1).getResources();
+                    o0 = ((api.android.view.View) splashScreenView).getResources();
                     i2 = api.androidx.core.splashscreen.R$dimen.splashscreen_icon_size_no_background;
                     i0 = Float.floatToRawIntBits(((api.android.content.res.Resources) o0).getDimension(i2));
                     i2 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) * Float.intBitsToFloat(i1));
                 case 4:
                     o0 = api.androidx.core.splashscreen.MaskedDrawable.$allocate();
-                    ((api.androidx.core.splashscreen.MaskedDrawable) o0).$init(arg2, Float.intBitsToFloat(i2));
-                    ((api.android.widget.ImageView) arg1).setImageDrawable(o0);
+                    ((api.androidx.core.splashscreen.MaskedDrawable) o0).$init(icon, Float.intBitsToFloat(i2));
+                    ((api.android.widget.ImageView) splashScreenView).setImageDrawable(o0);
                     return;
             }
         }
@@ -122,7 +122,7 @@ public final class SplashScreen$Impl {
     }
 
     /** dispatchOnExitAnimation(Landroidx/core/splashscreen/SplashScreenViewProvider;)V */
-    public static void dispatchOnExitAnimation(Object self, Object arg1) throws Throwable {
+    public static void dispatchOnExitAnimation(Object self, Object splashScreenViewProvider) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         int block = 0;
@@ -130,7 +130,7 @@ public final class SplashScreen$Impl {
             switch (block) {
                 case 0:
                     o0 = "splashScreenViewProvider";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(splashScreenViewProvider, o0);
                     o0 = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).animationListener;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
@@ -139,9 +139,9 @@ public final class SplashScreen$Impl {
                     i1 = 0;
                     o1 = null;
                     ((api.androidx.core.splashscreen.SplashScreen$Impl) self).animationListener = o1;
-                    o1 = ((api.androidx.core.splashscreen.SplashScreenViewProvider) arg1).getView();
+                    o1 = ((api.androidx.core.splashscreen.SplashScreenViewProvider) splashScreenViewProvider).getView();
                     o2 = api.androidx.core.splashscreen.b.$allocate();
-                    ((api.androidx.core.splashscreen.b) o2).$init(arg1, o0);
+                    ((api.androidx.core.splashscreen.b) o2).$init(splashScreenViewProvider, o0);
                     ((api.android.view.View) o1).postOnAnimation(o2);
                     return;
             }
@@ -245,7 +245,7 @@ public final class SplashScreen$Impl {
                     ((api.androidx.core.splashscreen.SplashScreen$Impl) self).hasBackground = i3;
                 case 9:
                     o2 = "currentTheme";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     ((api.androidx.core.splashscreen.SplashScreen$Impl) self).setPostSplashScreenTheme(o1, o0);
                     return;
             }
@@ -283,24 +283,24 @@ public final class SplashScreen$Impl {
     }
 
     /** setKeepOnScreenCondition(Landroidx/core/splashscreen/SplashScreen$KeepOnScreenCondition;)V */
-    public static void setKeepOnScreenCondition(Object self, Object arg1) throws Throwable {
+    public static void setKeepOnScreenCondition(Object self, Object keepOnScreenCondition) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         o0 = "keepOnScreenCondition";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.core.splashscreen.SplashScreen$Impl) self).splashScreenWaitPredicate = arg1;
-        arg1 = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).activity;
+        api.kotlin.jvm.internal.Intrinsics.g(keepOnScreenCondition, o0);
+        ((api.androidx.core.splashscreen.SplashScreen$Impl) self).splashScreenWaitPredicate = keepOnScreenCondition;
+        keepOnScreenCondition = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).activity;
         i0 = 0x1020002;
-        arg1 = ((api.android.app.Activity) arg1).findViewById(i0);
-        o0 = ((api.android.view.View) arg1).getViewTreeObserver();
+        keepOnScreenCondition = ((api.android.app.Activity) keepOnScreenCondition).findViewById(i0);
+        o0 = ((api.android.view.View) keepOnScreenCondition).getViewTreeObserver();
         o1 = api.androidx.core.splashscreen.SplashScreen$Impl$setKeepOnScreenCondition$1.$allocate();
-        ((api.androidx.core.splashscreen.SplashScreen$Impl$setKeepOnScreenCondition$1) o1).$init(self, arg1);
+        ((api.androidx.core.splashscreen.SplashScreen$Impl$setKeepOnScreenCondition$1) o1).$init(self, keepOnScreenCondition);
         ((api.android.view.ViewTreeObserver) o0).addOnPreDrawListener(o1);
         return;
     }
 
     /** setOnExitAnimationListener(Landroidx/core/splashscreen/SplashScreen$OnExitAnimationListener;)V */
-    public static void setOnExitAnimationListener(Object self, Object arg1) throws Throwable {
+    public static void setOnExitAnimationListener(Object self, Object exitAnimationListener) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i3 = 0;
         int block = 0;
@@ -308,14 +308,14 @@ public final class SplashScreen$Impl {
             switch (block) {
                 case 0:
                     o0 = "exitAnimationListener";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.androidx.core.splashscreen.SplashScreen$Impl) self).animationListener = arg1;
-                    arg1 = api.androidx.core.splashscreen.SplashScreenViewProvider.$allocate();
+                    api.kotlin.jvm.internal.Intrinsics.g(exitAnimationListener, o0);
+                    ((api.androidx.core.splashscreen.SplashScreen$Impl) self).animationListener = exitAnimationListener;
+                    exitAnimationListener = api.androidx.core.splashscreen.SplashScreenViewProvider.$allocate();
                     o0 = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).activity;
-                    ((api.androidx.core.splashscreen.SplashScreenViewProvider) arg1).$init(o0);
+                    ((api.androidx.core.splashscreen.SplashScreenViewProvider) exitAnimationListener).$init(o0);
                     o0 = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).backgroundResId;
                     o1 = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).backgroundColor;
-                    o2 = ((api.androidx.core.splashscreen.SplashScreenViewProvider) arg1).getView();
+                    o2 = ((api.androidx.core.splashscreen.SplashScreenViewProvider) exitAnimationListener).getView();
                     if (o0 == null) { block = 3; continue; }
                 case 1:
                     i3 = ((api.java.lang.Integer) o0).intValue();
@@ -343,7 +343,7 @@ public final class SplashScreen$Impl {
                     ((api.androidx.core.splashscreen.SplashScreen$Impl) self).displaySplashScreenIcon(o2, o0);
                 case 8:
                     o0 = api.androidx.core.splashscreen.SplashScreen$Impl$setOnExitAnimationListener$2.$allocate();
-                    ((api.androidx.core.splashscreen.SplashScreen$Impl$setOnExitAnimationListener$2) o0).$init(self, arg1);
+                    ((api.androidx.core.splashscreen.SplashScreen$Impl$setOnExitAnimationListener$2) o0).$init(self, exitAnimationListener);
                     ((api.android.view.View) o2).addOnLayoutChangeListener(o0);
                     return;
             }
@@ -351,7 +351,7 @@ public final class SplashScreen$Impl {
     }
 
     /** setPostSplashScreenTheme(Landroid/content/res/Resources$Theme;Landroid/util/TypedValue;)V */
-    public static void setPostSplashScreenTheme(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void setPostSplashScreenTheme(Object self, Object currentTheme, Object typedValue) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -359,20 +359,20 @@ public final class SplashScreen$Impl {
             switch (block) {
                 case 0:
                     o0 = "currentTheme";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(currentTheme, o0);
                     o0 = "typedValue";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(typedValue, o0);
                     i0 = api.androidx.core.splashscreen.R$attr.postSplashScreenTheme;
                     i1 = 1;
-                    iA1 = ((api.android.content.res.Resources$Theme) arg1).resolveAttribute(i0, arg2, i1);
+                    iA1 = ((api.android.content.res.Resources$Theme) currentTheme).resolveAttribute(i0, typedValue, i1);
                     if (iA1 == 0) { block = 3; continue; }
                 case 1:
-                    iA1 = ((api.android.util.TypedValue) arg2).resourceId;
+                    iA1 = ((api.android.util.TypedValue) typedValue).resourceId;
                     ((api.androidx.core.splashscreen.SplashScreen$Impl) self).finalThemeId = iA1;
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
-                    arg2 = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).activity;
-                    ((api.android.app.Activity) arg2).setTheme(iA1);
+                    typedValue = ((api.androidx.core.splashscreen.SplashScreen$Impl) self).activity;
+                    ((api.android.app.Activity) typedValue).setTheme(iA1);
                 case 3:
                     return;
             }
@@ -383,7 +383,7 @@ public final class SplashScreen$Impl {
     public static void setSplashScreenWaitPredicate(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.core.splashscreen.SplashScreen$Impl) self).splashScreenWaitPredicate = arg1;
         return;
     }

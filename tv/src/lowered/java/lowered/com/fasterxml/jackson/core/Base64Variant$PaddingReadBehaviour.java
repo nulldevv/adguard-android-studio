@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.Base64Variant$PaddingReadBehaviour */
+/** Base64Variant.java (com.fasterxml.jackson.core.Base64Variant$PaddingReadBehaviour) */
 public final class Base64Variant$PaddingReadBehaviour {
     /** [Lcom/fasterxml/jackson/core/Base64Variant$PaddingReadBehaviour; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state.helpers;
 
-/** androidx.constraintlayout.core.state.helpers.VerticalChainReference */
+/** VerticalChainReference.java (androidx.constraintlayout.core.state.helpers.VerticalChainReference) */
 public final class VerticalChainReference {
 
     /** <init>(Landroidx/constraintlayout/core/state/State;)V */

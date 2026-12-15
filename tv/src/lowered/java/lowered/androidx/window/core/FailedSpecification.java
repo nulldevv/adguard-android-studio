@@ -1,6 +1,6 @@
 package lowered.androidx.window.core;
 
-/** androidx.window.core.FailedSpecification */
+/** SpecificationComputer.kt (androidx.window.core.FailedSpecification) */
 public final class FailedSpecification {
     /** Landroidx/window/core/WindowStrictModeException; */
     public Object exception;
@@ -14,7 +14,7 @@ public final class FailedSpecification {
     public Object verificationMode;
 
     /** <init>(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;Landroidx/window/core/Logger;Landroidx/window/core/SpecificationComputer$VerificationMode;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+    public static void initialize(Object self, Object value, Object tag, Object message, Object logger, Object verificationMode) throws Throwable {
         Object o0 = null;
         int iA3 = 0;
         int block = 0;
@@ -22,44 +22,44 @@ public final class FailedSpecification {
             switch (block) {
                 case 0:
                     o0 = "value";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(value, o0);
                     o0 = "tag";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(tag, o0);
                     o0 = "message";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(message, o0);
                     o0 = "logger";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(logger, o0);
                     o0 = "verificationMode";
-                    api.kotlin.jvm.internal.p.f(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(verificationMode, o0);
                     ((api.androidx.window.core.SpecificationComputer) self).$init();
-                    ((api.androidx.window.core.FailedSpecification) self).value = arg1;
-                    ((api.androidx.window.core.FailedSpecification) self).tag = arg2;
-                    ((api.androidx.window.core.FailedSpecification) self).message = arg3;
-                    ((api.androidx.window.core.FailedSpecification) self).logger = arg4;
-                    ((api.androidx.window.core.FailedSpecification) self).verificationMode = arg5;
-                    arg2 = api.androidx.window.core.WindowStrictModeException.$allocate();
-                    arg1 = ((api.androidx.window.core.SpecificationComputer) self).createMessage(arg1, arg3);
-                    ((api.androidx.window.core.WindowStrictModeException) arg2).$init(arg1);
-                    arg1 = ((api.java.lang.Throwable) arg2).getStackTrace();
-                    arg3 = "stackTrace";
-                    api.kotlin.jvm.internal.p.e(arg1, arg3);
+                    ((api.androidx.window.core.FailedSpecification) self).value = value;
+                    ((api.androidx.window.core.FailedSpecification) self).tag = tag;
+                    ((api.androidx.window.core.FailedSpecification) self).message = message;
+                    ((api.androidx.window.core.FailedSpecification) self).logger = logger;
+                    ((api.androidx.window.core.FailedSpecification) self).verificationMode = verificationMode;
+                    tag = api.androidx.window.core.WindowStrictModeException.$allocate();
+                    value = ((api.androidx.window.core.SpecificationComputer) self).createMessage(value, message);
+                    ((api.androidx.window.core.WindowStrictModeException) tag).$init(value);
+                    value = ((api.java.lang.Throwable) tag).getStackTrace();
+                    message = "stackTrace";
+                    api.kotlin.jvm.internal.Intrinsics.e(value, message);
                     iA3 = 2;
-                    arg1 = api.n6.i.F(arg1, iA3);
+                    value = api.n6.i.F(value, iA3);
                     iA3 = 0;
-                    arg3 = null;
-                    arg3 = new api.java.lang.StackTraceElement[iA3];
-                    arg1 = ((api.java.util.Collection) arg1).toArray(arg3);
-                    if (arg1 == null) { block = 2; continue; }
+                    message = null;
+                    message = new api.java.lang.StackTraceElement[iA3];
+                    value = ((api.java.util.Collection) value).toArray(message);
+                    if (value == null) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.StackTraceElement[].class);
-                    ((api.java.lang.Throwable) arg2).setStackTrace(arg1);
-                    ((api.androidx.window.core.FailedSpecification) self).exception = arg2;
+                    value = bridge.Runtime.cast(value, api.java.lang.StackTraceElement[].class);
+                    ((api.java.lang.Throwable) tag).setStackTrace(value);
+                    ((api.androidx.window.core.FailedSpecification) self).exception = tag;
                     return;
                 case 2:
-                    arg1 = api.java.lang.NullPointerException.$allocate();
-                    arg2 = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
-                    ((api.java.lang.NullPointerException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    value = api.java.lang.NullPointerException.$allocate();
+                    tag = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
+                    ((api.java.lang.NullPointerException) value).$init(tag);
+                    throw (Throwable) value;
             }
         }
     }
@@ -87,8 +87,8 @@ public final class FailedSpecification {
                 case 3:
                     block = 6; continue;
                 case 4:
-                    o0 = api.m6.l.$allocate();
-                    ((api.m6.l) o0).$init();
+                    o0 = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) o0).$init();
                     throw (Throwable) o0;
                 case 5:
                     o0 = ((api.androidx.window.core.FailedSpecification) self).logger;
@@ -151,12 +151,12 @@ public final class FailedSpecification {
     }
 
     /** require(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)Landroidx/window/core/SpecificationComputer; */
-    public static Object require(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object require(Object self, Object message, Object condition) throws Throwable {
         Object o0 = null;
         o0 = "message";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = "condition";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(message, o0);
+        message = "condition";
+        api.kotlin.jvm.internal.Intrinsics.f(condition, message);
         return self;
     }
 }

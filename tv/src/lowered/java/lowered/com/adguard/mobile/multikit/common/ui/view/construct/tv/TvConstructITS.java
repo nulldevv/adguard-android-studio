@@ -1,20 +1,20 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.construct.tv;
 
-/** com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS */
+/** TvConstructITS.kt (com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) */
 public final class TvConstructITS {
     /** Lp4/p; */
-    public Object k;
+    public Object startImageViewWrapper;
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/wrapper/text/b; */
-    public Object l;
+    public Object middleTextBlockWrapper;
     /** Lm4/f; */
-    public Object m;
+    public Object tvSwitchWrapper;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -30,17 +30,17 @@ public final class TvConstructITS {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null;
         int i2 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         i2 = api.l2.f.K;
         o1 = self;
-        o3 = arg1;
-        o4 = arg2;
-        i5 = arg3;
-        i6 = arg4;
+        o3 = context;
+        o4 = attrs;
+        i5 = defStyleAttr;
+        i6 = defStyleRes;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) o1).$init(i2, o3, o4, i5, i6);
         return;
     }
@@ -77,16 +77,16 @@ public final class TvConstructITS {
     }
 
     /** a(IZ)V */
-    public static void a(Object self, int arg1, int arg2) throws Throwable {
+    public static void a(Object self, int drawableId, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).a(arg1, arg2);
+                    ((api.p4.StartAnimationImageWrapper) o0).a(drawableId, startAnimation);
                 case 2:
                     return;
             }
@@ -94,16 +94,16 @@ public final class TvConstructITS {
     }
 
     /** b(Landroid/graphics/drawable/Drawable;Z)V */
-    public static void b(Object self, Object arg1, int arg2) throws Throwable {
+    public static void b(Object self, Object icon, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).b(arg1, arg2);
+                    ((api.p4.StartAnimationImageWrapper) o0).b(icon, startAnimation);
                 case 2:
                     return;
             }
@@ -117,10 +117,10 @@ public final class TvConstructITS {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).f();
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).f();
                 case 2:
                     return;
             }
@@ -128,37 +128,37 @@ public final class TvConstructITS {
     }
 
     /** i(Landroid/util/AttributeSet;II)V */
-    public static void i(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void i(Object self, Object set, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         int i3 = 0, i4 = 0;
         o7 = api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$d.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$d) o7).$init(self);
-        o0 = api.p4.p.x;
+        o0 = api.p4.StartAnimationImageWrapper.x;
         o1 = ((api.android.view.View) self).getContext();
         o8 = "getContext(...)";
-        api.kotlin.jvm.internal.p.e(o1, o8);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o8);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$a.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$a) o5).$init(self);
-        o2 = arg1;
-        i3 = arg2;
-        i4 = arg3;
+        o2 = set;
+        i3 = defStyleAttr;
+        i4 = defStyleRes;
         o6 = o7;
-        o0 = ((api.p4.p$a) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k = o0;
-        o0 = api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b.g0;
+        o0 = ((api.p4.StartAnimationImageWrapper$a) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper = o0;
+        o0 = api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper.g0;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.e(o1, o8);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o8);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$b.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$b) o5).$init(self);
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b$b) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l = o0;
-        o0 = api.m4.f.u;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper$b) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper = o0;
+        o0 = api.m4.TvSwitchWrapper.u;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.e(o1, o8);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o8);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$c.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS$c) o5).$init(self);
-        arg1 = ((api.m4.f$a) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m = arg1;
+        set = ((api.m4.TvSwitchWrapper$a) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper = set;
         return;
     }
 
@@ -170,10 +170,10 @@ public final class TvConstructITS {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    i0 = ((api.m4.f) o0).isChecked();
+                    i0 = ((api.m4.TvSwitchWrapper) o0).isChecked();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -185,17 +185,17 @@ public final class TvConstructITS {
     }
 
     /** j(Landroid/view/View$OnClickListener;Landroid/view/View;)V */
-    public static void j(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void j(Object self, Object onClickListener, Object arg2) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = "v";
-                    api.kotlin.jvm.internal.p.f(arg2, arg1);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
-                    if (arg1 == null) { block = 2; continue; }
+                    onClickListener = "v";
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, onClickListener);
+                    onClickListener = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
+                    if (onClickListener == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) arg1).toggle();
+                    ((api.m4.TvSwitchWrapper) onClickListener).toggle();
                 case 2:
                     return;
             }
@@ -203,18 +203,18 @@ public final class TvConstructITS {
     }
 
     /** k(ZLkotlin/jvm/functions/Function1;)V */
-    public static void k(Object self, int arg1, Object arg2) throws Throwable {
+    public static void k(Object self, int checked, Object onCheckChanged) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "onCheckChanged";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    api.kotlin.jvm.internal.Intrinsics.f(onCheckChanged, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).r(arg1, arg2);
+                    ((api.m4.TvSwitchWrapper) o0).r(checked, onCheckChanged);
                 case 2:
                     return;
             }
@@ -222,31 +222,31 @@ public final class TvConstructITS {
     }
 
     /** onFocusChanged(ZILandroid/graphics/Rect;)V */
-    public static void onFocusChanged(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static void onFocusChanged(Object self, int gainFocus, int direction, Object previouslyFocusedRect) throws Throwable {
         Object oA2 = null;
         int iA3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.view.View) self).$parent$onFocusChanged(arg1, arg2, arg3);
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    ((api.android.view.View) self).$parent$onFocusChanged(gainFocus, direction, previouslyFocusedRect);
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (oA2 == null) { block = 2; continue; }
                 case 1:
                     iA3 = ((api.android.view.View) self).isEnabled();
-                    ((api.q4.a) oA2).a(arg1, iA3);
+                    ((api.q4.AbstractTextBlockWrapper) oA2).a(gainFocus, iA3);
                 case 2:
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (oA2 == null) { block = 4; continue; }
                 case 3:
                     iA3 = ((api.android.view.View) self).isEnabled();
-                    ((api.p4.d) oA2).f(arg1, iA3);
+                    ((api.p4.AnimationImageWrapper) oA2).f(gainFocus, iA3);
                 case 4:
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (oA2 == null) { block = 6; continue; }
                 case 5:
                     iA3 = ((api.android.view.View) self).isEnabled();
-                    ((api.m4.f) oA2).e(arg1, iA3);
+                    ((api.m4.TvSwitchWrapper) oA2).e(gainFocus, iA3);
                 case 6:
                     return;
             }
@@ -254,18 +254,18 @@ public final class TvConstructITS {
     }
 
     /** setChecked(Z)V */
-    public static void setChecked(Object self, int arg1) throws Throwable {
+    public static void setChecked(Object self, int p0) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
-                    ((api.m4.f) o0).setChecked(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).setChecked(p0);
                 case 3:
                     return;
             }
@@ -273,16 +273,16 @@ public final class TvConstructITS {
     }
 
     /** setCheckedQuietly(Z)V */
-    public static void setCheckedQuietly(Object self, int arg1) throws Throwable {
+    public static void setCheckedQuietly(Object self, int checked) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).g(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).g(checked);
                 case 2:
                     return;
             }
@@ -290,27 +290,27 @@ public final class TvConstructITS {
     }
 
     /** setEnabled(Z)V */
-    public static void setEnabled(Object self, int arg1) throws Throwable {
+    public static void setEnabled(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).$parent$setEnabled(arg1);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).setEnabled(enabled);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.d) o0).q(arg1);
+                    ((api.p4.AnimationImageWrapper) o0).q(enabled);
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    ((api.q4.a) o0).i(arg1);
+                    ((api.q4.AbstractTextBlockWrapper) o0).i(enabled);
                 case 4:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 6; continue; }
                 case 5:
-                    ((api.m4.f) o0).h(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).h(enabled);
                 case 6:
                     return;
             }
@@ -318,16 +318,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNote(I)V */
-    public static void setMiddleNote(Object self, int arg1) throws Throwable {
+    public static void setMiddleNote(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).a0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).a0(resId);
                 case 2:
                     return;
             }
@@ -335,16 +335,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNote(Ljava/lang/CharSequence;)V */
-    public static void setMiddleNote$2(Object self, Object arg1) throws Throwable {
+    public static void setMiddleNote2(Object self, Object noteText) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).b0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).b0(noteText);
                 case 2:
                     return;
             }
@@ -352,16 +352,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNote(Ljava/lang/String;)V */
-    public static void setMiddleNote$3(Object self, Object arg1) throws Throwable {
+    public static void setMiddleNote3(Object self, Object noteText) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).c0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).c0(noteText);
                 case 2:
                     return;
             }
@@ -369,16 +369,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteAllCaps(Z)V */
-    public static void setMiddleNoteAllCaps(Object self, int arg1) throws Throwable {
+    public static void setMiddleNoteAllCaps(Object self, int allCaps) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).d0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).d0(allCaps);
                 case 2:
                     return;
             }
@@ -386,16 +386,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteColor(I)V */
-    public static void setMiddleNoteColor(Object self, int arg1) throws Throwable {
+    public static void setMiddleNoteColor(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).e0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).e0(color);
                 case 2:
                     return;
             }
@@ -403,16 +403,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteColorByAttr(I)V */
-    public static void setMiddleNoteColorByAttr(Object self, int arg1) throws Throwable {
+    public static void setMiddleNoteColorByAttr(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).f0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).f0(color);
                 case 2:
                     return;
             }
@@ -420,16 +420,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteCompoundStartIcon(I)V */
-    public static void setMiddleNoteCompoundStartIcon(Object self, int arg1) throws Throwable {
+    public static void setMiddleNoteCompoundStartIcon(Object self, int drawableId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).g0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).g0(drawableId);
                 case 2:
                     return;
             }
@@ -437,16 +437,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setMiddleNoteCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setMiddleNoteCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).h0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).h0(enabled);
                 case 2:
                     return;
             }
@@ -454,18 +454,18 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteEllipsize(Lcom/adguard/mobile/multikit/common/ui/view/construct/support/Ellipsize;)V */
-    public static void setMiddleNoteEllipsize(Object self, Object arg1) throws Throwable {
+    public static void setMiddleNoteEllipsize(Object self, Object ellipsize) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "ellipsize";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.f(ellipsize, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).i0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).i0(ellipsize);
                 case 2:
                     return;
             }
@@ -473,16 +473,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteLinkColor(I)V */
-    public static void setMiddleNoteLinkColor(Object self, int arg1) throws Throwable {
+    public static void setMiddleNoteLinkColor(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).j0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).j0(color);
                 case 2:
                     return;
             }
@@ -490,16 +490,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteLinkColorByAttr(I)V */
-    public static void setMiddleNoteLinkColorByAttr(Object self, int arg1) throws Throwable {
+    public static void setMiddleNoteLinkColorByAttr(Object self, int colorAttr) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).k0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).k0(colorAttr);
                 case 2:
                     return;
             }
@@ -507,16 +507,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteMaxLines(I)V */
-    public static void setMiddleNoteMaxLines(Object self, int arg1) throws Throwable {
+    public static void setMiddleNoteMaxLines(Object self, int maxLines) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).l0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).l0(maxLines);
                 case 2:
                     return;
             }
@@ -524,18 +524,18 @@ public final class TvConstructITS {
     }
 
     /** setMiddleNoteMovementMethod(Landroid/text/method/MovementMethod;)V */
-    public static void setMiddleNoteMovementMethod(Object self, Object arg1) throws Throwable {
+    public static void setMiddleNoteMovementMethod(Object self, Object method) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "method";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.f(method, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).m0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).m0(method);
                 case 2:
                     return;
             }
@@ -543,16 +543,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummary(I)V */
-    public static void setMiddleSummary(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummary(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).n0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).n0(resId);
                 case 2:
                     return;
             }
@@ -560,16 +560,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummary(Ljava/lang/CharSequence;)V */
-    public static void setMiddleSummary$2(Object self, Object arg1) throws Throwable {
+    public static void setMiddleSummary2(Object self, Object summary) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).o0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).o0(summary);
                 case 2:
                     return;
             }
@@ -577,16 +577,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummary(Ljava/lang/String;)V */
-    public static void setMiddleSummary$3(Object self, Object arg1) throws Throwable {
+    public static void setMiddleSummary3(Object self, Object summary) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).p0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).p0(summary);
                 case 2:
                     return;
             }
@@ -594,16 +594,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryAllCaps(Z)V */
-    public static void setMiddleSummaryAllCaps(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummaryAllCaps(Object self, int allCaps) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).q0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).q0(allCaps);
                 case 2:
                     return;
             }
@@ -611,16 +611,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryColor(I)V */
-    public static void setMiddleSummaryColor(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummaryColor(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).r0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).r0(color);
                 case 2:
                     return;
             }
@@ -628,16 +628,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryColorByAttr(I)V */
-    public static void setMiddleSummaryColorByAttr(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummaryColorByAttr(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).s0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).s0(color);
                 case 2:
                     return;
             }
@@ -645,16 +645,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setMiddleSummaryCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setMiddleSummaryCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).t0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).t0(enabled);
                 case 2:
                     return;
             }
@@ -662,18 +662,18 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryEllipsize(Lcom/adguard/mobile/multikit/common/ui/view/construct/support/Ellipsize;)V */
-    public static void setMiddleSummaryEllipsize(Object self, Object arg1) throws Throwable {
+    public static void setMiddleSummaryEllipsize(Object self, Object ellipsize) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "ellipsize";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.f(ellipsize, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).u0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).u0(ellipsize);
                 case 2:
                     return;
             }
@@ -681,16 +681,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryLinkColorByAttr(I)V */
-    public static void setMiddleSummaryLinkColorByAttr(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummaryLinkColorByAttr(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).v0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).v0(color);
                 case 2:
                     return;
             }
@@ -698,16 +698,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryMaxLines(I)V */
-    public static void setMiddleSummaryMaxLines(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummaryMaxLines(Object self, int maxLines) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).w0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).w0(maxLines);
                 case 2:
                     return;
             }
@@ -715,18 +715,18 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryMovementMethod(Landroid/text/method/MovementMethod;)V */
-    public static void setMiddleSummaryMovementMethod(Object self, Object arg1) throws Throwable {
+    public static void setMiddleSummaryMovementMethod(Object self, Object method) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "method";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.f(method, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).x0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).x0(method);
                 case 2:
                     return;
             }
@@ -734,16 +734,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummarySingleLine(Z)V */
-    public static void setMiddleSummarySingleLine(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummarySingleLine(Object self, int state) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).y0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).y0(state);
                 case 2:
                     return;
             }
@@ -751,16 +751,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleSummaryVisibility(I)V */
-    public static void setMiddleSummaryVisibility(Object self, int arg1) throws Throwable {
+    public static void setMiddleSummaryVisibility(Object self, int visibility) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).z0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).z0(visibility);
                 case 2:
                     return;
             }
@@ -768,16 +768,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitle(I)V */
-    public static void setMiddleTitle(Object self, int arg1) throws Throwable {
+    public static void setMiddleTitle(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).A0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).A0(resId);
                 case 2:
                     return;
             }
@@ -785,16 +785,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitle(Ljava/lang/CharSequence;)V */
-    public static void setMiddleTitle$2(Object self, Object arg1) throws Throwable {
+    public static void setMiddleTitle2(Object self, Object title) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).setMiddleTitle(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).setMiddleTitle(title);
                 case 2:
                     return;
             }
@@ -802,16 +802,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitle(Ljava/lang/String;)V */
-    public static void setMiddleTitle$3(Object self, Object arg1) throws Throwable {
+    public static void setMiddleTitle3(Object self, Object title) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).B0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).B0(title);
                 case 2:
                     return;
             }
@@ -819,16 +819,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleAllCaps(Z)V */
-    public static void setMiddleTitleAllCaps(Object self, int arg1) throws Throwable {
+    public static void setMiddleTitleAllCaps(Object self, int allCaps) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).setMiddleTitleAllCaps(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).setMiddleTitleAllCaps(allCaps);
                 case 2:
                     return;
             }
@@ -836,16 +836,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleColor(I)V */
-    public static void setMiddleTitleColor(Object self, int arg1) throws Throwable {
+    public static void setMiddleTitleColor(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).setMiddleTitleColor(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).setMiddleTitleColor(color);
                 case 2:
                     return;
             }
@@ -853,16 +853,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleColorByAttr(I)V */
-    public static void setMiddleTitleColorByAttr(Object self, int arg1) throws Throwable {
+    public static void setMiddleTitleColorByAttr(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).C0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).C0(color);
                 case 2:
                     return;
             }
@@ -870,16 +870,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleCompoundEndIcon(I)V */
-    public static void setMiddleTitleCompoundEndIcon(Object self, int arg1) throws Throwable {
+    public static void setMiddleTitleCompoundEndIcon(Object self, int drawableId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).D0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).D0(drawableId);
                 case 2:
                     return;
             }
@@ -887,16 +887,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setMiddleTitleCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setMiddleTitleCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).E0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).E0(enabled);
                 case 2:
                     return;
             }
@@ -904,18 +904,18 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleEllipsize(Lcom/adguard/mobile/multikit/common/ui/view/construct/support/Ellipsize;)V */
-    public static void setMiddleTitleEllipsize(Object self, Object arg1) throws Throwable {
+    public static void setMiddleTitleEllipsize(Object self, Object ellipsize) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "ellipsize";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.f(ellipsize, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).F0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).F0(ellipsize);
                 case 2:
                     return;
             }
@@ -923,16 +923,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleMaxLines(I)V */
-    public static void setMiddleTitleMaxLines(Object self, int arg1) throws Throwable {
+    public static void setMiddleTitleMaxLines(Object self, int maxLines) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).setMiddleTitleMaxLines(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).setMiddleTitleMaxLines(maxLines);
                 case 2:
                     return;
             }
@@ -940,18 +940,18 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleMovementMethod(Landroid/text/method/MovementMethod;)V */
-    public static void setMiddleTitleMovementMethod(Object self, Object arg1) throws Throwable {
+    public static void setMiddleTitleMovementMethod(Object self, Object method) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "method";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.f(method, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).G0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).G0(method);
                 case 2:
                     return;
             }
@@ -959,16 +959,16 @@ public final class TvConstructITS {
     }
 
     /** setMiddleTitleSingleLine(Z)V */
-    public static void setMiddleTitleSingleLine(Object self, int arg1) throws Throwable {
+    public static void setMiddleTitleSingleLine(Object self, int state) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).l;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).middleTextBlockWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.b) o0).H0(arg1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.wrapper.text.MiddleTextBlockWrapper) o0).H0(state);
                 case 2:
                     return;
             }
@@ -976,16 +976,16 @@ public final class TvConstructITS {
     }
 
     /** setOnSwitchCheckedChangeListener(Lkotlin/jvm/functions/Function1;)V */
-    public static void setOnSwitchCheckedChangeListener(Object self, Object arg1) throws Throwable {
+    public static void setOnSwitchCheckedChangeListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).k(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).k(listener);
                 case 2:
                     return;
             }
@@ -993,16 +993,16 @@ public final class TvConstructITS {
     }
 
     /** setOnSwitchClickListener(Landroid/view/View$OnClickListener;)V */
-    public static void setOnSwitchClickListener(Object self, Object arg1) throws Throwable {
+    public static void setOnSwitchClickListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).l(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).l(listener);
                 case 2:
                     return;
             }
@@ -1010,16 +1010,16 @@ public final class TvConstructITS {
     }
 
     /** setStartIconBackground(I)V */
-    public static void setStartIconBackground(Object self, int arg1) throws Throwable {
+    public static void setStartIconBackground(Object self, int drawableId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).E(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).E(drawableId);
                 case 2:
                     return;
             }
@@ -1027,16 +1027,16 @@ public final class TvConstructITS {
     }
 
     /** setStartIconBackground(Landroid/graphics/drawable/Drawable;)V */
-    public static void setStartIconBackground$2(Object self, Object arg1) throws Throwable {
+    public static void setStartIconBackground2(Object self, Object iconBackground) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).F(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).F(iconBackground);
                 case 2:
                     return;
             }
@@ -1044,18 +1044,18 @@ public final class TvConstructITS {
     }
 
     /** setStartIconClickListener(LB6/a;)V */
-    public static void setStartIconClickListener(Object self, Object arg1) throws Throwable {
+    public static void setStartIconClickListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).G(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).G(listener);
                 case 2:
                     return;
             }
@@ -1063,16 +1063,16 @@ public final class TvConstructITS {
     }
 
     /** setStartIconCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setStartIconCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setStartIconCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).H(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).H(enabled);
                 case 2:
                     return;
             }
@@ -1080,16 +1080,16 @@ public final class TvConstructITS {
     }
 
     /** setStartIconSize(I)V */
-    public static void setStartIconSize(Object self, int arg1) throws Throwable {
+    public static void setStartIconSize(Object self, int size) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).I(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).I(size);
                 case 2:
                     return;
             }
@@ -1097,16 +1097,16 @@ public final class TvConstructITS {
     }
 
     /** setStartIconTalkback(I)V */
-    public static void setStartIconTalkback(Object self, int arg1) throws Throwable {
+    public static void setStartIconTalkback(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).J(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).J(resId);
                 case 2:
                     return;
             }
@@ -1114,16 +1114,16 @@ public final class TvConstructITS {
     }
 
     /** setStartIconTalkback(Ljava/lang/String;)V */
-    public static void setStartIconTalkback$2(Object self, Object arg1) throws Throwable {
+    public static void setStartIconTalkback2(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).K(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).K(text);
                 case 2:
                     return;
             }
@@ -1131,18 +1131,18 @@ public final class TvConstructITS {
     }
 
     /** setStartIconTintByColorStrategy(LU3/a;)V */
-    public static void setStartIconTintByColorStrategy(Object self, Object arg1) throws Throwable {
+    public static void setStartIconTintByColorStrategy(Object self, Object colorStrategy) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "colorStrategy";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    api.kotlin.jvm.internal.Intrinsics.f(colorStrategy, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).L(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).L(colorStrategy);
                 case 2:
                     return;
             }
@@ -1150,16 +1150,16 @@ public final class TvConstructITS {
     }
 
     /** setStartIconVisibility(I)V */
-    public static void setStartIconVisibility(Object self, int arg1) throws Throwable {
+    public static void setStartIconVisibility(Object self, int visibility) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).k;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).startImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.p) o0).M(arg1);
+                    ((api.p4.StartAnimationImageWrapper) o0).M(visibility);
                 case 2:
                     return;
             }
@@ -1167,16 +1167,16 @@ public final class TvConstructITS {
     }
 
     /** setSwitchCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setSwitchCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setSwitchCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).m(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).m(enabled);
                 case 2:
                     return;
             }
@@ -1184,16 +1184,16 @@ public final class TvConstructITS {
     }
 
     /** setSwitchTalkback(I)V */
-    public static void setSwitchTalkback(Object self, int arg1) throws Throwable {
+    public static void setSwitchTalkback(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).n(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).n(resId);
                 case 2:
                     return;
             }
@@ -1201,16 +1201,16 @@ public final class TvConstructITS {
     }
 
     /** setSwitchTalkback(Ljava/lang/String;)V */
-    public static void setSwitchTalkback$2(Object self, Object arg1) throws Throwable {
+    public static void setSwitchTalkback2(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).o(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).o(text);
                 case 2:
                     return;
             }
@@ -1218,16 +1218,16 @@ public final class TvConstructITS {
     }
 
     /** setThumbTintListColorByAttribute(I)V */
-    public static void setThumbTintListColorByAttribute(Object self, int arg1) throws Throwable {
+    public static void setThumbTintListColorByAttribute(Object self, int attrId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).p(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).p(attrId);
                 case 2:
                     return;
             }
@@ -1235,16 +1235,16 @@ public final class TvConstructITS {
     }
 
     /** setTrackTintListColorByAttribute(I)V */
-    public static void setTrackTintListColorByAttribute(Object self, int arg1) throws Throwable {
+    public static void setTrackTintListColorByAttribute(Object self, int attrId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).q(arg1);
+                    ((api.m4.TvSwitchWrapper) o0).q(attrId);
                 case 2:
                     return;
             }
@@ -1258,10 +1258,10 @@ public final class TvConstructITS {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).m;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS) self).tvSwitchWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.m4.f) o0).toggle();
+                    ((api.m4.TvSwitchWrapper) o0).toggle();
                 case 2:
                     return;
             }

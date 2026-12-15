@@ -1,6 +1,6 @@
 package lowered.androidx.core.widget;
 
-/** androidx.core.widget.AutoSizeableTextView */
+/** AutoSizeableTextView.java (androidx.core.widget.AutoSizeableTextView) */
 public abstract class AutoSizeableTextView {
     public static boolean PLATFORM_SUPPORTS_AUTOSIZE;
 

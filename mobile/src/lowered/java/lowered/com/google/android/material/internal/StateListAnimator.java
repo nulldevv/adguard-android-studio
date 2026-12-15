@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.StateListAnimator */
+/** StateListAnimator.java (com.google.android.material.internal.StateListAnimator) */
 public final class StateListAnimator {
     /** Landroid/animation/Animator$AnimatorListener; */
     public Object animationListener;

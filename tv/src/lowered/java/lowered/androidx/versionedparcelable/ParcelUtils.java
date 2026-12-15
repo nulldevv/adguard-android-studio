@@ -1,6 +1,6 @@
 package lowered.androidx.versionedparcelable;
 
-/** androidx.versionedparcelable.ParcelUtils */
+/** ParcelUtils.java (androidx.versionedparcelable.ParcelUtils) */
 public final class ParcelUtils {
     public static final String INNER_BUNDLE_KEY = "a";
 

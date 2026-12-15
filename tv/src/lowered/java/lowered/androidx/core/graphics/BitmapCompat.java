@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.BitmapCompat */
+/** BitmapCompat.java (androidx.core.graphics.BitmapCompat) */
 public final class BitmapCompat {
 
     /** <init>()V */

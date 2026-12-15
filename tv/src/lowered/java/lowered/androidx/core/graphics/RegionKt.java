@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.RegionKt */
+/** Region.kt (androidx.core.graphics.RegionKt) */
 public final class RegionKt {
 
     /** and(Landroid/graphics/Region;Landroid/graphics/Rect;)Landroid/graphics/Region; */
@@ -14,7 +14,7 @@ public final class RegionKt {
     }
 
     /** and(Landroid/graphics/Region;Landroid/graphics/Region;)Landroid/graphics/Region; */
-    public static Object and$2(Object arg1, Object arg2) throws Throwable {
+    public static Object and2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.android.graphics.Region.$allocate();
         ((api.android.graphics.Region) o0).$init(arg1);
@@ -75,7 +75,7 @@ public final class RegionKt {
     }
 
     /** minus(Landroid/graphics/Region;Landroid/graphics/Region;)Landroid/graphics/Region; */
-    public static Object minus$2(Object arg1, Object arg2) throws Throwable {
+    public static Object minus2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.android.graphics.Region.$allocate();
         ((api.android.graphics.Region) o0).$init(arg1);
@@ -124,7 +124,7 @@ public final class RegionKt {
     }
 
     /** plus(Landroid/graphics/Region;Landroid/graphics/Region;)Landroid/graphics/Region; */
-    public static Object plus$2(Object arg1, Object arg2) throws Throwable {
+    public static Object plus2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.android.graphics.Region.$allocate();
         ((api.android.graphics.Region) o0).$init(arg1);
@@ -155,7 +155,7 @@ public final class RegionKt {
     }
 
     /** xor(Landroid/graphics/Region;Landroid/graphics/Region;)Landroid/graphics/Region; */
-    public static Object xor$2(Object arg1, Object arg2) throws Throwable {
+    public static Object xor2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.android.graphics.Region.$allocate();
         ((api.android.graphics.Region) o0).$init(arg1);

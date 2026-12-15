@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1 */
+/** WithLifecycleState.kt (androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) */
 public final class WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1 {
     /** Lt7/a; */
     public Object $block;
@@ -22,7 +22,7 @@ public final class WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$obser
     }
 
     /** onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V */
-    public static void onStateChanged(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onStateChanged(Object self, Object source, Object event) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -30,23 +30,23 @@ public final class WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$obser
             switch (block) {
                 case 0:
                     o0 = "source";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = "event";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.Companion;
+                    api.kotlin.jvm.internal.Intrinsics.g(source, o0);
+                    source = "event";
+                    api.kotlin.jvm.internal.Intrinsics.g(event, source);
+                    source = api.androidx.lifecycle.Lifecycle$Event.Companion;
                     o0 = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$state;
-                    arg1 = ((api.androidx.lifecycle.Lifecycle$Event$Companion) arg1).upTo(o0);
-                    if (arg2 != arg1) { block = 6; continue; }
+                    source = ((api.androidx.lifecycle.Lifecycle$Event$Companion) source).upTo(o0);
+                    if (event != source) { block = 6; continue; }
                 case 1:
-                    arg1 = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$this_suspendWithStateAtLeastUnchecked;
-                    ((api.androidx.lifecycle.Lifecycle) arg1).removeObserver(self);
-                    arg1 = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$co;
-                    arg2 = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$block;
+                    source = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$this_suspendWithStateAtLeastUnchecked;
+                    ((api.androidx.lifecycle.Lifecycle) source).removeObserver(self);
+                    source = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$co;
+                    event = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$block;
                 case 2:
                     try {
-                        o0 = api.e7.o.e;
-                        arg2 = ((api.t7.a) arg2).invoke();
-                        arg2 = api.e7.o.a(arg2);
+                        o0 = api.e7.Result$o.e;
+                        event = ((api.t7.Functions$a) event).invoke();
+                        event = api.e7.Result$o.a(event);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -54,26 +54,26 @@ public final class WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$obser
                 case 3:
                     block = 5; continue;
                 case 4:
-                    arg2 = caughtError;
-                    o0 = api.e7.o.e;
-                    arg2 = api.e7.p.a(arg2);
-                    arg2 = api.e7.o.a(arg2);
+                    event = caughtError;
+                    o0 = api.e7.Result$o.e;
+                    event = api.e7.Result$p.a(event);
+                    event = api.e7.Result$o.a(event);
                 case 5:
-                    ((api.j7.d) arg1).resumeWith(arg2);
+                    ((api.j7.Continuation$d) source).resumeWith(event);
                     block = 8; continue;
                 case 6:
-                    arg1 = api.androidx.lifecycle.Lifecycle$Event.ON_DESTROY;
-                    if (arg2 != arg1) { block = 8; continue; }
+                    source = api.androidx.lifecycle.Lifecycle$Event.ON_DESTROY;
+                    if (event != source) { block = 8; continue; }
                 case 7:
-                    arg1 = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$this_suspendWithStateAtLeastUnchecked;
-                    ((api.androidx.lifecycle.Lifecycle) arg1).removeObserver(self);
-                    arg1 = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$co;
-                    arg2 = api.e7.o.e;
-                    arg2 = api.androidx.lifecycle.LifecycleDestroyedException.$allocate();
-                    ((api.androidx.lifecycle.LifecycleDestroyedException) arg2).$init();
-                    arg2 = api.e7.p.a(arg2);
-                    arg2 = api.e7.o.a(arg2);
-                    ((api.j7.d) arg1).resumeWith(arg2);
+                    source = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$this_suspendWithStateAtLeastUnchecked;
+                    ((api.androidx.lifecycle.Lifecycle) source).removeObserver(self);
+                    source = ((api.androidx.lifecycle.WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1) self).$co;
+                    event = api.e7.Result$o.e;
+                    event = api.androidx.lifecycle.LifecycleDestroyedException.$allocate();
+                    ((api.androidx.lifecycle.LifecycleDestroyedException) event).$init();
+                    event = api.e7.Result$p.a(event);
+                    event = api.e7.Result$o.a(event);
+                    ((api.j7.Continuation$d) source).resumeWith(event);
                 case 8:
                     return;
             }

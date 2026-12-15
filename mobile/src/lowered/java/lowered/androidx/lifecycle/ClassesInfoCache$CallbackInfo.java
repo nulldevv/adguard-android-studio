@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ClassesInfoCache$CallbackInfo */
+/** ClassesInfoCache.java (androidx.lifecycle.ClassesInfoCache$CallbackInfo) */
 public final class ClassesInfoCache$CallbackInfo {
     /** Ljava/util/Map; */
     public Object mEventToHandlers;

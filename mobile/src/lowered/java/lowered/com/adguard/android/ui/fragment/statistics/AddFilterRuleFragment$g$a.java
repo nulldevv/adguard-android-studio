@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g$a */
+/** AddFilterRuleFragment.kt (com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g$a) */
 public final class AddFilterRuleFragment$g$a {
     /** [I */
     public static int[] a;
@@ -16,13 +16,13 @@ public final class AddFilterRuleFragment$g$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.I2.f$b.values();
+                    o0 = api.I2.AddFilterRuleViewModel$b.values();
                     i0 = java.lang.reflect.Array.getLength(o0);
                     o0 = new int[i0];
                     i1 = 1;
                 case 1:
                     try {
-                        o2 = api.I2.f$b.Empty;
+                        o2 = api.I2.AddFilterRuleViewModel$b.Empty;
                         i2 = ((api.java.lang.Enum) o2).ordinal();
                         ((int[]) o0)[i2] = i1;
                     } catch (caught.api.java.lang.NoSuchFieldError error) {
@@ -33,7 +33,7 @@ public final class AddFilterRuleFragment$g$a {
                     i2 = 2;
                 case 3:
                     try {
-                        o3 = api.I2.f$b.Duplicate;
+                        o3 = api.I2.AddFilterRuleViewModel$b.Duplicate;
                         i3 = ((api.java.lang.Enum) o3).ordinal();
                         ((int[]) o0)[i3] = i2;
                     } catch (caught.api.java.lang.NoSuchFieldError error) {
@@ -42,7 +42,7 @@ public final class AddFilterRuleFragment$g$a {
                     }
                 case 4:
                     try {
-                        o3 = api.I2.f$b.InvalidSyntax;
+                        o3 = api.I2.AddFilterRuleViewModel$b.InvalidSyntax;
                         i3 = ((api.java.lang.Enum) o3).ordinal();
                         i4 = 3;
                         ((int[]) o0)[i3] = i4;
@@ -52,12 +52,12 @@ public final class AddFilterRuleFragment$g$a {
                     }
                 case 5:
                     api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g$a.a = o0;
-                    o0 = api.T2.k.values();
+                    o0 = api.T2.RuleType.values();
                     i0 = java.lang.reflect.Array.getLength(o0);
                     o0 = new int[i0];
                 case 6:
                     try {
-                        o3 = api.T2.k.Block;
+                        o3 = api.T2.RuleType.Block;
                         i3 = ((api.java.lang.Enum) o3).ordinal();
                         ((int[]) o0)[i3] = i1;
                     } catch (caught.api.java.lang.NoSuchFieldError error) {
@@ -66,7 +66,7 @@ public final class AddFilterRuleFragment$g$a {
                     }
                 case 7:
                     try {
-                        o1 = api.T2.k.Whitelist;
+                        o1 = api.T2.RuleType.Whitelist;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         ((int[]) o0)[i1] = i2;
                     } catch (caught.api.java.lang.NoSuchFieldError error) {

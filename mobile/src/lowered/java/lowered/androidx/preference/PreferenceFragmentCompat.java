@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.PreferenceFragmentCompat */
+/** PreferenceFragmentCompat.java (androidx.preference.PreferenceFragmentCompat) */
 public abstract class PreferenceFragmentCompat {
     public static final String ARG_PREFERENCE_ROOT = "androidx.preference.PreferenceFragmentCompat.PREFERENCE_ROOT";
     public static final String DIALOG_FRAGMENT_TAG = "androidx.preference.PreferenceFragment.DIALOG";
@@ -665,7 +665,7 @@ public abstract class PreferenceFragmentCompat {
                 case 17:
                     o0 = "PreferenceFragment";
                     o2 = "onPreferenceStartFragment is not implemented in the parent activity - attempting to use a fallback implementation. You should implement this method so that you can configure the new fragment that will be displayed, and set a transition between the fragments.";
-                    api.io.sentry.android.core.w0.f(o0, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o2);
                     o0 = ((api.androidx.fragment.app.Fragment) self).getParentFragmentManager();
                     o2 = ((api.androidx.preference.Preference) arg1).getExtras();
                     o3 = ((api.androidx.fragment.app.FragmentManager) o0).getFragmentFactory();

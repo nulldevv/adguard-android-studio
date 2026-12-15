@@ -1,0 +1,24 @@
+package kotlinx.datetime.format;
+
+/** LocalTimeFormat.kt */
+@kotlin.Metadata(
+    k = 3,
+    mv = {1, 9, 0},
+    xi = 48
+)
+public final class MinuteDirective$WhenMappings {
+    private MinuteDirective$WhenMappings() {}
+
+    public static final int[] $EnumSwitchMapping$0;
+
+    static {
+        int[] indices = new int[Padding.values().length];
+
+        try {
+            indices[Padding.ZERO.ordinal()] = 1;
+        } catch (NoSuchFieldError noSuchFieldError) {
+        }
+
+        $EnumSwitchMapping$0 = indices;
+    }
+}

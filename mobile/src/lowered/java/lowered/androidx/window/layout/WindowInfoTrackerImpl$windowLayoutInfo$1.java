@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1 */
+/** WindowInfoTrackerImpl.kt (androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) */
 public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
     /** Landroid/app/Activity; */
     public Object $activity;
@@ -20,7 +20,7 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).this$0 = arg1;
         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).$activity = arg2;
         iA1 = 2;
-        ((api.l7.l) self).$init(iA1, arg3);
+        ((api.l7.ContinuationImpl$l) self).$init(iA1, arg3);
         return;
     }
 
@@ -34,8 +34,8 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
     public static void invokeSuspend$lambda$u002d0(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "info";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.R8.u) arg1).l(arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+        ((api.R8.Channel$u) arg1).l(arg2);
         return;
     }
 
@@ -54,15 +54,15 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1.class);
-        arg2 = api.e7.E.a;
+        arg2 = api.e7.Unit.a;
         arg1 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.S8.f.class);
-        arg2 = bridge.Runtime.cast(arg2, api.j7.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.S8.FlowCollector.class);
+        arg2 = bridge.Runtime.cast(arg2, api.j7.Continuation$d.class);
         arg1 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -87,14 +87,14 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
                     if (i1 != i2) { block = 7; continue; }
                 case 3:
                     o1 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$2;
-                    o1 = bridge.Runtime.cast(o1, api.R8.f.class);
+                    o1 = bridge.Runtime.cast(o1, api.R8.Channel$f.class);
                     o4 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$1;
                     o4 = bridge.Runtime.cast(o4, api.androidx.core.util.Consumer.class);
                     o5 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$0;
-                    o5 = bridge.Runtime.cast(o5, api.S8.f.class);
+                    o5 = bridge.Runtime.cast(o5, api.S8.FlowCollector.class);
                 case 4:
                     try {
-                        api.e7.p.b(arg1);
+                        api.e7.Result$p.b(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -112,14 +112,14 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
                     throw (Throwable) arg1;
                 case 8:
                     o1 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$2;
-                    o1 = bridge.Runtime.cast(o1, api.R8.f.class);
+                    o1 = bridge.Runtime.cast(o1, api.R8.Channel$f.class);
                     o4 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$1;
                     o4 = bridge.Runtime.cast(o4, api.androidx.core.util.Consumer.class);
                     o5 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$0;
-                    o5 = bridge.Runtime.cast(o5, api.S8.f.class);
+                    o5 = bridge.Runtime.cast(o5, api.S8.FlowCollector.class);
                 case 9:
                     try {
-                        api.e7.p.b(arg1);
+                        api.e7.Result$p.b(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -127,15 +127,15 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
                 case 10:
                     block = 16; continue;
                 case 11:
-                    api.e7.p.b(arg1);
+                    api.e7.Result$p.b(arg1);
                     arg1 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$0;
-                    arg1 = bridge.Runtime.cast(arg1, api.S8.f.class);
-                    o1 = api.R8.a.DROP_OLDEST;
+                    arg1 = bridge.Runtime.cast(arg1, api.S8.FlowCollector.class);
+                    o1 = api.R8.BufferOverflow.DROP_OLDEST;
                     i4 = 4;
                     i5 = 10;
                     i6 = 0;
                     o6 = null;
-                    o1 = api.R8.g.b(i5, o1, o6, i4, o6);
+                    o1 = api.R8.Channel$g.b(i5, o1, o6, i4, o6);
                     o4 = api.androidx.window.layout.e.$allocate();
                     ((api.androidx.window.layout.e) o4).$init(o1);
                     o5 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).this$0;
@@ -146,7 +146,7 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
                     ((api.androidx.window.layout.WindowBackend) o5).registerLayoutChangeCallback(o6, o7, o4);
                 case 12:
                     try {
-                        o1 = ((api.R8.t) o1).iterator();
+                        o1 = ((api.R8.Channel$t) o1).iterator();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -157,7 +157,7 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
                         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$1 = o4;
                         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$2 = o1;
                         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).label = i3;
-                        o5 = ((api.R8.f) o1).a(self);
+                        o5 = ((api.R8.Channel$f) o1).a(self);
                         if (o5 != o0) { block = 15; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -190,13 +190,13 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
                     }
                 case 17:
                     try {
-                        arg1 = ((api.R8.f) o1).next();
+                        arg1 = ((api.R8.Channel$f) o1).next();
                         arg1 = bridge.Runtime.cast(arg1, api.androidx.window.layout.WindowLayoutInfo.class);
                         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$0 = o5;
                         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$1 = o4;
                         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).L$2 = o1;
                         ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).label = i2;
-                        arg1 = ((api.S8.f) o5).emit(arg1, self);
+                        arg1 = ((api.S8.FlowCollector) o5).emit(arg1, self);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -209,7 +209,7 @@ public final class WindowInfoTrackerImpl$windowLayoutInfo$1 {
                     arg1 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).this$0;
                     arg1 = api.androidx.window.layout.WindowInfoTrackerImpl.access$getWindowBackend$p(arg1);
                     ((api.androidx.window.layout.WindowBackend) arg1).unregisterLayoutChangeCallback(o4);
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
                 case 21:
                     o0 = ((api.androidx.window.layout.WindowInfoTrackerImpl$windowLayoutInfo$1) self).this$0;

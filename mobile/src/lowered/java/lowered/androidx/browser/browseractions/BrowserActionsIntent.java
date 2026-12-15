@@ -1,6 +1,6 @@
 package lowered.androidx.browser.browseractions;
 
-/** androidx.browser.browseractions.BrowserActionsIntent */
+/** BrowserActionsIntent.java (androidx.browser.browseractions.BrowserActionsIntent) */
 public final class BrowserActionsIntent {
     public static final String ACTION_BROWSER_ACTIONS_OPEN = "androidx.browser.browseractions.browser_action_open";
     public static final String EXTRA_APP_ID = "androidx.browser.browseractions.APP_ID";

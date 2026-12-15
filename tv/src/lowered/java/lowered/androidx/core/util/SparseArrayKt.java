@@ -1,6 +1,6 @@
 package lowered.androidx.core.util;
 
-/** androidx.core.util.SparseArrayKt */
+/** SparseArray.kt (androidx.core.util.SparseArrayKt) */
 public final class SparseArrayKt {
 
     /** contains(Landroid/util/SparseArray;I)Z */
@@ -119,7 +119,7 @@ public final class SparseArrayKt {
                     arg1 = ((api.android.util.SparseArray) arg1).get(arg2);
                     if (arg1 != null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.B6.a) arg3).invoke();
+                    arg1 = ((api.B6.Functions$a) arg3).invoke();
                 case 2:
                     return arg1;
             }
@@ -234,7 +234,7 @@ public final class SparseArrayKt {
                     if (arg2 < 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.android.util.SparseArray) arg1).valueAt(arg2);
-                    iA2 = api.kotlin.jvm.internal.p.a(arg3, o0);
+                    iA2 = api.kotlin.jvm.internal.Intrinsics.a(arg3, o0);
                     if (iA2 == 0) { block = 3; continue; }
                 case 2:
                     ((api.android.util.SparseArray) arg1).removeAt(arg2);

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.JSR310DateTimeDeserializerBase */
+/** JSR310DateTimeDeserializerBase.java (com.fasterxml.jackson.datatype.jsr310.deser.JSR310DateTimeDeserializerBase) */
 public abstract class JSR310DateTimeDeserializerBase {
     /** Ljava/time/format/DateTimeFormatter; */
     public Object _formatter;

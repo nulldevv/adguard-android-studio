@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.SimpleMixInResolver */
+/** SimpleMixInResolver.java (com.fasterxml.jackson.databind.introspect.SimpleMixInResolver) */
 public final class SimpleMixInResolver {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/Map; */

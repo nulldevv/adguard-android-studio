@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsonschema;
 
-/** com.fasterxml.jackson.databind.jsonschema.JsonSchema */
+/** JsonSchema.java (com.fasterxml.jackson.databind.jsonschema.JsonSchema) */
 public final class JsonSchema {
     /** Lcom/fasterxml/jackson/databind/node/ObjectNode; */
     public Object schema;

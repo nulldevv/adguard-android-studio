@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.DateSerializer */
+/** DateSerializer.java (com.fasterxml.jackson.databind.ser.std.DateSerializer) */
 public final class DateSerializer {
     /** Lcom/fasterxml/jackson/databind/ser/std/DateSerializer; */
     public static Object instance;

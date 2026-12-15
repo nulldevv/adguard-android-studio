@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.LocationRequestCompat */
+/** LocationRequestCompat.java (androidx.core.location.LocationRequestCompat) */
 public final class LocationRequestCompat {
     public static final long IMPLICIT_MIN_UPDATE_INTERVAL = -1L;
     public static final long PASSIVE_INTERVAL = 9223372036854775807L;

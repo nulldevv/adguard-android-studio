@@ -1,6 +1,6 @@
 package lowered.androidx.annotation;
 
-/** androidx.annotation.Dimension */
+/** Dimension.kt (androidx.annotation.Dimension) */
 public abstract class Dimension {
     /** Landroidx/annotation/Dimension$Companion; */
     public static Object Companion;
@@ -9,7 +9,7 @@ public abstract class Dimension {
     public static final int SP = 2;
 
     /** unit()I */
-    public abstract int unit();
+    public abstract int getUnit();
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {

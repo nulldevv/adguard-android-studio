@@ -1,6 +1,6 @@
 package lowered.androidx.drawerlayout.widget;
 
-/** androidx.drawerlayout.widget.DrawerLayout */
+/** DrawerLayout.java (androidx.drawerlayout.widget.DrawerLayout) */
 public final class DrawerLayout {
     public static final String ACCESSIBILITY_CLASS_NAME = "androidx.drawerlayout.widget.DrawerLayout";
     public static final boolean ALLOW_EDGE_LOCK = false;

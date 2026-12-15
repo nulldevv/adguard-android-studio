@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.ExtensionEditorFragment$n */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.preferences.ExtensionEditorFragment$n) */
 public final class ExtensionEditorFragment$n {
     /** Lt7/a; */
     public Object e;
@@ -14,7 +14,7 @@ public final class ExtensionEditorFragment$n {
         ((api.com.adguard.android.ui.fragment.preferences.ExtensionEditorFragment$n) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -29,7 +29,7 @@ public final class ExtensionEditorFragment$n {
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionEditorFragment$n) self).e;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.t7.a) o0).invoke();
+                    o0 = ((api.t7.Functions$a) o0).invoke();
                     o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.viewmodel.CreationExtras.class);
                     if (o0 != null) { block = 8; continue; }
                 case 2:

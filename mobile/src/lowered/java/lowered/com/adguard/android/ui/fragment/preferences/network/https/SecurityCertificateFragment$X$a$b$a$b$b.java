@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b */
+/** SecurityCertificateFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) */
 public final class SecurityCertificateFragment$X$a$b$a$b$b {
     /** Lkotlin/jvm/internal/D; */
     public Object e;
@@ -25,7 +25,7 @@ public final class SecurityCertificateFragment$X$a$b$a$b$b {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).n = arg7;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -33,7 +33,7 @@ public final class SecurityCertificateFragment$X$a$b$a$b$b {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -47,23 +47,23 @@ public final class SecurityCertificateFragment$X$a$b$a$b$b {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).e;
                     i1 = 1;
-                    ((api.kotlin.jvm.internal.D) o0).e = i1;
+                    ((api.kotlin.jvm.internal.Ref$D) o0).e = i1;
                     i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).i;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).j;
                     i1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).k;
-                    ((api.y4.p) o0).e(i1);
+                    ((api.y4.SceneDialog$p) o0).e(i1);
                     block = 6; continue;
                 case 2:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).l;
-                    i0 = ((api.kotlin.jvm.internal.D) o0).e;
+                    i0 = ((api.kotlin.jvm.internal.Ref$D) o0).e;
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).j;
                     i1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).m;
                 case 4:
-                    ((api.y4.p) o0).e(i1);
+                    ((api.y4.SceneDialog$p) o0).e(i1);
                     block = 6; continue;
                 case 5:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$b$b) self).j;

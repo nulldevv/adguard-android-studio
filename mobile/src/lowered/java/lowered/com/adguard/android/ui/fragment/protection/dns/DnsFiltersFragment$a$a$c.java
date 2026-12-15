@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$a$a$c */
+/** DnsFiltersFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$a$a$c) */
 public final class DnsFiltersFragment$a$a$c {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructITI; */
     public Object e;
@@ -11,7 +11,7 @@ public final class DnsFiltersFragment$a$a$c {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$a$a$c) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class DnsFiltersFragment$a$a$c {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$a$a$c) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -27,13 +27,13 @@ public final class DnsFiltersFragment$a$a$c {
     public static void invoke$2(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
-        o0 = api.a5.h.$allocate();
+        o0 = api.a5.Snack$h.$allocate();
         o1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$a$a$c) self).e;
-        ((api.a5.h) o0).$init(o1);
+        ((api.a5.Snack$h) o0).$init(o1);
         i1 = api.e.l.zf;
-        o0 = ((api.a5.b) o0).r(i1);
-        o0 = bridge.Runtime.cast(o0, api.a5.h.class);
-        ((api.a5.b) o0).y();
+        o0 = ((api.a5.AbstractSnackBuilder) o0).r(i1);
+        o0 = bridge.Runtime.cast(o0, api.a5.Snack$h.class);
+        ((api.a5.AbstractSnackBuilder) o0).y();
         return;
     }
 }

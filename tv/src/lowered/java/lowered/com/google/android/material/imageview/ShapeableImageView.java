@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.imageview;
 
-/** com.google.android.material.imageview.ShapeableImageView */
+/** ShapeableImageView.java (com.google.android.material.imageview.ShapeableImageView) */
 public final class ShapeableImageView {
     public static final int DEF_STYLE_RES = 0;
     public static final int UNDEFINED_PADDING = -2147483648;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.AbstractDeserializer */
+/** AbstractDeserializer.java (com.fasterxml.jackson.databind.deser.AbstractDeserializer) */
 public final class AbstractDeserializer {
     public static final long serialVersionUID = 1L;
     public boolean _acceptBoolean;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotatedConstructor */
+/** AnnotatedConstructor.java (com.fasterxml.jackson.databind.introspect.AnnotatedConstructor) */
 public final class AnnotatedConstructor {
     public static final long serialVersionUID = 1L;
     /** Ljava/lang/reflect/Constructor; */

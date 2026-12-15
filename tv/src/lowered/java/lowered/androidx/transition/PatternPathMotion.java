@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.PatternPathMotion */
+/** PatternPathMotion.java (androidx.transition.PatternPathMotion) */
 public final class PatternPathMotion {
     /** Landroid/graphics/Path; */
     public Object mOriginalPatternPath;

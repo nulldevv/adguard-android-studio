@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavType */
+/** NavType.kt (androidx.navigation.NavType) */
 public abstract class NavType {
     /** Landroidx/navigation/NavType; */
     public static Object BoolArrayType;
@@ -30,13 +30,13 @@ public abstract class NavType {
     public String name;
 
     /** get(Landroid/os/Bundle;Ljava/lang/String;)Ljava/lang/Object; */
-    public abstract Object get(Object arg1, String arg2);
+    public abstract Object get(Object bundle, String key);
 
     /** parseValue(Ljava/lang/String;)Ljava/lang/Object; */
-    public abstract Object parseValue$(String arg1);
+    public abstract Object parseValue2(String value);
 
     /** put(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Object;)V */
-    public abstract void put(Object arg1, String arg2, Object arg3);
+    public abstract void put(Object bundle, String key, Object value);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -84,10 +84,10 @@ public abstract class NavType {
     }
 
     /** <init>(Z)V */
-    public static void initialize(Object self, int arg1) throws Throwable {
+    public static void initialize(Object self, int isNullableAllowed) throws Throwable {
         Object oA1 = null;
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavType) self).isNullableAllowed = arg1;
+        ((api.androidx.navigation.NavType) self).isNullableAllowed = isNullableAllowed;
         oA1 = "nav_type";
         ((api.androidx.navigation.NavType) self).name = oA1;
         return;
@@ -132,21 +132,21 @@ public abstract class NavType {
     }
 
     /** parseAndPut(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object; */
-    public static Object parseAndPut(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object parseAndPut(Object self, Object bundle, Object key, Object value) throws Throwable {
         Object o0 = null;
         o0 = "bundle";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(bundle, o0);
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
-        arg3 = ((api.androidx.navigation.NavType) self).parseValue(arg3);
-        ((api.androidx.navigation.NavType) self).put(arg1, arg2, arg3);
-        return arg3;
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+        value = ((api.androidx.navigation.NavType) self).parseValue(value);
+        ((api.androidx.navigation.NavType) self).put(bundle, key, value);
+        return value;
     }
 
     /** parseAndPut(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object; */
-    public static Object parseAndPut$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static Object parseAndPut2(Object self, Object arg1, Object key, Object arg3, Object previousValue) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -154,40 +154,40 @@ public abstract class NavType {
             switch (block) {
                 case 0:
                     o0 = "bundle";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.android.os.BaseBundle) arg1).containsKey(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
+                    i0 = ((api.android.os.BaseBundle) arg1).containsKey(key);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     if (arg3 == null) { block = 3; continue; }
                 case 2:
-                    arg3 = ((api.androidx.navigation.NavType) self).parseValue(arg3, arg4);
-                    ((api.androidx.navigation.NavType) self).put(arg1, arg2, arg3);
+                    arg3 = ((api.androidx.navigation.NavType) self).parseValue(arg3, previousValue);
+                    ((api.androidx.navigation.NavType) self).put(arg1, key, arg3);
                     return arg3;
                 case 3:
-                    return arg4;
+                    return previousValue;
                 case 4:
                     arg1 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg2 = "There is no previous value in this bundle.";
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(arg2);
+                    key = "There is no previous value in this bundle.";
+                    ((api.java.lang.IllegalArgumentException) arg1).$init(key);
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** parseValue(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object; */
-    public static Object parseValue(Object self, Object arg1, Object arg2) throws Throwable {
-        arg2 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
-        arg1 = ((api.androidx.navigation.NavType) self).parseValue(arg1);
-        return arg1;
+    public static Object parseValue(Object self, Object value, Object previousValue) throws Throwable {
+        previousValue = "value";
+        api.kotlin.jvm.internal.Intrinsics.f(value, previousValue);
+        value = ((api.androidx.navigation.NavType) self).parseValue(value);
+        return value;
     }
 
     /** serializeAsValue(Ljava/lang/Object;)Ljava/lang/String; */
-    public static Object serializeAsValue(Object self, Object arg1) throws Throwable {
-        arg1 = api.java.lang.String.valueOf(arg1);
-        return arg1;
+    public static Object serializeAsValue(Object self, Object value) throws Throwable {
+        value = api.java.lang.String.valueOf(value);
+        return value;
     }
 
     /** toString()Ljava/lang/String; */

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.proxy;
 
-/** com.adguard.android.ui.fragment.preferences.network.proxy.ProxyFragment$d */
+/** ProxyFragment.kt (com.adguard.android.ui.fragment.preferences.network.proxy.ProxyFragment$d) */
 public final class ProxyFragment$d {
     /** Lcom/adguard/android/ui/fragment/preferences/network/proxy/ProxyFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class ProxyFragment$d {
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyFragment$d) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class ProxyFragment$d {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyFragment$d) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 

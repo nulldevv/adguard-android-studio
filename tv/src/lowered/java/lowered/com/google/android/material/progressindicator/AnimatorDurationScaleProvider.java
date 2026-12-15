@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.progressindicator;
 
-/** com.google.android.material.progressindicator.AnimatorDurationScaleProvider */
+/** AnimatorDurationScaleProvider.java (com.google.android.material.progressindicator.AnimatorDurationScaleProvider) */
 public final class AnimatorDurationScaleProvider {
     public static float defaultSystemAnimatorDurationScale;
 

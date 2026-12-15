@@ -1,22 +1,22 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.tv;
 
-/** com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton */
+/** TvProgressButton.kt (com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) */
 public final class TvProgressButton {
     /** Landroid/widget/FrameLayout; */
-    public Object e;
+    public Object progressButton;
     /** Landroid/widget/TextView; */
-    public Object i;
+    public Object textView;
     /** Landroid/widget/ProgressBar; */
-    public Object j;
+    public Object progressBar;
     /** Landroid/content/res/ColorStateList; */
-    public Object k;
+    public Object textColor;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -32,36 +32,36 @@ public final class TvProgressButton {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.android.widget.FrameLayout) self).$init(arg1, arg2, arg3);
-        arg1 = api.android.view.LayoutInflater.from(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.android.widget.FrameLayout) self).$init(context, attrs, defStyleAttr);
+        context = api.android.view.LayoutInflater.from(context);
         i0 = api.l2.f.o;
         i1 = 1;
-        ((api.android.view.LayoutInflater) arg1).inflate(i0, self, i1);
-        arg1 = ((api.android.view.View) self).getRootView();
+        ((api.android.view.LayoutInflater) context).inflate(i0, self, i1);
+        context = ((api.android.view.View) self).getRootView();
         i0 = api.l2.e.P;
-        arg1 = ((api.android.view.View) arg1).findViewById(i0);
+        context = ((api.android.view.View) context).findViewById(i0);
         o0 = "findViewById(...)";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.android.widget.FrameLayout.class);
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).e = arg1;
-        arg1 = ((api.android.view.View) self).getRootView();
+        api.kotlin.jvm.internal.Intrinsics.e(context, o0);
+        context = bridge.Runtime.cast(context, api.android.widget.FrameLayout.class);
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).progressButton = context;
+        context = ((api.android.view.View) self).getRootView();
         i1 = api.l2.e.f;
-        arg1 = ((api.android.view.View) arg1).findViewById(i1);
-        api.kotlin.jvm.internal.p.e(arg1, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.android.widget.TextView.class);
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).i = arg1;
-        arg1 = ((api.android.view.View) self).getRootView();
+        context = ((api.android.view.View) context).findViewById(i1);
+        api.kotlin.jvm.internal.Intrinsics.e(context, o0);
+        context = bridge.Runtime.cast(context, api.android.widget.TextView.class);
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textView = context;
+        context = ((api.android.view.View) self).getRootView();
         i1 = api.l2.e.N;
-        arg1 = ((api.android.view.View) arg1).findViewById(i1);
-        api.kotlin.jvm.internal.p.e(arg1, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.android.widget.ProgressBar.class);
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).j = arg1;
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).i(arg2, arg3, arg4);
+        context = ((api.android.view.View) context).findViewById(i1);
+        api.kotlin.jvm.internal.Intrinsics.e(context, o0);
+        context = bridge.Runtime.cast(context, api.android.widget.ProgressBar.class);
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).progressBar = context;
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).i(attrs, defStyleAttr, defStyleRes);
         return;
     }
 
@@ -110,31 +110,31 @@ public final class TvProgressButton {
 
     /** c(Lcom/adguard/mobile/multikit/common/ui/view/tv/TvProgressButton;)Landroid/widget/ProgressBar; */
     public static Object c(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).j;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).progressBar;
         return arg1;
     }
 
     /** d(Lcom/adguard/mobile/multikit/common/ui/view/tv/TvProgressButton;)Landroid/widget/FrameLayout; */
     public static Object d(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).e;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).progressButton;
         return arg1;
     }
 
     /** e(Lcom/adguard/mobile/multikit/common/ui/view/tv/TvProgressButton;)Landroid/content/res/ColorStateList; */
     public static Object e(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).k;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).textColor;
         return arg1;
     }
 
     /** f(Lcom/adguard/mobile/multikit/common/ui/view/tv/TvProgressButton;)Landroid/widget/TextView; */
     public static Object f(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).i;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).textView;
         return arg1;
     }
 
     /** g(Lcom/adguard/mobile/multikit/common/ui/view/tv/TvProgressButton;Landroid/content/res/ColorStateList;)V */
     public static void g(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).k = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).textColor = arg2;
         return;
     }
 
@@ -144,18 +144,18 @@ public final class TvProgressButton {
         int i0 = 0, i2 = 0, i3 = 0, i8 = 0, i9 = 0, i10 = 0;
         long l4 = 0L, l6 = 0L;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i0 = 0;
         o0 = null;
         ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).setEnabled(i0);
         ((api.android.view.View) arg1).setClickable(i0);
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).j;
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).progressBar;
         i2 = 0;
         o2 = null;
         ((api.android.view.View) o1).setAlpha(Float.intBitsToFloat(i2));
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).j;
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).progressBar;
         ((api.android.view.View) o1).setVisibility(i0);
-        o2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).j;
+        o2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).progressBar;
         i9 = 30;
         i10 = 0;
         o10 = null;
@@ -165,7 +165,7 @@ public final class TvProgressButton {
         l6 = 0L;
         i8 = 0;
         o8 = null;
-        api.d4.a.g(o2, i3, l4, l6, o8, i9, o10);
+        api.d4.Animation.g(o2, i3, l4, l6, o8, i9, o10);
         return;
     }
 
@@ -175,11 +175,11 @@ public final class TvProgressButton {
         int i0 = 0, i2 = 0, i7 = 0, i8 = 0, i9 = 0;
         long l3 = 0L, l5 = 0L;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i0 = 1;
         ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).setEnabled(i0);
         ((api.android.view.View) arg1).setClickable(i0);
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).j;
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).progressBar;
         i8 = 30;
         i9 = 0;
         o9 = null;
@@ -189,12 +189,12 @@ public final class TvProgressButton {
         l5 = 0L;
         i7 = 0;
         o7 = null;
-        api.d4.a.k(o1, i2, l3, l5, o7, i8, o9);
+        api.d4.Animation.k(o1, i2, l3, l5, o7, i8, o9);
         return;
     }
 
     /** h(ZZ)V */
-    public static void h(Object self, int arg1, int arg2) throws Throwable {
+    public static void h(Object self, int gainFocus, int isEnabled) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA1 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -213,24 +213,24 @@ public final class TvProgressButton {
                     o0 = new api.java.lang.Integer[] {(api.java.lang.Integer) o0, (api.java.lang.Integer) o2};
                     o0 = api.n6.q.p(o0);
                     o0 = api.n6.q.Y0(o0);
-                    if (arg1 == 0) { block = 3; continue; }
+                    if (gainFocus == 0) { block = 3; continue; }
                 case 1:
-                    if (arg2 == 0) { block = 3; continue; }
+                    if (isEnabled == 0) { block = 3; continue; }
                 case 2:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).i;
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).k;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textView;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textColor;
                     ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).j(oA1, oA2, o1);
                     block = 6; continue;
                 case 3:
-                    if (arg1 == 0) { block = 5; continue; }
+                    if (gainFocus == 0) { block = 5; continue; }
                 case 4:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).i;
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).k;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textView;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textColor;
                     ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).j(oA1, oA2, o0);
                     block = 6; continue;
                 case 5:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).i;
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).k;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textView;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textColor;
                     ((api.android.widget.TextView) oA1).setTextColor(oA2);
                 case 6:
                     return;
@@ -239,21 +239,21 @@ public final class TvProgressButton {
     }
 
     /** i(Landroid/util/AttributeSet;II)V */
-    public static void i(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void i(Object self, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o5 = null;
         int i3 = 0, i4 = 0;
         o0 = ((api.android.view.View) self).getContext();
         o1 = "getContext(...)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         o2 = api.l2.i.O6;
         o1 = "TvProgressButton";
-        api.kotlin.jvm.internal.p.e(o2, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o2, o1);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton$a.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton$a) o5).$init(self);
-        o1 = arg1;
-        i3 = arg2;
-        i4 = arg3;
-        api.B2.j.c(o0, o1, o2, i3, i4, o5);
+        o1 = attrs;
+        i3 = defStyleAttr;
+        i4 = defStyleRes;
+        api.B2.ResourceExtensions.c(o0, o1, o2, i3, i4, o5);
         return;
     }
 
@@ -317,21 +317,21 @@ public final class TvProgressButton {
     }
 
     /** onFocusChanged(ZILandroid/graphics/Rect;)V */
-    public static void onFocusChanged(Object self, int arg1, int arg2, Object arg3) throws Throwable {
-        ((api.android.view.View) self).$parent$onFocusChanged(arg1, arg2, arg3);
-        arg2 = ((api.android.view.View) self).isEnabled();
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).h(arg1, arg2);
+    public static void onFocusChanged(Object self, int gainFocus, int direction, Object previouslyFocusedRect) throws Throwable {
+        ((api.android.view.View) self).$parent$onFocusChanged(gainFocus, direction, previouslyFocusedRect);
+        direction = ((api.android.view.View) self).isEnabled();
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).h(gainFocus, direction);
         return;
     }
 
     /** setEnabled(Z)V */
-    public static void setEnabled(Object self, int arg1) throws Throwable {
+    public static void setEnabled(Object self, int enabled) throws Throwable {
         Object o0 = null;
-        ((api.android.view.View) self).$parent$setEnabled(arg1);
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).j;
-        ((api.android.view.View) o0).setEnabled(arg1);
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).i;
-        ((api.android.widget.TextView) o0).setEnabled(arg1);
+        ((api.android.view.View) self).$parent$setEnabled(enabled);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).progressBar;
+        ((api.android.view.View) o0).setEnabled(enabled);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) self).textView;
+        ((api.android.widget.TextView) o0).setEnabled(enabled);
         return;
     }
 }

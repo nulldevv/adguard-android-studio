@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service;
 
-/** com.adguard.android.service.SamsungPayService$c */
+/** SamsungPayService.kt (com.adguard.android.service.SamsungPayService$c) */
 public final class SamsungPayService$c {
     /** Lcom/adguard/android/service/SamsungPayService; */
     public Object e;
@@ -14,7 +14,7 @@ public final class SamsungPayService$c {
         ((api.com.adguard.android.service.SamsungPayService$c) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class SamsungPayService$c {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.service.SamsungPayService$c) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -61,7 +61,7 @@ public final class SamsungPayService$c {
                     try {
                         o2 = api.com.adguard.android.service.SamsungPayService$b.n(o3);
                         o3 = "SamsungPayService is not started, do nothing";
-                        ((api.F2.a) o2).info(o3);
+                        ((api.F2.AsyncLoggerDecorator) o2).info(o3);
                         ((api.android.app.Service) o1).stopSelf();
                         block = 10; continue;
                     } catch (Throwable error) {
@@ -100,7 +100,7 @@ public final class SamsungPayService$c {
                         i5 = 1;
                         i6 = 0;
                         o6 = null;
-                        api.N0.h$a.a(o3, o6, i5, o6);
+                        api.N0.ProtectionStarter$a.a(o3, o6, i5, o6);
                         api.com.adguard.android.service.SamsungPayService.e(o1, o2);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -111,14 +111,14 @@ public final class SamsungPayService$c {
                 case 9:
                     try {
                         o2 = "Error occurred while method running safe with sync";
-                        ((api.F2.n) o4).error(o2, o1);
+                        ((api.F2.Logger) o4).error(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
                     }
                 case 10:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;

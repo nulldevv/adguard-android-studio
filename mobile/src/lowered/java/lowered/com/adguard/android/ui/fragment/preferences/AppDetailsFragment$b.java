@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b */
+/** AppDetailsFragment.kt (com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) */
 public final class AppDetailsFragment$b {
     /** Lcom/adguard/android/ui/fragment/preferences/AppDetailsFragment; */
     public Object e;
@@ -80,7 +80,7 @@ public final class AppDetailsFragment$b {
         o1 = arg18;
         ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).y = o1;
         i1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i1);
         return;
     }
 
@@ -93,11 +93,11 @@ public final class AppDetailsFragment$b {
     /** c(Lcom/adguard/android/ui/fragment/preferences/AppDetailsFragment;LI2/i$e;Landroid/view/View;)V */
     public static void c(Object arg1, Object arg2, Object arg3) throws Throwable {
         arg3 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
         arg3 = "$configuration";
-        api.kotlin.jvm.internal.p.g(arg2, arg3);
-        arg2 = bridge.Runtime.cast(arg2, api.I2.i$e$b.class);
-        arg2 = ((api.I2.i$e$b) arg2).n();
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
+        arg2 = bridge.Runtime.cast(arg2, api.I2.AppDetailsViewModel$e$b.class);
+        arg2 = ((api.I2.AppDetailsViewModel$e$b) arg2).n();
         api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.K(arg1, arg2);
         return;
     }
@@ -115,9 +115,9 @@ public final class AppDetailsFragment$b {
                     i2 = 1;
                     i3 = 3;
                     o4 = "configuration";
-                    api.kotlin.jvm.internal.p.g(o1, o4);
-                    o4 = api.I2.i$e$a.a;
-                    i4 = api.kotlin.jvm.internal.p.b(o1, o4);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o4);
+                    o4 = api.I2.AppDetailsViewModel$e$a.a;
+                    i4 = api.kotlin.jvm.internal.Intrinsics.b(o1, o4);
                     i5 = 0;
                     o5 = null;
                     i6 = 0;
@@ -125,16 +125,16 @@ public final class AppDetailsFragment$b {
                     if (i4 == 0) { block = 2; continue; }
                 case 1:
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
-                    api.com.adguard.mobile.multikit.common.ui.extension.i.b(o1, i5, o6, i3, o6);
+                    api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.b(o1, i5, o6, i3, o6);
                     return;
                 case 2:
-                    i4 = (o1 instanceof api.I2.i$e$b ? 1 : 0);
+                    i4 = (o1 instanceof api.I2.AppDetailsViewModel$e$b ? 1 : 0);
                     if (i4 == 0) { block = 50; continue; }
                 case 3:
                     o4 = o1;
-                    o4 = bridge.Runtime.cast(o4, api.I2.i$e$b.class);
-                    o7 = ((api.I2.i$e$b) o4).k();
-                    i8 = (o7 instanceof api.I2.i$f$a ? 1 : 0);
+                    o4 = bridge.Runtime.cast(o4, api.I2.AppDetailsViewModel$e$b.class);
+                    o7 = ((api.I2.AppDetailsViewModel$e$b) o4).k();
+                    i8 = (o7 instanceof api.I2.AppDetailsViewModel$f$a ? 1 : 0);
                     o9 = "$httpsFiltering";
                     i10 = 63;
                     o11 = "getContext(...)";
@@ -142,11 +142,11 @@ public final class AppDetailsFragment$b {
                 case 4:
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).i;
                     o7 = ((api.android.view.View) o7).getContext();
-                    api.kotlin.jvm.internal.p.f(o7, o11);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o11);
                     i8 = api.e.l.Hh;
-                    o12 = ((api.I2.i$e$b) o4).k();
-                    o12 = bridge.Runtime.cast(o12, api.I2.i$f$a.class);
-                    o12 = ((api.I2.i$f$a) o12).a();
+                    o12 = ((api.I2.AppDetailsViewModel$e$b) o4).k();
+                    o12 = bridge.Runtime.cast(o12, api.I2.AppDetailsViewModel$f$a.class);
+                    o12 = ((api.I2.AppDetailsViewModel$f$a) o12).a();
                     o12 = new api.java.lang.Object[] {(api.java.lang.Object) o12};
                     if (i8 != 0) { block = 6; continue; }
                 case 5:
@@ -158,44 +158,44 @@ public final class AppDetailsFragment$b {
                     o7 = api.androidx.core.text.HtmlCompat.fromHtml(o7, i10);
                 case 7:
                     o8 = api.android.text.method.LinkMovementMethod.getInstance();
-                    o7 = api.e7.t.a(o7, o8);
+                    o7 = api.e7.Tuples$t.a(o7, o8);
                 case 8:
                     o19 = o7;
                     block = 22; continue;
                 case 9:
-                    i8 = (o7 instanceof api.I2.i$f$b ? 1 : 0);
+                    i8 = (o7 instanceof api.I2.AppDetailsViewModel$f$b ? 1 : 0);
                     if (i8 == 0) { block = 11; continue; }
                 case 10:
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     i8 = api.e.l.Ih;
                     o7 = ((api.androidx.fragment.app.Fragment) o7).getString(i8);
-                    o7 = api.e7.t.a(o7, o6);
+                    o7 = api.e7.Tuples$t.a(o7, o6);
                     block = 8; continue;
                 case 11:
-                    i8 = (o7 instanceof api.I2.i$f$c ? 1 : 0);
+                    i8 = (o7 instanceof api.I2.AppDetailsViewModel$f$c ? 1 : 0);
                     if (i8 == 0) { block = 13; continue; }
                 case 12:
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     i8 = api.e.l.Lh;
                     o7 = ((api.androidx.fragment.app.Fragment) o7).getString(i8);
-                    o7 = api.e7.t.a(o7, o6);
+                    o7 = api.e7.Tuples$t.a(o7, o6);
                     block = 8; continue;
                 case 13:
-                    i8 = (o7 instanceof api.I2.i$f$d ? 1 : 0);
+                    i8 = (o7 instanceof api.I2.AppDetailsViewModel$f$d ? 1 : 0);
                     if (i8 == 0) { block = 15; continue; }
                 case 14:
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     i8 = api.e.l.Jh;
                     o7 = ((api.androidx.fragment.app.Fragment) o7).getString(i8);
-                    o7 = api.e7.t.a(o7, o6);
+                    o7 = api.e7.Tuples$t.a(o7, o6);
                     block = 8; continue;
                 case 15:
-                    i8 = (o7 instanceof api.I2.i$f$e ? 1 : 0);
+                    i8 = (o7 instanceof api.I2.AppDetailsViewModel$f$e ? 1 : 0);
                     if (i8 == 0) { block = 20; continue; }
                 case 16:
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).i;
                     o7 = ((api.android.view.View) o7).getContext();
-                    api.kotlin.jvm.internal.p.f(o7, o11);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o11);
                     i8 = api.e.l.Kh;
                     o12 = "install_ca";
                     o13 = new api.java.lang.Object[] {(api.java.lang.Object) o12};
@@ -208,31 +208,31 @@ public final class AppDetailsFragment$b {
                     o7 = ((api.android.content.Context) o7).getString(i8, o13);
                     o7 = api.androidx.core.text.HtmlCompat.fromHtml(o7, i10);
                 case 19:
-                    o8 = api.j5.b.$allocate();
+                    o8 = api.j5.CustomizableLinkMovementMethod.$allocate();
                     o13 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).j;
-                    api.kotlin.jvm.internal.p.f(o13, o9);
+                    api.kotlin.jvm.internal.Intrinsics.f(o13, o9);
                     o14 = api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b$c.$allocate();
                     o15 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b$c) o14).$init(o15);
-                    o12 = api.e7.t.a(o12, o14);
-                    o12 = new api.e7.n[] {(api.e7.n) o12};
-                    ((api.j5.b) o8).$init(o13, o12);
-                    o7 = api.e7.t.a(o7, o8);
+                    o12 = api.e7.Tuples$t.a(o12, o14);
+                    o12 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o12};
+                    ((api.j5.CustomizableLinkMovementMethod) o8).$init(o13, o12);
+                    o7 = api.e7.Tuples$t.a(o7, o8);
                     block = 8; continue;
                 case 20:
                     if (o7 != null) { block = 49; continue; }
                 case 21:
                     o19 = o6;
                 case 22:
-                    o7 = ((api.I2.i$e$b) o4).a();
-                    o8 = api.I2.i$b$a.a;
-                    i8 = api.kotlin.jvm.internal.p.b(o7, o8);
+                    o7 = ((api.I2.AppDetailsViewModel$e$b) o4).a();
+                    o8 = api.I2.AppDetailsViewModel$b$a.a;
+                    i8 = api.kotlin.jvm.internal.Intrinsics.b(o7, o8);
                     if (i8 == 0) { block = 24; continue; }
                 case 23:
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     i8 = api.e.l.Ah;
                     o7 = ((api.androidx.fragment.app.Fragment) o7).getString(i8);
-                    o7 = api.e7.t.a(o7, o6);
+                    o7 = api.e7.Tuples$t.a(o7, o6);
                     o27 = o7;
                     block = 26; continue;
                 case 24:
@@ -240,10 +240,10 @@ public final class AppDetailsFragment$b {
                 case 25:
                     o27 = o6;
                 case 26:
-                    i7 = ((api.I2.i$e$b) o4).m();
+                    i7 = ((api.I2.AppDetailsViewModel$e$b) o4).m();
                     if (i7 != 0) { block = 29; continue; }
                 case 27:
-                    i7 = ((api.I2.i$e$b) o4).l();
+                    i7 = ((api.I2.AppDetailsViewModel$e$b) o4).l();
                     if (i7 != 0) { block = 29; continue; }
                 case 28:
                     i7 = api.e.l.Mh;
@@ -252,15 +252,15 @@ public final class AppDetailsFragment$b {
                 case 29:
                     o7 = o6;
                 case 30:
-                    i8 = ((api.I2.i$e$b) o4).i();
-                    o12 = ((api.I2.i$e$b) o4).o();
+                    i8 = ((api.I2.AppDetailsViewModel$e$b) o4).i();
+                    o12 = ((api.I2.AppDetailsViewModel$e$b) o4).o();
                     if (o12 == null) { block = 32; continue; }
                 case 31:
                     o13 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).k;
                     o14 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o14 = api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.H(o14);
-                    o15 = api.X4.b.j(i8);
-                    o12 = api.X4.b.c(o14, o12, o15);
+                    o15 = api.X4.ViewColorStrategyExtensions.j(i8);
+                    o12 = api.X4.ViewColorStrategyExtensions.c(o14, o12, o15);
                     ((api.android.widget.ImageView) o13).setImageDrawable(o12);
                     block = 33; continue;
                 case 32:
@@ -269,33 +269,33 @@ public final class AppDetailsFragment$b {
                     ((api.android.widget.ImageView) o12).setImageResource(i13);
                 case 33:
                     o12 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).l;
-                    o13 = ((api.I2.i$e$b) o4).c();
+                    o13 = ((api.I2.AppDetailsViewModel$e$b) o4).c();
                     ((api.android.widget.TextView) o12).setText(o13);
                     o12 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).l;
                     o13 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o14 = api.W1.w.$allocate();
                     ((api.W1.w) o14).$init(o13, o1);
                     ((api.android.view.View) o12).setOnClickListener(o14);
-                    o1 = ((api.I2.i$e$b) o4).r();
+                    o1 = ((api.I2.AppDetailsViewModel$e$b) o4).r();
                     o12 = "$summary";
                     if (o1 != null) { block = 35; continue; }
                 case 34:
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).m;
-                    api.kotlin.jvm.internal.p.f(o1, o12);
-                    api.W4.r.b(o1, i5, i2, o6);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o12);
+                    api.W4.VisibilityExtensions.b(o1, i5, i2, o6);
                     block = 42; continue;
                 case 35:
-                    i13 = (o1 instanceof api.I2.i$g$a ? 1 : 0);
+                    i13 = (o1 instanceof api.I2.AppDetailsViewModel$g$a ? 1 : 0);
                     if (i13 == 0) { block = 40; continue; }
                 case 36:
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).m;
                     o13 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).i;
                     o13 = ((api.android.view.View) o13).getContext();
-                    api.kotlin.jvm.internal.p.f(o13, o11);
+                    api.kotlin.jvm.internal.Intrinsics.f(o13, o11);
                     i11 = api.e.l.Eh;
-                    o14 = ((api.I2.i$e$b) o4).r();
-                    o14 = bridge.Runtime.cast(o14, api.I2.i$g$a.class);
-                    o14 = ((api.I2.i$g$a) o14).a();
+                    o14 = ((api.I2.AppDetailsViewModel$e$b) o4).r();
+                    o14 = bridge.Runtime.cast(o14, api.I2.AppDetailsViewModel$g$a.class);
+                    o14 = ((api.I2.AppDetailsViewModel$g$a) o14).a();
                     o14 = new api.java.lang.Object[] {(api.java.lang.Object) o14};
                     if (i11 != 0) { block = 38; continue; }
                 case 37:
@@ -311,24 +311,24 @@ public final class AppDetailsFragment$b {
                     o10 = api.android.text.method.LinkMovementMethod.getInstance();
                     ((api.android.widget.TextView) o1).setMovementMethod(o10);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).m;
-                    api.kotlin.jvm.internal.p.f(o1, o12);
-                    api.W4.r.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o12);
+                    api.W4.VisibilityExtensions.c(o1);
                     block = 42; continue;
                 case 40:
-                    o10 = api.I2.i$g$b.a;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o10);
+                    o10 = api.I2.AppDetailsViewModel$g$b.a;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o10);
                     if (i1 == 0) { block = 42; continue; }
                 case 41:
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).m;
                     i10 = api.e.l.Fh;
                     ((api.android.widget.TextView) o1).setText(i10);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).m;
-                    api.kotlin.jvm.internal.p.f(o1, o12);
-                    api.W4.r.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o12);
+                    api.W4.VisibilityExtensions.c(o1);
                 case 42:
-                    o1 = ((api.I2.i$e$b) o4).s();
-                    o10 = api.I2.i$h$a.a;
-                    i10 = api.kotlin.jvm.internal.p.b(o1, o10);
+                    o1 = ((api.I2.AppDetailsViewModel$e$b) o4).s();
+                    o10 = api.I2.AppDetailsViewModel$h$a.a;
+                    i10 = api.kotlin.jvm.internal.Intrinsics.b(o1, o10);
                     if (i10 == 0) { block = 44; continue; }
                 case 43:
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
@@ -341,16 +341,16 @@ public final class AppDetailsFragment$b {
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o10 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).n;
                     o11 = "$traffic";
-                    api.kotlin.jvm.internal.p.f(o10, o11);
+                    api.kotlin.jvm.internal.Intrinsics.f(o10, o11);
                     api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.Q(o1, o10, i8, o6);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o6 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).o;
                     o10 = "$adBlocking";
-                    api.kotlin.jvm.internal.p.f(o6, o10);
-                    i22 = ((api.I2.i$e$b) o4).e();
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o10);
+                    i22 = ((api.I2.AppDetailsViewModel$e$b) o4).e();
                     i24 = api.e.e.f;
                     i25 = api.e.e.g;
-                    i26 = ((api.I2.i$e$b) o4).j();
+                    i26 = ((api.I2.AppDetailsViewModel$e$b) o4).j();
                     o10 = api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b$a.$allocate();
                     o11 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b$a) o10).$init(o11);
@@ -361,11 +361,11 @@ public final class AppDetailsFragment$b {
                     api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.L(o20, o21, i22, i23, i24, i25, i26, o27, o28);
                     o12 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o13 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).j;
-                    api.kotlin.jvm.internal.p.f(o13, o9);
-                    i14 = ((api.I2.i$e$b) o4).h();
+                    api.kotlin.jvm.internal.Intrinsics.f(o13, o9);
+                    i14 = ((api.I2.AppDetailsViewModel$e$b) o4).h();
                     i16 = api.e.e.H1;
                     i17 = api.e.e.I1;
-                    i18 = ((api.I2.i$e$b) o4).j();
+                    i18 = ((api.I2.AppDetailsViewModel$e$b) o4).j();
                     o1 = api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b$b.$allocate();
                     o6 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b$b) o1).$init(o6);
@@ -375,27 +375,27 @@ public final class AppDetailsFragment$b {
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o6 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).p;
                     o9 = "$processThroughOutboundProxy";
-                    api.kotlin.jvm.internal.p.f(o6, o9);
-                    i9 = ((api.I2.i$e$b) o4).p();
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o9);
+                    i9 = ((api.I2.AppDetailsViewModel$e$b) o4).p();
                     api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.P(o1, o6, i9, i8, o7);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o6 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).q;
                     o7 = "$firewall";
-                    api.kotlin.jvm.internal.p.f(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
                     i7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).r;
                     api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.N(o1, o6, o4, i7);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).e;
                     o6 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).s;
                     o7 = "$appStats";
-                    api.kotlin.jvm.internal.p.f(o6, o7);
-                    o7 = ((api.I2.i$e$b) o4).c();
-                    o8 = ((api.I2.i$e$b) o4).n();
-                    o9 = ((api.I2.i$e$b) o4).d();
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
+                    o7 = ((api.I2.AppDetailsViewModel$e$b) o4).c();
+                    o8 = ((api.I2.AppDetailsViewModel$e$b) o4).n();
+                    o9 = ((api.I2.AppDetailsViewModel$e$b) o4).d();
                     api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.M(o1, o6, o7, o8, o9);
-                    o10 = api.h5.a.a;
+                    o10 = api.h5.Animation.a;
                     o11 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).t;
                     o1 = "$progress";
-                    api.kotlin.jvm.internal.p.f(o11, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o11, o1);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).k;
                     o6 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).n;
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).o;
@@ -437,7 +437,7 @@ public final class AppDetailsFragment$b {
                     i13 = 0;
                     o13 = null;
                     o12 = o4;
-                    api.h5.a.q(o10, o11, o12, o13, i14, o15);
+                    api.h5.Animation.q(o10, o11, o12, o13, i14, o15);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) o0).y;
                     if (o1 == null) { block = 50; continue; }
                 case 46:
@@ -446,16 +446,16 @@ public final class AppDetailsFragment$b {
                     api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.O(o2, o1, o3);
                     block = 50; continue;
                 case 47:
-                    o1 = api.e7.l.$allocate();
-                    ((api.e7.l) o1).$init();
+                    o1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o1).$init();
                     throw (Throwable) o1;
                 case 48:
-                    o1 = api.e7.l.$allocate();
-                    ((api.e7.l) o1).$init();
+                    o1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o1).$init();
                     throw (Throwable) o1;
                 case 49:
-                    o1 = api.e7.l.$allocate();
-                    ((api.e7.l) o1).$init();
+                    o1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o1).$init();
                     throw (Throwable) o1;
                 case 50:
                     return;
@@ -465,9 +465,9 @@ public final class AppDetailsFragment$b {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.I2.i$e.class);
+        arg1 = bridge.Runtime.cast(arg1, api.I2.AppDetailsViewModel$e.class);
         ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$b) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

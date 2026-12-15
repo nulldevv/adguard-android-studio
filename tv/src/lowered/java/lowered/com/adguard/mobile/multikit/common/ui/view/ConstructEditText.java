@@ -1,18 +1,18 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view;
 
-/** com.adguard.mobile.multikit.common.ui.view.ConstructEditText */
+/** ConstructEditText.kt (com.adguard.mobile.multikit.common.ui.view.ConstructEditText) */
 public final class ConstructEditText {
     /** Ljava/util/List; */
-    public Object e;
+    public Object listeners;
     /** Ljava/util/LinkedHashSet; */
-    public Object i;
+    public Object externalTextWatchers;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -26,17 +26,17 @@ public final class ConstructEditText {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.appcompat.widget.AppCompatEditText) self).$init(arg1, arg2, arg3);
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).e = arg1;
-        arg1 = api.java.util.LinkedHashSet.$allocate();
-        ((api.java.util.LinkedHashSet) arg1).$init();
-        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).i = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.androidx.appcompat.widget.AppCompatEditText) self).$init(context, attrs, defStyleAttr);
+        context = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) context).$init();
+        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).listeners = context;
+        context = api.java.util.LinkedHashSet.$allocate();
+        ((api.java.util.LinkedHashSet) context).$init();
+        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).externalTextWatchers = context;
         return;
     }
 
@@ -65,49 +65,49 @@ public final class ConstructEditText {
     }
 
     /** a(Landroid/text/TextWatcher;)V */
-    public static void a(Object self, Object arg1) throws Throwable {
+    public static void a(Object self, Object watcher) throws Throwable {
         Object o0 = null;
         o0 = "watcher";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.android.widget.TextView) self).$parent$addTextChangedListener(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(watcher, o0);
+        ((api.android.widget.TextView) self).$parent$addTextChangedListener(watcher);
         return;
     }
 
     /** addTextChangedListener(Landroid/text/TextWatcher;)V */
-    public static void addTextChangedListener(Object self, Object arg1) throws Throwable {
+    public static void addTextChangedListener(Object self, Object watcher) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 != null) { block = 2; continue; }
+                    if (watcher != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).externalTextWatchers;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    ((api.java.util.AbstractCollection) o0).add(arg1);
+                    ((api.java.util.AbstractCollection) o0).add(watcher);
                 case 4:
-                    ((api.android.widget.TextView) self).$parent$addTextChangedListener(arg1);
+                    ((api.android.widget.TextView) self).$parent$addTextChangedListener(watcher);
                     return;
             }
         }
     }
 
     /** b(Lcom/adguard/mobile/multikit/common/ui/view/ConstructEditText$a;)V */
-    public static void b(Object self, Object arg1) throws Throwable {
+    public static void b(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).e;
+                    api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).listeners;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.java.util.List) o0).add(arg1);
+                    ((api.java.util.List) o0).add(listener);
                 case 2:
                     return;
             }
@@ -115,18 +115,18 @@ public final class ConstructEditText {
     }
 
     /** c(Lcom/adguard/mobile/multikit/common/ui/view/ConstructEditText$a;)V */
-    public static void c(Object self, Object arg1) throws Throwable {
+    public static void c(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).e;
+                    api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).listeners;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.java.util.List) o0).remove(arg1);
+                    ((api.java.util.List) o0).remove(listener);
                 case 2:
                     return;
             }
@@ -134,47 +134,47 @@ public final class ConstructEditText {
     }
 
     /** dispatchRestoreInstanceState(Landroid/util/SparseArray;)V */
-    public static void dispatchRestoreInstanceState(Object self, Object arg1) throws Throwable {
+    public static void dispatchRestoreInstanceState(Object self, Object container) throws Throwable {
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 2; continue; }
+                    if (container == null) { block = 2; continue; }
                 case 1:
                     i0 = ((api.android.view.View) self).getId();
-                    ((api.android.util.SparseArray) arg1).remove(i0);
+                    ((api.android.util.SparseArray) container).remove(i0);
                 case 2:
-                    ((api.android.view.View) self).$parent$dispatchRestoreInstanceState(arg1);
+                    ((api.android.view.View) self).$parent$dispatchRestoreInstanceState(container);
                     return;
             }
         }
     }
 
     /** onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection; */
-    public static Object onCreateInputConnection(Object self, Object arg1) throws Throwable {
+    public static Object onCreateInputConnection(Object self, Object outAttrs) throws Throwable {
         Object o0 = null;
         int i1 = 0, i2 = 0;
         o0 = "outAttrs";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = ((api.androidx.appcompat.widget.AppCompatEditText) self).$parent$onCreateInputConnection(arg1);
-        i1 = ((api.android.view.inputmethod.EditorInfo) arg1).imeOptions;
+        api.kotlin.jvm.internal.Intrinsics.f(outAttrs, o0);
+        o0 = ((api.androidx.appcompat.widget.AppCompatEditText) self).$parent$onCreateInputConnection(outAttrs);
+        i1 = ((api.android.view.inputmethod.EditorInfo) outAttrs).imeOptions;
         i2 = 0x2000000;
         i1 = i1 | i2;
-        ((api.android.view.inputmethod.EditorInfo) arg1).imeOptions = i1;
+        ((api.android.view.inputmethod.EditorInfo) outAttrs).imeOptions = i1;
         return o0;
     }
 
     /** onSelectionChanged(II)V */
-    public static void onSelectionChanged(Object self, int arg1, int arg2) throws Throwable {
+    public static void onSelectionChanged(Object self, int selStart, int selEnd) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.widget.TextView) self).$parent$onSelectionChanged(arg1, arg2);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).e;
+                    ((api.android.widget.TextView) self).$parent$onSelectionChanged(selStart, selEnd);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).listeners;
                     if (o0 == null) { block = 4; continue; }
                 case 1:
                     o0 = ((api.java.lang.Iterable) o0).iterator();
@@ -184,7 +184,7 @@ public final class ConstructEditText {
                 case 3:
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText$a.class);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText$a) o1).c(arg1, arg2);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText$a) o1).c(selStart, selEnd);
                     block = 2; continue;
                 case 4:
                     return;
@@ -193,29 +193,29 @@ public final class ConstructEditText {
     }
 
     /** removeTextChangedListener(Landroid/text/TextWatcher;)V */
-    public static void removeTextChangedListener(Object self, Object arg1) throws Throwable {
+    public static void removeTextChangedListener(Object self, Object watcher) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 != null) { block = 2; continue; }
+                    if (watcher != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).externalTextWatchers;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    ((api.java.util.AbstractCollection) o0).remove(arg1);
+                    ((api.java.util.AbstractCollection) o0).remove(watcher);
                 case 4:
-                    ((api.android.widget.TextView) self).$parent$removeTextChangedListener(arg1);
+                    ((api.android.widget.TextView) self).$parent$removeTextChangedListener(watcher);
                     return;
             }
         }
     }
 
     /** setTextQuietly(Ljava/lang/CharSequence;)V */
-    public static void setTextQuietly(Object self, Object arg1) throws Throwable {
+    public static void setTextQuietly(Object self, Object text) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i2 = 0;
         int block = 0;
@@ -223,8 +223,8 @@ public final class ConstructEditText {
             switch (block) {
                 case 0:
                     o0 = "text";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).i;
+                    api.kotlin.jvm.internal.Intrinsics.f(text, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).externalTextWatchers;
                     if (o0 == null) { block = 9; continue; }
                 case 1:
                     o0 = api.n6.q.Z0(o0);
@@ -242,13 +242,13 @@ public final class ConstructEditText {
                     ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).removeTextChangedListener(o2);
                     block = 4; continue;
                 case 6:
-                    ((api.android.widget.TextView) self).setText(arg1);
-                    arg1 = ((api.java.lang.Iterable) o0).iterator();
+                    ((api.android.widget.TextView) self).setText(text);
+                    text = ((api.java.lang.Iterable) o0).iterator();
                 case 7:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) text).hasNext();
                     if (i0 == 0) { block = 9; continue; }
                 case 8:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) text).next();
                     o0 = bridge.Runtime.cast(o0, api.android.text.TextWatcher.class);
                     ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) self).addTextChangedListener(o0);
                     block = 7; continue;

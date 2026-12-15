@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.PlaybackStateCompat$b */
+/** PlaybackStateCompat.java (android.support.v4.media.session.PlaybackStateCompat$b) */
 public final class PlaybackStateCompat$b {
     /** Ljava/util/List; */
     public Object a;

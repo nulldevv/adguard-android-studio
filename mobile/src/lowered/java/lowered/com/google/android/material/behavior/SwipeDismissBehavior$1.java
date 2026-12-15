@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.behavior;
 
-/** com.google.android.material.behavior.SwipeDismissBehavior$1 */
+/** SwipeDismissBehavior.java (com.google.android.material.behavior.SwipeDismissBehavior$1) */
 public final class SwipeDismissBehavior$1 {
     public static final int INVALID_POINTER_ID = -1;
     public int activePointerId;

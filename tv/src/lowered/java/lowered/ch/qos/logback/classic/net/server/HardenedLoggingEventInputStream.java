@@ -36,7 +36,7 @@ public final class HardenedLoggingEventInputStream {
         o1 = api.ch.qos.logback.classic.spi.ThrowableProxyVO.class;
         o1 = ((api.java.lang.Class) o1).getName();
         ((api.java.util.List) o0).add(o1);
-        o1 = api.t8.a.class;
+        o1 = api.t8.BasicMarker.class;
         o1 = ((api.java.lang.Class) o1).getName();
         ((api.java.util.List) o0).add(o1);
         o1 = api.ch.qos.logback.classic.Level.class;

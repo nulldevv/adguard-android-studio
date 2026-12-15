@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionMenuView$LayoutParams */
+/** ActionMenuView.java (androidx.appcompat.widget.ActionMenuView$LayoutParams) */
 public final class ActionMenuView$LayoutParams {
     public int cellsUsed;
     public boolean expandable;

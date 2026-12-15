@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDestination */
+/** NavDestination.kt (androidx.navigation.NavDestination) */
 public final class NavDestination {
     /** Landroidx/navigation/NavDestination$Companion; */
     public static Object Companion;
@@ -37,33 +37,33 @@ public final class NavDestination {
     }
 
     /** <init>(Landroidx/navigation/Navigator;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object navigator) throws Throwable {
         Object o0 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigator, o0);
         o0 = api.androidx.navigation.NavigatorProvider.Companion;
-        arg1 = ((api.java.lang.Object) arg1).$getClass();
-        arg1 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator$navigation_common_release(arg1);
-        ((api.androidx.navigation.NavDestination) self).$init$2(arg1);
+        navigator = ((api.java.lang.Object) navigator).$getClass();
+        navigator = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator(navigator);
+        ((api.androidx.navigation.NavDestination) self).$init$2(navigator);
         return;
     }
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object navigatorName) throws Throwable {
         Object o0 = null;
         o0 = "navigatorName";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigatorName, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavDestination) self).navigatorName = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.navigation.NavDestination) self).deepLinks = arg1;
-        arg1 = api.androidx.collection.SparseArrayCompat.$allocate();
-        ((api.androidx.collection.SparseArrayCompat) arg1).$init();
-        ((api.androidx.navigation.NavDestination) self).actions = arg1;
-        arg1 = api.java.util.LinkedHashMap.$allocate();
-        ((api.java.util.LinkedHashMap) arg1).$init();
-        ((api.androidx.navigation.NavDestination) self)._arguments = arg1;
+        ((api.androidx.navigation.NavDestination) self).navigatorName = navigatorName;
+        navigatorName = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) navigatorName).$init();
+        ((api.androidx.navigation.NavDestination) self).deepLinks = navigatorName;
+        navigatorName = api.androidx.collection.SparseArrayCompat.$allocate();
+        ((api.androidx.collection.SparseArrayCompat) navigatorName).$init();
+        ((api.androidx.navigation.NavDestination) self).actions = navigatorName;
+        navigatorName = api.java.util.LinkedHashMap.$allocate();
+        ((api.java.util.LinkedHashMap) navigatorName).$init();
+        ((api.androidx.navigation.NavDestination) self)._arguments = navigatorName;
         return;
     }
 
@@ -123,13 +123,13 @@ public final class NavDestination {
     }
 
     /** hasRequiredArguments(Landroidx/navigation/NavDeepLink;Landroid/net/Uri;Ljava/util/Map;)Z */
-    public static int hasRequiredArguments(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static int hasRequiredArguments(Object self, Object deepLink, Object uri, Object arguments) throws Throwable {
         int iA1 = 0;
-        arg1 = ((api.androidx.navigation.NavDeepLink) arg1).getMatchingPathAndQueryArgs$navigation_common_release(arg2, arg3);
-        arg2 = api.androidx.navigation.NavDestination$hasRequiredArguments$missingRequiredArguments$1.$allocate();
-        ((api.androidx.navigation.NavDestination$hasRequiredArguments$missingRequiredArguments$1) arg2).$init(arg1);
-        arg1 = api.androidx.navigation.NavArgumentKt.missingRequiredArguments(arg3, arg2);
-        iA1 = ((api.java.util.List) arg1).isEmpty();
+        deepLink = ((api.androidx.navigation.NavDeepLink) deepLink).getMatchingPathAndQueryArgs(uri, arguments);
+        uri = api.androidx.navigation.NavDestination$hasRequiredArguments$missingRequiredArguments$1.$allocate();
+        ((api.androidx.navigation.NavDestination$hasRequiredArguments$missingRequiredArguments$1) uri).$init(deepLink);
+        deepLink = api.androidx.navigation.NavArgumentKt.missingRequiredArguments(arguments, uri);
+        iA1 = ((api.java.util.List) deepLink).isEmpty();
         return iA1;
     }
 
@@ -150,19 +150,19 @@ public final class NavDestination {
     }
 
     /** addArgument(Ljava/lang/String;Landroidx/navigation/NavArgument;)V */
-    public static void addArgument(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void addArgument(Object self, Object argumentName, Object argument) throws Throwable {
         Object o0 = null;
         o0 = "argumentName";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(argumentName, o0);
         o0 = "argument";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(argument, o0);
         o0 = ((api.androidx.navigation.NavDestination) self)._arguments;
-        ((api.java.util.Map) o0).put(arg1, arg2);
+        ((api.java.util.Map) o0).put(argumentName, argument);
         return;
     }
 
     /** addDeepLink(Landroidx/navigation/NavDeepLink;)V */
-    public static void addDeepLink(Object self, Object arg1) throws Throwable {
+    public static void addDeepLink(Object self, Object navDeepLink) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         int block = 0;
@@ -170,61 +170,61 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "navDeepLink";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navDeepLink, o0);
                     o0 = ((api.androidx.navigation.NavDestination) self)._arguments;
                     o1 = api.androidx.navigation.NavDestination$addDeepLink$missingRequiredArguments$1.$allocate();
-                    ((api.androidx.navigation.NavDestination$addDeepLink$missingRequiredArguments$1) o1).$init(arg1);
+                    ((api.androidx.navigation.NavDestination$addDeepLink$missingRequiredArguments$1) o1).$init(navDeepLink);
                     o0 = api.androidx.navigation.NavArgumentKt.missingRequiredArguments(o0, o1);
                     i1 = ((api.java.util.List) o0).isEmpty();
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavDestination) self).deepLinks;
-                    ((api.java.util.List) o0).add(arg1);
+                    ((api.java.util.List) o0).add(navDeepLink);
                     return;
                 case 2:
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Deep link ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    arg1 = ((api.androidx.navigation.NavDeepLink) arg1).getUriPattern();
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = " can\'t be used to open destination ";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    navDeepLink = ((api.androidx.navigation.NavDeepLink) navDeepLink).getUriPattern();
+                    ((api.java.lang.StringBuilder) o1).append(navDeepLink);
+                    navDeepLink = " can\'t be used to open destination ";
+                    ((api.java.lang.StringBuilder) o1).append(navDeepLink);
                     ((api.java.lang.StringBuilder) o1).append$2(self);
-                    arg1 = ".\nFollowing required arguments are missing: ";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    navDeepLink = ".\nFollowing required arguments are missing: ";
+                    ((api.java.lang.StringBuilder) o1).append(navDeepLink);
                     ((api.java.lang.StringBuilder) o1).append$2(o0);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
+                    navDeepLink = ((api.java.lang.StringBuilder) o1).$toString();
                     o0 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
+                    navDeepLink = ((api.java.lang.Object) navDeepLink).$toString();
+                    ((api.java.lang.IllegalArgumentException) o0).$init(navDeepLink);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** addDeepLink(Ljava/lang/String;)V */
-    public static void addDeepLink$2(Object self, Object arg1) throws Throwable {
+    public static void addDeepLink2(Object self, Object uriPattern) throws Throwable {
         Object o0 = null;
         o0 = "uriPattern";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(uriPattern, o0);
         o0 = api.androidx.navigation.NavDeepLink$Builder.$allocate();
         ((api.androidx.navigation.NavDeepLink$Builder) o0).$init();
-        arg1 = ((api.androidx.navigation.NavDeepLink$Builder) o0).setUriPattern(arg1);
-        arg1 = ((api.androidx.navigation.NavDeepLink$Builder) arg1).build();
-        ((api.androidx.navigation.NavDestination) self).addDeepLink(arg1);
+        uriPattern = ((api.androidx.navigation.NavDeepLink$Builder) o0).setUriPattern(uriPattern);
+        uriPattern = ((api.androidx.navigation.NavDeepLink$Builder) uriPattern).build();
+        ((api.androidx.navigation.NavDestination) self).addDeepLink(uriPattern);
         return;
     }
 
     /** addInDefaultArgs(Landroid/os/Bundle;)Landroid/os/Bundle; */
-    public static Object addInDefaultArgs(Object self, Object arg1) throws Throwable {
+    public static Object addInDefaultArgs(Object self, Object args) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 != null) { block = 4; continue; }
+                    if (args != null) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavDestination) self)._arguments;
                     if (o0 == null) { block = 3; continue; }
@@ -233,8 +233,8 @@ public final class NavDestination {
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
-                    return arg1;
+                    args = null;
+                    return args;
                 case 4:
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
@@ -254,17 +254,17 @@ public final class NavDestination {
                     ((api.androidx.navigation.NavArgument) o2).putDefaultValue(o3, o0);
                     block = 5; continue;
                 case 7:
-                    if (arg1 == null) { block = 13; continue; }
+                    if (args == null) { block = 13; continue; }
                 case 8:
-                    ((api.android.os.Bundle) o0).putAll(arg1);
-                    arg1 = ((api.androidx.navigation.NavDestination) self)._arguments;
-                    arg1 = ((api.java.util.Map) arg1).entrySet();
-                    arg1 = ((api.java.util.Set) arg1).iterator();
+                    ((api.android.os.Bundle) o0).putAll(args);
+                    args = ((api.androidx.navigation.NavDestination) self)._arguments;
+                    args = ((api.java.util.Map) args).entrySet();
+                    args = ((api.java.util.Set) args).iterator();
                 case 9:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) args).hasNext();
                     if (i1 == 0) { block = 13; continue; }
                 case 10:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) args).next();
                     o1 = bridge.Runtime.cast(o1, api.java.util.Map$Entry.class);
                     o2 = ((api.java.util.Map$Entry) o1).getKey();
                     o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
@@ -275,22 +275,22 @@ public final class NavDestination {
                 case 11:
                     block = 9; continue;
                 case 12:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
+                    args = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) args).$init();
                     o0 = "Wrong argument type for \'";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
-                    ((api.java.lang.StringBuilder) arg1).append(o2);
+                    ((api.java.lang.StringBuilder) args).append(o0);
+                    ((api.java.lang.StringBuilder) args).append(o2);
                     o0 = "\' in argument bundle. ";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
+                    ((api.java.lang.StringBuilder) args).append(o0);
                     o0 = ((api.androidx.navigation.NavArgument) o1).getType();
                     o0 = ((api.androidx.navigation.NavType) o0).getName();
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
+                    ((api.java.lang.StringBuilder) args).append(o0);
                     o0 = " expected.";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    ((api.java.lang.StringBuilder) args).append(o0);
+                    args = ((api.java.lang.StringBuilder) args).$toString();
                     o0 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
+                    args = ((api.java.lang.Object) args).$toString();
+                    ((api.java.lang.IllegalArgumentException) o0).$init(args);
                     throw (Throwable) o0;
                 case 13:
                     return o0;
@@ -310,22 +310,22 @@ public final class NavDestination {
     }
 
     /** buildDeepLinkIds(Landroidx/navigation/NavDestination;)[I */
-    public static Object buildDeepLinkIds$2(Object self, Object arg1) throws Throwable {
+    public static Object buildDeepLinkIds2(Object self, Object previousDestination) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i3 = 0, i4 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.f7.h.$allocate();
-                    ((api.f7.h) o0).$init();
+                    o0 = api.f7.ArrayDeque.$allocate();
+                    ((api.f7.ArrayDeque) o0).$init();
                     o1 = self;
                 case 1:
-                    api.kotlin.jvm.internal.p.d(o1);
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
                     o2 = ((api.androidx.navigation.NavDestination) o1).parent;
-                    if (arg1 == null) { block = 3; continue; }
+                    if (previousDestination == null) { block = 3; continue; }
                 case 2:
-                    o3 = ((api.androidx.navigation.NavDestination) arg1).parent;
+                    o3 = ((api.androidx.navigation.NavDestination) previousDestination).parent;
                     block = 4; continue;
                 case 3:
                     i3 = 0;
@@ -333,13 +333,13 @@ public final class NavDestination {
                 case 4:
                     if (o3 == null) { block = 7; continue; }
                 case 5:
-                    o3 = ((api.androidx.navigation.NavDestination) arg1).parent;
-                    api.kotlin.jvm.internal.p.d(o3);
+                    o3 = ((api.androidx.navigation.NavDestination) previousDestination).parent;
+                    api.kotlin.jvm.internal.Intrinsics.d(o3);
                     i4 = ((api.androidx.navigation.NavDestination) o1).id;
                     o3 = ((api.androidx.navigation.NavGraph) o3).findNode(i4);
                     if (o3 != o1) { block = 7; continue; }
                 case 6:
-                    ((api.f7.h) o0).addFirst(o1);
+                    ((api.f7.ArrayDeque) o0).addFirst(o1);
                     block = 13; continue;
                 case 7:
                     if (o2 == null) { block = 9; continue; }
@@ -348,34 +348,34 @@ public final class NavDestination {
                     i4 = ((api.androidx.navigation.NavDestination) o1).id;
                     if (i3 == i4) { block = 10; continue; }
                 case 9:
-                    ((api.f7.h) o0).addFirst(o1);
+                    ((api.f7.ArrayDeque) o0).addFirst(o1);
                 case 10:
-                    i1 = api.kotlin.jvm.internal.p.b(o2, arg1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o2, previousDestination);
                     if (i1 == 0) { block = 12; continue; }
                 case 11:
                     block = 13; continue;
                 case 12:
                     if (o2 != null) { block = 17; continue; }
                 case 13:
-                    arg1 = api.f7.q.Z0(o0);
+                    previousDestination = api.f7.q.Z0(o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
-                    i1 = api.f7.q.x(arg1, i1);
+                    i1 = api.f7.q.x(previousDestination, i1);
                     ((api.java.util.ArrayList) o0).$init(i1);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    previousDestination = ((api.java.lang.Iterable) previousDestination).iterator();
                 case 14:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) previousDestination).hasNext();
                     if (i1 == 0) { block = 16; continue; }
                 case 15:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) previousDestination).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.navigation.NavDestination.class);
                     i1 = ((api.androidx.navigation.NavDestination) o1).id;
                     o1 = api.java.lang.Integer.valueOf(i1);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 14; continue;
                 case 16:
-                    arg1 = api.f7.q.Y0(o0);
-                    return arg1;
+                    previousDestination = api.f7.q.Y0(o0);
+                    return previousDestination;
                 case 17:
                     o1 = o2;
                     block = 1; continue;
@@ -384,7 +384,7 @@ public final class NavDestination {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, iA1 = 0;
         int block = 0;
@@ -392,33 +392,33 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
                     i1 = 0;
                     o1 = null;
-                    if (arg1 == null) { block = 28; continue; }
+                    if (other == null) { block = 28; continue; }
                 case 3:
-                    i2 = (arg1 instanceof api.androidx.navigation.NavDestination ? 1 : 0);
+                    i2 = (other instanceof api.androidx.navigation.NavDestination ? 1 : 0);
                     if (i2 != 0) { block = 5; continue; }
                 case 4:
                     block = 28; continue;
                 case 5:
                     o2 = ((api.androidx.navigation.NavDestination) self).deepLinks;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavDestination.class);
-                    o3 = ((api.androidx.navigation.NavDestination) arg1).deepLinks;
-                    i2 = api.kotlin.jvm.internal.p.b(o2, o3);
+                    other = bridge.Runtime.cast(other, api.androidx.navigation.NavDestination.class);
+                    o3 = ((api.androidx.navigation.NavDestination) other).deepLinks;
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, o3);
                     o3 = ((api.androidx.navigation.NavDestination) self).actions;
                     i3 = ((api.androidx.collection.SparseArrayCompat) o3).size();
-                    o4 = ((api.androidx.navigation.NavDestination) arg1).actions;
+                    o4 = ((api.androidx.navigation.NavDestination) other).actions;
                     i4 = ((api.androidx.collection.SparseArrayCompat) o4).size();
                     if (i3 != i4) { block = 11; continue; }
                 case 6:
                     o3 = ((api.androidx.navigation.NavDestination) self).actions;
                     o3 = api.androidx.collection.SparseArrayKt.keyIterator(o3);
                     o3 = api.M8.k.c(o3);
-                    o3 = ((api.M8.h) o3).iterator();
+                    o3 = ((api.M8.Sequence) o3).iterator();
                 case 7:
                     i4 = ((api.java.util.Iterator) o3).hasNext();
                     if (i4 == 0) { block = 10; continue; }
@@ -428,9 +428,9 @@ public final class NavDestination {
                     i4 = ((api.java.lang.Number) o4).intValue();
                     o5 = ((api.androidx.navigation.NavDestination) self).actions;
                     o5 = ((api.androidx.collection.SparseArrayCompat) o5).get(i4);
-                    o6 = ((api.androidx.navigation.NavDestination) arg1).actions;
+                    o6 = ((api.androidx.navigation.NavDestination) other).actions;
                     o4 = ((api.androidx.collection.SparseArrayCompat) o6).get(i4);
-                    i4 = api.kotlin.jvm.internal.p.b(o5, o4);
+                    i4 = api.kotlin.jvm.internal.Intrinsics.b(o5, o4);
                     if (i4 != 0) { block = 7; continue; }
                 case 9:
                     block = 11; continue;
@@ -442,29 +442,29 @@ public final class NavDestination {
                 case 12:
                     o4 = ((api.androidx.navigation.NavDestination) self)._arguments;
                     i4 = ((api.java.util.Map) o4).size();
-                    o5 = ((api.androidx.navigation.NavDestination) arg1)._arguments;
+                    o5 = ((api.androidx.navigation.NavDestination) other)._arguments;
                     i5 = ((api.java.util.Map) o5).size();
                     if (i4 != i5) { block = 19; continue; }
                 case 13:
                     o4 = ((api.androidx.navigation.NavDestination) self)._arguments;
                     o4 = api.f7.L.x(o4);
-                    o4 = ((api.M8.h) o4).iterator();
+                    o4 = ((api.M8.Sequence) o4).iterator();
                 case 14:
                     i5 = ((api.java.util.Iterator) o4).hasNext();
                     if (i5 == 0) { block = 18; continue; }
                 case 15:
                     o5 = ((api.java.util.Iterator) o4).next();
                     o5 = bridge.Runtime.cast(o5, api.java.util.Map$Entry.class);
-                    o6 = ((api.androidx.navigation.NavDestination) arg1)._arguments;
+                    o6 = ((api.androidx.navigation.NavDestination) other)._arguments;
                     o7 = ((api.java.util.Map$Entry) o5).getKey();
                     i6 = ((api.java.util.Map) o6).containsKey(o7);
                     if (i6 == 0) { block = 19; continue; }
                 case 16:
-                    o6 = ((api.androidx.navigation.NavDestination) arg1)._arguments;
+                    o6 = ((api.androidx.navigation.NavDestination) other)._arguments;
                     o7 = ((api.java.util.Map$Entry) o5).getKey();
                     o6 = ((api.java.util.Map) o6).get(o7);
                     o5 = ((api.java.util.Map$Entry) o5).getValue();
-                    i5 = api.kotlin.jvm.internal.p.b(o6, o5);
+                    i5 = api.kotlin.jvm.internal.Intrinsics.b(o6, o5);
                     if (i5 == 0) { block = 19; continue; }
                 case 17:
                     block = 14; continue;
@@ -475,12 +475,12 @@ public final class NavDestination {
                     i4 = i1;
                 case 20:
                     i5 = ((api.androidx.navigation.NavDestination) self).id;
-                    i6 = ((api.androidx.navigation.NavDestination) arg1).id;
+                    i6 = ((api.androidx.navigation.NavDestination) other).id;
                     if (i5 != i6) { block = 26; continue; }
                 case 21:
                     o5 = ((api.androidx.navigation.NavDestination) self).route;
-                    arg1 = ((api.androidx.navigation.NavDestination) arg1).route;
-                    iA1 = api.kotlin.jvm.internal.p.b(o5, arg1);
+                    other = ((api.androidx.navigation.NavDestination) other).route;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o5, other);
                     if (iA1 == 0) { block = 26; continue; }
                 case 22:
                     if (i2 == 0) { block = 26; continue; }
@@ -509,7 +509,7 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.navigation.NavDestination) self).label;
                     i1 = 0;
                     o1 = null;
@@ -548,13 +548,13 @@ public final class NavDestination {
                     o5 = o1;
                 case 10:
                     o6 = api.androidx.navigation.NavType.ReferenceType;
-                    i5 = api.kotlin.jvm.internal.p.b(o5, o6);
+                    i5 = api.kotlin.jvm.internal.Intrinsics.b(o5, o6);
                     if (i5 == 0) { block = 12; continue; }
                 case 11:
                     i4 = ((api.android.os.BaseBundle) arg2).getInt(o4);
                     o4 = ((api.android.content.Context) arg1).getString(i4);
                     o5 = "context.getString(bundle.getInt(argName))";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     ((api.java.lang.StringBuffer) o3).append(o4);
                     block = 3; continue;
                 case 12:
@@ -589,7 +589,7 @@ public final class NavDestination {
     }
 
     /** getAction(I)Landroidx/navigation/NavAction; */
-    public static Object getAction(Object self, int arg1) throws Throwable {
+    public static Object getAction(Object self, int id) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -606,7 +606,7 @@ public final class NavDestination {
                     block = 3; continue;
                 case 2:
                     o0 = ((api.androidx.navigation.NavDestination) self).actions;
-                    o0 = ((api.androidx.collection.SparseArrayCompat) o0).get(arg1);
+                    o0 = ((api.androidx.collection.SparseArrayCompat) o0).get(id);
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavAction.class);
                 case 3:
                     if (o0 != null) { block = 6; continue; }
@@ -614,7 +614,7 @@ public final class NavDestination {
                     o0 = ((api.androidx.navigation.NavDestination) self).parent;
                     if (o0 == null) { block = 7; continue; }
                 case 5:
-                    o1 = ((api.androidx.navigation.NavDestination) o0).getAction(arg1);
+                    o1 = ((api.androidx.navigation.NavDestination) o0).getAction(id);
                     block = 7; continue;
                 case 6:
                     o1 = o0;
@@ -633,7 +633,7 @@ public final class NavDestination {
     }
 
     /** getDisplayName()Ljava/lang/String; */
-    public static Object getDisplayName$2(Object self) throws Throwable {
+    public static Object getDisplayName2(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -687,21 +687,21 @@ public final class NavDestination {
     }
 
     /** hasDeepLink(Landroid/net/Uri;)Z */
-    public static int hasDeepLink(Object self, Object arg1) throws Throwable {
+    public static int hasDeepLink(Object self, Object deepLink) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         o0 = "deepLink";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(deepLink, o0);
         o0 = api.androidx.navigation.NavDeepLinkRequest.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.androidx.navigation.NavDeepLinkRequest) o0).$init(arg1, o1, o1);
+        ((api.androidx.navigation.NavDeepLinkRequest) o0).$init(deepLink, o1, o1);
         iA1 = ((api.androidx.navigation.NavDestination) self).hasDeepLink(o0);
         return iA1;
     }
 
     /** hasDeepLink(Landroidx/navigation/NavDeepLinkRequest;)Z */
-    public static int hasDeepLink$2(Object self, Object arg1) throws Throwable {
+    public static int hasDeepLink2(Object self, Object deepLinkRequest) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -709,15 +709,15 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "deepLinkRequest";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    arg1 = ((api.androidx.navigation.NavDestination) self).matchDeepLink$2(arg1);
-                    if (arg1 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.g(deepLinkRequest, o0);
+                    deepLinkRequest = ((api.androidx.navigation.NavDestination) self).matchDeepLink2(deepLinkRequest);
+                    if (deepLinkRequest == null) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    deepLinkRequest = null;
                 case 3:
                     return iA1;
             }
@@ -725,7 +725,7 @@ public final class NavDestination {
     }
 
     /** hasRoute(Ljava/lang/String;Landroid/os/Bundle;)Z */
-    public static int hasRoute(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int hasRoute(Object self, Object route, Object arguments) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -733,31 +733,31 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "route";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(route, o0);
                     o0 = ((api.androidx.navigation.NavDestination) self).route;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, route);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     return iA1;
                 case 2:
-                    arg1 = ((api.androidx.navigation.NavDestination) self).matchDeepLink(arg1);
-                    if (arg1 == null) { block = 4; continue; }
+                    route = ((api.androidx.navigation.NavDestination) self).matchDeepLink(route);
+                    if (route == null) { block = 4; continue; }
                 case 3:
-                    o0 = ((api.androidx.navigation.NavDestination$DeepLinkMatch) arg1).getDestination();
+                    o0 = ((api.androidx.navigation.NavDestination$DeepLinkMatch) route).getDestination();
                     block = 5; continue;
                 case 4:
                     i0 = 0;
                     o0 = null;
                 case 5:
-                    i0 = api.kotlin.jvm.internal.p.b(self, o0);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(self, o0);
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     iA1 = 0;
-                    arg1 = null;
+                    route = null;
                     return iA1;
                 case 7:
-                    iA1 = ((api.androidx.navigation.NavDestination$DeepLinkMatch) arg1).hasMatchingArgs(arg2);
+                    iA1 = ((api.androidx.navigation.NavDestination$DeepLinkMatch) route).hasMatchingArgs(arguments);
                     return iA1;
             }
         }
@@ -852,7 +852,7 @@ public final class NavDestination {
                     if (o4 == null) { block = 16; continue; }
                 case 22:
                     o5 = "keySet()";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     o4 = ((api.java.lang.Iterable) o4).iterator();
                 case 23:
                     i5 = ((api.java.util.Iterator) o4).hasNext();
@@ -862,7 +862,7 @@ public final class NavDestination {
                     o5 = bridge.Runtime.cast(o5, api.java.lang.String.class);
                     i0 = i0 * 31;
                     o6 = ((api.androidx.navigation.NavAction) o3).getDefaultArguments();
-                    api.kotlin.jvm.internal.p.d(o6);
+                    api.kotlin.jvm.internal.Intrinsics.d(o6);
                     o5 = ((api.android.os.BaseBundle) o6).get(o5);
                     if (o5 == null) { block = 26; continue; }
                 case 25:
@@ -905,7 +905,7 @@ public final class NavDestination {
     }
 
     /** matchDeepLink(Landroidx/navigation/NavDeepLinkRequest;)Landroidx/navigation/NavDestination$DeepLinkMatch; */
-    public static Object matchDeepLink(Object self, Object arg1) throws Throwable {
+    public static Object matchDeepLink(Object self, Object navDeepLinkRequest) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0;
         int block = 0;
@@ -913,7 +913,7 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "navDeepLinkRequest";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navDeepLinkRequest, o0);
                     o0 = ((api.androidx.navigation.NavDestination) self).deepLinks;
                     i0 = ((api.java.util.List) o0).isEmpty();
                     i1 = 0;
@@ -931,7 +931,7 @@ public final class NavDestination {
                 case 4:
                     o3 = ((api.java.util.Iterator) o0).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.navigation.NavDeepLink.class);
-                    o4 = ((api.androidx.navigation.NavDeepLinkRequest) arg1).getUri();
+                    o4 = ((api.androidx.navigation.NavDeepLinkRequest) navDeepLinkRequest).getUri();
                     if (o4 == null) { block = 6; continue; }
                 case 5:
                     o5 = ((api.androidx.navigation.NavDestination) self)._arguments;
@@ -941,12 +941,12 @@ public final class NavDestination {
                 case 6:
                     o8 = o1;
                 case 7:
-                    i10 = ((api.androidx.navigation.NavDeepLink) o3).calculateMatchingPathSegments$navigation_common_release(o4);
-                    o5 = ((api.androidx.navigation.NavDeepLinkRequest) arg1).getAction();
+                    i10 = ((api.androidx.navigation.NavDeepLink) o3).calculateMatchingPathSegments(o4);
+                    o5 = ((api.androidx.navigation.NavDeepLinkRequest) navDeepLinkRequest).getAction();
                     if (o5 == null) { block = 11; continue; }
                 case 8:
                     o6 = ((api.androidx.navigation.NavDeepLink) o3).getAction();
-                    i5 = api.kotlin.jvm.internal.p.b(o5, o6);
+                    i5 = api.kotlin.jvm.internal.Intrinsics.b(o5, o6);
                     if (i5 == 0) { block = 11; continue; }
                 case 9:
                     i5 = 1;
@@ -958,7 +958,7 @@ public final class NavDestination {
                     o5 = null;
                     block = 10; continue;
                 case 12:
-                    o5 = ((api.androidx.navigation.NavDeepLinkRequest) arg1).getMimeType();
+                    o5 = ((api.androidx.navigation.NavDeepLinkRequest) navDeepLinkRequest).getMimeType();
                     i6 = -1;
                     if (o5 == null) { block = 14; continue; }
                 case 13:
@@ -997,7 +997,7 @@ public final class NavDestination {
     }
 
     /** matchDeepLink(Ljava/lang/String;)Landroidx/navigation/NavDestination$DeepLinkMatch; */
-    public static Object matchDeepLink$2(Object self, Object arg1) throws Throwable {
+    public static Object matchDeepLink2(Object self, Object route) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -1005,32 +1005,32 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "route";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(route, o0);
                     o0 = api.androidx.navigation.NavDeepLinkRequest$Builder.Companion;
                     o1 = api.androidx.navigation.NavDestination.Companion;
-                    arg1 = ((api.androidx.navigation.NavDestination$Companion) o1).createRoute(arg1);
-                    arg1 = api.android.net.Uri.parse(arg1);
+                    route = ((api.androidx.navigation.NavDestination$Companion) o1).createRoute(route);
+                    route = api.android.net.Uri.parse(route);
                     o1 = "Uri.parse(this)";
-                    api.kotlin.jvm.internal.p.c(arg1, o1);
-                    arg1 = ((api.androidx.navigation.NavDeepLinkRequest$Builder$Companion) o0).fromUri(arg1);
-                    arg1 = ((api.androidx.navigation.NavDeepLinkRequest$Builder) arg1).build();
+                    api.kotlin.jvm.internal.Intrinsics.c(route, o1);
+                    route = ((api.androidx.navigation.NavDeepLinkRequest$Builder$Companion) o0).fromUri(route);
+                    route = ((api.androidx.navigation.NavDeepLinkRequest$Builder) route).build();
                     i0 = (self instanceof api.androidx.navigation.NavGraph ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = self;
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavGraph.class);
-                    arg1 = ((api.androidx.navigation.NavGraph) o0).matchDeepLinkExcludingChildren(arg1);
+                    route = ((api.androidx.navigation.NavGraph) o0).matchDeepLinkExcludingChildren(route);
                     block = 3; continue;
                 case 2:
-                    arg1 = ((api.androidx.navigation.NavDestination) self).matchDeepLink$2(arg1);
+                    route = ((api.androidx.navigation.NavDestination) self).matchDeepLink2(route);
                 case 3:
-                    return arg1;
+                    return route;
             }
         }
     }
 
     /** onInflate(Landroid/content/Context;Landroid/util/AttributeSet;)V */
-    public static void onInflate(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onInflate(Object self, Object arg1, Object attrs) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -1038,25 +1038,25 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "attrs";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(attrs, o0);
                     o0 = ((api.android.content.Context) arg1).getResources();
                     o1 = api.androidx.navigation.common.R$styleable.Navigator;
-                    arg2 = ((api.android.content.res.Resources) o0).obtainAttributes(arg2, o1);
+                    attrs = ((api.android.content.res.Resources) o0).obtainAttributes(attrs, o1);
                     o0 = "context.resources.obtain\u2026s, R.styleable.Navigator)";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(attrs, o0);
                     i0 = api.androidx.navigation.common.R$styleable.Navigator_route;
-                    o0 = ((api.android.content.res.TypedArray) arg2).getString(i0);
+                    o0 = ((api.android.content.res.TypedArray) attrs).getString(i0);
                     ((api.androidx.navigation.NavDestination) self).setRoute(o0);
                     i0 = api.androidx.navigation.common.R$styleable.Navigator_android_id;
-                    i0 = ((api.android.content.res.TypedArray) arg2).hasValue(i0);
+                    i0 = ((api.android.content.res.TypedArray) attrs).hasValue(i0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     i0 = api.androidx.navigation.common.R$styleable.Navigator_android_id;
                     i1 = 0;
                     o1 = null;
-                    i0 = ((api.android.content.res.TypedArray) arg2).getResourceId(i0, i1);
+                    i0 = ((api.android.content.res.TypedArray) attrs).getResourceId(i0, i1);
                     ((api.androidx.navigation.NavDestination) self).setId(i0);
                     o0 = api.androidx.navigation.NavDestination.Companion;
                     i1 = ((api.androidx.navigation.NavDestination) self).id;
@@ -1064,17 +1064,17 @@ public final class NavDestination {
                     ((api.androidx.navigation.NavDestination) self).idName = arg1;
                 case 2:
                     iA1 = api.androidx.navigation.common.R$styleable.Navigator_android_label;
-                    arg1 = ((api.android.content.res.TypedArray) arg2).getText(iA1);
+                    arg1 = ((api.android.content.res.TypedArray) attrs).getText(iA1);
                     ((api.androidx.navigation.NavDestination) self).label = arg1;
-                    arg1 = api.e7.E.a;
-                    ((api.android.content.res.TypedArray) arg2).recycle();
+                    arg1 = api.e7.Unit.a;
+                    ((api.android.content.res.TypedArray) attrs).recycle();
                     return;
             }
         }
     }
 
     /** putAction(II)V */
-    public static void putAction(Object self, int arg1, int arg2) throws Throwable {
+    public static void putAction(Object self, int actionId, int destId) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, o5 = null, o6 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
         o6 = api.androidx.navigation.NavAction.$allocate();
@@ -1086,14 +1086,14 @@ public final class NavDestination {
         i3 = 0;
         o3 = null;
         o0 = o6;
-        i1 = arg2;
+        i1 = destId;
         ((api.androidx.navigation.NavAction) o0).$init(i1, o2, o3, i4, o5);
-        ((api.androidx.navigation.NavDestination) self).putAction(arg1, o6);
+        ((api.androidx.navigation.NavDestination) self).putAction(actionId, o6);
         return;
     }
 
     /** putAction(ILandroidx/navigation/NavAction;)V */
-    public static void putAction$2(Object self, int arg1, Object arg2) throws Throwable {
+    public static void putAction2(Object self, int arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0;
         int block = 0;
@@ -1101,7 +1101,7 @@ public final class NavDestination {
             switch (block) {
                 case 0:
                     o0 = "action";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     i0 = ((api.androidx.navigation.NavDestination) self).supportsActions();
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
@@ -1136,20 +1136,20 @@ public final class NavDestination {
     }
 
     /** removeAction(I)V */
-    public static void removeAction(Object self, int arg1) throws Throwable {
+    public static void removeAction(Object self, int actionId) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.navigation.NavDestination) self).actions;
-        ((api.androidx.collection.SparseArrayCompat) o0).remove(arg1);
+        ((api.androidx.collection.SparseArrayCompat) o0).remove(actionId);
         return;
     }
 
     /** removeArgument(Ljava/lang/String;)V */
-    public static void removeArgument(Object self, Object arg1) throws Throwable {
+    public static void removeArgument(Object self, Object argumentName) throws Throwable {
         Object o0 = null;
         o0 = "argumentName";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(argumentName, o0);
         o0 = ((api.androidx.navigation.NavDestination) self)._arguments;
-        ((api.java.util.Map) o0).remove(arg1);
+        ((api.java.util.Map) o0).remove(argumentName);
         return;
     }
 
@@ -1198,7 +1198,7 @@ public final class NavDestination {
                     o0 = ((api.androidx.navigation.NavDestination$Companion) o0).createRoute(arg1);
                     i1 = ((api.java.lang.String) o0).$hashCode();
                     ((api.androidx.navigation.NavDestination) self).setId(i1);
-                    ((api.androidx.navigation.NavDestination) self).addDeepLink$2(o0);
+                    ((api.androidx.navigation.NavDestination) self).addDeepLink2(o0);
                 case 4:
                     o0 = ((api.androidx.navigation.NavDestination) self).deepLinks;
                     o1 = ((api.java.lang.Iterable) o0).iterator();
@@ -1213,7 +1213,7 @@ public final class NavDestination {
                     o4 = api.androidx.navigation.NavDestination.Companion;
                     o5 = ((api.androidx.navigation.NavDestination) self).route;
                     o4 = ((api.androidx.navigation.NavDestination$Companion) o4).createRoute(o5);
-                    i3 = api.kotlin.jvm.internal.p.b(o3, o4);
+                    i3 = api.kotlin.jvm.internal.Intrinsics.b(o3, o4);
                     if (i3 == 0) { block = 5; continue; }
                 case 7:
                     block = 9; continue;
@@ -1221,7 +1221,7 @@ public final class NavDestination {
                     i2 = 0;
                     o2 = null;
                 case 9:
-                    o0 = api.kotlin.jvm.internal.M.a(o0);
+                    o0 = api.kotlin.jvm.internal.TypeIntrinsics.a(o0);
                     ((api.java.util.Collection) o0).remove(o2);
                     ((api.androidx.navigation.NavDestination) self).route = arg1;
                     return;
@@ -1294,7 +1294,7 @@ public final class NavDestination {
                 case 9:
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "sb.toString()";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     return o0;
             }
         }

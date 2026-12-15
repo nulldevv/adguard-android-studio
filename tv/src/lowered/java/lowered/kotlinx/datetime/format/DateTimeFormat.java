@@ -1,21 +1,21 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.DateTimeFormat */
+/** DateTimeFormat.kt (kotlinx.datetime.format.DateTimeFormat) */
 public abstract class DateTimeFormat {
     /** Lkotlinx/datetime/format/DateTimeFormat$Companion; */
     public static Object Companion;
 
     /** format(Ljava/lang/Object;)Ljava/lang/String; */
-    public abstract String format(Object arg1);
+    public abstract String format(Object value);
 
     /** formatTo(Ljava/lang/Appendable;Ljava/lang/Object;)Ljava/lang/Appendable; */
-    public abstract Object formatTo(Object arg1, Object arg2);
+    public abstract Object formatTo(Object appendable, Object value);
 
     /** parse(Ljava/lang/CharSequence;)Ljava/lang/Object; */
-    public abstract Object parse(Object arg1);
+    public abstract Object parse(Object input);
 
     /** parseOrNull(Ljava/lang/CharSequence;)Ljava/lang/Object; */
-    public abstract Object parseOrNull(Object arg1);
+    public abstract Object parseOrNull(Object input);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {

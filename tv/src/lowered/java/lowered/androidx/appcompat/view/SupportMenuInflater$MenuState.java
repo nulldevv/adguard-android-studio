@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view;
 
-/** androidx.appcompat.view.SupportMenuInflater$MenuState */
+/** SupportMenuInflater.java (androidx.appcompat.view.SupportMenuInflater$MenuState) */
 public final class SupportMenuInflater$MenuState {
     public static final int defaultGroupId = 0;
     public static final int defaultItemCategory = 0;
@@ -121,7 +121,7 @@ public final class SupportMenuInflater$MenuState {
                     ((api.java.lang.StringBuilder) arg3).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) arg3).$toString();
                     arg3 = "SupportMenuInflater";
-                    api.io.sentry.android.core.w0.g(arg3, arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(arg3, arg1, arg2);
                     iA1 = 0;
                     arg1 = null;
                     return arg1;
@@ -225,7 +225,7 @@ public final class SupportMenuInflater$MenuState {
                 case 19:
                     o0 = "SupportMenuInflater";
                     o1 = "Ignoring attribute \'itemActionViewLayout\'. Action view already specified.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                 case 20:
                     o0 = ((api.androidx.appcompat.view.SupportMenuInflater$MenuState) self).itemActionProvider;
                     if (o0 == null) { block = 22; continue; }
@@ -451,7 +451,7 @@ public final class SupportMenuInflater$MenuState {
                 case 11:
                     o0 = "SupportMenuInflater";
                     o3 = "Ignoring attribute \'actionProviderClass\'. Action view already specified.";
-                    api.io.sentry.android.core.w0.f(o0, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o3);
                 case 12:
                     ((api.androidx.appcompat.view.SupportMenuInflater$MenuState) self).itemActionProvider = o4;
                 case 13:

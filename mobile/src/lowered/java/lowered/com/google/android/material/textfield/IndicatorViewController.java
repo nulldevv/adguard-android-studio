@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.IndicatorViewController */
+/** IndicatorViewController.java (com.google.android.material.textfield.IndicatorViewController) */
 public final class IndicatorViewController {
     public static final int CAPTION_STATE_ERROR = 1;
     public static final int CAPTION_STATE_HELPER_TEXT = 2;

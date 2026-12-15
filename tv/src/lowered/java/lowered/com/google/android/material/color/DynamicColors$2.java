@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.DynamicColors$2 */
+/** DynamicColors.java (com.google.android.material.color.DynamicColors$2) */
 public final class DynamicColors$2 {
     /** Ljava/lang/Long; */
     public Object version;

@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result;
 
-/** androidx.activity.result.IntentSenderRequest$Builder */
+/** IntentSenderRequest.kt (androidx.activity.result.IntentSenderRequest$Builder) */
 public final class IntentSenderRequest$Builder {
     /** Landroid/content/Intent; */
     public Object fillInIntent;
@@ -13,21 +13,21 @@ public final class IntentSenderRequest$Builder {
     public static void initialize(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "pendingIntent";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = ((api.android.app.PendingIntent) arg1).getIntentSender();
         o0 = "pendingIntent.intentSender";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
         ((api.androidx.activity.result.IntentSenderRequest$Builder) self).$init(arg1);
         return;
     }
 
     /** <init>(Landroid/content/IntentSender;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object intentSender) throws Throwable {
         Object o0 = null;
         o0 = "intentSender";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(intentSender, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).intentSender = arg1;
+        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).intentSender = intentSender;
         return;
     }
 
@@ -45,15 +45,15 @@ public final class IntentSenderRequest$Builder {
     }
 
     /** setFillInIntent(Landroid/content/Intent;)Landroidx/activity/result/IntentSenderRequest$Builder; */
-    public static Object setFillInIntent(Object self, Object arg1) throws Throwable {
-        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).fillInIntent = arg1;
+    public static Object setFillInIntent(Object self, Object fillInIntent) throws Throwable {
+        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).fillInIntent = fillInIntent;
         return self;
     }
 
     /** setFlags(II)Landroidx/activity/result/IntentSenderRequest$Builder; */
-    public static Object setFlags(Object self, int arg1, int arg2) throws Throwable {
-        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).flagsValues = arg1;
-        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).flagsMask = arg2;
+    public static Object setFlags(Object self, int values, int mask) throws Throwable {
+        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).flagsValues = values;
+        ((api.androidx.activity.result.IntentSenderRequest$Builder) self).flagsMask = mask;
         return self;
     }
 }

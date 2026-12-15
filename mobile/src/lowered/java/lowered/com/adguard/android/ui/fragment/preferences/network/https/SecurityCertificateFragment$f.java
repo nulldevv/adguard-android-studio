@@ -1,11 +1,11 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f */
+/** SecurityCertificateFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) */
 public final class SecurityCertificateFragment$f {
-    public String g;
-    public int h;
+    public String title;
+    public int summary;
     /** [Le7/n; */
-    public Object[] i;
+    public Object[] summaryLinks;
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment; */
     public Object j;
 
@@ -14,9 +14,9 @@ public final class SecurityCertificateFragment$f {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i4 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "title";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "summaryLinks";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).j = arg1;
         i2 = api.e.g.U2;
         o3 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f$a.$allocate();
@@ -33,24 +33,24 @@ public final class SecurityCertificateFragment$f {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).h = arg3;
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).i = arg4;
+        ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).title = arg2;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).summary = arg3;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).summaryLinks = arg4;
         return;
     }
 
     /** i()I */
-    public static int i(Object self) throws Throwable {
+    public static int getSummary(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).h;
+        i0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).summary;
         return i0;
     }
 
     /** j()Ljava/lang/String; */
-    public static Object j(Object self) throws Throwable {
+    public static Object getTitle(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).g;
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) self).title;
         return o0;
     }
 }

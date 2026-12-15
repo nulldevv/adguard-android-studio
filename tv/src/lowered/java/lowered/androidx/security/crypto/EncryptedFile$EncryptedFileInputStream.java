@@ -1,6 +1,6 @@
 package lowered.androidx.security.crypto;
 
-/** androidx.security.crypto.EncryptedFile$EncryptedFileInputStream */
+/** EncryptedFile.java (androidx.security.crypto.EncryptedFile$EncryptedFileInputStream) */
 public final class EncryptedFile$EncryptedFileInputStream {
     /** Ljava/io/InputStream; */
     public Object mEncryptedInputStream;

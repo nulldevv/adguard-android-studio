@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.ArrayNode */
+/** ArrayNode.java (com.fasterxml.jackson.databind.node.ArrayNode) */
 public final class ArrayNode {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/List; */

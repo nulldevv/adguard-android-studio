@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomDatabaseKt */
+/** RoomDatabaseExt.kt (androidx.room.RoomDatabaseKt) */
 public final class RoomDatabaseKt {
 
     /** access$acquireTransactionThread(Ljava/util/concurrent/Executor;LP8/n0;Lj7/d;)Ljava/lang/Object; */
@@ -24,14 +24,14 @@ public final class RoomDatabaseKt {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.P8.m.$allocate();
+                    o0 = api.P8.CancellableContinuationImpl$m.$allocate();
                     o1 = api.k7.b.c(arg3);
                     i2 = 1;
-                    ((api.P8.m) o0).$init(o1, i2);
-                    ((api.P8.m) o0).z();
+                    ((api.P8.CancellableContinuationImpl$m) o0).$init(o1, i2);
+                    ((api.P8.CancellableContinuationImpl$m) o0).z();
                     o1 = api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$1.$allocate();
                     ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$1) o1).$init(arg2);
-                    ((api.P8.l) o0).d(o1);
+                    ((api.P8.CancellableContinuation$l) o0).d(o1);
                 case 1:
                     try {
                         o1 = api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2.$allocate();
@@ -48,13 +48,13 @@ public final class RoomDatabaseKt {
                     arg2 = api.java.lang.IllegalStateException.$allocate();
                     o1 = "Unable to acquire a thread to perform the database transaction.";
                     ((api.java.lang.IllegalStateException) arg2).$init(o1, arg1);
-                    ((api.P8.l) o0).j(arg2);
+                    ((api.P8.CancellableContinuation$l) o0).j(arg2);
                 case 4:
-                    arg1 = ((api.P8.m) o0).w();
+                    arg1 = ((api.P8.CancellableContinuationImpl$m) o0).w();
                     arg2 = api.k7.b.d();
                     if (arg1 != arg2) { block = 6; continue; }
                 case 5:
-                    api.l7.h.c(arg3);
+                    api.l7.DebugProbes.c(arg3);
                 case 6:
                     return arg1;
             }
@@ -95,10 +95,10 @@ public final class RoomDatabaseKt {
                     if (i2 != i3) { block = 7; continue; }
                 case 6:
                     arg1 = ((api.androidx.room.RoomDatabaseKt$createTransactionContext$1) o0).L$1;
-                    arg1 = bridge.Runtime.cast(arg1, api.P8.u.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.P8.CompletableJob.class);
                     o0 = ((api.androidx.room.RoomDatabaseKt$createTransactionContext$1) o0).L$0;
                     o0 = bridge.Runtime.cast(o0, api.androidx.room.RoomDatabase.class);
-                    api.e7.p.b(arg2);
+                    api.e7.Result$p.b(arg2);
                     block = 13; continue;
                 case 7:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -106,19 +106,19 @@ public final class RoomDatabaseKt {
                     ((api.java.lang.IllegalStateException) arg1).$init(arg2);
                     throw (Throwable) arg1;
                 case 8:
-                    api.e7.p.b(arg2);
+                    api.e7.Result$p.b(arg2);
                     iA1 = 0;
                     arg2 = null;
                     arg2 = api.P8.r0.b(arg2, i3, arg2);
-                    o2 = ((api.j7.d) o0).getContext();
-                    o4 = api.P8.n0.d;
-                    o2 = ((api.j7.g) o2).get(o4);
-                    o2 = bridge.Runtime.cast(o2, api.P8.n0.class);
+                    o2 = ((api.j7.Continuation$d) o0).getContext();
+                    o4 = api.P8.Job$n0.d;
+                    o2 = ((api.j7.CoroutineContext) o2).get(o4);
+                    o2 = bridge.Runtime.cast(o2, api.P8.Job$n0.class);
                     if (o2 == null) { block = 10; continue; }
                 case 9:
                     o4 = api.androidx.room.RoomDatabaseKt$createTransactionContext$2.$allocate();
                     ((api.androidx.room.RoomDatabaseKt$createTransactionContext$2) o4).$init(arg2);
-                    ((api.P8.n0) o2).X(o4);
+                    ((api.P8.Job$n0) o2).X(o4);
                 case 10:
                     o2 = ((api.androidx.room.RoomDatabase) arg1).getTransactionExecutor();
                     ((api.androidx.room.RoomDatabaseKt$createTransactionContext$1) o0).L$0 = arg1;
@@ -134,15 +134,15 @@ public final class RoomDatabaseKt {
                     arg1 = arg2;
                     arg2 = o5;
                 case 13:
-                    arg2 = bridge.Runtime.cast(arg2, api.j7.e.class);
+                    arg2 = bridge.Runtime.cast(arg2, api.j7.ContinuationInterceptor.class);
                     o1 = api.androidx.room.TransactionElement.$allocate();
                     ((api.androidx.room.TransactionElement) o1).$init(arg1, arg2);
                     o0 = ((api.androidx.room.RoomDatabase) o0).getSuspendingTransactionId();
                     iA0 = api.java.lang.System.identityHashCode(arg1);
                     arg1 = api.l7.b.b(iA0);
-                    arg1 = api.P8.H0.a(o0, arg1);
-                    arg2 = ((api.j7.g) arg2).plus(o1);
-                    arg1 = ((api.j7.g) arg2).plus(arg1);
+                    arg1 = api.P8.ThreadContextElement$H0.a(o0, arg1);
+                    arg2 = ((api.j7.CoroutineContext) arg2).plus(o1);
+                    arg1 = ((api.j7.CoroutineContext) arg2).plus(arg1);
                     return arg1;
             }
         }
@@ -184,7 +184,7 @@ public final class RoomDatabaseKt {
                 case 6:
                     if (i2 != i3) { block = 8; continue; }
                 case 7:
-                    api.e7.p.b(arg3);
+                    api.e7.Result$p.b(arg3);
                     block = 18; continue;
                 case 8:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -197,13 +197,13 @@ public final class RoomDatabaseKt {
                     arg2 = bridge.Runtime.cast(arg2, api.kotlin.jvm.functions.Function1.class);
                     arg1 = ((api.androidx.room.RoomDatabaseKt$withTransaction$1) o0).L$0;
                     arg1 = bridge.Runtime.cast(arg1, api.androidx.room.RoomDatabase.class);
-                    api.e7.p.b(arg3);
+                    api.e7.Result$p.b(arg3);
                     block = 15; continue;
                 case 10:
-                    api.e7.p.b(arg3);
-                    arg3 = ((api.j7.d) o0).getContext();
+                    api.e7.Result$p.b(arg3);
+                    arg3 = ((api.j7.Continuation$d) o0).getContext();
                     o2 = api.androidx.room.TransactionElement.Key;
-                    arg3 = ((api.j7.g) arg3).get(o2);
+                    arg3 = ((api.j7.CoroutineContext) arg3).get(o2);
                     arg3 = bridge.Runtime.cast(arg3, api.androidx.room.TransactionElement.class);
                     if (arg3 == null) { block = 13; continue; }
                 case 11:
@@ -220,7 +220,7 @@ public final class RoomDatabaseKt {
                 case 14:
                     return o1;
                 case 15:
-                    arg3 = bridge.Runtime.cast(arg3, api.j7.g.class);
+                    arg3 = bridge.Runtime.cast(arg3, api.j7.CoroutineContext.class);
                 case 16:
                     o2 = api.androidx.room.RoomDatabaseKt$withTransaction$2.$allocate();
                     i4 = 0;

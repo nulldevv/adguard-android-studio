@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app.strictmode;
 
-/** androidx.fragment.app.strictmode.WrongFragmentContainerViolation */
+/** WrongFragmentContainerViolation.kt (androidx.fragment.app.strictmode.WrongFragmentContainerViolation) */
 public final class WrongFragmentContainerViolation {
     /** Landroid/view/ViewGroup; */
     public Object container;
@@ -9,9 +9,9 @@ public final class WrongFragmentContainerViolation {
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "fragment";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "container";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         o1 = "Attempting to add fragment ";

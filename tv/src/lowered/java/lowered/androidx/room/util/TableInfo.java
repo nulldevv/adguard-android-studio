@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.TableInfo */
+/** TableInfo.kt (androidx.room.util.TableInfo) */
 public final class TableInfo {
     public static final int CREATED_FROM_DATABASE = 2;
     public static final int CREATED_FROM_ENTITY = 1;
@@ -28,33 +28,33 @@ public final class TableInfo {
     }
 
     /** <init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object name, Object columns, Object foreignKeys) throws Throwable {
         Object o0 = null;
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(name, o0);
         o0 = "columns";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(columns, o0);
         o0 = "foreignKeys";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(foreignKeys, o0);
         o0 = api.n6.V.d();
-        ((api.androidx.room.util.TableInfo) self).$init(arg1, arg2, arg3, o0);
+        ((api.androidx.room.util.TableInfo) self).$init(name, columns, foreignKeys, o0);
         return;
     }
 
     /** <init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize$2(Object self, Object name, Object columns, Object foreignKeys, Object indices) throws Throwable {
         Object o0 = null;
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(name, o0);
         o0 = "columns";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(columns, o0);
         o0 = "foreignKeys";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(foreignKeys, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.util.TableInfo) self).name = arg1;
-        ((api.androidx.room.util.TableInfo) self).columns = arg2;
-        ((api.androidx.room.util.TableInfo) self).foreignKeys = arg3;
-        ((api.androidx.room.util.TableInfo) self).indices = arg4;
+        ((api.androidx.room.util.TableInfo) self).name = name;
+        ((api.androidx.room.util.TableInfo) self).columns = columns;
+        ((api.androidx.room.util.TableInfo) self).foreignKeys = foreignKeys;
+        ((api.androidx.room.util.TableInfo) self).indices = indices;
         return;
     }
 
@@ -86,7 +86,7 @@ public final class TableInfo {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -94,11 +94,11 @@ public final class TableInfo {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.room.util.TableInfo ? 1 : 0);
+                    i1 = (other instanceof api.androidx.room.util.TableInfo ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
@@ -106,23 +106,23 @@ public final class TableInfo {
                     return i2;
                 case 4:
                     o1 = ((api.androidx.room.util.TableInfo) self).name;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.room.util.TableInfo.class);
-                    o3 = ((api.androidx.room.util.TableInfo) arg1).name;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    other = bridge.Runtime.cast(other, api.androidx.room.util.TableInfo.class);
+                    o3 = ((api.androidx.room.util.TableInfo) other).name;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o3);
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
                     o1 = ((api.androidx.room.util.TableInfo) self).columns;
-                    o3 = ((api.androidx.room.util.TableInfo) arg1).columns;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    o3 = ((api.androidx.room.util.TableInfo) other).columns;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o3);
                     if (i1 != 0) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
                     o1 = ((api.androidx.room.util.TableInfo) self).foreignKeys;
-                    o3 = ((api.androidx.room.util.TableInfo) arg1).foreignKeys;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    o3 = ((api.androidx.room.util.TableInfo) other).foreignKeys;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o3);
                     if (i1 != 0) { block = 10; continue; }
                 case 9:
                     return i2;
@@ -130,12 +130,12 @@ public final class TableInfo {
                     o1 = ((api.androidx.room.util.TableInfo) self).indices;
                     if (o1 == null) { block = 14; continue; }
                 case 11:
-                    arg1 = ((api.androidx.room.util.TableInfo) arg1).indices;
-                    if (arg1 != null) { block = 13; continue; }
+                    other = ((api.androidx.room.util.TableInfo) other).indices;
+                    if (other != null) { block = 13; continue; }
                 case 12:
                     block = 14; continue;
                 case 13:
-                    i0 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o1, other);
                 case 14:
                     return i0;
             }

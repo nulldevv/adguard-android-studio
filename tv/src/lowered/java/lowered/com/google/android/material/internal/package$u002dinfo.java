@@ -1,5 +1,5 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.package-info */
+/** package-info.java (com.google.android.material.internal.package-info) */
 public final class package$u002dinfo {
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.WakeLocks */
+/** WakeLocks.kt (androidx.work.impl.utils.WakeLocks) */
 public final class WakeLocks {
     public static String TAG;
 
@@ -10,7 +10,7 @@ public final class WakeLocks {
         o0 = "WakeLocks";
         o0 = api.androidx.work.Logger.tagWithPrefix(o0);
         o1 = "tagWithPrefix(\"WakeLocks\")";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         api.androidx.work.impl.utils.WakeLocks.TAG = o0;
         return;
     }
@@ -32,7 +32,7 @@ public final class WakeLocks {
                     try {
                         o2 = ((api.androidx.work.impl.utils.WakeLocksHolder) o1).getWakeLocks();
                         ((api.java.util.Map) o0).putAll(o2);
-                        o2 = api.m6.E.a;
+                        o2 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
@@ -78,7 +78,7 @@ public final class WakeLocks {
     }
 
     /** newWakeLock(Landroid/content/Context;Ljava/lang/String;)Landroid/os/PowerManager$WakeLock; */
-    public static Object newWakeLock(Object arg1, Object arg2) throws Throwable {
+    public static Object newWakeLock(Object context, Object tag) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         Throwable caughtError = null;
@@ -87,43 +87,43 @@ public final class WakeLocks {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     o0 = "tag";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg1 = ((api.android.content.Context) arg1).getApplicationContext();
+                    api.kotlin.jvm.internal.Intrinsics.f(tag, o0);
+                    context = ((api.android.content.Context) context).getApplicationContext();
                     o0 = "power";
-                    arg1 = ((api.android.content.Context) arg1).getSystemService(o0);
+                    context = ((api.android.content.Context) context).getSystemService(o0);
                     o0 = "null cannot be cast to non-null type android.os.PowerManager";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.android.os.PowerManager.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(context, o0);
+                    context = bridge.Runtime.cast(context, api.android.os.PowerManager.class);
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "WorkManager: ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
-                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.lang.StringBuilder) o0).append(tag);
+                    tag = ((api.java.lang.StringBuilder) o0).$toString();
                     i0 = 1;
-                    arg1 = ((api.android.os.PowerManager) arg1).newWakeLock(i0, arg2);
+                    context = ((api.android.os.PowerManager) context).newWakeLock(i0, tag);
                     o0 = api.androidx.work.impl.utils.WakeLocksHolder.INSTANCE;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = ((api.androidx.work.impl.utils.WakeLocksHolder) o0).getWakeLocks();
-                        arg2 = ((api.java.util.WeakHashMap) o1).put(arg1, arg2);
-                        arg2 = bridge.Runtime.cast(arg2, api.java.lang.String.class);
+                        tag = ((api.java.util.WeakHashMap) o1).put(context, tag);
+                        tag = bridge.Runtime.cast(tag, api.java.lang.String.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 2:
                     bridge.Runtime.unlock(o0);
-                    arg2 = "wakeLock";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
-                    return arg1;
+                    tag = "wakeLock";
+                    api.kotlin.jvm.internal.Intrinsics.e(context, tag);
+                    return context;
                 case 3:
-                    arg1 = caughtError;
+                    context = caughtError;
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) context;
             }
         }
     }

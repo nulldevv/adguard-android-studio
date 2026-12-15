@@ -1,6 +1,6 @@
 package lowered.android.support.v4.os;
 
-/** android.support.v4.os.ResultReceiver */
+/** ResultReceiver.java (android.support.v4.os.ResultReceiver) */
 public final class ResultReceiver {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;
@@ -31,7 +31,7 @@ public final class ResultReceiver {
         o0 = null;
         ((api.android.support.v4.os.ResultReceiver) self).i = o0;
         arg1 = ((api.android.os.Parcel) arg1).readStrongBinder();
-        arg1 = api.android.support.v4.os.a$a.n0(arg1);
+        arg1 = api.android.support.v4.os.IResultReceiver$a.n0(arg1);
         ((api.android.support.v4.os.ResultReceiver) self).j = arg1;
         return;
     }
@@ -69,7 +69,7 @@ public final class ResultReceiver {
                     if (o0 == null) { block = 7; continue; }
                 case 6:
                     try {
-                        ((api.android.support.v4.os.a) o0).l0(arg1, arg2);
+                        ((api.android.support.v4.os.IResultReceiver) o0).l0(arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 7; continue;

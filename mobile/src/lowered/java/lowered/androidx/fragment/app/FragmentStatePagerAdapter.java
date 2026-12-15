@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentStatePagerAdapter */
+/** FragmentStatePagerAdapter.java (androidx.fragment.app.FragmentStatePagerAdapter) */
 public abstract class FragmentStatePagerAdapter {
     public static final int BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT = 1;
     public static final int BEHAVIOR_SET_USER_VISIBLE_HINT = 0;
@@ -318,7 +318,7 @@ public abstract class FragmentStatePagerAdapter {
                     ((api.java.lang.StringBuilder) o2).append(o1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
                     o2 = "FragmentStatePagerAdapt";
-                    api.io.sentry.android.core.w0.f(o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o2, o1);
                     block = 6; continue;
                 case 13:
                     return;

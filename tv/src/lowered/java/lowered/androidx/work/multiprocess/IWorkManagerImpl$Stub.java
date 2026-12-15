@@ -1,6 +1,6 @@
 package lowered.androidx.work.multiprocess;
 
-/** androidx.work.multiprocess.IWorkManagerImpl$Stub */
+/** IWorkManagerImpl.java (androidx.work.multiprocess.IWorkManagerImpl$Stub) */
 public final class IWorkManagerImpl$Stub {
     public static final int TRANSACTION_cancelAllWork = 7;
     public static final int TRANSACTION_cancelAllWorkByTag = 5;

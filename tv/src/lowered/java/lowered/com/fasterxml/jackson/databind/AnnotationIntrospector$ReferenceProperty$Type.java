@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.AnnotationIntrospector$ReferenceProperty$Type */
+/** AnnotationIntrospector.java (com.fasterxml.jackson.databind.AnnotationIntrospector$ReferenceProperty$Type) */
 public final class AnnotationIntrospector$ReferenceProperty$Type {
     /** [Lcom/fasterxml/jackson/databind/AnnotationIntrospector$ReferenceProperty$Type; */
     public static Object[] $VALUES;

@@ -1,41 +1,41 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.ConstantFormatStructure */
+/** FormatStructure.kt (kotlinx.datetime.internal.format.ConstantFormatStructure) */
 public final class ConstantFormatStructure {
     public String string;
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object string) throws Throwable {
         Object o0 = null;
         o0 = "string";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(string, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.internal.format.ConstantFormatStructure) self).string = arg1;
+        ((api.kotlinx.datetime.internal.format.ConstantFormatStructure) self).string = string;
         return;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.internal.format.ConstantFormatStructure ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.internal.format.ConstantFormatStructure ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.internal.format.ConstantFormatStructure) self).string;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.internal.format.ConstantFormatStructure.class);
-                    arg1 = ((api.kotlinx.datetime.internal.format.ConstantFormatStructure) arg1).string;
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.internal.format.ConstantFormatStructure.class);
+                    other = ((api.kotlinx.datetime.internal.format.ConstantFormatStructure) other).string;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     iA1 = 1;
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 4:
                     return iA1;
             }
@@ -103,7 +103,7 @@ public final class ConstantFormatStructure {
                     if (i7 != 0) { block = 7; continue; }
                 case 6:
                     o1 = ((api.java.lang.String) o1).substring(i2, i6);
-                    api.kotlin.jvm.internal.p.f(o1, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o4);
                     block = 8; continue;
                 case 7:
                     i6 = i6 + 1;
@@ -126,7 +126,7 @@ public final class ConstantFormatStructure {
                     if (i7 != 0) { block = 12; continue; }
                 case 11:
                     o1 = ((api.java.lang.String) o1).substring(i6);
-                    api.kotlin.jvm.internal.p.f(o1, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o4);
                     block = 15; continue;
                 case 12:
                     i6 = i6 + 1;
@@ -157,7 +157,7 @@ public final class ConstantFormatStructure {
                 case 20:
                     i5 = i5 + 1;
                     o3 = ((api.java.lang.String) o1).substring(i2, i5);
-                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o4);
                     block = 22; continue;
                 case 21:
                     i5 = i5 + -1;
@@ -176,7 +176,7 @@ public final class ConstantFormatStructure {
                 case 25:
                     i2 = i2 + 1;
                     o1 = ((api.java.lang.String) o1).substring(i2);
-                    api.kotlin.jvm.internal.p.f(o1, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o4);
                     block = 27; continue;
                 case 26:
                     i2 = i2 + -1;

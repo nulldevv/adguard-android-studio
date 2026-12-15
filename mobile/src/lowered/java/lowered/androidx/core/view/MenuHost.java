@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.MenuHost */
+/** MenuHost.java (androidx.core.view.MenuHost) */
 public abstract class MenuHost {
 
     /** addMenuProvider(Landroidx/core/view/MenuProvider;)V */

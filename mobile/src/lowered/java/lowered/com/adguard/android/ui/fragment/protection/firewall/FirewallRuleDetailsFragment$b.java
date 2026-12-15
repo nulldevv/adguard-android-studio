@@ -1,11 +1,11 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b */
+/** FirewallRuleDetailsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) */
 public final class FirewallRuleDetailsFragment$b {
     /** Ljava/util/List; */
-    public Object g;
+    public Object inGroupApps;
     /** LC5/a; */
-    public Object h;
+    public Object openedHolder;
     /** Lcom/adguard/android/ui/fragment/protection/firewall/FirewallRuleDetailsFragment; */
     public Object i;
 
@@ -14,9 +14,9 @@ public final class FirewallRuleDetailsFragment$b {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "inGroupApps";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "openedHolder";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) self).i = arg1;
         i2 = api.e.g.y3;
         o3 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b$a.$allocate();
@@ -32,16 +32,16 @@ public final class FirewallRuleDetailsFragment$b {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) self).h = arg3;
+        ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) self).inGroupApps = arg2;
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) self).openedHolder = arg3;
         return;
     }
 
     /** i()LC5/a; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getOpenedHolder(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) self).h;
+        o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$b) self).openedHolder;
         return o0;
     }
 }

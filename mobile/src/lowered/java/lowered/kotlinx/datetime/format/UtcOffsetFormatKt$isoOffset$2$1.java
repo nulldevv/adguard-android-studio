@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$2$1 */
+/** UtcOffsetFormat.kt (kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$2$1) */
 public final class UtcOffsetFormatKt$isoOffset$2$1 {
     /** Lkotlinx/datetime/format/UtcOffsetFormatKt$isoOffset$2$1; */
     public static Object INSTANCE;
@@ -18,7 +18,7 @@ public final class UtcOffsetFormatKt$isoOffset$2$1 {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -26,7 +26,7 @@ public final class UtcOffsetFormatKt$isoOffset$2$1 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.DateTimeFormatBuilder$WithUtcOffset.class);
         ((api.kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$2$1) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -35,7 +35,7 @@ public final class UtcOffsetFormatKt$isoOffset$2$1 {
         Object o0 = null;
         int i0 = 0;
         o0 = "$this$alternativeParsing";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 122;
         api.kotlinx.datetime.format.DateTimeFormatBuilderKt.$char(arg1, i0);
         return;

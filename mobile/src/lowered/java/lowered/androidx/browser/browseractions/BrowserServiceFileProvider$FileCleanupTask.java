@@ -1,6 +1,6 @@
 package lowered.androidx.browser.browseractions;
 
-/** androidx.browser.browseractions.BrowserServiceFileProvider$FileCleanupTask */
+/** BrowserServiceFileProvider.java (androidx.browser.browseractions.BrowserServiceFileProvider$FileCleanupTask) */
 public final class BrowserServiceFileProvider$FileCleanupTask {
     public static long CLEANUP_REQUIRED_TIME_SPAN;
     public static long DELETION_FAILED_REATTEMPT_DURATION;
@@ -201,7 +201,7 @@ public final class BrowserServiceFileProvider$FileCleanupTask {
                         o9 = ((api.java.io.File) o9).getAbsoluteFile();
                         ((api.java.lang.StringBuilder) o10).append$2(o9);
                         o9 = ((api.java.lang.StringBuilder) o10).$toString();
-                        api.io.sentry.android.core.w0.d(o7, o9);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(o7, o9);
                         i7 = i1;
                     } catch (Throwable error) {
                         caughtError = error;

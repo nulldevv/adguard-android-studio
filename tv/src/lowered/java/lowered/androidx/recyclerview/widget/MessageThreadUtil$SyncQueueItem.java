@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.MessageThreadUtil$SyncQueueItem */
+/** MessageThreadUtil.java (androidx.recyclerview.widget.MessageThreadUtil$SyncQueueItem) */
 public final class MessageThreadUtil$SyncQueueItem {
     /** Landroidx/recyclerview/widget/MessageThreadUtil$SyncQueueItem; */
     public static Object sPool;

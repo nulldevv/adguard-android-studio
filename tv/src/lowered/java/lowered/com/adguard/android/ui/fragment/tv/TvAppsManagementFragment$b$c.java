@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b$c */
+/** TvAppsManagementFragment.kt (com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b$c) */
 public final class TvAppsManagementFragment$b$c {
     /** Ly4/a; */
     public Object e;
@@ -13,7 +13,7 @@ public final class TvAppsManagementFragment$b$c {
         ((api.com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b$c) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b$c) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -26,19 +26,19 @@ public final class TvAppsManagementFragment$b$c {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b$c) self).e;
-                    o0 = ((api.y4.a) o0).a();
+                    o0 = ((api.y4.Holder) o0).a();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
                     o1 = api.com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b.h(arg1);
-                    o1 = ((api.y4.a) o1).a();
+                    o1 = ((api.y4.Holder) o1).a();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Boolean.class);
                     i1 = ((api.java.lang.Boolean) o1).booleanValue();
                     if (i0 != i1) { block = 9; continue; }
                 case 1:
                     o0 = ((api.com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b$c) self).i;
-                    o0 = ((api.b2.e$b) o0).a();
+                    o0 = ((api.b2.TvAppsManagementViewModel$b) o0).a();
                     o1 = api.java.util.ArrayList.$allocate();
                     i2 = 10;
                     i3 = api.n6.q.x(o0, i2);
@@ -49,13 +49,13 @@ public final class TvAppsManagementFragment$b$c {
                     if (i3 == 0) { block = 4; continue; }
                 case 3:
                     o3 = ((api.java.util.Iterator) o0).next();
-                    o3 = bridge.Runtime.cast(o3, api.h.d$d.class);
-                    o3 = ((api.h.d$d) o3).a();
+                    o3 = bridge.Runtime.cast(o3, api.h.AppsProvider$d.class);
+                    o3 = ((api.h.AppsProvider$d) o3).a();
                     ((api.java.util.Collection) o1).add(o3);
                     block = 2; continue;
                 case 4:
                     arg1 = api.com.adguard.android.ui.fragment.tv.TvAppsManagementFragment$b.g(arg1);
-                    arg1 = ((api.b2.e$b) arg1).a();
+                    arg1 = ((api.b2.TvAppsManagementViewModel$b) arg1).a();
                     o0 = api.java.util.ArrayList.$allocate();
                     i2 = api.n6.q.x(arg1, i2);
                     ((api.java.util.ArrayList) o0).$init(i2);
@@ -65,12 +65,12 @@ public final class TvAppsManagementFragment$b$c {
                     if (i2 == 0) { block = 7; continue; }
                 case 6:
                     o2 = ((api.java.util.Iterator) arg1).next();
-                    o2 = bridge.Runtime.cast(o2, api.h.d$d.class);
-                    o2 = ((api.h.d$d) o2).a();
+                    o2 = bridge.Runtime.cast(o2, api.h.AppsProvider$d.class);
+                    o2 = ((api.h.AppsProvider$d) o2).a();
                     ((api.java.util.Collection) o0).add(o2);
                     block = 5; continue;
                 case 7:
-                    iA1 = api.kotlin.jvm.internal.p.a(o1, o0);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o0);
                     if (iA1 == 0) { block = 9; continue; }
                 case 8:
                     iA1 = 1;

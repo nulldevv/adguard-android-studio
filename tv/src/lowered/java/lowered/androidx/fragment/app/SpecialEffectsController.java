@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.SpecialEffectsController */
+/** SpecialEffectsController.kt (androidx.fragment.app.SpecialEffectsController) */
 public abstract class SpecialEffectsController {
     /** Landroidx/fragment/app/SpecialEffectsController$Companion; */
     public static Object Companion;
@@ -14,7 +14,7 @@ public abstract class SpecialEffectsController {
     public Object runningOperations;
 
     /** executeOperations(Ljava/util/List;Z)V */
-    public abstract void executeOperations(Object arg1, boolean arg2);
+    public abstract void executeOperations(Object operations, boolean isPop);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -29,18 +29,18 @@ public abstract class SpecialEffectsController {
     }
 
     /** <init>(Landroid/view/ViewGroup;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object container) throws Throwable {
         Object o0 = null;
         o0 = "container";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(container, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.fragment.app.SpecialEffectsController) self).container = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.fragment.app.SpecialEffectsController) self).pendingOperations = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.fragment.app.SpecialEffectsController) self).runningOperations = arg1;
+        ((api.androidx.fragment.app.SpecialEffectsController) self).container = container;
+        container = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) container).$init();
+        ((api.androidx.fragment.app.SpecialEffectsController) self).pendingOperations = container;
+        container = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) container).$init();
+        ((api.androidx.fragment.app.SpecialEffectsController) self).runningOperations = container;
         return;
     }
 
@@ -57,7 +57,7 @@ public abstract class SpecialEffectsController {
     }
 
     /** enqueue(Landroidx/fragment/app/SpecialEffectsController$Operation$State;Landroidx/fragment/app/SpecialEffectsController$Operation$LifecycleImpact;Landroidx/fragment/app/FragmentStateManager;)V */
-    public static void enqueue(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void enqueue(Object self, Object finalState, Object lifecycleImpact, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -72,7 +72,7 @@ public abstract class SpecialEffectsController {
                         ((api.androidx.core.os.CancellationSignal) o1).$init();
                         o2 = ((api.androidx.fragment.app.FragmentStateManager) arg3).getFragment();
                         o3 = "fragmentStateManager.fragment";
-                        api.kotlin.jvm.internal.p.e(o2, o3);
+                        api.kotlin.jvm.internal.Intrinsics.e(o2, o3);
                         o2 = ((api.androidx.fragment.app.SpecialEffectsController) self).findPendingOperation(o2);
                         if (o2 == null) { block = 5; continue; }
                     } catch (Throwable error) {
@@ -81,7 +81,7 @@ public abstract class SpecialEffectsController {
                     }
                 case 2:
                     try {
-                        ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).mergeWith(arg1, arg2);
+                        ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).mergeWith(finalState, lifecycleImpact);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -90,21 +90,21 @@ public abstract class SpecialEffectsController {
                     bridge.Runtime.unlock(o0);
                     return;
                 case 4:
-                    arg1 = caughtError;
+                    finalState = caughtError;
                     block = 7; continue;
                 case 5:
                     try {
                         o2 = api.androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation.$allocate();
-                        ((api.androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation) o2).$init(arg1, arg2, arg3, o1);
-                        arg1 = ((api.androidx.fragment.app.SpecialEffectsController) self).pendingOperations;
-                        ((api.java.util.List) arg1).add(o2);
-                        arg1 = api.androidx.fragment.app.t.$allocate();
-                        ((api.androidx.fragment.app.t) arg1).$init(self, o2);
-                        ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).addCompletionListener(arg1);
-                        arg1 = api.androidx.fragment.app.u.$allocate();
-                        ((api.androidx.fragment.app.u) arg1).$init(self, o2);
-                        ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).addCompletionListener(arg1);
-                        arg1 = api.m6.E.a;
+                        ((api.androidx.fragment.app.SpecialEffectsController$FragmentStateManagerOperation) o2).$init(finalState, lifecycleImpact, arg3, o1);
+                        finalState = ((api.androidx.fragment.app.SpecialEffectsController) self).pendingOperations;
+                        ((api.java.util.List) finalState).add(o2);
+                        finalState = api.androidx.fragment.app.t.$allocate();
+                        ((api.androidx.fragment.app.t) finalState).$init(self, o2);
+                        ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).addCompletionListener(finalState);
+                        finalState = api.androidx.fragment.app.u.$allocate();
+                        ((api.androidx.fragment.app.u) finalState).$init(self, o2);
+                        ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).addCompletionListener(finalState);
+                        finalState = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -114,7 +114,7 @@ public abstract class SpecialEffectsController {
                     return;
                 case 7:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) finalState;
             }
         }
     }
@@ -128,9 +128,9 @@ public abstract class SpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "$operation";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg1 = ((api.androidx.fragment.app.SpecialEffectsController) arg1).pendingOperations;
                     iA0 = ((api.java.util.List) arg1).contains(arg2);
                     if (iA0 == 0) { block = 2; continue; }
@@ -139,7 +139,7 @@ public abstract class SpecialEffectsController {
                     arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg2).getFragment();
                     arg2 = ((api.androidx.fragment.app.Fragment) arg2).mView;
                     o0 = "operation.fragment.mView";
-                    api.kotlin.jvm.internal.p.e(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg2, o0);
                     ((api.androidx.fragment.app.SpecialEffectsController$Operation$State) arg1).applyState(arg2);
                 case 2:
                     return;
@@ -151,9 +151,9 @@ public abstract class SpecialEffectsController {
     public static void enqueue$lambda$4$lambda$3(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "$operation";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = ((api.androidx.fragment.app.SpecialEffectsController) arg1).pendingOperations;
         ((api.java.util.List) o0).remove(arg2);
         arg1 = ((api.androidx.fragment.app.SpecialEffectsController) arg1).runningOperations;
@@ -162,7 +162,7 @@ public abstract class SpecialEffectsController {
     }
 
     /** findPendingOperation(Landroidx/fragment/app/Fragment;)Landroidx/fragment/app/SpecialEffectsController$Operation; */
-    public static Object findPendingOperation(Object self, Object arg1) throws Throwable {
+    public static Object findPendingOperation(Object self, Object fragment) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -179,7 +179,7 @@ public abstract class SpecialEffectsController {
                     o2 = o1;
                     o2 = bridge.Runtime.cast(o2, api.androidx.fragment.app.SpecialEffectsController$Operation.class);
                     o3 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).getFragment();
-                    i3 = api.kotlin.jvm.internal.p.a(o3, arg1);
+                    i3 = api.kotlin.jvm.internal.Intrinsics.a(o3, fragment);
                     if (i3 == 0) { block = 1; continue; }
                 case 3:
                     i2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).isCanceled();
@@ -197,7 +197,7 @@ public abstract class SpecialEffectsController {
     }
 
     /** findRunningOperation(Landroidx/fragment/app/Fragment;)Landroidx/fragment/app/SpecialEffectsController$Operation; */
-    public static Object findRunningOperation(Object self, Object arg1) throws Throwable {
+    public static Object findRunningOperation(Object self, Object fragment) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -214,7 +214,7 @@ public abstract class SpecialEffectsController {
                     o2 = o1;
                     o2 = bridge.Runtime.cast(o2, api.androidx.fragment.app.SpecialEffectsController$Operation.class);
                     o3 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).getFragment();
-                    i3 = api.kotlin.jvm.internal.p.a(o3, arg1);
+                    i3 = api.kotlin.jvm.internal.Intrinsics.a(o3, fragment);
                     if (i3 == 0) { block = 1; continue; }
                 case 3:
                     i2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o2).isCanceled();
@@ -243,7 +243,7 @@ public abstract class SpecialEffectsController {
     public static Object getOrCreateController$2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.fragment.app.SpecialEffectsController.Companion;
-        arg1 = ((api.androidx.fragment.app.SpecialEffectsController$Companion) o0).getOrCreateController$2(arg1, arg2);
+        arg1 = ((api.androidx.fragment.app.SpecialEffectsController$Companion) o0).getOrCreateController2(arg1, arg2);
         return arg1;
     }
 
@@ -270,7 +270,7 @@ public abstract class SpecialEffectsController {
                     o2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o1).getFragment();
                     o2 = ((api.androidx.fragment.app.Fragment) o2).requireView();
                     o3 = "fragment.requireView()";
-                    api.kotlin.jvm.internal.p.e(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o3);
                     o3 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.Companion;
                     i2 = ((api.android.view.View) o2).getVisibility();
                     o2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation$State$Companion) o3).from(i2);
@@ -284,7 +284,7 @@ public abstract class SpecialEffectsController {
     }
 
     /** enqueueAdd(Landroidx/fragment/app/SpecialEffectsController$Operation$State;Landroidx/fragment/app/FragmentStateManager;)V */
-    public static void enqueueAdd(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void enqueueAdd(Object self, Object finalState, Object fragmentStateManager) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -292,9 +292,9 @@ public abstract class SpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "finalState";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(finalState, o0);
                     o0 = "fragmentStateManager";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(fragmentStateManager, o0);
                     i0 = 2;
                     i0 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i0);
                     if (i0 == 0) { block = 2; continue; }
@@ -303,21 +303,21 @@ public abstract class SpecialEffectsController {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "SpecialEffectsController: Enqueuing add operation for fragment ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    o1 = ((api.androidx.fragment.app.FragmentStateManager) arg2).getFragment();
+                    o1 = ((api.androidx.fragment.app.FragmentStateManager) fragmentStateManager).getFragment();
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "FragmentManager";
                     api.android.util.Log.v(o1, o0);
                 case 2:
                     o0 = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.ADDING;
-                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(arg1, o0, arg2);
+                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(finalState, o0, fragmentStateManager);
                     return;
             }
         }
     }
 
     /** enqueueHide(Landroidx/fragment/app/FragmentStateManager;)V */
-    public static void enqueueHide(Object self, Object arg1) throws Throwable {
+    public static void enqueueHide(Object self, Object fragmentStateManager) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -325,7 +325,7 @@ public abstract class SpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "fragmentStateManager";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(fragmentStateManager, o0);
                     i0 = 2;
                     i0 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i0);
                     if (i0 == 0) { block = 2; continue; }
@@ -334,7 +334,7 @@ public abstract class SpecialEffectsController {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "SpecialEffectsController: Enqueuing hide operation for fragment ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    o1 = ((api.androidx.fragment.app.FragmentStateManager) arg1).getFragment();
+                    o1 = ((api.androidx.fragment.app.FragmentStateManager) fragmentStateManager).getFragment();
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "FragmentManager";
@@ -342,14 +342,14 @@ public abstract class SpecialEffectsController {
                 case 2:
                     o0 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.GONE;
                     o1 = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.NONE;
-                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(o0, o1, arg1);
+                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(o0, o1, fragmentStateManager);
                     return;
             }
         }
     }
 
     /** enqueueRemove(Landroidx/fragment/app/FragmentStateManager;)V */
-    public static void enqueueRemove(Object self, Object arg1) throws Throwable {
+    public static void enqueueRemove(Object self, Object fragmentStateManager) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -357,7 +357,7 @@ public abstract class SpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "fragmentStateManager";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(fragmentStateManager, o0);
                     i0 = 2;
                     i0 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i0);
                     if (i0 == 0) { block = 2; continue; }
@@ -366,7 +366,7 @@ public abstract class SpecialEffectsController {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "SpecialEffectsController: Enqueuing remove operation for fragment ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    o1 = ((api.androidx.fragment.app.FragmentStateManager) arg1).getFragment();
+                    o1 = ((api.androidx.fragment.app.FragmentStateManager) fragmentStateManager).getFragment();
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "FragmentManager";
@@ -374,14 +374,14 @@ public abstract class SpecialEffectsController {
                 case 2:
                     o0 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.REMOVED;
                     o1 = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.REMOVING;
-                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(o0, o1, arg1);
+                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(o0, o1, fragmentStateManager);
                     return;
             }
         }
     }
 
     /** enqueueShow(Landroidx/fragment/app/FragmentStateManager;)V */
-    public static void enqueueShow(Object self, Object arg1) throws Throwable {
+    public static void enqueueShow(Object self, Object fragmentStateManager) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -389,7 +389,7 @@ public abstract class SpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "fragmentStateManager";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(fragmentStateManager, o0);
                     i0 = 2;
                     i0 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i0);
                     if (i0 == 0) { block = 2; continue; }
@@ -398,7 +398,7 @@ public abstract class SpecialEffectsController {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "SpecialEffectsController: Enqueuing show operation for fragment ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    o1 = ((api.androidx.fragment.app.FragmentStateManager) arg1).getFragment();
+                    o1 = ((api.androidx.fragment.app.FragmentStateManager) fragmentStateManager).getFragment();
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "FragmentManager";
@@ -406,7 +406,7 @@ public abstract class SpecialEffectsController {
                 case 2:
                     o0 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.VISIBLE;
                     o1 = api.androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact.NONE;
-                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(o0, o1, arg1);
+                    ((api.androidx.fragment.app.SpecialEffectsController) self).enqueue(o0, o1, fragmentStateManager);
                     return;
             }
         }
@@ -590,7 +590,7 @@ public abstract class SpecialEffectsController {
                     }
                 case 20:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 10; continue;
@@ -827,7 +827,7 @@ public abstract class SpecialEffectsController {
                     }
                 case 23:
                     try {
-                        o0 = api.m6.E.a;
+                        o0 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -880,10 +880,10 @@ public abstract class SpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "fragmentStateManager";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.androidx.fragment.app.FragmentStateManager) arg1).getFragment();
                     o0 = "fragmentStateManager.fragment";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     o0 = ((api.androidx.fragment.app.SpecialEffectsController) self).findPendingOperation(arg1);
                     i1 = 0;
                     o1 = null;
@@ -970,7 +970,7 @@ public abstract class SpecialEffectsController {
                         o6 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o4).getFragment();
                         o6 = ((api.androidx.fragment.app.Fragment) o6).mView;
                         o7 = "operation.fragment.mView";
-                        api.kotlin.jvm.internal.p.e(o6, o7);
+                        api.kotlin.jvm.internal.Intrinsics.e(o6, o7);
                         o5 = ((api.androidx.fragment.app.SpecialEffectsController$Operation$State$Companion) o5).asOperationState(o6);
                         o4 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o4).getFinalState();
                         o6 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.VISIBLE;
@@ -1049,7 +1049,7 @@ public abstract class SpecialEffectsController {
                 case 13:
                     try {
                         ((api.androidx.fragment.app.SpecialEffectsController) self).isContainerPostponed = i1;
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -1065,8 +1065,8 @@ public abstract class SpecialEffectsController {
     }
 
     /** updateOperationDirection(Z)V */
-    public static void updateOperationDirection(Object self, int arg1) throws Throwable {
-        ((api.androidx.fragment.app.SpecialEffectsController) self).operationDirectionIsPop = arg1;
+    public static void updateOperationDirection(Object self, int isPop) throws Throwable {
+        ((api.androidx.fragment.app.SpecialEffectsController) self).operationDirectionIsPop = isPop;
         return;
     }
 }

@@ -1,13 +1,13 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment */
+/** OnboardingPrivacyFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) */
 public final class OnboardingPrivacyFragment {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingPrivacyFragment$a; */
     public static Object u;
     /** Lcom/adguard/android/ui/viewmodel/onboarding/a$c; */
-    public Object s;
+    public Object selectedLevel;
     /** Landroid/widget/TextView; */
-    public Object t;
+    public Object selectedPreview;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -26,9 +26,9 @@ public final class OnboardingPrivacyFragment {
         Object o0 = null;
         int i0 = 0;
         i0 = api.e.g.f1;
-        ((api.U1.a) self).$init(i0);
-        o0 = api.com.adguard.android.ui.viewmodel.onboarding.a$c.None;
-        ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).s = o0;
+        ((api.U1.AnimationOnboardingFragment) self).$init(i0);
+        o0 = api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$c.None;
+        ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedLevel = o0;
         return;
     }
 
@@ -58,13 +58,13 @@ public final class OnboardingPrivacyFragment {
 
     /** P(Lcom/adguard/android/ui/fragment/onboarding/OnboardingPrivacyFragment;)Lcom/adguard/android/ui/viewmodel/onboarding/a$c; */
     public static Object P(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).s;
+        arg1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).selectedLevel;
         return arg1;
     }
 
     /** Q(Lcom/adguard/android/ui/fragment/onboarding/OnboardingPrivacyFragment;ILandroid/os/Bundle;)V */
     public static void Q(Object arg1, int arg2, Object arg3) throws Throwable {
-        ((api.Z4.k) arg1).o(arg2, arg3);
+        ((api.Z4.NavigationFragment) arg1).o(arg2, arg3);
         return;
     }
 
@@ -76,7 +76,7 @@ public final class OnboardingPrivacyFragment {
 
     /** S(Lcom/adguard/android/ui/fragment/onboarding/OnboardingPrivacyFragment;Lcom/adguard/android/ui/viewmodel/onboarding/a$c;)V */
     public static void S(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).s = arg2;
+        ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).selectedLevel = arg2;
         return;
     }
 
@@ -114,15 +114,15 @@ public final class OnboardingPrivacyFragment {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.fragment.app.Fragment) arg1).getActivity();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o1 = ((api.U1.a) arg1).H();
-                    o2 = api.z.d.PrivacyProtectionLevelSelectorClick;
+                    o1 = ((api.U1.AnimationOnboardingFragment) arg1).getSharedVm();
+                    o2 = api.z.EventName.PrivacyProtectionLevelSelectorClick;
                     o3 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).X();
-                    ((api.M5.a) o1).a(o2, o3);
-                    api.kotlin.jvm.internal.p.d(arg2);
+                    ((api.M5.TelemetryViewModel) o1).a(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg2);
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).h0(o0, arg2);
                 case 2:
                     return;
@@ -133,8 +133,8 @@ public final class OnboardingPrivacyFragment {
     /** b0(Lcom/adguard/android/ui/fragment/onboarding/OnboardingPrivacyFragment;Landroid/view/View;)V */
     public static void b0(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        arg2 = api.com.adguard.android.ui.viewmodel.onboarding.a$c.None;
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        arg2 = api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$c.None;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).c0(arg2);
         return;
     }
@@ -147,15 +147,15 @@ public final class OnboardingPrivacyFragment {
             switch (block) {
                 case 0:
                     arg3 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, arg3);
-                    arg3 = ((api.U1.a) arg1).H();
-                    o0 = api.z.d.PrivacyProtectionLevelConfirm;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
+                    arg3 = ((api.U1.AnimationOnboardingFragment) arg1).getSharedVm();
+                    o0 = api.z.EventName.PrivacyProtectionLevelConfirm;
                     o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).X();
-                    ((api.M5.a) arg3).a(o0, o1);
+                    ((api.M5.TelemetryViewModel) arg3).a(o0, o1);
                     if (arg2 != 0) { block = 4; continue; }
                 case 1:
-                    oA1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).s;
-                    arg3 = api.com.adguard.android.ui.viewmodel.onboarding.a$c.None;
+                    oA1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).selectedLevel;
+                    arg3 = api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$c.None;
                     if (oA1 != arg3) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
@@ -163,7 +163,7 @@ public final class OnboardingPrivacyFragment {
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).Z();
                     block = 5; continue;
                 case 4:
-                    oA1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).s;
+                    oA1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).selectedLevel;
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) arg1).c0(oA1);
                 case 5:
                     return;
@@ -174,12 +174,12 @@ public final class OnboardingPrivacyFragment {
     /** X()Lz/e; */
     public static Object X(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.z.e.TuneAppPrivacyProtectionScreen;
+        o0 = api.z.EventRefererPage.TuneAppPrivacyProtectionScreen;
         return o0;
     }
 
     /** Y(Lcom/adguard/android/ui/viewmodel/onboarding/a$c;Z)Ljava/lang/CharSequence; */
-    public static Object Y(Object self, Object arg1, int arg2) throws Throwable {
+    public static Object Y(Object self, Object level, int fullFunctionalityAvailable) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0, i4 = 0;
         int block = 0;
@@ -207,10 +207,10 @@ public final class OnboardingPrivacyFragment {
                     i2 = 63;
                     o0 = api.androidx.core.text.HtmlCompat.fromHtml(o0, i2);
                 case 5:
-                    o2 = api.com.adguard.android.ui.viewmodel.onboarding.a$c.None;
-                    if (arg1 == o2) { block = 8; continue; }
+                    o2 = api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$c.None;
+                    if (level == o2) { block = 8; continue; }
                 case 6:
-                    if (arg2 != 0) { block = 8; continue; }
+                    if (fullFunctionalityAvailable != 0) { block = 8; continue; }
                 case 7:
                     o1 = o0;
                 case 8:
@@ -223,12 +223,12 @@ public final class OnboardingPrivacyFragment {
     public static void Z(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
-        o0 = api.g5.k.a;
+        o0 = api.g5.Navigation.a;
         o1 = ((api.androidx.fragment.app.Fragment) self).getContext();
         o2 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o2).$init();
         o3 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).X();
-        o3 = api.x3.c.i(o2, o3);
+        o3 = api.x3.BundleExtensions.i(o2, o3);
         i7 = 56;
         i8 = 0;
         o8 = null;
@@ -239,7 +239,7 @@ public final class OnboardingPrivacyFragment {
         o5 = null;
         i6 = 0;
         o6 = null;
-        api.g5.k.x(o0, o1, o2, o3, o4, o5, i6, i7, o8);
+        api.g5.Navigation.x(o0, o1, o2, o3, o4, o5, i6, i7, o8);
         return;
     }
 
@@ -251,31 +251,31 @@ public final class OnboardingPrivacyFragment {
     }
 
     /** c0(Lcom/adguard/android/ui/viewmodel/onboarding/a$c;)V */
-    public static void c0(Object self, Object arg1) throws Throwable {
+    public static void c0(Object self, Object level) throws Throwable {
         Object o0 = null;
-        o0 = ((api.U1.a) self).H();
-        ((api.com.adguard.android.ui.viewmodel.onboarding.a) o0).O(arg1);
-        arg1 = api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment$d.$allocate();
-        ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment$d) arg1).$init(self);
-        ((api.U1.a) self).I(arg1);
+        o0 = ((api.U1.AnimationOnboardingFragment) self).getSharedVm();
+        ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) o0).setPrivacyLevel(level);
+        level = api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment$d.$allocate();
+        ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment$d) level).$init(self);
+        ((api.U1.AnimationOnboardingFragment) self).I(level);
         return;
     }
 
     /** d0(Z)V */
-    public static void d0(Object self, int arg1) throws Throwable {
+    public static void d0(Object self, int functionalityAvailable) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.U1.a) self).F();
+                    o0 = ((api.U1.AnimationOnboardingFragment) self).getPositiveButton();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = api.U1.h.$allocate();
-                    ((api.U1.h) o1).$init(self, arg1);
+                    ((api.U1.h) o1).$init(self, functionalityAvailable);
                     ((api.android.view.View) o0).setOnClickListener(o1);
-                    arg1 = api.e.l.qg;
-                    ((api.android.widget.TextView) o0).setText(arg1);
+                    functionalityAvailable = api.e.l.qg;
+                    ((api.android.widget.TextView) o0).setText(functionalityAvailable);
                 case 2:
                     return;
             }
@@ -290,25 +290,25 @@ public final class OnboardingPrivacyFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.U1.a) self).H();
-                    o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).s;
+                    o0 = ((api.U1.AnimationOnboardingFragment) self).getSharedVm();
+                    o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedLevel;
                     o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).j0(o1);
                     o2 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).X();
-                    ((api.M5.a) o0).a(o1, o2);
-                    o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).s;
+                    ((api.M5.TelemetryViewModel) o0).a(o1, o2);
+                    o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedLevel;
                     i0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).i0(o0);
-                    ((api.U1.a) self).J(i0);
-                    o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).t;
+                    ((api.U1.AnimationOnboardingFragment) self).J(i0);
+                    o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedPreview;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "selectedPreview";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                 case 2:
-                    o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).s;
+                    o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedLevel;
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).g0(o0, o1);
-                    o0 = ((api.U1.a) self).F();
+                    o0 = ((api.U1.AnimationOnboardingFragment) self).getPositiveButton();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     i1 = api.e.l.qg;
@@ -320,7 +320,7 @@ public final class OnboardingPrivacyFragment {
     }
 
     /** g0(Landroid/widget/TextView;Lcom/adguard/android/ui/viewmodel/onboarding/a$c;)V */
-    public static void g0(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void g0(Object self, Object view, Object level) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         int block = 0;
@@ -330,8 +330,8 @@ public final class OnboardingPrivacyFragment {
                     o0 = ((api.androidx.fragment.app.Fragment) self).getContext();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    iA2 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).l0(arg2);
-                    ((api.android.widget.TextView) arg1).setText(iA2);
+                    iA2 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).l0(level);
+                    ((api.android.widget.TextView) view).setText(iA2);
                 case 2:
                     return;
             }
@@ -339,7 +339,7 @@ public final class OnboardingPrivacyFragment {
     }
 
     /** h0(Landroid/app/Activity;Landroid/view/View;)V */
-    public static void h0(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void h0(Object self, Object activity, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i2 = 0, i5 = 0, i6 = 0;
         o4 = api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment$e.$allocate();
@@ -350,9 +350,9 @@ public final class OnboardingPrivacyFragment {
         o1 = "Choose a privacy level on Onboarding";
         i2 = 0;
         o2 = null;
-        o0 = arg1;
-        o3 = arg2;
-        api.C4.l.b(o0, o1, o2, o3, o4, i5, o6);
+        o0 = activity;
+        o3 = sourceView;
+        api.C4.SingleChoiceDialogPackager$l.b(o0, o1, o2, o3, o4, i5, o6);
         return;
     }
 
@@ -379,8 +379,8 @@ public final class OnboardingPrivacyFragment {
                     iA1 = api.e.k.g;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 5:
                     iA1 = api.e.k.i;
@@ -413,17 +413,17 @@ public final class OnboardingPrivacyFragment {
                     i0 = 3;
                     if (iA1 != i0) { block = 4; continue; }
                 case 3:
-                    arg1 = api.z.d.HighPrivacyProtectionLevelSelect;
+                    arg1 = api.z.EventName.HighPrivacyProtectionLevelSelect;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 5:
-                    arg1 = api.z.d.StandardPrivacyProtectionLevelSelect;
+                    arg1 = api.z.EventName.StandardPrivacyProtectionLevelSelect;
                     block = 7; continue;
                 case 6:
-                    arg1 = api.z.d.NonePrivacyProtectionLevelSelect;
+                    arg1 = api.z.EventName.NonePrivacyProtectionLevelSelect;
                 case 7:
                     return arg1;
             }
@@ -453,8 +453,8 @@ public final class OnboardingPrivacyFragment {
                     iA1 = api.e.l.sg;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 5:
                     iA1 = api.e.l.ug;
@@ -490,8 +490,8 @@ public final class OnboardingPrivacyFragment {
                     iA1 = api.e.l.wg;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 5:
                     iA1 = api.e.l.yg;
@@ -508,25 +508,25 @@ public final class OnboardingPrivacyFragment {
     public static void onResume(Object self) throws Throwable {
         Object o0 = null;
         ((api.androidx.fragment.app.Fragment) self).$parent$onResume();
-        o0 = ((api.U1.a) self).H();
-        ((api.com.adguard.android.ui.viewmodel.onboarding.a) o0).C();
+        o0 = ((api.U1.AnimationOnboardingFragment) self).getSharedVm();
+        ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) o0).C();
         return;
     }
 
     /** onSaveInstanceState(Landroid/os/Bundle;)V */
-    public static void onSaveInstanceState(Object self, Object arg1) throws Throwable {
+    public static void onSaveInstanceState(Object self, Object savedState) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "savedState";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(savedState, o0);
         o0 = "selected_level";
-        o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).s;
-        ((api.android.os.Bundle) arg1).putSerializable(o0, o1);
-        ((api.androidx.fragment.app.Fragment) self).$parent$onSaveInstanceState(arg1);
+        o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedLevel;
+        ((api.android.os.Bundle) savedState).putSerializable(o0, o1);
+        ((api.androidx.fragment.app.Fragment) self).$parent$onSaveInstanceState(savedState);
         return;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -534,63 +534,63 @@ public final class OnboardingPrivacyFragment {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.U1.a) self).$parent$onViewCreated(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+                    ((api.U1.AnimationOnboardingFragment) self).onViewCreated(view, savedInstanceState);
                     i0 = api.e.f.T8;
-                    arg1 = ((api.android.view.View) arg1).findViewById(i0);
-                    o0 = arg1;
+                    view = ((api.android.view.View) view).findViewById(i0);
+                    o0 = view;
                     o0 = bridge.Runtime.cast(o0, api.android.widget.TextView.class);
                     o1 = api.U1.f.$allocate();
                     ((api.U1.f) o1).$init(self);
                     ((api.android.view.View) o0).setOnClickListener(o1);
                     o1 = "apply(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
-                    ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).t = o0;
+                    api.kotlin.jvm.internal.Intrinsics.f(view, o1);
+                    ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedPreview = o0;
                     iA1 = 0;
-                    arg1 = null;
-                    if (arg2 == null) { block = 7; continue; }
+                    view = null;
+                    if (savedInstanceState == null) { block = 7; continue; }
                 case 1:
                     o0 = "selected_level";
-                    i1 = ((api.android.os.BaseBundle) arg2).containsKey(o0);
+                    i1 = ((api.android.os.BaseBundle) savedInstanceState).containsKey(o0);
                     if (i1 == 0) { block = 7; continue; }
                 case 2:
-                    arg2 = ((api.android.os.Bundle) arg2).getSerializable(o0);
-                    i0 = (arg2 instanceof api.com.adguard.android.ui.viewmodel.onboarding.a$c ? 1 : 0);
+                    savedInstanceState = ((api.android.os.Bundle) savedInstanceState).getSerializable(o0);
+                    i0 = (savedInstanceState instanceof api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$c ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    arg2 = bridge.Runtime.cast(arg2, api.com.adguard.android.ui.viewmodel.onboarding.a$c.class);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$c.class);
                     block = 5; continue;
                 case 4:
-                    arg2 = arg1;
+                    savedInstanceState = view;
                 case 5:
-                    if (arg2 == null) { block = 7; continue; }
+                    if (savedInstanceState == null) { block = 7; continue; }
                 case 6:
-                    ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).s = arg2;
+                    ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).selectedLevel = savedInstanceState;
                 case 7:
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).f0();
-                    arg2 = ((api.U1.a) self).H();
-                    iA2 = ((api.com.adguard.android.ui.viewmodel.onboarding.a) arg2).q();
+                    savedInstanceState = ((api.U1.AnimationOnboardingFragment) self).getSharedVm();
+                    iA2 = ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) savedInstanceState).getFunctionalityAvailable();
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment) self).d0(iA2);
-                    arg2 = ((api.U1.a) self).E();
-                    if (arg2 == null) { block = 9; continue; }
+                    savedInstanceState = ((api.U1.AnimationOnboardingFragment) self).getNegativeButton();
+                    if (savedInstanceState == null) { block = 9; continue; }
                 case 8:
                     o0 = api.U1.g.$allocate();
                     ((api.U1.g) o0).$init(self);
-                    ((api.android.view.View) arg2).setOnClickListener(o0);
+                    ((api.android.view.View) savedInstanceState).setOnClickListener(o0);
                 case 9:
-                    arg2 = ((api.U1.a) self).H();
-                    arg2 = ((api.com.adguard.android.ui.viewmodel.onboarding.a) arg2).r();
+                    savedInstanceState = ((api.U1.AnimationOnboardingFragment) self).getSharedVm();
+                    savedInstanceState = ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) savedInstanceState).getFunctionalityAvailableLiveData();
                     o0 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
                     o1 = "getViewLifecycleOwner(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o1 = api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment$c.$allocate();
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingPrivacyFragment$c) o1).$init(self);
-                    o2 = api.U1.i.$allocate();
-                    ((api.U1.i) o2).$init(o1);
-                    ((api.g5.l) arg2).observe(o0, o2);
-                    arg2 = ((api.U1.a) self).H();
+                    o2 = api.U1.OnboardingPrivacyFragment.$allocate();
+                    ((api.U1.OnboardingPrivacyFragment) o2).$init(o1);
+                    ((api.g5.RealTimeLiveData) savedInstanceState).observe(o0, o2);
+                    savedInstanceState = ((api.U1.AnimationOnboardingFragment) self).getSharedVm();
                     i0 = 1;
-                    api.com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant$DefaultImpls.c(self, arg2, arg1, i0, arg1);
+                    api.com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant$DefaultImpls.c(self, savedInstanceState, view, i0, view);
                     return;
             }
         }

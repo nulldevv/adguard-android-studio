@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatRatingBar */
+/** AppCompatRatingBar.java (androidx.appcompat.widget.AppCompatRatingBar) */
 public final class AppCompatRatingBar {
     /** Landroidx/appcompat/widget/AppCompatProgressBarHelper; */
     public Object mAppCompatProgressBarHelper;

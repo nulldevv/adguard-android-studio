@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.key;
 
-/** androidx.constraintlayout.core.motion.key.MotionKeyTimeCycle */
+/** MotionKeyTimeCycle.java (androidx.constraintlayout.core.motion.key.MotionKeyTimeCycle) */
 public final class MotionKeyTimeCycle {
     public static final int KEY_TYPE = 3;
     public static final String NAME = "KeyTimeCycle";

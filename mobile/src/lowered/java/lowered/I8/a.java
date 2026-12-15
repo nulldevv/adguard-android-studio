@@ -1,6 +1,6 @@
 package lowered.I8;
 
-/** I8.a */
+/** capitalizeDecapitalize.kt (I8.a) */
 public final class a {
 
     /** a(Ljava/lang/String;)Ljava/lang/String; */
@@ -12,7 +12,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.java.lang.CharSequence) arg1).length();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -31,7 +31,7 @@ public final class a {
                     i1 = 1;
                     arg1 = ((api.java.lang.String) arg1).substring(i1);
                     o1 = "substring(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     ((api.java.lang.StringBuilder) o1).append$3(i0);
@@ -52,7 +52,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.java.lang.CharSequence) arg1).length();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -71,7 +71,7 @@ public final class a {
                     i1 = 1;
                     arg1 = ((api.java.lang.String) arg1).substring(i1);
                     o1 = "substring(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     ((api.java.lang.StringBuilder) o1).append$3(i0);
@@ -92,7 +92,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.java.lang.CharSequence) arg1).length();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -142,11 +142,11 @@ public final class a {
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
                     o0 = ((api.java.lang.String) arg1).substring(i0, i1);
-                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o2);
                     oA1 = api.I8.a.e(o0, arg2);
                     ((api.java.lang.StringBuilder) o3).append(oA1);
                     arg1 = ((api.java.lang.String) arg1).substring(i1);
-                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o2);
                     ((api.java.lang.StringBuilder) o3).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o3).$toString();
                     return arg1;
@@ -165,7 +165,7 @@ public final class a {
                     arg2 = ((api.java.lang.String) arg1).charAt(i0);
                     arg2 = api.java.lang.Character.toLowerCase(arg2);
                     arg1 = ((api.java.lang.String) arg1).substring(i3);
-                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o2);
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     ((api.java.lang.StringBuilder) o0).append$3(arg2);
@@ -221,7 +221,7 @@ public final class a {
                     oA1 = api.java.util.Locale.ROOT;
                     arg1 = ((api.java.lang.String) arg1).toLowerCase(oA1);
                     oA1 = "toLowerCase(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, oA1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, oA1);
                 case 3:
                     return arg1;
             }
@@ -237,7 +237,7 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.java.lang.StringBuilder.$allocate();
                     i1 = ((api.java.lang.String) arg1).length();
                     ((api.java.lang.StringBuilder) o0).$init(i1);
@@ -262,7 +262,7 @@ public final class a {
                 case 6:
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "toString(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     return arg1;
             }
         }

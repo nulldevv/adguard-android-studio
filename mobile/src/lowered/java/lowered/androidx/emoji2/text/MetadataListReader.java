@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.MetadataListReader */
+/** MetadataListReader.java (androidx.emoji2.text.MetadataListReader) */
 public final class MetadataListReader {
     public static final int EMJI_TAG = 1164798569;
     public static final int EMJI_TAG_DEPRECATED = 1701669481;

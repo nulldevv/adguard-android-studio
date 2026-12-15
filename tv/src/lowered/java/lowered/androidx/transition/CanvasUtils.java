@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.CanvasUtils */
+/** CanvasUtils.java (androidx.transition.CanvasUtils) */
 public final class CanvasUtils {
     /** Ljava/lang/reflect/Method; */
     public static Object sInorderBarrierMethod;

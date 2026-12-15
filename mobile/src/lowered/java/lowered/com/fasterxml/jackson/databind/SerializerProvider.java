@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.SerializerProvider */
+/** SerializerProvider.java (com.fasterxml.jackson.databind.SerializerProvider) */
 public abstract class SerializerProvider {
     public static boolean CACHE_UNKNOWN_MAPPINGS;
     /** Lcom/fasterxml/jackson/databind/JsonSerializer; */

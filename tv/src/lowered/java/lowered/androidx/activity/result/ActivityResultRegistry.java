@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result;
 
-/** androidx.activity.result.ActivityResultRegistry */
+/** ActivityResultRegistry.java (androidx.activity.result.ActivityResultRegistry) */
 public abstract class ActivityResultRegistry {
     public static final int INITIAL_REQUEST_CODE_VALUE = 65536;
     public static final String KEY_COMPONENT_ACTIVITY_LAUNCHED_KEYS = "KEY_COMPONENT_ACTIVITY_LAUNCHED_KEYS";
@@ -111,9 +111,9 @@ public abstract class ActivityResultRegistry {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.F6.c.e;
+                    o0 = api.F6.Random$c.e;
                     i1 = 0x7fff0000;
-                    i0 = ((api.F6.c$a) o0).d(i1);
+                    i0 = ((api.F6.Random$a) o0).d(i1);
                     i2 = 0x10000;
                 case 1:
                     i0 = i0 + i2;
@@ -122,8 +122,8 @@ public abstract class ActivityResultRegistry {
                     i3 = ((api.java.util.Map) o3).containsKey(o4);
                     if (i3 == 0) { block = 3; continue; }
                 case 2:
-                    o0 = api.F6.c.e;
-                    i0 = ((api.F6.c$a) o0).d(i1);
+                    o0 = api.F6.Random$c.e;
+                    i0 = ((api.F6.Random$a) o0).d(i1);
                     block = 1; continue;
                 case 3:
                     return i0;
@@ -449,7 +449,7 @@ public abstract class ActivityResultRegistry {
                     o4 = ((api.java.util.Map) o4).get(arg1);
                     ((api.java.lang.StringBuilder) o0).append$2(o4);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.f(o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o0);
                     o0 = ((api.androidx.activity.result.ActivityResultRegistry) self).mParsedPendingResults;
                     ((api.java.util.Map) o0).remove(arg1);
                 case 5:
@@ -466,7 +466,7 @@ public abstract class ActivityResultRegistry {
                     o1 = ((api.android.os.Bundle) o1).getParcelable(arg1);
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.f(o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o3, o0);
                     o0 = ((api.androidx.activity.result.ActivityResultRegistry) self).mPendingResults;
                     ((api.android.os.Bundle) o0).remove(arg1);
                 case 7:

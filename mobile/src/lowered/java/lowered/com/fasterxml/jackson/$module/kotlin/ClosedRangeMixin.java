@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.ClosedRangeMixin */
+/** KotlinMixins.kt (com.fasterxml.jackson.module.kotlin.ClosedRangeMixin) */
 public abstract class ClosedRangeMixin {
     /** Ljava/lang/Object; */
     public Object endInclusive;
@@ -26,10 +26,10 @@ public abstract class ClosedRangeMixin {
     public abstract boolean isEmpty();
 
     /** <init>(Ljava/lang/Object;Ljava/lang/Object;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object start, Object endInclusive) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.com.fasterxml.jackson.$module.kotlin.ClosedRangeMixin) self).start = arg1;
-        ((api.com.fasterxml.jackson.$module.kotlin.ClosedRangeMixin) self).endInclusive = arg2;
+        ((api.com.fasterxml.jackson.$module.kotlin.ClosedRangeMixin) self).start = start;
+        ((api.com.fasterxml.jackson.$module.kotlin.ClosedRangeMixin) self).endInclusive = endInclusive;
         return;
     }
 

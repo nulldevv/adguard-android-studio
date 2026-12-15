@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.DynamicColors */
+/** DynamicColors.java (com.google.android.material.color.DynamicColors) */
 public final class DynamicColors {
     /** Lcom/google/android/material/color/DynamicColors$DeviceSupportCondition; */
     public static Object DEFAULT_DEVICE_SUPPORT_CONDITION;

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.WidgetGroup */
+/** WidgetGroup.java (androidx.constraintlayout.core.widgets.analyzer.WidgetGroup) */
 public final class WidgetGroup {
     public static boolean DEBUG;
     public static int count;

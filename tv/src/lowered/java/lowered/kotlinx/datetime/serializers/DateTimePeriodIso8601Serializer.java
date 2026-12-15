@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.DateTimePeriodIso8601Serializer */
+/** DateTimePeriodSerializers.kt (kotlinx.datetime.serializers.DateTimePeriodIso8601Serializer) */
 public final class DateTimePeriodIso8601Serializer {
     /** Lkotlinx/datetime/serializers/DateTimePeriodIso8601Serializer; */
     public static Object INSTANCE;
@@ -34,14 +34,14 @@ public final class DateTimePeriodIso8601Serializer {
     }
 
     /** deserialize(Lkotlinx/serialization/encoding/Decoder;)Lkotlinx/datetime/DateTimePeriod; */
-    public static Object deserialize$2(Object self, Object arg1) throws Throwable {
+    public static Object deserialize2(Object self, Object decoder) throws Throwable {
         Object o0 = null;
         o0 = "decoder";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(decoder, o0);
         o0 = api.kotlinx.datetime.DateTimePeriod.Companion;
-        arg1 = ((api.kotlinx.serialization.encoding.Decoder) arg1).decodeString();
-        arg1 = ((api.kotlinx.datetime.DateTimePeriod$Companion) o0).parse(arg1);
-        return arg1;
+        decoder = ((api.kotlinx.serialization.encoding.Decoder) decoder).decodeString();
+        decoder = ((api.kotlinx.datetime.DateTimePeriod$Companion) o0).parse(decoder);
+        return decoder;
     }
 
     /** getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor; */
@@ -59,14 +59,14 @@ public final class DateTimePeriodIso8601Serializer {
     }
 
     /** serialize(Lkotlinx/serialization/encoding/Encoder;Lkotlinx/datetime/DateTimePeriod;)V */
-    public static void serialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void serialize2(Object self, Object encoder, Object value) throws Throwable {
         Object o0 = null;
         o0 = "encoder";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(encoder, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        arg2 = ((api.kotlinx.datetime.DateTimePeriod) arg2).$toString();
-        ((api.kotlinx.serialization.encoding.Encoder) arg1).encodeString(arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
+        value = ((api.kotlinx.datetime.DateTimePeriod) value).$toString();
+        ((api.kotlinx.serialization.encoding.Encoder) encoder).encodeString(value);
         return;
     }
 }

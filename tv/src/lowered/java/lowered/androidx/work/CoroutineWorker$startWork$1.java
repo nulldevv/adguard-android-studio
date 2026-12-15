@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.CoroutineWorker$startWork$1 */
+/** CoroutineWorker.kt (androidx.work.CoroutineWorker$startWork$1) */
 public final class CoroutineWorker$startWork$1 {
     public int label;
     /** Landroidx/work/CoroutineWorker; */
@@ -11,7 +11,7 @@ public final class CoroutineWorker$startWork$1 {
         int iA1 = 0;
         ((api.androidx.work.CoroutineWorker$startWork$1) self).this$0 = arg1;
         iA1 = 2;
-        ((api.t6.l) self).$init(iA1, arg2);
+        ((api.t6.ContinuationImpl$l) self).$init(iA1, arg2);
         return;
     }
 
@@ -28,15 +28,15 @@ public final class CoroutineWorker$startWork$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.work.CoroutineWorker$startWork$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.work.CoroutineWorker$startWork$1.class);
-        arg2 = api.m6.E.a;
+        arg2 = api.m6.Unit.a;
         arg1 = ((api.androidx.work.CoroutineWorker$startWork$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.X7.G.class);
-        arg2 = bridge.Runtime.cast(arg2, api.r6.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.X7.CoroutineScope$G.class);
+        arg2 = bridge.Runtime.cast(arg2, api.r6.Continuation$d.class);
         arg1 = ((api.androidx.work.CoroutineWorker$startWork$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -58,7 +58,7 @@ public final class CoroutineWorker$startWork$1 {
                     if (i1 != i2) { block = 5; continue; }
                 case 2:
                     try {
-                        api.m6.p.b(arg1);
+                        api.m6.Result$p.b(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -74,7 +74,7 @@ public final class CoroutineWorker$startWork$1 {
                     ((api.java.lang.IllegalStateException) arg1).$init(o0);
                     throw (Throwable) arg1;
                 case 6:
-                    api.m6.p.b(arg1);
+                    api.m6.Result$p.b(arg1);
                 case 7:
                     try {
                         arg1 = ((api.androidx.work.CoroutineWorker$startWork$1) self).this$0;
@@ -96,7 +96,7 @@ public final class CoroutineWorker$startWork$1 {
                     try {
                         arg1 = bridge.Runtime.cast(arg1, api.androidx.work.ListenableWorker$Result.class);
                         o0 = ((api.androidx.work.CoroutineWorker$startWork$1) self).this$0;
-                        o0 = ((api.androidx.work.CoroutineWorker) o0).getFuture$work_runtime_release();
+                        o0 = ((api.androidx.work.CoroutineWorker) o0).getFuture();
                         ((api.androidx.work.impl.utils.futures.SettableFuture) o0).set(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -106,10 +106,10 @@ public final class CoroutineWorker$startWork$1 {
                     block = 12; continue;
                 case 11:
                     o0 = ((api.androidx.work.CoroutineWorker$startWork$1) self).this$0;
-                    o0 = ((api.androidx.work.CoroutineWorker) o0).getFuture$work_runtime_release();
+                    o0 = ((api.androidx.work.CoroutineWorker) o0).getFuture();
                     ((api.androidx.work.impl.utils.futures.SettableFuture) o0).setException(arg1);
                 case 12:
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     return arg1;
             }
         }

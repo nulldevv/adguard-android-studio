@@ -1,12 +1,12 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.MinuteDirective */
+/** LocalTimeFormat.kt (kotlinx.datetime.format.MinuteDirective) */
 public final class MinuteDirective {
     /** Lkotlinx/datetime/format/Padding; */
     public Object padding;
 
     /** <init>(Lkotlinx/datetime/format/Padding;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object padding) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -14,12 +14,12 @@ public final class MinuteDirective {
             switch (block) {
                 case 0:
                     o0 = "padding";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(padding, o0);
                     o0 = api.kotlinx.datetime.format.TimeFields.INSTANCE;
                     o0 = ((api.kotlinx.datetime.format.TimeFields) o0).getMinute();
                     o1 = api.kotlinx.datetime.format.Padding.ZERO;
                     i2 = 2;
-                    if (arg1 != o1) { block = 2; continue; }
+                    if (padding != o1) { block = 2; continue; }
                 case 1:
                     i1 = i2;
                     block = 3; continue;
@@ -27,7 +27,7 @@ public final class MinuteDirective {
                     i1 = 1;
                 case 3:
                     o3 = api.kotlinx.datetime.format.Padding.SPACE;
-                    if (arg1 != o3) { block = 5; continue; }
+                    if (padding != o3) { block = 5; continue; }
                 case 4:
                     o2 = api.java.lang.Integer.valueOf(i2);
                     block = 6; continue;
@@ -36,33 +36,33 @@ public final class MinuteDirective {
                     o2 = null;
                 case 6:
                     ((api.kotlinx.datetime.internal.format.UnsignedIntFieldFormatDirective) self).$init(o0, i1, o2);
-                    ((api.kotlinx.datetime.format.MinuteDirective) self).padding = arg1;
+                    ((api.kotlinx.datetime.format.MinuteDirective) self).padding = padding;
                     return;
             }
         }
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.MinuteDirective ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.MinuteDirective ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.MinuteDirective) self).padding;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.MinuteDirective.class);
-                    arg1 = ((api.kotlinx.datetime.format.MinuteDirective) arg1).padding;
-                    if (o0 != arg1) { block = 3; continue; }
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.MinuteDirective.class);
+                    other = ((api.kotlinx.datetime.format.MinuteDirective) other).padding;
+                    if (o0 != other) { block = 3; continue; }
                 case 2:
                     iA1 = 1;
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 4:
                     return iA1;
             }

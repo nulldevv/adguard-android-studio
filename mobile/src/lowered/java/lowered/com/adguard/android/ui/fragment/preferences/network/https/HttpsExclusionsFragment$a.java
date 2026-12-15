@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a */
+/** HttpsExclusionsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a) */
 public final class HttpsExclusionsFragment$a {
     /** Lcom/adguard/android/management/https/HttpsFilteringMode; */
-    public Object g;
+    public Object exclusionsMode;
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/HttpsExclusionsFragment; */
     public Object h;
 
@@ -12,7 +12,7 @@ public final class HttpsExclusionsFragment$a {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i4 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "exclusionsMode";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a) self).h = arg1;
         i2 = api.e.g.N2;
         o3 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a$a.$allocate();
@@ -28,15 +28,15 @@ public final class HttpsExclusionsFragment$a {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.A) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a) self).g = arg2;
+        ((api.N4.RecyclerEntities$A) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a) self).exclusionsMode = arg2;
         return;
     }
 
     /** i()Lcom/adguard/android/management/https/HttpsFilteringMode; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getExclusionsMode(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a) self).g;
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$a) self).exclusionsMode;
         return o0;
     }
 }

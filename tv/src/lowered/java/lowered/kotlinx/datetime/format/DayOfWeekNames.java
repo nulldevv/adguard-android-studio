@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.DayOfWeekNames */
+/** LocalDateFormat.kt (kotlinx.datetime.format.DayOfWeekNames) */
 public final class DayOfWeekNames {
     /** Lkotlinx/datetime/format/DayOfWeekNames$Companion; */
     public static Object Companion;
@@ -48,25 +48,25 @@ public final class DayOfWeekNames {
     }
 
     /** <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6, Object arg7) throws Throwable {
+    public static void initialize(Object self, Object monday, Object tuesday, Object wednesday, Object thursday, Object friday, Object saturday, Object sunday) throws Throwable {
         Object o0 = null;
         o0 = "monday";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(monday, o0);
         o0 = "tuesday";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(tuesday, o0);
         o0 = "wednesday";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(wednesday, o0);
         o0 = "thursday";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(thursday, o0);
         o0 = "friday";
-        api.kotlin.jvm.internal.p.f(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(friday, o0);
         o0 = "saturday";
-        api.kotlin.jvm.internal.p.f(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(saturday, o0);
         o0 = "sunday";
-        api.kotlin.jvm.internal.p.f(arg7, o0);
-        arg1 = new api.java.lang.String[] {(api.java.lang.String) arg1, (api.java.lang.String) arg2, (api.java.lang.String) arg3, (api.java.lang.String) arg4, (api.java.lang.String) arg5, (api.java.lang.String) arg6, (api.java.lang.String) arg7};
-        arg1 = api.n6.q.p(arg1);
-        ((api.kotlinx.datetime.format.DayOfWeekNames) self).$init(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(sunday, o0);
+        monday = new api.java.lang.String[] {(api.java.lang.String) monday, (api.java.lang.String) tuesday, (api.java.lang.String) wednesday, (api.java.lang.String) thursday, (api.java.lang.String) friday, (api.java.lang.String) saturday, (api.java.lang.String) sunday};
+        monday = api.n6.q.p(monday);
+        ((api.kotlinx.datetime.format.DayOfWeekNames) self).$init(monday);
         return;
     }
 
@@ -79,7 +79,7 @@ public final class DayOfWeekNames {
             switch (block) {
                 case 0:
                     o0 = "names";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     ((api.java.lang.Object) self).$init();
                     ((api.kotlinx.datetime.format.DayOfWeekNames) self).names = arg1;
                     i0 = ((api.java.util.List) arg1).size();
@@ -93,8 +93,8 @@ public final class DayOfWeekNames {
                     if (i0 == 0) { block = 10; continue; }
                 case 3:
                     o0 = arg1;
-                    o0 = bridge.Runtime.cast(o0, api.n6.I.class);
-                    i0 = ((api.n6.I) o0).nextInt();
+                    o0 = bridge.Runtime.cast(o0, api.n6.PrimitiveIterators$I.class);
+                    i0 = ((api.n6.PrimitiveIterators$I) o0).nextInt();
                     o1 = ((api.kotlinx.datetime.format.DayOfWeekNames) self).names;
                     o1 = ((api.java.util.List) o1).get(i0);
                     o1 = bridge.Runtime.cast(o1, api.java.lang.CharSequence.class);
@@ -110,7 +110,7 @@ public final class DayOfWeekNames {
                     o2 = ((api.java.util.List) o2).get(i0);
                     o3 = ((api.kotlinx.datetime.format.DayOfWeekNames) self).names;
                     o3 = ((api.java.util.List) o3).get(i1);
-                    i2 = api.kotlin.jvm.internal.p.a(o2, o3);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, o3);
                     i2 = i2 ^ 1;
                     if (i2 == 0) { block = 8; continue; }
                 case 7:
@@ -165,27 +165,27 @@ public final class DayOfWeekNames {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.DayOfWeekNames ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.DayOfWeekNames ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.DayOfWeekNames) self).names;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.DayOfWeekNames.class);
-                    arg1 = ((api.kotlinx.datetime.format.DayOfWeekNames) arg1).names;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.DayOfWeekNames.class);
+                    other = ((api.kotlinx.datetime.format.DayOfWeekNames) other).names;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     iA1 = 1;
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 4:
                     return iA1;
             }

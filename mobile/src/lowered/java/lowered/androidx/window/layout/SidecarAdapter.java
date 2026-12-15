@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SidecarAdapter */
+/** SidecarAdapter.kt (androidx.window.layout.SidecarAdapter) */
 public final class SidecarAdapter {
     /** Landroidx/window/layout/SidecarAdapter$Companion; */
     public static Object Companion;
@@ -35,12 +35,12 @@ public final class SidecarAdapter {
     }
 
     /** <init>(Landroidx/window/core/SpecificationComputer$VerificationMode;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object verificationMode) throws Throwable {
         Object o0 = null;
         o0 = "verificationMode";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(verificationMode, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.window.layout.SidecarAdapter) self).verificationMode = arg1;
+        ((api.androidx.window.layout.SidecarAdapter) self).verificationMode = verificationMode;
         return;
     }
 
@@ -62,14 +62,14 @@ public final class SidecarAdapter {
     }
 
     /** isEqualSidecarDisplayFeature(Landroidx/window/sidecar/SidecarDisplayFeature;Landroidx/window/sidecar/SidecarDisplayFeature;)Z */
-    public static int isEqualSidecarDisplayFeature(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int isEqualSidecarDisplayFeature(Object self, Object first, Object second) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, arg2);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(first, second);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
@@ -77,30 +77,30 @@ public final class SidecarAdapter {
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != null) { block = 4; continue; }
+                    if (first != null) { block = 4; continue; }
                 case 3:
                     return i0;
                 case 4:
-                    if (arg2 != null) { block = 6; continue; }
+                    if (second != null) { block = 6; continue; }
                 case 5:
                     return i0;
                 case 6:
-                    i1 = ((api.androidx.window.sidecar.SidecarDisplayFeature) arg1).getType();
-                    i2 = ((api.androidx.window.sidecar.SidecarDisplayFeature) arg2).getType();
+                    i1 = ((api.androidx.window.sidecar.SidecarDisplayFeature) first).getType();
+                    i2 = ((api.androidx.window.sidecar.SidecarDisplayFeature) second).getType();
                     if (i1 == i2) { block = 8; continue; }
                 case 7:
                     return i0;
                 case 8:
-                    arg1 = ((api.androidx.window.sidecar.SidecarDisplayFeature) arg1).getRect();
-                    arg2 = ((api.androidx.window.sidecar.SidecarDisplayFeature) arg2).getRect();
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, arg2);
+                    first = ((api.androidx.window.sidecar.SidecarDisplayFeature) first).getRect();
+                    second = ((api.androidx.window.sidecar.SidecarDisplayFeature) second).getRect();
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(first, second);
                     return iA1;
             }
         }
     }
 
     /** isEqualSidecarDisplayFeatures(Ljava/util/List;Ljava/util/List;)Z */
-    public static int isEqualSidecarDisplayFeatures(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int isEqualSidecarDisplayFeatures(Object self, Object first, Object second) throws Throwable {
         Object o1 = null, o3 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
         int block = 0;
@@ -108,35 +108,35 @@ public final class SidecarAdapter {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (arg1 != arg2) { block = 2; continue; }
+                    if (first != second) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
                     i1 = 0;
                     o1 = null;
-                    if (arg1 != null) { block = 4; continue; }
+                    if (first != null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    if (arg2 != null) { block = 6; continue; }
+                    if (second != null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    i2 = ((api.java.util.List) arg1).size();
-                    i3 = ((api.java.util.List) arg2).size();
+                    i2 = ((api.java.util.List) first).size();
+                    i3 = ((api.java.util.List) second).size();
                     if (i2 == i3) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    i2 = ((api.java.util.List) arg1).size();
+                    i2 = ((api.java.util.List) first).size();
                     i3 = i1;
                 case 9:
                     if (i3 >= i2) { block = 13; continue; }
                 case 10:
                     i4 = i3 + 1;
-                    o5 = ((api.java.util.List) arg1).get(i3);
+                    o5 = ((api.java.util.List) first).get(i3);
                     o5 = bridge.Runtime.cast(o5, api.androidx.window.sidecar.SidecarDisplayFeature.class);
-                    o3 = ((api.java.util.List) arg2).get(i3);
+                    o3 = ((api.java.util.List) second).get(i3);
                     o3 = bridge.Runtime.cast(o3, api.androidx.window.sidecar.SidecarDisplayFeature.class);
                     i3 = ((api.androidx.window.layout.SidecarAdapter) self).isEqualSidecarDisplayFeature(o5, o3);
                     if (i3 != 0) { block = 12; continue; }
@@ -152,14 +152,14 @@ public final class SidecarAdapter {
     }
 
     /** isEqualSidecarDeviceState(Landroidx/window/sidecar/SidecarDeviceState;Landroidx/window/sidecar/SidecarDeviceState;)Z */
-    public static int isEqualSidecarDeviceState(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int isEqualSidecarDeviceState(Object self, Object first, Object second) throws Throwable {
         Object o0 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, arg2);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(first, second);
                     i1 = 1;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -167,17 +167,17 @@ public final class SidecarAdapter {
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != null) { block = 4; continue; }
+                    if (first != null) { block = 4; continue; }
                 case 3:
                     return i0;
                 case 4:
-                    if (arg2 != null) { block = 6; continue; }
+                    if (second != null) { block = 6; continue; }
                 case 5:
                     return i0;
                 case 6:
                     o2 = api.androidx.window.layout.SidecarAdapter.Companion;
-                    iA1 = ((api.androidx.window.layout.SidecarAdapter$Companion) o2).getSidecarDevicePosture$window_release(arg1);
-                    iA2 = ((api.androidx.window.layout.SidecarAdapter$Companion) o2).getSidecarDevicePosture$window_release(arg2);
+                    iA1 = ((api.androidx.window.layout.SidecarAdapter$Companion) o2).getSidecarDevicePosture(first);
+                    iA2 = ((api.androidx.window.layout.SidecarAdapter$Companion) o2).getSidecarDevicePosture(second);
                     if (iA1 != iA2) { block = 8; continue; }
                 case 7:
                     block = 9; continue;
@@ -190,14 +190,14 @@ public final class SidecarAdapter {
     }
 
     /** isEqualSidecarWindowLayoutInfo(Landroidx/window/sidecar/SidecarWindowLayoutInfo;Landroidx/window/sidecar/SidecarWindowLayoutInfo;)Z */
-    public static int isEqualSidecarWindowLayoutInfo(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int isEqualSidecarWindowLayoutInfo(Object self, Object first, Object second) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, arg2);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(first, second);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
@@ -205,25 +205,25 @@ public final class SidecarAdapter {
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != null) { block = 4; continue; }
+                    if (first != null) { block = 4; continue; }
                 case 3:
                     return i0;
                 case 4:
-                    if (arg2 != null) { block = 6; continue; }
+                    if (second != null) { block = 6; continue; }
                 case 5:
                     return i0;
                 case 6:
                     o0 = api.androidx.window.layout.SidecarAdapter.Companion;
-                    arg1 = ((api.androidx.window.layout.SidecarAdapter$Companion) o0).getSidecarDisplayFeatures(arg1);
-                    arg2 = ((api.androidx.window.layout.SidecarAdapter$Companion) o0).getSidecarDisplayFeatures(arg2);
-                    iA1 = ((api.androidx.window.layout.SidecarAdapter) self).isEqualSidecarDisplayFeatures(arg1, arg2);
+                    first = ((api.androidx.window.layout.SidecarAdapter$Companion) o0).getSidecarDisplayFeatures(first);
+                    second = ((api.androidx.window.layout.SidecarAdapter$Companion) o0).getSidecarDisplayFeatures(second);
+                    iA1 = ((api.androidx.window.layout.SidecarAdapter) self).isEqualSidecarDisplayFeatures(first, second);
                     return iA1;
             }
         }
     }
 
     /** translate(Landroidx/window/sidecar/SidecarWindowLayoutInfo;Landroidx/window/sidecar/SidecarDeviceState;)Landroidx/window/layout/WindowLayoutInfo; */
-    public static Object translate(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object translate(Object self, Object extensionInfo, Object state) throws Throwable {
         Object o0 = null, o1 = null;
         int iA2 = 0;
         int block = 0;
@@ -231,30 +231,30 @@ public final class SidecarAdapter {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    if (arg1 != null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.g(state, o0);
+                    if (extensionInfo != null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.androidx.window.layout.WindowLayoutInfo.$allocate();
-                    arg2 = api.f7.q.m();
-                    ((api.androidx.window.layout.WindowLayoutInfo) arg1).$init(arg2);
-                    return arg1;
+                    extensionInfo = api.androidx.window.layout.WindowLayoutInfo.$allocate();
+                    state = api.f7.q.m();
+                    ((api.androidx.window.layout.WindowLayoutInfo) extensionInfo).$init(state);
+                    return extensionInfo;
                 case 2:
                     o0 = api.androidx.window.sidecar.SidecarDeviceState.$allocate();
                     ((api.androidx.window.sidecar.SidecarDeviceState) o0).$init();
                     o1 = api.androidx.window.layout.SidecarAdapter.Companion;
-                    iA2 = ((api.androidx.window.layout.SidecarAdapter$Companion) o1).getSidecarDevicePosture$window_release(arg2);
+                    iA2 = ((api.androidx.window.layout.SidecarAdapter$Companion) o1).getSidecarDevicePosture(state);
                     ((api.androidx.window.layout.SidecarAdapter$Companion) o1).setSidecarDevicePosture(o0, iA2);
-                    arg1 = ((api.androidx.window.layout.SidecarAdapter$Companion) o1).getSidecarDisplayFeatures(arg1);
-                    arg1 = ((api.androidx.window.layout.SidecarAdapter) self).translate(arg1, o0);
-                    arg2 = api.androidx.window.layout.WindowLayoutInfo.$allocate();
-                    ((api.androidx.window.layout.WindowLayoutInfo) arg2).$init(arg1);
-                    return arg2;
+                    extensionInfo = ((api.androidx.window.layout.SidecarAdapter$Companion) o1).getSidecarDisplayFeatures(extensionInfo);
+                    extensionInfo = ((api.androidx.window.layout.SidecarAdapter) self).translate(extensionInfo, o0);
+                    state = api.androidx.window.layout.WindowLayoutInfo.$allocate();
+                    ((api.androidx.window.layout.WindowLayoutInfo) state).$init(extensionInfo);
+                    return state;
             }
         }
     }
 
     /** translate(Ljava/util/List;Landroidx/window/sidecar/SidecarDeviceState;)Ljava/util/List; */
-    public static Object translate$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object translate2(Object self, Object sidecarDisplayFeatures, Object deviceState) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
@@ -262,19 +262,19 @@ public final class SidecarAdapter {
             switch (block) {
                 case 0:
                     o0 = "sidecarDisplayFeatures";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(sidecarDisplayFeatures, o0);
                     o0 = "deviceState";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(deviceState, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    sidecarDisplayFeatures = ((api.java.lang.Iterable) sidecarDisplayFeatures).iterator();
                 case 1:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) sidecarDisplayFeatures).hasNext();
                     if (i1 == 0) { block = 5; continue; }
                 case 2:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) sidecarDisplayFeatures).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.sidecar.SidecarDisplayFeature.class);
-                    o1 = ((api.androidx.window.layout.SidecarAdapter) self).translate$window_release(o1, arg2);
+                    o1 = ((api.androidx.window.layout.SidecarAdapter) self).translate2(o1, deviceState);
                     if (o1 != null) { block = 4; continue; }
                 case 3:
                     block = 1; continue;
@@ -288,7 +288,7 @@ public final class SidecarAdapter {
     }
 
     /** translate$window_release(Landroidx/window/sidecar/SidecarDisplayFeature;Landroidx/window/sidecar/SidecarDeviceState;)Landroidx/window/layout/DisplayFeature; */
-    public static Object translate$window_release(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object translate3(Object self, Object arg1, Object deviceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i5 = 0, i6 = 0, i7 = 0, iA2 = 0;
         int block = 0;
@@ -296,13 +296,13 @@ public final class SidecarAdapter {
             switch (block) {
                 case 0:
                     o0 = "feature";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "deviceState";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(deviceState, o0);
                     o1 = api.androidx.window.core.SpecificationComputer.Companion;
                     o3 = api.androidx.window.layout.SidecarAdapter.TAG;
                     o0 = "TAG";
-                    api.kotlin.jvm.internal.p.f(o3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o0);
                     o4 = ((api.androidx.window.layout.SidecarAdapter) self).verificationMode;
                     i6 = 4;
                     i7 = 0;
@@ -348,7 +348,7 @@ public final class SidecarAdapter {
                     o0 = ((api.androidx.window.layout.HardwareFoldingFeature$Type$Companion) o0).getFOLD();
                 case 7:
                     o4 = api.androidx.window.layout.SidecarAdapter.Companion;
-                    iA2 = ((api.androidx.window.layout.SidecarAdapter$Companion) o4).getSidecarDevicePosture$window_release(arg2);
+                    iA2 = ((api.androidx.window.layout.SidecarAdapter$Companion) o4).getSidecarDevicePosture(deviceState);
                     if (iA2 == 0) { block = 16; continue; }
                 case 8:
                     if (iA2 == i3) { block = 16; continue; }
@@ -361,21 +361,21 @@ public final class SidecarAdapter {
                     i2 = 4;
                     if (iA2 == i2) { block = 16; continue; }
                 case 12:
-                    arg2 = api.androidx.window.layout.FoldingFeature$State.FLAT;
+                    deviceState = api.androidx.window.layout.FoldingFeature$State.FLAT;
                     block = 15; continue;
                 case 13:
-                    arg2 = api.androidx.window.layout.FoldingFeature$State.FLAT;
+                    deviceState = api.androidx.window.layout.FoldingFeature$State.FLAT;
                     block = 15; continue;
                 case 14:
-                    arg2 = api.androidx.window.layout.FoldingFeature$State.HALF_OPENED;
+                    deviceState = api.androidx.window.layout.FoldingFeature$State.HALF_OPENED;
                 case 15:
                     o1 = api.androidx.window.layout.HardwareFoldingFeature.$allocate();
                     o2 = api.androidx.window.core.Bounds.$allocate();
                     arg1 = ((api.androidx.window.sidecar.SidecarDisplayFeature) arg1).getRect();
                     o3 = "feature.rect";
-                    api.kotlin.jvm.internal.p.f(arg1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o3);
                     ((api.androidx.window.core.Bounds) o2).$init(arg1);
-                    ((api.androidx.window.layout.HardwareFoldingFeature) o1).$init(o2, o0, arg2);
+                    ((api.androidx.window.layout.HardwareFoldingFeature) o1).$init(o2, o0, deviceState);
                 case 16:
                     return o1;
             }

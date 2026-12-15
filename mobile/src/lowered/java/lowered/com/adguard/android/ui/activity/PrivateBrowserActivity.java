@@ -1,25 +1,25 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.PrivateBrowserActivity */
+/** PrivateBrowserActivity.kt (com.adguard.android.ui.activity.PrivateBrowserActivity) */
 public final class PrivateBrowserActivity {
     /** Lcom/adguard/android/ui/activity/PrivateBrowserActivity$a; */
     public static Object x;
     /** LC3/a; */
     public static Object y;
     /** LC2/g; */
-    public Object q;
+    public Object symbioticConfiguration;
     /** LT4/d$a; */
-    public Object r;
+    public Object edgeToEdgeParams;
     /** Le7/g; */
     public Object s;
     /** Le7/g; */
-    public Object t;
+    public Object bus;
     /** Landroid/os/HandlerThread; */
-    public Object u;
+    public Object cookieCleanerThread;
     /** Ly4/b; */
-    public Object v;
+    public Object dialog;
     /** Lcom/adguard/android/ui/viewmodel/browser/a; */
-    public Object w;
+    public Object lastProcessedStrategy;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -30,12 +30,12 @@ public final class PrivateBrowserActivity {
         o1 = null;
         ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$a) o0).$init(o1);
         api.com.adguard.android.ui.activity.PrivateBrowserActivity.x = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.android.ui.activity.PrivateBrowserActivity.y = o0;
         return;
     }
@@ -45,8 +45,8 @@ public final class PrivateBrowserActivity {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o16 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0;
         o0 = self;
-        ((api.T4.d) self).$init();
-        o7 = api.C2.g.$allocate();
+        ((api.T4.SymbioticActivity) self).$init();
+        o7 = api.C2.SymbioticConfiguration.$allocate();
         i5 = 6;
         i6 = 0;
         o6 = null;
@@ -57,9 +57,9 @@ public final class PrivateBrowserActivity {
         i4 = 0;
         o4 = null;
         o1 = o7;
-        ((api.C2.g) o1).$init(i2, i3, i4, i5, o6);
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).q = o7;
-        o1 = api.T4.d$a.$allocate();
+        ((api.C2.SymbioticConfiguration) o1).$init(i2, i3, i4, i5, o6);
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).symbioticConfiguration = o7;
+        o1 = api.T4.SymbioticActivity$a.$allocate();
         i15 = 61;
         i16 = 0;
         o16 = null;
@@ -76,15 +76,15 @@ public final class PrivateBrowserActivity {
         i14 = 0;
         o14 = null;
         o8 = o1;
-        ((api.T4.d$a) o8).$init(i9, i10, i11, i12, i13, i14, i15, o16);
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).r = o1;
+        ((api.T4.SymbioticActivity$a) o8).$init(i9, i10, i11, i12, i13, i14, i15, o16);
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).edgeToEdgeParams = o1;
         o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$l.$allocate();
         i2 = 0;
         o2 = null;
         ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$l) o1).$init(o2);
         o3 = api.androidx.lifecycle.ViewModelLazy.$allocate();
         o4 = api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.class;
-        o4 = api.kotlin.jvm.internal.H.b(o4);
+        o4 = api.kotlin.jvm.internal.Reflection.b(o4);
         o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$m.$allocate();
         ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$m) o5).$init(o0);
         o6 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$n.$allocate();
@@ -95,20 +95,20 @@ public final class PrivateBrowserActivity {
         o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$k.$allocate();
         ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$k) o1).$init(o2);
         o1 = api.e7.h.b(o1);
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).t = o1;
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).bus = o1;
         o1 = api.android.os.HandlerThread.$allocate();
         o2 = "CookieCleanerThread";
         ((api.android.os.HandlerThread) o1).$init(o2);
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).u = o1;
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) o0).cookieCleanerThread = o1;
         return;
     }
 
     /** B()Lm3/e; */
-    public static Object B(Object self) throws Throwable {
+    public static Object getBus(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).t;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.m3.e.class);
+        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).bus;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.m3.Bus$e.class);
         return o0;
     }
 
@@ -132,7 +132,7 @@ public final class PrivateBrowserActivity {
 
     /** L(Lcom/adguard/android/ui/activity/PrivateBrowserActivity;)Ly4/b; */
     public static Object L(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).v;
+        arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).dialog;
         return arg1;
     }
 
@@ -145,7 +145,7 @@ public final class PrivateBrowserActivity {
 
     /** N(Lcom/adguard/android/ui/activity/PrivateBrowserActivity;)Lcom/adguard/android/ui/viewmodel/browser/a; */
     public static Object N(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).w;
+        arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).lastProcessedStrategy;
         return arg1;
     }
 
@@ -169,13 +169,13 @@ public final class PrivateBrowserActivity {
 
     /** R(Lcom/adguard/android/ui/activity/PrivateBrowserActivity;Ly4/b;)V */
     public static void R(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).v = arg2;
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).dialog = arg2;
         return;
     }
 
     /** S(Lcom/adguard/android/ui/activity/PrivateBrowserActivity;Lcom/adguard/android/ui/viewmodel/browser/a;)V */
     public static void S(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).w = arg2;
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) arg1).lastProcessedStrategy = arg2;
         return;
     }
 
@@ -184,9 +184,9 @@ public final class PrivateBrowserActivity {
         Object o0 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "windowInsets";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         i0 = api.androidx.core.view.WindowInsetsCompat$Type.systemBars();
         o0 = ((api.androidx.core.view.WindowInsetsCompat) arg2).getInsets(i0);
         i0 = ((api.androidx.core.graphics.Insets) o0).bottom;
@@ -226,7 +226,7 @@ public final class PrivateBrowserActivity {
     public static void X(Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "$onCookiesCleared";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.android.webkit.CookieManager.getInstance();
         ((api.android.webkit.CookieManager) o0).flush();
         o1 = api.N1.p.$allocate();
@@ -238,9 +238,9 @@ public final class PrivateBrowserActivity {
     /** Y(Landroid/webkit/CookieManager;Lt7/a;Ljava/lang/Boolean;)V */
     public static void Y(Object arg1, Object arg2, Object arg3) throws Throwable {
         arg3 = "$onCookiesCleared";
-        api.kotlin.jvm.internal.p.g(arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
         ((api.android.webkit.CookieManager) arg1).flush();
-        ((api.t7.a) arg2).invoke();
+        ((api.t7.Functions$a) arg2).invoke();
         return;
     }
 
@@ -255,7 +255,7 @@ public final class PrivateBrowserActivity {
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).getFragments();
                     o1 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
                     i1 = ((api.java.util.Iterator) o0).hasNext();
@@ -279,17 +279,17 @@ public final class PrivateBrowserActivity {
                     if (o1 != null) { block = 8; continue; }
                 case 7:
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).h0();
-                    o0 = api.e7.E.a;
+                    o0 = api.e7.Unit.a;
                     o0 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
                     o1 = "Unable to find current fragment";
-                    ((api.C3.a) o0).warn(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).warn(o1);
                     return;
                 case 8:
-                    i0 = (o1 instanceof api.Z4.k ? 1 : 0);
+                    i0 = (o1 instanceof api.Z4.NavigationFragment ? 1 : 0);
                     if (i0 == 0) { block = 11; continue; }
                 case 9:
-                    o1 = bridge.Runtime.cast(o1, api.Z4.k.class);
-                    i0 = ((api.Z4.k) o1).v();
+                    o1 = bridge.Runtime.cast(o1, api.Z4.NavigationFragment.class);
+                    i0 = ((api.Z4.NavigationFragment) o1).v();
                     if (i0 == 0) { block = 11; continue; }
                 case 10:
                     return;
@@ -330,32 +330,32 @@ public final class PrivateBrowserActivity {
     public static void t0(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i3 = 0;
-        o0 = api.y4.f.FollowParent;
+        o0 = api.y4.DialogThemeStrategy.FollowParent;
         o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$j.$allocate();
         ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$j) o1).$init(self);
         o2 = "Clear all data";
         i3 = 0;
         o3 = null;
-        api.C4.c.a(self, o2, o0, o3, o1);
+        api.C4.DefaultDialogPackager$c.a(self, o2, o0, o3, o1);
         return;
     }
 
     /** C()LT4/d$a; */
-    public static Object C(Object self) throws Throwable {
+    public static Object getEdgeToEdgeParams(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).r;
+        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).edgeToEdgeParams;
         return o0;
     }
 
     /** G()LT4/f; */
     public static Object G(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).c0();
+        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getSymbioticConfiguration();
         return o0;
     }
 
     /** T(Lcom/adguard/android/storage/Theme;)V */
-    public static void T(Object self, Object arg1) throws Throwable {
+    public static void T(Object self, Object appTheme) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -363,7 +363,7 @@ public final class PrivateBrowserActivity {
             switch (block) {
                 case 0:
                     o0 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$b.a;
-                    iA1 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA1 = ((api.java.lang.Enum) appTheme).ordinal();
                     iA1 = ((int[]) o0)[iA1];
                     i0 = 1;
                     if (iA1 == i0) { block = 10; continue; }
@@ -379,12 +379,12 @@ public final class PrivateBrowserActivity {
                 case 4:
                     block = 6; continue;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    appTheme = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) appTheme).$init();
+                    throw (Throwable) appTheme;
                 case 6:
-                    arg1 = api.g5.t.a;
-                    iA1 = ((api.g5.t) arg1).a();
+                    appTheme = api.g5.ThemeAssistant.a;
+                    iA1 = ((api.g5.ThemeAssistant) appTheme).a();
                     if (iA1 == 0) { block = 8; continue; }
                 case 7:
                     iA1 = api.e.m.a;
@@ -406,7 +406,7 @@ public final class PrivateBrowserActivity {
     }
 
     /** V(ZLt7/a;)V */
-    public static void V(Object self, int arg1, Object arg2) throws Throwable {
+    public static void V(Object self, int clearCookies, Object onCookiesCleared) throws Throwable {
         Object o0 = null, oA1 = null;
         int i1 = 0;
         int block = 0;
@@ -421,23 +421,23 @@ public final class PrivateBrowserActivity {
                     ((api.android.webkit.WebView) o0).clearHistory();
                     i1 = 1;
                     ((api.android.webkit.WebView) o0).clearCache(i1);
-                    if (arg1 != 0) { block = 2; continue; }
+                    if (clearCookies != 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    oA1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).u;
-                    arg1 = ((api.java.lang.Thread) oA1).isAlive();
-                    if (arg1 != 0) { block = 4; continue; }
+                    oA1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).cookieCleanerThread;
+                    clearCookies = ((api.java.lang.Thread) oA1).isAlive();
+                    if (clearCookies != 0) { block = 4; continue; }
                 case 3:
-                    oA1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).u;
+                    oA1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).cookieCleanerThread;
                     ((api.java.lang.Thread) oA1).start();
                 case 4:
                     oA1 = api.android.os.Handler.$allocate();
-                    o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).u;
+                    o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).cookieCleanerThread;
                     o0 = ((api.android.os.HandlerThread) o0).getLooper();
                     ((api.android.os.Handler) oA1).$init(o0);
                     o0 = api.N1.n.$allocate();
-                    ((api.N1.n) o0).$init(arg2);
+                    ((api.N1.n) o0).$init(onCookiesCleared);
                     ((api.android.os.Handler) oA1).post(o0);
                     return;
             }
@@ -445,14 +445,14 @@ public final class PrivateBrowserActivity {
     }
 
     /** Z(Lcom/adguard/android/ui/viewmodel/browser/a$b;)V */
-    public static void Z(Object self, Object arg1) throws Throwable {
+    public static void Z(Object self, Object configuration) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i0 = 0, i1 = 0, i4 = 0, i5 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.android.ui.viewmodel.browser.a$b) arg1).a();
+                    i0 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$b) configuration).a();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = "close all tabs, clear WebViews and open home screen";
@@ -469,15 +469,15 @@ public final class PrivateBrowserActivity {
                     o4 = "\' received";
                     ((api.java.lang.StringBuilder) o2).append(o4);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.C3.a) o1).debug(o2);
+                    ((api.C3.AsyncLoggerDecorator) o1).debug(o2);
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).beginTransaction();
                     o2 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o2 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o2 = ((api.androidx.fragment.app.FragmentManager) o2).getFragments();
                     o4 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o2, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o4);
                     o2 = ((api.java.lang.Iterable) o2).iterator();
                 case 4:
                     i4 = ((api.java.util.Iterator) o2).hasNext();
@@ -492,19 +492,19 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append$2(o4);
                     o6 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).remove(o4);
                     block = 4; continue;
                 case 6:
-                    o2 = api.f2.f.$allocate();
-                    ((api.f2.f) o2).$init();
-                    i4 = ((api.com.adguard.android.ui.viewmodel.browser.a$b) arg1).a();
+                    o2 = api.f2.BrowserHomeFragment.$allocate();
+                    ((api.f2.BrowserHomeFragment) o2).$init();
+                    i4 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$b) configuration).a();
                     if (i4 == 0) { block = 8; continue; }
                 case 7:
                     o4 = api.java.lang.Boolean.TRUE;
                     o5 = "flag_show_data_cleared_snack";
-                    o4 = api.e7.t.a(o5, o4);
-                    o4 = new api.e7.n[] {(api.e7.n) o4};
+                    o4 = api.e7.Tuples$t.a(o5, o4);
+                    o4 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o4};
                     o4 = api.androidx.core.os.BundleKt.bundleOf(o4);
                     ((api.androidx.fragment.app.Fragment) o2).setArguments(o4);
                 case 8:
@@ -515,26 +515,26 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append$2(o2);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o4).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o4).debug(o5);
                     i5 = api.e.f.Y3;
                     o1 = ((api.androidx.fragment.app.FragmentTransaction) o1).add(i5, o2);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).commit();
-                    iA1 = ((api.com.adguard.android.ui.viewmodel.browser.a$b) arg1).a();
+                    iA1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$b) configuration).a();
                     if (iA1 == 0) { block = 10; continue; }
                 case 9:
-                    arg1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$f.$allocate();
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$f) arg1).$init(self);
+                    configuration = api.com.adguard.android.ui.activity.PrivateBrowserActivity$f.$allocate();
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$f) configuration).$init(self);
                     i1 = 1;
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).V(i1, arg1);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).V(i1, configuration);
                 case 10:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
-                    ((api.java.lang.StringBuilder) arg1).append(o3);
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
+                    configuration = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) configuration).$init();
+                    ((api.java.lang.StringBuilder) configuration).append(o3);
+                    ((api.java.lang.StringBuilder) configuration).append(o0);
                     o0 = "\' processed";
-                    ((api.java.lang.StringBuilder) arg1).append(o0);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.C3.a) o4).debug(arg1);
+                    ((api.java.lang.StringBuilder) configuration).append(o0);
+                    configuration = ((api.java.lang.StringBuilder) configuration).$toString();
+                    ((api.C3.AsyncLoggerDecorator) o4).debug(configuration);
                     return;
             }
         }
@@ -550,17 +550,17 @@ public final class PrivateBrowserActivity {
                 case 0:
                     o0 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
                     o1 = "Request \'close splash screen and open home tab\' received";
-                    ((api.C3.a) o0).debug(o1);
-                    o0 = api.f2.f.$allocate();
-                    ((api.f2.f) o0).$init();
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
+                    o0 = api.f2.BrowserHomeFragment.$allocate();
+                    ((api.f2.BrowserHomeFragment) o0).$init();
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).beginTransaction();
                     o2 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o2 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o2 = ((api.androidx.fragment.app.FragmentManager) o2).getFragments();
                     o3 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     o2 = ((api.java.lang.Iterable) o2).iterator();
                 case 1:
                     i3 = ((api.java.util.Iterator) o2).hasNext();
@@ -575,7 +575,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append$2(o3);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o4).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o4).debug(o5);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).remove(o3);
                     block = 1; continue;
                 case 3:
@@ -586,12 +586,12 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o3).append(o4);
                     ((api.java.lang.StringBuilder) o3).append$2(o0);
                     o3 = ((api.java.lang.StringBuilder) o3).$toString();
-                    ((api.C3.a) o2).debug(o3);
+                    ((api.C3.AsyncLoggerDecorator) o2).debug(o3);
                     i3 = api.e.f.Y3;
                     o0 = ((api.androidx.fragment.app.FragmentTransaction) o1).add(i3, o0);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).commit();
                     o0 = "Request \'close splash screen\' processed";
-                    ((api.C3.a) o2).debug(o0);
+                    ((api.C3.AsyncLoggerDecorator) o2).debug(o0);
                     return;
             }
         }
@@ -606,7 +606,7 @@ public final class PrivateBrowserActivity {
     /** b0()Lz/e; */
     public static Object b0(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.z.e.PrivateBrowserScreen;
+        o0 = api.z.EventRefererPage.PrivateBrowserScreen;
         return o0;
     }
 
@@ -618,17 +618,17 @@ public final class PrivateBrowserActivity {
     }
 
     /** c0()LC2/g; */
-    public static Object c0(Object self) throws Throwable {
+    public static Object getSymbioticConfiguration(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).q;
+        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).symbioticConfiguration;
         return o0;
     }
 
     /** d0()Lcom/adguard/android/ui/viewmodel/browser/BrowserViewModel; */
-    public static Object d0(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).s;
-        o0 = ((api.e7.g) o0).getValue();
+        o0 = ((api.e7.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.class);
         return o0;
     }
@@ -650,16 +650,16 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).beginTransaction();
                     o1 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).q0(o0);
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).getFragments();
                     o3 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     o1 = ((api.java.lang.Iterable) o1).iterator();
                 case 1:
                     i3 = ((api.java.util.Iterator) o1).hasNext();
@@ -667,18 +667,18 @@ public final class PrivateBrowserActivity {
                 case 2:
                     o3 = ((api.java.util.Iterator) o1).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.fragment.app.Fragment.class);
-                    i4 = (o3 instanceof api.f2.L ? 1 : 0);
+                    i4 = (o3 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i4 == 0) { block = 5; continue; }
                 case 3:
                     o4 = o3;
-                    o4 = bridge.Runtime.cast(o4, api.f2.L.class);
-                    o5 = ((api.f2.L) o4).b1();
-                    o6 = ((api.com.adguard.android.ui.viewmodel.browser.a$e) arg1).a();
-                    i5 = api.kotlin.jvm.internal.p.b(o5, o6);
+                    o4 = bridge.Runtime.cast(o4, api.f2.TabFragment.class);
+                    o5 = ((api.f2.TabFragment) o4).getSessionId();
+                    o6 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$e) arg1).a();
+                    i5 = api.kotlin.jvm.internal.Intrinsics.b(o5, o6);
                     if (i5 == 0) { block = 5; continue; }
                 case 4:
                     o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o6 = ((api.f2.L) o4).b1();
+                    o6 = ((api.f2.TabFragment) o4).getSessionId();
                     o7 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o7).$init();
                     o8 = "Hiding fragment for session id ";
@@ -687,12 +687,12 @@ public final class PrivateBrowserActivity {
                     o6 = " (pending delete)";
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     o6 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o5).debug(o6);
-                    ((api.f2.L) o4).w1();
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
+                    ((api.f2.TabFragment) o4).w1();
                     ((api.androidx.fragment.app.FragmentTransaction) o0).hide(o3);
                     block = 1; continue;
                 case 5:
-                    i4 = (o3 instanceof api.f2.w ? 1 : 0);
+                    i4 = (o3 instanceof api.f2.OpenedTabsFragment ? 1 : 0);
                     if (i4 == 0) { block = 7; continue; }
                 case 6:
                     o4 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -702,10 +702,10 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append$2(o3);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o4).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o4).debug(o5);
                     o4 = o3;
-                    o4 = bridge.Runtime.cast(o4, api.f2.w.class);
-                    ((api.f2.w) o4).H();
+                    o4 = bridge.Runtime.cast(o4, api.f2.OpenedTabsFragment.class);
+                    ((api.f2.OpenedTabsFragment) o4).H();
                     ((api.androidx.fragment.app.FragmentTransaction) o0).hide(o3);
                     block = 1; continue;
                 case 7:
@@ -719,19 +719,19 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append$2(o3);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o4).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o4).debug(o5);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).hide(o3);
                     block = 1; continue;
                 case 9:
-                    o1 = api.f2.f.$allocate();
-                    ((api.f2.f) o1).$init();
+                    o1 = api.f2.BrowserHomeFragment.$allocate();
+                    ((api.f2.BrowserHomeFragment) o1).$init();
                     o3 = api.java.lang.Boolean.TRUE;
                     o4 = "flag_show_tab_closed_snack";
-                    o3 = api.e7.t.a(o4, o3);
-                    o4 = ((api.com.adguard.android.ui.viewmodel.browser.a$e) arg1).a();
+                    o3 = api.e7.Tuples$t.a(o4, o3);
+                    o4 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$e) arg1).a();
                     o5 = "extra_closed_tab_session_id";
-                    o4 = api.e7.t.a(o5, o4);
-                    o3 = new api.e7.n[] {(api.e7.n) o3, (api.e7.n) o4};
+                    o4 = api.e7.Tuples$t.a(o5, o4);
+                    o3 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o3, (api.e7.Tuples$n) o4};
                     o3 = api.androidx.core.os.BundleKt.bundleOf(o3);
                     ((api.androidx.fragment.app.Fragment) o1).setArguments(o3);
                     o3 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -741,7 +741,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     ((api.java.lang.StringBuilder) o4).append$2(o1);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     i4 = api.e.f.Y3;
                     o0 = ((api.androidx.fragment.app.FragmentTransaction) o0).add(i4, o1);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).commit();
@@ -752,7 +752,7 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.C3.a) o3).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(arg1);
                     return;
             }
         }
@@ -815,15 +815,15 @@ public final class PrivateBrowserActivity {
                 case 0:
                     o0 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
                     o1 = "Request \'open create shortcut screen\' received";
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).beginTransaction();
                     o1 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).getFragments();
                     o2 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o1 = ((api.java.lang.Iterable) o1).iterator();
                 case 1:
                     i2 = ((api.java.util.Iterator) o1).hasNext();
@@ -831,7 +831,7 @@ public final class PrivateBrowserActivity {
                 case 2:
                     o2 = ((api.java.util.Iterator) o1).next();
                     o2 = bridge.Runtime.cast(o2, api.androidx.fragment.app.Fragment.class);
-                    i3 = (o2 instanceof api.f2.w ? 1 : 0);
+                    i3 = (o2 instanceof api.f2.OpenedTabsFragment ? 1 : 0);
                     o4 = "Removing fragment ";
                     if (i3 == 0) { block = 4; continue; }
                 case 3:
@@ -841,11 +841,11 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o4);
                     ((api.java.lang.StringBuilder) o5).append$2(o2);
                     o4 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o2);
                     block = 1; continue;
                 case 4:
-                    i3 = (o2 instanceof api.f2.f ? 1 : 0);
+                    i3 = (o2 instanceof api.f2.BrowserHomeFragment ? 1 : 0);
                     if (i3 == 0) { block = 6; continue; }
                 case 5:
                     o3 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -854,11 +854,11 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o4);
                     ((api.java.lang.StringBuilder) o5).append$2(o2);
                     o4 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o2);
                     block = 1; continue;
                 case 6:
-                    i3 = (o2 instanceof api.f2.t ? 1 : 0);
+                    i3 = (o2 instanceof api.f2.CreateShortcutsFragment ? 1 : 0);
                     if (i3 == 0) { block = 8; continue; }
                 case 7:
                     o3 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -867,7 +867,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o4);
                     ((api.java.lang.StringBuilder) o5).append$2(o2);
                     o4 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o2);
                     block = 1; continue;
                 case 8:
@@ -881,12 +881,12 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     ((api.java.lang.StringBuilder) o4).append$2(o2);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).hide(o2);
                     block = 1; continue;
                 case 10:
-                    o1 = api.f2.t.$allocate();
-                    ((api.f2.t) o1).$init();
+                    o1 = api.f2.CreateShortcutsFragment.$allocate();
+                    ((api.f2.CreateShortcutsFragment) o1).$init();
                     o2 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
@@ -894,7 +894,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o3).append(o4);
                     ((api.java.lang.StringBuilder) o3).append$2(o1);
                     o3 = ((api.java.lang.StringBuilder) o3).$toString();
-                    ((api.C3.a) o2).debug(o3);
+                    ((api.C3.AsyncLoggerDecorator) o2).debug(o3);
                     i2 = api.e.f.Y3;
                     o0 = ((api.androidx.fragment.app.FragmentTransaction) o0).add(i2, o1);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).commit();
@@ -920,16 +920,16 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).beginTransaction();
                     o1 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).q0(o0);
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).getFragments();
                     o3 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     o1 = ((api.java.lang.Iterable) o1).iterator();
                 case 1:
                     i3 = ((api.java.util.Iterator) o1).hasNext();
@@ -937,25 +937,25 @@ public final class PrivateBrowserActivity {
                 case 2:
                     o3 = ((api.java.util.Iterator) o1).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.fragment.app.Fragment.class);
-                    i4 = (o3 instanceof api.f2.L ? 1 : 0);
+                    i4 = (o3 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i4 == 0) { block = 5; continue; }
                 case 3:
                     o4 = o3;
-                    o4 = bridge.Runtime.cast(o4, api.f2.L.class);
-                    o5 = ((api.f2.L) o4).b1();
-                    o6 = ((api.com.adguard.android.ui.viewmodel.browser.a$i) arg1).a();
-                    i5 = api.kotlin.jvm.internal.p.b(o5, o6);
+                    o4 = bridge.Runtime.cast(o4, api.f2.TabFragment.class);
+                    o5 = ((api.f2.TabFragment) o4).getSessionId();
+                    o6 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$i) arg1).a();
+                    i5 = api.kotlin.jvm.internal.Intrinsics.b(o5, o6);
                     if (i5 == 0) { block = 5; continue; }
                 case 4:
                     o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o4 = ((api.f2.L) o4).b1();
+                    o4 = ((api.f2.TabFragment) o4).getSessionId();
                     o6 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o6).$init();
                     o7 = "Removing fragment for session id ";
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append(o4);
                     o4 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o4);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o3);
                     block = 1; continue;
                 case 5:
@@ -969,12 +969,12 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append$2(o3);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o4).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o4).debug(o5);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).hide(o3);
                     block = 1; continue;
                 case 7:
-                    o1 = api.f2.f.$allocate();
-                    ((api.f2.f) o1).$init();
+                    o1 = api.f2.BrowserHomeFragment.$allocate();
+                    ((api.f2.BrowserHomeFragment) o1).$init();
                     o3 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
                     o4 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o4).$init();
@@ -982,7 +982,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     ((api.java.lang.StringBuilder) o4).append$2(o1);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     i4 = api.e.f.Y3;
                     o0 = ((api.androidx.fragment.app.FragmentTransaction) o0).add(i4, o1);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).commit();
@@ -993,7 +993,7 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.C3.a) o3).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(arg1);
                     return;
             }
         }
@@ -1016,31 +1016,31 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
-                    o0 = api.f2.L.$allocate();
-                    ((api.f2.L) o0).$init();
-                    o1 = ((api.com.adguard.android.ui.viewmodel.browser.a$j) arg1).c();
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
+                    o0 = api.f2.TabFragment.$allocate();
+                    ((api.f2.TabFragment) o0).$init();
+                    o1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$j) arg1).c();
                     o3 = "SESSION_ID";
-                    o1 = api.e7.t.a(o3, o1);
+                    o1 = api.e7.Tuples$t.a(o3, o1);
                     o3 = "INITIAL_INPUT";
-                    o4 = ((api.com.adguard.android.ui.viewmodel.browser.a$j) arg1).b();
-                    o3 = api.e7.t.a(o3, o4);
-                    i4 = ((api.com.adguard.android.ui.viewmodel.browser.a$j) arg1).a();
+                    o4 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$j) arg1).b();
+                    o3 = api.e7.Tuples$t.a(o3, o4);
+                    i4 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$j) arg1).a();
                     o4 = api.java.lang.Boolean.valueOf(i4);
                     o5 = "OPENED_FROM_EXTERNAL_LINK";
-                    o4 = api.e7.t.a(o5, o4);
-                    o1 = new api.e7.n[] {(api.e7.n) o1, (api.e7.n) o3, (api.e7.n) o4};
+                    o4 = api.e7.Tuples$t.a(o5, o4);
+                    o1 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o1, (api.e7.Tuples$n) o3, (api.e7.Tuples$n) o4};
                     o1 = api.androidx.core.os.BundleKt.bundleOf(o1);
                     ((api.androidx.fragment.app.Fragment) o0).setArguments(o1);
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).beginTransaction();
                     o3 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).q0(o1);
                     o3 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o3 = ((api.androidx.fragment.app.FragmentManager) o3).getFragments();
                     o4 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o4);
                     o3 = ((api.java.lang.Iterable) o3).iterator();
                 case 1:
                     i4 = ((api.java.util.Iterator) o3).hasNext();
@@ -1048,7 +1048,7 @@ public final class PrivateBrowserActivity {
                 case 2:
                     o4 = ((api.java.util.Iterator) o3).next();
                     o4 = bridge.Runtime.cast(o4, api.androidx.fragment.app.Fragment.class);
-                    i5 = (o4 instanceof api.f2.w ? 1 : 0);
+                    i5 = (o4 instanceof api.f2.OpenedTabsFragment ? 1 : 0);
                     o6 = "Removing fragment ";
                     if (i5 == 0) { block = 4; continue; }
                 case 3:
@@ -1058,11 +1058,11 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     ((api.java.lang.StringBuilder) o7).append$2(o4);
                     o6 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).remove(o4);
                     block = 1; continue;
                 case 4:
-                    i5 = (o4 instanceof api.f2.f ? 1 : 0);
+                    i5 = (o4 instanceof api.f2.BrowserHomeFragment ? 1 : 0);
                     if (i5 == 0) { block = 6; continue; }
                 case 5:
                     o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -1071,7 +1071,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     ((api.java.lang.StringBuilder) o7).append$2(o4);
                     o6 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).remove(o4);
                     block = 1; continue;
                 case 6:
@@ -1085,19 +1085,19 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append$2(o4);
                     o6 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).hide(o4);
                     block = 1; continue;
                 case 8:
                     o3 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o4 = ((api.f2.L) o0).b1();
+                    o4 = ((api.f2.TabFragment) o0).getSessionId();
                     o5 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o5).$init();
                     o6 = "Adding fragment for session ";
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append(o4);
                     o4 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     i4 = api.e.f.Y3;
                     o0 = ((api.androidx.fragment.app.FragmentTransaction) o1).add(i4, o0);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).commit();
@@ -1108,41 +1108,41 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.C3.a) o3).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(arg1);
                     return;
             }
         }
     }
 
     /** l0(J)V */
-    public static void l0(Object self, long arg1) throws Throwable {
+    public static void l0(Object self, long startTime) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, oA1 = null;
         int i3 = 0, iA1 = 0;
         o0 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
         o1 = "Request \'open splash screen\' received";
-        ((api.C3.a) o0).debug(o1);
-        o1 = api.f2.p.$allocate();
-        ((api.f2.p) o1).$init();
+        ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
+        o1 = api.f2.BrowserSplashFragment.$allocate();
+        ((api.f2.BrowserSplashFragment) o1).$init();
         o2 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
         o2 = ((api.androidx.fragment.app.FragmentManager) o2).beginTransaction();
         o3 = "beginTransaction(...)";
-        api.kotlin.jvm.internal.p.f(o2, o3);
+        api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
         o3 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o3).$init();
         o4 = "Adding fragment: ";
         ((api.java.lang.StringBuilder) o3).append(o4);
         ((api.java.lang.StringBuilder) o3).append$2(o1);
         o3 = ((api.java.lang.StringBuilder) o3).$toString();
-        ((api.C3.a) o0).debug(o3);
+        ((api.C3.AsyncLoggerDecorator) o0).debug(o3);
         i3 = api.e.f.Y3;
         o1 = ((api.androidx.fragment.app.FragmentTransaction) o2).add(i3, o1);
         ((api.androidx.fragment.app.FragmentTransaction) o1).commit();
         o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$h.$allocate();
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$h) o1).$init(self, arg1);
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$h) o1).$init(self, startTime);
         iA1 = 1;
         ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).V(iA1, o1);
         oA1 = "Request \'open splash screen\' processed";
-        ((api.C3.a) o0).debug(oA1);
+        ((api.C3.AsyncLoggerDecorator) o0).debug(oA1);
         return;
     }
 
@@ -1163,11 +1163,11 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).getFragments();
                     o1 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o3 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o3).$init();
                     o0 = ((api.java.lang.Iterable) o0).iterator();
@@ -1176,7 +1176,7 @@ public final class PrivateBrowserActivity {
                     if (i4 == 0) { block = 4; continue; }
                 case 2:
                     o4 = ((api.java.util.Iterator) o0).next();
-                    i5 = (o4 instanceof api.f2.L ? 1 : 0);
+                    i5 = (o4 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i5 == 0) { block = 1; continue; }
                 case 3:
                     ((api.java.util.Collection) o3).add(o4);
@@ -1191,10 +1191,10 @@ public final class PrivateBrowserActivity {
                 case 6:
                     o3 = ((api.java.util.Iterator) o0).next();
                     o5 = o3;
-                    o5 = bridge.Runtime.cast(o5, api.f2.L.class);
-                    o6 = ((api.f2.L) o5).b1();
-                    o7 = ((api.com.adguard.android.ui.viewmodel.browser.a$h) arg1).a();
-                    i6 = api.kotlin.jvm.internal.p.b(o6, o7);
+                    o5 = bridge.Runtime.cast(o5, api.f2.TabFragment.class);
+                    o6 = ((api.f2.TabFragment) o5).getSessionId();
+                    o7 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$h) arg1).a();
+                    i6 = api.kotlin.jvm.internal.Intrinsics.b(o6, o7);
                     if (i6 != 0) { block = 10; continue; }
                 case 7:
                     o5 = ((api.androidx.fragment.app.Fragment) o5).getArguments();
@@ -1203,13 +1203,13 @@ public final class PrivateBrowserActivity {
                     o4 = "SESSION_ID";
                     o4 = ((api.android.os.BaseBundle) o5).getString(o4);
                 case 9:
-                    o5 = ((api.com.adguard.android.ui.viewmodel.browser.a$h) arg1).a();
-                    i4 = api.kotlin.jvm.internal.p.b(o4, o5);
+                    o5 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$h) arg1).a();
+                    i4 = api.kotlin.jvm.internal.Intrinsics.b(o4, o5);
                     if (i4 == 0) { block = 5; continue; }
                 case 10:
                     o4 = o3;
                 case 11:
-                    o4 = bridge.Runtime.cast(o4, api.f2.L.class);
+                    o4 = bridge.Runtime.cast(o4, api.f2.TabFragment.class);
                     if (o4 != null) { block = 13; continue; }
                 case 12:
                     return;
@@ -1217,11 +1217,11 @@ public final class PrivateBrowserActivity {
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).beginTransaction();
                     o3 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o3);
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).q0(o0);
                     o3 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o3 = ((api.androidx.fragment.app.FragmentManager) o3).getFragments();
-                    api.kotlin.jvm.internal.p.f(o3, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o1);
                     o1 = ((api.java.lang.Iterable) o3).iterator();
                 case 14:
                     i3 = ((api.java.util.Iterator) o1).hasNext();
@@ -1229,29 +1229,29 @@ public final class PrivateBrowserActivity {
                 case 15:
                     o3 = ((api.java.util.Iterator) o1).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.fragment.app.Fragment.class);
-                    i5 = (o3 instanceof api.f2.L ? 1 : 0);
+                    i5 = (o3 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i5 == 0) { block = 18; continue; }
                 case 16:
                     o5 = o3;
-                    o5 = bridge.Runtime.cast(o5, api.f2.L.class);
-                    o6 = ((api.f2.L) o5).b1();
-                    o7 = ((api.com.adguard.android.ui.viewmodel.browser.a$h) arg1).b();
-                    i6 = api.kotlin.jvm.internal.p.b(o6, o7);
+                    o5 = bridge.Runtime.cast(o5, api.f2.TabFragment.class);
+                    o6 = ((api.f2.TabFragment) o5).getSessionId();
+                    o7 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$h) arg1).b();
+                    i6 = api.kotlin.jvm.internal.Intrinsics.b(o6, o7);
                     if (i6 == 0) { block = 18; continue; }
                 case 17:
                     o6 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o5 = ((api.f2.L) o5).b1();
+                    o5 = ((api.f2.TabFragment) o5).getSessionId();
                     o7 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o7).$init();
                     o8 = "Closing tab for session ";
                     ((api.java.lang.StringBuilder) o7).append(o8);
                     ((api.java.lang.StringBuilder) o7).append(o5);
                     o5 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o6).debug(o5);
+                    ((api.C3.AsyncLoggerDecorator) o6).debug(o5);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o3);
                     block = 14; continue;
                 case 18:
-                    i5 = (o3 instanceof api.f2.w ? 1 : 0);
+                    i5 = (o3 instanceof api.f2.OpenedTabsFragment ? 1 : 0);
                     o6 = "Removing fragment ";
                     if (i5 == 0) { block = 20; continue; }
                 case 19:
@@ -1261,11 +1261,11 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     ((api.java.lang.StringBuilder) o7).append$2(o3);
                     o6 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o3);
                     block = 14; continue;
                 case 20:
-                    i5 = (o3 instanceof api.f2.f ? 1 : 0);
+                    i5 = (o3 instanceof api.f2.BrowserHomeFragment ? 1 : 0);
                     if (i5 == 0) { block = 22; continue; }
                 case 21:
                     o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -1274,7 +1274,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     ((api.java.lang.StringBuilder) o7).append$2(o3);
                     o6 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o3);
                     block = 14; continue;
                 case 22:
@@ -1288,7 +1288,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append$2(o3);
                     o6 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).hide(o3);
                     block = 14; continue;
                 case 24:
@@ -1296,28 +1296,28 @@ public final class PrivateBrowserActivity {
                     if (i1 == 0) { block = 26; continue; }
                 case 25:
                     o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o3 = ((api.f2.L) o4).b1();
+                    o3 = ((api.f2.TabFragment) o4).getSessionId();
                     o5 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o5).$init();
                     o6 = "Showing fragment for session ";
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append(o3);
                     o3 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o1).debug(o3);
+                    ((api.C3.AsyncLoggerDecorator) o1).debug(o3);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).show(o4);
-                    ((api.f2.L) o4).C1();
-                    ((api.f2.L) o4).y1();
+                    ((api.f2.TabFragment) o4).C1();
+                    ((api.f2.TabFragment) o4).y1();
                     block = 27; continue;
                 case 26:
                     o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o3 = ((api.f2.L) o4).b1();
+                    o3 = ((api.f2.TabFragment) o4).getSessionId();
                     o5 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o5).$init();
                     o6 = "Adding fragment for session ";
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append(o3);
                     o3 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o1).debug(o3);
+                    ((api.C3.AsyncLoggerDecorator) o1).debug(o3);
                     i1 = api.e.f.Y3;
                     ((api.androidx.fragment.app.FragmentTransaction) o0).add(i1, o4);
                 case 27:
@@ -1330,7 +1330,7 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o1).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(arg1);
                     return;
             }
         }
@@ -1353,18 +1353,18 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
-                    o0 = api.f2.w.$allocate();
-                    ((api.f2.w) o0).$init();
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
+                    o0 = api.f2.OpenedTabsFragment.$allocate();
+                    ((api.f2.OpenedTabsFragment) o0).$init();
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).beginTransaction();
                     o3 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).q0(o1);
                     o3 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o3 = ((api.androidx.fragment.app.FragmentManager) o3).getFragments();
                     o4 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o4);
                     o3 = ((api.java.lang.Iterable) o3).iterator();
                 case 1:
                     i4 = ((api.java.util.Iterator) o3).hasNext();
@@ -1372,7 +1372,7 @@ public final class PrivateBrowserActivity {
                 case 2:
                     o4 = ((api.java.util.Iterator) o3).next();
                     o4 = bridge.Runtime.cast(o4, api.androidx.fragment.app.Fragment.class);
-                    i5 = (o4 instanceof api.f2.w ? 1 : 0);
+                    i5 = (o4 instanceof api.f2.OpenedTabsFragment ? 1 : 0);
                     o6 = "Removing fragment ";
                     if (i5 == 0) { block = 4; continue; }
                 case 3:
@@ -1382,11 +1382,11 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     ((api.java.lang.StringBuilder) o7).append$2(o4);
                     o6 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).remove(o4);
                     block = 1; continue;
                 case 4:
-                    i5 = (o4 instanceof api.f2.f ? 1 : 0);
+                    i5 = (o4 instanceof api.f2.BrowserHomeFragment ? 1 : 0);
                     if (i5 == 0) { block = 6; continue; }
                 case 5:
                     o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -1395,7 +1395,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o7).append(o6);
                     ((api.java.lang.StringBuilder) o7).append$2(o4);
                     o6 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).remove(o4);
                     block = 1; continue;
                 case 6:
@@ -1409,7 +1409,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append$2(o4);
                     o6 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o1).hide(o4);
                     block = 1; continue;
                 case 8:
@@ -1420,7 +1420,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     ((api.java.lang.StringBuilder) o4).append$2(o0);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    ((api.C3.a) o3).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o4);
                     i4 = api.e.f.Y3;
                     o0 = ((api.androidx.fragment.app.FragmentTransaction) o1).add(i4, o0);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).commit();
@@ -1431,14 +1431,14 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.C3.a) o3).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(arg1);
                     return;
             }
         }
     }
 
     /** o0(Landroid/content/Intent;)V */
-    public static void o0(Object self, Object arg1) throws Throwable {
+    public static void o0(Object self, Object intent) throws Throwable {
         Object o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -1446,28 +1446,28 @@ public final class PrivateBrowserActivity {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (arg1 == null) { block = 3; continue; }
+                    if (intent == null) { block = 3; continue; }
                 case 1:
                     o1 = "browser_url";
-                    arg1 = ((api.android.content.Intent) arg1).getStringExtra(o1);
-                    if (arg1 == null) { block = 3; continue; }
+                    intent = ((api.android.content.Intent) intent).getStringExtra(o1);
+                    if (intent == null) { block = 3; continue; }
                 case 2:
-                    o1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
-                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) o1).N0(arg1, i0);
+                    o1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
+                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) o1).N0(intent, i0);
                     return;
                 case 3:
-                    arg1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
-                    arg1 = ((api.androidx.fragment.app.FragmentManager) arg1).getFragments();
+                    intent = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
+                    intent = ((api.androidx.fragment.app.FragmentManager) intent).getFragments();
                     o1 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
-                    iA1 = ((api.java.util.Collection) arg1).isEmpty();
+                    api.kotlin.jvm.internal.Intrinsics.f(intent, o1);
+                    iA1 = ((api.java.util.Collection) intent).isEmpty();
                     iA1 = iA1 ^ i0;
                     if (iA1 == 0) { block = 5; continue; }
                 case 4:
                     return;
                 case 5:
-                    arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
-                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) arg1).V();
+                    intent = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
+                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) intent).V();
                     return;
             }
         }
@@ -1477,109 +1477,109 @@ public final class PrivateBrowserActivity {
     public static void onDestroy(Object self) throws Throwable {
         Object o0 = null;
         ((api.androidx.appcompat.app.AppCompatActivity) self).$parent$onDestroy();
-        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).u;
+        o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).cookieCleanerThread;
         ((api.android.os.HandlerThread) o0).quitSafely();
         return;
     }
 
     /** p0(Lcom/adguard/android/ui/viewmodel/browser/a;)V */
-    public static void p0(Object self, Object arg1) throws Throwable {
+    public static void p0(Object self, Object configuration) throws Throwable {
         int i0 = 0, iA1 = 0;
         long l0 = 0L;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$a ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$a ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$a.class);
-                    l0 = ((api.com.adguard.android.ui.viewmodel.browser.a$a) arg1).a();
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$a.class);
+                    l0 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$a) configuration).a();
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).l0(l0);
                     block = 28; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$d ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$d ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).a0();
                     block = 28; continue;
                 case 4:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$i ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$i ? 1 : 0);
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$i.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).j0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$i.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).j0(configuration);
                     block = 28; continue;
                 case 6:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$j ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$j ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 7:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$j.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).k0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$j.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).k0(configuration);
                     block = 28; continue;
                 case 8:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$h ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$h ? 1 : 0);
                     if (i0 == 0) { block = 10; continue; }
                 case 9:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$h.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).m0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$h.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).m0(configuration);
                     block = 28; continue;
                 case 10:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$k ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$k ? 1 : 0);
                     if (i0 == 0) { block = 12; continue; }
                 case 11:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$k.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).n0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$k.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).n0(configuration);
                     block = 28; continue;
                 case 12:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$l ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$l ? 1 : 0);
                     if (i0 == 0) { block = 14; continue; }
                 case 13:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$l.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).r0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$l.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).r0(configuration);
                     block = 28; continue;
                 case 14:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$e ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$e ? 1 : 0);
                     if (i0 == 0) { block = 16; continue; }
                 case 15:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$e.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).f0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$e.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).f0(configuration);
                     block = 28; continue;
                 case 16:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$f ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$f ? 1 : 0);
                     if (i0 == 0) { block = 18; continue; }
                 case 17:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$f.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).u0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$f.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).u0(configuration);
                     block = 28; continue;
                 case 18:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$m ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$m ? 1 : 0);
                     if (i0 == 0) { block = 20; continue; }
                 case 19:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$m.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).s0(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$m.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).s0(configuration);
                     block = 28; continue;
                 case 20:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$c ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$c ? 1 : 0);
                     if (i0 == 0) { block = 22; continue; }
                 case 21:
                     ((api.android.app.Activity) self).finishAndRemoveTask();
                     block = 28; continue;
                 case 22:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$b ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$b ? 1 : 0);
                     if (i0 == 0) { block = 24; continue; }
                 case 23:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.browser.a$b.class);
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).Z(arg1);
+                    configuration = bridge.Runtime.cast(configuration, api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$b.class);
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).Z(configuration);
                     block = 28; continue;
                 case 24:
-                    i0 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$n ? 1 : 0);
+                    i0 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$n ? 1 : 0);
                     if (i0 == 0) { block = 26; continue; }
                 case 25:
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).t0();
                     block = 28; continue;
                 case 26:
-                    iA1 = (arg1 instanceof api.com.adguard.android.ui.viewmodel.browser.a$g ? 1 : 0);
+                    iA1 = (configuration instanceof api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$g ? 1 : 0);
                     if (iA1 == 0) { block = 28; continue; }
                 case 27:
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).i0();
@@ -1590,7 +1590,7 @@ public final class PrivateBrowserActivity {
     }
 
     /** q0(Landroidx/fragment/app/FragmentTransaction;)V */
-    public static void q0(Object self, Object arg1) throws Throwable {
+    public static void q0(Object self, Object transaction) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -1600,7 +1600,7 @@ public final class PrivateBrowserActivity {
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).getFragments();
                     o1 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
                     i1 = ((api.java.util.Iterator) o0).hasNext();
@@ -1608,29 +1608,29 @@ public final class PrivateBrowserActivity {
                 case 2:
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.fragment.app.Fragment.class);
-                    i2 = (o1 instanceof api.f2.L ? 1 : 0);
+                    i2 = (o1 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i2 == 0) { block = 1; continue; }
                 case 3:
                     o2 = o1;
-                    o2 = bridge.Runtime.cast(o2, api.f2.L.class);
+                    o2 = bridge.Runtime.cast(o2, api.f2.TabFragment.class);
                     i3 = ((api.androidx.fragment.app.Fragment) o2).isHidden();
                     if (i3 == 0) { block = 1; continue; }
                 case 4:
-                    o3 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
-                    o4 = ((api.f2.L) o2).b1();
+                    o3 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
+                    o4 = ((api.f2.TabFragment) o2).getSessionId();
                     o3 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) o3).n0(o4);
                     if (o3 != null) { block = 1; continue; }
                 case 5:
                     o3 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o2 = ((api.f2.L) o2).b1();
+                    o2 = ((api.f2.TabFragment) o2).getSessionId();
                     o4 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o4).$init();
                     o5 = "Removing closed hidden fragment for session ";
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     ((api.java.lang.StringBuilder) o4).append(o2);
                     o2 = ((api.java.lang.StringBuilder) o4).$toString();
-                    ((api.C3.a) o3).debug(o2);
-                    ((api.androidx.fragment.app.FragmentTransaction) arg1).remove(o1);
+                    ((api.C3.AsyncLoggerDecorator) o3).debug(o2);
+                    ((api.androidx.fragment.app.FragmentTransaction) transaction).remove(o1);
                     block = 1; continue;
                 case 6:
                     return;
@@ -1639,7 +1639,7 @@ public final class PrivateBrowserActivity {
     }
 
     /** r(Landroid/os/Bundle;)V */
-    public static void r(Object self, Object arg1) throws Throwable {
+    public static void r(Object self, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, iA1 = 0;
         int block = 0;
@@ -1648,7 +1648,7 @@ public final class PrivateBrowserActivity {
                 case 0:
                     i0 = api.e.m.f;
                     ((api.androidx.appcompat.app.AppCompatActivity) self).setTheme(i0);
-                    o3 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).B();
+                    o3 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getBus();
                     i5 = 2;
                     i6 = 0;
                     o6 = null;
@@ -1657,15 +1657,15 @@ public final class PrivateBrowserActivity {
                     o1 = self;
                     o2 = self;
                     api.com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant$DefaultImpls.e(o1, o2, o3, o4, i5, o6);
-                    o0 = api.t2.d.a;
+                    o0 = api.t2.WebViewAvailabilityChecker.a;
                     o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    i0 = ((api.t2.d) o0).a(o1, self);
+                    i0 = ((api.t2.WebViewAvailabilityChecker) o0).a(o1, self);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     ((api.android.app.Activity) self).finishAndRemoveTask();
                     return;
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
+                    o0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
                     o0 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) o0).p0();
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).T(o0);
                     i0 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).v0(o0);
@@ -1680,10 +1680,10 @@ public final class PrivateBrowserActivity {
                     o0 = ((api.com.google.android.material.color.DynamicColorsOptions$Builder) o0).build();
                     api.com.google.android.material.color.DynamicColors.applyToActivityIfAvailable(self, o0);
                 case 5:
-                    ((api.T4.d) self).$parent$r(arg1);
+                    ((api.T4.SymbioticActivity) self).$parent$r(savedInstanceState);
                     o1 = ((api.androidx.activity.ComponentActivity) self).getOnBackPressedDispatcher();
-                    arg1 = "<get-onBackPressedDispatcher>(...)";
-                    api.kotlin.jvm.internal.p.f(o1, arg1);
+                    savedInstanceState = "<get-onBackPressedDispatcher>(...)";
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, savedInstanceState);
                     o4 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$c.$allocate();
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$c) o4).$init(self);
                     i5 = 2;
@@ -1694,41 +1694,41 @@ public final class PrivateBrowserActivity {
                     o2 = self;
                     api.androidx.activity.OnBackPressedDispatcherKt.addCallback$default(o1, o2, i3, o4, i5, o6);
                     iA1 = api.e.g.f;
-                    ((api.T4.d) self).setContentView(iA1);
-                    arg1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
-                    arg1 = ((api.androidx.fragment.app.FragmentManager) arg1).getFragments();
-                    iA1 = ((api.java.util.List) arg1).isEmpty();
+                    ((api.T4.SymbioticActivity) self).setContentView(iA1);
+                    savedInstanceState = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
+                    savedInstanceState = ((api.androidx.fragment.app.FragmentManager) savedInstanceState).getFragments();
+                    iA1 = ((api.java.util.List) savedInstanceState).isEmpty();
                     i0 = 0;
                     o0 = null;
                     if (iA1 == 0) { block = 7; continue; }
                 case 6:
                     iA1 = 0;
-                    arg1 = null;
+                    savedInstanceState = null;
                     i1 = 2;
                     api.com.adguard.android.ui.activity.PrivateBrowserActivity.W(self, iA1, o0, i1, o0);
-                    arg1 = ((api.android.app.Activity) self).getIntent();
-                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).o0(arg1);
-                    arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
-                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) arg1).q0();
+                    savedInstanceState = ((api.android.app.Activity) self).getIntent();
+                    ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).o0(savedInstanceState);
+                    savedInstanceState = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
+                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) savedInstanceState).q0();
                     block = 9; continue;
                 case 7:
-                    arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
-                    iA1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) arg1).o0();
+                    savedInstanceState = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
+                    iA1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) savedInstanceState).o0();
                     if (iA1 <= 0) { block = 9; continue; }
                 case 8:
-                    arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
-                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) arg1).I0();
+                    savedInstanceState = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
+                    ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) savedInstanceState).I0();
                 case 9:
-                    arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
-                    arg1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) arg1).i0();
+                    savedInstanceState = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
+                    savedInstanceState = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel) savedInstanceState).getBrowserNavigationLiveData();
                     o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$d.$allocate();
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$d) o1).$init(self);
                     o2 = api.com.adguard.android.ui.activity.PrivateBrowserActivity$i.$allocate();
                     ((api.com.adguard.android.ui.activity.PrivateBrowserActivity$i) o2).$init(o1);
-                    ((api.g5.l) arg1).observe(self, o2);
-                    arg1 = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).d0();
+                    ((api.g5.RealTimeLiveData) savedInstanceState).observe(self, o2);
+                    savedInstanceState = ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).getVm();
                     i1 = 1;
-                    api.com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant$DefaultImpls.c(self, arg1, o0, i1, o0);
+                    api.com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant$DefaultImpls.c(self, savedInstanceState, o0, i1, o0);
                     return;
             }
         }
@@ -1751,15 +1751,15 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).beginTransaction();
                     o1 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o1 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o1 = ((api.androidx.fragment.app.FragmentManager) o1).getFragments();
                     o3 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     o1 = ((api.java.lang.Iterable) o1).iterator();
                 case 1:
                     i3 = ((api.java.util.Iterator) o1).hasNext();
@@ -1767,25 +1767,25 @@ public final class PrivateBrowserActivity {
                 case 2:
                     o3 = ((api.java.util.Iterator) o1).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.fragment.app.Fragment.class);
-                    i4 = (o3 instanceof api.f2.L ? 1 : 0);
+                    i4 = (o3 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i4 == 0) { block = 1; continue; }
                 case 3:
                     o4 = o3;
-                    o4 = bridge.Runtime.cast(o4, api.f2.L.class);
-                    o5 = ((api.f2.L) o4).b1();
-                    o6 = ((api.com.adguard.android.ui.viewmodel.browser.a$l) arg1).a();
-                    i5 = api.kotlin.jvm.internal.p.b(o5, o6);
+                    o4 = bridge.Runtime.cast(o4, api.f2.TabFragment.class);
+                    o5 = ((api.f2.TabFragment) o4).getSessionId();
+                    o6 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$l) arg1).a();
+                    i5 = api.kotlin.jvm.internal.Intrinsics.b(o5, o6);
                     if (i5 == 0) { block = 1; continue; }
                 case 4:
                     o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o4 = ((api.f2.L) o4).b1();
+                    o4 = ((api.f2.TabFragment) o4).getSessionId();
                     o6 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o6).$init();
                     o7 = "Removing fragment for session id ";
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append(o4);
                     o4 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o4);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o4);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o3);
                     block = 1; continue;
                 case 5:
@@ -1798,16 +1798,16 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o1).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(arg1);
                     return;
             }
         }
     }
 
     /** s(Landroid/content/Intent;)V */
-    public static void s(Object self, Object arg1) throws Throwable {
-        ((api.T4.d) self).$parent$s(arg1);
-        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).o0(arg1);
+    public static void s(Object self, Object intent) throws Throwable {
+        ((api.T4.SymbioticActivity) self).$parent$s(intent);
+        ((api.com.adguard.android.ui.activity.PrivateBrowserActivity) self).o0(intent);
         return;
     }
 
@@ -1828,11 +1828,11 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).getFragments();
                     o1 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o3 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o3).$init();
                     o0 = ((api.java.lang.Iterable) o0).iterator();
@@ -1841,7 +1841,7 @@ public final class PrivateBrowserActivity {
                     if (i4 == 0) { block = 4; continue; }
                 case 2:
                     o4 = ((api.java.util.Iterator) o0).next();
-                    i5 = (o4 instanceof api.f2.L ? 1 : 0);
+                    i5 = (o4 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i5 == 0) { block = 1; continue; }
                 case 3:
                     ((api.java.util.Collection) o3).add(o4);
@@ -1856,10 +1856,10 @@ public final class PrivateBrowserActivity {
                 case 6:
                     o3 = ((api.java.util.Iterator) o0).next();
                     o5 = o3;
-                    o5 = bridge.Runtime.cast(o5, api.f2.L.class);
-                    o6 = ((api.f2.L) o5).b1();
-                    o7 = ((api.com.adguard.android.ui.viewmodel.browser.a$m) arg1).a();
-                    i6 = api.kotlin.jvm.internal.p.b(o6, o7);
+                    o5 = bridge.Runtime.cast(o5, api.f2.TabFragment.class);
+                    o6 = ((api.f2.TabFragment) o5).getSessionId();
+                    o7 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$m) arg1).a();
+                    i6 = api.kotlin.jvm.internal.Intrinsics.b(o6, o7);
                     if (i6 != 0) { block = 10; continue; }
                 case 7:
                     o5 = ((api.androidx.fragment.app.Fragment) o5).getArguments();
@@ -1868,33 +1868,33 @@ public final class PrivateBrowserActivity {
                     o4 = "SESSION_ID";
                     o4 = ((api.android.os.BaseBundle) o5).getString(o4);
                 case 9:
-                    o5 = ((api.com.adguard.android.ui.viewmodel.browser.a$m) arg1).a();
-                    i4 = api.kotlin.jvm.internal.p.b(o4, o5);
+                    o5 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$m) arg1).a();
+                    i4 = api.kotlin.jvm.internal.Intrinsics.b(o4, o5);
                     if (i4 == 0) { block = 5; continue; }
                 case 10:
                     o4 = o3;
                 case 11:
-                    o4 = bridge.Runtime.cast(o4, api.f2.L.class);
+                    o4 = bridge.Runtime.cast(o4, api.f2.TabFragment.class);
                     if (o4 != null) { block = 13; continue; }
                 case 12:
                     o0 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    arg1 = ((api.com.adguard.android.ui.viewmodel.browser.a$m) arg1).a();
+                    arg1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$m) arg1).a();
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Cannot find fragment for session ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).warn(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o0).warn(arg1);
                     return;
                 case 13:
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).beginTransaction();
                     o3 = "beginTransaction(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o3);
                     o3 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o3 = ((api.androidx.fragment.app.FragmentManager) o3).getFragments();
-                    api.kotlin.jvm.internal.p.f(o3, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o1);
                     o1 = ((api.java.lang.Iterable) o3).iterator();
                 case 14:
                     i3 = ((api.java.util.Iterator) o1).hasNext();
@@ -1902,7 +1902,7 @@ public final class PrivateBrowserActivity {
                 case 15:
                     o3 = ((api.java.util.Iterator) o1).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.fragment.app.Fragment.class);
-                    i5 = (o3 instanceof api.f2.f ? 1 : 0);
+                    i5 = (o3 instanceof api.f2.BrowserHomeFragment ? 1 : 0);
                     if (i5 == 0) { block = 17; continue; }
                 case 16:
                     o5 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
@@ -1912,7 +1912,7 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append$2(o3);
                     o6 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).remove(o3);
                     block = 14; continue;
                 case 17:
@@ -1926,22 +1926,22 @@ public final class PrivateBrowserActivity {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append$2(o3);
                     o6 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.a) o5).debug(o6);
+                    ((api.C3.AsyncLoggerDecorator) o5).debug(o6);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).hide(o3);
                     block = 14; continue;
                 case 19:
                     o1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
-                    o3 = ((api.f2.L) o4).b1();
+                    o3 = ((api.f2.TabFragment) o4).getSessionId();
                     o5 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o5).$init();
                     o6 = "Showing fragment for session ";
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append(o3);
                     o3 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o1).debug(o3);
+                    ((api.C3.AsyncLoggerDecorator) o1).debug(o3);
                     ((api.androidx.fragment.app.FragmentTransaction) o0).show(o4);
-                    ((api.f2.L) o4).C1();
-                    ((api.f2.L) o4).y1();
+                    ((api.f2.TabFragment) o4).C1();
+                    ((api.f2.TabFragment) o4).y1();
                     ((api.androidx.fragment.app.FragmentTransaction) o0).commit();
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
@@ -1950,7 +1950,7 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.C3.a) o1).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o1).debug(arg1);
                     return;
             }
         }
@@ -1973,11 +1973,11 @@ public final class PrivateBrowserActivity {
                     o3 = "\' received";
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).getFragments();
                     o1 = "getFragments(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o3 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o3).$init();
                     o0 = ((api.java.lang.Iterable) o0).iterator();
@@ -1986,7 +1986,7 @@ public final class PrivateBrowserActivity {
                     if (i4 == 0) { block = 4; continue; }
                 case 2:
                     o4 = ((api.java.util.Iterator) o0).next();
-                    i5 = (o4 instanceof api.f2.L ? 1 : 0);
+                    i5 = (o4 instanceof api.f2.TabFragment ? 1 : 0);
                     if (i5 == 0) { block = 1; continue; }
                 case 3:
                     ((api.java.util.Collection) o3).add(o4);
@@ -1999,10 +1999,10 @@ public final class PrivateBrowserActivity {
                 case 6:
                     o3 = ((api.java.util.Iterator) o0).next();
                     o4 = o3;
-                    o4 = bridge.Runtime.cast(o4, api.f2.L.class);
-                    o4 = ((api.f2.L) o4).b1();
-                    o5 = ((api.com.adguard.android.ui.viewmodel.browser.a$f) arg1).a();
-                    i4 = api.kotlin.jvm.internal.p.b(o4, o5);
+                    o4 = bridge.Runtime.cast(o4, api.f2.TabFragment.class);
+                    o4 = ((api.f2.TabFragment) o4).getSessionId();
+                    o5 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$f) arg1).a();
+                    i4 = api.kotlin.jvm.internal.Intrinsics.b(o4, o5);
                     if (i4 == 0) { block = 5; continue; }
                 case 7:
                     block = 9; continue;
@@ -2010,14 +2010,14 @@ public final class PrivateBrowserActivity {
                     i3 = 0;
                     o3 = null;
                 case 9:
-                    o3 = bridge.Runtime.cast(o3, api.f2.L.class);
+                    o3 = bridge.Runtime.cast(o3, api.f2.TabFragment.class);
                     if (o3 == null) { block = 11; continue; }
                 case 10:
-                    ((api.f2.L) o3).w1();
+                    ((api.f2.TabFragment) o3).w1();
                 case 11:
                     o0 = ((api.androidx.fragment.app.FragmentActivity) self).getSupportFragmentManager();
                     o0 = ((api.androidx.fragment.app.FragmentManager) o0).getFragments();
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o1 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o1).$init();
                     o0 = ((api.java.lang.Iterable) o0).iterator();
@@ -2026,23 +2026,23 @@ public final class PrivateBrowserActivity {
                     if (i3 == 0) { block = 15; continue; }
                 case 13:
                     o3 = ((api.java.util.Iterator) o0).next();
-                    i4 = (o3 instanceof api.f2.w ? 1 : 0);
+                    i4 = (o3 instanceof api.f2.OpenedTabsFragment ? 1 : 0);
                     if (i4 == 0) { block = 12; continue; }
                 case 14:
                     ((api.java.util.Collection) o1).add(o3);
                     block = 12; continue;
                 case 15:
                     o0 = api.f7.q.n0(o1);
-                    o0 = bridge.Runtime.cast(o0, api.f2.w.class);
+                    o0 = bridge.Runtime.cast(o0, api.f2.OpenedTabsFragment.class);
                     if (o0 != null) { block = 17; continue; }
                 case 16:
                     arg1 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
                     o0 = "Cannot find OpenedTabsFragment to show snackbar";
-                    ((api.C3.a) arg1).warn(o0);
+                    ((api.C3.AsyncLoggerDecorator) arg1).warn(o0);
                     return;
                 case 17:
-                    o1 = ((api.com.adguard.android.ui.viewmodel.browser.a$f) arg1).a();
-                    ((api.f2.w) o0).N(o1);
+                    o1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserNavigationStrategy$f) arg1).a();
+                    ((api.f2.OpenedTabsFragment) o0).N(o1);
                     o0 = api.com.adguard.android.ui.activity.PrivateBrowserActivity.y;
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
@@ -2051,7 +2051,7 @@ public final class PrivateBrowserActivity {
                     arg1 = "\' processed";
                     ((api.java.lang.StringBuilder) o1).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).debug(arg1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(arg1);
                     return;
             }
         }
@@ -2083,8 +2083,8 @@ public final class PrivateBrowserActivity {
                     iA1 = api.e.m.d;
                     block = 7; continue;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 6:
                     iA1 = 0;
@@ -2103,9 +2103,9 @@ public final class PrivateBrowserActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.T4.d) self).$parent$z();
-                    o0 = api.k3.a.a;
-                    i0 = ((api.k3.a) o0).k();
+                    ((api.T4.SymbioticActivity) self).$parent$z();
+                    o0 = api.k3.AndroidVersion.a;
+                    i0 = ((api.k3.AndroidVersion) o0).isAndroidVOrNewer();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return;

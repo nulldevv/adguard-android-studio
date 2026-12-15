@@ -1,14 +1,14 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$g */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$g) */
 public final class HomeFragment$g {
-    public int g;
-    public int h;
-    public int i;
+    public int size;
+    public int summaryRes;
+    public int drawableRes;
     /** Lcom/adguard/android/model/Card; */
-    public Object j;
+    public Object card;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object k;
+    public Object openStories;
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object l;
 
@@ -21,9 +21,9 @@ public final class HomeFragment$g {
         o11 = arg5;
         o12 = arg6;
         o0 = "card";
-        api.kotlin.jvm.internal.p.g(o11, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o11, o0);
         o0 = "openStories";
-        api.kotlin.jvm.internal.p.g(o12, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o0);
         o1 = arg1;
         ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).l = o1;
         i7 = api.e.g.T2;
@@ -51,27 +51,27 @@ public final class HomeFragment$g {
         o2 = o8;
         i7 = i13;
         o8 = o14;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         i0 = arg2;
-        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).g = i0;
-        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).h = i10;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).size = i0;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).summaryRes = i10;
         i0 = arg4;
-        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).i = i0;
-        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).j = o11;
-        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).k = o12;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).drawableRes = i0;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).card = o11;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$g) o9).openStories = o12;
         return;
     }
 
     /** i(Lcom/adguard/android/ui/fragment/HomeFragment$g;)Lcom/adguard/android/model/Card; */
     public static Object i(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$g) arg1).j;
+        arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$g) arg1).card;
         return arg1;
     }
 
     /** j(Lcom/adguard/android/ui/fragment/HomeFragment$g;)I */
     public static int j(Object arg1) throws Throwable {
         int iA0 = 0;
-        iA0 = ((api.com.adguard.android.ui.fragment.HomeFragment$g) arg1).h;
+        iA0 = ((api.com.adguard.android.ui.fragment.HomeFragment$g) arg1).summaryRes;
         return iA0;
     }
 }

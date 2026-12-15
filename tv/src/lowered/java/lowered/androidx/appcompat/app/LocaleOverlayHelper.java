@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.LocaleOverlayHelper */
+/** LocaleOverlayHelper.java (androidx.appcompat.app.LocaleOverlayHelper) */
 public final class LocaleOverlayHelper {
 
     /** <init>()V */

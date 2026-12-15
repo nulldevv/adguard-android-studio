@@ -1,6 +1,6 @@
 package lowered.z7;
 
-/** z7.a */
+/** SyntheticJavaPartsProvider.kt (z7.a) */
 public final class a {
     /** Ljava/util/List; */
     public Object b;
@@ -9,7 +9,7 @@ public final class a {
     public static void initialize(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "inner";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         ((api.java.lang.Object) self).$init();
         ((api.z7.a) self).b = arg1;
         return;
@@ -24,11 +24,11 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "propertyDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = ((api.z7.a) self).b;
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
@@ -36,8 +36,8 @@ public final class a {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.z7.f.class);
-                    arg3 = ((api.z7.f) o1).a(arg1, arg2, arg3);
+                    o1 = bridge.Runtime.cast(o1, api.z7.SyntheticJavaPartsProvider$f.class);
+                    arg3 = ((api.z7.SyntheticJavaPartsProvider$f) o1).a(arg1, arg2, arg3);
                     block = 1; continue;
                 case 3:
                     return arg3;
@@ -54,9 +54,9 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = ((api.z7.a) self).b;
                     o1 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o1).$init();
@@ -66,8 +66,8 @@ public final class a {
                     if (i2 == 0) { block = 3; continue; }
                 case 2:
                     o2 = ((api.java.util.Iterator) o0).next();
-                    o2 = bridge.Runtime.cast(o2, api.z7.f.class);
-                    o2 = ((api.z7.f) o2).b(arg1, arg2);
+                    o2 = bridge.Runtime.cast(o2, api.z7.SyntheticJavaPartsProvider$f.class);
+                    o2 = ((api.z7.SyntheticJavaPartsProvider$f) o2).b(arg1, arg2);
                     api.n6.q.C(o1, o2);
                     block = 1; continue;
                 case 3:
@@ -85,13 +85,13 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "result";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                     o0 = ((api.z7.a) self).b;
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
@@ -99,8 +99,8 @@ public final class a {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.z7.f.class);
-                    ((api.z7.f) o1).c(arg1, arg2, arg3, arg4);
+                    o1 = bridge.Runtime.cast(o1, api.z7.SyntheticJavaPartsProvider$f.class);
+                    ((api.z7.SyntheticJavaPartsProvider$f) o1).c(arg1, arg2, arg3, arg4);
                     block = 1; continue;
                 case 3:
                     return;
@@ -117,9 +117,9 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = ((api.z7.a) self).b;
                     o1 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o1).$init();
@@ -129,8 +129,8 @@ public final class a {
                     if (i2 == 0) { block = 3; continue; }
                 case 2:
                     o2 = ((api.java.util.Iterator) o0).next();
-                    o2 = bridge.Runtime.cast(o2, api.z7.f.class);
-                    o2 = ((api.z7.f) o2).d(arg1, arg2);
+                    o2 = bridge.Runtime.cast(o2, api.z7.SyntheticJavaPartsProvider$f.class);
+                    o2 = ((api.z7.SyntheticJavaPartsProvider$f) o2).d(arg1, arg2);
                     api.n6.q.C(o1, o2);
                     block = 1; continue;
                 case 3:
@@ -148,13 +148,13 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "result";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                     o0 = ((api.z7.a) self).b;
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
@@ -162,8 +162,8 @@ public final class a {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.z7.f.class);
-                    ((api.z7.f) o1).e(arg1, arg2, arg3, arg4);
+                    o1 = bridge.Runtime.cast(o1, api.z7.SyntheticJavaPartsProvider$f.class);
+                    ((api.z7.SyntheticJavaPartsProvider$f) o1).e(arg1, arg2, arg3, arg4);
                     block = 1; continue;
                 case 3:
                     return;
@@ -180,11 +180,11 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "result";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = ((api.z7.a) self).b;
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
@@ -192,8 +192,8 @@ public final class a {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.z7.f.class);
-                    ((api.z7.f) o1).f(arg1, arg2, arg3);
+                    o1 = bridge.Runtime.cast(o1, api.z7.SyntheticJavaPartsProvider$f.class);
+                    ((api.z7.SyntheticJavaPartsProvider$f) o1).f(arg1, arg2, arg3);
                     block = 1; continue;
                 case 3:
                     return;
@@ -210,13 +210,13 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "result";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                     o0 = ((api.z7.a) self).b;
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
@@ -224,8 +224,8 @@ public final class a {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.z7.f.class);
-                    ((api.z7.f) o1).g(arg1, arg2, arg3, arg4);
+                    o1 = bridge.Runtime.cast(o1, api.z7.SyntheticJavaPartsProvider$f.class);
+                    ((api.z7.SyntheticJavaPartsProvider$f) o1).g(arg1, arg2, arg3, arg4);
                     block = 1; continue;
                 case 3:
                     return;
@@ -242,9 +242,9 @@ public final class a {
             switch (block) {
                 case 0:
                     o0 = "$context_receiver_0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "thisDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = ((api.z7.a) self).b;
                     o1 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o1).$init();
@@ -254,8 +254,8 @@ public final class a {
                     if (i2 == 0) { block = 3; continue; }
                 case 2:
                     o2 = ((api.java.util.Iterator) o0).next();
-                    o2 = bridge.Runtime.cast(o2, api.z7.f.class);
-                    o2 = ((api.z7.f) o2).h(arg1, arg2);
+                    o2 = bridge.Runtime.cast(o2, api.z7.SyntheticJavaPartsProvider$f.class);
+                    o2 = ((api.z7.SyntheticJavaPartsProvider$f) o2).h(arg1, arg2);
                     api.n6.q.C(o1, o2);
                     block = 1; continue;
                 case 3:

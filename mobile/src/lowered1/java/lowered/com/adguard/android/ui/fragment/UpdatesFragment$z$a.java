@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$z$a */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$z$a) */
 public final class UpdatesFragment$z$a {
     /** Ljava/util/List; */
     public Object e;
@@ -16,7 +16,7 @@ public final class UpdatesFragment$z$a {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$z$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$z$a) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -55,7 +55,7 @@ public final class UpdatesFragment$z$a {
                     i1 = 10;
                     o1 = ((api.java.lang.Appendable) o0).append(i1);
                     o2 = "append(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$z$a) self).i;
                     i2 = api.e.l.tE;
                     o3 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$z$a) self).j;
@@ -64,7 +64,7 @@ public final class UpdatesFragment$z$a {
                     o1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$z$a) self).i;
                     o1 = ((api.androidx.fragment.app.Fragment) o1).getActivity();
                     i2 = api.e.b.H;
-                    oA1 = api.g.o.c(oA1, o1, i2);
+                    oA1 = api.g.StringExtenstions.c(oA1, o1, i2);
                     ((api.android.text.SpannableStringBuilder) o0).append(oA1);
                 case 4:
                     return o0;

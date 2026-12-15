@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.JacksonAnnotationIntrospector */
+/** JacksonAnnotationIntrospector.java (com.fasterxml.jackson.databind.introspect.JacksonAnnotationIntrospector) */
 public final class JacksonAnnotationIntrospector {
     /** [Ljava/lang/Class; */
     public static Object[] ANNOTATIONS_TO_INFER_DESER;

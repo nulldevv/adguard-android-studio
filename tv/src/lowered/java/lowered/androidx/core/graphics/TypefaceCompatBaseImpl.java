@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.TypefaceCompatBaseImpl */
+/** TypefaceCompatBaseImpl.java (androidx.core.graphics.TypefaceCompatBaseImpl) */
 public final class TypefaceCompatBaseImpl {
     public static final int INVALID_KEY = 0;
     public static final String TAG = "TypefaceCompatBaseImpl";
@@ -182,10 +182,10 @@ public final class TypefaceCompatBaseImpl {
                     arg1 = caughtError;
                     block = 7; continue;
                 case 6:
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                     return l2;
                 case 7:
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                     return l2;
             }
         }

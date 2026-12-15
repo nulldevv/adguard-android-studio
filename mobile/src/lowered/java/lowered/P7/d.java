@@ -1,6 +1,6 @@
 package lowered.P7;
 
-/** P7.d */
+/** reflectClassUtil.kt (P7.d) */
 public final class d {
     /** Ljava/util/List; */
     public static Object a;
@@ -20,21 +20,21 @@ public final class d {
             switch (block) {
                 case 0:
                     o0 = api.java.lang.Boolean.TYPE;
-                    o0 = api.kotlin.jvm.internal.H.b(o0);
+                    o0 = api.kotlin.jvm.internal.Reflection.b(o0);
                     o1 = api.java.lang.Byte.TYPE;
-                    o1 = api.kotlin.jvm.internal.H.b(o1);
+                    o1 = api.kotlin.jvm.internal.Reflection.b(o1);
                     o2 = api.java.lang.Character.TYPE;
-                    o2 = api.kotlin.jvm.internal.H.b(o2);
+                    o2 = api.kotlin.jvm.internal.Reflection.b(o2);
                     o3 = api.java.lang.Double.TYPE;
-                    o3 = api.kotlin.jvm.internal.H.b(o3);
+                    o3 = api.kotlin.jvm.internal.Reflection.b(o3);
                     o4 = api.java.lang.Float.TYPE;
-                    o4 = api.kotlin.jvm.internal.H.b(o4);
+                    o4 = api.kotlin.jvm.internal.Reflection.b(o4);
                     o5 = api.java.lang.Integer.TYPE;
-                    o5 = api.kotlin.jvm.internal.H.b(o5);
+                    o5 = api.kotlin.jvm.internal.Reflection.b(o5);
                     o6 = api.java.lang.Long.TYPE;
-                    o6 = api.kotlin.jvm.internal.H.b(o6);
+                    o6 = api.kotlin.jvm.internal.Reflection.b(o6);
                     o7 = api.java.lang.Short.TYPE;
-                    o7 = api.kotlin.jvm.internal.H.b(o7);
+                    o7 = api.kotlin.jvm.internal.Reflection.b(o7);
                     i8 = 8;
                     o8 = new api.kotlin.reflect.KClass[i8];
                     i9 = 0;
@@ -67,9 +67,9 @@ public final class d {
                 case 2:
                     o4 = ((api.java.util.Iterator) o1).next();
                     o4 = bridge.Runtime.cast(o4, api.kotlin.reflect.KClass.class);
-                    o5 = api.s7.a.c(o4);
-                    o4 = api.s7.a.d(o4);
-                    o4 = api.e7.t.a(o5, o4);
+                    o5 = api.s7.JvmClassMapping.c(o4);
+                    o4 = api.s7.JvmClassMapping.d(o4);
+                    o4 = api.e7.Tuples$t.a(o5, o4);
                     ((api.java.util.Collection) o2).add(o4);
                     block = 1; continue;
                 case 3:
@@ -86,37 +86,37 @@ public final class d {
                 case 5:
                     o4 = ((api.java.util.Iterator) o1).next();
                     o4 = bridge.Runtime.cast(o4, api.kotlin.reflect.KClass.class);
-                    o5 = api.s7.a.d(o4);
-                    o4 = api.s7.a.c(o4);
-                    o4 = api.e7.t.a(o5, o4);
+                    o5 = api.s7.JvmClassMapping.d(o4);
+                    o4 = api.s7.JvmClassMapping.c(o4);
+                    o4 = api.e7.Tuples$t.a(o5, o4);
                     ((api.java.util.Collection) o2).add(o4);
                     block = 4; continue;
                 case 6:
                     o1 = api.f7.L.s(o2);
                     api.P7.d.c = o1;
-                    o31 = api.t7.m.class;
-                    o32 = api.t7.n.class;
-                    o10 = api.t7.a.class;
+                    o31 = api.t7.Functions$m.class;
+                    o32 = api.t7.Functions$n.class;
+                    o10 = api.t7.Functions$a.class;
                     o11 = api.kotlin.jvm.functions.Function1.class;
                     o12 = api.kotlin.jvm.functions.Function2.class;
-                    o13 = api.t7.o.class;
-                    o14 = api.t7.p.class;
-                    o15 = api.t7.q.class;
-                    o16 = api.t7.r.class;
-                    o17 = api.t7.s.class;
-                    o18 = api.t7.t.class;
-                    o19 = api.t7.u.class;
-                    o20 = api.t7.b.class;
-                    o21 = api.t7.c.class;
-                    o22 = api.t7.d.class;
-                    o23 = api.t7.e.class;
-                    o24 = api.t7.f.class;
-                    o25 = api.t7.g.class;
-                    o26 = api.t7.h.class;
-                    o27 = api.t7.i.class;
-                    o28 = api.t7.j.class;
-                    o29 = api.t7.k.class;
-                    o30 = api.t7.l.class;
+                    o13 = api.t7.Functions$o.class;
+                    o14 = api.t7.Functions$p.class;
+                    o15 = api.t7.Functions$q.class;
+                    o16 = api.t7.Functions$r.class;
+                    o17 = api.t7.Functions$s.class;
+                    o18 = api.t7.Functions$t.class;
+                    o19 = api.t7.Functions$u.class;
+                    o20 = api.t7.Functions$b.class;
+                    o21 = api.t7.Functions$c.class;
+                    o22 = api.t7.Functions$d.class;
+                    o23 = api.t7.Functions$e.class;
+                    o24 = api.t7.Functions$f.class;
+                    o25 = api.t7.Functions$g.class;
+                    o26 = api.t7.Functions$h.class;
+                    o27 = api.t7.Functions$i.class;
+                    o28 = api.t7.Functions$j.class;
+                    o29 = api.t7.Functions$k.class;
+                    o30 = api.t7.Functions$l.class;
                     o1 = new api.java.lang.Class[] {(api.java.lang.Class) o10, (api.java.lang.Class) o11, (api.java.lang.Class) o12, (api.java.lang.Class) o13, (api.java.lang.Class) o14, (api.java.lang.Class) o15, (api.java.lang.Class) o16, (api.java.lang.Class) o17, (api.java.lang.Class) o18, (api.java.lang.Class) o19, (api.java.lang.Class) o20, (api.java.lang.Class) o21, (api.java.lang.Class) o22, (api.java.lang.Class) o23, (api.java.lang.Class) o24, (api.java.lang.Class) o25, (api.java.lang.Class) o26, (api.java.lang.Class) o27, (api.java.lang.Class) o28, (api.java.lang.Class) o29, (api.java.lang.Class) o30, (api.java.lang.Class) o31, (api.java.lang.Class) o32};
                     o1 = api.f7.q.p(o1);
                     o2 = api.java.util.ArrayList.$allocate();
@@ -135,7 +135,7 @@ public final class d {
                 case 10:
                     o3 = bridge.Runtime.cast(o3, api.java.lang.Class.class);
                     o5 = api.java.lang.Integer.valueOf(i9);
-                    o3 = api.e7.t.a(o3, o5);
+                    o3 = api.e7.Tuples$t.a(o3, o5);
                     ((api.java.util.Collection) o2).add(o3);
                     i9 = i4;
                     block = 7; continue;
@@ -156,7 +156,7 @@ public final class d {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.java.lang.Class) arg1).isPrimitive();
                     if (i0 != 0) { block = 14; continue; }
                 case 1:
@@ -171,7 +171,7 @@ public final class d {
                 case 4:
                     o0 = ((api.java.lang.Class) arg1).getSimpleName();
                     o1 = "getSimpleName(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i0 = ((api.java.lang.CharSequence) o0).length();
                     if (i0 != 0) { block = 6; continue; }
                 case 5:
@@ -184,27 +184,27 @@ public final class d {
                     if (o0 == null) { block = 9; continue; }
                 case 8:
                     o1 = ((api.java.lang.Class) arg1).getSimpleName();
-                    o1 = api.i8.f.j(o1);
-                    o0 = ((api.i8.b) o0).d(o1);
+                    o1 = api.i8.Name.j(o1);
+                    o0 = ((api.i8.ClassId) o0).d(o1);
                     if (o0 != null) { block = 10; continue; }
                 case 9:
-                    o0 = api.i8.c.$allocate();
+                    o0 = api.i8.FqName.$allocate();
                     arg1 = ((api.java.lang.Class) arg1).getName();
-                    ((api.i8.c) o0).$init(arg1);
-                    o0 = api.i8.b.m(o0);
+                    ((api.i8.FqName) o0).$init(arg1);
+                    o0 = api.i8.ClassId.m(o0);
                 case 10:
-                    api.kotlin.jvm.internal.p.d(o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(o0);
                     block = 12; continue;
                 case 11:
-                    o0 = api.i8.c.$allocate();
+                    o0 = api.i8.FqName.$allocate();
                     arg1 = ((api.java.lang.Class) arg1).getName();
-                    ((api.i8.c) o0).$init(arg1);
-                    arg1 = api.i8.b.$allocate();
-                    o1 = ((api.i8.c) o0).e();
-                    o0 = ((api.i8.c) o0).g();
-                    o0 = api.i8.c.k(o0);
+                    ((api.i8.FqName) o0).$init(arg1);
+                    arg1 = api.i8.ClassId.$allocate();
+                    o1 = ((api.i8.FqName) o0).e();
+                    o0 = ((api.i8.FqName) o0).g();
+                    o0 = api.i8.FqName.k(o0);
                     i2 = 1;
-                    ((api.i8.b) arg1).$init(o1, o0, i2);
+                    ((api.i8.ClassId) arg1).$init(o1, o0, i2);
                     o0 = arg1;
                 case 12:
                     return o0;
@@ -241,7 +241,7 @@ public final class d {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.java.lang.Class) arg1).isPrimitive();
                     if (i0 == 0) { block = 22; continue; }
                 case 1:
@@ -339,7 +339,7 @@ public final class d {
                     if (i0 == 0) { block = 24; continue; }
                 case 23:
                     o2 = ((api.java.lang.Class) arg1).getName();
-                    api.kotlin.jvm.internal.p.f(o2, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o1);
                     i6 = 4;
                     i7 = 0;
                     o7 = null;
@@ -355,7 +355,7 @@ public final class d {
                     i2 = 76;
                     ((api.java.lang.StringBuilder) o0).append$3(i2);
                     o3 = ((api.java.lang.Class) arg1).getName();
-                    api.kotlin.jvm.internal.p.f(o3, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o1);
                     i7 = 4;
                     i8 = 0;
                     o8 = null;
@@ -383,7 +383,7 @@ public final class d {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = (arg1 instanceof api.java.lang.reflect.ParameterizedType ? 1 : 0);
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
@@ -397,7 +397,7 @@ public final class d {
                 case 3:
                     arg1 = ((api.java.lang.reflect.ParameterizedType) o0).getActualTypeArguments();
                     o0 = "getActualTypeArguments(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = api.f7.i.y0(arg1);
                     return arg1;
                 case 4:
@@ -415,7 +415,7 @@ public final class d {
     public static Object d(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.P7.d.b;
         arg1 = ((api.java.util.Map) o0).get(arg1);
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Class.class);
@@ -430,13 +430,13 @@ public final class d {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = ((api.java.lang.Class) arg1).getClassLoader();
                     if (arg1 != null) { block = 2; continue; }
                 case 1:
                     arg1 = api.java.lang.ClassLoader.getSystemClassLoader();
                     o0 = "getSystemClassLoader(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                 case 2:
                     return arg1;
             }
@@ -447,7 +447,7 @@ public final class d {
     public static Object f(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.P7.d.c;
         arg1 = ((api.java.util.Map) o0).get(arg1);
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Class.class);
@@ -459,7 +459,7 @@ public final class d {
         Object o0 = null;
         int iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.java.lang.Enum.class;
         iA0 = ((api.java.lang.Class) o0).isAssignableFrom(arg1);
         return iA0;

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b */
+/** OnboardingAnnoyancesFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b) */
 public final class OnboardingAnnoyancesFragment$b {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingAnnoyancesFragment; */
     public Object e;
@@ -10,7 +10,7 @@ public final class OnboardingAnnoyancesFragment$b {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -29,28 +29,28 @@ public final class OnboardingAnnoyancesFragment$b {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$config";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    o0 = ((api.U1.a) arg1).H();
-                    o1 = api.z.d.EnableAnnoyanceBlockingClick;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+                    o0 = ((api.U1.AnimationOnboardingFragment) arg1).getSharedVm();
+                    o1 = api.z.EventName.EnableAnnoyanceBlockingClick;
                     o2 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment) arg1).P();
-                    ((api.M5.a) o0).a(o1, o2);
-                    o0 = ((api.com.adguard.android.ui.viewmodel.onboarding.a$a) arg2).b();
+                    ((api.M5.TelemetryViewModel) o0).a(o1, o2);
+                    o0 = ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$a) arg2).b();
                     i0 = ((api.java.util.List) o0).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.U1.a) arg1).H();
-                    ((api.com.adguard.android.ui.viewmodel.onboarding.a) arg1).C();
+                    arg1 = ((api.U1.AnimationOnboardingFragment) arg1).getSharedVm();
+                    ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) arg1).C();
                     block = 3; continue;
                 case 2:
-                    o1 = api.C5.c.$allocate();
+                    o1 = api.C5.WeakHolder.$allocate();
                     o0 = ((api.androidx.fragment.app.Fragment) arg1).getActivity();
-                    ((api.C5.c) o1).$init(o0);
-                    o2 = ((api.com.adguard.android.ui.viewmodel.onboarding.a$a) arg2).b();
-                    o3 = ((api.com.adguard.android.ui.viewmodel.onboarding.a$a) arg2).a();
+                    ((api.C5.WeakHolder) o1).$init(o0);
+                    o2 = ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$a) arg2).b();
+                    o3 = ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$a) arg2).a();
                     o4 = api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment.M(arg1);
-                    api.kotlin.jvm.internal.p.d(arg3);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg3);
                     o6 = api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$a.$allocate();
                     ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$a) o6).$init(arg1);
                     o8 = api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b$b.$allocate();
@@ -62,7 +62,7 @@ public final class OnboardingAnnoyancesFragment$b {
                     o7 = null;
                     o0 = arg1;
                     o5 = arg3;
-                    api.u2.g.f(o0, o1, o2, o3, o4, o5, o6, o7, o8, i9, o10);
+                    api.u2.RelatedToAnnoyanceFiltersConsentExtensions$g.f(o0, o1, o2, o3, o4, o5, o6, o7, o8, i9, o10);
                 case 3:
                     return;
             }
@@ -77,9 +77,9 @@ public final class OnboardingAnnoyancesFragment$b {
             switch (block) {
                 case 0:
                     o0 = "config";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b) self).e;
-                    o0 = ((api.U1.a) o0).F();
+                    o0 = ((api.U1.AnimationOnboardingFragment) o0).getPositiveButton();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b) self).e;
@@ -94,9 +94,9 @@ public final class OnboardingAnnoyancesFragment$b {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.onboarding.a$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel$a.class);
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$b) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

@@ -1,10 +1,10 @@
 package lowered.com.skydoves.balloon.radius;
 
-/** com.skydoves.balloon.radius.RadiusLayout */
+/** RadiusLayout.kt (com.skydoves.balloon.radius.RadiusLayout) */
 public final class RadiusLayout {
     /** Landroid/graphics/Path; */
-    public Object e;
-    public float i;
+    public Object path;
+    public float _radius;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
@@ -23,14 +23,14 @@ public final class RadiusLayout {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attr, int defStyle) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.widget.FrameLayout) self).$init(arg1, arg2, arg3);
-        arg1 = api.android.graphics.Path.$allocate();
-        ((api.android.graphics.Path) arg1).$init();
-        ((api.com.skydoves.balloon.radius.RadiusLayout) self).e = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.widget.FrameLayout) self).$init(context, attr, defStyle);
+        context = api.android.graphics.Path.$allocate();
+        ((api.android.graphics.Path) context).$init();
+        ((api.com.skydoves.balloon.radius.RadiusLayout) self).path = context;
         return;
     }
 
@@ -61,29 +61,29 @@ public final class RadiusLayout {
     }
 
     /** dispatchDraw(Landroid/graphics/Canvas;)V */
-    public static void dispatchDraw(Object self, Object arg1) throws Throwable {
+    public static void dispatchDraw(Object self, Object canvas) throws Throwable {
         Object o0 = null;
         o0 = "canvas";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.com.skydoves.balloon.radius.RadiusLayout) self).e;
-        ((api.android.graphics.Canvas) arg1).clipPath(o0);
-        ((api.android.view.View) self).$parent$dispatchDraw(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(canvas, o0);
+        o0 = ((api.com.skydoves.balloon.radius.RadiusLayout) self).path;
+        ((api.android.graphics.Canvas) canvas).clipPath(o0);
+        ((api.android.view.View) self).$parent$dispatchDraw(canvas);
         return;
     }
 
     /** getRadius()F */
     public static float getRadius(Object self) throws Throwable {
         int i0 = 0;
-        i0 = Float.floatToRawIntBits(((api.com.skydoves.balloon.radius.RadiusLayout) self).i);
+        i0 = Float.floatToRawIntBits(((api.com.skydoves.balloon.radius.RadiusLayout) self)._radius);
         return Float.intBitsToFloat(i0);
     }
 
     /** onSizeChanged(IIII)V */
-    public static void onSizeChanged(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void onSizeChanged(Object self, int arg1, int arg2, int oldw, int oldh) throws Throwable {
         Object o0 = null, oA3 = null, oA4 = null;
         int i0 = 0;
-        ((api.android.view.View) self).$parent$onSizeChanged(arg1, arg2, arg3, arg4);
-        oA3 = ((api.com.skydoves.balloon.radius.RadiusLayout) self).e;
+        ((api.android.view.View) self).$parent$onSizeChanged(arg1, arg2, oldw, oldh);
+        oA3 = ((api.com.skydoves.balloon.radius.RadiusLayout) self).path;
         oA4 = api.android.graphics.RectF.$allocate();
         arg1 = Float.floatToRawIntBits((float) arg1);
         arg2 = Float.floatToRawIntBits((float) arg2);
@@ -104,11 +104,11 @@ public final class RadiusLayout {
         int i1 = 0;
         o0 = api.android.content.res.Resources.getSystem();
         o1 = "Resources.getSystem()";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o0 = ((api.android.content.res.Resources) o0).getDisplayMetrics();
         i1 = 1;
         bits1 = Float.floatToRawIntBits(api.android.util.TypedValue.applyDimension(i1, Float.intBitsToFloat(bits1), o0));
-        ((api.com.skydoves.balloon.radius.RadiusLayout) self).i = Float.intBitsToFloat(bits1);
+        ((api.com.skydoves.balloon.radius.RadiusLayout) self)._radius = Float.intBitsToFloat(bits1);
         ((api.android.view.View) self).invalidate();
         return;
     }

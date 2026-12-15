@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.chip;
 
-/** com.google.android.material.chip.ChipDrawable */
+/** ChipDrawable.java (com.google.android.material.chip.ChipDrawable) */
 public final class ChipDrawable {
     public static final boolean DEBUG = false;
     /** [I */

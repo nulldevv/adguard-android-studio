@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDeepLinkRequest */
+/** NavDeepLinkRequest.kt (androidx.navigation.NavDeepLinkRequest) */
 public final class NavDeepLinkRequest {
     public String action;
     public String mimeType;
@@ -8,23 +8,23 @@ public final class NavDeepLinkRequest {
     public Object uri;
 
     /** <init>(Landroid/content/Intent;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object intent) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "intent";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.android.content.Intent) arg1).getData();
-        o1 = ((api.android.content.Intent) arg1).getAction();
-        arg1 = ((api.android.content.Intent) arg1).getType();
-        ((api.androidx.navigation.NavDeepLinkRequest) self).$init(o0, o1, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(intent, o0);
+        o0 = ((api.android.content.Intent) intent).getData();
+        o1 = ((api.android.content.Intent) intent).getAction();
+        intent = ((api.android.content.Intent) intent).getType();
+        ((api.androidx.navigation.NavDeepLinkRequest) self).$init(o0, o1, intent);
         return;
     }
 
     /** <init>(Landroid/net/Uri;Ljava/lang/String;Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$2(Object self, Object uri, Object action, Object mimeType) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavDeepLinkRequest) self).uri = arg1;
-        ((api.androidx.navigation.NavDeepLinkRequest) self).action = arg2;
-        ((api.androidx.navigation.NavDeepLinkRequest) self).mimeType = arg3;
+        ((api.androidx.navigation.NavDeepLinkRequest) self).uri = uri;
+        ((api.androidx.navigation.NavDeepLinkRequest) self).action = action;
+        ((api.androidx.navigation.NavDeepLinkRequest) self).mimeType = mimeType;
         return;
     }
 
@@ -91,7 +91,7 @@ public final class NavDeepLinkRequest {
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "sb.toString()";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     return o0;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.snackbar;
 
-/** com.google.android.material.snackbar.SnackbarManager */
+/** SnackbarManager.java (com.google.android.material.snackbar.SnackbarManager) */
 public final class SnackbarManager {
     public static final int LONG_DURATION_MS = 2750;
     public static final int MSG_TIMEOUT = 0;

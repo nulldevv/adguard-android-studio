@@ -1,29 +1,29 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment */
+/** TvDialogClearStatisticsFragment.kt (com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) */
 public final class TvDialogClearStatisticsFragment {
     /** Lm6/g; */
     public Object j;
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructITI; */
-    public Object k;
+    public Object clear;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.G3.b) self).$init();
+        ((api.G3.TvDialogFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$a.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$a) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$b.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$b) o2).$init(self);
-        o3 = api.m6.k.NONE;
+        o3 = api.m6.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$c.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$c) o4).$init(o2);
         o2 = api.m6.h.b(o3, o4);
-        o3 = api.b2.m.class;
-        o3 = api.kotlin.jvm.internal.G.b(o3);
+        o3 = api.b2.TvDialogClearStatisticsViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$d.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$d) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment$e.$allocate();
@@ -48,70 +48,70 @@ public final class TvDialogClearStatisticsFragment {
     /** u(Lcom/adguard/android/ui/fragment/tv/TvDialogClearStatisticsFragment;Landroid/view/View;)V */
     public static void u(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
-        arg2 = ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) arg1).t();
-        ((api.b2.m) arg2).d();
-        ((api.G3.b) arg1).dismiss();
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
+        arg2 = ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) arg1).getVm();
+        ((api.b2.TvDialogClearStatisticsViewModel) arg2).d();
+        ((api.G3.TvDialogFragment) arg1).dismiss();
         return;
     }
 
     /** v(Lcom/adguard/android/ui/fragment/tv/TvDialogClearStatisticsFragment;Landroid/view/View;)V */
     public static void v(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
-        ((api.G3.b) arg1).dismiss();
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
+        ((api.G3.TvDialogFragment) arg1).dismiss();
         return;
     }
 
     /** m()Landroid/view/View; */
     public static Object m(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) self).k;
+        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) self).clear;
         return o0;
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.f(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.f(inflater, savedInstanceState);
         iA3 = api.e.f.q;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(view, o0);
+        ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(view, savedInstanceState);
         iA2 = api.e.e.T;
-        arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-        arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
+        savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+        savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
         o0 = api.G1.o.$allocate();
         ((api.G1.o) o0).$init(self);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(o0);
-        ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) self).k = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) savedInstanceState).setOnClickListener(o0);
+        ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) self).clear = savedInstanceState;
         iA2 = api.e.e.R;
-        arg1 = ((api.android.view.View) arg1).findViewById(iA2);
-        arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
-        arg2 = api.G1.p.$allocate();
-        ((api.G1.p) arg2).$init(self);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).setOnClickListener(arg2);
+        view = ((api.android.view.View) view).findViewById(iA2);
+        view = bridge.Runtime.cast(view, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
+        savedInstanceState = api.G1.p.$allocate();
+        ((api.G1.p) savedInstanceState).$init(self);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) view).setOnClickListener(savedInstanceState);
         return;
     }
 
     /** t()Lb2/m; */
-    public static Object t(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogClearStatisticsFragment) self).j;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.b2.m.class);
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.b2.TvDialogClearStatisticsViewModel.class);
         return o0;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.ApplySettingsFragment$e */
+/** ApplySettingsFragment.kt (com.adguard.android.ui.fragment.ApplySettingsFragment$e) */
 public final class ApplySettingsFragment$e {
     /** Lcom/adguard/android/ui/fragment/ApplySettingsFragment; */
     public Object g;
@@ -11,16 +11,16 @@ public final class ApplySettingsFragment$e {
         int i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i10 = 0, i11 = 0;
         o0 = "selectedItem";
         o3 = arg2;
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "items";
         o5 = arg3;
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = "getTitle";
         o2 = arg4;
-        api.kotlin.jvm.internal.p.g(o2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o2, o0);
         o0 = "selectItem";
         o7 = arg6;
-        api.kotlin.jvm.internal.p.g(o7, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o0);
         o0 = self;
         o4 = arg1;
         ((api.com.adguard.android.ui.fragment.ApplySettingsFragment$e) o0).g = o4;
@@ -45,7 +45,7 @@ public final class ApplySettingsFragment$e {
         o3 = o9;
         i8 = i10;
         o9 = o11;
-        ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
         return;
     }
 }

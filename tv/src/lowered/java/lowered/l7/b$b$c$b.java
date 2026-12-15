@@ -1,6 +1,6 @@
 package lowered.l7;
 
-/** l7.b$b$c$b */
+/** ProtoBuf.java (l7.b$b$c$b) */
 public final class b$b$c$b {
     public int i;
     /** Ll7/b$b$c$c; */
@@ -21,10 +21,10 @@ public final class b$b$c$b {
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null;
-        ((api.s7.i$b) self).$init();
-        o0 = api.l7.b$b$c$c.BYTE;
+        ((api.s7.GeneratedMessageLite$b) self).$init();
+        o0 = api.l7.ProtoBuf$b$c$c.BYTE;
         ((api.l7.b$b$c$b) self).j = o0;
-        o0 = api.l7.b.z();
+        o0 = api.l7.ProtoBuf$b.z();
         ((api.l7.b$b$c$b) self).q = o0;
         o0 = api.java.util.Collections.emptyList();
         ((api.l7.b$b$c$b) self).r = o0;
@@ -156,7 +156,7 @@ public final class b$b$c$b {
 
     /** l(Ls7/i;)Ls7/i$b; */
     public static Object l(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.l7.b$b$c.class);
+        arg1 = bridge.Runtime.cast(arg1, api.l7.ProtoBuf$b$c$b$b$c.class);
         arg1 = ((api.l7.b$b$c$b) self).v(arg1);
         return arg1;
     }
@@ -170,12 +170,12 @@ public final class b$b$c$b {
             switch (block) {
                 case 0:
                     o0 = ((api.l7.b$b$c$b) self).p();
-                    i1 = ((api.l7.b$b$c) o0).isInitialized();
+                    i1 = ((api.l7.ProtoBuf$b$c$b$b$c) o0).isInitialized();
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     return o0;
                 case 2:
-                    o0 = api.s7.a$a.i(o0);
+                    o0 = api.s7.AbstractMessageLite$a.i(o0);
                     throw (Throwable) o0;
             }
         }
@@ -190,10 +190,10 @@ public final class b$b$c$b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.l7.b$b$c.$allocate();
+                    o0 = api.l7.ProtoBuf$b$c$b$b$c.$allocate();
                     i1 = 0;
                     o1 = null;
-                    ((api.l7.b$b$c) o0).$init$2(self, o1);
+                    ((api.l7.ProtoBuf$b$c$b$b$c) o0).$init$2(self, o1);
                     i1 = ((api.l7.b$b$c$b) self).i;
                     i2 = i1 & 1;
                     i3 = 1;
@@ -205,7 +205,7 @@ public final class b$b$c$b {
                     o3 = null;
                 case 3:
                     o2 = ((api.l7.b$b$c$b) self).j;
-                    api.l7.b$b$c.r(o0, o2);
+                    api.l7.ProtoBuf$b$c$b$b$c.r(o0, o2);
                     i2 = i1 & 2;
                     i4 = 2;
                     if (i2 != i4) { block = 5; continue; }
@@ -213,7 +213,7 @@ public final class b$b$c$b {
                     i3 = i3 | 2;
                 case 5:
                     l4 = ((api.l7.b$b$c$b) self).k;
-                    api.l7.b$b$c.s(o0, l4);
+                    api.l7.ProtoBuf$b$c$b$b$c.s(o0, l4);
                     i2 = i1 & 4;
                     i4 = 4;
                     if (i2 != i4) { block = 7; continue; }
@@ -221,7 +221,7 @@ public final class b$b$c$b {
                     i3 = i3 | 4;
                 case 7:
                     i2 = Float.floatToRawIntBits(((api.l7.b$b$c$b) self).l);
-                    api.l7.b$b$c.t(o0, Float.intBitsToFloat(i2));
+                    api.l7.ProtoBuf$b$c$b$b$c.t(o0, Float.intBitsToFloat(i2));
                     i2 = i1 & 8;
                     i4 = 8;
                     if (i2 != i4) { block = 9; continue; }
@@ -229,7 +229,7 @@ public final class b$b$c$b {
                     i3 = i3 | 8;
                 case 9:
                     l4 = Double.doubleToRawLongBits(((api.l7.b$b$c$b) self).m);
-                    api.l7.b$b$c.u(o0, Double.longBitsToDouble(l4));
+                    api.l7.ProtoBuf$b$c$b$b$c.u(o0, Double.longBitsToDouble(l4));
                     i2 = i1 & 16;
                     i4 = 16;
                     if (i2 != i4) { block = 11; continue; }
@@ -237,7 +237,7 @@ public final class b$b$c$b {
                     i3 = i3 | 16;
                 case 11:
                     i2 = ((api.l7.b$b$c$b) self).n;
-                    api.l7.b$b$c.v(o0, i2);
+                    api.l7.ProtoBuf$b$c$b$b$c.v(o0, i2);
                     i2 = i1 & 32;
                     i4 = 32;
                     if (i2 != i4) { block = 13; continue; }
@@ -245,7 +245,7 @@ public final class b$b$c$b {
                     i3 = i3 | 32;
                 case 13:
                     i2 = ((api.l7.b$b$c$b) self).o;
-                    api.l7.b$b$c.w(o0, i2);
+                    api.l7.ProtoBuf$b$c$b$b$c.w(o0, i2);
                     i2 = i1 & 64;
                     i4 = 64;
                     if (i2 != i4) { block = 15; continue; }
@@ -253,7 +253,7 @@ public final class b$b$c$b {
                     i3 = i3 | 64;
                 case 15:
                     i2 = ((api.l7.b$b$c$b) self).p;
-                    api.l7.b$b$c.x(o0, i2);
+                    api.l7.ProtoBuf$b$c$b$b$c.x(o0, i2);
                     i2 = i1 & 128;
                     i4 = 128;
                     if (i2 != i4) { block = 17; continue; }
@@ -261,7 +261,7 @@ public final class b$b$c$b {
                     i3 = i3 | 128;
                 case 17:
                     o2 = ((api.l7.b$b$c$b) self).q;
-                    api.l7.b$b$c.y(o0, o2);
+                    api.l7.ProtoBuf$b$c$b$b$c.y(o0, o2);
                     i2 = ((api.l7.b$b$c$b) self).i;
                     i4 = 256;
                     i2 = i2 & i4;
@@ -275,7 +275,7 @@ public final class b$b$c$b {
                     ((api.l7.b$b$c$b) self).i = i2;
                 case 19:
                     o2 = ((api.l7.b$b$c$b) self).r;
-                    api.l7.b$b$c.A(o0, o2);
+                    api.l7.ProtoBuf$b$c$b$b$c.A(o0, o2);
                     i2 = i1 & 512;
                     i4 = 512;
                     if (i2 != i4) { block = 21; continue; }
@@ -283,7 +283,7 @@ public final class b$b$c$b {
                     i3 = i3 | 256;
                 case 21:
                     i2 = ((api.l7.b$b$c$b) self).s;
-                    api.l7.b$b$c.B(o0, i2);
+                    api.l7.ProtoBuf$b$c$b$b$c.B(o0, i2);
                     i2 = 1024;
                     i1 = i1 & i2;
                     if (i1 != i2) { block = 23; continue; }
@@ -291,8 +291,8 @@ public final class b$b$c$b {
                     i3 = i3 | 512;
                 case 23:
                     i1 = ((api.l7.b$b$c$b) self).t;
-                    api.l7.b$b$c.C(o0, i1);
-                    api.l7.b$b$c.D(o0, i3);
+                    api.l7.ProtoBuf$b$c$b$b$c.C(o0, i1);
+                    api.l7.ProtoBuf$b$c$b$b$c.D(o0, i3);
                     return o0;
             }
         }
@@ -347,13 +347,13 @@ public final class b$b$c$b {
                     if (i0 != i1) { block = 3; continue; }
                 case 1:
                     o0 = ((api.l7.b$b$c$b) self).q;
-                    o2 = api.l7.b.z();
+                    o2 = api.l7.ProtoBuf$b.z();
                     if (o0 == o2) { block = 3; continue; }
                 case 2:
                     o0 = ((api.l7.b$b$c$b) self).q;
-                    o0 = api.l7.b.E(o0);
-                    arg1 = ((api.l7.b$c) o0).u(arg1);
-                    arg1 = ((api.l7.b$c) arg1).p();
+                    o0 = api.l7.ProtoBuf$b.E(o0);
+                    arg1 = ((api.l7.ProtoBuf$c$b$c) o0).u(arg1);
+                    arg1 = ((api.l7.ProtoBuf$c$b$c) arg1).p();
                     ((api.l7.b$b$c$b) self).q = arg1;
                     block = 4; continue;
                 case 3:
@@ -376,60 +376,60 @@ public final class b$b$c$b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.l7.b$b$c.L();
+                    o0 = api.l7.ProtoBuf$b$c$b$b$c.L();
                     if (arg1 != o0) { block = 2; continue; }
                 case 1:
                     return self;
                 case 2:
-                    i0 = ((api.l7.b$b$c) arg1).d0();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).d0();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    o0 = ((api.l7.b$b$c) arg1).S();
+                    o0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).S();
                     ((api.l7.b$b$c$b) self).F(o0);
                 case 4:
-                    i0 = ((api.l7.b$b$c) arg1).b0();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).b0();
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
-                    l0 = ((api.l7.b$b$c) arg1).Q();
+                    l0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).Q();
                     ((api.l7.b$b$c$b) self).D(l0);
                 case 6:
-                    i0 = ((api.l7.b$b$c) arg1).a0();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).a0();
                     if (i0 == 0) { block = 8; continue; }
                 case 7:
-                    i0 = Float.floatToRawIntBits(((api.l7.b$b$c) arg1).P());
+                    i0 = Float.floatToRawIntBits(((api.l7.ProtoBuf$b$c$b$b$c) arg1).P());
                     ((api.l7.b$b$c$b) self).C(Float.intBitsToFloat(i0));
                 case 8:
-                    i0 = ((api.l7.b$b$c) arg1).X();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).X();
                     if (i0 == 0) { block = 10; continue; }
                 case 9:
-                    l0 = Double.doubleToRawLongBits(((api.l7.b$b$c) arg1).M());
+                    l0 = Double.doubleToRawLongBits(((api.l7.ProtoBuf$b$c$b$b$c) arg1).M());
                     ((api.l7.b$b$c$b) self).z(Double.longBitsToDouble(l0));
                 case 10:
-                    i0 = ((api.l7.b$b$c) arg1).c0();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).c0();
                     if (i0 == 0) { block = 12; continue; }
                 case 11:
-                    i0 = ((api.l7.b$b$c) arg1).R();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).R();
                     ((api.l7.b$b$c$b) self).E(i0);
                 case 12:
-                    i0 = ((api.l7.b$b$c) arg1).V();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).V();
                     if (i0 == 0) { block = 14; continue; }
                 case 13:
-                    i0 = ((api.l7.b$b$c) arg1).K();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).K();
                     ((api.l7.b$b$c$b) self).y(i0);
                 case 14:
-                    i0 = ((api.l7.b$b$c) arg1).Y();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).Y();
                     if (i0 == 0) { block = 16; continue; }
                 case 15:
-                    i0 = ((api.l7.b$b$c) arg1).N();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).N();
                     ((api.l7.b$b$c$b) self).A(i0);
                 case 16:
-                    i0 = ((api.l7.b$b$c) arg1).T();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).T();
                     if (i0 == 0) { block = 18; continue; }
                 case 17:
-                    o0 = ((api.l7.b$b$c) arg1).F();
+                    o0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).F();
                     ((api.l7.b$b$c$b) self).u(o0);
                 case 18:
-                    o0 = api.l7.b$b$c.z(arg1);
+                    o0 = api.l7.ProtoBuf$b$c$b$b$c.z(arg1);
                     i0 = ((api.java.util.List) o0).isEmpty();
                     if (i0 != 0) { block = 22; continue; }
                 case 19:
@@ -437,7 +437,7 @@ public final class b$b$c$b {
                     i0 = ((api.java.util.List) o0).isEmpty();
                     if (i0 == 0) { block = 21; continue; }
                 case 20:
-                    o0 = api.l7.b$b$c.z(arg1);
+                    o0 = api.l7.ProtoBuf$b$c$b$b$c.z(arg1);
                     ((api.l7.b$b$c$b) self).r = o0;
                     i0 = ((api.l7.b$b$c$b) self).i;
                     i0 = i0 & -257;
@@ -446,25 +446,25 @@ public final class b$b$c$b {
                 case 21:
                     ((api.l7.b$b$c$b) self).s();
                     o0 = ((api.l7.b$b$c$b) self).r;
-                    o1 = api.l7.b$b$c.z(arg1);
+                    o1 = api.l7.ProtoBuf$b$c$b$b$c.z(arg1);
                     ((api.java.util.List) o0).addAll(o1);
                 case 22:
-                    i0 = ((api.l7.b$b$c) arg1).U();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).U();
                     if (i0 == 0) { block = 24; continue; }
                 case 23:
-                    i0 = ((api.l7.b$b$c) arg1).G();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).G();
                     ((api.l7.b$b$c$b) self).x(i0);
                 case 24:
-                    i0 = ((api.l7.b$b$c) arg1).Z();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).Z();
                     if (i0 == 0) { block = 26; continue; }
                 case 25:
-                    i0 = ((api.l7.b$b$c) arg1).O();
+                    i0 = ((api.l7.ProtoBuf$b$c$b$b$c) arg1).O();
                     ((api.l7.b$b$c$b) self).B(i0);
                 case 26:
-                    o0 = ((api.s7.i$b) self).k();
-                    arg1 = api.l7.b$b$c.E(arg1);
-                    arg1 = ((api.s7.d) o0).b(arg1);
-                    ((api.s7.i$b) self).m(arg1);
+                    o0 = ((api.s7.GeneratedMessageLite$b) self).k();
+                    arg1 = api.l7.ProtoBuf$b$c$b$b$c.E(arg1);
+                    arg1 = ((api.s7.ByteString) o0).b(arg1);
+                    ((api.s7.GeneratedMessageLite$b) self).m(arg1);
                     return self;
             }
         }
@@ -483,10 +483,10 @@ public final class b$b$c$b {
                     o0 = null;
                 case 1:
                     try {
-                        o1 = api.l7.b$b$c.y;
-                        arg1 = ((api.s7.s) o1).b(arg1, arg2);
-                        arg1 = bridge.Runtime.cast(arg1, api.l7.b$b$c.class);
-                    } catch (caught.api.s7.k error) {
+                        o1 = api.l7.ProtoBuf$b$c$b$b$c.y;
+                        arg1 = ((api.s7.Parser) o1).b(arg1, arg2);
+                        arg1 = bridge.Runtime.cast(arg1, api.l7.ProtoBuf$b$c$b$b$c.class);
+                    } catch (caught.s7.InvalidProtocolBufferException error) {
                         caughtError = error;
                         block = 6; continue;
                     } catch (Throwable error) {
@@ -506,8 +506,8 @@ public final class b$b$c$b {
                     arg1 = caughtError;
                 case 7:
                     try {
-                        arg2 = ((api.s7.k) arg1).a();
-                        arg2 = bridge.Runtime.cast(arg2, api.l7.b$b$c.class);
+                        arg2 = ((api.s7.InvalidProtocolBufferException) arg1).a();
+                        arg2 = bridge.Runtime.cast(arg2, api.l7.ProtoBuf$b$c$b$b$c.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;

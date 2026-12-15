@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.WindowInsetsAnimationCompat$Impl30$ProxyCallback */
+/** WindowInsetsAnimationCompat.java (androidx.core.view.WindowInsetsAnimationCompat$Impl30$ProxyCallback) */
 public final class WindowInsetsAnimationCompat$Impl30$ProxyCallback {
     /** Ljava/util/HashMap; */
     public Object mAnimations;

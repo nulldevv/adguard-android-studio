@@ -1,6 +1,6 @@
 package lowered.androidx.core.util;
 
-/** androidx.core.util.AtomicFile */
+/** AtomicFile.java (androidx.core.util.AtomicFile) */
 public final class AtomicFile {
     public static final String LOG_TAG = "AtomicFile";
     /** Ljava/io/File; */
@@ -59,7 +59,7 @@ public final class AtomicFile {
                     ((api.java.lang.StringBuilder) o0).append(o2);
                     ((api.java.lang.StringBuilder) o0).append$2(arg2);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                 case 3:
                     i0 = ((api.java.io.File) arg1).renameTo(arg2);
                     if (i0 != 0) { block = 5; continue; }
@@ -73,7 +73,7 @@ public final class AtomicFile {
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     ((api.java.lang.StringBuilder) o0).append$2(arg2);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.d(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, arg1);
                 case 5:
                     return;
             }
@@ -136,7 +136,7 @@ public final class AtomicFile {
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     o0 = "Failed to sync file output stream";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                 case 4:
                     try {
                         ((api.java.io.FileOutputStream) arg1).close();
@@ -149,7 +149,7 @@ public final class AtomicFile {
                 case 6:
                     arg1 = caughtError;
                     o0 = "Failed to close file output stream";
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                 case 7:
                     arg1 = ((api.androidx.core.util.AtomicFile) self).mNewName;
                     iA1 = ((api.java.io.File) arg1).delete();
@@ -162,7 +162,7 @@ public final class AtomicFile {
                     o0 = ((api.androidx.core.util.AtomicFile) self).mNewName;
                     ((api.java.lang.StringBuilder) arg1).append$2(o0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    api.io.sentry.android.core.w0.d(o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, arg1);
                 case 9:
                     return;
             }
@@ -187,7 +187,7 @@ public final class AtomicFile {
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     o0 = "Failed to sync file output stream";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                 case 4:
                     try {
                         ((api.java.io.FileOutputStream) arg1).close();
@@ -200,7 +200,7 @@ public final class AtomicFile {
                 case 6:
                     arg1 = caughtError;
                     o0 = "Failed to close file output stream";
-                    api.io.sentry.android.core.w0.e(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, arg1);
                 case 7:
                     arg1 = ((api.androidx.core.util.AtomicFile) self).mNewName;
                     o0 = ((api.androidx.core.util.AtomicFile) self).mBaseName;
@@ -253,12 +253,12 @@ public final class AtomicFile {
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "AtomicFile";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                 case 6:
                     o0 = api.java.io.FileInputStream.$allocate();
                     o1 = ((api.androidx.core.util.AtomicFile) self).mBaseName;
                     ((api.java.io.FileInputStream) o0).$init(o1);
-                    o0 = api.io.sentry.instrumentation.file.h$b.a(o0, o1);
+                    o0 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o0, o1);
                     return o0;
             }
         }
@@ -352,7 +352,7 @@ public final class AtomicFile {
                         o0 = api.java.io.FileOutputStream.$allocate();
                         o1 = ((api.androidx.core.util.AtomicFile) self).mNewName;
                         ((api.java.io.FileOutputStream) o0).$init(o1);
-                        o0 = api.io.sentry.instrumentation.file.l$b.a(o0, o1);
+                        o0 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.a(o0, o1);
                     } catch (caught.api.java.io.FileNotFoundException error) {
                         caughtError = error;
                         block = 4; continue;
@@ -369,7 +369,7 @@ public final class AtomicFile {
                         o0 = api.java.io.FileOutputStream.$allocate();
                         o1 = ((api.androidx.core.util.AtomicFile) self).mNewName;
                         ((api.java.io.FileOutputStream) o0).$init(o1);
-                        o0 = api.io.sentry.instrumentation.file.l$b.a(o0, o1);
+                        o0 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.a(o0, o1);
                     } catch (caught.api.java.io.FileNotFoundException error) {
                         caughtError = error;
                         block = 7; continue;

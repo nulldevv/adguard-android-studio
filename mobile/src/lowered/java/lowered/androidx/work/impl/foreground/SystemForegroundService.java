@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.foreground;
 
-/** androidx.work.impl.foreground.SystemForegroundService */
+/** SystemForegroundService.java (androidx.work.impl.foreground.SystemForegroundService) */
 public final class SystemForegroundService {
     public static String TAG;
     /** Landroidx/work/impl/foreground/SystemForegroundService; */

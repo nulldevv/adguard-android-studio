@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state;
 
-/** androidx.constraintlayout.core.state.ConstraintReference */
+/** ConstraintReference.java (androidx.constraintlayout.core.state.ConstraintReference) */
 public final class ConstraintReference {
     /** Ljava/lang/Object; */
     public Object key;

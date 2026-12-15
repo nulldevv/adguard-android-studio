@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaControllerCompat */
+/** MediaControllerCompat.java (android.support.v4.media.session.MediaControllerCompat) */
 public final class MediaControllerCompat {
     /** Landroid/support/v4/media/session/MediaControllerCompat$b; */
     public Object a;

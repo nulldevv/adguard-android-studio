@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.Nulls */
+/** Nulls.java (com.fasterxml.jackson.annotation.Nulls) */
 public final class Nulls {
     /** [Lcom/fasterxml/jackson/annotation/Nulls; */
     public static Object[] $VALUES;

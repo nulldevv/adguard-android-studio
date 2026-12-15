@@ -1,28 +1,28 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.construct;
 
-/** com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase */
+/** ConstructBase.kt (com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) */
 public abstract class ConstructBase {
-    public String e;
+    public String disabledMessage;
     /** LB6/a; */
-    public Object i;
+    public Object disabledLambda;
     /** Landroid/view/View$OnClickListener; */
-    public Object j;
+    public Object onClickListener;
 
     /** i(Landroid/util/AttributeSet;II)V */
-    public abstract void i(Object arg1, int arg2, int arg3);
+    public abstract void i(Object set, int defStyleAttr, int defStyleRes);
 
     /** j(Landroid/view/View$OnClickListener;Landroid/view/View;)V */
-    public abstract void j(Object arg1, Object arg2);
+    public abstract void j(Object onClickListener, Object arg2);
 
     /** <init>(ILandroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize(Object self, int arg1, Object arg2, Object arg3, int arg4, int arg5) throws Throwable {
+    public static void initialize(Object self, int layoutId, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, oA1 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.android.widget.LinearLayout) self).$init(arg2, arg3, arg4, arg5);
-        arg2 = api.android.view.LayoutInflater.from(arg2);
-        ((api.android.view.LayoutInflater) arg2).inflate(arg1, self);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).i(arg3, arg4, arg5);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.android.widget.LinearLayout) self).$init(context, attrs, defStyleAttr, defStyleRes);
+        context = api.android.view.LayoutInflater.from(context);
+        ((api.android.view.LayoutInflater) context).inflate(layoutId, self);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).i(attrs, defStyleAttr, defStyleRes);
         oA1 = api.i4.b.$allocate();
         ((api.i4.b) oA1).$init(self);
         ((api.android.view.View) self).$parent$setOnClickListener(oA1);
@@ -44,23 +44,23 @@ public abstract class ConstructBase {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.android.view.View) arg1).isAttachedToWindow();
                     if (i0 == 0) { block = 11; continue; }
                 case 1:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).disabledLambda;
                     if (o0 == null) { block = 5; continue; }
                 case 2:
                     i0 = ((api.android.view.View) arg1).isEnabled();
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).i;
+                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).disabledLambda;
                     if (arg1 == null) { block = 11; continue; }
                 case 4:
-                    ((api.B6.a) arg1).invoke();
+                    ((api.B6.Functions$a) arg1).invoke();
                     block = 11; continue;
                 case 5:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).disabledMessage;
                     if (o0 == null) { block = 10; continue; }
                 case 6:
                     i0 = ((api.java.lang.CharSequence) o0).length();
@@ -71,18 +71,18 @@ public abstract class ConstructBase {
                     i0 = ((api.android.view.View) arg1).isEnabled();
                     if (i0 == 0) { block = 10; continue; }
                 case 9:
-                    o0 = api.X3.g.$allocate();
-                    api.kotlin.jvm.internal.p.c(arg2);
-                    ((api.X3.g) o0).$init(arg2);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).e;
-                    api.kotlin.jvm.internal.p.c(arg1);
-                    arg1 = ((api.X3.b) o0).r(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.X3.g.class);
-                    ((api.X3.b) arg1).t();
+                    o0 = api.X3.Snack.$allocate();
+                    api.kotlin.jvm.internal.Intrinsics.c(arg2);
+                    ((api.X3.Snack) o0).$init(arg2);
+                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).disabledMessage;
+                    api.kotlin.jvm.internal.Intrinsics.c(arg1);
+                    arg1 = ((api.X3.AbstractSnackBuilder) o0).r(arg1);
+                    arg1 = bridge.Runtime.cast(arg1, api.X3.Snack.class);
+                    ((api.X3.AbstractSnackBuilder) arg1).t();
                     block = 11; continue;
                 case 10:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).j;
-                    api.kotlin.jvm.internal.p.c(arg2);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).onClickListener;
+                    api.kotlin.jvm.internal.Intrinsics.c(arg2);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg1).j(o0, arg2);
                 case 11:
                     return;
@@ -91,23 +91,23 @@ public abstract class ConstructBase {
     }
 
     /** onLayout(ZIIII)V */
-    public static void onLayout(Object self, int arg1, int arg2, int arg3, int arg4, int arg5) throws Throwable {
-        ((api.android.widget.LinearLayout) self).$parent$onLayout(arg1, arg2, arg3, arg4, arg5);
+    public static void onLayout(Object self, int changed, int arg2, int arg3, int arg4, int arg5) throws Throwable {
+        ((api.android.widget.LinearLayout) self).$parent$onLayout(changed, arg2, arg3, arg4, arg5);
         return;
     }
 
     /** onRestoreInstanceState(Landroid/os/Parcelable;)V */
-    public static void onRestoreInstanceState(Object self, Object arg1) throws Throwable {
+    public static void onRestoreInstanceState(Object self, Object state) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase$SavedState ? 1 : 0);
+                    i0 = (state instanceof api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase$SavedState ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = arg1;
+                    o0 = state;
                     o0 = bridge.Runtime.cast(o0, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase$SavedState.class);
                     block = 3; continue;
                 case 2:
@@ -116,26 +116,26 @@ public abstract class ConstructBase {
                 case 3:
                     if (o0 != null) { block = 7; continue; }
                 case 4:
-                    if (arg1 == null) { block = 6; continue; }
+                    if (state == null) { block = 6; continue; }
                 case 5:
-                    ((api.android.view.View) self).$parent$onRestoreInstanceState(arg1);
+                    ((api.android.view.View) self).$parent$onRestoreInstanceState(state);
                 case 6:
                     return;
                 case 7:
-                    arg1 = ((api.androidx.customview.view.AbsSavedState) o0).getSuperState();
-                    if (arg1 == null) { block = 9; continue; }
+                    state = ((api.androidx.customview.view.AbsSavedState) o0).getSuperState();
+                    if (state == null) { block = 9; continue; }
                 case 8:
-                    ((api.android.view.View) self).$parent$onRestoreInstanceState(arg1);
+                    ((api.android.view.View) self).$parent$onRestoreInstanceState(state);
                 case 9:
                     iA1 = api.l2.e.j;
-                    arg1 = ((api.android.view.View) self).findViewById(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText.class);
-                    if (arg1 != null) { block = 11; continue; }
+                    state = ((api.android.view.View) self).findViewById(iA1);
+                    state = bridge.Runtime.cast(state, api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText.class);
+                    if (state != null) { block = 11; continue; }
                 case 10:
                     return;
                 case 11:
                     o1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase$SavedState) o0).b();
-                    ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) arg1).setTextQuietly(o1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.ConstructEditText) state).setTextQuietly(o1);
                     o1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase$SavedState) o0).a();
                     if (o1 == null) { block = 13; continue; }
                 case 12:
@@ -143,7 +143,7 @@ public abstract class ConstructBase {
                     o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase$SavedState) o0).b();
                     i0 = ((api.java.lang.String) o0).length();
                     i0 = api.H6.l.e(i1, i0);
-                    ((api.android.widget.EditText) arg1).setSelection(i0);
+                    ((api.android.widget.EditText) state).setSelection(i0);
                 case 13:
                     return;
             }
@@ -180,12 +180,12 @@ public abstract class ConstructBase {
                 case 6:
                     o2 = o3;
                 case 7:
-                    o2 = api.A2.u.d(o2);
+                    o2 = api.A2.StringExtensions.d(o2);
                     if (o2 != null) { block = 9; continue; }
                 case 8:
                     return o0;
                 case 9:
-                    api.kotlin.jvm.internal.p.c(o0);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
                     i1 = ((api.android.widget.TextView) o1).getSelectionEnd();
                     o1 = api.java.lang.Integer.valueOf(i1);
                     i4 = ((api.java.lang.Number) o1).intValue();
@@ -201,56 +201,56 @@ public abstract class ConstructBase {
     }
 
     /** setEnabled(Z)V */
-    public static void setEnabled(Object self, int arg1) throws Throwable {
+    public static void setEnabled(Object self, int enabled) throws Throwable {
         Object o0 = null, oA1 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == 0) { block = 2; continue; }
+                    if (enabled == 0) { block = 2; continue; }
                 case 1:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).e = o0;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).i = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).disabledMessage = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).disabledLambda = o0;
                 case 2:
-                    if (arg1 != 0) { block = 8; continue; }
+                    if (enabled != 0) { block = 8; continue; }
                 case 3:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).e;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).disabledMessage;
                     if (oA1 == null) { block = 5; continue; }
                 case 4:
-                    arg1 = api.V7.o.y(oA1);
-                    if (arg1 == 0) { block = 8; continue; }
+                    enabled = api.V7.o.y(oA1);
+                    if (enabled == 0) { block = 8; continue; }
                 case 5:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).i;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).disabledLambda;
                     if (oA1 == null) { block = 7; continue; }
                 case 6:
                     block = 8; continue;
                 case 7:
-                    arg1 = 0;
+                    enabled = 0;
                     oA1 = null;
                     block = 9; continue;
                 case 8:
-                    arg1 = 1;
+                    enabled = 1;
                 case 9:
-                    ((api.android.view.View) self).$parent$setEnabled(arg1);
+                    ((api.android.view.View) self).$parent$setEnabled(enabled);
                     return;
             }
         }
     }
 
     /** setOnClickListener(Landroid/view/View$OnClickListener;)V */
-    public static void setOnClickListener(Object self, Object arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).j = arg1;
+    public static void setOnClickListener(Object self, Object listener) throws Throwable {
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).onClickListener = listener;
         return;
     }
 
     /** setOnLayoutChangedListener(Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructBase$a;)V */
-    public static void setOnLayoutChangedListener(Object self, Object arg1) throws Throwable {
+    public static void setOnLayoutChangedListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
         return;
     }
 }

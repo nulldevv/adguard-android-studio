@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets;
 
-/** androidx.constraintlayout.core.widgets.Flow */
+/** Flow.java (androidx.constraintlayout.core.widgets.Flow) */
 public final class Flow {
     public static final int HORIZONTAL_ALIGN_CENTER = 2;
     public static final int HORIZONTAL_ALIGN_END = 1;

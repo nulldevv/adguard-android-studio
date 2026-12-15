@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.animation;
 
-/** com.google.android.material.animation.MatrixEvaluator */
+/** MatrixEvaluator.java (com.google.android.material.animation.MatrixEvaluator) */
 public final class MatrixEvaluator {
     /** [F */
     public float[] tempEndValues;

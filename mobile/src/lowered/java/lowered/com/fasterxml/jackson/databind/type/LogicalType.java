@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.LogicalType */
+/** LogicalType.java (com.fasterxml.jackson.databind.type.LogicalType) */
 public final class LogicalType {
     /** [Lcom/fasterxml/jackson/databind/type/LogicalType; */
     public static Object[] $VALUES;

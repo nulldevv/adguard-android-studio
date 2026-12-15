@@ -1,6 +1,6 @@
 package lowered.l8;
 
-/** l8.c */
+/** DescriptorRenderer.kt (l8.c) */
 public abstract class c {
     /** Ll8/c$k; */
     public static Object a;
@@ -55,25 +55,25 @@ public abstract class c {
         o1 = null;
         ((api.l8.c$k) o0).$init(o1);
         api.l8.c.a = o0;
-        o1 = api.l8.c$c.e;
+        o1 = api.l8.DescriptorRenderer$c.e;
         o1 = ((api.l8.c$k) o0).b(o1);
         api.l8.c.b = o1;
-        o1 = api.l8.c$a.e;
+        o1 = api.l8.DescriptorRenderer$a$c$a.e;
         o1 = ((api.l8.c$k) o0).b(o1);
         api.l8.c.c = o1;
-        o1 = api.l8.c$b.e;
+        o1 = api.l8.DescriptorRenderer$b$c$b.e;
         o1 = ((api.l8.c$k) o0).b(o1);
         api.l8.c.d = o1;
-        o1 = api.l8.c$d.e;
+        o1 = api.l8.DescriptorRenderer$d.e;
         o1 = ((api.l8.c$k) o0).b(o1);
         api.l8.c.e = o1;
-        o1 = api.l8.c$i.e;
+        o1 = api.l8.DescriptorRenderer$i.e;
         o1 = ((api.l8.c$k) o0).b(o1);
         api.l8.c.f = o1;
         o1 = api.l8.c$f.e;
         o1 = ((api.l8.c$k) o0).b(o1);
         api.l8.c.g = o1;
-        o1 = api.l8.c$g.e;
+        o1 = api.l8.DescriptorRenderer$g.e;
         o1 = ((api.l8.c$k) o0).b(o1);
         api.l8.c.h = o1;
         o1 = api.l8.c$j.e;
@@ -124,17 +124,17 @@ public abstract class c {
     public static Object y(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "changeOptions";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "null cannot be cast to non-null type org.jetbrains.kotlin.renderer.DescriptorRendererImpl";
-        api.kotlin.jvm.internal.p.e(self, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(self, o0);
         o0 = self;
-        o0 = bridge.Runtime.cast(o0, api.l8.d.class);
-        o0 = ((api.l8.d) o0).f0();
-        o0 = ((api.l8.g) o0).q();
+        o0 = bridge.Runtime.cast(o0, api.l8.DescriptorRendererImpl.class);
+        o0 = ((api.l8.DescriptorRendererImpl) o0).f0();
+        o0 = ((api.l8.DescriptorRendererOptionsImpl) o0).q();
         ((api.kotlin.jvm.functions.Function1) arg1).invoke(o0);
-        ((api.l8.g) o0).m0();
-        arg1 = api.l8.d.$allocate();
-        ((api.l8.d) arg1).$init(o0);
+        ((api.l8.DescriptorRendererOptionsImpl) o0).m0();
+        arg1 = api.l8.DescriptorRendererImpl.$allocate();
+        ((api.l8.DescriptorRendererImpl) arg1).$init(o0);
         return arg1;
     }
 }

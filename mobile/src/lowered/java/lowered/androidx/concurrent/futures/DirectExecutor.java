@@ -1,6 +1,6 @@
 package lowered.androidx.concurrent.futures;
 
-/** androidx.concurrent.futures.DirectExecutor */
+/** DirectExecutor.java (androidx.concurrent.futures.DirectExecutor) */
 public final class DirectExecutor {
     /** [Landroidx/concurrent/futures/DirectExecutor; */
     public static Object[] $VALUES;

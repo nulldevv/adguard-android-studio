@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionMenuPresenter$OverflowMenuButton */
+/** ActionMenuPresenter.java (androidx.appcompat.widget.ActionMenuPresenter$OverflowMenuButton) */
 public final class ActionMenuPresenter$OverflowMenuButton {
     /** Landroidx/appcompat/widget/ActionMenuPresenter; */
     public Object this$0;

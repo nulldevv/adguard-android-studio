@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingWelcomeFragment$c */
+/** OnboardingWelcomeFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingWelcomeFragment$c) */
 public final class OnboardingWelcomeFragment$c {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingWelcomeFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class OnboardingWelcomeFragment$c {
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingWelcomeFragment$c) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class OnboardingWelcomeFragment$c {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingWelcomeFragment$c) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -36,7 +36,7 @@ public final class OnboardingWelcomeFragment$c {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "progress";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                 case 2:

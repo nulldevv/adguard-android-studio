@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.adapter;
 
-/** androidx.viewpager2.adapter.FragmentStateAdapter */
+/** FragmentStateAdapter.java (androidx.viewpager2.adapter.FragmentStateAdapter) */
 public abstract class FragmentStateAdapter {
     public static final long GRACE_WINDOW_TIME_MS = 10000L;
     public static final String KEY_PREFIX_FRAGMENT = "f#";

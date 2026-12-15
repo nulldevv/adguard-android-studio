@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text.flatbuffer;
 
-/** androidx.emoji2.text.flatbuffer.Utf8Safe$UnpairedSurrogateException */
+/** Utf8Safe.java (androidx.emoji2.text.flatbuffer.Utf8Safe$UnpairedSurrogateException) */
 public final class Utf8Safe$UnpairedSurrogateException {
 
     /** <init>(II)V */

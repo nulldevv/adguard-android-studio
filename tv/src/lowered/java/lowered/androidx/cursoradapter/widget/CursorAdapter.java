@@ -1,6 +1,6 @@
 package lowered.androidx.cursoradapter.widget;
 
-/** androidx.cursoradapter.widget.CursorAdapter */
+/** CursorAdapter.java (androidx.cursoradapter.widget.CursorAdapter) */
 public abstract class CursorAdapter {
     public static final int FLAG_AUTO_REQUERY = 1;
     public static final int FLAG_REGISTER_CONTENT_OBSERVER = 2;

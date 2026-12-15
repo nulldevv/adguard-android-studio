@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.StdSubtypeResolver */
+/** StdSubtypeResolver.java (com.fasterxml.jackson.databind.jsontype.impl.StdSubtypeResolver) */
 public final class StdSubtypeResolver {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/LinkedHashSet; */

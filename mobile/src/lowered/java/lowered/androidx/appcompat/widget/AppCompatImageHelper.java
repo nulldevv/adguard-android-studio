@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatImageHelper */
+/** AppCompatImageHelper.java (androidx.appcompat.widget.AppCompatImageHelper) */
 public final class AppCompatImageHelper {
     /** Landroidx/appcompat/widget/TintInfo; */
     public Object mImageTint;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.UnwrappingBeanPropertyWriter */
+/** UnwrappingBeanPropertyWriter.java (com.fasterxml.jackson.databind.ser.impl.UnwrappingBeanPropertyWriter) */
 public final class UnwrappingBeanPropertyWriter {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/util/NameTransformer; */

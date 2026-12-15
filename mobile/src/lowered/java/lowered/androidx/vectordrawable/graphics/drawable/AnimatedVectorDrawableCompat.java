@@ -1,6 +1,6 @@
 package lowered.androidx.vectordrawable.graphics.drawable;
 
-/** androidx.vectordrawable.graphics.drawable.AnimatedVectorDrawableCompat */
+/** AnimatedVectorDrawableCompat.java (androidx.vectordrawable.graphics.drawable.AnimatedVectorDrawableCompat) */
 public final class AnimatedVectorDrawableCompat {
     public static final String ANIMATED_VECTOR = "animated-vector";
     public static final boolean DBG_ANIMATION_VECTOR_DRAWABLE = false;

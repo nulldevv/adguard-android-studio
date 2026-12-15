@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.private_browser;
 
-/** com.adguard.android.ui.fragment.protection.private_browser.PrivateBrowserSettingsFragment$f */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.protection.private_browser.PrivateBrowserSettingsFragment$f) */
 public final class PrivateBrowserSettingsFragment$f {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class PrivateBrowserSettingsFragment$f {
         ((api.com.adguard.android.ui.fragment.protection.private_browser.PrivateBrowserSettingsFragment$f) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.ObjectWriter$GeneratorSettings */
+/** ObjectWriter.java (com.fasterxml.jackson.databind.ObjectWriter$GeneratorSettings) */
 public final class ObjectWriter$GeneratorSettings {
     /** Lcom/fasterxml/jackson/databind/ObjectWriter$GeneratorSettings; */
     public static Object empty;

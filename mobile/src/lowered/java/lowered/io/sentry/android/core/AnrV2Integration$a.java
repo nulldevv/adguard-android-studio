@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.AnrV2Integration$a */
+/** AnrV2Integration.java (io.sentry.android.core.AnrV2Integration$a) */
 public final class AnrV2Integration$a {
     /** Landroid/content/Context; */
     public Object e;
@@ -17,7 +17,7 @@ public final class AnrV2Integration$a {
         ((api.io.sentry.android.core.AnrV2Integration$a) self).e = arg1;
         ((api.io.sentry.android.core.AnrV2Integration$a) self).i = arg2;
         ((api.io.sentry.android.core.AnrV2Integration$a) self).j = arg3;
-        lA1 = ((api.io.sentry.transport.p) arg4).a();
+        lA1 = ((api.io.sentry.transport.ICurrentDateProvider) arg4).a();
         lA3 = api.io.sentry.android.core.AnrV2Integration.k;
         lA1 = lA1 - lA3;
         ((api.io.sentry.android.core.AnrV2Integration$a) self).k = lA1;
@@ -171,11 +171,11 @@ public final class AnrV2Integration$a {
                     }
                 case 12:
                     try {
-                        o1 = api.io.sentry.android.core.internal.threaddump.b.c(arg1);
-                        o2 = api.io.sentry.android.core.internal.threaddump.c.$allocate();
+                        o1 = api.io.sentry.android.core.internal.threaddump.Lines.c(arg1);
+                        o2 = api.io.sentry.android.core.internal.threaddump.ThreadDumpParser.$allocate();
                         o3 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                        ((api.io.sentry.android.core.internal.threaddump.c) o2).$init(o3, arg2);
-                        oA2 = ((api.io.sentry.android.core.internal.threaddump.c) o2).f(o1);
+                        ((api.io.sentry.android.core.internal.threaddump.ThreadDumpParser) o2).$init(o3, arg2);
+                        oA2 = ((api.io.sentry.android.core.internal.threaddump.ThreadDumpParser) o2).f(o1);
                         i1 = ((api.java.util.List) oA2).isEmpty();
                         if (i1 == 0) { block = 18; continue; }
                     } catch (Throwable error) {
@@ -251,8 +251,8 @@ public final class AnrV2Integration$a {
                     }
                 case 26:
                     oA2 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    oA2 = ((api.io.sentry.q2) oA2).getLogger();
-                    o1 = api.io.sentry.h2.WARNING;
+                    oA2 = ((api.io.sentry.SentryOptions) oA2).getLogger();
+                    o1 = api.io.sentry.SentryLevel.WARNING;
                     o2 = "Failed to parse ANR thread dump";
                     ((api.io.sentry.ILogger) oA2).b(o1, o2, arg1);
                     arg1 = api.io.sentry.android.core.AnrV2Integration$c.$allocate();
@@ -288,8 +288,8 @@ public final class AnrV2Integration$a {
                     }
                 case 33:
                     oA2 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    oA2 = ((api.io.sentry.q2) oA2).getLogger();
-                    o0 = api.io.sentry.h2.WARNING;
+                    oA2 = ((api.io.sentry.SentryOptions) oA2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.WARNING;
                     o1 = "Failed to read ANR thread dump";
                     ((api.io.sentry.ILogger) oA2).b(o0, o1, arg1);
                     arg1 = api.io.sentry.android.core.AnrV2Integration$c.$allocate();
@@ -329,8 +329,8 @@ public final class AnrV2Integration$a {
                     if (o0 != o1) { block = 6; continue; }
                 case 5:
                     oA2 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    oA2 = ((api.io.sentry.q2) oA2).getLogger();
-                    o0 = api.io.sentry.h2.WARNING;
+                    oA2 = ((api.io.sentry.SentryOptions) oA2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.WARNING;
                     arg1 = api.io.sentry.android.core.K.a(arg1);
                     arg1 = new api.java.lang.Object[] {(api.java.lang.Object) arg1};
                     o1 = "Not reporting ANR event as there was no thread dump for the ANR %s";
@@ -339,37 +339,37 @@ public final class AnrV2Integration$a {
                 case 6:
                     arg1 = api.io.sentry.android.core.AnrV2Integration$b.$allocate();
                     o0 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    l1 = ((api.io.sentry.q2) o0).getFlushTimeoutMillis();
+                    l1 = ((api.io.sentry.SentryOptions) o0).getFlushTimeoutMillis();
                     o0 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o3 = ((api.io.sentry.q2) o0).getLogger();
+                    o3 = ((api.io.sentry.SentryOptions) o0).getLogger();
                     o0 = arg1;
                     l4 = l8;
                     i6 = arg2;
                     ((api.io.sentry.android.core.AnrV2Integration$b) o0).$init(l1, o3, l4, i6, i7);
-                    oA2 = api.io.sentry.util.j.e(arg1);
-                    o0 = api.io.sentry.a2.$allocate();
-                    ((api.io.sentry.a2) o0).$init();
+                    oA2 = api.io.sentry.util.HintUtils.e(arg1);
+                    o0 = api.io.sentry.SentryEvent.$allocate();
+                    ((api.io.sentry.SentryEvent) o0).$init();
                     o1 = ((api.io.sentry.android.core.AnrV2Integration$c) o10).a;
                     o2 = api.io.sentry.android.core.AnrV2Integration$c$a.ERROR;
                     if (o1 != o2) { block = 8; continue; }
                 case 7:
-                    o1 = api.io.sentry.protocol.j.$allocate();
-                    ((api.io.sentry.protocol.j) o1).$init();
+                    o1 = api.io.sentry.protocol.Message.$allocate();
+                    ((api.io.sentry.protocol.Message) o1).$init();
                     o2 = "Sentry Android SDK failed to parse system thread dump for this ANR. We recommend enabling [SentryOptions.isAttachAnrThreadDump] option to attach the thread dump as plain text and report this issue on GitHub.";
-                    ((api.io.sentry.protocol.j) o1).d(o2);
-                    ((api.io.sentry.a2) o0).C0(o1);
+                    ((api.io.sentry.protocol.Message) o1).d(o2);
+                    ((api.io.sentry.SentryEvent) o0).C0(o1);
                     block = 10; continue;
                 case 8:
                     o2 = api.io.sentry.android.core.AnrV2Integration$c$a.DUMP;
                     if (o1 != o2) { block = 10; continue; }
                 case 9:
                     o1 = ((api.io.sentry.android.core.AnrV2Integration$c) o10).c;
-                    ((api.io.sentry.a2) o0).E0(o1);
+                    ((api.io.sentry.SentryEvent) o0).E0(o1);
                 case 10:
-                    o1 = api.io.sentry.h2.FATAL;
-                    ((api.io.sentry.a2) o0).B0(o1);
-                    o1 = api.io.sentry.j.d(l8);
-                    ((api.io.sentry.a2) o0).F0(o1);
+                    o1 = api.io.sentry.SentryLevel.FATAL;
+                    ((api.io.sentry.SentryEvent) o0).B0(o1);
+                    o1 = api.io.sentry.DateUtils.d(l8);
+                    ((api.io.sentry.SentryEvent) o0).F0(o1);
                     o1 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
                     i1 = ((api.io.sentry.android.core.SentryAndroidOptions) o1).isAttachAnrThreadDump();
                     if (i1 == 0) { block = 13; continue; }
@@ -377,22 +377,22 @@ public final class AnrV2Integration$a {
                     o1 = ((api.io.sentry.android.core.AnrV2Integration$c) o10).b;
                     if (o1 == null) { block = 13; continue; }
                 case 12:
-                    o1 = api.io.sentry.b.b(o1);
-                    ((api.io.sentry.C) oA2).n(o1);
+                    o1 = api.io.sentry.Attachment.b(o1);
+                    ((api.io.sentry.Hint) oA2).n(o1);
                 case 13:
                     o1 = ((api.io.sentry.android.core.AnrV2Integration$a) self).i;
-                    oA2 = ((api.io.sentry.O) o1).z(o0, oA2);
-                    o1 = api.io.sentry.protocol.r.i;
-                    arg2 = ((api.io.sentry.protocol.r) oA2).$equals(o1);
+                    oA2 = ((api.io.sentry.IHub) o1).z(o0, oA2);
+                    o1 = api.io.sentry.protocol.SentryId.i;
+                    arg2 = ((api.io.sentry.protocol.SentryId) oA2).$equals(o1);
                     if (arg2 != 0) { block = 16; continue; }
                 case 14:
-                    iA1 = ((api.io.sentry.hints.d) arg1).e();
+                    iA1 = ((api.io.sentry.hints.BlockingFlushHint) arg1).e();
                     if (iA1 != 0) { block = 16; continue; }
                 case 15:
                     arg1 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    oA2 = api.io.sentry.h2.WARNING;
-                    o0 = ((api.io.sentry.u1) o0).G();
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    oA2 = api.io.sentry.SentryLevel.WARNING;
+                    o0 = ((api.io.sentry.SentryBaseEvent) o0).G();
                     o0 = new api.java.lang.Object[] {(api.java.lang.Object) o0};
                     o1 = "Timed out waiting to flush ANR event to disk. Event: %s";
                     ((api.io.sentry.ILogger) arg1).c(oA2, o1, o0);
@@ -429,8 +429,8 @@ public final class AnrV2Integration$a {
                     if (i1 >= 0) { block = 5; continue; }
                 case 4:
                     o1 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o1 = ((api.io.sentry.q2) o1).getLogger();
-                    o2 = api.io.sentry.h2.DEBUG;
+                    o1 = ((api.io.sentry.SentryOptions) o1).getLogger();
+                    o2 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "ANR happened too long ago %s.";
                     o0 = new api.java.lang.Object[] {(api.java.lang.Object) o0};
                     ((api.io.sentry.ILogger) o1).c(o2, o3, o0);
@@ -444,8 +444,8 @@ public final class AnrV2Integration$a {
                     if (i1 > 0) { block = 8; continue; }
                 case 7:
                     o1 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o1 = ((api.io.sentry.q2) o1).getLogger();
-                    o2 = api.io.sentry.h2.DEBUG;
+                    o1 = ((api.io.sentry.SentryOptions) o1).getLogger();
+                    o2 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "ANR has already been reported %s.";
                     o0 = new api.java.lang.Object[] {(api.java.lang.Object) o0};
                     ((api.io.sentry.ILogger) o1).c(o2, o3, o0);
@@ -483,38 +483,38 @@ public final class AnrV2Integration$a {
                     if (i3 != 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "No records in historical exit reasons.";
                     o2 = new api.java.lang.Object[i2];
                     ((api.io.sentry.ILogger) o0).c(o1, o3, o2);
                     return;
                 case 2:
                     o3 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o3 = ((api.io.sentry.q2) o3).getEnvelopeDiskCache();
-                    i4 = (o3 instanceof api.io.sentry.cache.f ? 1 : 0);
+                    o3 = ((api.io.sentry.SentryOptions) o3).getEnvelopeDiskCache();
+                    i4 = (o3 instanceof api.io.sentry.cache.EnvelopeCache ? 1 : 0);
                     if (i4 == 0) { block = 6; continue; }
                 case 3:
                     o4 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    i4 = ((api.io.sentry.q2) o4).isEnableAutoSessionTracking();
+                    i4 = ((api.io.sentry.SentryOptions) o4).isEnableAutoSessionTracking();
                     if (i4 == 0) { block = 6; continue; }
                 case 4:
-                    o3 = bridge.Runtime.cast(o3, api.io.sentry.cache.f.class);
-                    i4 = ((api.io.sentry.cache.f) o3).G();
+                    o3 = bridge.Runtime.cast(o3, api.io.sentry.cache.EnvelopeCache.class);
+                    i4 = ((api.io.sentry.cache.EnvelopeCache) o3).G();
                     if (i4 != 0) { block = 6; continue; }
                 case 5:
                     o4 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o4 = ((api.io.sentry.q2) o4).getLogger();
-                    o5 = api.io.sentry.h2.WARNING;
+                    o4 = ((api.io.sentry.SentryOptions) o4).getLogger();
+                    o5 = api.io.sentry.SentryLevel.WARNING;
                     o6 = "Timed out waiting to flush previous session to its own file.";
                     o7 = new api.java.lang.Object[i2];
                     ((api.io.sentry.ILogger) o4).c(o5, o6, o7);
-                    ((api.io.sentry.cache.f) o3).y();
+                    ((api.io.sentry.cache.EnvelopeCache) o3).y();
                 case 6:
                     o3 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o3).$init(o0);
                     o0 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o0 = api.io.sentry.android.core.cache.b.N(o0);
+                    o0 = api.io.sentry.android.core.cache.AndroidEnvelopeCache.N(o0);
                     o4 = ((api.java.util.List) o3).iterator();
                 case 7:
                     i5 = ((api.java.util.Iterator) o4).hasNext();
@@ -532,8 +532,8 @@ public final class AnrV2Integration$a {
                     if (o1 != null) { block = 12; continue; }
                 case 11:
                     o0 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "No ANRs have been found in the historical exit reasons list.";
                     o2 = new api.java.lang.Object[i2];
                     ((api.io.sentry.ILogger) o0).c(o1, o3, o2);
@@ -545,8 +545,8 @@ public final class AnrV2Integration$a {
                     if (i4 >= 0) { block = 14; continue; }
                 case 13:
                     o0 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "Latest ANR happened too long ago, returning early.";
                     o2 = new api.java.lang.Object[i2];
                     ((api.io.sentry.ILogger) o0).c(o1, o3, o2);
@@ -560,8 +560,8 @@ public final class AnrV2Integration$a {
                     if (i4 > 0) { block = 17; continue; }
                 case 16:
                     o0 = ((api.io.sentry.android.core.AnrV2Integration$a) self).j;
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "Latest ANR has already been reported, returning early.";
                     o2 = new api.java.lang.Object[i2];
                     ((api.io.sentry.ILogger) o0).c(o1, o3, o2);

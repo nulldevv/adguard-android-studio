@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.TypefaceCompatApi24Impl */
+/** TypefaceCompatApi24Impl.java (androidx.core.graphics.TypefaceCompatApi24Impl) */
 public final class TypefaceCompatApi24Impl {
     public static final String ADD_FONT_WEIGHT_STYLE_METHOD = "addFontWeightStyle";
     public static final String CREATE_FROM_FAMILIES_WITH_DEFAULT_METHOD = "createFromFamiliesWithDefault";
@@ -66,7 +66,7 @@ public final class TypefaceCompatApi24Impl {
                     o2 = ((api.java.lang.Object) o1).$getClass();
                     o2 = ((api.java.lang.Class) o2).getName();
                     o3 = "TypefaceCompatApi24Impl";
-                    api.io.sentry.android.core.w0.e(o3, o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o2, o1);
                     o1 = o0;
                     o2 = o1;
                     o3 = o2;
@@ -174,7 +174,7 @@ public final class TypefaceCompatApi24Impl {
                 case 1:
                     o1 = "TypefaceCompatApi24Impl";
                     o2 = "Unable to collect necessary private methods.Fallback to legacy implementation.";
-                    api.io.sentry.android.core.w0.f(o1, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o2);
                 case 2:
                     if (o0 == null) { block = 4; continue; }
                 case 3:

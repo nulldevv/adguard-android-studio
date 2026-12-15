@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.WindowInsetsCompat$BuilderImpl20 */
+/** WindowInsetsCompat.java (androidx.core.view.WindowInsetsCompat$BuilderImpl20) */
 public final class WindowInsetsCompat$BuilderImpl20 {
     /** Ljava/lang/reflect/Constructor; */
     public static Object sConstructor;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.BeanSerializerFactory */
+/** BeanSerializerFactory.java (com.fasterxml.jackson.databind.ser.BeanSerializerFactory) */
 public final class BeanSerializerFactory {
     /** Lcom/fasterxml/jackson/databind/ser/BeanSerializerFactory; */
     public static Object instance;

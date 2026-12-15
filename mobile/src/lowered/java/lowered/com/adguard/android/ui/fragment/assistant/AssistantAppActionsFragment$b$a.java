@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.assistant;
 
-/** com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a */
+/** AssistantAppActionsFragment.kt (com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a) */
 public final class AssistantAppActionsFragment$b$a {
     /** Lcom/adguard/android/ui/fragment/assistant/AssistantAppActionsFragment; */
     public Object e;
@@ -15,7 +15,7 @@ public final class AssistantAppActionsFragment$b$a {
         ((api.com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a) self).j = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -29,7 +29,7 @@ public final class AssistantAppActionsFragment$b$a {
     public static void c(Object arg1, int arg2, Object arg3, Object arg4) throws Throwable {
         Object o0 = null;
         arg4 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg4);
         arg4 = "uid";
         o0 = "navigate to apps management for app";
         api.com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment.z(arg1, arg2, arg4, o0, arg3);
@@ -41,11 +41,11 @@ public final class AssistantAppActionsFragment$b$a {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA3 = 0;
         o0 = "$this$null";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = "view";
-        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
         arg1 = "<anonymous parameter 1>";
-        api.kotlin.jvm.internal.p.g(arg3, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
         iA1 = api.e.l.U2;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg2).setMiddleTitle(iA1);
         iA1 = api.e.e.e0;
@@ -54,7 +54,7 @@ public final class AssistantAppActionsFragment$b$a {
         o0 = null;
         i1 = 0;
         o1 = null;
-        api.p5.l$a.a(arg2, iA1, i1, iA3, o0);
+        api.p5.StartImage$a.a(arg2, iA1, i1, iA3, o0);
         arg1 = ((api.com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a) self).e;
         iA3 = ((api.com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a) self).i;
         o0 = ((api.com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a) self).j;
@@ -66,11 +66,11 @@ public final class AssistantAppActionsFragment$b$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.assistant.AssistantAppActionsFragment$b$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

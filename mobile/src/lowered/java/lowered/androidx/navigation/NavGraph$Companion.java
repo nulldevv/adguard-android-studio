@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavGraph$Companion */
+/** NavGraph.kt (androidx.navigation.NavGraph$Companion) */
 public final class NavGraph$Companion {
 
     /** <init>()V */
@@ -20,7 +20,7 @@ public final class NavGraph$Companion {
         Object o0 = null;
         int i0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = ((api.androidx.navigation.NavGraph) arg1).getStartDestinationId();
         arg1 = ((api.androidx.navigation.NavGraph) arg1).findNode(i0);
         o0 = api.androidx.navigation.NavGraph$Companion$findStartDestination$1.INSTANCE;

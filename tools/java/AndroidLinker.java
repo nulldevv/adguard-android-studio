@@ -242,6 +242,15 @@ public final class AndroidLinker {
                 Views.put(out,key,link(def,jar,header));
                 count++;
             }
+            // Forward declarations for the first javac pass only.
+            if (header) {
+                try (var api = Files.newBufferedReader(defs.resolveSibling("compile-api.jsonl"))) {
+                    while ((row = api.readLine()) != null) {
+                        var def = JsonParser.parseString(row).getAsJsonObject();
+                        Views.put(out, internal(def.get("type").getAsString()), link(def, null, true));
+                    }
+                }
+            }
             System.out.println((header ? "Declarations " : "Linked Java classes ") + count);
         }
     }

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a */
+/** DnsServersListFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) */
 public final class DnsServersListFragment$d$a {
     /** LI3/b; */
     public Object e;
@@ -21,7 +21,7 @@ public final class DnsServersListFragment$d$a {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).k = arg4;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).l = arg5;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -40,12 +40,12 @@ public final class DnsServersListFragment$d$a {
             switch (block) {
                 case 0:
                     arg4 = "$server";
-                    api.kotlin.jvm.internal.p.g(arg1, arg4);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, arg4);
                     arg4 = "$view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg4);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg4);
                     arg4 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg3, arg4);
-                    arg4 = ((api.I3.b) arg1).d();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg4);
+                    arg4 = ((api.I3.DnsServer) arg1).getUpstreams();
                     if (arg4 == null) { block = 3; continue; }
                 case 1:
                     iA3 = ((api.java.util.List) arg4).isEmpty();
@@ -59,9 +59,9 @@ public final class DnsServersListFragment$d$a {
                     arg4 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) arg4).$init();
                     o0 = "server_id";
-                    iA0 = ((api.I3.b) arg1).a();
+                    iA0 = ((api.I3.DnsServer) arg1).getId();
                     ((api.android.os.BaseBundle) arg4).putInt(o0, iA0);
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment.H(arg3, iA1, arg4);
                     return;
             }
@@ -77,16 +77,16 @@ public final class DnsServersListFragment$d$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "assistant";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).e;
-                    arg1 = ((api.I3.b) arg1).b();
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructRTI) arg2).setMiddleTitle$2(arg1);
+                    arg1 = ((api.I3.DnsServer) arg1).getName();
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructRTI) arg2).setMiddleTitle2(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).e;
-                    o0 = ((api.I3.b) arg1).d();
+                    o0 = ((api.I3.DnsServer) arg1).getUpstreams();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     i7 = 62;
@@ -115,9 +115,9 @@ public final class DnsServersListFragment$d$a {
                     o0 = null;
                     i1 = 0;
                     o1 = null;
-                    api.p5.d$a.a(arg2, iA1, i1, iA3, o0);
+                    api.p5.EndImage$a.a(arg2, iA1, i1, iA3, o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).i;
-                    arg1 = ((api.C5.a) arg1).a();
+                    arg1 = ((api.C5.Holder) arg1).a();
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     iA1 = ((api.java.lang.Boolean) arg1).booleanValue();
                     arg3 = api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a$a.$allocate();
@@ -128,7 +128,7 @@ public final class DnsServersListFragment$d$a {
                     ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a$a) arg3).$init(o0, o1, o2, i3);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructRTI) arg2).v(iA1, arg3);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).e;
-                    arg1 = ((api.I3.b) arg1).b();
+                    arg1 = ((api.I3.DnsServer) arg1).getName();
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructRTI) arg2).setCompoundButtonTalkback(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).e;
                     arg3 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).k;
@@ -136,7 +136,7 @@ public final class DnsServersListFragment$d$a {
                     ((api.h2.O) o0).$init(arg1, arg2, arg3);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).j;
-                    api.X4.b.e(arg2, arg1);
+                    api.X4.ViewColorStrategyExtensions.e(arg2, arg1);
                     return;
             }
         }
@@ -144,11 +144,11 @@ public final class DnsServersListFragment$d$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructRTI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$d$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

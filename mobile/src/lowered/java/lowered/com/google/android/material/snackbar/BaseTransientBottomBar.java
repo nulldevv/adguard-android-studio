@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.snackbar;
 
-/** com.google.android.material.snackbar.BaseTransientBottomBar */
+/** BaseTransientBottomBar.java (com.google.android.material.snackbar.BaseTransientBottomBar) */
 public final class BaseTransientBottomBar {
     public static final int ANIMATION_MODE_FADE = 1;
     public static final int ANIMATION_MODE_SLIDE = 0;
@@ -752,7 +752,7 @@ public final class BaseTransientBottomBar {
                 case 1:
                     o0 = api.com.google.android.material.snackbar.BaseTransientBottomBar.TAG;
                     o1 = "Unable to update margins because layout params are not MarginLayoutParams";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     return;
                 case 2:
                     o1 = ((api.com.google.android.material.snackbar.BaseTransientBottomBar) self).view;
@@ -761,7 +761,7 @@ public final class BaseTransientBottomBar {
                 case 3:
                     o0 = api.com.google.android.material.snackbar.BaseTransientBottomBar.TAG;
                     o1 = "Unable to update margins because original view margins are not set";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     return;
                 case 4:
                     o1 = ((api.com.google.android.material.snackbar.BaseTransientBottomBar) self).view;

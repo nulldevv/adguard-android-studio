@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.tabs;
 
-/** com.google.android.material.tabs.TabLayout$TabView */
+/** TabLayout.java (com.google.android.material.tabs.TabLayout$TabView) */
 public final class TabLayout$TabView {
     /** Landroid/view/View; */
     public Object badgeAnchorView;

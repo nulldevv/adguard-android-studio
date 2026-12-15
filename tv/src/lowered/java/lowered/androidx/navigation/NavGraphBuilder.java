@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavGraphBuilder */
+/** NavGraphBuilder.kt (androidx.navigation.NavGraphBuilder) */
 public final class NavGraphBuilder {
     /** Ljava/util/List; */
     public Object destinations;
@@ -10,46 +10,46 @@ public final class NavGraphBuilder {
     public String startDestinationRoute;
 
     /** <init>(Landroidx/navigation/NavigatorProvider;II)V */
-    public static void initialize(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void initialize(Object self, Object provider, int id, int startDestination) throws Throwable {
         Object o0 = null, oA2 = null;
         o0 = "provider";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(provider, o0);
         o0 = api.androidx.navigation.NavGraphNavigator.class;
-        o0 = ((api.androidx.navigation.NavigatorProvider) arg1).getNavigator(o0);
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(o0, arg2);
+        o0 = ((api.androidx.navigation.NavigatorProvider) provider).getNavigator(o0);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(o0, id);
         oA2 = api.java.util.ArrayList.$allocate();
         ((api.java.util.ArrayList) oA2).$init();
         ((api.androidx.navigation.NavGraphBuilder) self).destinations = oA2;
-        ((api.androidx.navigation.NavGraphBuilder) self).provider = arg1;
-        ((api.androidx.navigation.NavGraphBuilder) self).startDestinationId = arg3;
+        ((api.androidx.navigation.NavGraphBuilder) self).provider = provider;
+        ((api.androidx.navigation.NavGraphBuilder) self).startDestinationId = startDestination;
         return;
     }
 
     /** <init>(Landroidx/navigation/NavigatorProvider;Ljava/lang/String;Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$2(Object self, Object provider, Object startDestination, Object route) throws Throwable {
         Object o0 = null;
         o0 = "provider";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(provider, o0);
         o0 = "startDestination";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(startDestination, o0);
         o0 = api.androidx.navigation.NavGraphNavigator.class;
-        o0 = ((api.androidx.navigation.NavigatorProvider) arg1).getNavigator(o0);
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(o0, arg3);
-        arg3 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg3).$init();
-        ((api.androidx.navigation.NavGraphBuilder) self).destinations = arg3;
-        ((api.androidx.navigation.NavGraphBuilder) self).provider = arg1;
-        ((api.androidx.navigation.NavGraphBuilder) self).startDestinationRoute = arg2;
+        o0 = ((api.androidx.navigation.NavigatorProvider) provider).getNavigator(o0);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(o0, route);
+        route = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) route).$init();
+        ((api.androidx.navigation.NavGraphBuilder) self).destinations = route;
+        ((api.androidx.navigation.NavGraphBuilder) self).provider = provider;
+        ((api.androidx.navigation.NavGraphBuilder) self).startDestinationRoute = startDestination;
         return;
     }
 
     /** addDestination(Landroidx/navigation/NavDestination;)V */
-    public static void addDestination(Object self, Object arg1) throws Throwable {
+    public static void addDestination(Object self, Object destination) throws Throwable {
         Object o0 = null;
         o0 = "destination";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(destination, o0);
         o0 = ((api.androidx.navigation.NavGraphBuilder) self).destinations;
-        ((api.java.util.Collection) o0).add(arg1);
+        ((api.java.util.Collection) o0).add(destination);
         return;
     }
 
@@ -61,14 +61,14 @@ public final class NavGraphBuilder {
     }
 
     /** build()Landroidx/navigation/NavGraph; */
-    public static Object build$2(Object self) throws Throwable {
+    public static Object build2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.androidx.navigation.NavDestinationBuilder) self).$parent$build();
+                    o0 = ((api.androidx.navigation.NavDestinationBuilder) self).build2();
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavGraph.class);
                     o1 = ((api.androidx.navigation.NavGraphBuilder) self).destinations;
                     ((api.androidx.navigation.NavGraph) o0).addDestinations(o1);
@@ -94,7 +94,7 @@ public final class NavGraphBuilder {
                     o2 = ((api.androidx.navigation.NavGraphBuilder) self).startDestinationRoute;
                     if (o2 == null) { block = 7; continue; }
                 case 6:
-                    api.kotlin.jvm.internal.p.c(o2);
+                    api.kotlin.jvm.internal.Intrinsics.c(o2);
                     ((api.androidx.navigation.NavGraph) o0).setStartDestination(o2);
                     block = 8; continue;
                 case 7:
@@ -106,13 +106,13 @@ public final class NavGraphBuilder {
     }
 
     /** destination(Landroidx/navigation/NavDestinationBuilder;)V */
-    public static void destination(Object self, Object arg1) throws Throwable {
+    public static void destination(Object self, Object navDestination) throws Throwable {
         Object o0 = null;
         o0 = "navDestination";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(navDestination, o0);
         o0 = ((api.androidx.navigation.NavGraphBuilder) self).destinations;
-        arg1 = ((api.androidx.navigation.NavDestinationBuilder) arg1).build();
-        ((api.java.util.Collection) o0).add(arg1);
+        navDestination = ((api.androidx.navigation.NavDestinationBuilder) navDestination).build();
+        ((api.java.util.Collection) o0).add(navDestination);
         return;
     }
 
@@ -127,7 +127,7 @@ public final class NavGraphBuilder {
     public static void unaryPlus(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         ((api.androidx.navigation.NavGraphBuilder) self).addDestination(arg1);
         return;
     }

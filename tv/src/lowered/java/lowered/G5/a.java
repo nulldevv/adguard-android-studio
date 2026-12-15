@@ -1,5 +1,5 @@
 package lowered.G5;
 
-/** G5.a */
+/** NetworkObserver.kt (G5.a) */
 public final class a {
 }

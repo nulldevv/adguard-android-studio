@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core;
 
-/** androidx.constraintlayout.core.SolverVariableValues */
+/** SolverVariableValues.java (androidx.constraintlayout.core.SolverVariableValues) */
 public final class SolverVariableValues {
     public static final boolean DEBUG = false;
     public static final boolean HASH = true;

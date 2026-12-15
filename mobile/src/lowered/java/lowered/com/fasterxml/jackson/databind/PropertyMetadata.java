@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.PropertyMetadata */
+/** PropertyMetadata.java (com.fasterxml.jackson.databind.PropertyMetadata) */
 public final class PropertyMetadata {
     /** Lcom/fasterxml/jackson/databind/PropertyMetadata; */
     public static Object STD_OPTIONAL;

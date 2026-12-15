@@ -1,0 +1,138 @@
+package lowered.H;
+
+/** FirewallManagerImpl.kt (H.y$n) */
+public final class FirewallManagerImpl$n {
+    /** LH/y; */
+    public Object e;
+    public int i;
+
+    /** <init>(LH/y;I)V */
+    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+        int iA1 = 0;
+        ((api.H.FirewallManagerImpl$n) self).e = arg1;
+        ((api.H.FirewallManagerImpl$n) self).i = arg2;
+        iA1 = 0;
+        arg1 = null;
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
+        return;
+    }
+
+    /** invoke()Ljava/lang/Object; */
+    public static Object invoke(Object self) throws Throwable {
+        Object o0 = null;
+        ((api.H.FirewallManagerImpl$n) self).invoke();
+        o0 = api.e7.Unit.a;
+        return o0;
+    }
+
+    /** invoke()V */
+    public static void invoke$2(Object self) throws Throwable {
+        Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
+        int i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0;
+        Throwable caughtError = null;
+        int block = 0;
+        for (;;) {
+            switch (block) {
+                case 0:
+                    o0 = ((api.H.FirewallManagerImpl$n) self).e;
+                    o0 = api.H.FirewallManagerImpl.fa(o0);
+                    o1 = ((api.H.FirewallManagerImpl$n) self).e;
+                    i2 = ((api.H.FirewallManagerImpl$n) self).i;
+                    bridge.Runtime.lock(o0);
+                case 1:
+                    try {
+                        o3 = api.H.FirewallManagerImpl.fa(o1);
+                        o4 = api.java.util.LinkedHashMap.$allocate();
+                        ((api.java.util.LinkedHashMap) o4).$init();
+                        o3 = ((api.java.util.Map) o3).entrySet();
+                        o3 = ((api.java.util.Set) o3).iterator();
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 2:
+                    try {
+                        i5 = ((api.java.util.Iterator) o3).hasNext();
+                        if (i5 == 0) { block = 6; continue; }
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 3:
+                    try {
+                        o5 = ((api.java.util.Iterator) o3).next();
+                        o5 = bridge.Runtime.cast(o5, api.java.util.Map$Entry.class);
+                        o6 = ((api.java.util.Map$Entry) o5).getKey();
+                        o6 = bridge.Runtime.cast(o6, api.H.FirewallManagerImpl$e.class);
+                        i6 = ((api.H.FirewallManagerImpl$e) o6).a();
+                        if (i6 != i2) { block = 2; continue; }
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 4:
+                    try {
+                        o6 = ((api.java.util.Map$Entry) o5).getKey();
+                        o5 = ((api.java.util.Map$Entry) o5).getValue();
+                        ((api.java.util.Map) o4).put(o6, o5);
+                        block = 2; continue;
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 5:
+                    try {
+                        o1 = caughtError;
+                        block = 11; continue;
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 6:
+                    try {
+                        o2 = ((api.java.util.Map) o4).entrySet();
+                        o2 = ((api.java.util.Set) o2).iterator();
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 7:
+                    try {
+                        i3 = ((api.java.util.Iterator) o2).hasNext();
+                        if (i3 == 0) { block = 9; continue; }
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 8:
+                    try {
+                        o3 = ((api.java.util.Iterator) o2).next();
+                        o3 = bridge.Runtime.cast(o3, api.java.util.Map$Entry.class);
+                        o3 = ((api.java.util.Map$Entry) o3).getValue();
+                        o3 = bridge.Runtime.cast(o3, api.S4.NotificationId.class);
+                        i4 = ((api.S4.NotificationId) o3).a();
+                        ((api.H.FirewallManagerImpl) o1).Ta(i4);
+                        o4 = api.H.FirewallManagerImpl.T9(o1);
+                        ((api.S4.BaseNotificationManager) o4).k(o3);
+                        block = 7; continue;
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 9:
+                    try {
+                        o1 = api.e7.Unit.a;
+                    } catch (Throwable error) {
+                        caughtError = error;
+                        block = 5; continue;
+                    }
+                case 10:
+                    bridge.Runtime.unlock(o0);
+                    return;
+                case 11:
+                    bridge.Runtime.unlock(o0);
+                    throw (Throwable) o1;
+            }
+        }
+    }
+}

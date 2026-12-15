@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.InstantDeserializer */
+/** InstantDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.InstantDeserializer) */
 public final class InstantDeserializer {
     /** Lcom/fasterxml/jackson/datatype/jsr310/deser/InstantDeserializer; */
     public static Object INSTANT;

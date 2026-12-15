@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatSpinner$InspectionCompanion */
+/** AppCompatSpinner$InspectionCompanion.java (androidx.appcompat.widget.AppCompatSpinner$InspectionCompanion) */
 public final class AppCompatSpinner$InspectionCompanion {
     public int mBackgroundTintId;
     public int mBackgroundTintModeId;

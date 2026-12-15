@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat$ServiceCallbacksCompat */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat$ServiceCallbacksCompat) */
 public final class MediaBrowserServiceCompat$ServiceCallbacksCompat {
     /** Landroid/os/Messenger; */
     public Object mCallbacks;

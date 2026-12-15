@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format.parser;
 
-/** kotlinx.datetime.internal.format.parser.ParserKt */
+/** Parser.kt (kotlinx.datetime.internal.format.parser.ParserKt) */
 public final class ParserKt {
 
     /** access$formatError(Ljava/util/List;)Ljava/lang/String; */
@@ -18,7 +18,7 @@ public final class ParserKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.kotlinx.datetime.internal.format.parser.ParserStructure.$allocate();
                     o1 = api.f7.q.m();
                     o2 = api.f7.q.m();
@@ -278,14 +278,14 @@ public final class ParserKt {
     }
 
     /** formatError(Ljava/util/List;)Ljava/lang/String; */
-    public static Object formatError(Object arg1) throws Throwable {
+    public static Object formatError(Object errors) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0, i8 = 0, i9 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.java.util.List) arg1).size();
+                    i0 = ((api.java.util.List) errors).size();
                     i1 = 1;
                     if (i0 != i1) { block = 2; continue; }
                 case 1:
@@ -295,23 +295,23 @@ public final class ParserKt {
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     i1 = 0;
                     o1 = null;
-                    o2 = ((api.java.util.List) arg1).get(i1);
+                    o2 = ((api.java.util.List) errors).get(i1);
                     o2 = bridge.Runtime.cast(o2, api.kotlinx.datetime.internal.format.parser.ParseError.class);
                     i2 = ((api.kotlinx.datetime.internal.format.parser.ParseError) o2).getPosition();
                     ((api.java.lang.StringBuilder) o0).append(i2);
                     o2 = ": ";
                     ((api.java.lang.StringBuilder) o0).append(o2);
-                    arg1 = ((api.java.util.List) arg1).get(i1);
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.internal.format.parser.ParseError.class);
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.ParseError) arg1).getMessage();
-                    arg1 = ((api.t7.a) arg1).invoke();
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.String.class);
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    return arg1;
+                    errors = ((api.java.util.List) errors).get(i1);
+                    errors = bridge.Runtime.cast(errors, api.kotlinx.datetime.internal.format.parser.ParseError.class);
+                    errors = ((api.kotlinx.datetime.internal.format.parser.ParseError) errors).getMessage();
+                    errors = ((api.t7.Functions$a) errors).invoke();
+                    errors = bridge.Runtime.cast(errors, api.java.lang.String.class);
+                    ((api.java.lang.StringBuilder) o0).append(errors);
+                    errors = ((api.java.lang.StringBuilder) o0).$toString();
+                    return errors;
                 case 2:
                     o1 = api.java.lang.StringBuilder.$allocate();
-                    i0 = ((api.java.util.List) arg1).size();
+                    i0 = ((api.java.util.List) errors).size();
                     i0 = i0 * 33;
                     ((api.java.lang.StringBuilder) o1).$init(i0);
                     o7 = api.kotlinx.datetime.internal.format.parser.ParserKt$formatError$1.INSTANCE;
@@ -326,13 +326,13 @@ public final class ParserKt {
                     o5 = null;
                     i6 = 0;
                     o6 = null;
-                    o0 = arg1;
-                    arg1 = api.f7.q.s0(o0, o1, o2, o3, o4, i5, o6, o7, i8, o9);
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.StringBuilder.class);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    o0 = errors;
+                    errors = api.f7.q.s0(o0, o1, o2, o3, o4, i5, o6, o7, i8, o9);
+                    errors = bridge.Runtime.cast(errors, api.java.lang.StringBuilder.class);
+                    errors = ((api.java.lang.StringBuilder) errors).$toString();
                     o0 = "toString(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    return arg1;
+                    api.kotlin.jvm.internal.Intrinsics.f(errors, o0);
+                    return errors;
             }
         }
     }

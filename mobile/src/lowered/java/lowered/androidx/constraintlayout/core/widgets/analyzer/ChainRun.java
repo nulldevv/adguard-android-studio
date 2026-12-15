@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.ChainRun */
+/** ChainRun.java (androidx.constraintlayout.core.widgets.analyzer.ChainRun) */
 public final class ChainRun {
     public int chainStyle;
     /** Ljava/util/ArrayList; */

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b$a */
+/** AutomaticDnsFragment.kt (com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b$a) */
 public final class AutomaticDnsFragment$b$a {
     /** [I */
     public static int[] a;

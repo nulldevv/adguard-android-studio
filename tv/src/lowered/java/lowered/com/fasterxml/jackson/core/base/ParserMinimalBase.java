@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.base;
 
-/** com.fasterxml.jackson.core.base.ParserMinimalBase */
+/** ParserMinimalBase.java (com.fasterxml.jackson.core.base.ParserMinimalBase) */
 public abstract class ParserMinimalBase {
     /** Ljava/math/BigDecimal; */
     public static Object BD_MAX_INT;

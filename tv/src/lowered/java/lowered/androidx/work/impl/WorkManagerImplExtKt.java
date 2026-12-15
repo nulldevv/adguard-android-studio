@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkManagerImplExtKt */
+/** WorkManagerImplExt.kt (androidx.work.impl.WorkManagerImplExtKt) */
 public final class WorkManagerImplExtKt {
 
     /** access$createSchedulers(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;)Ljava/util/List; */
@@ -10,50 +10,50 @@ public final class WorkManagerImplExtKt {
     }
 
     /** createSchedulers(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;)Ljava/util/List; */
-    public static Object createSchedulers(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+    public static Object createSchedulers(Object context, Object arg2, Object workTaskExecutor, Object workDatabase, Object trackers, Object processor) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int iA0 = 0, iA1 = 0;
-        arg4 = api.androidx.work.impl.Schedulers.createBestAvailableBackgroundScheduler(arg1, arg4, arg2);
+        workDatabase = api.androidx.work.impl.Schedulers.createBestAvailableBackgroundScheduler(context, workDatabase, arg2);
         o0 = "createBestAvailableBackg\u2026kDatabase, configuration)";
-        api.kotlin.jvm.internal.p.e(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(workDatabase, o0);
         o0 = api.androidx.work.impl.background.greedy.GreedyScheduler.$allocate();
         o6 = api.androidx.work.impl.WorkLauncherImpl.$allocate();
-        ((api.androidx.work.impl.WorkLauncherImpl) o6).$init(arg6, arg3);
+        ((api.androidx.work.impl.WorkLauncherImpl) o6).$init(processor, workTaskExecutor);
         o1 = o0;
-        o2 = arg1;
+        o2 = context;
         o3 = arg2;
-        o4 = arg5;
-        o5 = arg6;
-        o7 = arg3;
+        o4 = trackers;
+        o5 = processor;
+        o7 = workTaskExecutor;
         ((api.androidx.work.impl.background.greedy.GreedyScheduler) o1).$init(o2, o3, o4, o5, o6, o7);
         iA0 = 2;
-        arg1 = new api.androidx.work.impl.Scheduler[iA0];
+        context = new api.androidx.work.impl.Scheduler[iA0];
         iA1 = 0;
         arg2 = null;
-        ((Object[]) arg1)[iA1] = arg4;
+        ((Object[]) context)[iA1] = workDatabase;
         iA1 = 1;
-        ((Object[]) arg1)[iA1] = o0;
-        arg1 = api.n6.q.p(arg1);
-        return arg1;
+        ((Object[]) context)[iA1] = o0;
+        context = api.n6.q.p(context);
+        return context;
     }
 
     /** createTestWorkManager(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)Landroidx/work/impl/WorkManagerImpl; */
-    public static Object createTestWorkManager(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object TestWorkManagerImpl(Object context, Object configuration, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o12 = null;
         int i3 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(configuration, o0);
         o0 = "workTaskExecutor";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = api.androidx.work.impl.WorkDatabase.Companion;
         o1 = ((api.androidx.work.impl.utils.taskexecutor.TaskExecutor) arg3).getSerialTaskExecutor();
         o2 = "workTaskExecutor.serialTaskExecutor";
-        api.kotlin.jvm.internal.p.e(o1, o2);
-        o2 = ((api.androidx.work.Configuration) arg2).getClock();
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+        o2 = ((api.androidx.work.Configuration) configuration).getClock();
         i3 = 1;
-        o7 = ((api.androidx.work.impl.WorkDatabase$Companion) o0).create(arg1, o1, o2, i3);
+        o7 = ((api.androidx.work.impl.WorkDatabase$Companion) o0).create(context, o1, o2, i3);
         i11 = 112;
         i12 = 0;
         o12 = null;
@@ -63,11 +63,11 @@ public final class WorkManagerImplExtKt {
         o9 = null;
         i10 = 0;
         o10 = null;
-        o4 = arg1;
-        o5 = arg2;
+        o4 = context;
+        o5 = configuration;
         o6 = arg3;
-        arg1 = api.androidx.work.impl.WorkManagerImplExtKt.createWorkManager$default(o4, o5, o6, o7, o8, o9, o10, i11, o12);
-        return arg1;
+        context = api.androidx.work.impl.WorkManagerImplExtKt.createWorkManager$default(o4, o5, o6, o7, o8, o9, o10, i11, o12);
+        return context;
     }
 
     /** createWorkManager(Landroid/content/Context;Landroidx/work/Configuration;)Landroidx/work/impl/WorkManagerImpl; */
@@ -75,9 +75,9 @@ public final class WorkManagerImplExtKt {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         i8 = 124;
         i9 = 0;
         o9 = null;
@@ -102,11 +102,11 @@ public final class WorkManagerImplExtKt {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "workTaskExecutor";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         i8 = 120;
         i9 = 0;
         o9 = null;
@@ -130,13 +130,13 @@ public final class WorkManagerImplExtKt {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "workTaskExecutor";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = "workDatabase";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         i8 = 112;
         i9 = 0;
         o9 = null;
@@ -159,15 +159,15 @@ public final class WorkManagerImplExtKt {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "workTaskExecutor";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = "workDatabase";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         o0 = "trackers";
-        api.kotlin.jvm.internal.p.f(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg5, o0);
         i8 = 96;
         i9 = 0;
         o9 = null;
@@ -189,17 +189,17 @@ public final class WorkManagerImplExtKt {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i7 = 0, i8 = 0, i9 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "workTaskExecutor";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = "workDatabase";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         o0 = "trackers";
-        api.kotlin.jvm.internal.p.f(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg5, o0);
         o0 = "processor";
-        api.kotlin.jvm.internal.p.f(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg6, o0);
         i8 = 64;
         i9 = 0;
         o9 = null;
@@ -216,38 +216,38 @@ public final class WorkManagerImplExtKt {
     }
 
     /** createWorkManager(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LB6/r;)Landroidx/work/impl/WorkManagerImpl; */
-    public static Object createWorkManager$6(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6, Object arg7) throws Throwable {
+    public static Object WorkManagerImpl(Object context, Object configuration, Object workTaskExecutor, Object workDatabase, Object trackers, Object processor, Object schedulersCreator) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(configuration, o0);
         o0 = "workTaskExecutor";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(workTaskExecutor, o0);
         o0 = "workDatabase";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(workDatabase, o0);
         o0 = "trackers";
-        api.kotlin.jvm.internal.p.f(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(trackers, o0);
         o0 = "processor";
-        api.kotlin.jvm.internal.p.f(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(processor, o0);
         o0 = "schedulersCreator";
-        api.kotlin.jvm.internal.p.f(arg7, o0);
-        o0 = arg7;
-        o1 = arg1;
-        o2 = arg2;
-        o3 = arg3;
-        o4 = arg4;
-        o5 = arg5;
-        o6 = arg6;
-        arg7 = ((api.B6.r) o0).invoke(o1, o2, o3, o4, o5, o6);
-        o5 = arg7;
+        api.kotlin.jvm.internal.Intrinsics.f(schedulersCreator, o0);
+        o0 = schedulersCreator;
+        o1 = context;
+        o2 = configuration;
+        o3 = workTaskExecutor;
+        o4 = workDatabase;
+        o5 = trackers;
+        o6 = processor;
+        schedulersCreator = ((api.B6.Functions$r) o0).invoke(o1, o2, o3, o4, o5, o6);
+        o5 = schedulersCreator;
         o5 = bridge.Runtime.cast(o5, api.java.util.List.class);
-        arg7 = api.androidx.work.impl.WorkManagerImpl.$allocate();
-        o1 = ((api.android.content.Context) arg1).getApplicationContext();
-        o0 = arg7;
-        o7 = arg5;
+        schedulersCreator = api.androidx.work.impl.WorkManagerImpl.$allocate();
+        o1 = ((api.android.content.Context) context).getApplicationContext();
+        o0 = schedulersCreator;
+        o7 = trackers;
         ((api.androidx.work.impl.WorkManagerImpl) o0).$init(o1, o2, o3, o4, o5, o6, o7);
-        return arg7;
+        return schedulersCreator;
     }
 
     /** createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LB6/r;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl; */
@@ -274,10 +274,10 @@ public final class WorkManagerImplExtKt {
                 case 4:
                     o1 = api.androidx.work.impl.WorkDatabase.Companion;
                     o3 = ((api.android.content.Context) arg1).getApplicationContext();
-                    api.kotlin.jvm.internal.p.e(o3, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o2);
                     o4 = ((api.androidx.work.impl.utils.taskexecutor.TaskExecutor) o0).getSerialTaskExecutor();
                     o5 = "workTaskExecutor.serialTaskExecutor";
-                    api.kotlin.jvm.internal.p.e(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
                     o5 = ((api.androidx.work.Configuration) arg2).getClock();
                     o6 = ((api.android.content.Context) arg1).getResources();
                     i7 = api.androidx.work.R$bool.workmanager_test_configuration;
@@ -292,7 +292,7 @@ public final class WorkManagerImplExtKt {
                 case 7:
                     o11 = api.androidx.work.impl.constraints.trackers.Trackers.$allocate();
                     o3 = ((api.android.content.Context) arg1).getApplicationContext();
-                    api.kotlin.jvm.internal.p.e(o3, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o2);
                     i9 = 60;
                     i10 = 0;
                     o10 = null;
@@ -338,19 +338,19 @@ public final class WorkManagerImplExtKt {
                     arg7 = o11;
                     oA7 = o2;
                     arg9 = o3;
-                    o0 = api.androidx.work.impl.WorkManagerImplExtKt.createWorkManager(arg3, arg4, arg5, arg6, arg7, oA7, arg9);
+                    o0 = api.androidx.work.impl.WorkManagerImplExtKt.WorkManagerImpl(arg3, arg4, arg5, arg6, arg7, oA7, arg9);
                     return o0;
             }
         }
     }
 
     /** schedulers([Landroidx/work/impl/Scheduler;)LB6/r; */
-    public static Object schedulers(Object arg1) throws Throwable {
+    public static Object schedulers(Object schedulers) throws Throwable {
         Object o0 = null;
         o0 = "schedulers";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(schedulers, o0);
         o0 = api.androidx.work.impl.WorkManagerImplExtKt$schedulers$1.$allocate();
-        ((api.androidx.work.impl.WorkManagerImplExtKt$schedulers$1) o0).$init(arg1);
+        ((api.androidx.work.impl.WorkManagerImplExtKt$schedulers$1) o0).$init(schedulers);
         return o0;
     }
 }

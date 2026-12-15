@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomappbar;
 
-/** com.google.android.material.bottomappbar.BottomAppBar */
+/** BottomAppBar.java (com.google.android.material.bottomappbar.BottomAppBar) */
 public final class BottomAppBar {
     public static final int DEF_STYLE_RES = 0;
     public static final int FAB_ALIGNMENT_ANIM_DURATION_ATTR = 0;

@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.CustomTabsService */
+/** CustomTabsService.java (androidx.browser.customtabs.CustomTabsService) */
 public abstract class CustomTabsService {
     public static final String ACTION_CUSTOM_TABS_CONNECTION = "android.support.customtabs.action.CustomTabsService";
     public static final String CATEGORY_COLOR_SCHEME_CUSTOMIZATION = "androidx.browser.customtabs.category.ColorSchemeCustomization";

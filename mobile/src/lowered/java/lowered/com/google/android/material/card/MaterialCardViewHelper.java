@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.card;
 
-/** com.google.android.material.card.MaterialCardViewHelper */
+/** MaterialCardViewHelper.java (com.google.android.material.card.MaterialCardViewHelper) */
 public final class MaterialCardViewHelper {
     public static final float CARD_VIEW_SHADOW_MULTIPLIER = 0x1.8000000000000p+0f;
     public static final int CHECKED_ICON_LAYER_INDEX = 2;

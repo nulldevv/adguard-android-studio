@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ThemeUtils */
+/** ThemeUtils.java (androidx.appcompat.widget.ThemeUtils) */
 public final class ThemeUtils {
     /** [I */
     public static int[] ACTIVATED_STATE_SET;
@@ -101,7 +101,7 @@ public final class ThemeUtils {
                         arg1 = " is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).";
                         ((api.java.lang.StringBuilder) o1).append(arg1);
                         arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                        api.io.sentry.android.core.w0.d(o0, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(o0, arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;

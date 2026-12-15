@@ -1,6 +1,6 @@
 package lowered.androidx.palette.graphics;
 
-/** androidx.palette.graphics.Palette$Builder$1 */
+/** Palette.java (androidx.palette.graphics.Palette$Builder$1) */
 public final class Palette$Builder$1 {
     /** Landroidx/palette/graphics/Palette$Builder; */
     public Object this$0;
@@ -37,7 +37,7 @@ public final class Palette$Builder$1 {
                     arg1 = caughtError;
                     o0 = "Palette";
                     o1 = "Exception thrown during async generate";
-                    api.io.sentry.android.core.w0.e(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, o1, arg1);
                     iA1 = 0;
                     arg1 = null;
                     return arg1;

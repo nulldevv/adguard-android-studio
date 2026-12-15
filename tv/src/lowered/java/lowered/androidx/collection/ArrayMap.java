@@ -1,6 +1,6 @@
 package lowered.androidx.collection;
 
-/** androidx.collection.ArrayMap */
+/** ArrayMap.java (androidx.collection.ArrayMap) */
 public final class ArrayMap {
     /** Landroidx/collection/MapCollections; */
     public Object mCollections;

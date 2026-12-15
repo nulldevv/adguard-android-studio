@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.filter;
 
-/** com.fasterxml.jackson.core.filter.TokenFilter$Inclusion */
+/** TokenFilter.java (com.fasterxml.jackson.core.filter.TokenFilter$Inclusion) */
 public final class TokenFilter$Inclusion {
     /** [Lcom/fasterxml/jackson/core/filter/TokenFilter$Inclusion; */
     public static Object[] $VALUES;

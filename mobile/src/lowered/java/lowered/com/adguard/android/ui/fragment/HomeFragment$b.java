@@ -1,10 +1,10 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$b */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$b) */
 public final class HomeFragment$b {
-    public int g;
+    public int size;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object h;
+    public Object openStories;
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object i;
 
@@ -13,7 +13,7 @@ public final class HomeFragment$b {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i4 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "openStories";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.com.adguard.android.ui.fragment.HomeFragment$b) self).i = arg1;
         i2 = api.e.g.T2;
         o3 = api.com.adguard.android.ui.fragment.HomeFragment$b$a.$allocate();
@@ -28,9 +28,9 @@ public final class HomeFragment$b {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.HomeFragment$b) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.HomeFragment$b) self).h = arg3;
+        ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.HomeFragment$b) self).size = arg2;
+        ((api.com.adguard.android.ui.fragment.HomeFragment$b) self).openStories = arg3;
         return;
     }
 }

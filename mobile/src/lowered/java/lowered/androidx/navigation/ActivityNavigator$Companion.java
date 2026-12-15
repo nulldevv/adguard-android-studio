@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.ActivityNavigator$Companion */
+/** ActivityNavigator.kt (androidx.navigation.ActivityNavigator$Companion) */
 public final class ActivityNavigator$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class ActivityNavigator$Companion {
     }
 
     /** applyPopAnimationsToPendingTransition(Landroid/app/Activity;)V */
-    public static void applyPopAnimationsToPendingTransition(Object self, Object arg1) throws Throwable {
+    public static void applyPopAnimationsToPendingTransition(Object self, Object activity) throws Throwable {
         Object o0 = null, o1 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -24,8 +24,8 @@ public final class ActivityNavigator$Companion {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.android.app.Activity) arg1).getIntent();
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
+                    o0 = ((api.android.app.Activity) activity).getIntent();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -53,7 +53,7 @@ public final class ActivityNavigator$Companion {
                 case 9:
                     i0 = i3;
                 case 10:
-                    ((api.android.app.Activity) arg1).overridePendingTransition(i1, i0);
+                    ((api.android.app.Activity) activity).overridePendingTransition(i1, i0);
                 case 11:
                     return;
             }

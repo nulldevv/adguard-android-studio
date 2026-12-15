@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.elevation;
 
-/** com.google.android.material.elevation.SurfaceColors */
+/** SurfaceColors.java (com.google.android.material.elevation.SurfaceColors) */
 public final class SurfaceColors {
     /** [Lcom/google/android/material/elevation/SurfaceColors; */
     public static Object[] $VALUES;

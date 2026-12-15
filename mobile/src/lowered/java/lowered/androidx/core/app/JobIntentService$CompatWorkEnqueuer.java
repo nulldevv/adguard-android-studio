@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.JobIntentService$CompatWorkEnqueuer */
+/** JobIntentService.java (androidx.core.app.JobIntentService$CompatWorkEnqueuer) */
 public final class JobIntentService$CompatWorkEnqueuer {
     /** Landroid/content/Context; */
     public Object mContext;

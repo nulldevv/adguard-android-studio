@@ -5,7 +5,7 @@ public final class q {
 
     /** A(Ljava/util/List;)V */
     public static void A(Object arg1) throws Throwable {
-        api.f7.w.A(arg1);
+        api.f7.MutableCollectionsJVM.A(arg1);
         return;
     }
 
@@ -17,7 +17,7 @@ public final class q {
 
     /** B(Ljava/util/List;Ljava/util/Comparator;)V */
     public static void B(Object arg1, Object arg2) throws Throwable {
-        api.f7.w.B(arg1, arg2);
+        api.f7.MutableCollectionsJVM.B(arg1, arg2);
         return;
     }
 
@@ -30,7 +30,7 @@ public final class q {
     /** C(Ljava/util/Collection;Ljava/lang/Iterable;)Z */
     public static int C(Object arg1, Object arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.x.C(arg1, arg2);
+        iA0 = api.f7.MutableCollections.C(arg1, arg2);
         return iA0;
     }
 
@@ -43,7 +43,7 @@ public final class q {
     /** D(Ljava/util/Collection;[Ljava/lang/Object;)Z */
     public static int D(Object arg1, Object arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.x.D(arg1, arg2);
+        iA0 = api.f7.MutableCollections.D(arg1, arg2);
         return iA0;
     }
 
@@ -74,7 +74,7 @@ public final class q {
     /** H(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)Z */
     public static int H(Object arg1, Object arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.x.H(arg1, arg2);
+        iA0 = api.f7.MutableCollections.H(arg1, arg2);
         return iA0;
     }
 
@@ -87,7 +87,7 @@ public final class q {
     /** I(Ljava/util/List;Lkotlin/jvm/functions/Function1;)Z */
     public static int I(Object arg1, Object arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.x.I(arg1, arg2);
+        iA0 = api.f7.MutableCollections.I(arg1, arg2);
         return iA0;
     }
 
@@ -99,7 +99,7 @@ public final class q {
 
     /** J(Ljava/util/List;)Ljava/lang/Object; */
     public static Object J(Object arg1) throws Throwable {
-        arg1 = api.f7.x.J(arg1);
+        arg1 = api.f7.MutableCollections.J(arg1);
         return arg1;
     }
 
@@ -111,7 +111,7 @@ public final class q {
 
     /** K(Ljava/util/List;)Ljava/lang/Object; */
     public static Object K(Object arg1) throws Throwable {
-        arg1 = api.f7.x.K(arg1);
+        arg1 = api.f7.MutableCollections.K(arg1);
         return arg1;
     }
 
@@ -123,7 +123,7 @@ public final class q {
 
     /** L(Ljava/util/List;)Ljava/lang/Object; */
     public static Object L(Object arg1) throws Throwable {
-        arg1 = api.f7.x.L(arg1);
+        arg1 = api.f7.MutableCollections.L(arg1);
         return arg1;
     }
 
@@ -135,7 +135,7 @@ public final class q {
 
     /** M(Ljava/util/List;)Ljava/lang/Object; */
     public static Object M(Object arg1) throws Throwable {
-        arg1 = api.f7.x.M(arg1);
+        arg1 = api.f7.MutableCollections.M(arg1);
         return arg1;
     }
 
@@ -148,7 +148,7 @@ public final class q {
     /** N(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)Z */
     public static int N(Object arg1, Object arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.x.N(arg1, arg2);
+        iA0 = api.f7.MutableCollections.N(arg1, arg2);
         return iA0;
     }
 
@@ -184,7 +184,7 @@ public final class q {
 
     /** S(Ljava/util/List;)Ljava/util/List; */
     public static Object S(Object arg1) throws Throwable {
-        arg1 = api.f7.y.S(arg1);
+        arg1 = api.f7.ReversedViews$y.S(arg1);
         return arg1;
     }
 
@@ -196,7 +196,7 @@ public final class q {
 
     /** T(Ljava/util/List;)Ljava/util/List; */
     public static Object T(Object arg1) throws Throwable {
-        arg1 = api.f7.y.T(arg1);
+        arg1 = api.f7.ReversedViews$y.T(arg1);
         return arg1;
     }
 
@@ -252,7 +252,7 @@ public final class q {
 
     /** a(Ljava/util/List;)Ljava/util/List; */
     public static Object a(Object arg1) throws Throwable {
-        arg1 = api.f7.r.a(arg1);
+        arg1 = api.f7.CollectionsJVM.a(arg1);
         return arg1;
     }
 
@@ -278,7 +278,7 @@ public final class q {
     /** c()Ljava/util/List; */
     public static Object c() throws Throwable {
         Object o0 = null;
-        o0 = api.f7.r.c();
+        o0 = api.f7.CollectionsJVM.c();
         return o0;
     }
 
@@ -297,7 +297,7 @@ public final class q {
     /** d(I)Ljava/util/List; */
     public static Object d(int arg1) throws Throwable {
         Object oA0 = null;
-        oA0 = api.f7.r.d(arg1);
+        oA0 = api.f7.CollectionsJVM.d(arg1);
         return oA0;
     }
 
@@ -315,7 +315,7 @@ public final class q {
 
     /** e(Ljava/lang/Object;)Ljava/util/List; */
     public static Object e(Object arg1) throws Throwable {
-        arg1 = api.f7.r.e(arg1);
+        arg1 = api.f7.CollectionsJVM.e(arg1);
         return arg1;
     }
 
@@ -333,7 +333,7 @@ public final class q {
 
     /** f(Ljava/lang/Iterable;)Ljava/util/List; */
     public static Object f(Object arg1) throws Throwable {
-        arg1 = api.f7.r.f(arg1);
+        arg1 = api.f7.CollectionsJVM.f(arg1);
         return arg1;
     }
 
@@ -346,7 +346,7 @@ public final class q {
     /** g(I[Ljava/lang/Object;)[Ljava/lang/Object; */
     public static Object g(int arg1, Object arg2) throws Throwable {
         Object oA0 = null;
-        oA0 = api.f7.r.g(arg1, arg2);
+        oA0 = api.f7.CollectionsJVM.g(arg1, arg2);
         return oA0;
     }
 
@@ -358,7 +358,7 @@ public final class q {
 
     /** h([Ljava/lang/Object;)Ljava/util/ArrayList; */
     public static Object h(Object arg1) throws Throwable {
-        arg1 = api.f7.s.h(arg1);
+        arg1 = api.f7.Collections$s.h(arg1);
         return arg1;
     }
 
@@ -383,7 +383,7 @@ public final class q {
     /** j(Ljava/util/List;IILkotlin/jvm/functions/Function1;)I */
     public static int j(Object arg1, int arg2, int arg3, Object arg4) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.s.j(arg1, arg2, arg3, arg4);
+        iA0 = api.f7.Collections$s.j(arg1, arg2, arg3, arg4);
         return iA0;
     }
 
@@ -396,7 +396,7 @@ public final class q {
     /** l(Ljava/util/List;Ljava/lang/Comparable;IIILjava/lang/Object;)I */
     public static int l(Object arg1, Object arg2, int arg3, int arg4, int arg5, Object arg6) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.s.l(arg1, arg2, arg3, arg4, arg5, arg6);
+        iA0 = api.f7.Collections$s.l(arg1, arg2, arg3, arg4, arg5, arg6);
         return iA0;
     }
 
@@ -409,7 +409,7 @@ public final class q {
     /** m()Ljava/util/List; */
     public static Object m() throws Throwable {
         Object o0 = null;
-        o0 = api.f7.s.m();
+        o0 = api.f7.Collections$s.m();
         return o0;
     }
 
@@ -421,7 +421,7 @@ public final class q {
 
     /** n(Ljava/util/Collection;)Lz7/h; */
     public static Object n(Object arg1) throws Throwable {
-        arg1 = api.f7.s.n(arg1);
+        arg1 = api.f7.Collections$s.getIndices(arg1);
         return arg1;
     }
 
@@ -434,7 +434,7 @@ public final class q {
     /** o(Ljava/util/List;)I */
     public static int o(Object arg1) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.s.o(arg1);
+        iA0 = api.f7.Collections$s.getLastIndex(arg1);
         return iA0;
     }
 
@@ -446,13 +446,13 @@ public final class q {
 
     /** p([Ljava/lang/Object;)Ljava/util/List; */
     public static Object p(Object arg1) throws Throwable {
-        arg1 = api.f7.s.p(arg1);
+        arg1 = api.f7.Collections$s.p(arg1);
         return arg1;
     }
 
     /** q(Ljava/lang/Object;)Ljava/util/List; */
     public static Object q(Object arg1) throws Throwable {
-        arg1 = api.f7.s.q(arg1);
+        arg1 = api.f7.Collections$s.q(arg1);
         return arg1;
     }
 
@@ -464,13 +464,13 @@ public final class q {
 
     /** r([Ljava/lang/Object;)Ljava/util/List; */
     public static Object r(Object arg1) throws Throwable {
-        arg1 = api.f7.s.r(arg1);
+        arg1 = api.f7.Collections$s.r(arg1);
         return arg1;
     }
 
     /** s([Ljava/lang/Object;)Ljava/util/List; */
     public static Object s(Object arg1) throws Throwable {
-        arg1 = api.f7.s.s(arg1);
+        arg1 = api.f7.Collections$s.s(arg1);
         return arg1;
     }
 
@@ -488,7 +488,7 @@ public final class q {
 
     /** v()V */
     public static void v() throws Throwable {
-        api.f7.s.v();
+        api.f7.Collections$s.v();
         return;
     }
 
@@ -500,7 +500,7 @@ public final class q {
 
     /** w()V */
     public static void w() throws Throwable {
-        api.f7.s.w();
+        api.f7.Collections$s.w();
         return;
     }
 
@@ -513,7 +513,7 @@ public final class q {
     /** x(Ljava/lang/Iterable;I)I */
     public static int x(Object arg1, int arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = api.f7.t.x(arg1, arg2);
+        iA0 = api.f7.Iterables$t.x(arg1, arg2);
         return iA0;
     }
 
@@ -531,7 +531,7 @@ public final class q {
 
     /** z(Ljava/lang/Iterable;)Ljava/util/List; */
     public static Object z(Object arg1) throws Throwable {
-        arg1 = api.f7.t.z(arg1);
+        arg1 = api.f7.Iterables$t.z(arg1);
         return arg1;
     }
 

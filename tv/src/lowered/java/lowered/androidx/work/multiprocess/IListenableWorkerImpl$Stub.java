@@ -1,6 +1,6 @@
 package lowered.androidx.work.multiprocess;
 
-/** androidx.work.multiprocess.IListenableWorkerImpl$Stub */
+/** IListenableWorkerImpl.java (androidx.work.multiprocess.IListenableWorkerImpl$Stub) */
 public final class IListenableWorkerImpl$Stub {
     public static final int TRANSACTION_interrupt = 2;
     public static final int TRANSACTION_startWork = 1;

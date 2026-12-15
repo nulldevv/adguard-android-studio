@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.io;
 
-/** com.fasterxml.jackson.core.io.MergedStream */
+/** MergedStream.java (com.fasterxml.jackson.core.io.MergedStream) */
 public final class MergedStream {
     /** [B */
     public byte[] _b;

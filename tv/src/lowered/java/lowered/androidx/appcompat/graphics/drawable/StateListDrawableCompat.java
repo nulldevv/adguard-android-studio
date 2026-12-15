@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.graphics.drawable;
 
-/** androidx.appcompat.graphics.drawable.StateListDrawableCompat */
+/** StateListDrawableCompat.java (androidx.appcompat.graphics.drawable.StateListDrawableCompat) */
 public final class StateListDrawableCompat {
     public static final boolean DEBUG = false;
     public static final String TAG = "StateListDrawableCompat";

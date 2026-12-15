@@ -1,6 +1,6 @@
 package lowered.androidx.core.text;
 
-/** androidx.core.text.ICUCompat */
+/** ICUCompat.java (androidx.core.text.ICUCompat) */
 public final class ICUCompat {
     public static final String TAG = "ICUCompat";
     /** Ljava/lang/reflect/Method; */
@@ -64,10 +64,10 @@ public final class ICUCompat {
                     o1 = caughtError;
                     block = 7; continue;
                 case 6:
-                    api.io.sentry.android.core.w0.h(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.h(o0, o1);
                     block = 8; continue;
                 case 7:
-                    api.io.sentry.android.core.w0.h(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.h(o0, o1);
                 case 8:
                     return arg1;
             }
@@ -118,10 +118,10 @@ public final class ICUCompat {
                     arg1 = caughtError;
                     block = 7; continue;
                 case 6:
-                    api.io.sentry.android.core.w0.h(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.h(o0, arg1);
                     block = 8; continue;
                 case 7:
-                    api.io.sentry.android.core.w0.h(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.h(o0, arg1);
                 case 8:
                     return o1;
             }

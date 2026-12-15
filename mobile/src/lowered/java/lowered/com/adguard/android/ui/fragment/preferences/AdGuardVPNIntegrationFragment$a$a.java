@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a */
+/** AdGuardVPNIntegrationFragment.kt (com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) */
 public final class AdGuardVPNIntegrationFragment$a$a {
     /** LI2/e$b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class AdGuardVPNIntegrationFragment$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).i = arg2;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -124,11 +124,11 @@ public final class AdGuardVPNIntegrationFragment$a$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     iA1 = api.e.e.D1;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) arg2).setActiveStartIcon(iA1);
                     iA1 = api.e.e.F1;
@@ -138,7 +138,7 @@ public final class AdGuardVPNIntegrationFragment$a$a {
                     iA1 = api.e.l.bh;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) arg2).setMiddleSummary(iA1);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).e;
-                    iA3 = (arg1 instanceof api.I2.e$b$c ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$c ? 1 : 0);
                     if (iA3 == 0) { block = 2; continue; }
                 case 1:
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).i;
@@ -147,17 +147,17 @@ public final class AdGuardVPNIntegrationFragment$a$a {
                     api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a.d(arg2, arg1, iA3);
                     block = 17; continue;
                 case 2:
-                    iA3 = (arg1 instanceof api.I2.e$b$e ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$e ? 1 : 0);
                     if (iA3 == 0) { block = 4; continue; }
                 case 3:
                     block = 7; continue;
                 case 4:
-                    iA3 = (arg1 instanceof api.I2.e$b$f ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$f ? 1 : 0);
                     if (iA3 == 0) { block = 6; continue; }
                 case 5:
                     block = 7; continue;
                 case 6:
-                    iA3 = (arg1 instanceof api.I2.e$b$d ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$d ? 1 : 0);
                     if (iA3 == 0) { block = 8; continue; }
                 case 7:
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).i;
@@ -165,35 +165,35 @@ public final class AdGuardVPNIntegrationFragment$a$a {
                     api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a.d(arg2, arg1, iA3);
                     block = 17; continue;
                 case 8:
-                    iA3 = (arg1 instanceof api.I2.e$b$a ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$a ? 1 : 0);
                     if (iA3 == 0) { block = 10; continue; }
                 case 9:
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).i;
                     api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a.c(arg2, arg1);
                     block = 17; continue;
                 case 10:
-                    iA3 = (arg1 instanceof api.I2.e$b$g ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$g ? 1 : 0);
                     if (iA3 == 0) { block = 12; continue; }
                 case 11:
                     api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a.e(arg2);
                     block = 17; continue;
                 case 12:
-                    iA3 = (arg1 instanceof api.I2.e$b$h ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$h ? 1 : 0);
                     if (iA3 == 0) { block = 14; continue; }
                 case 13:
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).i;
                     api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a.g(arg2, arg1);
                     block = 17; continue;
                 case 14:
-                    iA3 = (arg1 instanceof api.I2.e$b$i ? 1 : 0);
+                    iA3 = (arg1 instanceof api.I2.AdGuardVPNIntegrationViewModel$b$i ? 1 : 0);
                     if (iA3 == 0) { block = 16; continue; }
                 case 15:
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).i;
                     api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a.h(arg2, arg1);
                     block = 17; continue;
                 case 16:
-                    arg2 = api.I2.e$b$b.a;
-                    api.kotlin.jvm.internal.p.b(arg1, arg2);
+                    arg2 = api.I2.AdGuardVPNIntegrationViewModel$b$b.a;
+                    api.kotlin.jvm.internal.Intrinsics.b(arg1, arg2);
                 case 17:
                     return;
             }
@@ -202,11 +202,11 @@ public final class AdGuardVPNIntegrationFragment$a$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.preferences.AdGuardVPNIntegrationFragment$a$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

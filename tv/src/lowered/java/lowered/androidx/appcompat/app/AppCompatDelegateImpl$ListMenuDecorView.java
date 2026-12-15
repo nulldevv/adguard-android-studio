@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatDelegateImpl$ListMenuDecorView */
+/** AppCompatDelegateImpl.java (androidx.appcompat.app.AppCompatDelegateImpl$ListMenuDecorView) */
 public final class AppCompatDelegateImpl$ListMenuDecorView {
     /** Landroidx/appcompat/app/AppCompatDelegateImpl; */
     public Object this$0;

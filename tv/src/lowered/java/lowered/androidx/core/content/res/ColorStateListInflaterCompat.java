@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.res;
 
-/** androidx.core.content.res.ColorStateListInflaterCompat */
+/** ColorStateListInflaterCompat.java (androidx.core.content.res.ColorStateListInflaterCompat) */
 public final class ColorStateListInflaterCompat {
     /** Ljava/lang/ThreadLocal; */
     public static Object sTempTypedValue;
@@ -126,7 +126,7 @@ public final class ColorStateListInflaterCompat {
                     arg1 = caughtError;
                     oA1 = "CSLCompat";
                     arg3 = "Failed to inflate ColorStateList.";
-                    api.io.sentry.android.core.w0.e(oA1, arg3, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA1, arg3, arg1);
                     iA0 = 0;
                     arg1 = null;
                     return arg1;

@@ -1,6 +1,6 @@
 package lowered.P7;
 
-/** P7.p */
+/** modifierChecks.kt (P7.p) */
 public final class p {
     /** LP7/p; */
     public static Object a;
@@ -16,7 +16,7 @@ public final class p {
         api.P7.p.a = o0;
         o1 = api.P7.h.$allocate();
         o7 = o1;
-        o2 = api.P7.q.k;
+        o2 = api.P7.OperatorNameConventions.k;
         o0 = api.P7.k$b.b;
         o3 = api.P7.t$a.$allocate();
         i15 = 1;
@@ -37,7 +37,7 @@ public final class p {
         ((api.P7.h) o1).$init(o2, o3, o4, i5, o6);
         o1 = api.P7.h.$allocate();
         o8 = o1;
-        o2 = api.P7.q.l;
+        o2 = api.P7.OperatorNameConventions.l;
         o3 = api.P7.t$a.$allocate();
         ((api.P7.t$a) o3).$init(i14);
         o4 = new api.P7.f[i14];
@@ -47,7 +47,7 @@ public final class p {
         ((api.P7.h) o1).$init$3(o2, o4, o3);
         o16 = api.P7.h.$allocate();
         o9 = o16;
-        o17 = api.P7.q.b;
+        o17 = api.P7.OperatorNameConventions.b;
         o1 = api.P7.m.a;
         o2 = api.P7.t$a.$allocate();
         ((api.P7.t$a) o2).$init(i14);
@@ -68,7 +68,7 @@ public final class p {
         ((api.P7.h) o16).$init(o17, o18, o19, i20, o21);
         o27 = api.P7.h.$allocate();
         o10 = o27;
-        o28 = api.P7.q.c;
+        o28 = api.P7.OperatorNameConventions.c;
         o5 = api.P7.t$a.$allocate();
         ((api.P7.t$a) o5).$init(i2);
         o6 = new api.P7.f[i4];
@@ -85,7 +85,7 @@ public final class p {
         ((api.P7.h) o27).$init(o28, o29, o30, i31, o32);
         o16 = api.P7.h.$allocate();
         o11 = o16;
-        o17 = api.P7.q.d;
+        o17 = api.P7.OperatorNameConventions.d;
         o5 = api.P7.t$b.$allocate();
         ((api.P7.t$b) o5).$init(i14);
         o6 = new api.P7.f[i4];
@@ -97,14 +97,14 @@ public final class p {
         ((api.P7.h) o16).$init(o17, o18, o19, i20, o21);
         o27 = api.P7.h.$allocate();
         o12 = o27;
-        o28 = api.P7.q.i;
+        o28 = api.P7.OperatorNameConventions.i;
         o3 = new api.P7.f[i15];
         ((Object[]) o3)[i26] = o0;
         o29 = o3;
         ((api.P7.h) o27).$init(o28, o29, o30, i31, o32);
         o16 = api.P7.h.$allocate();
         o13 = o16;
-        o17 = api.P7.q.h;
+        o17 = api.P7.OperatorNameConventions.h;
         o3 = api.P7.t$d.b;
         o5 = api.P7.r$a.d;
         o6 = new api.P7.f[i4];
@@ -117,7 +117,7 @@ public final class p {
         o27 = api.P7.h.$allocate();
         i6 = i14;
         o14 = o27;
-        o28 = api.P7.q.j;
+        o28 = api.P7.OperatorNameConventions.j;
         o33 = api.P7.t$c.b;
         o4 = new api.P7.f[i6];
         ((Object[]) o4)[i26] = o0;
@@ -127,7 +127,7 @@ public final class p {
         o16 = api.P7.h.$allocate();
         i4 = i15;
         o15 = o16;
-        o17 = api.P7.q.m;
+        o17 = api.P7.OperatorNameConventions.m;
         o2 = new api.P7.f[i6];
         ((Object[]) o2)[i26] = o0;
         ((Object[]) o2)[i4] = o33;
@@ -135,7 +135,7 @@ public final class p {
         ((api.P7.h) o16).$init(o17, o18, o19, i20, o21);
         o34 = api.P7.h.$allocate();
         o16 = o34;
-        o35 = api.P7.q.n;
+        o35 = api.P7.OperatorNameConventions.n;
         i2 = 3;
         o6 = new api.P7.f[i2];
         ((Object[]) o6)[i26] = o0;
@@ -151,7 +151,7 @@ public final class p {
         ((api.P7.h) o34).$init(o35, o36, o37, i38, o39);
         o18 = api.P7.h.$allocate();
         o17 = o18;
-        o19 = api.P7.q.I;
+        o19 = api.P7.OperatorNameConventions.I;
         i2 = 3;
         o5 = new api.P7.f[i2];
         ((Object[]) o5)[i26] = o0;
@@ -165,7 +165,7 @@ public final class p {
         ((api.P7.h) o18).$init(o19, o20, o21, i22, o23);
         o34 = api.P7.h.$allocate();
         o18 = o34;
-        o35 = api.P7.q.J;
+        o35 = api.P7.OperatorNameConventions.J;
         i2 = 3;
         o5 = new api.P7.f[i2];
         ((Object[]) o5)[i26] = o0;
@@ -176,7 +176,7 @@ public final class p {
         ((api.P7.h) o34).$init(o35, o36, o37, i38, o39);
         o2 = api.P7.h.$allocate();
         o19 = o2;
-        o5 = api.P7.q.e;
+        o5 = api.P7.OperatorNameConventions.e;
         o6 = new api.P7.f[i4];
         o20 = api.P7.k$a.b;
         ((Object[]) o6)[i26] = o20;
@@ -184,7 +184,7 @@ public final class p {
         ((api.P7.h) o2).$init$3(o5, o6, o4);
         o34 = api.P7.h.$allocate();
         o20 = o34;
-        o35 = api.P7.q.g;
+        o35 = api.P7.OperatorNameConventions.g;
         i2 = 4;
         o4 = new api.P7.f[i2];
         ((Object[]) o4)[i26] = o0;
@@ -199,7 +199,7 @@ public final class p {
         ((api.P7.h) o34).$init(o35, o36, o37, i38, o39);
         o40 = api.P7.h.$allocate();
         o21 = o40;
-        o41 = api.P7.q.S;
+        o41 = api.P7.OperatorNameConventions.S;
         i2 = 3;
         o4 = new api.P7.f[i2];
         ((Object[]) o4)[i26] = o0;
@@ -216,7 +216,7 @@ public final class p {
         ((api.P7.h) o40).$init$2(o41, o42, o43, i44, o45);
         o34 = api.P7.h.$allocate();
         o22 = o34;
-        o35 = api.P7.q.R;
+        o35 = api.P7.OperatorNameConventions.R;
         i2 = 2;
         o4 = new api.P7.f[i2];
         ((Object[]) o4)[i26] = o0;
@@ -226,9 +226,9 @@ public final class p {
         ((api.P7.h) o34).$init$2(o35, o36, o37, i38, o39);
         o2 = api.P7.h.$allocate();
         o23 = o2;
-        o4 = api.P7.q.x;
-        o5 = api.P7.q.y;
-        o4 = new api.q7.f[] {(api.q7.f) o4, (api.q7.f) o5};
+        o4 = api.P7.OperatorNameConventions.x;
+        o5 = api.P7.OperatorNameConventions.y;
+        o4 = new api.q7.Name[] {(api.q7.Name) o4, (api.q7.Name) o5};
         o4 = api.n6.q.p(o4);
         i5 = 1;
         o6 = new api.P7.f[i5];
@@ -237,7 +237,7 @@ public final class p {
         ((api.P7.h) o2).$init$2(o4, o6, o5);
         o34 = api.P7.h.$allocate();
         o24 = o34;
-        o35 = api.P7.q.V;
+        o35 = api.P7.OperatorNameConventions.V;
         i2 = 4;
         o2 = new api.P7.f[i2];
         ((Object[]) o2)[i26] = o0;
@@ -252,7 +252,7 @@ public final class p {
         ((api.P7.h) o34).$init$2(o35, o36, o37, i38, o39);
         o40 = api.P7.h.$allocate();
         o25 = o40;
-        o41 = api.P7.q.p;
+        o41 = api.P7.OperatorNameConventions.p;
         i1 = 2;
         o1 = new api.P7.f[i1];
         ((Object[]) o1)[i26] = o0;
@@ -294,34 +294,34 @@ public final class p {
         for (;;) {
             switch (block) {
                 case 0:
-                    arg2 = ((api.R6.Y) arg2).getValue();
+                    arg2 = ((api.R6.ReceiverParameterDescriptor) arg2).getValue();
                     o0 = "getValue(...)";
-                    api.kotlin.jvm.internal.p.e(arg2, o0);
-                    i0 = (arg2 instanceof api.C7.e ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg2, o0);
+                    i0 = (arg2 instanceof api.C7.ImplicitClassReceiver$e ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    arg2 = bridge.Runtime.cast(arg2, api.C7.e.class);
-                    arg2 = ((api.C7.e) arg2).p();
-                    i0 = ((api.R6.D) arg2).I();
+                    arg2 = bridge.Runtime.cast(arg2, api.C7.ImplicitClassReceiver$e.class);
+                    arg2 = ((api.C7.ImplicitClassReceiver$e) arg2).p();
+                    i0 = ((api.R6.MemberDescriptor) arg2).I();
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = api.y7.c.k(arg2);
+                    o0 = api.y7.DescriptorUtils.k(arg2);
                     if (o0 != null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    arg2 = api.y7.c.p(arg2);
+                    arg2 = api.y7.DescriptorUtils.p(arg2);
                     arg2 = api.R6.x.b(arg2, o0);
-                    i0 = (arg2 instanceof api.R6.f0 ? 1 : 0);
+                    i0 = (arg2 instanceof api.R6.TypeAliasDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 7:
-                    arg2 = bridge.Runtime.cast(arg2, api.R6.f0.class);
+                    arg2 = bridge.Runtime.cast(arg2, api.R6.TypeAliasDescriptor.class);
                     block = 9; continue;
                 case 8:
                     iA2 = 0;
@@ -331,11 +331,11 @@ public final class p {
                 case 10:
                     return i1;
                 case 11:
-                    arg1 = ((api.R6.a) arg1).getReturnType();
+                    arg1 = ((api.R6.CallableDescriptor) arg1).getReturnType();
                     if (arg1 == null) { block = 13; continue; }
                 case 12:
-                    arg2 = ((api.R6.f0) arg2).T();
-                    iA1 = api.N7.a.r(arg1, arg2);
+                    arg2 = ((api.R6.TypeAliasDescriptor) arg2).T();
+                    iA1 = api.N7.TypeUtils.r(arg1, arg2);
                     return iA1;
                 case 13:
                     return i1;

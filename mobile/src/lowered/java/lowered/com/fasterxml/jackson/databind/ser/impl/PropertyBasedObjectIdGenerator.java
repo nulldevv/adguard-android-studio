@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.PropertyBasedObjectIdGenerator */
+/** PropertyBasedObjectIdGenerator.java (com.fasterxml.jackson.databind.ser.impl.PropertyBasedObjectIdGenerator) */
 public final class PropertyBasedObjectIdGenerator {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/ser/BeanPropertyWriter; */

@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.EmbeddingTranslatingCallback */
+/** EmbeddingTranslatingCallback.kt (androidx.window.embedding.EmbeddingTranslatingCallback) */
 public final class EmbeddingTranslatingCallback {
     /** Landroidx/window/embedding/EmbeddingAdapter; */
     public Object adapter;
@@ -8,15 +8,15 @@ public final class EmbeddingTranslatingCallback {
     public Object callback;
 
     /** <init>(Landroidx/window/embedding/EmbeddingInterfaceCompat$EmbeddingCallbackInterface;Landroidx/window/embedding/EmbeddingAdapter;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object callback, Object adapter) throws Throwable {
         Object o0 = null;
         o0 = "callback";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(callback, o0);
         o0 = "adapter";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(adapter, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.window.embedding.EmbeddingTranslatingCallback) self).callback = arg1;
-        ((api.androidx.window.embedding.EmbeddingTranslatingCallback) self).adapter = arg2;
+        ((api.androidx.window.embedding.EmbeddingTranslatingCallback) self).callback = callback;
+        ((api.androidx.window.embedding.EmbeddingTranslatingCallback) self).adapter = adapter;
         return;
     }
 
@@ -28,14 +28,14 @@ public final class EmbeddingTranslatingCallback {
     }
 
     /** accept(Ljava/util/List;)V */
-    public static void accept$2(Object self, Object arg1) throws Throwable {
+    public static void accept2(Object self, Object splitInfoList) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "splitInfoList";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(splitInfoList, o0);
         o0 = ((api.androidx.window.embedding.EmbeddingTranslatingCallback) self).callback;
         o1 = ((api.androidx.window.embedding.EmbeddingTranslatingCallback) self).adapter;
-        arg1 = ((api.androidx.window.embedding.EmbeddingAdapter) o1).translate$3(arg1);
-        ((api.androidx.window.embedding.EmbeddingInterfaceCompat$EmbeddingCallbackInterface) o0).onSplitInfoChanged(arg1);
+        splitInfoList = ((api.androidx.window.embedding.EmbeddingAdapter) o1).translate3(splitInfoList);
+        ((api.androidx.window.embedding.EmbeddingInterfaceCompat$EmbeddingCallbackInterface) o0).onSplitInfoChanged(splitInfoList);
         return;
     }
 }

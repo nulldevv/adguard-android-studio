@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ScrollingTabContainerView */
+/** ScrollingTabContainerView.java (androidx.appcompat.widget.ScrollingTabContainerView) */
 public final class ScrollingTabContainerView {
     public static final int FADE_DURATION = 200;
     public static final String TAG = "ScrollingTabContainerView";

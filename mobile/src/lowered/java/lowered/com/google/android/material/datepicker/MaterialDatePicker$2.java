@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.MaterialDatePicker$2 */
+/** MaterialDatePicker.java (com.google.android.material.datepicker.MaterialDatePicker$2) */
 public final class MaterialDatePicker$2 {
     /** Lcom/google/android/material/datepicker/MaterialDatePicker; */
     public Object this$0;

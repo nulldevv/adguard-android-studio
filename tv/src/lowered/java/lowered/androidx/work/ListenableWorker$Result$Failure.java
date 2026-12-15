@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.ListenableWorker$Result$Failure */
+/** ListenableWorker.java (androidx.work.ListenableWorker$Result$Failure) */
 public final class ListenableWorker$Result$Failure {
     /** Landroidx/work/Data; */
     public Object mOutputData;

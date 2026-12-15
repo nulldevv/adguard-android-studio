@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.TypeDeserializerBase */
+/** TypeDeserializerBase.java (com.fasterxml.jackson.databind.jsontype.impl.TypeDeserializerBase) */
 public abstract class TypeDeserializerBase {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/JavaType; */

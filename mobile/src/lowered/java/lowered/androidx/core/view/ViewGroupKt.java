@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.ViewGroupKt */
+/** ViewGroup.kt (androidx.core.view.ViewGroupKt) */
 public final class ViewGroupKt {
 
     /** contains(Landroid/view/ViewGroup;Landroid/view/View;)Z */

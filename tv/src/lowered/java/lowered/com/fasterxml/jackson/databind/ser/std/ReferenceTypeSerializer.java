@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.ReferenceTypeSerializer */
+/** ReferenceTypeSerializer.java (com.fasterxml.jackson.databind.ser.std.ReferenceTypeSerializer) */
 public abstract class ReferenceTypeSerializer {
     /** Ljava/lang/Object; */
     public static Object MARKER_FOR_EMPTY;

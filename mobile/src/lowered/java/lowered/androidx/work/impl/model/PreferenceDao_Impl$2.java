@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.PreferenceDao_Impl$2 */
+/** PreferenceDao_Impl.java (androidx.work.impl.model.PreferenceDao_Impl$2) */
 public final class PreferenceDao_Impl$2 {
     /** Landroidx/work/impl/model/PreferenceDao_Impl; */
     public Object this$0;
@@ -25,14 +25,14 @@ public final class PreferenceDao_Impl$2 {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o2 = "db";
                     o3 = "androidx.work.impl.model.PreferenceDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o2, o3);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o2, o3);
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -98,17 +98,17 @@ public final class PreferenceDao_Impl$2 {
                     ((api.android.database.Cursor) o2).close();
                     if (o0 == null) { block = 13; continue; }
                 case 12:
-                    o2 = api.io.sentry.P2.OK;
-                    ((api.io.sentry.a0) o0).h(o2);
+                    o2 = api.io.sentry.SpanStatus.OK;
+                    ((api.io.sentry.ISpan) o0).h(o2);
                 case 13:
                     return o1;
                 case 14:
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     try {
-                        o3 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o3);
-                        ((api.io.sentry.a0) o0).g(o1);
+                        o3 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o3);
+                        ((api.io.sentry.ISpan) o0).g(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
@@ -124,7 +124,7 @@ public final class PreferenceDao_Impl$2 {
                     ((api.android.database.Cursor) o2).close();
                     if (o0 == null) { block = 19; continue; }
                 case 18:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 19:
                     throw (Throwable) o1;
             }

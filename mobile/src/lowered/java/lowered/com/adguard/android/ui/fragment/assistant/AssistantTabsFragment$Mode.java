@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.assistant;
 
-/** com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode */
+/** AssistantTabsFragment.kt (com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode) */
 public final class AssistantTabsFragment$Mode {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -41,7 +41,7 @@ public final class AssistantTabsFragment$Mode {
         api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.Website = o0;
         o0 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.$values();
         api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode.$ENTRIES = o0;
         o0 = api.com.adguard.android.ui.fragment.assistant.AssistantTabsFragment$Mode$Companion.$allocate();
         i1 = 0;

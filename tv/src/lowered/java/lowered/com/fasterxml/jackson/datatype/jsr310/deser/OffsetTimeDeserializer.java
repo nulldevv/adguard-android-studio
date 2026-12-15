@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.OffsetTimeDeserializer */
+/** OffsetTimeDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.OffsetTimeDeserializer) */
 public final class OffsetTimeDeserializer {
     /** Lcom/fasterxml/jackson/datatype/jsr310/deser/OffsetTimeDeserializer; */
     public static Object INSTANCE;

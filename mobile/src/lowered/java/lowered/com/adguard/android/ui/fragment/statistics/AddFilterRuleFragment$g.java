@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g */
+/** AddFilterRuleFragment.kt (com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) */
 public final class AddFilterRuleFragment$g {
     /** Lcom/adguard/android/ui/fragment/statistics/AddFilterRuleFragment; */
     public Object e;
@@ -16,7 +16,7 @@ public final class AddFilterRuleFragment$g {
         ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -33,8 +33,8 @@ public final class AddFilterRuleFragment$g {
                     o1 = null;
                     i2 = 1;
                     o3 = "configuration";
-                    api.kotlin.jvm.internal.p.g(arg1, o3);
-                    o3 = ((api.I2.f$a) arg1).g();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o3);
+                    o3 = ((api.I2.AddFilterRuleViewModel$a) arg1).getRuleType();
                     if (o3 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -45,7 +45,7 @@ public final class AddFilterRuleFragment$g {
                 case 3:
                     block = 8; continue;
                 case 4:
-                    o5 = ((api.I2.f$a) arg1).d();
+                    o5 = ((api.I2.AddFilterRuleViewModel$a) arg1).getErrorType();
                     if (o5 != null) { block = 6; continue; }
                 case 5:
                     i5 = i2;
@@ -55,8 +55,8 @@ public final class AddFilterRuleFragment$g {
                 case 7:
                     ((api.android.view.View) o4).setEnabled(i5);
                 case 8:
-                    o4 = ((api.I2.f$a) arg1).f();
-                    o4 = ((api.C5.a) o4).a();
+                    o4 = ((api.I2.AddFilterRuleViewModel$a) arg1).getRuleTextHolder();
+                    o4 = ((api.C5.Holder) o4).a();
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
                     o5 = ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).e;
                     o5 = api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment.E(o5);
@@ -74,7 +74,7 @@ public final class AddFilterRuleFragment$g {
                     i5 = 0;
                     o5 = null;
                 case 13:
-                    i5 = api.kotlin.jvm.internal.p.b(o5, o4);
+                    i5 = api.kotlin.jvm.internal.Intrinsics.b(o5, o4);
                     if (i5 != 0) { block = 23; continue; }
                 case 14:
                     o5 = ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).e;
@@ -109,7 +109,7 @@ public final class AddFilterRuleFragment$g {
                     o5 = api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment.D(o5);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) o4).k(o5);
                 case 23:
-                    o4 = ((api.I2.f$a) arg1).d();
+                    o4 = ((api.I2.AddFilterRuleViewModel$a) arg1).getErrorType();
                     i5 = -1;
                     if (o4 != null) { block = 25; continue; }
                 case 24:
@@ -163,12 +163,12 @@ public final class AddFilterRuleFragment$g {
                 case 39:
                     o4 = ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).e;
                     o4 = api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment.B(o4);
-                    ((api.C5.c) o4).b(arg1);
+                    ((api.C5.WeakHolder) o4).b(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).e;
                     arg1 = api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment.G(arg1);
                     if (arg1 == null) { block = 41; continue; }
                 case 40:
-                    ((api.N4.Q) arg1).a();
+                    ((api.N4.RecyclerAssistant) arg1).a();
                     return;
                 case 41:
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).e;
@@ -185,8 +185,8 @@ public final class AddFilterRuleFragment$g {
                     i3 = api.e.l.A0;
                     block = 47; continue;
                 case 45:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 46:
                     i3 = api.e.l.B0;
@@ -197,10 +197,10 @@ public final class AddFilterRuleFragment$g {
                     o3 = api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment.B(arg1);
                     o4 = ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).i;
                     o5 = "$recycler";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     o3 = api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment.K(arg1, o3, o4);
                     api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment.J(arg1, o3);
-                    o4 = api.h5.a.a;
+                    o4 = api.h5.Animation.a;
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).j;
                     o5 = new api.android.view.View[i2];
                     ((Object[]) o5)[i1] = arg1;
@@ -220,7 +220,7 @@ public final class AddFilterRuleFragment$g {
                     o8 = null;
                     i9 = 0;
                     o9 = null;
-                    api.h5.a.r(o4, o5, i6, o7, i8, o9, i10, o11);
+                    api.h5.Animation.r(o4, o5, i6, o7, i8, o9, i10, o11);
                     return;
             }
         }
@@ -228,9 +228,9 @@ public final class AddFilterRuleFragment$g {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.I2.f$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.I2.AddFilterRuleViewModel$a.class);
         ((api.com.adguard.android.ui.fragment.statistics.AddFilterRuleFragment$g) self).a(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

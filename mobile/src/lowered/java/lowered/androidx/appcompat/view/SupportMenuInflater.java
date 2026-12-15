@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view;
 
-/** androidx.appcompat.view.SupportMenuInflater */
+/** SupportMenuInflater.java (androidx.appcompat.view.SupportMenuInflater) */
 public final class SupportMenuInflater {
     /** [Ljava/lang/Class; */
     public static Object[] ACTION_PROVIDER_CONSTRUCTOR_SIGNATURE;

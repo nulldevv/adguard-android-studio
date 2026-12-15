@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a */
+/** SystemEventsBreadcrumbsIntegration.java (io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) */
 public final class SystemEventsBreadcrumbsIntegration$a {
     /** Lio/sentry/O; */
     public Object a;
@@ -15,12 +15,12 @@ public final class SystemEventsBreadcrumbsIntegration$a {
         int i4 = 0;
         long l2 = 0L;
         ((api.android.content.BroadcastReceiver) self).$init();
-        o0 = api.io.sentry.android.core.internal.util.g.$allocate();
-        o1 = api.io.sentry.android.core.internal.util.b.b();
+        o0 = api.io.sentry.android.core.internal.util.Debouncer.$allocate();
+        o1 = api.io.sentry.android.core.internal.util.AndroidCurrentDateProvider.b();
         l2 = 60000L;
         i4 = 0;
         o4 = null;
-        ((api.io.sentry.android.core.internal.util.g) o0).$init(o1, l2, i4);
+        ((api.io.sentry.android.core.internal.util.Debouncer) o0).$init(o1, l2, i4);
         ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).c = o0;
         ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).a = arg1;
         ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).b = arg2;
@@ -42,33 +42,33 @@ public final class SystemEventsBreadcrumbsIntegration$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.e.$allocate();
-                    ((api.io.sentry.e) o0).$init(arg1);
+                    o0 = api.io.sentry.Breadcrumb.$allocate();
+                    ((api.io.sentry.Breadcrumb) o0).$init(arg1);
                     oA1 = "system";
-                    ((api.io.sentry.e) o0).q(oA1);
+                    ((api.io.sentry.Breadcrumb) o0).q(oA1);
                     oA1 = "device.event";
-                    ((api.io.sentry.e) o0).m(oA1);
-                    oA1 = api.io.sentry.util.v.e(arg3);
+                    ((api.io.sentry.Breadcrumb) o0).m(oA1);
+                    oA1 = api.io.sentry.util.StringUtils.e(arg3);
                     if (oA1 == null) { block = 2; continue; }
                 case 1:
                     oA2 = "action";
-                    ((api.io.sentry.e) o0).n(oA2, oA1);
+                    ((api.io.sentry.Breadcrumb) o0).n(oA2, oA1);
                 case 2:
                     if (arg4 == 0) { block = 7; continue; }
                 case 3:
                     oA1 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).b;
-                    oA1 = api.io.sentry.android.core.a0.c(arg2, oA1);
+                    oA1 = api.io.sentry.android.core.DeviceInfoUtil.c(arg2, oA1);
                     if (oA1 == null) { block = 5; continue; }
                 case 4:
                     oA2 = "level";
-                    ((api.io.sentry.e) o0).n(oA2, oA1);
+                    ((api.io.sentry.Breadcrumb) o0).n(oA2, oA1);
                 case 5:
                     oA1 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).b;
-                    oA1 = api.io.sentry.android.core.a0.r(arg2, oA1);
+                    oA1 = api.io.sentry.android.core.DeviceInfoUtil.r(arg2, oA1);
                     if (oA1 == null) { block = 17; continue; }
                 case 6:
                     oA2 = "charging";
-                    ((api.io.sentry.e) o0).n(oA2, oA1);
+                    ((api.io.sentry.Breadcrumb) o0).n(oA2, oA1);
                     block = 17; continue;
                 case 7:
                     oA1 = ((api.android.content.Intent) arg2).getExtras();
@@ -108,18 +108,18 @@ public final class SystemEventsBreadcrumbsIntegration$a {
                 case 15:
                     o1 = caughtError;
                     o2 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).b;
-                    o2 = ((api.io.sentry.q2) o2).getLogger();
-                    o3 = api.io.sentry.h2.ERROR;
+                    o2 = ((api.io.sentry.SentryOptions) o2).getLogger();
+                    o3 = api.io.sentry.SentryLevel.ERROR;
                     o4 = "%s key of the %s action threw an error.";
                     oA5 = new api.java.lang.Object[] {(api.java.lang.Object) oA5, (api.java.lang.Object) arg3};
                     ((api.io.sentry.ILogger) o2).a(o3, o1, o4, oA5);
                     block = 10; continue;
                 case 16:
                     oA1 = "extras";
-                    ((api.io.sentry.e) o0).n(oA1, oA2);
+                    ((api.io.sentry.Breadcrumb) o0).n(oA1, oA2);
                 case 17:
-                    oA1 = api.io.sentry.h2.INFO;
-                    ((api.io.sentry.e) o0).o(oA1);
+                    oA1 = api.io.sentry.SentryLevel.INFO;
+                    ((api.io.sentry.Breadcrumb) o0).o(oA1);
                     return o0;
             }
         }
@@ -129,12 +129,12 @@ public final class SystemEventsBreadcrumbsIntegration$a {
     public static void c(Object self, long arg1, Object arg2, Object arg3, int arg4) throws Throwable {
         Object oA1 = null, oA2 = null;
         oA1 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).b(arg1, arg2, arg3, arg4);
-        oA2 = api.io.sentry.C.$allocate();
-        ((api.io.sentry.C) oA2).$init();
+        oA2 = api.io.sentry.Hint.$allocate();
+        ((api.io.sentry.Hint) oA2).$init();
         arg3 = "android:intent";
-        ((api.io.sentry.C) oA2).k(arg3, arg2);
+        ((api.io.sentry.Hint) oA2).k(arg3, arg2);
         arg2 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).a;
-        ((api.io.sentry.O) arg2).h(oA1, oA2);
+        ((api.io.sentry.IHub) arg2).h(oA1, oA2);
         return;
     }
 
@@ -154,7 +154,7 @@ public final class SystemEventsBreadcrumbsIntegration$a {
                     if (i6 == 0) { block = 3; continue; }
                 case 1:
                     arg1 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).c;
-                    iA1 = ((api.io.sentry.android.core.internal.util.g) arg1).a();
+                    iA1 = ((api.io.sentry.android.core.internal.util.Debouncer) arg1).a();
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     return;
@@ -163,13 +163,13 @@ public final class SystemEventsBreadcrumbsIntegration$a {
                 case 4:
                     try {
                         arg1 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).b;
-                        arg1 = ((api.io.sentry.q2) arg1).getExecutorService();
+                        arg1 = ((api.io.sentry.SentryOptions) arg1).getExecutorService();
                         o7 = api.io.sentry.android.core.B0.$allocate();
                         o0 = o7;
                         o1 = self;
                         o4 = arg2;
                         ((api.io.sentry.android.core.B0) o0).$init(o1, l2, o4, o5, i6);
-                        ((api.io.sentry.Y) arg1).submit(o7);
+                        ((api.io.sentry.ISentryExecutorService) arg1).submit(o7);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -179,8 +179,8 @@ public final class SystemEventsBreadcrumbsIntegration$a {
                 case 6:
                     arg1 = caughtError;
                     arg2 = ((api.io.sentry.android.core.SystemEventsBreadcrumbsIntegration$a) self).b;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    o0 = api.io.sentry.h2.ERROR;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    o0 = api.io.sentry.SentryLevel.ERROR;
                     i1 = 0;
                     o1 = null;
                     o1 = new api.java.lang.Object[i1];

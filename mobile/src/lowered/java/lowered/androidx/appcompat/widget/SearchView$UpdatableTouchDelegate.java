@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.SearchView$UpdatableTouchDelegate */
+/** SearchView.java (androidx.appcompat.widget.SearchView$UpdatableTouchDelegate) */
 public final class SearchView$UpdatableTouchDelegate {
     /** Landroid/graphics/Rect; */
     public Object mActualBounds;

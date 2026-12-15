@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDeepLink */
+/** NavDeepLink.kt (androidx.navigation.NavDeepLink) */
 public final class NavDeepLink {
     /** Landroidx/navigation/NavDeepLink$Companion; */
     public static Object Companion;
@@ -10,28 +10,28 @@ public final class NavDeepLink {
     public static Object SCHEME_PATTERN;
     public String action;
     /** Lm6/g; */
-    public Object fragArgs$delegate;
+    public Object fragArgs;
     /** Lm6/g; */
-    public Object fragArgsAndRegex$delegate;
+    public Object fragArgsAndRegex;
     /** Lm6/g; */
-    public Object fragPattern$delegate;
+    public Object fragPattern;
     /** Lm6/g; */
-    public Object fragRegex$delegate;
+    public Object fragRegex;
     public boolean isExactDeepLink;
     /** Lm6/g; */
-    public Object isParameterizedQuery$delegate;
+    public Object isParameterizedQuery;
     public boolean isSingleQueryParamValueOnly;
     public String mimeType;
     /** Lm6/g; */
-    public Object mimeTypePattern$delegate;
+    public Object mimeTypePattern;
     public String mimeTypeRegex;
     /** Ljava/util/List; */
     public Object pathArgs;
     /** Lm6/g; */
-    public Object pathPattern$delegate;
+    public Object pathPattern;
     public String pathRegex;
     /** Lm6/g; */
-    public Object queryArgsMap$delegate;
+    public Object queryArgsMap;
     public String uriPattern;
 
     /** <clinit>()V */
@@ -53,59 +53,59 @@ public final class NavDeepLink {
     }
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object uri) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "uri";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(uri, o0);
         i0 = 0;
         o0 = null;
-        ((api.androidx.navigation.NavDeepLink) self).$init(arg1, o0, o0);
+        ((api.androidx.navigation.NavDeepLink) self).$init(uri, o0, o0);
         return;
     }
 
     /** <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$2(Object self, Object uriPattern, Object action, Object mimeType) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavDeepLink) self).uriPattern = arg1;
-        ((api.androidx.navigation.NavDeepLink) self).action = arg2;
-        ((api.androidx.navigation.NavDeepLink) self).mimeType = arg3;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.navigation.NavDeepLink) self).pathArgs = arg1;
-        arg1 = api.androidx.navigation.NavDeepLink$pathPattern$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$pathPattern$2) arg1).$init(self);
-        arg1 = api.m6.h.a(arg1);
-        ((api.androidx.navigation.NavDeepLink) self).pathPattern$delegate = arg1;
-        arg1 = api.androidx.navigation.NavDeepLink$isParameterizedQuery$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$isParameterizedQuery$2) arg1).$init(self);
-        arg1 = api.m6.h.a(arg1);
-        ((api.androidx.navigation.NavDeepLink) self).isParameterizedQuery$delegate = arg1;
-        arg1 = api.m6.k.NONE;
-        arg2 = api.androidx.navigation.NavDeepLink$queryArgsMap$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$queryArgsMap$2) arg2).$init(self);
-        arg2 = api.m6.h.b(arg1, arg2);
-        ((api.androidx.navigation.NavDeepLink) self).queryArgsMap$delegate = arg2;
-        arg2 = api.androidx.navigation.NavDeepLink$fragArgsAndRegex$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$fragArgsAndRegex$2) arg2).$init(self);
-        arg2 = api.m6.h.b(arg1, arg2);
-        ((api.androidx.navigation.NavDeepLink) self).fragArgsAndRegex$delegate = arg2;
-        arg2 = api.androidx.navigation.NavDeepLink$fragArgs$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$fragArgs$2) arg2).$init(self);
-        arg2 = api.m6.h.b(arg1, arg2);
-        ((api.androidx.navigation.NavDeepLink) self).fragArgs$delegate = arg2;
-        arg2 = api.androidx.navigation.NavDeepLink$fragRegex$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$fragRegex$2) arg2).$init(self);
-        arg1 = api.m6.h.b(arg1, arg2);
-        ((api.androidx.navigation.NavDeepLink) self).fragRegex$delegate = arg1;
-        arg1 = api.androidx.navigation.NavDeepLink$fragPattern$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$fragPattern$2) arg1).$init(self);
-        arg1 = api.m6.h.a(arg1);
-        ((api.androidx.navigation.NavDeepLink) self).fragPattern$delegate = arg1;
-        arg1 = api.androidx.navigation.NavDeepLink$mimeTypePattern$2.$allocate();
-        ((api.androidx.navigation.NavDeepLink$mimeTypePattern$2) arg1).$init(self);
-        arg1 = api.m6.h.a(arg1);
-        ((api.androidx.navigation.NavDeepLink) self).mimeTypePattern$delegate = arg1;
+        ((api.androidx.navigation.NavDeepLink) self).uriPattern = uriPattern;
+        ((api.androidx.navigation.NavDeepLink) self).action = action;
+        ((api.androidx.navigation.NavDeepLink) self).mimeType = mimeType;
+        uriPattern = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) uriPattern).$init();
+        ((api.androidx.navigation.NavDeepLink) self).pathArgs = uriPattern;
+        uriPattern = api.androidx.navigation.NavDeepLink$pathPattern$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$pathPattern$2) uriPattern).$init(self);
+        uriPattern = api.m6.h.a(uriPattern);
+        ((api.androidx.navigation.NavDeepLink) self).pathPattern = uriPattern;
+        uriPattern = api.androidx.navigation.NavDeepLink$isParameterizedQuery$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$isParameterizedQuery$2) uriPattern).$init(self);
+        uriPattern = api.m6.h.a(uriPattern);
+        ((api.androidx.navigation.NavDeepLink) self).isParameterizedQuery2 = uriPattern;
+        uriPattern = api.m6.Lazy$k.NONE;
+        action = api.androidx.navigation.NavDeepLink$queryArgsMap$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$queryArgsMap$2) action).$init(self);
+        action = api.m6.h.b(uriPattern, action);
+        ((api.androidx.navigation.NavDeepLink) self).queryArgsMap = action;
+        action = api.androidx.navigation.NavDeepLink$fragArgsAndRegex$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$fragArgsAndRegex$2) action).$init(self);
+        action = api.m6.h.b(uriPattern, action);
+        ((api.androidx.navigation.NavDeepLink) self).fragArgsAndRegex = action;
+        action = api.androidx.navigation.NavDeepLink$fragArgs$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$fragArgs$2) action).$init(self);
+        action = api.m6.h.b(uriPattern, action);
+        ((api.androidx.navigation.NavDeepLink) self).fragArgs = action;
+        action = api.androidx.navigation.NavDeepLink$fragRegex$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$fragRegex$2) action).$init(self);
+        uriPattern = api.m6.h.b(uriPattern, action);
+        ((api.androidx.navigation.NavDeepLink) self).fragRegex = uriPattern;
+        uriPattern = api.androidx.navigation.NavDeepLink$fragPattern$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$fragPattern$2) uriPattern).$init(self);
+        uriPattern = api.m6.h.a(uriPattern);
+        ((api.androidx.navigation.NavDeepLink) self).fragPattern = uriPattern;
+        uriPattern = api.androidx.navigation.NavDeepLink$mimeTypePattern$2.$allocate();
+        ((api.androidx.navigation.NavDeepLink$mimeTypePattern$2) uriPattern).$init(self);
+        uriPattern = api.m6.h.a(uriPattern);
+        ((api.androidx.navigation.NavDeepLink) self).mimeTypePattern = uriPattern;
         ((api.androidx.navigation.NavDeepLink) self).parsePath();
         ((api.androidx.navigation.NavDeepLink) self).parseMime();
         return;
@@ -148,7 +148,7 @@ public final class NavDeepLink {
     }
 
     /** buildRegex(Ljava/lang/String;Ljava/util/List;Ljava/lang/StringBuilder;)V */
-    public static void buildRegex(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void buildRegex(Object self, Object uri, Object args, Object uriRegex) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0, iA2 = 0;
         int block = 0;
@@ -156,7 +156,7 @@ public final class NavDeepLink {
             switch (block) {
                 case 0:
                     o0 = api.androidx.navigation.NavDeepLink.FILL_IN_PATTERN;
-                    o0 = ((api.java.util.regex.Pattern) o0).matcher(arg1);
+                    o0 = ((api.java.util.regex.Pattern) o0).matcher(uri);
                     i1 = 0;
                     o1 = null;
                 case 1:
@@ -166,31 +166,31 @@ public final class NavDeepLink {
                     i2 = 1;
                     o2 = ((api.java.util.regex.Matcher) o0).group(i2);
                     o3 = "null cannot be cast to non-null type kotlin.String";
-                    api.kotlin.jvm.internal.p.d(o2, o3);
-                    ((api.java.util.List) arg2).add(o2);
+                    api.kotlin.jvm.internal.Intrinsics.d(o2, o3);
+                    ((api.java.util.List) args).add(o2);
                     i2 = ((api.java.util.regex.Matcher) o0).start();
                     if (i2 <= i1) { block = 4; continue; }
                 case 3:
                     i2 = ((api.java.util.regex.Matcher) o0).start();
-                    o1 = ((api.java.lang.String) arg1).substring(i1, i2);
+                    o1 = ((api.java.lang.String) uri).substring(i1, i2);
                     o2 = "this as java.lang.String\u2026ing(startIndex, endIndex)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     o1 = api.java.util.regex.Pattern.quote(o1);
-                    ((api.java.lang.StringBuilder) arg3).append(o1);
+                    ((api.java.lang.StringBuilder) uriRegex).append(o1);
                 case 4:
                     o1 = "([^/]+?)";
-                    ((api.java.lang.StringBuilder) arg3).append(o1);
+                    ((api.java.lang.StringBuilder) uriRegex).append(o1);
                     i1 = ((api.java.util.regex.Matcher) o0).end();
                     block = 1; continue;
                 case 5:
-                    iA2 = ((api.java.lang.String) arg1).length();
+                    iA2 = ((api.java.lang.String) uri).length();
                     if (i1 >= iA2) { block = 7; continue; }
                 case 6:
-                    arg1 = ((api.java.lang.String) arg1).substring(i1);
-                    arg2 = "this as java.lang.String).substring(startIndex)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
-                    arg1 = api.java.util.regex.Pattern.quote(arg1);
-                    ((api.java.lang.StringBuilder) arg3).append(arg1);
+                    uri = ((api.java.lang.String) uri).substring(i1);
+                    args = "this as java.lang.String).substring(startIndex)";
+                    api.kotlin.jvm.internal.Intrinsics.e(uri, args);
+                    uri = api.java.util.regex.Pattern.quote(uri);
+                    ((api.java.lang.StringBuilder) uriRegex).append(uri);
                 case 7:
                     return;
             }
@@ -200,8 +200,8 @@ public final class NavDeepLink {
     /** getFragArgs()Ljava/util/List; */
     public static Object getFragArgs(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).fragArgs$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavDeepLink) self).fragArgs;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
         return o0;
     }
@@ -209,17 +209,17 @@ public final class NavDeepLink {
     /** getFragArgsAndRegex()Lm6/n; */
     public static Object getFragArgsAndRegex(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).fragArgsAndRegex$delegate;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.m6.n.class);
+        o0 = ((api.androidx.navigation.NavDeepLink) self).fragArgsAndRegex;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.m6.Tuples$n.class);
         return o0;
     }
 
     /** getFragPattern()Ljava/util/regex/Pattern; */
     public static Object getFragPattern(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).fragPattern$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavDeepLink) self).fragPattern;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.java.util.regex.Pattern.class);
         return o0;
     }
@@ -227,14 +227,14 @@ public final class NavDeepLink {
     /** getFragRegex()Ljava/lang/String; */
     public static Object getFragRegex(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).fragRegex$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavDeepLink) self).fragRegex;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.java.lang.String.class);
         return o0;
     }
 
     /** getMatchingPathArguments(Ljava/util/regex/Matcher;Landroid/os/Bundle;Ljava/util/Map;)Z */
-    public static int getMatchingPathArguments(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static int getMatchingPathArguments(Object self, Object matcher, Object bundle, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null, o7 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -262,15 +262,15 @@ public final class NavDeepLink {
                     api.n6.q.w();
                 case 4:
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
-                    o3 = ((api.java.util.regex.Matcher) arg1).group(i5);
+                    o3 = ((api.java.util.regex.Matcher) matcher).group(i5);
                     o3 = api.android.net.Uri.decode(o3);
-                    o6 = ((api.java.util.Map) arg3).get(o4);
+                    o6 = ((api.java.util.Map) arguments).get(o4);
                     o6 = bridge.Runtime.cast(o6, api.androidx.navigation.NavArgument.class);
                 case 5:
                     try {
                         o7 = "value";
-                        api.kotlin.jvm.internal.p.e(o3, o7);
-                        i3 = ((api.androidx.navigation.NavDeepLink) self).parseArgument(arg2, o4, o3, o6);
+                        api.kotlin.jvm.internal.Intrinsics.e(o3, o7);
+                        i3 = ((api.androidx.navigation.NavDeepLink) self).parseArgument(bundle, o4, o3, o6);
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
                         block = 9; continue;
@@ -280,7 +280,7 @@ public final class NavDeepLink {
                 case 7:
                     return i2;
                 case 8:
-                    o3 = api.m6.E.a;
+                    o3 = api.m6.Unit.a;
                     ((api.java.util.Collection) o1).add(o3);
                     i3 = i5;
                     block = 1; continue;
@@ -294,7 +294,7 @@ public final class NavDeepLink {
     }
 
     /** getMatchingQueryArguments(Landroid/net/Uri;Landroid/os/Bundle;Ljava/util/Map;)Z */
-    public static int getMatchingQueryArguments(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static int getMatchingQueryArguments(Object self, Object deepLink, Object bundle, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, i3 = 0, i4 = 0, iA1 = 0;
         int block = 0;
@@ -314,24 +314,24 @@ public final class NavDeepLink {
                     o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
                     o1 = ((api.java.util.Map$Entry) o1).getValue();
                     o1 = bridge.Runtime.cast(o1, api.androidx.navigation.NavDeepLink$ParamQuery.class);
-                    o2 = ((api.android.net.Uri) arg1).getQueryParameters(o2);
+                    o2 = ((api.android.net.Uri) deepLink).getQueryParameters(o2);
                     i3 = ((api.androidx.navigation.NavDeepLink) self).isSingleQueryParamValueOnly;
                     if (i3 == 0) { block = 6; continue; }
                 case 3:
-                    o3 = ((api.android.net.Uri) arg1).getQuery();
+                    o3 = ((api.android.net.Uri) deepLink).getQuery();
                     if (o3 == null) { block = 6; continue; }
                 case 4:
-                    o4 = ((api.android.net.Uri) arg1).$toString();
-                    i4 = api.kotlin.jvm.internal.p.a(o3, o4);
+                    o4 = ((api.android.net.Uri) deepLink).$toString();
+                    i4 = api.kotlin.jvm.internal.Intrinsics.a(o3, o4);
                     if (i4 != 0) { block = 6; continue; }
                 case 5:
                     o2 = api.n6.q.e(o3);
                 case 6:
-                    i1 = ((api.androidx.navigation.NavDeepLink) self).parseInputParams(o2, o1, arg2, arg3);
+                    i1 = ((api.androidx.navigation.NavDeepLink) self).parseInputParams(o2, o1, bundle, arguments);
                     if (i1 != 0) { block = 1; continue; }
                 case 7:
                     iA1 = 0;
-                    arg1 = null;
+                    deepLink = null;
                     return iA1;
                 case 8:
                     iA1 = 1;
@@ -341,7 +341,7 @@ public final class NavDeepLink {
     }
 
     /** getMatchingUriFragment(Ljava/lang/String;Landroid/os/Bundle;Ljava/util/Map;)V */
-    public static void getMatchingUriFragment(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void getMatchingUriFragment(Object self, Object fragment, Object bundle, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null, o6 = null;
         int i0 = 0, i2 = 0, i3 = 0, i4 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -352,18 +352,18 @@ public final class NavDeepLink {
                     o0 = ((api.androidx.navigation.NavDeepLink) self).getFragPattern();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.java.lang.String.valueOf(arg1);
-                    arg1 = ((api.java.util.regex.Pattern) o0).matcher(arg1);
+                    fragment = api.java.lang.String.valueOf(fragment);
+                    fragment = ((api.java.util.regex.Pattern) o0).matcher(fragment);
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    fragment = null;
                 case 3:
-                    if (arg1 != null) { block = 5; continue; }
+                    if (fragment != null) { block = 5; continue; }
                 case 4:
                     return;
                 case 5:
-                    i0 = ((api.java.util.regex.Matcher) arg1).matches();
+                    i0 = ((api.java.util.regex.Matcher) fragment).matches();
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     return;
@@ -387,15 +387,15 @@ public final class NavDeepLink {
                     api.n6.q.w();
                 case 11:
                     o3 = bridge.Runtime.cast(o3, api.java.lang.String.class);
-                    o2 = ((api.java.util.regex.Matcher) arg1).group(i4);
+                    o2 = ((api.java.util.regex.Matcher) fragment).group(i4);
                     o2 = api.android.net.Uri.decode(o2);
-                    o5 = ((api.java.util.Map) arg3).get(o3);
+                    o5 = ((api.java.util.Map) arguments).get(o3);
                     o5 = bridge.Runtime.cast(o5, api.androidx.navigation.NavArgument.class);
                 case 12:
                     try {
                         o6 = "value";
-                        api.kotlin.jvm.internal.p.e(o2, o6);
-                        i2 = ((api.androidx.navigation.NavDeepLink) self).parseArgument(arg2, o3, o2, o5);
+                        api.kotlin.jvm.internal.Intrinsics.e(o2, o6);
+                        i2 = ((api.androidx.navigation.NavDeepLink) self).parseArgument(bundle, o3, o2, o5);
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
                         block = 16; continue;
@@ -405,7 +405,7 @@ public final class NavDeepLink {
                 case 14:
                     return;
                 case 15:
-                    o2 = api.m6.E.a;
+                    o2 = api.m6.Unit.a;
                     ((api.java.util.Collection) o1).add(o2);
                     i2 = i4;
                     block = 8; continue;
@@ -418,8 +418,8 @@ public final class NavDeepLink {
     /** getMimeTypePattern()Ljava/util/regex/Pattern; */
     public static Object getMimeTypePattern(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).mimeTypePattern$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavDeepLink) self).mimeTypePattern;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.java.util.regex.Pattern.class);
         return o0;
     }
@@ -427,8 +427,8 @@ public final class NavDeepLink {
     /** getPathPattern()Ljava/util/regex/Pattern; */
     public static Object getPathPattern(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).pathPattern$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavDeepLink) self).pathPattern;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.java.util.regex.Pattern.class);
         return o0;
     }
@@ -436,8 +436,8 @@ public final class NavDeepLink {
     /** getQueryArgsMap()Ljava/util/Map; */
     public static Object getQueryArgsMap(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).queryArgsMap$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavDeepLink) self).queryArgsMap;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.java.util.Map.class);
         return o0;
     }
@@ -446,15 +446,15 @@ public final class NavDeepLink {
     public static int isParameterizedQuery(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
-        o0 = ((api.androidx.navigation.NavDeepLink) self).isParameterizedQuery$delegate;
-        o0 = ((api.m6.g) o0).getValue();
+        o0 = ((api.androidx.navigation.NavDeepLink) self).isParameterizedQuery2;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
         o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
         i0 = ((api.java.lang.Boolean) o0).booleanValue();
         return i0;
     }
 
     /** matchAction(Ljava/lang/String;)Z */
-    public static int matchAction(Object self, Object arg1) throws Throwable {
+    public static int matchAction(Object self, Object action) throws Throwable {
         Object o1 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i4 = 0, iA1 = 0;
         int block = 0;
@@ -464,7 +464,7 @@ public final class NavDeepLink {
                     i0 = 1;
                     i1 = 0;
                     o1 = null;
-                    if (arg1 != null) { block = 2; continue; }
+                    if (action != null) { block = 2; continue; }
                 case 1:
                     i2 = i0;
                     block = 3; continue;
@@ -484,9 +484,9 @@ public final class NavDeepLink {
                     i0 = i1;
                     block = 10; continue;
                 case 8:
-                    if (arg1 == null) { block = 10; continue; }
+                    if (action == null) { block = 10; continue; }
                 case 9:
-                    iA1 = api.kotlin.jvm.internal.p.a(o3, arg1);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o3, action);
                     if (iA1 == 0) { block = 7; continue; }
                 case 10:
                     return i0;
@@ -495,7 +495,7 @@ public final class NavDeepLink {
     }
 
     /** matchMimeType(Ljava/lang/String;)Z */
-    public static int matchMimeType(Object self, Object arg1) throws Throwable {
+    public static int matchMimeType(Object self, Object mimeType) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -505,7 +505,7 @@ public final class NavDeepLink {
                     i0 = 1;
                     i1 = 0;
                     o1 = null;
-                    if (arg1 != null) { block = 2; continue; }
+                    if (mimeType != null) { block = 2; continue; }
                 case 1:
                     i2 = i0;
                     block = 3; continue;
@@ -525,12 +525,12 @@ public final class NavDeepLink {
                     i0 = i1;
                     block = 10; continue;
                 case 8:
-                    if (arg1 == null) { block = 10; continue; }
+                    if (mimeType == null) { block = 10; continue; }
                 case 9:
                     o2 = ((api.androidx.navigation.NavDeepLink) self).getMimeTypePattern();
-                    api.kotlin.jvm.internal.p.c(o2);
-                    arg1 = ((api.java.util.regex.Pattern) o2).matcher(arg1);
-                    iA1 = ((api.java.util.regex.Matcher) arg1).matches();
+                    api.kotlin.jvm.internal.Intrinsics.c(o2);
+                    mimeType = ((api.java.util.regex.Pattern) o2).matcher(mimeType);
+                    iA1 = ((api.java.util.regex.Matcher) mimeType).matches();
                     if (iA1 == 0) { block = 7; continue; }
                 case 10:
                     return i0;
@@ -539,7 +539,7 @@ public final class NavDeepLink {
     }
 
     /** matchUri(Landroid/net/Uri;)Z */
-    public static int matchUri(Object self, Object arg1) throws Throwable {
+    public static int matchUri(Object self, Object uri) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -549,7 +549,7 @@ public final class NavDeepLink {
                     i0 = 1;
                     i1 = 0;
                     o1 = null;
-                    if (arg1 != null) { block = 2; continue; }
+                    if (uri != null) { block = 2; continue; }
                 case 1:
                     i2 = i0;
                     block = 3; continue;
@@ -569,13 +569,13 @@ public final class NavDeepLink {
                     i0 = i1;
                     block = 10; continue;
                 case 8:
-                    if (arg1 == null) { block = 10; continue; }
+                    if (uri == null) { block = 10; continue; }
                 case 9:
                     o2 = ((api.androidx.navigation.NavDeepLink) self).getPathPattern();
-                    api.kotlin.jvm.internal.p.c(o2);
-                    arg1 = ((api.android.net.Uri) arg1).$toString();
-                    arg1 = ((api.java.util.regex.Pattern) o2).matcher(arg1);
-                    iA1 = ((api.java.util.regex.Matcher) arg1).matches();
+                    api.kotlin.jvm.internal.Intrinsics.c(o2);
+                    uri = ((api.android.net.Uri) uri).$toString();
+                    uri = ((api.java.util.regex.Pattern) o2).matcher(uri);
+                    iA1 = ((api.java.util.regex.Matcher) uri).matches();
                     if (iA1 == 0) { block = 7; continue; }
                 case 10:
                     return i0;
@@ -584,49 +584,49 @@ public final class NavDeepLink {
     }
 
     /** parseArgument(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Landroidx/navigation/NavArgument;)Z */
-    public static int parseArgument(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static int parseArgument(Object self, Object bundle, Object name, Object value, Object argument) throws Throwable {
         int iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg4 == null) { block = 2; continue; }
+                    if (argument == null) { block = 2; continue; }
                 case 1:
-                    arg4 = ((api.androidx.navigation.NavArgument) arg4).getType();
-                    ((api.androidx.navigation.NavType) arg4).parseAndPut(arg1, arg2, arg3);
+                    argument = ((api.androidx.navigation.NavArgument) argument).getType();
+                    ((api.androidx.navigation.NavType) argument).parseAndPut(bundle, name, value);
                     block = 3; continue;
                 case 2:
-                    ((api.android.os.BaseBundle) arg1).putString(arg2, arg3);
+                    ((api.android.os.BaseBundle) bundle).putString(name, value);
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    bundle = null;
                     return iA1;
             }
         }
     }
 
     /** parseArgumentForRepeatedParam(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Landroidx/navigation/NavArgument;)Z */
-    public static int parseArgumentForRepeatedParam(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static int parseArgumentForRepeatedParam(Object self, Object bundle, Object name, Object value, Object argument) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.android.os.BaseBundle) arg1).containsKey(arg2);
+                    i0 = ((api.android.os.BaseBundle) bundle).containsKey(name);
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     return iA1;
                 case 2:
-                    if (arg4 == null) { block = 4; continue; }
+                    if (argument == null) { block = 4; continue; }
                 case 3:
-                    arg4 = ((api.androidx.navigation.NavArgument) arg4).getType();
-                    o0 = ((api.androidx.navigation.NavType) arg4).get(arg1, arg2);
-                    ((api.androidx.navigation.NavType) arg4).parseAndPut(arg1, arg2, arg3, o0);
+                    argument = ((api.androidx.navigation.NavArgument) argument).getType();
+                    o0 = ((api.androidx.navigation.NavType) argument).get(bundle, name);
+                    ((api.androidx.navigation.NavType) argument).parseAndPut(bundle, name, value, o0);
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    bundle = null;
                     return iA1;
             }
         }
@@ -656,12 +656,12 @@ public final class NavDeepLink {
                     o1 = ((api.android.net.Uri) o1).getFragment();
                     o2 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o2).$init();
-                    api.kotlin.jvm.internal.p.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
                     ((api.androidx.navigation.NavDeepLink) self).buildRegex(o1, o0, o2);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
                     o2 = "fragRegex.toString()";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
-                    o0 = api.m6.t.a(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+                    o0 = api.m6.Tuples$t.a(o0, o1);
                     return o0;
                 case 4:
                     i0 = 0;
@@ -672,7 +672,7 @@ public final class NavDeepLink {
     }
 
     /** parseInputParams(Ljava/util/List;Landroidx/navigation/NavDeepLink$ParamQuery;Landroid/os/Bundle;Ljava/util/Map;)Z */
-    public static int parseInputParams(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static int parseInputParams(Object self, Object inputParams, Object storedParam, Object bundle, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null, o9 = null;
         int i0 = 0, i1 = 0, i2 = 0, i5 = 0, i6 = 0, i7 = 0, i9 = 0, i10 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -680,16 +680,16 @@ public final class NavDeepLink {
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 25; continue; }
+                    if (inputParams == null) { block = 25; continue; }
                 case 1:
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    inputParams = ((api.java.lang.Iterable) inputParams).iterator();
                 case 2:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) inputParams).hasNext();
                     if (i0 == 0) { block = 25; continue; }
                 case 3:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) inputParams).next();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.String.class);
-                    o1 = ((api.androidx.navigation.NavDeepLink$ParamQuery) arg2).getParamRegex();
+                    o1 = ((api.androidx.navigation.NavDeepLink$ParamQuery) storedParam).getParamRegex();
                     if (o1 == null) { block = 5; continue; }
                 case 4:
                     i2 = 32;
@@ -713,7 +713,7 @@ public final class NavDeepLink {
                     ((api.android.os.Bundle) o2).$init();
                 case 10:
                     try {
-                        o3 = ((api.androidx.navigation.NavDeepLink$ParamQuery) arg2).getArguments();
+                        o3 = ((api.androidx.navigation.NavDeepLink$ParamQuery) storedParam).getArguments();
                         o4 = api.java.util.ArrayList.$allocate();
                         i5 = 10;
                         i5 = api.n6.q.x(o3, i5);
@@ -768,16 +768,16 @@ public final class NavDeepLink {
                 case 16:
                     try {
                         o8 = "argMatcher.group(index + 1) ?: \"\"";
-                        api.kotlin.jvm.internal.p.e(o5, o8);
+                        api.kotlin.jvm.internal.Intrinsics.e(o5, o8);
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
                         block = 2; continue;
                     }
                 case 17:
                     try {
-                        o8 = ((api.java.util.Map) arg4).get(o6);
+                        o8 = ((api.java.util.Map) arguments).get(o6);
                         o8 = bridge.Runtime.cast(o8, api.androidx.navigation.NavArgument.class);
-                        i9 = ((api.androidx.navigation.NavDeepLink) self).parseArgumentForRepeatedParam(arg3, o6, o5, o8);
+                        i9 = ((api.androidx.navigation.NavDeepLink) self).parseArgumentForRepeatedParam(bundle, o6, o5, o8);
                         if (i9 == 0) { block = 21; continue; }
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
@@ -793,7 +793,7 @@ public final class NavDeepLink {
                         i10 = 125;
                         ((api.java.lang.StringBuilder) o9).append$2(i10);
                         o9 = ((api.java.lang.StringBuilder) o9).$toString();
-                        i9 = api.kotlin.jvm.internal.p.a(o5, o9);
+                        i9 = api.kotlin.jvm.internal.Intrinsics.a(o5, o9);
                         if (i9 != 0) { block = 21; continue; }
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
@@ -816,7 +816,7 @@ public final class NavDeepLink {
                     }
                 case 21:
                     try {
-                        o5 = api.m6.E.a;
+                        o5 = api.m6.Unit.a;
                         ((api.java.util.Collection) o4).add(o5);
                         i5 = i7;
                         block = 11; continue;
@@ -826,7 +826,7 @@ public final class NavDeepLink {
                     }
                 case 22:
                     try {
-                        ((api.android.os.Bundle) arg3).putAll(o2);
+                        ((api.android.os.Bundle) bundle).putAll(o2);
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -942,7 +942,7 @@ public final class NavDeepLink {
                     o3 = null;
                     o1 = ((api.java.lang.String) o2).substring(i3, i1);
                     o2 = "this as java.lang.String\u2026ing(startIndex, endIndex)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     o2 = ((api.androidx.navigation.NavDeepLink) self).pathArgs;
                     ((api.androidx.navigation.NavDeepLink) self).buildRegex(o1, o2, o0);
                     o1 = ".*";
@@ -963,7 +963,7 @@ public final class NavDeepLink {
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o2 = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "uriRegex.toString()";
-                    api.kotlin.jvm.internal.p.e(o2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o0);
                     i6 = 4;
                     i7 = 0;
                     o7 = null;
@@ -1011,7 +1011,7 @@ public final class NavDeepLink {
                     if (i6 > i7) { block = 13; continue; }
                 case 5:
                     o6 = "queryParams";
-                    api.kotlin.jvm.internal.p.e(o5, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o5, o6);
                     o5 = api.n6.q.o0(o5);
                     o5 = bridge.Runtime.cast(o5, api.java.lang.String.class);
                     if (o5 != null) { block = 7; continue; }
@@ -1032,13 +1032,13 @@ public final class NavDeepLink {
                 case 9:
                     o10 = ((api.java.util.regex.Matcher) o6).group(i7);
                     o12 = "null cannot be cast to non-null type kotlin.String";
-                    api.kotlin.jvm.internal.p.d(o10, o12);
+                    api.kotlin.jvm.internal.Intrinsics.d(o10, o12);
                     ((api.androidx.navigation.NavDeepLink$ParamQuery) o8).addArgumentName(o10);
-                    api.kotlin.jvm.internal.p.e(o5, o11);
+                    api.kotlin.jvm.internal.Intrinsics.e(o5, o11);
                     i10 = ((api.java.util.regex.Matcher) o6).start();
                     o9 = ((api.java.lang.String) o5).substring(i9, i10);
                     o10 = "this as java.lang.String\u2026ing(startIndex, endIndex)";
-                    api.kotlin.jvm.internal.p.e(o9, o10);
+                    api.kotlin.jvm.internal.Intrinsics.e(o9, o10);
                     o9 = api.java.util.regex.Pattern.quote(o9);
                     ((api.java.lang.StringBuilder) o4).append(o9);
                     o9 = "(.+?)?";
@@ -1049,16 +1049,16 @@ public final class NavDeepLink {
                     i6 = ((api.java.lang.String) o5).length();
                     if (i9 >= i6) { block = 12; continue; }
                 case 11:
-                    api.kotlin.jvm.internal.p.e(o5, o11);
+                    api.kotlin.jvm.internal.Intrinsics.e(o5, o11);
                     o5 = ((api.java.lang.String) o5).substring(i9);
                     o6 = "this as java.lang.String).substring(startIndex)";
-                    api.kotlin.jvm.internal.p.e(o5, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o5, o6);
                     o5 = api.java.util.regex.Pattern.quote(o5);
                     ((api.java.lang.StringBuilder) o4).append(o5);
                 case 12:
                     o9 = ((api.java.lang.StringBuilder) o4).$toString();
                     o4 = "argRegex.toString()";
-                    api.kotlin.jvm.internal.p.e(o9, o4);
+                    api.kotlin.jvm.internal.Intrinsics.e(o9, o4);
                     i13 = 4;
                     i14 = 0;
                     o14 = null;
@@ -1069,7 +1069,7 @@ public final class NavDeepLink {
                     o4 = api.V7.o.E(o9, o10, o11, i12, i13, o14);
                     ((api.androidx.navigation.NavDeepLink$ParamQuery) o8).setParamRegex(o4);
                     o4 = "paramName";
-                    api.kotlin.jvm.internal.p.e(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o4);
                     ((api.java.util.Map) o0).put(o3, o8);
                     block = 3; continue;
                 case 13:
@@ -1096,41 +1096,41 @@ public final class NavDeepLink {
     }
 
     /** calculateMatchingPathSegments$navigation_common_release(Landroid/net/Uri;)I */
-    public static int calculateMatchingPathSegments$navigation_common_release(Object self, Object arg1) throws Throwable {
+    public static int calculateMatchingPathSegments(Object self, Object requestedLink) throws Throwable {
         Object o0 = null, o1 = null;
         int iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 4; continue; }
+                    if (requestedLink == null) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavDeepLink) self).uriPattern;
                     if (o0 != null) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg1 = ((api.android.net.Uri) arg1).getPathSegments();
+                    requestedLink = ((api.android.net.Uri) requestedLink).getPathSegments();
                     o0 = ((api.androidx.navigation.NavDeepLink) self).uriPattern;
                     o0 = api.android.net.Uri.parse(o0);
                     o0 = ((api.android.net.Uri) o0).getPathSegments();
                     o1 = "requestedPathSegments";
-                    api.kotlin.jvm.internal.p.e(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(requestedLink, o1);
                     o1 = "uriPathSegments";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    arg1 = api.n6.q.r0(arg1, o0);
-                    iA1 = ((api.java.util.Set) arg1).size();
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    requestedLink = api.n6.q.r0(requestedLink, o0);
+                    iA1 = ((api.java.util.Set) requestedLink).size();
                     return iA1;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    requestedLink = null;
                     return iA1;
             }
         }
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -1139,27 +1139,27 @@ public final class NavDeepLink {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 == null) { block = 7; continue; }
+                    if (other == null) { block = 7; continue; }
                 case 1:
-                    i1 = (arg1 instanceof api.androidx.navigation.NavDeepLink ? 1 : 0);
+                    i1 = (other instanceof api.androidx.navigation.NavDeepLink ? 1 : 0);
                     if (i1 != 0) { block = 3; continue; }
                 case 2:
                     block = 7; continue;
                 case 3:
                     o1 = ((api.androidx.navigation.NavDeepLink) self).uriPattern;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavDeepLink.class);
-                    o2 = ((api.androidx.navigation.NavDeepLink) arg1).uriPattern;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o2);
+                    other = bridge.Runtime.cast(other, api.androidx.navigation.NavDeepLink.class);
+                    o2 = ((api.androidx.navigation.NavDeepLink) other).uriPattern;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o2);
                     if (i1 == 0) { block = 7; continue; }
                 case 4:
                     o1 = ((api.androidx.navigation.NavDeepLink) self).action;
-                    o2 = ((api.androidx.navigation.NavDeepLink) arg1).action;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o2);
+                    o2 = ((api.androidx.navigation.NavDeepLink) other).action;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o2);
                     if (i1 == 0) { block = 7; continue; }
                 case 5:
                     o1 = ((api.androidx.navigation.NavDeepLink) self).mimeType;
-                    arg1 = ((api.androidx.navigation.NavDeepLink) arg1).mimeType;
-                    iA1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    other = ((api.androidx.navigation.NavDeepLink) other).mimeType;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o1, other);
                     if (iA1 == 0) { block = 7; continue; }
                 case 6:
                     i0 = 1;
@@ -1177,7 +1177,7 @@ public final class NavDeepLink {
     }
 
     /** getArgumentsNames$navigation_common_release()Ljava/util/List; */
-    public static Object getArgumentsNames$navigation_common_release(Object self) throws Throwable {
+    public static Object getArgumentsNames(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i3 = 0;
         int block = 0;
@@ -1209,7 +1209,7 @@ public final class NavDeepLink {
     }
 
     /** getMatchingArguments(Landroid/net/Uri;Ljava/util/Map;)Landroid/os/Bundle; */
-    public static Object getMatchingArguments(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object getMatchingArguments(Object self, Object deepLink, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -1217,15 +1217,15 @@ public final class NavDeepLink {
             switch (block) {
                 case 0:
                     o0 = "deepLink";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(deepLink, o0);
                     o0 = "arguments";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arguments, o0);
                     o0 = ((api.androidx.navigation.NavDeepLink) self).getPathPattern();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o2 = ((api.android.net.Uri) arg1).$toString();
+                    o2 = ((api.android.net.Uri) deepLink).$toString();
                     o0 = ((api.java.util.regex.Pattern) o0).matcher(o2);
                     block = 3; continue;
                 case 2:
@@ -1242,7 +1242,7 @@ public final class NavDeepLink {
                 case 7:
                     o2 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o2).$init();
-                    i0 = ((api.androidx.navigation.NavDeepLink) self).getMatchingPathArguments(o0, o2, arg2);
+                    i0 = ((api.androidx.navigation.NavDeepLink) self).getMatchingPathArguments(o0, o2, arguments);
                     if (i0 != 0) { block = 9; continue; }
                 case 8:
                     return o1;
@@ -1250,17 +1250,17 @@ public final class NavDeepLink {
                     i0 = ((api.androidx.navigation.NavDeepLink) self).isParameterizedQuery();
                     if (i0 == 0) { block = 12; continue; }
                 case 10:
-                    i0 = ((api.androidx.navigation.NavDeepLink) self).getMatchingQueryArguments(arg1, o2, arg2);
+                    i0 = ((api.androidx.navigation.NavDeepLink) self).getMatchingQueryArguments(deepLink, o2, arguments);
                     if (i0 != 0) { block = 12; continue; }
                 case 11:
                     return o1;
                 case 12:
-                    arg1 = ((api.android.net.Uri) arg1).getFragment();
-                    ((api.androidx.navigation.NavDeepLink) self).getMatchingUriFragment(arg1, o2, arg2);
-                    arg1 = api.androidx.navigation.NavDeepLink$getMatchingArguments$missingRequiredArguments$1.$allocate();
-                    ((api.androidx.navigation.NavDeepLink$getMatchingArguments$missingRequiredArguments$1) arg1).$init(o2);
-                    arg1 = api.androidx.navigation.NavArgumentKt.missingRequiredArguments(arg2, arg1);
-                    iA1 = ((api.java.util.Collection) arg1).isEmpty();
+                    deepLink = ((api.android.net.Uri) deepLink).getFragment();
+                    ((api.androidx.navigation.NavDeepLink) self).getMatchingUriFragment(deepLink, o2, arguments);
+                    deepLink = api.androidx.navigation.NavDeepLink$getMatchingArguments$missingRequiredArguments$1.$allocate();
+                    ((api.androidx.navigation.NavDeepLink$getMatchingArguments$missingRequiredArguments$1) deepLink).$init(o2);
+                    deepLink = api.androidx.navigation.NavArgumentKt.missingRequiredArguments(arguments, deepLink);
+                    iA1 = ((api.java.util.Collection) deepLink).isEmpty();
                     iA1 = iA1 ^ 1;
                     if (iA1 == 0) { block = 14; continue; }
                 case 13:
@@ -1272,7 +1272,7 @@ public final class NavDeepLink {
     }
 
     /** getMatchingPathAndQueryArgs$navigation_common_release(Landroid/net/Uri;Ljava/util/Map;)Landroid/os/Bundle; */
-    public static Object getMatchingPathAndQueryArgs$navigation_common_release(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object getMatchingPathAndQueryArgs(Object self, Object deepLink, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -1280,17 +1280,17 @@ public final class NavDeepLink {
             switch (block) {
                 case 0:
                     o0 = "arguments";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arguments, o0);
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
-                    if (arg1 != null) { block = 2; continue; }
+                    if (deepLink != null) { block = 2; continue; }
                 case 1:
                     return o0;
                 case 2:
                     o1 = ((api.androidx.navigation.NavDeepLink) self).getPathPattern();
                     if (o1 == null) { block = 4; continue; }
                 case 3:
-                    o2 = ((api.android.net.Uri) arg1).$toString();
+                    o2 = ((api.android.net.Uri) deepLink).$toString();
                     o1 = ((api.java.util.regex.Pattern) o1).matcher(o2);
                     block = 5; continue;
                 case 4:
@@ -1306,11 +1306,11 @@ public final class NavDeepLink {
                 case 8:
                     return o0;
                 case 9:
-                    ((api.androidx.navigation.NavDeepLink) self).getMatchingPathArguments(o1, o0, arg2);
+                    ((api.androidx.navigation.NavDeepLink) self).getMatchingPathArguments(o1, o0, arguments);
                     i1 = ((api.androidx.navigation.NavDeepLink) self).isParameterizedQuery();
                     if (i1 == 0) { block = 11; continue; }
                 case 10:
-                    ((api.androidx.navigation.NavDeepLink) self).getMatchingQueryArguments(arg1, o0, arg2);
+                    ((api.androidx.navigation.NavDeepLink) self).getMatchingQueryArguments(deepLink, o0, arguments);
                 case 11:
                     return o0;
             }
@@ -1325,7 +1325,7 @@ public final class NavDeepLink {
     }
 
     /** getMimeTypeMatchRating(Ljava/lang/String;)I */
-    public static int getMimeTypeMatchRating(Object self, Object arg1) throws Throwable {
+    public static int getMimeTypeMatchRating(Object self, Object mimeType) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -1333,13 +1333,13 @@ public final class NavDeepLink {
             switch (block) {
                 case 0:
                     o0 = "mimeType";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(mimeType, o0);
                     o0 = ((api.androidx.navigation.NavDeepLink) self).mimeType;
                     if (o0 == null) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavDeepLink) self).getMimeTypePattern();
-                    api.kotlin.jvm.internal.p.c(o0);
-                    o0 = ((api.java.util.regex.Pattern) o0).matcher(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
+                    o0 = ((api.java.util.regex.Pattern) o0).matcher(mimeType);
                     i0 = ((api.java.util.regex.Matcher) o0).matches();
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
@@ -1349,7 +1349,7 @@ public final class NavDeepLink {
                     o1 = ((api.androidx.navigation.NavDeepLink) self).mimeType;
                     ((api.androidx.navigation.NavDeepLink$MimeType) o0).$init(o1);
                     o1 = api.androidx.navigation.NavDeepLink$MimeType.$allocate();
-                    ((api.androidx.navigation.NavDeepLink$MimeType) o1).$init(arg1);
+                    ((api.androidx.navigation.NavDeepLink$MimeType) o1).$init(mimeType);
                     iA1 = ((api.androidx.navigation.NavDeepLink$MimeType) o0).compareTo(o1);
                     block = 5; continue;
                 case 4:
@@ -1415,21 +1415,21 @@ public final class NavDeepLink {
     }
 
     /** matches$navigation_common_release(Landroid/net/Uri;)Z */
-    public static int matches$navigation_common_release(Object self, Object arg1) throws Throwable {
+    public static int matches(Object self, Object uri) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         o0 = "uri";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(uri, o0);
         o0 = api.androidx.navigation.NavDeepLinkRequest.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.androidx.navigation.NavDeepLinkRequest) o0).$init(arg1, o1, o1);
-        iA1 = ((api.androidx.navigation.NavDeepLink) self).matches$navigation_common_release(o0);
+        ((api.androidx.navigation.NavDeepLinkRequest) o0).$init(uri, o1, o1);
+        iA1 = ((api.androidx.navigation.NavDeepLink) self).matches(o0);
         return iA1;
     }
 
     /** matches$navigation_common_release(Landroidx/navigation/NavDeepLinkRequest;)Z */
-    public static int matches$navigation_common_release$2(Object self, Object arg1) throws Throwable {
+    public static int matches2(Object self, Object deepLinkRequest) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -1437,8 +1437,8 @@ public final class NavDeepLink {
             switch (block) {
                 case 0:
                     o0 = "deepLinkRequest";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.androidx.navigation.NavDeepLinkRequest) arg1).getUri();
+                    api.kotlin.jvm.internal.Intrinsics.f(deepLinkRequest, o0);
+                    o0 = ((api.androidx.navigation.NavDeepLinkRequest) deepLinkRequest).getUri();
                     i0 = ((api.androidx.navigation.NavDeepLink) self).matchUri(o0);
                     i1 = 0;
                     o1 = null;
@@ -1446,14 +1446,14 @@ public final class NavDeepLink {
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.androidx.navigation.NavDeepLinkRequest) arg1).getAction();
+                    o0 = ((api.androidx.navigation.NavDeepLinkRequest) deepLinkRequest).getAction();
                     i0 = ((api.androidx.navigation.NavDeepLink) self).matchAction(o0);
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
-                    arg1 = ((api.androidx.navigation.NavDeepLinkRequest) arg1).getMimeType();
-                    i1 = ((api.androidx.navigation.NavDeepLink) self).matchMimeType(arg1);
+                    deepLinkRequest = ((api.androidx.navigation.NavDeepLinkRequest) deepLinkRequest).getMimeType();
+                    i1 = ((api.androidx.navigation.NavDeepLink) self).matchMimeType(deepLinkRequest);
                 case 5:
                     return i1;
             }
@@ -1461,7 +1461,7 @@ public final class NavDeepLink {
     }
 
     /** setExactDeepLink$navigation_common_release(Z)V */
-    public static void setExactDeepLink$navigation_common_release(Object self, int arg1) throws Throwable {
+    public static void setIsExactDeepLink(Object self, int arg1) throws Throwable {
         ((api.androidx.navigation.NavDeepLink) self).isExactDeepLink = arg1;
         return;
     }

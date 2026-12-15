@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.OptionalFormatStructure */
+/** FormatStructure.kt (kotlinx.datetime.internal.format.OptionalFormatStructure) */
 public final class OptionalFormatStructure {
     /** Ljava/util/List; */
     public Object fields;
@@ -9,7 +9,7 @@ public final class OptionalFormatStructure {
     public String onZero;
 
     /** <init>(Ljava/lang/String;Lkotlinx/datetime/internal/format/FormatStructure;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object onZero, Object format) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -17,45 +17,45 @@ public final class OptionalFormatStructure {
             switch (block) {
                 case 0:
                     o0 = "onZero";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(onZero, o0);
                     o0 = "format";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(format, o0);
                     ((api.java.lang.Object) self).$init();
-                    ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).onZero = arg1;
-                    ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).format = arg2;
-                    arg1 = api.kotlinx.datetime.internal.format.FormatStructureKt.access$basicFormats(arg2);
-                    arg2 = api.java.util.ArrayList.$allocate();
+                    ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).onZero = onZero;
+                    ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).format = format;
+                    onZero = api.kotlinx.datetime.internal.format.FormatStructureKt.access$basicFormats(format);
+                    format = api.java.util.ArrayList.$allocate();
                     i0 = 10;
-                    i1 = api.n6.q.x(arg1, i0);
-                    ((api.java.util.ArrayList) arg2).$init(i1);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    i1 = api.n6.q.x(onZero, i0);
+                    ((api.java.util.ArrayList) format).$init(i1);
+                    onZero = ((api.java.lang.Iterable) onZero).iterator();
                 case 1:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) onZero).hasNext();
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) onZero).next();
                     o1 = bridge.Runtime.cast(o1, api.kotlinx.datetime.internal.format.FieldFormatDirective.class);
                     o1 = ((api.kotlinx.datetime.internal.format.FieldFormatDirective) o1).getField();
-                    ((api.java.util.Collection) arg2).add(o1);
+                    ((api.java.util.Collection) format).add(o1);
                     block = 1; continue;
                 case 3:
-                    arg1 = api.n6.q.c0(arg2);
-                    arg2 = api.java.util.ArrayList.$allocate();
-                    i0 = api.n6.q.x(arg1, i0);
-                    ((api.java.util.ArrayList) arg2).$init(i0);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    onZero = api.n6.q.c0(format);
+                    format = api.java.util.ArrayList.$allocate();
+                    i0 = api.n6.q.x(onZero, i0);
+                    ((api.java.util.ArrayList) format).$init(i0);
+                    onZero = ((api.java.lang.Iterable) onZero).iterator();
                 case 4:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) onZero).hasNext();
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) onZero).next();
                     o0 = bridge.Runtime.cast(o0, api.kotlinx.datetime.internal.format.FieldSpec.class);
                     o1 = api.kotlinx.datetime.internal.format.OptionalFormatStructure$PropertyWithDefault.Companion;
                     o0 = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure$PropertyWithDefault$Companion) o1).fromField(o0);
-                    ((api.java.util.Collection) arg2).add(o0);
+                    ((api.java.util.Collection) format).add(o0);
                     block = 4; continue;
                 case 6:
-                    ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).fields = arg2;
+                    ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).fields = format;
                     return;
             }
         }
@@ -68,32 +68,32 @@ public final class OptionalFormatStructure {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.internal.format.OptionalFormatStructure ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.internal.format.OptionalFormatStructure ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).onZero;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.internal.format.OptionalFormatStructure.class);
-                    o1 = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) arg1).onZero;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.internal.format.OptionalFormatStructure.class);
+                    o1 = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) other).onZero;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).format;
-                    arg1 = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) arg1).format;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) other).format;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     iA1 = 1;
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 5:
                     return iA1;
             }
@@ -146,12 +146,12 @@ public final class OptionalFormatStructure {
                     o1 = api.kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure.$allocate();
                     o4 = ((api.kotlinx.datetime.internal.format.OptionalFormatStructure) self).onZero;
                     ((api.kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure) o1).$init(o4);
-                    o1 = api.m6.t.a(o3, o1);
+                    o1 = api.m6.Tuples$t.a(o3, o1);
                     o3 = api.kotlinx.datetime.internal.format.OptionalFormatStructure$formatter$2.$allocate();
                     o4 = api.kotlinx.datetime.internal.format.Truth.INSTANCE;
                     ((api.kotlinx.datetime.internal.format.OptionalFormatStructure$formatter$2) o3).$init(o4);
-                    o0 = api.m6.t.a(o3, o0);
-                    o0 = new api.m6.n[] {(api.m6.n) o1, (api.m6.n) o0};
+                    o0 = api.m6.Tuples$t.a(o3, o0);
+                    o0 = new api.m6.Tuples$n[] {(api.m6.Tuples$n) o1, (api.m6.Tuples$n) o0};
                     o0 = api.n6.q.p(o0);
                     ((api.kotlinx.datetime.internal.format.formatter.ConditionalFormatter) o2).$init(o0);
                     o0 = o2;

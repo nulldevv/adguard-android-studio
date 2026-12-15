@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatToggleButton$InspectionCompanion */
+/** AppCompatToggleButton$InspectionCompanion.java (androidx.appcompat.widget.AppCompatToggleButton$InspectionCompanion) */
 public final class AppCompatToggleButton$InspectionCompanion {
     public int mBackgroundTintId;
     public int mBackgroundTintModeId;

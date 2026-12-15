@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.OpReorderer */
+/** OpReorderer.java (androidx.recyclerview.widget.OpReorderer) */
 public final class OpReorderer {
     /** Landroidx/recyclerview/widget/OpReorderer$Callback; */
     public Object mCallback;

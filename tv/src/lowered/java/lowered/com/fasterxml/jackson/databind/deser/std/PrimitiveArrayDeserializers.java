@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.PrimitiveArrayDeserializers */
+/** PrimitiveArrayDeserializers.java (com.fasterxml.jackson.databind.deser.std.PrimitiveArrayDeserializers) */
 public abstract class PrimitiveArrayDeserializers {
     /** Ljava/lang/Object; */
     public transient Object _emptyValue;

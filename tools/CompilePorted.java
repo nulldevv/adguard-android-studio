@@ -120,11 +120,14 @@ public final class CompilePorted {
     private static final class JarOutput extends ForwardingJavaFileManager<StandardJavaFileManager> {
         private final JarOutputStream jar;
         private final Map<String,Attributes> attributes;
+        private final Set<String> direct;
 
-        JarOutput(StandardJavaFileManager manager, JarOutputStream jar, Map<String,Attributes> attributes) {
+        JarOutput(StandardJavaFileManager manager, JarOutputStream jar, Map<String,Attributes> attributes,
+                  Set<String> direct) {
             super(manager);
             this.jar = jar;
             this.attributes = attributes;
+            this.direct = direct;
         }
 
         @Override
@@ -140,7 +143,10 @@ public final class CompilePorted {
                             var entry = new JarEntry(path);
                             entry.setTime(0);
                             jar.putNextEntry(entry);
-                            jar.write(restoreAttributes(toByteArray(), attributes));
+                            // Sources in readable*/java are final as emitted by javac.
+                            // Only the older ported sources use metadata restoration.
+                            if (direct.contains(name)) writeTo(jar);
+                            else jar.write(restoreAttributes(toByteArray(), attributes));
                             jar.closeEntry();
                         }
                     };
@@ -153,9 +159,13 @@ public final class CompilePorted {
         var module = Path.of(args[0]);
         var destination = Path.of(args[1]);
         var sources = new ArrayList<Path>();
+        var direct = new HashSet<String>();
         for (String line : Files.readAllLines(module.resolve("sources.tsv"))) {
-            String file = line.split("\t", -1)[2];
-            if (file.contains("/ported") && file.endsWith(".java"))
+            String[] entry = line.split("\t", -1);
+            String file = entry[2];
+            boolean readable = file.startsWith("src/readable");
+            if (readable) direct.add(entry[0]);
+            if ((readable || file.startsWith("src/ported")) && file.endsWith(".java"))
                 sources.add(module.resolve(file).normalize());
         }
         var attributes = new HashMap<String,Attributes>();
@@ -171,13 +181,14 @@ public final class CompilePorted {
         var compiler = ToolProvider.getSystemJavaCompiler();
         try (var manager = compiler.getStandardFileManager(null, Locale.ROOT, UTF_8);
              var jar = new JarOutputStream(Files.newOutputStream(destination))) {
-            var output = new JarOutput(manager, jar, attributes);
+            var output = new JarOutput(manager, jar, attributes, direct);
             var options = List.of("-encoding", "UTF-8", "-proc:none", "-source", "8", "-target", "8",
                     "-Xlint:none", "-classpath", args[2]);
             var files = manager.getJavaFileObjectsFromPaths(sources);
             if (!compiler.getTask(null, output, null, options, null, files).call())
                 throw new IOException("Java compilation failed in " + module.getFileName());
         }
-        System.out.println("Compiled " + sources.size() + " Java sources to " + destination);
+        System.out.println("Compiled " + sources.size() + " Java sources (" + direct.size()
+                + " direct) to " + destination);
     }
 }

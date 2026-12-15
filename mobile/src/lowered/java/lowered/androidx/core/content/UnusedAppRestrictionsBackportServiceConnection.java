@@ -1,6 +1,6 @@
 package lowered.androidx.core.content;
 
-/** androidx.core.content.UnusedAppRestrictionsBackportServiceConnection */
+/** UnusedAppRestrictionsBackportServiceConnection.java (androidx.core.content.UnusedAppRestrictionsBackportServiceConnection) */
 public final class UnusedAppRestrictionsBackportServiceConnection {
     /** Landroid/content/Context; */
     public Object mContext;

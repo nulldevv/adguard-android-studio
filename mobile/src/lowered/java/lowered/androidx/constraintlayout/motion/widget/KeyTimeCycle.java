@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.KeyTimeCycle */
+/** KeyTimeCycle.java (androidx.constraintlayout.motion.widget.KeyTimeCycle) */
 public final class KeyTimeCycle {
     public static final int KEY_TYPE = 3;
     public static final String NAME = "KeyTimeCycle";
@@ -499,7 +499,7 @@ public final class KeyTimeCycle {
                     ((api.java.lang.StringBuilder) o2).append(o1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
                     o2 = "KeyTimeCycles";
-                    api.io.sentry.android.core.w0.d(o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o1);
                     block = 1; continue;
                 case 46:
                     i1 = Float.floatToRawIntBits(((api.androidx.constraintlayout.motion.widget.KeyTimeCycle) self).mAlpha);

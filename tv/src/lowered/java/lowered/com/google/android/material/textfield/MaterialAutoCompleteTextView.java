@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.textfield;
 
-/** com.google.android.material.textfield.MaterialAutoCompleteTextView */
+/** MaterialAutoCompleteTextView.java (com.google.android.material.textfield.MaterialAutoCompleteTextView) */
 public final class MaterialAutoCompleteTextView {
     public static final int MAX_ITEMS_MEASURED = 15;
     /** Landroid/view/accessibility/AccessibilityManager; */

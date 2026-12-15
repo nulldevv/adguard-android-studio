@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service;
 
-/** com.adguard.android.service.WatchdogService$j */
+/** WatchdogService.kt (com.adguard.android.service.WatchdogService$j) */
 public final class WatchdogService$j {
     /** Lcom/adguard/android/service/WatchdogService; */
     public Object e;
@@ -14,7 +14,7 @@ public final class WatchdogService$j {
         ((api.com.adguard.android.service.WatchdogService$j) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class WatchdogService$j {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.service.WatchdogService$j) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -61,7 +61,7 @@ public final class WatchdogService$j {
                     try {
                         o1 = api.com.adguard.android.service.WatchdogService$b.n(o3);
                         o2 = "Watchdog is already started, do nothing";
-                        ((api.C3.a) o1).info(o2);
+                        ((api.C3.AsyncLoggerDecorator) o1).info(o2);
                         block = 10; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -79,7 +79,7 @@ public final class WatchdogService$j {
                     try {
                         o5 = api.com.adguard.android.service.WatchdogService$b.n(o3);
                         o6 = "Starting watchdog";
-                        ((api.C3.a) o5).info(o6);
+                        ((api.C3.AsyncLoggerDecorator) o5).info(o6);
                         l5 = api.com.adguard.android.service.WatchdogService.b(o1);
                         i2 = api.com.adguard.android.service.WatchdogService.i(o1, o2, l5);
                         if (i2 == 0) { block = 7; continue; }
@@ -93,7 +93,7 @@ public final class WatchdogService$j {
                         api.com.adguard.android.service.WatchdogService.j(o1, i2);
                         o1 = api.com.adguard.android.service.WatchdogService$b.n(o3);
                         o2 = "Watchdog has been started";
-                        ((api.C3.a) o1).info(o2);
+                        ((api.C3.AsyncLoggerDecorator) o1).info(o2);
                         block = 10; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -103,7 +103,7 @@ public final class WatchdogService$j {
                     try {
                         o1 = api.com.adguard.android.service.WatchdogService$b.n(o3);
                         o2 = "Watchdog has not been started";
-                        ((api.C3.a) o1).info(o2);
+                        ((api.C3.AsyncLoggerDecorator) o1).info(o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -113,14 +113,14 @@ public final class WatchdogService$j {
                 case 9:
                     try {
                         o2 = "Error occurred while method running safe with sync";
-                        ((api.C3.n) o4).error(o2, o1);
+                        ((api.C3.Logger) o4).error(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
                     }
                 case 10:
                     try {
-                        o1 = api.e7.E.a;
+                        o1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;

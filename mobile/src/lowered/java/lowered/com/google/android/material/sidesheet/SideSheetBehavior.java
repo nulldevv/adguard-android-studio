@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.sidesheet;
 
-/** com.google.android.material.sidesheet.SideSheetBehavior */
+/** SideSheetBehavior.java (com.google.android.material.sidesheet.SideSheetBehavior) */
 public final class SideSheetBehavior {
     public static final int DEFAULT_ACCESSIBILITY_PANE_TITLE = 0;
     public static final int DEF_STYLE_RES = 0;

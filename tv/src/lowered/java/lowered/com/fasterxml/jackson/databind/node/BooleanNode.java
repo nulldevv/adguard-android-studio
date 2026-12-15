@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.BooleanNode */
+/** BooleanNode.java (com.fasterxml.jackson.databind.node.BooleanNode) */
 public final class BooleanNode {
     /** Lcom/fasterxml/jackson/databind/node/BooleanNode; */
     public static Object FALSE;

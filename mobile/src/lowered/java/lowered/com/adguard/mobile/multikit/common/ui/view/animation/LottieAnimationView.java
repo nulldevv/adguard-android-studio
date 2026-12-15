@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.animation;
 
-/** com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView */
+/** LottieAnimationView.kt (com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) */
 public final class LottieAnimationView {
     /** Lcom/adguard/mobile/multikit/common/ui/view/animation/LottieAnimationView$d; */
     public static Object E;
@@ -9,16 +9,16 @@ public final class LottieAnimationView {
     /** Landroid/util/SparseArray; */
     public static Object G;
     /** Lcom/adguard/mobile/multikit/common/ui/view/animation/LottieAnimationView$b; */
-    public Object A;
+    public Object currentAnimationPhase;
     /** Ljava/lang/Integer; */
-    public Object B;
-    public boolean C;
-    public int D;
-    public boolean x;
+    public Object currentRawRes;
+    public boolean wasAnimatingOnWindowHidden;
+    public int declaredRepeatCount;
+    public boolean playOnReady;
     /** Ljava/lang/Integer; */
-    public Object y;
+    public Object compositionRawRes;
     /** Lcom/adguard/mobile/multikit/common/ui/view/animation/LottieAnimationView$c; */
-    public Object z;
+    public Object animationStrategy;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -29,12 +29,12 @@ public final class LottieAnimationView {
         o1 = null;
         ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$d) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView.E = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.airbnb.lottie.LottieAnimationView.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView.F = o0;
         o0 = api.android.util.SparseArray.$allocate();
         ((api.android.util.SparseArray) o0).$init();
@@ -47,7 +47,7 @@ public final class LottieAnimationView {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -61,21 +61,21 @@ public final class LottieAnimationView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.com.airbnb.lottie.LottieAnimationView) self).$init(arg1, arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.com.airbnb.lottie.LottieAnimationView) self).$init(context, attrs, defStyleAttr);
         iA1 = ((api.com.airbnb.lottie.LottieAnimationView) self).getRepeatCount();
-        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).D = iA1;
+        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).declaredRepeatCount = iA1;
         iA1 = 1;
         ((api.com.airbnb.lottie.LottieAnimationView) self).l(iA1);
-        arg1 = api.com.airbnb.lottie.P.HARDWARE;
-        ((api.com.airbnb.lottie.LottieAnimationView) self).setRenderMode(arg1);
-        arg1 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$a.$allocate();
-        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$a) arg1).$init(self);
-        ((api.com.airbnb.lottie.LottieAnimationView) self).g(arg1);
+        context = api.com.airbnb.lottie.RenderMode.HARDWARE;
+        ((api.com.airbnb.lottie.LottieAnimationView) self).setRenderMode(context);
+        context = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$a.$allocate();
+        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$a) context).$init(self);
+        ((api.com.airbnb.lottie.LottieAnimationView) self).g(context);
         return;
     }
 
@@ -119,7 +119,7 @@ public final class LottieAnimationView {
 
     /** D(Lcom/adguard/mobile/multikit/common/ui/view/animation/LottieAnimationView;)Lcom/adguard/mobile/multikit/common/ui/view/animation/LottieAnimationView$c; */
     public static Object D(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) arg1).z;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) arg1).animationStrategy;
         return arg1;
     }
 
@@ -138,8 +138,8 @@ public final class LottieAnimationView {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) arg1).B;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) arg1).currentRawRes;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     block = 4; continue;
@@ -147,7 +147,7 @@ public final class LottieAnimationView {
                     i0 = ((api.java.lang.Integer) o0).intValue();
                     if (i0 != arg2) { block = 4; continue; }
                 case 3:
-                    api.kotlin.jvm.internal.p.d(arg3);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg3);
                     ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) arg1).setComposition(arg3);
                 case 4:
                     return;
@@ -165,7 +165,7 @@ public final class LottieAnimationView {
         ((api.java.lang.StringBuilder) o1).append(o2);
         ((api.java.lang.StringBuilder) o1).append(arg1);
         oA0 = ((api.java.lang.StringBuilder) o1).$toString();
-        ((api.C3.a) o0).warn(oA0, arg2);
+        ((api.C3.AsyncLoggerDecorator) o0).warn(oA0, arg2);
         return;
     }
 
@@ -219,9 +219,9 @@ public final class LottieAnimationView {
                     try {
                         o1 = api.org.json.JSONObject.$allocate();
                         o2 = api.java.lang.String.$allocate();
-                        api.kotlin.jvm.internal.p.d(o0);
-                        o3 = api.q7.b.c(o0);
-                        o4 = api.N8.d.b;
+                        api.kotlin.jvm.internal.Intrinsics.d(o0);
+                        o3 = api.q7.IOStreams.c(o0);
+                        o4 = api.N8.Charsets.b;
                         ((api.java.lang.String) o2).$init(o3, o4);
                         ((api.org.json.JSONObject) o1).$init(o2);
                         o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).F(o1);
@@ -234,7 +234,7 @@ public final class LottieAnimationView {
                     o2 = null;
                 case 3:
                     try {
-                        api.q7.c.a(o0, o2);
+                        api.q7.Closeable.a(o0, o2);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 5; continue;
@@ -257,7 +257,7 @@ public final class LottieAnimationView {
                     o2 = caughtError;
                 case 9:
                     try {
-                        api.q7.c.a(o0, o1);
+                        api.q7.Closeable.a(o0, o1);
                         throw (Throwable) o2;
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -271,7 +271,7 @@ public final class LottieAnimationView {
                     ((api.java.lang.StringBuilder) o2).append(o3);
                     ((api.java.lang.StringBuilder) o2).append(arg1);
                     oA1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.C3.a) o1).warn(oA1, o0);
+                    ((api.C3.AsyncLoggerDecorator) o1).warn(oA1, o0);
                     o1 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$c$b.a;
                 case 11:
                     return o1;
@@ -287,16 +287,16 @@ public final class LottieAnimationView {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).y;
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).B;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).compositionRawRes;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentRawRes;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     i0 = 1;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).x = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).playOnReady = i0;
                     return;
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).z;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).animationStrategy;
                     i1 = (o0 instanceof api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$c$a ? 1 : 0);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
@@ -315,7 +315,7 @@ public final class LottieAnimationView {
                 case 7:
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView.F;
                     o1 = "No animation strategy specified";
-                    ((api.C3.a) o0).warn(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).warn(o1);
                 case 8:
                     return;
             }
@@ -323,16 +323,16 @@ public final class LottieAnimationView {
     }
 
     /** I(I)V */
-    public static void I(Object self, int arg1) throws Throwable {
+    public static void I(Object self, int loopEndFrame) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$b.Finish;
-        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).A = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentAnimationPhase = o0;
         i0 = 0;
         o0 = null;
         ((api.com.airbnb.lottie.LottieAnimationView) self).setRepeatCount(i0);
         i0 = 0x7fffffff;
-        ((api.com.airbnb.lottie.LottieAnimationView) self).A(arg1, i0);
+        ((api.com.airbnb.lottie.LottieAnimationView) self).A(loopEndFrame, i0);
         ((api.com.airbnb.lottie.LottieAnimationView) self).u();
         return;
     }
@@ -345,7 +345,7 @@ public final class LottieAnimationView {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).z;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).animationStrategy;
                     i1 = (o0 instanceof api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$c$a ? 1 : 0);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
@@ -359,7 +359,7 @@ public final class LottieAnimationView {
                 case 4:
                     return;
                 case 5:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).A;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentAnimationPhase;
                     o2 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$b.Loop;
                     if (o1 == o2) { block = 9; continue; }
                 case 6:
@@ -368,7 +368,7 @@ public final class LottieAnimationView {
                 case 7:
                     block = 9; continue;
                 case 8:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).A = o2;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentAnimationPhase = o2;
                     i1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$c$a) o0).b();
                     i0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$c$a) o0).a();
                     ((api.com.airbnb.lottie.LottieAnimationView) self).A(i1, i0);
@@ -382,7 +382,7 @@ public final class LottieAnimationView {
     }
 
     /** K(I)V */
-    public static void K(Object self, int arg1) throws Throwable {
+    public static void K(Object self, int loopStartFrame) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -395,12 +395,12 @@ public final class LottieAnimationView {
                     ((api.com.airbnb.lottie.LottieAnimationView) self).i();
                 case 2:
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$b.Start;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).A = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentAnimationPhase = o0;
                     i0 = 0;
                     o0 = null;
                     ((api.com.airbnb.lottie.LottieAnimationView) self).setRepeatCount(i0);
-                    arg1 = arg1 + -1;
-                    ((api.com.airbnb.lottie.LottieAnimationView) self).A(i0, arg1);
+                    loopStartFrame = loopStartFrame + -1;
+                    ((api.com.airbnb.lottie.LottieAnimationView) self).A(i0, loopStartFrame);
                     ((api.com.airbnb.lottie.LottieAnimationView) self).u();
                     return;
             }
@@ -420,7 +420,7 @@ public final class LottieAnimationView {
                 case 1:
                     ((api.com.airbnb.lottie.LottieAnimationView) self).i();
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).A;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentAnimationPhase;
                     o1 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$b.Finish;
                     if (o0 != o1) { block = 4; continue; }
                 case 3:
@@ -429,8 +429,8 @@ public final class LottieAnimationView {
                     ((api.com.airbnb.lottie.LottieAnimationView) self).setProgress(Float.intBitsToFloat(i0));
                 case 4:
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$b.Start;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).A = o0;
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).D;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentAnimationPhase = o0;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).declaredRepeatCount;
                     ((api.com.airbnb.lottie.LottieAnimationView) self).setRepeatCount(i0);
                     ((api.com.airbnb.lottie.LottieAnimationView) self).u();
                     return;
@@ -448,15 +448,15 @@ public final class LottieAnimationView {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).x = i0;
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).y;
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).B;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).playOnReady = i0;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).compositionRawRes;
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentRawRes;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).z;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).animationStrategy;
                     i1 = (o0 instanceof api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$c$a ? 1 : 0);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
@@ -472,7 +472,7 @@ public final class LottieAnimationView {
                 case 6:
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView.F;
                     o1 = "No animation strategy specified";
-                    ((api.C3.a) o0).warn(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).warn(o1);
                 case 7:
                     return;
             }
@@ -487,7 +487,7 @@ public final class LottieAnimationView {
             switch (block) {
                 case 0:
                     i0 = ((api.com.airbnb.lottie.LottieAnimationView) self).p();
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).C = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).wasAnimatingOnWindowHidden = i0;
                     i0 = ((api.com.airbnb.lottie.LottieAnimationView) self).p();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -506,14 +506,14 @@ public final class LottieAnimationView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).C;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).wasAnimatingOnWindowHidden;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).C = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).wasAnimatingOnWindowHidden = i0;
                     ((api.com.airbnb.lottie.LottieAnimationView) self).w();
                     return;
             }
@@ -523,18 +523,18 @@ public final class LottieAnimationView {
     /** getAnimationCase()Lcom/adguard/mobile/multikit/common/ui/view/animation/LottieAnimationView$c; */
     public static Object getAnimationCase(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).z;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).animationStrategy;
         return o0;
     }
 
     /** onWindowVisibilityChanged(I)V */
-    public static void onWindowVisibilityChanged(Object self, int arg1) throws Throwable {
+    public static void onWindowVisibilityChanged(Object self, int visibility) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.view.View) self).$parent$onWindowVisibilityChanged(arg1);
-                    if (arg1 != 0) { block = 2; continue; }
+                    ((api.android.view.View) self).$parent$onWindowVisibilityChanged(visibility);
+                    if (visibility != 0) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).Q();
                     block = 3; continue;
@@ -547,48 +547,48 @@ public final class LottieAnimationView {
     }
 
     /** setAnimation(I)V */
-    public static void setAnimation(Object self, int arg1) throws Throwable {
+    public static void setAnimation(Object self, int rawRes) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).B;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentRawRes;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     block = 4; continue;
                 case 2:
                     i0 = ((api.java.lang.Integer) o0).intValue();
-                    if (i0 != arg1) { block = 4; continue; }
+                    if (i0 != rawRes) { block = 4; continue; }
                 case 3:
                     return;
                 case 4:
-                    o0 = api.java.lang.Integer.valueOf(arg1);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).B = o0;
+                    o0 = api.java.lang.Integer.valueOf(rawRes);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentRawRes = o0;
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView.G;
-                    o1 = ((api.android.util.SparseArray) o0).get(arg1);
+                    o1 = ((api.android.util.SparseArray) o0).get(rawRes);
                     o1 = bridge.Runtime.cast(o1, api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView$c.class);
                     if (o1 != null) { block = 6; continue; }
                 case 5:
-                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).G(arg1);
-                    ((api.android.util.SparseArray) o0).put(arg1, o1);
+                    o1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).G(rawRes);
+                    ((api.android.util.SparseArray) o0).put(rawRes, o1);
                 case 6:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).z = o1;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).animationStrategy = o1;
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).getComposition();
                     if (o0 != null) { block = 8; continue; }
                 case 7:
-                    ((api.com.airbnb.lottie.LottieAnimationView) self).$parent$setAnimation(arg1);
+                    ((api.com.airbnb.lottie.LottieAnimationView) self).$parent$setAnimation(rawRes);
                     block = 9; continue;
                 case 8:
                     o0 = ((api.android.view.View) self).getContext();
-                    o0 = api.com.airbnb.lottie.p.t(o0, arg1);
+                    o0 = api.com.airbnb.lottie.LottieCompositionFactory.t(o0, rawRes);
                     o1 = api.l5.b.$allocate();
-                    ((api.l5.b) o1).$init(self, arg1);
-                    o0 = ((api.com.airbnb.lottie.L) o0).d(o1);
+                    ((api.l5.b) o1).$init(self, rawRes);
+                    o0 = ((api.com.airbnb.lottie.LottieTask) o0).d(o1);
                     o1 = api.l5.c.$allocate();
-                    ((api.l5.c) o1).$init(arg1);
-                    ((api.com.airbnb.lottie.L) o0).c(o1);
+                    ((api.l5.c) o1).$init(rawRes);
+                    ((api.com.airbnb.lottie.LottieTask) o0).c(o1);
                 case 9:
                     return;
             }
@@ -596,7 +596,7 @@ public final class LottieAnimationView {
     }
 
     /** setComposition(Lcom/airbnb/lottie/h;)V */
-    public static void setComposition(Object self, Object arg1) throws Throwable {
+    public static void setComposition(Object self, Object composition) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -604,16 +604,16 @@ public final class LottieAnimationView {
             switch (block) {
                 case 0:
                     o0 = "composition";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).B;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).y = o0;
-                    ((api.com.airbnb.lottie.LottieAnimationView) self).$parent$setComposition(arg1);
-                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).x;
+                    api.kotlin.jvm.internal.Intrinsics.g(composition, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).currentRawRes;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).compositionRawRes = o0;
+                    ((api.com.airbnb.lottie.LottieAnimationView) self).$parent$setComposition(composition);
+                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).playOnReady;
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 0;
-                    arg1 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).x = iA1;
+                    composition = null;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).playOnReady = iA1;
                     ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).H();
                 case 2:
                     return;
@@ -622,18 +622,18 @@ public final class LottieAnimationView {
     }
 
     /** y(Ljava/lang/String;Ljava/lang/String;)V */
-    public static void y(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void y(Object self, Object jsonString, Object cacheKey) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         Throwable caughtError = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.com.airbnb.lottie.LottieAnimationView) self).$parent$y(arg1, arg2);
+                    ((api.com.airbnb.lottie.LottieAnimationView) self).$parent$y(jsonString, cacheKey);
                 case 1:
                     try {
-                        arg2 = api.org.json.JSONObject.$allocate();
-                        if (arg1 != null) { block = 3; continue; }
+                        cacheKey = api.org.json.JSONObject.$allocate();
+                        if (jsonString != null) { block = 3; continue; }
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 5; continue;
@@ -647,9 +647,9 @@ public final class LottieAnimationView {
                     }
                 case 3:
                     try {
-                        ((api.org.json.JSONObject) arg2).$init(arg1);
-                        arg2 = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).F(arg2);
-                        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).z = arg2;
+                        ((api.org.json.JSONObject) cacheKey).$init(jsonString);
+                        cacheKey = ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).F(cacheKey);
+                        ((api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView) self).animationStrategy = cacheKey;
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 5; continue;
@@ -657,15 +657,15 @@ public final class LottieAnimationView {
                 case 4:
                     block = 6; continue;
                 case 5:
-                    arg2 = caughtError;
+                    cacheKey = caughtError;
                     o0 = api.com.adguard.mobile.multikit.common.ui.view.animation.LottieAnimationView.F;
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Error parsing lottie animation ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).warn(arg1, arg2);
+                    ((api.java.lang.StringBuilder) o1).append(jsonString);
+                    jsonString = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.C3.AsyncLoggerDecorator) o0).warn(jsonString, cacheKey);
                 case 6:
                     return;
             }

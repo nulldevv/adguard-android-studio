@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.TonePolarity */
+/** TonePolarity.java (com.google.android.material.color.utilities.TonePolarity) */
 public final class TonePolarity {
     /** [Lcom/google/android/material/color/utilities/TonePolarity; */
     public static Object[] $VALUES;

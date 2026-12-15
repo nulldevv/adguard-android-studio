@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsonFormatVisitors;
 
-/** com.fasterxml.jackson.databind.jsonFormatVisitors.JsonFormatTypes */
+/** JsonFormatTypes.java (com.fasterxml.jackson.databind.jsonFormatVisitors.JsonFormatTypes) */
 public final class JsonFormatTypes {
     /** [Lcom/fasterxml/jackson/databind/jsonFormatVisitors/JsonFormatTypes; */
     public static Object[] $VALUES;

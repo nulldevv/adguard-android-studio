@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.InternalNodeMapper */
+/** InternalNodeMapper.java (com.fasterxml.jackson.databind.node.InternalNodeMapper) */
 public final class InternalNodeMapper {
     /** Lcom/fasterxml/jackson/databind/json/JsonMapper; */
     public static Object JSON_MAPPER;

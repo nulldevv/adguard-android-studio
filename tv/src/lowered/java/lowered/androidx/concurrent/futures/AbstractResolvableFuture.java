@@ -1,6 +1,6 @@
 package lowered.androidx.concurrent.futures;
 
-/** androidx.concurrent.futures.AbstractResolvableFuture */
+/** AbstractResolvableFuture.java (androidx.concurrent.futures.AbstractResolvableFuture) */
 public final class AbstractResolvableFuture {
     /** Landroidx/concurrent/futures/AbstractResolvableFuture$AtomicHelper; */
     public static Object ATOMIC_HELPER;
@@ -1243,7 +1243,7 @@ public final class AbstractResolvableFuture {
                 case 6:
                     try {
                         o1 = api.androidx.concurrent.futures.DirectExecutor.INSTANCE;
-                        ((api.W4.a) arg1).addListener(o0, o1);
+                        ((api.W4.ListenableFuture) arg1).addListener(o0, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;

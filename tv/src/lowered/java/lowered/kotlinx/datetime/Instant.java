@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.Instant */
+/** Instant.kt (kotlinx.datetime.Instant) */
 public final class Instant {
     /** Lkotlinx/datetime/Instant$Companion; */
     public static Object Companion;
@@ -30,38 +30,38 @@ public final class Instant {
         l3 = 999999999L;
         o1 = api.java.time.Instant.ofEpochSecond(l1, l3);
         o2 = "ofEpochSecond(...)";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.Instant) o0).$init(o1);
         api.kotlinx.datetime.Instant.DISTANT_PAST = o0;
         o0 = api.kotlinx.datetime.Instant.$allocate();
         l3 = 3093527980800L;
         l5 = 0L;
         o1 = api.java.time.Instant.ofEpochSecond(l3, l5);
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.Instant) o0).$init(o1);
         api.kotlinx.datetime.Instant.DISTANT_FUTURE = o0;
         o0 = api.kotlinx.datetime.Instant.$allocate();
         o1 = api.java.time.Instant.MIN;
         o2 = "MIN";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.Instant) o0).$init(o1);
         api.kotlinx.datetime.Instant.MIN = o0;
         o0 = api.kotlinx.datetime.Instant.$allocate();
         o1 = api.java.time.Instant.MAX;
         o2 = "MAX";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.Instant) o0).$init(o1);
         api.kotlinx.datetime.Instant.MAX = o0;
         return;
     }
 
     /** <init>(Ljava/time/Instant;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.Instant) self).value = arg1;
+        ((api.kotlinx.datetime.Instant) self).value = value;
         return;
     }
 
@@ -102,40 +102,40 @@ public final class Instant {
     }
 
     /** compareTo(Lkotlinx/datetime/Instant;)I */
-    public static int compareTo$2(Object self, Object arg1) throws Throwable {
+    public static int compareTo2(Object self, Object other) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "other";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(other, o0);
         o0 = ((api.kotlinx.datetime.Instant) self).value;
-        arg1 = ((api.kotlinx.datetime.Instant) arg1).value;
-        iA1 = ((api.java.time.Instant) o0).compareTo(arg1);
+        other = ((api.kotlinx.datetime.Instant) other).value;
+        iA1 = ((api.java.time.Instant) o0).compareTo(other);
         return iA1;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self == arg1) { block = 5; continue; }
+                    if (self == other) { block = 5; continue; }
                 case 1:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.Instant ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.Instant ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.Instant) self).value;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.Instant.class);
-                    arg1 = ((api.kotlinx.datetime.Instant) arg1).value;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.Instant.class);
+                    other = ((api.kotlinx.datetime.Instant) other).value;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                     block = 6; continue;
                 case 5:
                     iA1 = 1;
@@ -164,7 +164,7 @@ public final class Instant {
     }
 
     /** getValue$kotlinx_datetime()Ljava/time/Instant; */
-    public static Object getValue$kotlinx_datetime(Object self) throws Throwable {
+    public static Object getValue(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.kotlinx.datetime.Instant) self).value;
         return o0;
@@ -180,41 +180,41 @@ public final class Instant {
     }
 
     /** minus-5sfh64U(Lkotlinx/datetime/Instant;)J */
-    public static long minus$u002d5sfh64U(Object self, Object arg1) throws Throwable {
+    public static long minus(Object self, Object other) throws Throwable {
         Object o0 = null, o2 = null;
         int i2 = 0, iA1 = 0;
         long l0 = 0L, l2 = 0L;
         o0 = "other";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = api.W7.b.e;
+        api.kotlin.jvm.internal.Intrinsics.f(other, o0);
+        o0 = api.W7.Duration$b.e;
         o0 = ((api.kotlinx.datetime.Instant) self).value;
         l0 = ((api.java.time.Instant) o0).getEpochSecond();
-        o2 = ((api.kotlinx.datetime.Instant) arg1).value;
+        o2 = ((api.kotlinx.datetime.Instant) other).value;
         l2 = ((api.java.time.Instant) o2).getEpochSecond();
         l0 = l0 - l2;
-        o2 = api.W7.e.SECONDS;
-        l0 = api.W7.d.q(l0, o2);
+        o2 = api.W7.DurationUnitJvm$e.SECONDS;
+        l0 = api.W7.Duration$d.q(l0, o2);
         o2 = ((api.kotlinx.datetime.Instant) self).value;
         i2 = ((api.java.time.Instant) o2).getNano();
-        arg1 = ((api.kotlinx.datetime.Instant) arg1).value;
-        iA1 = ((api.java.time.Instant) arg1).getNano();
+        other = ((api.kotlinx.datetime.Instant) other).value;
+        iA1 = ((api.java.time.Instant) other).getNano();
         i2 = i2 - iA1;
-        arg1 = api.W7.e.NANOSECONDS;
-        l2 = api.W7.d.p(i2, arg1);
-        l0 = api.W7.b.u(l0, l2);
+        other = api.W7.DurationUnitJvm$e.NANOSECONDS;
+        l2 = api.W7.Duration$d.p(i2, other);
+        l0 = api.W7.Duration$b.u(l0, l2);
         return l0;
     }
 
     /** minus-LRDsOJo(J)Lkotlinx/datetime/Instant; */
-    public static Object minus$u002dLRDsOJo(Object self, long arg1) throws Throwable {
+    public static Object minus2(Object self, long duration) throws Throwable {
         Object oA1 = null;
-        arg1 = api.W7.b.z(arg1);
-        oA1 = ((api.kotlinx.datetime.Instant) self).plus$u002dLRDsOJo(arg1);
+        duration = api.W7.Duration$b.z(duration);
+        oA1 = ((api.kotlinx.datetime.Instant) self).plus(duration);
         return oA1;
     }
 
     /** plus-LRDsOJo(J)Lkotlinx/datetime/Instant; */
-    public static Object plus$u002dLRDsOJo(Object self, long arg1) throws Throwable {
+    public static Object plus(Object self, long duration) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null, oA1 = null;
         int i1 = 0, i2 = 0, iA1 = 0;
         long l0 = 0L, l1 = 0L;
@@ -223,8 +223,8 @@ public final class Instant {
         for (;;) {
             switch (block) {
                 case 0:
-                    l0 = api.W7.b.k(arg1);
-                    i2 = api.W7.b.l(arg1);
+                    l0 = api.W7.Duration$b.getInWholeSeconds(duration);
+                    i2 = api.W7.Duration$b.getNanosecondsComponent(duration);
                 case 1:
                     try {
                         o3 = api.kotlinx.datetime.Instant.$allocate();
@@ -233,7 +233,7 @@ public final class Instant {
                         l1 = (long) i2;
                         o0 = ((api.java.time.Instant) o0).plusNanos(l1);
                         o1 = "plusNanos(...)";
-                        api.kotlin.jvm.internal.p.e(o0, o1);
+                        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                         ((api.kotlinx.datetime.Instant) o3).$init(o0);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -253,7 +253,7 @@ public final class Instant {
                 case 6:
                     throw (Throwable) o0;
                 case 7:
-                    iA1 = api.W7.b.t(arg1);
+                    iA1 = api.W7.Duration$b.t(duration);
                     if (iA1 == 0) { block = 10; continue; }
                 case 8:
                     oA1 = api.kotlinx.datetime.Instant.MAX;
@@ -310,7 +310,7 @@ public final class Instant {
         o0 = ((api.kotlinx.datetime.Instant) self).value;
         o0 = ((api.java.time.Instant) o0).$toString();
         o1 = "toString(...)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         return o0;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.UserRulesFragment$I$c$a */
+/** UserRulesFragment.kt (com.adguard.android.ui.fragment.protection.UserRulesFragment$I$c$a) */
 public final class UserRulesFragment$I$c$a {
     /** Lcom/adguard/android/ui/fragment/protection/UserRulesFragment$I$c$a; */
     public static Object e;
@@ -18,7 +18,7 @@ public final class UserRulesFragment$I$c$a {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -37,9 +37,9 @@ public final class UserRulesFragment$I$c$a {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     iA1 = api.e.f.V5;
                     arg1 = ((api.android.view.View) arg1).findViewById(iA1);
                     arg1 = bridge.Runtime.cast(arg1, api.android.widget.ImageView.class);
@@ -57,18 +57,18 @@ public final class UserRulesFragment$I$c$a {
     public static void b(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "$this$preview";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.d2.E.$allocate();
         ((api.d2.E) o0).$init();
-        ((api.E4.e) arg1).a(o0);
+        ((api.E4.ActViewConfiguration$e) arg1).a(o0);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.E4.e.class);
+        arg1 = bridge.Runtime.cast(arg1, api.E4.ActViewConfiguration$e.class);
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$I$c$a) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

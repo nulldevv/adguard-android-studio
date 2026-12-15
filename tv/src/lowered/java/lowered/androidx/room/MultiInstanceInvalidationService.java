@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.MultiInstanceInvalidationService */
+/** MultiInstanceInvalidationService.kt (androidx.room.MultiInstanceInvalidationService) */
 public final class MultiInstanceInvalidationService {
     /** Landroidx/room/IMultiInstanceInvalidationService$Stub; */
     public Object binder;
@@ -27,37 +27,37 @@ public final class MultiInstanceInvalidationService {
     }
 
     /** getCallbackList$room_runtime_release()Landroid/os/RemoteCallbackList; */
-    public static Object getCallbackList$room_runtime_release(Object self) throws Throwable {
+    public static Object getCallbackList(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.MultiInstanceInvalidationService) self).callbackList;
         return o0;
     }
 
     /** getClientNames$room_runtime_release()Ljava/util/Map; */
-    public static Object getClientNames$room_runtime_release(Object self) throws Throwable {
+    public static Object getClientNames(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.MultiInstanceInvalidationService) self).clientNames;
         return o0;
     }
 
     /** getMaxClientId$room_runtime_release()I */
-    public static int getMaxClientId$room_runtime_release(Object self) throws Throwable {
+    public static int getMaxClientId(Object self) throws Throwable {
         int i0 = 0;
         i0 = ((api.androidx.room.MultiInstanceInvalidationService) self).maxClientId;
         return i0;
     }
 
     /** onBind(Landroid/content/Intent;)Landroid/os/IBinder; */
-    public static Object onBind(Object self, Object arg1) throws Throwable {
+    public static Object onBind(Object self, Object intent) throws Throwable {
         Object o0 = null;
         o0 = "intent";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = ((api.androidx.room.MultiInstanceInvalidationService) self).binder;
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(intent, o0);
+        intent = ((api.androidx.room.MultiInstanceInvalidationService) self).binder;
+        return intent;
     }
 
     /** setMaxClientId$room_runtime_release(I)V */
-    public static void setMaxClientId$room_runtime_release(Object self, int arg1) throws Throwable {
+    public static void setMaxClientId(Object self, int arg1) throws Throwable {
         ((api.androidx.room.MultiInstanceInvalidationService) self).maxClientId = arg1;
         return;
     }

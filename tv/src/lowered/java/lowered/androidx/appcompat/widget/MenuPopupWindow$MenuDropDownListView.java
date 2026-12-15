@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.MenuPopupWindow$MenuDropDownListView */
+/** MenuPopupWindow.java (androidx.appcompat.widget.MenuPopupWindow$MenuDropDownListView) */
 public final class MenuPopupWindow$MenuDropDownListView {
     public int mAdvanceKey;
     /** Landroidx/appcompat/widget/MenuItemHoverListener; */

@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.Navigation */
+/** Navigation.kt (androidx.navigation.Navigation) */
 public final class Navigation {
     /** Landroidx/navigation/Navigation; */
     public static Object INSTANCE;
@@ -50,20 +50,20 @@ public final class Navigation {
     }
 
     /** createNavigateOnClickListener(ILandroid/os/Bundle;)Landroid/view/View$OnClickListener; */
-    public static Object createNavigateOnClickListener$2(int arg1, Object arg2) throws Throwable {
+    public static Object createNavigateOnClickListener2(int resId, Object args) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.navigation.c.$allocate();
-        ((api.androidx.navigation.c) o0).$init(arg1, arg2);
+        ((api.androidx.navigation.c) o0).$init(resId, args);
         return o0;
     }
 
     /** createNavigateOnClickListener(Landroidx/navigation/NavDirections;)Landroid/view/View$OnClickListener; */
-    public static Object createNavigateOnClickListener$3(Object arg1) throws Throwable {
+    public static Object createNavigateOnClickListener3(Object directions) throws Throwable {
         Object o0 = null;
         o0 = "directions";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(directions, o0);
         o0 = api.androidx.navigation.b.$allocate();
-        ((api.androidx.navigation.b) o0).$init(arg1);
+        ((api.androidx.navigation.b) o0).$init(directions);
         return o0;
     }
 
@@ -91,7 +91,7 @@ public final class Navigation {
     public static void createNavigateOnClickListener$lambda$0(int arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         arg3 = api.androidx.navigation.Navigation.findNavController(arg3);
         ((api.androidx.navigation.NavController) arg3).navigate(arg1, arg2);
         return;
@@ -101,11 +101,11 @@ public final class Navigation {
     public static void createNavigateOnClickListener$lambda$1(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "$directions";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "view";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         arg2 = api.androidx.navigation.Navigation.findNavController(arg2);
-        ((api.androidx.navigation.NavController) arg2).navigate$2(arg1);
+        ((api.androidx.navigation.NavController) arg2).navigate2(arg1);
         return;
     }
 
@@ -117,10 +117,10 @@ public final class Navigation {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.androidx.core.app.ActivityCompat.requireViewById(arg1, arg2);
                     o1 = "requireViewById<View>(activity, viewId)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o1 = api.androidx.navigation.Navigation.INSTANCE;
                     o0 = ((api.androidx.navigation.Navigation) o1).findViewNavController(o0);
                     if (o0 == null) { block = 2; continue; }
@@ -144,16 +144,16 @@ public final class Navigation {
     }
 
     /** findNavController(Landroid/view/View;)Landroidx/navigation/NavController; */
-    public static Object findNavController$2(Object arg1) throws Throwable {
+    public static Object findNavController2(Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
                     o0 = api.androidx.navigation.Navigation.INSTANCE;
-                    o0 = ((api.androidx.navigation.Navigation) o0).findViewNavController(arg1);
+                    o0 = ((api.androidx.navigation.Navigation) o0).findViewNavController(view);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return o0;
@@ -163,67 +163,67 @@ public final class Navigation {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "View ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append$2(arg1);
-                    arg1 = " does not have a NavController set";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.java.lang.IllegalStateException) o0).$init(arg1);
+                    ((api.java.lang.StringBuilder) o1).append$2(view);
+                    view = " does not have a NavController set";
+                    ((api.java.lang.StringBuilder) o1).append(view);
+                    view = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.java.lang.IllegalStateException) o0).$init(view);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** findViewNavController(Landroid/view/View;)Landroidx/navigation/NavController; */
-    public static Object findViewNavController(Object self, Object arg1) throws Throwable {
+    public static Object findViewNavController(Object self, Object view) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.navigation.Navigation$findViewNavController$1.INSTANCE;
-        arg1 = api.M8.k.h(arg1, o0);
+        view = api.M8.k.h(view, o0);
         o0 = api.androidx.navigation.Navigation$findViewNavController$2.INSTANCE;
-        arg1 = api.M8.k.z(arg1, o0);
-        arg1 = api.M8.k.r(arg1);
-        arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavController.class);
-        return arg1;
+        view = api.M8.k.z(view, o0);
+        view = api.M8.k.r(view);
+        view = bridge.Runtime.cast(view, api.androidx.navigation.NavController.class);
+        return view;
     }
 
     /** getViewNavController(Landroid/view/View;)Landroidx/navigation/NavController; */
-    public static Object getViewNavController(Object self, Object arg1) throws Throwable {
+    public static Object getViewNavController(Object self, Object view) throws Throwable {
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     i0 = api.androidx.navigation.R$id.nav_controller_view_tag;
-                    arg1 = ((api.android.view.View) arg1).getTag(i0);
-                    i0 = (arg1 instanceof api.java.lang.ref.WeakReference ? 1 : 0);
+                    view = ((api.android.view.View) view).getTag(i0);
+                    i0 = (view instanceof api.java.lang.ref.WeakReference ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.ref.WeakReference.class);
-                    arg1 = ((api.java.lang.ref.Reference) arg1).get();
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavController.class);
+                    view = bridge.Runtime.cast(view, api.java.lang.ref.WeakReference.class);
+                    view = ((api.java.lang.ref.Reference) view).get();
+                    view = bridge.Runtime.cast(view, api.androidx.navigation.NavController.class);
                     block = 5; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.androidx.navigation.NavController ? 1 : 0);
+                    i0 = (view instanceof api.androidx.navigation.NavController ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavController.class);
+                    view = bridge.Runtime.cast(view, api.androidx.navigation.NavController.class);
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    view = null;
                 case 5:
-                    return arg1;
+                    return view;
             }
         }
     }
 
     /** setViewNavController(Landroid/view/View;Landroidx/navigation/NavController;)V */
-    public static void setViewNavController(Object arg1, Object arg2) throws Throwable {
+    public static void setViewNavController(Object view, Object controller) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
         i0 = api.androidx.navigation.R$id.nav_controller_view_tag;
-        ((api.android.view.View) arg1).setTag(i0, arg2);
+        ((api.android.view.View) view).setTag(i0, controller);
         return;
     }
 }

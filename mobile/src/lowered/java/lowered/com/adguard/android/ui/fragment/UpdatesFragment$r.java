@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$r */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$r) */
 public final class UpdatesFragment$r {
     /** Landroid/view/View; */
     public Object e;
@@ -13,14 +13,14 @@ public final class UpdatesFragment$r {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -33,7 +33,7 @@ public final class UpdatesFragment$r {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).e;
                     i0 = (arg1 instanceof api.android.view.ViewGroup ? 1 : 0);
                     i1 = 0;
@@ -56,7 +56,7 @@ public final class UpdatesFragment$r {
                     o0 = "updateApplicationView";
                     if (arg1 != null) { block = 7; continue; }
                 case 6:
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     arg1 = o1;
                 case 7:
                     o2 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).i;
@@ -69,36 +69,36 @@ public final class UpdatesFragment$r {
                     o7 = null;
                     i5 = 0;
                     o5 = null;
-                    o2 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o2, i3, o4, o5, i6, o7);
+                    o2 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o2, i3, o4, o5, i6, o7);
                     o3 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).i;
                     o3 = ((api.androidx.fragment.app.Fragment) o3).getActivity();
                     i4 = api.e.b.H;
-                    o2 = api.g.o.c(o2, o3, i4);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setMiddleSummary$2(o2);
+                    o2 = api.g.StringExtenstions.c(o2, o3, i4);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setMiddleSummary2(o2);
                     arg1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).i;
                     arg1 = api.com.adguard.android.ui.fragment.UpdatesFragment.P(arg1);
                     if (arg1 != null) { block = 9; continue; }
                 case 8:
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     arg1 = o1;
                 case 9:
                     i2 = api.e.e.c1;
                     i3 = 2;
-                    api.p5.l$a.a(arg1, i2, i8, i3, o1);
+                    api.p5.StartImage$a.a(arg1, i2, i8, i3, o1);
                     arg1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).i;
                     arg1 = api.com.adguard.android.ui.fragment.UpdatesFragment.P(arg1);
                     if (arg1 != null) { block = 11; continue; }
                 case 10:
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     arg1 = o1;
                 case 11:
                     i2 = api.e.e.b3;
-                    api.p5.d$a.a(arg1, i2, i8, i3, o1);
+                    api.p5.EndImage$a.a(arg1, i2, i8, i3, o1);
                     arg1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$r) self).i;
                     arg1 = api.com.adguard.android.ui.fragment.UpdatesFragment.P(arg1);
                     if (arg1 != null) { block = 13; continue; }
                 case 12:
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     arg1 = o1;
                 case 13:
                     o0 = api.com.adguard.android.ui.fragment.UpdatesFragment$r$a.$allocate();
@@ -110,7 +110,7 @@ public final class UpdatesFragment$r {
                     if (arg1 != null) { block = 15; continue; }
                 case 14:
                     arg1 = "updateAppButton";
-                    api.kotlin.jvm.internal.p.x(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.x(arg1);
                     block = 16; continue;
                 case 15:
                     o1 = arg1;

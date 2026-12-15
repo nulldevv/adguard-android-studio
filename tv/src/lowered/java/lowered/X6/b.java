@@ -1,6 +1,6 @@
 package lowered.X6;
 
-/** X6.b */
+/** ReflectJavaClass.kt (X6.b) */
 public final class b {
     /** LX6/b; */
     public static Object a;
@@ -36,7 +36,7 @@ public final class b {
                     o1 = null;
                 case 1:
                     try {
-                        o2 = api.X6.b$a.$allocate();
+                        o2 = api.X6.ReflectJavaClass$a$b$a.$allocate();
                         o3 = "isSealed";
                         o3 = ((api.java.lang.Class) o0).getMethod(o3, o1);
                         o4 = "getPermittedSubclasses";
@@ -45,7 +45,7 @@ public final class b {
                         o5 = ((api.java.lang.Class) o0).getMethod(o5, o1);
                         o6 = "getRecordComponents";
                         o0 = ((api.java.lang.Class) o0).getMethod(o6, o1);
-                        ((api.X6.b$a) o2).$init(o3, o4, o5, o0);
+                        ((api.X6.ReflectJavaClass$a$b$a) o2).$init(o3, o4, o5, o0);
                     } catch (caught.api.java.lang.NoSuchMethodException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -53,8 +53,8 @@ public final class b {
                 case 2:
                     block = 4; continue;
                 case 3:
-                    o2 = api.X6.b$a.$allocate();
-                    ((api.X6.b$a) o2).$init(o1, o1, o1, o1);
+                    o2 = api.X6.ReflectJavaClass$a$b$a.$allocate();
+                    ((api.X6.ReflectJavaClass$a$b$a) o2).$init(o1, o1, o1, o1);
                 case 4:
                     return o2;
             }
@@ -88,9 +88,9 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = "clazz";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.X6.b) self).b();
-                    o0 = ((api.X6.b$a) o0).a();
+                    o0 = ((api.X6.ReflectJavaClass$a$b$a) o0).a();
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
@@ -99,7 +99,7 @@ public final class b {
                 case 2:
                     arg1 = ((api.java.lang.reflect.Method) o0).invoke(arg1, o1);
                     o0 = "null cannot be cast to non-null type kotlin.Array<java.lang.Class<*>>";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Class[].class);
                     return arg1;
             }
@@ -115,9 +115,9 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = "clazz";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.X6.b) self).b();
-                    o0 = ((api.X6.b$a) o0).b();
+                    o0 = ((api.X6.ReflectJavaClass$a$b$a) o0).b();
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
@@ -140,9 +140,9 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = "clazz";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.X6.b) self).b();
-                    o0 = ((api.X6.b$a) o0).c();
+                    o0 = ((api.X6.ReflectJavaClass$a$b$a) o0).c();
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
@@ -151,7 +151,7 @@ public final class b {
                 case 2:
                     arg1 = ((api.java.lang.reflect.Method) o0).invoke(arg1, o1);
                     o0 = "null cannot be cast to non-null type kotlin.Boolean";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     return arg1;
             }
@@ -167,9 +167,9 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = "clazz";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.X6.b) self).b();
-                    o0 = ((api.X6.b$a) o0).d();
+                    o0 = ((api.X6.ReflectJavaClass$a$b$a) o0).d();
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
@@ -178,7 +178,7 @@ public final class b {
                 case 2:
                     arg1 = ((api.java.lang.reflect.Method) o0).invoke(arg1, o1);
                     o0 = "null cannot be cast to non-null type kotlin.Boolean";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     return arg1;
             }

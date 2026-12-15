@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaSessionCompat$c */
+/** MediaSessionCompat.java (android.support.v4.media.session.MediaSessionCompat$c) */
 public abstract class MediaSessionCompat$c {
 
     /** a()Landroid/support/v4/media/session/MediaSessionCompat$Token; */

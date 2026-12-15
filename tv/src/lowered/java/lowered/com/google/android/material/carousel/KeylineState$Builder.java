@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.carousel;
 
-/** com.google.android.material.carousel.KeylineState$Builder */
+/** KeylineState.java (com.google.android.material.carousel.KeylineState$Builder) */
 public final class KeylineState$Builder {
     public static final int NO_INDEX = -1;
     public static final float UNKNOWN_LOC = 0x1.0000000000000p-149f;

@@ -1,6 +1,6 @@
 package lowered.androidx.palette.graphics;
 
-/** androidx.palette.graphics.Palette$Swatch */
+/** Palette.java (androidx.palette.graphics.Palette$Swatch) */
 public final class Palette$Swatch {
     public int mBlue;
     public int mBodyTextColor;

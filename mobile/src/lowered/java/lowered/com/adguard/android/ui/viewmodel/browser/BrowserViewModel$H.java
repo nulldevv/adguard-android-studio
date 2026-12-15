@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.viewmodel.browser;
 
-/** com.adguard.android.ui.viewmodel.browser.BrowserViewModel$H */
+/** BrowserViewModel.kt (com.adguard.android.ui.viewmodel.browser.BrowserViewModel$H) */
 public final class BrowserViewModel$H {
     /** Lcom/adguard/android/ui/viewmodel/browser/BrowserViewModel; */
     public Object e;
@@ -11,7 +11,7 @@ public final class BrowserViewModel$H {
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$H) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class BrowserViewModel$H {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$H) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -51,8 +51,8 @@ public final class BrowserViewModel$H {
                     if (i2 == 0) { block = 8; continue; }
                 case 5:
                     o2 = ((api.java.util.Iterator) o1).next();
-                    o2 = bridge.Runtime.cast(o2, api.s1.d.class);
-                    i2 = ((api.s1.d) o2).f();
+                    o2 = bridge.Runtime.cast(o2, api.s1.Tab.class);
+                    i2 = ((api.s1.Tab) o2).getPendingDelete();
                     i2 = i2 ^ 1;
                     if (i2 == 0) { block = 4; continue; }
                 case 6:
@@ -62,7 +62,7 @@ public final class BrowserViewModel$H {
                     api.f7.q.v();
                     block = 4; continue;
                 case 8:
-                    ((api.K2.c) o0).v(i3);
+                    ((api.K2.HomeTabAssistant) o0).v(i3);
                     return;
             }
         }

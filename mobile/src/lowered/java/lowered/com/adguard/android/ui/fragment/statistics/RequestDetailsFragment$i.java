@@ -1,12 +1,12 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) */
 public final class RequestDetailsFragment$i {
-    public String g;
-    public String h;
-    public int i;
+    public String name;
+    public String value;
+    public int endIcon;
     /** LH0/a; */
-    public Object j;
+    public Object originalCertificateInfo;
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object k;
 
@@ -16,10 +16,10 @@ public final class RequestDetailsFragment$i {
         int i0 = 0, i5 = 0, i8 = 0, i10 = 0, i11 = 0, i12 = 0;
         o0 = "value";
         o4 = arg3;
-        api.kotlin.jvm.internal.p.g(o4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o4, o0);
         o0 = "originalCertificateInfo";
         o6 = arg5;
-        api.kotlin.jvm.internal.p.g(o6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o0);
         i0 = 0;
         o0 = null;
         o9 = new api.java.lang.Object[i0];
@@ -30,7 +30,7 @@ public final class RequestDetailsFragment$i {
         o10 = null;
         o7 = arg1;
         i8 = arg2;
-        o3 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o7, i8, o9, o10, i11, o12);
+        o3 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o7, i8, o9, o10, i11, o12);
         o1 = self;
         o2 = arg1;
         i5 = arg4;
@@ -43,11 +43,11 @@ public final class RequestDetailsFragment$i {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
         int i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "name";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = "originalCertificateInfo";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).k = arg1;
         i2 = api.e.g.f4;
         o0 = api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i$a.$allocate();
@@ -70,11 +70,11 @@ public final class RequestDetailsFragment$i {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.A) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).h = arg3;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).i = arg4;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).j = arg5;
+        ((api.N4.RecyclerEntities$A) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).name = arg2;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).value = arg3;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).endIcon = arg4;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$i) self).originalCertificateInfo = arg5;
         return;
     }
 }

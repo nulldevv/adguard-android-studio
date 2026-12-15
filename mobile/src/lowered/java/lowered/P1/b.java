@@ -1,6 +1,6 @@
 package lowered.P1;
 
-/** P1.b */
+/** R8$$SyntheticClass (P1.b) */
 public final class b {
     /** Lcom/adguard/android/ui/fragment/ApplySettingsFragment; */
     public Object e;

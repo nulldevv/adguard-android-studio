@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 */
+/** KotlinNamesAnnotationIntrospector.kt (com.fasterxml.jackson.module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1) */
 public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
     /** Lcom/fasterxml/jackson/databind/introspect/Annotated; */
     public Object $member;
@@ -13,7 +13,7 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1) self).this$0 = arg1;
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1) self).$member = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -35,7 +35,7 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1) self).this$0;
                     arg1 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) arg1).getCache();
                     o0 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1) self).$member;
@@ -56,15 +56,15 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                     o1 = null;
                     if (o0 == null) { block = 62; continue; }
                 case 3:
-                    o2 = api.B7.d.f(arg1);
-                    i2 = api.kotlin.jvm.internal.p.b(o2, o0);
+                    o2 = api.B7.KClasses.getPrimaryConstructor(arg1);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, o0);
                     i3 = 1;
                     if (i2 != 0) { block = 8; continue; }
                 case 4:
-                    o2 = api.B7.d.f(arg1);
+                    o2 = api.B7.KClasses.getPrimaryConstructor(arg1);
                     if (o2 != null) { block = 7; continue; }
                 case 5:
-                    o2 = ((api.kotlin.reflect.KClass) arg1).g();
+                    o2 = ((api.kotlin.reflect.KClass) arg1).getConstructors();
                     i2 = ((api.java.util.Collection) o2).size();
                     if (i2 != i3) { block = 7; continue; }
                 case 6:
@@ -75,7 +75,7 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                 case 8:
                     i2 = i3;
                 case 9:
-                    o4 = api.B7.d.e(arg1);
+                    o4 = api.B7.KClasses.getMemberProperties(arg1);
                     o5 = api.java.util.ArrayList.$allocate();
                     i6 = 10;
                     i6 = api.f7.q.x(o4, i6);
@@ -86,8 +86,8 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                     if (i6 == 0) { block = 12; continue; }
                 case 11:
                     o6 = ((api.java.util.Iterator) o4).next();
-                    o6 = bridge.Runtime.cast(o6, api.A7.m.class);
-                    o6 = ((api.A7.c) o6).getName();
+                    o6 = bridge.Runtime.cast(o6, api.A7.KProperty$m.class);
+                    o6 = ((api.A7.KCallable) o6).getName();
                     ((api.java.util.Collection) o5).add(o6);
                     block = 10; continue;
                 case 12:
@@ -96,7 +96,7 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                     ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$1) o5).$init(o4);
                     o4 = api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2.$allocate();
                     ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2) o4).$init(o5);
-                    o6 = ((api.kotlin.reflect.KClass) arg1).g();
+                    o6 = ((api.kotlin.reflect.KClass) arg1).getConstructors();
                     o6 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2) o4).invoke(o6);
                     i7 = (o6 instanceof api.java.util.Collection ? 1 : 0);
                     o8 = api.com.fasterxml.jackson.annotation.JsonCreator.class;
@@ -114,8 +114,8 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                     if (i7 == 0) { block = 14; continue; }
                 case 17:
                     o7 = ((api.java.util.Iterator) o6).next();
-                    o7 = bridge.Runtime.cast(o7, api.A7.f.class);
-                    o7 = ((api.A7.b) o7).getAnnotations();
+                    o7 = bridge.Runtime.cast(o7, api.A7.KFunction.class);
+                    o7 = ((api.A7.KAnnotatedElement) o7).getAnnotations();
                     i9 = (o7 instanceof api.java.util.Collection ? 1 : 0);
                     if (i9 == 0) { block = 20; continue; }
                 case 18:
@@ -131,9 +131,9 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                 case 22:
                     o9 = ((api.java.util.Iterator) o7).next();
                     o9 = bridge.Runtime.cast(o9, api.java.lang.annotation.Annotation.class);
-                    o9 = api.s7.a.a(o9);
-                    o9 = api.s7.a.b(o9);
-                    i9 = api.kotlin.jvm.internal.p.b(o9, o8);
+                    o9 = api.s7.JvmClassMapping.a(o9);
+                    o9 = api.s7.JvmClassMapping.b(o9);
+                    i9 = api.kotlin.jvm.internal.Intrinsics.b(o9, o8);
                     if (i9 == 0) { block = 21; continue; }
                 case 23:
                     i6 = i3;
@@ -142,15 +142,15 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                     o7 = bridge.Runtime.cast(o7, api.com.fasterxml.jackson.databind.introspect.AnnotatedConstructor.class);
                     o7 = ((api.com.fasterxml.jackson.databind.introspect.AnnotatedConstructor) o7).getType();
                     o9 = "member.type";
-                    api.kotlin.jvm.internal.p.f(o7, o9);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o9);
                     o7 = ((api.com.fasterxml.jackson.databind.JavaType) o7).getRawClass();
                     o9 = "member.type.rawClass";
-                    api.kotlin.jvm.internal.p.f(o7, o9);
-                    o7 = api.s7.a.e(o7);
-                    o7 = api.B7.d.a(o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o9);
+                    o7 = api.s7.JvmClassMapping.e(o7);
+                    o7 = api.B7.KClasses.getCompanionObject(o7);
                     if (o7 == null) { block = 28; continue; }
                 case 25:
-                    o7 = api.B7.d.b(o7);
+                    o7 = api.B7.KClasses.getDeclaredFunctions(o7);
                     if (o7 == null) { block = 28; continue; }
                 case 26:
                     o4 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1$2) o4).invoke(o7);
@@ -168,8 +168,8 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                     if (i7 == 0) { block = 28; continue; }
                 case 31:
                     o7 = ((api.java.util.Iterator) o4).next();
-                    o7 = bridge.Runtime.cast(o7, api.A7.f.class);
-                    o9 = ((api.A7.b) o7).getAnnotations();
+                    o7 = bridge.Runtime.cast(o7, api.A7.KFunction.class);
+                    o9 = ((api.A7.KAnnotatedElement) o7).getAnnotations();
                     i10 = (o9 instanceof api.java.util.Collection ? 1 : 0);
                     if (i10 == 0) { block = 34; continue; }
                 case 32:
@@ -185,13 +185,13 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                 case 36:
                     o10 = ((api.java.util.Iterator) o9).next();
                     o10 = bridge.Runtime.cast(o10, api.java.lang.annotation.Annotation.class);
-                    o10 = api.s7.a.a(o10);
-                    o10 = api.s7.a.b(o10);
-                    o11 = api.s7.b.class;
-                    i10 = api.kotlin.jvm.internal.p.b(o10, o11);
+                    o10 = api.s7.JvmClassMapping.a(o10);
+                    o10 = api.s7.JvmClassMapping.b(o10);
+                    o11 = api.s7.JvmPlatformAnnotations.class;
+                    i10 = api.kotlin.jvm.internal.Intrinsics.b(o10, o11);
                     if (i10 == 0) { block = 35; continue; }
                 case 37:
-                    o7 = ((api.A7.b) o7).getAnnotations();
+                    o7 = ((api.A7.KAnnotatedElement) o7).getAnnotations();
                     i9 = (o7 instanceof api.java.util.Collection ? 1 : 0);
                     if (i9 == 0) { block = 40; continue; }
                 case 38:
@@ -207,16 +207,16 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                 case 42:
                     o9 = ((api.java.util.Iterator) o7).next();
                     o9 = bridge.Runtime.cast(o9, api.java.lang.annotation.Annotation.class);
-                    o9 = api.s7.a.a(o9);
-                    o9 = api.s7.a.b(o9);
-                    i9 = api.kotlin.jvm.internal.p.b(o9, o8);
+                    o9 = api.s7.JvmClassMapping.a(o9);
+                    o9 = api.s7.JvmClassMapping.b(o9);
+                    i9 = api.kotlin.jvm.internal.Intrinsics.b(o9, o8);
                     if (i9 == 0) { block = 41; continue; }
                 case 43:
                     i4 = i3;
                 case 44:
-                    o7 = ((api.A7.c) o0).getParameters();
+                    o7 = ((api.A7.KCallable) o0).getParameters();
                     i7 = ((api.java.util.List) o7).size();
-                    o8 = ((api.A7.c) o0).getParameters();
+                    o8 = ((api.A7.KCallable) o0).getParameters();
                     i9 = (o8 instanceof api.java.util.Collection ? 1 : 0);
                     if (i9 == 0) { block = 47; continue; }
                 case 45:
@@ -233,8 +233,8 @@ public final class KotlinNamesAnnotationIntrospector$hasCreatorAnnotation$1 {
                     if (i10 == 0) { block = 52; continue; }
                 case 49:
                     o10 = ((api.java.util.Iterator) o8).next();
-                    o10 = bridge.Runtime.cast(o10, api.A7.j.class);
-                    o10 = ((api.A7.j) o10).getName();
+                    o10 = bridge.Runtime.cast(o10, api.A7.KParameter.class);
+                    o10 = ((api.A7.KParameter) o10).getName();
                     if (o10 == null) { block = 48; continue; }
                 case 50:
                     i9 = i9 + 1;

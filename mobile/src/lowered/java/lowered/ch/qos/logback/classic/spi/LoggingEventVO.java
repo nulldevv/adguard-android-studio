@@ -244,7 +244,7 @@ public final class LoggingEventVO {
                     return i1;
                 case 26:
                     o3 = ((api.ch.qos.logback.classic.spi.LoggingEventVO) arg1).marker;
-                    i2 = ((api.o9.f) o2).$equals(o3);
+                    i2 = ((api.o9.Marker) o2).$equals(o3);
                     if (i2 != 0) { block = 28; continue; }
                 case 27:
                     return i1;
@@ -313,8 +313,8 @@ public final class LoggingEventVO {
                     if (o0 == null) { block = 5; continue; }
                 case 3:
                     o1 = ((api.ch.qos.logback.classic.spi.LoggingEventVO) self).message;
-                    o0 = api.q9.e.a(o1, o0);
-                    o0 = ((api.q9.c) o0).a();
+                    o0 = api.q9.MessageFormatter.a(o1, o0);
+                    o0 = ((api.q9.FormattingTuple) o0).a();
                 case 4:
                     ((api.ch.qos.logback.classic.spi.LoggingEventVO) self).formattedMessage = o0;
                     block = 6; continue;

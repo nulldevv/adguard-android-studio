@@ -1,6 +1,6 @@
 package lowered.androidx.concurrent.futures;
 
-/** androidx.concurrent.futures.AbstractResolvableFuture$Failure$1 */
+/** AbstractResolvableFuture.java (androidx.concurrent.futures.AbstractResolvableFuture$Failure$1) */
 public final class AbstractResolvableFuture$Failure$1 {
 
     /** <init>(Ljava/lang/String;)V */

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.user_rules;
 
-/** com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$a$a */
+/** TvUserRulesFragment.kt (com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$a$a) */
 public final class TvUserRulesFragment$a$a {
     /** Lcom/adguard/android/ui/fragment/tv/user_rules/TvUserRulesFragment; */
     public Object e;
@@ -10,7 +10,7 @@ public final class TvUserRulesFragment$a$a {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$a$a) self).e = arg1;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -25,14 +25,14 @@ public final class TvUserRulesFragment$a$a {
         Object o0 = null, o1 = null, o2 = null;
         int iA1 = 0;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
         iA1 = api.e.e.m;
         o0 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o0).$init();
         o1 = "tv_add_user_filter_mode";
         o2 = api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment.w(arg1);
         ((api.android.os.Bundle) o0).putSerializable(o1, o2);
-        o1 = api.m6.E.a;
+        o1 = api.m6.Unit.a;
         api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment.z(arg1, iA1, o0);
         return;
     }
@@ -42,11 +42,11 @@ public final class TvUserRulesFragment$a$a {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA3 = 0;
         o0 = "$this$null";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = "view";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, arg1);
         arg1 = "<anonymous parameter 1>";
-        api.kotlin.jvm.internal.p.f(arg3, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, arg1);
         iA1 = api.e.j.o4;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg2).setMiddleTitle(iA1);
         iA1 = api.e.d.z;
@@ -55,22 +55,22 @@ public final class TvUserRulesFragment$a$a {
         o0 = null;
         i1 = 0;
         o1 = null;
-        api.j4.b$a.a(arg2, iA1, i1, iA3, o0);
+        api.j4.EndImage$a.a(arg2, iA1, i1, iA3, o0);
         arg1 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$a$a) self).e;
         arg3 = api.M1.g.$allocate();
         ((api.M1.g) arg3).$init(arg1);
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(arg3);
-        api.U1.a.b(arg2);
+        api.U1.FocusUtils.b(arg2);
         return;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.L3.v$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.L3.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.L3.n$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.L3.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$a$a) self).b(arg1, arg2, arg3);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 }

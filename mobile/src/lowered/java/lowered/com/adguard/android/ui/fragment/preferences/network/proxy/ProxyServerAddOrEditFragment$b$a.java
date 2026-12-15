@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.proxy;
 
-/** com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b$a */
+/** ProxyServerAddOrEditFragment.kt (com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b$a) */
 public final class ProxyServerAddOrEditFragment$b$a {
 
     /** <init>()V */
@@ -24,7 +24,7 @@ public final class ProxyServerAddOrEditFragment$b$a {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$b.values();
                     i1 = java.lang.reflect.Array.getLength(o0);
                     i2 = 0;

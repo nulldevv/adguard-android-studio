@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
 
-/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a */
+/** TrackingProtectionProtectAgainstDpiFragment.kt (com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) */
 public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -36,10 +36,10 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).e;
-                    o2 = ((api.C5.b) o2).a();
-                    o2 = bridge.Runtime.cast(o2, api.I2.a0$b.class);
+                    o2 = ((api.C5.OptionalHolder) o2).a();
+                    o2 = bridge.Runtime.cast(o2, api.I2.TrackingProtectionProtectAgainstDpiViewModel$b.class);
                     if (o2 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -48,7 +48,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o3 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment.C(o3);
                     if (o3 == null) { block = 4; continue; }
                 case 3:
-                    ((api.A2.b) o3).c();
+                    ((api.A2.TransitiveWarningHandler) o3).c();
                 case 4:
                     o12 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$a.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
@@ -58,7 +58,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o8 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$c.e;
                     o9 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$d.$allocate();
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$d) o9).$init(o4);
-                    o11 = ((api.I2.a0$b) o2).i();
+                    o11 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).i();
                     o3 = o12;
                     o10 = o2;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$a) o3).$init(o4, i5, i6, i7, o8, o9, o10, o11);
@@ -67,7 +67,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o14 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     i15 = api.e.l.oC;
                     i5 = api.e.l.nC;
-                    i4 = ((api.I2.a0$b) o2).b();
+                    i4 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).b();
                     o4 = api.java.lang.Integer.valueOf(i4);
                     o6 = new api.java.lang.Object[] {(api.java.lang.Object) o4};
                     i8 = 4;
@@ -76,8 +76,8 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i7 = 0;
                     o7 = null;
                     o4 = o14;
-                    o16 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o4, i5, o6, o7, i8, o9);
-                    o4 = ((api.I2.a0$b) o2).c();
+                    o16 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o4, i5, o6, o7, i8, o9);
+                    o4 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).c();
                     o5 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$l.a;
                     i4 = ((api.java.lang.Enum) o4).ordinal();
                     i4 = ((int[]) o5)[i4];
@@ -92,8 +92,8 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                         case 6: block = 6; continue;
                     }
                 case 5:
-                    o1 = api.e7.l.$allocate();
-                    ((api.e7.l) o1).$init();
+                    o1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o1).$init();
                     throw (Throwable) o1;
                 case 6:
                     o4 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
@@ -106,11 +106,11 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i9 = 0;
                     o9 = null;
                     o6 = o4;
-                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     o8 = new api.java.lang.Object[] {(api.java.lang.Object) o6};
                     o6 = o4;
                     i7 = i12;
-                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                 case 7:
                     o17 = o4;
                     block = 13; continue;
@@ -125,11 +125,11 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i9 = 0;
                     o9 = null;
                     o6 = o4;
-                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     o8 = new api.java.lang.Object[] {(api.java.lang.Object) o6};
                     o6 = o4;
                     i7 = i12;
-                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     block = 7; continue;
                 case 9:
                     o4 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
@@ -142,11 +142,11 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i9 = 0;
                     o9 = null;
                     o6 = o4;
-                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     o8 = new api.java.lang.Object[] {(api.java.lang.Object) o6};
                     o6 = o4;
                     i7 = i12;
-                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     block = 7; continue;
                 case 10:
                     o4 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
@@ -159,11 +159,11 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i9 = 0;
                     o9 = null;
                     o6 = o4;
-                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     o8 = new api.java.lang.Object[] {(api.java.lang.Object) o6};
                     o6 = o4;
                     i7 = i12;
-                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     block = 7; continue;
                 case 11:
                     o4 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
@@ -176,13 +176,13 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i9 = 0;
                     o9 = null;
                     o6 = o4;
-                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
-                    i7 = ((api.I2.a0$b) o2).b();
+                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
+                    i7 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).b();
                     o7 = api.java.lang.Integer.valueOf(i7);
                     o8 = new api.java.lang.Object[] {(api.java.lang.Object) o6, (api.java.lang.Object) o7};
                     o6 = o4;
                     i7 = i12;
-                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     block = 7; continue;
                 case 12:
                     o4 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
@@ -195,23 +195,23 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i9 = 0;
                     o9 = null;
                     o6 = o4;
-                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
-                    i7 = ((api.I2.a0$b) o2).b();
+                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
+                    i7 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).b();
                     o7 = api.java.lang.Integer.valueOf(i7);
                     o8 = new api.java.lang.Object[] {(api.java.lang.Object) o6, (api.java.lang.Object) o7};
                     o6 = o4;
                     i7 = i12;
-                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o4 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     block = 7; continue;
                 case 13:
-                    i18 = ((api.I2.a0$b) o2).a();
+                    i18 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).a();
                     o4 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$e.$allocate();
                     o6 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$e) o4).$init(o6);
                     o6 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$f.$allocate();
                     o7 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$f) o6).$init(o7);
-                    o21 = ((api.I2.a0$b) o2).i();
+                    o21 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).i();
                     o13 = o3;
                     o19 = o4;
                     o20 = o6;
@@ -228,10 +228,10 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i9 = 0;
                     o9 = null;
                     o6 = o4;
-                    o25 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o25 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                     o5 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     i6 = api.e.l.pC;
-                    i7 = ((api.I2.a0$b) o2).g();
+                    i7 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).g();
                     o7 = api.java.lang.Integer.valueOf(i7);
                     o7 = new api.java.lang.Object[] {(api.java.lang.Object) o7};
                     i9 = 4;
@@ -239,25 +239,25 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o10 = null;
                     i8 = 0;
                     o8 = null;
-                    o26 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o5, i6, o7, o8, i9, o10);
-                    i27 = ((api.I2.a0$b) o2).f();
+                    o26 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o5, i6, o7, o8, i9, o10);
+                    i27 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).f();
                     o5 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$g.$allocate();
                     o6 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$g) o5).$init(o6);
                     o6 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$h.$allocate();
                     o7 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$h) o6).$init(o7);
-                    o30 = ((api.I2.a0$b) o2).i();
+                    o30 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).i();
                     o22 = o3;
                     o23 = o4;
                     o28 = o5;
                     o29 = o6;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b) o22).$init(o23, i24, o25, o26, i27, o28, o29, o30);
                     ((api.java.util.List) o1).add(o3);
-                    i3 = ((api.I2.a0$b) o2).a();
+                    i3 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).a();
                     if (i3 != 0) { block = 17; continue; }
                 case 14:
-                    i3 = ((api.I2.a0$b) o2).f();
+                    i3 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).f();
                     if (i3 != 0) { block = 17; continue; }
                 case 15:
                     o3 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
@@ -275,7 +275,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o5 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     i6 = api.e.l.xC;
                     i10 = api.e.l.wC;
-                    i4 = ((api.I2.a0$b) o2).l();
+                    i4 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).l();
                     o4 = api.java.lang.Integer.valueOf(i4);
                     o11 = new api.java.lang.Object[] {(api.java.lang.Object) o4};
                     i13 = 4;
@@ -284,7 +284,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     i12 = 0;
                     o12 = null;
                     o9 = o5;
-                    o7 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o9, i10, o11, o12, i13, o14);
+                    o7 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o9, i10, o11, o12, i13, o14);
                     o9 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$i.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$i) o9).$init(o4, o2, o8);
@@ -301,7 +301,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o9 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$k.$allocate();
                     o3 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a) o0).i;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$k) o9).$init(o3);
-                    o11 = ((api.I2.a0$b) o2).i();
+                    o11 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).i();
                     o3 = o12;
                     o10 = o2;
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d) o3).$init(o4, i5, i6, o7, o8, o9, o10, o11);
@@ -313,7 +313,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$g$a {
                     o8 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$a.e;
                     o9 = api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$b.$allocate();
                     ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$g$a$b) o9).$init(o4);
-                    o11 = ((api.I2.a0$b) o2).i();
+                    o11 = ((api.I2.TrackingProtectionProtectAgainstDpiViewModel$b) o2).i();
                     i12 = 4;
                     i13 = 0;
                     o13 = null;

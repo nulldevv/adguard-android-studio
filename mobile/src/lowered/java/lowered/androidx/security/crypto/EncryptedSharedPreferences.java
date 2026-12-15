@@ -1,6 +1,6 @@
 package lowered.androidx.security.crypto;
 
-/** androidx.security.crypto.EncryptedSharedPreferences */
+/** EncryptedSharedPreferences.java (androidx.security.crypto.EncryptedSharedPreferences) */
 public final class EncryptedSharedPreferences {
     public static final String KEY_KEYSET_ALIAS = "__androidx_security_crypto_encrypted_prefs_key_keyset__";
     public static final String NULL_VALUE = "__NULL__";
@@ -41,46 +41,46 @@ public final class EncryptedSharedPreferences {
     public static Object create$2(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int iA4 = 0;
-        api.h6.b.a();
-        api.c6.a.b();
+        api.h6.DeterministicAeadConfig.a();
+        api.c6.AeadConfig.b();
         arg3 = ((api.android.content.Context) arg3).getApplicationContext();
-        o0 = api.i6.a$b.$allocate();
-        ((api.i6.a$b) o0).$init();
+        o0 = api.i6.AndroidKeysetManager$b.$allocate();
+        ((api.i6.AndroidKeysetManager$b) o0).$init();
         arg4 = ((api.androidx.security.crypto.EncryptedSharedPreferences$PrefKeyEncryptionScheme) arg4).getKeyTemplate();
-        arg4 = ((api.i6.a$b) o0).l(arg4);
+        arg4 = ((api.i6.AndroidKeysetManager$b) o0).l(arg4);
         o0 = "__androidx_security_crypto_encrypted_prefs_key_keyset__";
-        arg4 = ((api.i6.a$b) arg4).n(arg3, o0, arg1);
+        arg4 = ((api.i6.AndroidKeysetManager$b) arg4).n(arg3, o0, arg1);
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         o1 = "android-keystore://";
         ((api.java.lang.StringBuilder) o0).append(o1);
         ((api.java.lang.StringBuilder) o0).append(arg2);
         o0 = ((api.java.lang.StringBuilder) o0).$toString();
-        arg4 = ((api.i6.a$b) arg4).m(o0);
-        arg4 = ((api.i6.a$b) arg4).f();
-        arg4 = ((api.i6.a) arg4).d();
-        o0 = api.i6.a$b.$allocate();
-        ((api.i6.a$b) o0).$init();
+        arg4 = ((api.i6.AndroidKeysetManager$b) arg4).m(o0);
+        arg4 = ((api.i6.AndroidKeysetManager$b) arg4).f();
+        arg4 = ((api.i6.AndroidKeysetManager) arg4).d();
+        o0 = api.i6.AndroidKeysetManager$b.$allocate();
+        ((api.i6.AndroidKeysetManager$b) o0).$init();
         arg5 = ((api.androidx.security.crypto.EncryptedSharedPreferences$PrefValueEncryptionScheme) arg5).getKeyTemplate();
-        arg5 = ((api.i6.a$b) o0).l(arg5);
+        arg5 = ((api.i6.AndroidKeysetManager$b) o0).l(arg5);
         o0 = "__androidx_security_crypto_encrypted_prefs_value_keyset__";
-        arg5 = ((api.i6.a$b) arg5).n(arg3, o0, arg1);
+        arg5 = ((api.i6.AndroidKeysetManager$b) arg5).n(arg3, o0, arg1);
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         ((api.java.lang.StringBuilder) o0).append(o1);
         ((api.java.lang.StringBuilder) o0).append(arg2);
         o0 = ((api.java.lang.StringBuilder) o0).$toString();
-        arg5 = ((api.i6.a$b) arg5).m(o0);
-        arg5 = ((api.i6.a$b) arg5).f();
-        arg5 = ((api.i6.a) arg5).d();
-        o0 = api.b6.e.class;
-        arg4 = ((api.b6.n) arg4).k(o0);
+        arg5 = ((api.i6.AndroidKeysetManager$b) arg5).m(o0);
+        arg5 = ((api.i6.AndroidKeysetManager$b) arg5).f();
+        arg5 = ((api.i6.AndroidKeysetManager) arg5).d();
+        o0 = api.b6.DeterministicAead.class;
+        arg4 = ((api.b6.KeysetHandle) arg4).k(o0);
         o5 = arg4;
-        o5 = bridge.Runtime.cast(o5, api.b6.e.class);
-        arg4 = api.b6.a.class;
-        arg4 = ((api.b6.n) arg5).k(arg4);
+        o5 = bridge.Runtime.cast(o5, api.b6.DeterministicAead.class);
+        arg4 = api.b6.Aead.class;
+        arg4 = ((api.b6.KeysetHandle) arg5).k(arg4);
         o4 = arg4;
-        o4 = bridge.Runtime.cast(o4, api.b6.a.class);
+        o4 = bridge.Runtime.cast(o4, api.b6.Aead.class);
         arg4 = api.androidx.security.crypto.EncryptedSharedPreferences.$allocate();
         iA4 = 0;
         arg5 = null;
@@ -132,11 +132,11 @@ public final class EncryptedSharedPreferences {
                     try {
                         i3 = 0;
                         o3 = null;
-                        o1 = api.q6.g.a(o1, i3);
+                        o1 = api.q6.Base64.a(o1, i3);
                         o4 = ((api.androidx.security.crypto.EncryptedSharedPreferences) self).mValueAead;
                         o5 = api.java.nio.charset.StandardCharsets.UTF_8;
                         arg1 = ((api.java.lang.String) arg1).getBytes(o5);
-                        arg1 = ((api.b6.a) o4).b(o1, arg1);
+                        arg1 = ((api.b6.Aead) o4).b(o1, arg1);
                         arg1 = api.java.nio.ByteBuffer.wrap(arg1);
                         ((api.java.nio.ByteBuffer) arg1).position(i3);
                         i1 = ((api.java.nio.ByteBuffer) arg1).getInt();
@@ -410,10 +410,10 @@ public final class EncryptedSharedPreferences {
                         o0 = ((api.androidx.security.crypto.EncryptedSharedPreferences) self).mKeyDeterministicAead;
                         i1 = 0;
                         o1 = null;
-                        arg1 = api.q6.g.a(arg1, i1);
+                        arg1 = api.q6.Base64.a(arg1, i1);
                         o1 = ((api.androidx.security.crypto.EncryptedSharedPreferences) self).mFileName;
                         o1 = ((api.java.lang.String) o1).getBytes();
-                        arg1 = ((api.b6.e) o0).b(arg1, o1);
+                        arg1 = ((api.b6.DeterministicAead) o0).b(arg1, o1);
                         o0 = api.java.lang.String.$allocate();
                         o1 = api.java.nio.charset.StandardCharsets.UTF_8;
                         ((api.java.lang.String) o0).$init(arg1, o1);
@@ -474,8 +474,8 @@ public final class EncryptedSharedPreferences {
                         arg1 = ((api.java.lang.String) arg1).getBytes(o1);
                         o1 = ((api.androidx.security.crypto.EncryptedSharedPreferences) self).mFileName;
                         o1 = ((api.java.lang.String) o1).getBytes();
-                        arg1 = ((api.b6.e) o0).a(arg1, o1);
-                        arg1 = api.q6.g.d(arg1);
+                        arg1 = ((api.b6.DeterministicAead) o0).a(arg1, o1);
+                        arg1 = api.q6.Base64.d(arg1);
                     } catch (caught.api.java.security.GeneralSecurityException error) {
                         caughtError = error;
                         block = 4; continue;
@@ -505,9 +505,9 @@ public final class EncryptedSharedPreferences {
         o0 = ((api.androidx.security.crypto.EncryptedSharedPreferences) self).mValueAead;
         o1 = api.java.nio.charset.StandardCharsets.UTF_8;
         o1 = ((api.java.lang.String) arg1).getBytes(o1);
-        arg2 = ((api.b6.a) o0).a(arg2, o1);
+        arg2 = ((api.b6.Aead) o0).a(arg2, o1);
         o0 = api.android.util.Pair.$allocate();
-        arg2 = api.q6.g.d(arg2);
+        arg2 = api.q6.Base64.d(arg2);
         ((api.android.util.Pair) o0).$init(arg1, arg2);
         return o0;
     }

@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.WindowInsetsCompat$Impl20 */
+/** WindowInsetsCompat.java (androidx.core.view.WindowInsetsCompat$Impl20) */
 public final class WindowInsetsCompat$Impl20 {
     /** Ljava/lang/Class; */
     public static Object sAttachInfoClass;
@@ -141,7 +141,7 @@ public final class WindowInsetsCompat$Impl20 {
                         arg1 = "Failed to get visible insets. getViewRootImpl() returned null from the provided view. This means that the view is either not attached or the method has been overridden";
                         o1 = api.java.lang.NullPointerException.$allocate();
                         ((api.java.lang.NullPointerException) o1).$init();
-                        api.io.sentry.android.core.w0.g(o0, arg1, o1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.g(o0, arg1, o1);
                         return o2;
                     } catch (caught.api.java.lang.ReflectiveOperationException error) {
                         caughtError = error;
@@ -184,7 +184,7 @@ public final class WindowInsetsCompat$Impl20 {
                     o3 = ((api.java.lang.Throwable) arg1).getMessage();
                     ((api.java.lang.StringBuilder) o1).append(o3);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.e(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, o1, arg1);
                 case 14:
                     return o2;
                 case 15:
@@ -245,7 +245,7 @@ public final class WindowInsetsCompat$Impl20 {
                     ((api.java.lang.StringBuilder) o2).append(o3);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
                     o3 = "WindowInsetsCompat";
-                    api.io.sentry.android.core.w0.e(o3, o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o2, o1);
                 case 4:
                     api.androidx.core.view.WindowInsetsCompat$Impl20.sVisibleRectReflectionFetched = i0;
                     return;

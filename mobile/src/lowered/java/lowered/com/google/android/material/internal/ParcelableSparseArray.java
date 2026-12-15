@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.ParcelableSparseArray */
+/** ParcelableSparseArray.java (com.google.android.material.internal.ParcelableSparseArray) */
 public final class ParcelableSparseArray {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

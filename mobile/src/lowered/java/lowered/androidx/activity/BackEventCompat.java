@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.BackEventCompat */
+/** BackEventCompat.kt (androidx.activity.BackEventCompat) */
 public final class BackEventCompat {
     /** Landroidx/activity/BackEventCompat$Companion; */
     public static Object Companion;
@@ -24,29 +24,29 @@ public final class BackEventCompat {
     }
 
     /** <init>(FFFI)V */
-    public static void initialize(Object self, float arg1, float arg2, float arg3, int arg4) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
-        int bits2 = Float.floatToRawIntBits(arg2);
-        int bits3 = Float.floatToRawIntBits(arg3);
+    public static void initialize(Object self, float touchX, float touchY, float progress, int swipeEdge) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(touchX);
+        int bits2 = Float.floatToRawIntBits(touchY);
+        int bits3 = Float.floatToRawIntBits(progress);
         ((api.java.lang.Object) self).$init();
         ((api.androidx.activity.BackEventCompat) self).touchX = Float.intBitsToFloat(bits1);
         ((api.androidx.activity.BackEventCompat) self).touchY = Float.intBitsToFloat(bits2);
         ((api.androidx.activity.BackEventCompat) self).progress = Float.intBitsToFloat(bits3);
-        ((api.androidx.activity.BackEventCompat) self).swipeEdge = arg4;
+        ((api.androidx.activity.BackEventCompat) self).swipeEdge = swipeEdge;
         return;
     }
 
     /** <init>(Landroid/window/BackEvent;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object backEvent) throws Throwable {
         Object o0 = null;
         int i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         o0 = "backEvent";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(backEvent, o0);
         o0 = api.androidx.activity.Api34Impl.INSTANCE;
-        i1 = Float.floatToRawIntBits(((api.androidx.activity.Api34Impl) o0).touchX(arg1));
-        i2 = Float.floatToRawIntBits(((api.androidx.activity.Api34Impl) o0).touchY(arg1));
-        i3 = Float.floatToRawIntBits(((api.androidx.activity.Api34Impl) o0).progress(arg1));
-        iA1 = ((api.androidx.activity.Api34Impl) o0).swipeEdge(arg1);
+        i1 = Float.floatToRawIntBits(((api.androidx.activity.Api34Impl) o0).touchX(backEvent));
+        i2 = Float.floatToRawIntBits(((api.androidx.activity.Api34Impl) o0).touchY(backEvent));
+        i3 = Float.floatToRawIntBits(((api.androidx.activity.Api34Impl) o0).progress(backEvent));
+        iA1 = ((api.androidx.activity.Api34Impl) o0).swipeEdge(backEvent);
         ((api.androidx.activity.BackEventCompat) self).$init(Float.intBitsToFloat(i1), Float.intBitsToFloat(i2), Float.intBitsToFloat(i3), iA1);
         return;
     }

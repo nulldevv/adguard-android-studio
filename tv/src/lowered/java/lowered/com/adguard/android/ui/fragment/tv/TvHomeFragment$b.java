@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvHomeFragment$b */
+/** TvHomeFragment.kt (com.adguard.android.ui.fragment.tv.TvHomeFragment$b) */
 public final class TvHomeFragment$b {
     /** Lu6/a; */
     public static Object $ENTRIES;
@@ -69,7 +69,7 @@ public final class TvHomeFragment$b {
         api.com.adguard.android.ui.fragment.tv.TvHomeFragment$b.PausedDueToThirdPartyVpn = o0;
         o0 = api.com.adguard.android.ui.fragment.tv.TvHomeFragment$b.$values();
         api.com.adguard.android.ui.fragment.tv.TvHomeFragment$b.$VALUES = o0;
-        o0 = api.u6.b.a(o0);
+        o0 = api.u6.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.tv.TvHomeFragment$b.$ENTRIES = o0;
         return;
     }

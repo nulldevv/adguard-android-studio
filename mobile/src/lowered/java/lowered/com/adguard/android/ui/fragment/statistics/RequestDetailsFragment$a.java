@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a) */
 public final class RequestDetailsFragment$a {
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object g;
@@ -14,10 +14,10 @@ public final class RequestDetailsFragment$a {
             switch (block) {
                 case 0:
                     o0 = "filterRuleAction";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$a) self).g = arg1;
-                    o0 = ((api.T2.c) arg2).Z();
-                    o1 = api.T2.k.Whitelist;
+                    o0 = ((api.T2.FilterRuleAction) arg2).Z();
+                    o1 = api.T2.RuleType.Whitelist;
                     if (o0 != o1) { block = 3; continue; }
                 case 1:
                     i0 = api.e.g.d4;
@@ -42,7 +42,7 @@ public final class RequestDetailsFragment$a {
                     i7 = 0;
                     o7 = null;
                     o1 = self;
-                    ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+                    ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
                     return;
             }
         }

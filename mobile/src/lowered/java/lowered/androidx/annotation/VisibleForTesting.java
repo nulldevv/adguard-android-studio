@@ -1,6 +1,6 @@
 package lowered.androidx.annotation;
 
-/** androidx.annotation.VisibleForTesting */
+/** VisibleForTesting.kt (androidx.annotation.VisibleForTesting) */
 public abstract class VisibleForTesting {
     /** Landroidx/annotation/VisibleForTesting$Companion; */
     public static Object Companion;
@@ -10,7 +10,7 @@ public abstract class VisibleForTesting {
     public static final int PROTECTED = 4;
 
     /** otherwise()I */
-    public abstract int otherwise();
+    public abstract int getOtherwise();
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {

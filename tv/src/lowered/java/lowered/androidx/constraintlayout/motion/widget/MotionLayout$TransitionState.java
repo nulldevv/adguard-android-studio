@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.MotionLayout$TransitionState */
+/** MotionLayout.java (androidx.constraintlayout.motion.widget.MotionLayout$TransitionState) */
 public final class MotionLayout$TransitionState {
     /** [Landroidx/constraintlayout/motion/widget/MotionLayout$TransitionState; */
     public static Object[] $VALUES;

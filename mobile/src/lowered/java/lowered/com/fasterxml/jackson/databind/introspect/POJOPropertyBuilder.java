@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.POJOPropertyBuilder */
+/** POJOPropertyBuilder.java (com.fasterxml.jackson.databind.introspect.POJOPropertyBuilder) */
 public final class POJOPropertyBuilder {
     /** Lcom/fasterxml/jackson/databind/AnnotationIntrospector$ReferenceProperty; */
     public static Object NOT_REFEFERENCE_PROP;

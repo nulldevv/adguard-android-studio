@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActivityChooserModel */
+/** ActivityChooserModel.java (androidx.appcompat.widget.ActivityChooserModel) */
 public final class ActivityChooserModel {
     public static final String ATTRIBUTE_ACTIVITY = "activity";
     public static final String ATTRIBUTE_TIME = "time";
@@ -631,7 +631,7 @@ public final class ActivityChooserModel {
                         o0 = ((api.androidx.appcompat.widget.ActivityChooserModel) self).mHistoryFileName;
                         ((api.java.lang.StringBuilder) o4).append(o0);
                         o0 = ((api.java.lang.StringBuilder) o4).$toString();
-                        api.io.sentry.android.core.w0.e(o3, o0, o2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, o2);
                         if (o1 == null) { block = 28; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -653,7 +653,7 @@ public final class ActivityChooserModel {
                         o0 = ((api.androidx.appcompat.widget.ActivityChooserModel) self).mHistoryFileName;
                         ((api.java.lang.StringBuilder) o4).append(o0);
                         o0 = ((api.java.lang.StringBuilder) o4).$toString();
-                        api.io.sentry.android.core.w0.e(o3, o0, o2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o0, o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;

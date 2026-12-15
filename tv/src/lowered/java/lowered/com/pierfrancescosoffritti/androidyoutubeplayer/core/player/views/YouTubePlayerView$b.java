@@ -1,6 +1,6 @@
 package lowered.com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views;
 
-/** com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView$b */
+/** YouTubePlayerView.kt (com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView$b) */
 public final class YouTubePlayerView$b {
     /** Lcom/pierfrancescosoffritti/androidyoutubeplayer/core/player/views/YouTubePlayerView; */
     public Object a;
@@ -33,8 +33,8 @@ public final class YouTubePlayerView$b {
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.E5.b.class);
-                    ((api.E5.b) o1).a();
+                    o1 = bridge.Runtime.cast(o1, api.E5.FullscreenListener.class);
+                    ((api.E5.FullscreenListener) o1).a();
                     block = 2; continue;
                 case 4:
                     return;
@@ -48,7 +48,7 @@ public final class YouTubePlayerView$b {
     }
 
     /** b(Landroid/view/View;LB6/a;)V */
-    public static void b(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void b(Object self, Object fullscreenView, Object exitFullscreen) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -56,9 +56,9 @@ public final class YouTubePlayerView$b {
             switch (block) {
                 case 0:
                     o0 = "fullscreenView";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(fullscreenView, o0);
                     o0 = "exitFullscreen";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(exitFullscreen, o0);
                     o0 = ((api.com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView$b) self).a;
                     o0 = api.com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView.a(o0);
                     i0 = ((api.java.util.Set) o0).isEmpty();
@@ -72,16 +72,16 @@ public final class YouTubePlayerView$b {
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.E5.b.class);
-                    ((api.E5.b) o1).b(arg1, arg2);
+                    o1 = bridge.Runtime.cast(o1, api.E5.FullscreenListener.class);
+                    ((api.E5.FullscreenListener) o1).b(fullscreenView, exitFullscreen);
                     block = 2; continue;
                 case 4:
                     return;
                 case 5:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
-                    arg2 = "To enter fullscreen you need to first register a FullscreenListener.";
-                    ((api.java.lang.IllegalStateException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    fullscreenView = api.java.lang.IllegalStateException.$allocate();
+                    exitFullscreen = "To enter fullscreen you need to first register a FullscreenListener.";
+                    ((api.java.lang.IllegalStateException) fullscreenView).$init(exitFullscreen);
+                    throw (Throwable) fullscreenView;
             }
         }
     }

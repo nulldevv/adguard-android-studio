@@ -1,25 +1,25 @@
 package lowered.com.adguard.mobile.multikit.common.ui.stories;
 
-/** com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay */
+/** StoriesTouchOverlay.kt (com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) */
 public final class StoriesTouchOverlay {
     /** Landroid/view/GestureDetector; */
-    public Object e;
-    public int i;
-    public float j;
-    public float k;
-    public boolean l;
-    public boolean m;
+    public Object gestureDetector;
+    public int touchSlop;
+    public float downX;
+    public float downY;
+    public boolean allow;
+    public boolean longPressTriggered;
     /** Lc5/q; */
-    public Object n;
+    public Object listener;
     /** Landroid/view/ViewGroup; */
-    public Object o;
+    public Object contentContainer;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -33,22 +33,22 @@ public final class StoriesTouchOverlay {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null, oA3 = null;
         int iA1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.widget.FrameLayout) self).$init(arg1, arg2, arg3);
-        arg2 = api.android.view.GestureDetector.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+        ((api.android.widget.FrameLayout) self).$init(context, attrs, defStyleAttr);
+        attrs = api.android.view.GestureDetector.$allocate();
         oA3 = api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay$a.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay$a) oA3).$init(self);
-        ((api.android.view.GestureDetector) arg2).$init(arg1, oA3);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).e = arg2;
-        arg1 = api.android.view.ViewConfiguration.get(arg1);
-        iA1 = ((api.android.view.ViewConfiguration) arg1).getScaledTouchSlop();
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).i = iA1;
+        ((api.android.view.GestureDetector) attrs).$init(context, oA3);
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).gestureDetector = attrs;
+        context = api.android.view.ViewConfiguration.get(context);
+        iA1 = ((api.android.view.ViewConfiguration) context).getScaledTouchSlop();
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).touchSlop = iA1;
         iA1 = 1;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).l = iA1;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).allow = iA1;
         return;
     }
 
@@ -80,7 +80,7 @@ public final class StoriesTouchOverlay {
 
     /** a(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesTouchOverlay;)Lc5/q; */
     public static Object a(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) arg1).n;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) arg1).listener;
         return arg1;
     }
 
@@ -93,26 +93,26 @@ public final class StoriesTouchOverlay {
 
     /** c(Lcom/adguard/mobile/multikit/common/ui/stories/StoriesTouchOverlay;Z)V */
     public static void c(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) arg1).m = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) arg1).longPressTriggered = arg2;
         return;
     }
 
     /** d(Landroid/view/ViewGroup;II)Z */
-    public static int d(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static int d(Object self, Object group, int arg2, int arg3) throws Throwable {
         Object o1 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.android.view.ViewGroup) arg1).getChildCount();
+                    i0 = ((api.android.view.ViewGroup) group).getChildCount();
                     i1 = 0;
                     o1 = null;
                     i2 = i1;
                 case 1:
                     if (i2 >= i0) { block = 12; continue; }
                 case 2:
-                    o3 = ((api.android.view.ViewGroup) arg1).getChildAt(i2);
+                    o3 = ((api.android.view.ViewGroup) group).getChildAt(i2);
                     i4 = ((api.android.view.View) o3).isShown();
                     if (i4 == 0) { block = 11; continue; }
                 case 3:
@@ -159,7 +159,7 @@ public final class StoriesTouchOverlay {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).contentContainer;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     iA1 = 0;
@@ -177,7 +177,7 @@ public final class StoriesTouchOverlay {
     }
 
     /** onInterceptTouchEvent(Landroid/view/MotionEvent;)Z */
-    public static int onInterceptTouchEvent(Object self, Object arg1) throws Throwable {
+    public static int onInterceptTouchEvent(Object self, Object ev) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -185,8 +185,8 @@ public final class StoriesTouchOverlay {
             switch (block) {
                 case 0:
                     o0 = "ev";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    api.kotlin.jvm.internal.Intrinsics.g(ev, o0);
+                    i0 = ((api.android.view.MotionEvent) ev).getActionMasked();
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 8; continue; }
@@ -196,15 +196,15 @@ public final class StoriesTouchOverlay {
                 case 2:
                     block = 6; continue;
                 case 3:
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    i2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).j);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getX());
+                    i2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).downX);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) - Float.intBitsToFloat(i2));
                     i0 = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(i0)));
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
-                    i2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).k);
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getY());
+                    i2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).downY);
                     iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) - Float.intBitsToFloat(i2));
                     iA1 = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(iA1)));
-                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).i;
+                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).touchSlop;
                     i3 = Float.floatToRawIntBits((float) i2);
                     i0 = bridge.Runtime.cmpl(Float.intBitsToFloat(i0), Float.intBitsToFloat(i3));
                     if (i0 > 0) { block = 7; continue; }
@@ -215,28 +215,28 @@ public final class StoriesTouchOverlay {
                 case 5:
                     block = 7; continue;
                 case 6:
-                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).l;
+                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).allow;
                     return iA1;
                 case 7:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).l = i1;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).allow = i1;
                     return i1;
                 case 8:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).e(arg1);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).e(ev);
                     i0 = i0 ^ 1;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).l = i0;
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).j = Float.intBitsToFloat(i0);
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).k = Float.intBitsToFloat(iA1);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).m = i1;
-                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).l;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).allow = i0;
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getX());
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).downX = Float.intBitsToFloat(i0);
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getY());
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).downY = Float.intBitsToFloat(iA1);
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).longPressTriggered = i1;
+                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).allow;
                     return iA1;
             }
         }
     }
 
     /** onTouchEvent(Landroid/view/MotionEvent;)Z */
-    public static int onTouchEvent(Object self, Object arg1) throws Throwable {
+    public static int onTouchEvent(Object self, Object event) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA1 = 0;
         int block = 0;
@@ -244,17 +244,17 @@ public final class StoriesTouchOverlay {
             switch (block) {
                 case 0:
                     o0 = "event";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.g(event, o0);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).allow;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     iA1 = 0;
-                    arg1 = null;
+                    event = null;
                     return iA1;
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).e;
-                    ((api.android.view.GestureDetector) o0).onTouchEvent(arg1);
-                    i0 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).gestureDetector;
+                    ((api.android.view.GestureDetector) o0).onTouchEvent(event);
+                    i0 = ((api.android.view.MotionEvent) event).getActionMasked();
                     i1 = 1;
                     if (i0 == i1) { block = 7; continue; }
                 case 3:
@@ -263,21 +263,21 @@ public final class StoriesTouchOverlay {
                 case 4:
                     block = 18; continue;
                 case 5:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).n;
-                    if (arg1 == null) { block = 18; continue; }
+                    event = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).listener;
+                    if (event == null) { block = 18; continue; }
                 case 6:
-                    ((api.c5.q) arg1).c();
+                    ((api.c5.StoryTapListener) event).c();
                     block = 18; continue;
                 case 7:
-                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
-                    i2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).j);
+                    i0 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getX());
+                    i2 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).downX);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) - Float.intBitsToFloat(i2));
                     i0 = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(i0)));
-                    i2 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
-                    i3 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).k);
+                    i2 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getY());
+                    i3 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).downY);
                     i2 = Float.floatToRawIntBits(Float.intBitsToFloat(i2) - Float.intBitsToFloat(i3));
                     i2 = Float.floatToRawIntBits(api.java.lang.Math.abs(Float.intBitsToFloat(i2)));
-                    i3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).i;
+                    i3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).touchSlop;
                     i4 = Float.floatToRawIntBits((float) i3);
                     i0 = bridge.Runtime.cmpg(Float.intBitsToFloat(i0), Float.intBitsToFloat(i4));
                     if (i0 >= 0) { block = 16; continue; }
@@ -286,13 +286,13 @@ public final class StoriesTouchOverlay {
                     i0 = bridge.Runtime.cmpg(Float.intBitsToFloat(i2), Float.intBitsToFloat(i0));
                     if (i0 >= 0) { block = 16; continue; }
                 case 9:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).m;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).longPressTriggered;
                     if (i0 != 0) { block = 16; continue; }
                 case 10:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).e(arg1);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).e(event);
                     if (i0 != 0) { block = 16; continue; }
                 case 11:
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getX());
                     i0 = ((api.android.view.View) self).getWidth();
                     i0 = Float.floatToRawIntBits((float) i0);
                     i2 = 0x40000000;
@@ -300,21 +300,21 @@ public final class StoriesTouchOverlay {
                     iA1 = bridge.Runtime.cmpg(Float.intBitsToFloat(iA1), Float.intBitsToFloat(i0));
                     if (iA1 >= 0) { block = 14; continue; }
                 case 12:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).n;
-                    if (arg1 == null) { block = 16; continue; }
+                    event = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).listener;
+                    if (event == null) { block = 16; continue; }
                 case 13:
-                    ((api.c5.q) arg1).b();
+                    ((api.c5.StoryTapListener) event).b();
                     block = 16; continue;
                 case 14:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).n;
-                    if (arg1 == null) { block = 16; continue; }
+                    event = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).listener;
+                    if (event == null) { block = 16; continue; }
                 case 15:
-                    ((api.c5.q) arg1).d();
+                    ((api.c5.StoryTapListener) event).d();
                 case 16:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).n;
-                    if (arg1 == null) { block = 18; continue; }
+                    event = ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).listener;
+                    if (event == null) { block = 18; continue; }
                 case 17:
-                    ((api.c5.q) arg1).c();
+                    ((api.c5.StoryTapListener) event).c();
                 case 18:
                     return i1;
             }
@@ -322,20 +322,20 @@ public final class StoriesTouchOverlay {
     }
 
     /** setContentContainer(Landroid/view/ViewGroup;)V */
-    public static void setContentContainer(Object self, Object arg1) throws Throwable {
+    public static void setContentContainer(Object self, Object container) throws Throwable {
         Object o0 = null;
         o0 = "container";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).o = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(container, o0);
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).contentContainer = container;
         return;
     }
 
     /** setTapListener(Lc5/q;)V */
-    public static void setTapListener(Object self, Object arg1) throws Throwable {
+    public static void setTapListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         o0 = "listener";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).n = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoriesTouchOverlay) self).listener = listener;
         return;
     }
 }

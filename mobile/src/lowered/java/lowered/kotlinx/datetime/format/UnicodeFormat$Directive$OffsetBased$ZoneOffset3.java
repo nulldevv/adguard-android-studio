@@ -1,25 +1,25 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3 */
+/** Unicode.kt (kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) */
 public final class UnicodeFormat$Directive$OffsetBased$ZoneOffset3 {
     public int formatLength;
     public char formatLetter;
 
     /** <init>(I)V */
-    public static void initialize(Object self, int arg1) throws Throwable {
+    public static void initialize(Object self, int formatLength) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         i0 = 0;
         o0 = null;
         ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased) self).$init(o0);
-        ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) self).formatLength = arg1;
-        arg1 = 90;
-        ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) self).formatLetter = arg1;
+        ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) self).formatLength = formatLength;
+        formatLength = 90;
+        ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) self).formatLetter = formatLength;
         return;
     }
 
     /** addToFormat(Lkotlinx/datetime/format/DateTimeFormatBuilder$WithUtcOffset;)V */
-    public static void addToFormat(Object self, Object arg1) throws Throwable {
+    public static void addToFormat(Object self, Object builder) throws Throwable {
         Object o0 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -27,7 +27,7 @@ public final class UnicodeFormat$Directive$OffsetBased$ZoneOffset3 {
             switch (block) {
                 case 0:
                     o0 = "builder";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(builder, o0);
                     i0 = ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$ZoneOffset3) self).getFormatLength();
                     i1 = 1;
                     i2 = 0;
@@ -46,22 +46,22 @@ public final class UnicodeFormat$Directive$OffsetBased$ZoneOffset3 {
                     i3 = 5;
                     if (i0 != i3) { block = 6; continue; }
                 case 5:
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased) self).offset(arg1, i2, i1);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased) self).offset(builder, i2, i1);
                     block = 9; continue;
                 case 6:
                     api.kotlinx.datetime.format.UnicodeKt.access$unknownLength(self);
-                    arg1 = api.e7.d.$allocate();
-                    ((api.e7.d) arg1).$init();
-                    throw (Throwable) arg1;
+                    builder = api.e7.ExceptionsH.$allocate();
+                    ((api.e7.ExceptionsH) builder).$init();
+                    throw (Throwable) builder;
                 case 7:
                     o0 = api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$LocalizedZoneOffset.$allocate();
                     ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$LocalizedZoneOffset) o0).$init(i3);
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$LocalizedZoneOffset) o0).addToFormat(arg1);
-                    arg1 = api.e7.d.$allocate();
-                    ((api.e7.d) arg1).$init();
-                    throw (Throwable) arg1;
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased$LocalizedZoneOffset) o0).addToFormat(builder);
+                    builder = api.e7.ExceptionsH.$allocate();
+                    ((api.e7.ExceptionsH) builder).$init();
+                    throw (Throwable) builder;
                 case 8:
-                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased) self).offset(arg1, i2, i2);
+                    ((api.kotlinx.datetime.format.UnicodeFormat$Directive$OffsetBased) self).offset(builder, i2, i2);
                 case 9:
                     return;
             }

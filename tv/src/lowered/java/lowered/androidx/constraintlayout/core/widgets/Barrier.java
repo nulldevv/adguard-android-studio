@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets;
 
-/** androidx.constraintlayout.core.widgets.Barrier */
+/** Barrier.java (androidx.constraintlayout.core.widgets.Barrier) */
 public final class Barrier {
     public static final int BOTTOM = 3;
     public static final int LEFT = 0;

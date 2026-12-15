@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.MapDeserializer$MapReferringAccumulator */
+/** MapDeserializer.java (com.fasterxml.jackson.databind.deser.std.MapDeserializer$MapReferringAccumulator) */
 public final class MapDeserializer$MapReferringAccumulator {
     /** Ljava/util/List; */
     public Object _accumulator;

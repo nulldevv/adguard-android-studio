@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotatedFieldCollector */
+/** AnnotatedFieldCollector.java (com.fasterxml.jackson.databind.introspect.AnnotatedFieldCollector) */
 public final class AnnotatedFieldCollector {
     public boolean _collectAnnotations;
     /** Lcom/fasterxml/jackson/databind/introspect/ClassIntrospector$MixInResolver; */

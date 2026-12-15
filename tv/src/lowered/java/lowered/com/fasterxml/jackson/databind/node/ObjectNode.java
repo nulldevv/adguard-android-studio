@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.ObjectNode */
+/** ObjectNode.java (com.fasterxml.jackson.databind.node.ObjectNode) */
 public final class ObjectNode {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/Map; */

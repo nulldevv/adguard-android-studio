@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ViewModelProvider$NewInstanceFactory$Companion */
+/** ViewModelProvider.kt (androidx.lifecycle.ViewModelProvider$NewInstanceFactory$Companion) */
 public final class ViewModelProvider$NewInstanceFactory$Companion {
 
     /** <init>()V */
@@ -35,7 +35,7 @@ public final class ViewModelProvider$NewInstanceFactory$Companion {
                     api.androidx.lifecycle.ViewModelProvider$NewInstanceFactory.access$setSInstance$cp(o0);
                 case 2:
                     o0 = api.androidx.lifecycle.ViewModelProvider$NewInstanceFactory.access$getSInstance$cp();
-                    api.kotlin.jvm.internal.p.d(o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(o0);
                     return o0;
             }
         }

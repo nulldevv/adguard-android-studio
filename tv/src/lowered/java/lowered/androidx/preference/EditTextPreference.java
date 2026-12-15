@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.EditTextPreference */
+/** EditTextPreference.java (androidx.preference.EditTextPreference) */
 public final class EditTextPreference {
     /** Landroidx/preference/EditTextPreference$OnBindEditTextListener; */
     public Object mOnBindEditTextListener;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.CoreComponentFactory */
+/** CoreComponentFactory.java (androidx.core.app.CoreComponentFactory) */
 public final class CoreComponentFactory {
 
     /** <init>()V */

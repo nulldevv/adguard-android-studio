@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.stateful;
 
-/** com.google.android.material.stateful.ExtendableSavedState */
+/** ExtendableSavedState.java (com.google.android.material.stateful.ExtendableSavedState) */
 public final class ExtendableSavedState {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

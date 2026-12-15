@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.MonthsPagerAdapter */
+/** MonthsPagerAdapter.java (com.google.android.material.datepicker.MonthsPagerAdapter) */
 public final class MonthsPagerAdapter {
     /** Lcom/google/android/material/datepicker/CalendarConstraints; */
     public Object calendarConstraints;

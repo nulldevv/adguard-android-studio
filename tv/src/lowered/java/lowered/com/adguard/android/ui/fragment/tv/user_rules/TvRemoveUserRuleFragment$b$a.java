@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.user_rules;
 
-/** com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a */
+/** TvRemoveUserRuleFragment.kt (com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) */
 public final class TvRemoveUserRuleFragment$b$a {
     public String e;
     /** Lcom/adguard/android/ui/fragment/tv/user_rules/TvRemoveUserRuleFragment; */
@@ -15,7 +15,7 @@ public final class TvRemoveUserRuleFragment$b$a {
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) self).j = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,13 +28,13 @@ public final class TvRemoveUserRuleFragment$b$a {
     /** c(Lcom/adguard/android/ui/fragment/tv/user_rules/TvRemoveUserRuleFragment;Ljava/lang/String;Lc2/a;Landroid/view/View;)V */
     public static void c(Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
         arg4 = "this$0";
-        api.kotlin.jvm.internal.p.f(arg1, arg4);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, arg4);
         arg4 = "$rule";
-        api.kotlin.jvm.internal.p.f(arg2, arg4);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, arg4);
         arg4 = "$userRulesType";
-        api.kotlin.jvm.internal.p.f(arg3, arg4);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, arg4);
         arg1 = api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment.u(arg1);
-        ((api.b2.C) arg1).i(arg2, arg3);
+        ((api.b2.TvRemoveUserRuleViewModel) arg1).i(arg2, arg3);
         return;
     }
 
@@ -43,11 +43,11 @@ public final class TvRemoveUserRuleFragment$b$a {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0, iA3 = 0;
         o0 = "$this$null";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = "view";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, arg1);
         arg1 = "<anonymous parameter 1>";
-        api.kotlin.jvm.internal.p.f(arg3, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, arg1);
         arg1 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) self).e;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg2).setMiddleTitle(arg1);
         iA1 = 1;
@@ -58,7 +58,7 @@ public final class TvRemoveUserRuleFragment$b$a {
         o1 = null;
         i2 = 0;
         o2 = null;
-        api.j4.b$a.a(arg2, iA3, i2, i0, o1);
+        api.j4.EndImage$a.a(arg2, iA3, i2, i0, o1);
         arg3 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) self).i;
         o0 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) self).e;
         o1 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) self).j;
@@ -72,11 +72,11 @@ public final class TvRemoveUserRuleFragment$b$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.L3.v$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.L3.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.L3.n$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.L3.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvRemoveUserRuleFragment$b$a) self).b(arg1, arg2, arg3);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 }

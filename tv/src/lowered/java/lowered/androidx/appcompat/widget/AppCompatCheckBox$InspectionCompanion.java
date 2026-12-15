@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatCheckBox$InspectionCompanion */
+/** AppCompatCheckBox$InspectionCompanion.java (androidx.appcompat.widget.AppCompatCheckBox$InspectionCompanion) */
 public final class AppCompatCheckBox$InspectionCompanion {
     public int mBackgroundTintId;
     public int mBackgroundTintModeId;

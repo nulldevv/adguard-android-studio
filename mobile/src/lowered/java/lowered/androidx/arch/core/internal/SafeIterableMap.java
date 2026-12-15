@@ -1,6 +1,6 @@
 package lowered.androidx.arch.core.internal;
 
-/** androidx.arch.core.internal.SafeIterableMap */
+/** SafeIterableMap.java (androidx.arch.core.internal.SafeIterableMap) */
 public final class SafeIterableMap {
     /** Landroidx/arch/core/internal/SafeIterableMap$Entry; */
     public Object mEnd;

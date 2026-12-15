@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.StdDeserializer */
+/** StdDeserializer.java (com.fasterxml.jackson.databind.deser.std.StdDeserializer) */
 public final class StdDeserializer {
     public static final int F_MASK_ACCEPT_ARRAYS = 0;
     public static final int F_MASK_INT_COERCIONS = 0;

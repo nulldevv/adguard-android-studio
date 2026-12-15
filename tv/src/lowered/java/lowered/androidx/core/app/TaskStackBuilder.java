@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.TaskStackBuilder */
+/** TaskStackBuilder.java (androidx.core.app.TaskStackBuilder) */
 public final class TaskStackBuilder {
     public static final String TAG = "TaskStackBuilder";
     /** Ljava/util/ArrayList; */
@@ -152,7 +152,7 @@ public final class TaskStackBuilder {
                 case 7:
                     o0 = "TaskStackBuilder";
                     o1 = "Bad ComponentName while traversing activity parent metadata";
-                    api.io.sentry.android.core.w0.d(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, o1);
                     o0 = api.java.lang.IllegalArgumentException.$allocate();
                     ((api.java.lang.IllegalArgumentException) o0).$init$2(arg1);
                     throw (Throwable) o0;

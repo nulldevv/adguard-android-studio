@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.background.greedy;
 
-/** androidx.work.impl.background.greedy.GreedyScheduler */
+/** GreedyScheduler.java (androidx.work.impl.background.greedy.GreedyScheduler) */
 public final class GreedyScheduler {
     public static final int NON_THROTTLE_RUN_ATTEMPT_COUNT = 5;
     public static String TAG;
@@ -124,7 +124,7 @@ public final class GreedyScheduler {
                     try {
                         o1 = ((api.androidx.work.impl.background.greedy.GreedyScheduler) self).mConstrainedWorkSpecs;
                         o1 = ((api.java.util.Map) o1).remove(arg1);
-                        o1 = bridge.Runtime.cast(o1, api.X7.n0.class);
+                        o1 = bridge.Runtime.cast(o1, api.X7.Job$n0.class);
                         bridge.Runtime.unlock(o0);
                     } catch (Throwable error) {
                         caughtError = error;
@@ -144,7 +144,7 @@ public final class GreedyScheduler {
                     ((api.androidx.work.Logger) o0).debug(o2, arg1);
                     iA1 = 0;
                     arg1 = null;
-                    ((api.X7.n0) o1).i(arg1);
+                    ((api.X7.Job$n0) o1).i(arg1);
                 case 4:
                     return;
                 case 5:
@@ -282,7 +282,7 @@ public final class GreedyScheduler {
                     ((api.androidx.work.impl.background.greedy.DelayedWorkTracker) o0).unschedule(arg1);
                 case 6:
                     o0 = ((api.androidx.work.impl.background.greedy.GreedyScheduler) self).mStartStopTokens;
-                    arg1 = ((api.androidx.work.impl.StartStopTokens) o0).remove$2(arg1);
+                    arg1 = ((api.androidx.work.impl.StartStopTokens) o0).remove2(arg1);
                     arg1 = ((api.java.util.List) arg1).iterator();
                 case 7:
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
@@ -535,7 +535,7 @@ public final class GreedyScheduler {
                     o7 = ((api.java.lang.StringBuilder) o7).$toString();
                     ((api.androidx.work.Logger) o5).debug(o6, o7);
                     o5 = ((api.androidx.work.impl.background.greedy.GreedyScheduler) self).mStartStopTokens;
-                    o4 = ((api.androidx.work.impl.StartStopTokens) o5).tokenFor$2(o4);
+                    o4 = ((api.androidx.work.impl.StartStopTokens) o5).tokenFor2(o4);
                     o5 = ((api.androidx.work.impl.background.greedy.GreedyScheduler) self).mTimeLimiter;
                     ((api.androidx.work.impl.background.greedy.TimeLimiter) o5).track(o4);
                     o5 = ((api.androidx.work.impl.background.greedy.GreedyScheduler) self).mWorkLauncher;

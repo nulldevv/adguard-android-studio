@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.WindowUtils */
+/** WindowUtils.java (com.google.android.material.internal.WindowUtils) */
 public final class WindowUtils {
     public static final String TAG = "WindowUtils";
 

@@ -1,40 +1,40 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment */
+/** FirewallNotificationsSettingsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) */
 public final class FirewallNotificationsSettingsFragment {
     /** Le7/g; */
-    public Object m;
+    public Object iconCache;
     /** Le7/g; */
     public Object n;
     /** LN4/Q; */
-    public Object o;
+    public Object recyclerAssistant;
     /** Landroidx/recyclerview/widget/RecyclerView; */
-    public Object p;
+    public Object recyclerView;
     /** LA2/b; */
-    public Object q;
+    public Object transitiveWarningHandler;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.P1.j) self).$init();
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$init();
         o0 = api.v3.d.a;
         o0 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$m.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$m) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).m = o0;
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).iconCache = o0;
         o0 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$n.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$n) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$o.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$o) o2).$init(self);
-        o3 = api.e7.k.NONE;
+        o3 = api.e7.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$p.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$p) o4).$init(o2);
         o2 = api.e7.h.a(o3, o4);
-        o3 = api.I2.D.class;
-        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o3 = api.I2.FirewallNotificationsSettingsViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$q.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$q) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$r.$allocate();
@@ -46,43 +46,43 @@ public final class FirewallNotificationsSettingsFragment {
 
     /** B(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;)Lx5/n; */
     public static Object B(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).N();
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).getIconCache();
         return arg1;
     }
 
     /** C(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;)LN4/Q; */
     public static Object C(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).o;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).recyclerAssistant;
         return arg1;
     }
 
     /** D(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;)Landroidx/recyclerview/widget/RecyclerView; */
     public static Object D(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).p;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).recyclerView;
         return arg1;
     }
 
     /** E(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;)LA2/b; */
     public static Object E(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).q;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).transitiveWarningHandler;
         return arg1;
     }
 
     /** F(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;)LI2/D; */
     public static Object F(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).O();
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).getVm();
         return arg1;
     }
 
     /** G(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;ILandroid/os/Bundle;)V */
     public static void G(Object arg1, int arg2, Object arg3) throws Throwable {
-        ((api.Z4.k) arg1).o(arg2, arg3);
+        ((api.Z4.NavigationFragment) arg1).o(arg2, arg3);
         return;
     }
 
     /** H(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;LN4/Q;)V */
     public static void H(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).o = arg2;
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) arg1).recyclerAssistant = arg2;
         return;
     }
 
@@ -111,25 +111,25 @@ public final class FirewallNotificationsSettingsFragment {
     }
 
     /** N()Lx5/n; */
-    public static Object N(Object self) throws Throwable {
+    public static Object getIconCache(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).m;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.x5.n.class);
+        o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).iconCache;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.x5.MemCache.class);
         return o0;
     }
 
     /** P(Landroidx/recyclerview/widget/RecyclerView;LC5/b;)LN4/Q; */
-    public static Object P(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object P(Object self, Object recyclerView, Object configurationHolder) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA2 = 0;
         o0 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$g.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$g) o0).$init(arg2, self);
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$g) o0).$init(configurationHolder, self);
         iA2 = 2;
         i1 = 0;
         o1 = null;
-        arg1 = api.N4.K.d(arg1, o1, o0, iA2, o1);
-        return arg1;
+        recyclerView = api.N4.LinearRecyclerPackager$K.d(recyclerView, o1, o0, iA2, o1);
+        return recyclerView;
     }
 
     /** Q(Landroid/view/View;LC5/b;)V */
@@ -142,7 +142,7 @@ public final class FirewallNotificationsSettingsFragment {
                 case 0:
                     o0 = self;
                     o1 = arg2;
-                    o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) o0).q;
+                    o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) o0).transitiveWarningHandler;
                     if (o2 == null) { block = 2; continue; }
                 case 1:
                     return;
@@ -152,13 +152,13 @@ public final class FirewallNotificationsSettingsFragment {
                 case 3:
                     return;
                 case 4:
-                    o3 = ((api.C5.b) arg2).a();
-                    o3 = bridge.Runtime.cast(o3, api.I2.D$e.class);
+                    o3 = ((api.C5.OptionalHolder) arg2).a();
+                    o3 = bridge.Runtime.cast(o3, api.I2.FirewallNotificationsSettingsViewModel$e.class);
                     if (o3 != null) { block = 6; continue; }
                 case 5:
                     return;
                 case 6:
-                    o3 = api.A2.a.$allocate();
+                    o3 = api.A2.TransitiveWarningBundle.$allocate();
                     i4 = api.e.l.pa;
                     i5 = 0;
                     o5 = null;
@@ -199,19 +199,19 @@ public final class FirewallNotificationsSettingsFragment {
                     i14 = 0;
                     o14 = null;
                     o4 = o3;
-                    ((api.A2.a) o4).$init$2(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
+                    ((api.A2.TransitiveWarningBundle) o4).$init$2(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
                     o1 = api.f7.q.e(o3);
-                    o2 = api.A2.b.$allocate();
+                    o2 = api.A2.TransitiveWarningHandler.$allocate();
                     o3 = arg1;
-                    ((api.A2.b) o2).$init(o3, o1);
-                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) o0).q = o2;
+                    ((api.A2.TransitiveWarningHandler) o2).$init(o3, o1);
+                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) o0).transitiveWarningHandler = o2;
                     return;
             }
         }
     }
 
     /** R(Ljava/lang/String;Landroid/view/View;)V */
-    public static void R(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void R(Object self, Object privacyUrl, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i6 = 0, i7 = 0, i8 = 0;
         int block = 0;
@@ -224,7 +224,7 @@ public final class FirewallNotificationsSettingsFragment {
                     return;
                 case 2:
                     o4 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$k.$allocate();
-                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$k) o4).$init(self, arg2);
+                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$k) o4).$init(self, sourceView);
                     o5 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$l.$allocate();
                     ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$l) o5).$init(self);
                     i7 = 32;
@@ -233,16 +233,16 @@ public final class FirewallNotificationsSettingsFragment {
                     i6 = 0;
                     o6 = null;
                     o0 = self;
-                    o2 = arg2;
-                    o3 = arg1;
-                    api.B2.b.d(o0, o1, o2, o3, o4, o5, o6, i7, o8);
+                    o2 = sourceView;
+                    o3 = privacyUrl;
+                    api.B2.RelatedToUsageAccessExtensions.d(o0, o1, o2, o3, o4, o5, o6, i7, o8);
                     return;
             }
         }
     }
 
     /** S(Landroid/view/View;)V */
-    public static void S(Object self, Object arg1) throws Throwable {
+    public static void S(Object self, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         int block = 0;
@@ -266,8 +266,8 @@ public final class FirewallNotificationsSettingsFragment {
                     i6 = 0;
                     o6 = null;
                     o0 = self;
-                    o2 = arg1;
-                    api.B2.b.b(o0, o1, o2, i3, i4, i5, o6, i7, o8);
+                    o2 = sourceView;
+                    api.B2.RelatedToUsageAccessExtensions.b(o0, o1, o2, i3, i4, i5, o6, i7, o8);
                     return;
             }
         }
@@ -276,16 +276,16 @@ public final class FirewallNotificationsSettingsFragment {
     /** M()Lz/e; */
     public static Object M(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.z.e.NotificationsFirewallScreen;
+        o0 = api.z.EventRefererPage.NotificationsFirewallScreen;
         return o0;
     }
 
     /** O()LI2/D; */
-    public static Object O(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).n;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.I2.D.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.I2.FirewallNotificationsSettingsViewModel.class);
         return o0;
     }
 
@@ -297,16 +297,16 @@ public final class FirewallNotificationsSettingsFragment {
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.R0;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onDestroyView()V */
@@ -319,14 +319,14 @@ public final class FirewallNotificationsSettingsFragment {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).o = o0;
+                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).recyclerAssistant = o0;
                     ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
-                    o1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).q;
+                    o1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).transitiveWarningHandler;
                     if (o1 == null) { block = 2; continue; }
                 case 1:
-                    ((api.A2.b) o1).b();
+                    ((api.A2.TransitiveWarningHandler) o1).b();
                 case 2:
-                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).q = o0;
+                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).transitiveWarningHandler = o0;
                     return;
             }
         }
@@ -336,35 +336,35 @@ public final class FirewallNotificationsSettingsFragment {
     public static void onResume(Object self) throws Throwable {
         Object o0 = null;
         ((api.androidx.fragment.app.Fragment) self).$parent$onResume();
-        o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).O();
-        ((api.I2.D) o0).l();
+        o0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).getVm();
+        ((api.I2.FirewallNotificationsSettingsViewModel) o0).l();
         return;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA2 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.P1.j) self).$parent$onViewCreated(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
         iA2 = api.e.f.U7;
-        arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-        arg2 = bridge.Runtime.cast(arg2, api.androidx.recyclerview.widget.RecyclerView.class);
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).p = arg2;
-        arg2 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).O();
-        arg2 = ((api.I2.D) arg2).h();
+        savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+        savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.androidx.recyclerview.widget.RecyclerView.class);
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).recyclerView = savedInstanceState;
+        savedInstanceState = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).getVm();
+        savedInstanceState = ((api.I2.FirewallNotificationsSettingsViewModel) savedInstanceState).getConfigurationLiveData();
         o0 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o1 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$e.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$e) o1).$init(self, arg1);
-        arg1 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$f.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$f) arg1).$init(o1);
-        ((api.androidx.lifecycle.LiveData) arg2).observe(o0, arg1);
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).O();
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$e) o1).$init(self, view);
+        view = api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$f.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$f) view).$init(o1);
+        ((api.androidx.lifecycle.LiveData) savedInstanceState).observe(o0, view);
+        view = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment) self).getVm();
         iA2 = 0;
-        arg2 = null;
+        savedInstanceState = null;
         i0 = 1;
-        api.com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant$DefaultImpls.c(self, arg1, arg2, i0, arg2);
+        api.com.adguard.mobile.multikit.common.telemetry.TelemetryTrackingAssistant$DefaultImpls.c(self, view, savedInstanceState, i0, savedInstanceState);
         return;
     }
 }

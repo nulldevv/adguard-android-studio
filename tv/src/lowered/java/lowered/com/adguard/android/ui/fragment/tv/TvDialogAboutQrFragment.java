@@ -1,13 +1,13 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment */
+/** TvDialogAboutQrFragment.kt (com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) */
 public final class TvDialogAboutQrFragment {
     /** Lcom/adguard/android/ui/fragment/tv/TvDialogAboutQrFragment$a; */
     public static Object l;
     /** Lm6/g; */
-    public Object j;
+    public Object links;
     /** Lm6/g; */
-    public Object k;
+    public Object settingsManager;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -25,36 +25,36 @@ public final class TvDialogAboutQrFragment {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
-        ((api.G3.b) self).$init();
+        ((api.G3.TvDialogFragment) self).$init();
         o0 = api.y2.d.a;
         o0 = api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$d.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$d) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).j = o0;
+        ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).links = o0;
         o0 = api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$e.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$e) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).k = o0;
+        ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).settingsManager = o0;
         return;
     }
 
     /** r()Ls1/h; */
-    public static Object r(Object self) throws Throwable {
+    public static Object getLinks(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).j;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.s1.h.class);
+        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).links;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.s1.Links.class);
         return o0;
     }
 
     /** s()LU0/a; */
-    public static Object s(Object self) throws Throwable {
+    public static Object getSettingsManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).k;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.U0.a.class);
+        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).settingsManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.U0.SettingsManager.class);
         return o0;
     }
 
@@ -68,20 +68,20 @@ public final class TvDialogAboutQrFragment {
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.f(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.f(inflater, savedInstanceState);
         iA3 = api.e.f.h;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null;
         int i0 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -89,40 +89,40 @@ public final class TvDialogAboutQrFragment {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(view, o0);
+                    ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(view, savedInstanceState);
                     iA2 = api.e.e.F1;
-                    arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-                    arg2 = bridge.Runtime.cast(arg2, api.android.widget.TextView.class);
+                    savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.android.widget.TextView.class);
                     i0 = api.e.e.i1;
-                    arg1 = ((api.android.view.View) arg1).findViewById(i0);
-                    o1 = arg1;
+                    view = ((api.android.view.View) view).findViewById(i0);
+                    o1 = view;
                     o1 = bridge.Runtime.cast(o1, api.android.widget.ImageView.class);
-                    arg1 = ((api.androidx.fragment.app.Fragment) self).getArguments();
+                    view = ((api.androidx.fragment.app.Fragment) self).getArguments();
                     i0 = 0;
                     o0 = null;
-                    if (arg1 == null) { block = 2; continue; }
+                    if (view == null) { block = 2; continue; }
                 case 1:
                     o2 = "show_strategy";
-                    arg1 = ((api.android.os.Bundle) arg1).getSerializable(o2);
+                    view = ((api.android.os.Bundle) view).getSerializable(o2);
                     block = 3; continue;
                 case 2:
-                    arg1 = o0;
+                    view = o0;
                 case 3:
-                    i2 = (arg1 instanceof api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$b ? 1 : 0);
+                    i2 = (view instanceof api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$b ? 1 : 0);
                     if (i2 == 0) { block = 5; continue; }
                 case 4:
-                    o0 = arg1;
+                    o0 = view;
                     o0 = bridge.Runtime.cast(o0, api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$b.class);
                 case 5:
                     if (o0 != null) { block = 7; continue; }
                 case 6:
-                    ((api.G3.b) self).dismiss();
+                    ((api.G3.TvDialogFragment) self).dismiss();
                     return;
                 case 7:
-                    arg1 = api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$c.a;
+                    view = api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment$c.a;
                     i0 = ((api.java.lang.Enum) o0).ordinal();
-                    iA1 = ((int[]) arg1)[i0];
+                    iA1 = ((int[]) view)[i0];
                     i0 = 1;
                     if (iA1 == i0) { block = 13; continue; }
                 case 8:
@@ -135,49 +135,49 @@ public final class TvDialogAboutQrFragment {
                     block = 14; continue;
                 case 11:
                     iA1 = api.e.j.N2;
-                    ((api.android.widget.TextView) arg2).setText(iA1);
-                    o0 = api.c4.g.a;
-                    api.kotlin.jvm.internal.p.c(o1);
-                    arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).r();
-                    o2 = ((api.s1.h) arg1).F();
+                    ((api.android.widget.TextView) savedInstanceState).setText(iA1);
+                    o0 = api.c4.QRCodeGenerator.a;
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
+                    view = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).getLinks();
+                    o2 = ((api.s1.Links) view).F();
                     i4 = 4;
                     i5 = 0;
                     o5 = null;
                     i3 = 0;
                     o3 = null;
-                    api.c4.g.d(o0, o1, o2, i3, i4, o5);
+                    api.c4.QRCodeGenerator.d(o0, o1, o2, i3, i4, o5);
                     block = 14; continue;
                 case 12:
                     iA1 = api.e.j.M2;
-                    ((api.android.widget.TextView) arg2).setText(iA1);
-                    o0 = api.c4.g.a;
-                    api.kotlin.jvm.internal.p.c(o1);
-                    arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).r();
-                    arg2 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).s();
-                    arg2 = ((api.U0.a) arg2).V();
-                    arg2 = ((api.com.adguard.android.storage.UpdateChannel) arg2).getChannelName();
+                    ((api.android.widget.TextView) savedInstanceState).setText(iA1);
+                    o0 = api.c4.QRCodeGenerator.a;
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
+                    view = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).getLinks();
+                    savedInstanceState = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).getSettingsManager();
+                    savedInstanceState = ((api.U0.SettingsManager) savedInstanceState).V();
+                    savedInstanceState = ((api.com.adguard.android.storage.UpdateChannel) savedInstanceState).getChannelName();
                     o2 = "tv_about";
-                    o2 = ((api.s1.h) arg1).B(o2, arg2);
+                    o2 = ((api.s1.Links) view).B(o2, savedInstanceState);
                     i4 = 4;
                     i5 = 0;
                     o5 = null;
                     i3 = 0;
                     o3 = null;
-                    api.c4.g.d(o0, o1, o2, i3, i4, o5);
+                    api.c4.QRCodeGenerator.d(o0, o1, o2, i3, i4, o5);
                     block = 14; continue;
                 case 13:
                     iA1 = api.e.j.L2;
-                    ((api.android.widget.TextView) arg2).setText(iA1);
-                    o0 = api.c4.g.a;
-                    api.kotlin.jvm.internal.p.c(o1);
-                    arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).r();
-                    o2 = ((api.s1.h) arg1).h();
+                    ((api.android.widget.TextView) savedInstanceState).setText(iA1);
+                    o0 = api.c4.QRCodeGenerator.a;
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
+                    view = ((api.com.adguard.android.ui.fragment.tv.TvDialogAboutQrFragment) self).getLinks();
+                    o2 = ((api.s1.Links) view).h();
                     i4 = 4;
                     i5 = 0;
                     o5 = null;
                     i3 = 0;
                     o3 = null;
-                    api.c4.g.d(o0, o1, o2, i3, i4, o5);
+                    api.c4.QRCodeGenerator.d(o0, o1, o2, i3, i4, o5);
                 case 14:
                     return;
             }

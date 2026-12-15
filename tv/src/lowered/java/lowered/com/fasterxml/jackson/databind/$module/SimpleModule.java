@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.$module;
 
-/** com.fasterxml.jackson.databind.module.SimpleModule */
+/** SimpleModule.java (com.fasterxml.jackson.databind.module.SimpleModule) */
 public final class SimpleModule {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/module/SimpleAbstractTypeResolver; */

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppLanguageFragment$c */
+/** AppLanguageFragment.kt (com.adguard.android.ui.fragment.preferences.AppLanguageFragment$c) */
 public final class AppLanguageFragment$c {
     /** Lcom/adguard/android/ui/fragment/preferences/AppLanguageFragment; */
     public Object g;
@@ -22,7 +22,7 @@ public final class AppLanguageFragment$c {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         return;
     }
 }

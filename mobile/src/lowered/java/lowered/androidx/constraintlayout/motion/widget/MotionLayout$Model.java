@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.MotionLayout$Model */
+/** MotionLayout.java (androidx.constraintlayout.motion.widget.MotionLayout$Model) */
 public final class MotionLayout$Model {
     /** Landroidx/constraintlayout/widget/ConstraintSet; */
     public Object mEnd;
@@ -713,7 +713,7 @@ public final class MotionLayout$Model {
                     ((api.java.lang.StringBuilder) o7).append(o8);
                     ((api.java.lang.StringBuilder) o7).append(o14);
                     o7 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.d(o11, o7);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o11, o7);
                 case 12:
                     o16 = o2;
                     o4 = o11;
@@ -777,7 +777,7 @@ public final class MotionLayout$Model {
                     ((api.java.lang.StringBuilder) o7).append(o2);
                     ((api.java.lang.StringBuilder) o7).append(o14);
                     o2 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.d(o4, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o4, o2);
                 case 20:
                     i5 = i5 + 1;
                     o2 = o16;

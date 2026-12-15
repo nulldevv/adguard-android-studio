@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transition;
 
-/** com.google.android.material.transition.MaterialContainerTransform$TransitionDrawable */
+/** MaterialContainerTransform.java (com.google.android.material.transition.MaterialContainerTransform$TransitionDrawable) */
 public final class MaterialContainerTransform$TransitionDrawable {
     public static final int COMPAT_SHADOW_COLOR = -7829368;
     public static final int SHADOW_COLOR = 754974720;

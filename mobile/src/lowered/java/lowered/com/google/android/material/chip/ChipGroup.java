@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.chip;
 
-/** com.google.android.material.chip.ChipGroup */
+/** ChipGroup.java (com.google.android.material.chip.ChipGroup) */
 public final class ChipGroup {
     public static int DEF_STYLE_RES;
     /** Lcom/google/android/material/internal/CheckableGroup; */

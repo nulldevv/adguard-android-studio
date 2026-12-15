@@ -1,6 +1,6 @@
 package lowered.androidx.navigation.fragment;
 
-/** androidx.navigation.fragment.FragmentNavigator$attachClearViewModel$1 */
+/** FragmentNavigator.kt (androidx.navigation.fragment.FragmentNavigator$attachClearViewModel$1) */
 public final class FragmentNavigator$attachClearViewModel$1 {
     /** Landroidx/navigation/NavBackStackEntry; */
     public Object $entry;
@@ -17,7 +17,7 @@ public final class FragmentNavigator$attachClearViewModel$1 {
         ((api.androidx.navigation.fragment.FragmentNavigator$attachClearViewModel$1) self).$fragment = arg3;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -25,7 +25,7 @@ public final class FragmentNavigator$attachClearViewModel$1 {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.androidx.navigation.fragment.FragmentNavigator$attachClearViewModel$1) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -40,7 +40,7 @@ public final class FragmentNavigator$attachClearViewModel$1 {
                     o0 = ((api.androidx.navigation.fragment.FragmentNavigator$attachClearViewModel$1) self).$state;
                     o1 = ((api.androidx.navigation.fragment.FragmentNavigator$attachClearViewModel$1) self).$fragment;
                     o2 = ((api.androidx.navigation.NavigatorState) o0).getTransitionsInProgress();
-                    o2 = ((api.a8.w) o2).getValue();
+                    o2 = ((api.a8.StateFlow$w) o2).getValue();
                     o2 = bridge.Runtime.cast(o2, api.java.lang.Iterable.class);
                     o2 = ((api.java.lang.Iterable) o2).iterator();
                 case 1:

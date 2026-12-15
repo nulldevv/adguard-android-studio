@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotatedCreatorCollector */
+/** AnnotatedCreatorCollector.java (com.fasterxml.jackson.databind.introspect.AnnotatedCreatorCollector) */
 public final class AnnotatedCreatorCollector {
     public boolean _collectAnnotations;
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedConstructor; */

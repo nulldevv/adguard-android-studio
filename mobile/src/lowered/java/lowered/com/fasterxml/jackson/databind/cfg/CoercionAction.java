@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.cfg;
 
-/** com.fasterxml.jackson.databind.cfg.CoercionAction */
+/** CoercionAction.java (com.fasterxml.jackson.databind.cfg.CoercionAction) */
 public final class CoercionAction {
     /** [Lcom/fasterxml/jackson/databind/cfg/CoercionAction; */
     public static Object[] $VALUES;

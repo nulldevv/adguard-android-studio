@@ -1,6 +1,6 @@
 package lowered.androidx.core.os;
 
-/** androidx.core.os.LocaleListCompat */
+/** LocaleListCompat.java (androidx.core.os.LocaleListCompat) */
 public final class LocaleListCompat {
     /** Landroidx/core/os/LocaleListCompat; */
     public static Object sEmptyLocaleList;

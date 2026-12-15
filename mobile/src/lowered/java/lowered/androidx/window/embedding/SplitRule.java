@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.SplitRule */
+/** SplitRule.kt (androidx.window.embedding.SplitRule) */
 public final class SplitRule {
     public int layoutDirection;
     public int minSmallestWidth;
@@ -28,13 +28,13 @@ public final class SplitRule {
     }
 
     /** <init>(IIFI)V */
-    public static void initialize$2(Object self, int arg1, int arg2, float arg3, int arg4) throws Throwable {
-        int bits3 = Float.floatToRawIntBits(arg3);
+    public static void initialize$2(Object self, int minWidth, int minSmallestWidth, float splitRatio, int layoutDirection) throws Throwable {
+        int bits3 = Float.floatToRawIntBits(splitRatio);
         ((api.androidx.window.embedding.EmbeddingRule) self).$init();
-        ((api.androidx.window.embedding.SplitRule) self).minWidth = arg1;
-        ((api.androidx.window.embedding.SplitRule) self).minSmallestWidth = arg2;
+        ((api.androidx.window.embedding.SplitRule) self).minWidth = minWidth;
+        ((api.androidx.window.embedding.SplitRule) self).minSmallestWidth = minSmallestWidth;
         ((api.androidx.window.embedding.SplitRule) self).splitRatio = Float.intBitsToFloat(bits3);
-        ((api.androidx.window.embedding.SplitRule) self).layoutDirection = arg4;
+        ((api.androidx.window.embedding.SplitRule) self).layoutDirection = layoutDirection;
         return;
     }
 
@@ -76,7 +76,7 @@ public final class SplitRule {
     }
 
     /** checkParentMetrics(Landroid/view/WindowMetrics;)Z */
-    public static int checkParentMetrics(Object self, Object arg1) throws Throwable {
+    public static int checkParentMetrics(Object self, Object parentMetrics) throws Throwable {
         Object o0 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -84,7 +84,7 @@ public final class SplitRule {
             switch (block) {
                 case 0:
                     o0 = "parentMetrics";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(parentMetrics, o0);
                     i0 = api.android.os.Build$VERSION.SDK_INT;
                     i1 = 30;
                     i2 = 0;
@@ -94,12 +94,12 @@ public final class SplitRule {
                     return i2;
                 case 2:
                     o0 = api.androidx.window.embedding.SplitRule$Api30Impl.INSTANCE;
-                    arg1 = ((api.androidx.window.embedding.SplitRule$Api30Impl) o0).getBounds(arg1);
+                    parentMetrics = ((api.androidx.window.embedding.SplitRule$Api30Impl) o0).getBounds(parentMetrics);
                     i0 = ((api.androidx.window.embedding.SplitRule) self).minWidth;
                     i1 = 1;
                     if (i0 == 0) { block = 6; continue; }
                 case 3:
-                    i0 = ((api.android.graphics.Rect) arg1).width();
+                    i0 = ((api.android.graphics.Rect) parentMetrics).width();
                     i3 = ((api.androidx.window.embedding.SplitRule) self).minWidth;
                     if (i0 < i3) { block = 5; continue; }
                 case 4:
@@ -113,8 +113,8 @@ public final class SplitRule {
                     i3 = ((api.androidx.window.embedding.SplitRule) self).minSmallestWidth;
                     if (i3 == 0) { block = 11; continue; }
                 case 8:
-                    i3 = ((api.android.graphics.Rect) arg1).width();
-                    iA1 = ((api.android.graphics.Rect) arg1).height();
+                    i3 = ((api.android.graphics.Rect) parentMetrics).width();
+                    iA1 = ((api.android.graphics.Rect) parentMetrics).height();
                     iA1 = api.java.lang.Math.min(i3, iA1);
                     i3 = ((api.androidx.window.embedding.SplitRule) self).minSmallestWidth;
                     if (iA1 < i3) { block = 10; continue; }
@@ -138,7 +138,7 @@ public final class SplitRule {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -146,11 +146,11 @@ public final class SplitRule {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.window.embedding.SplitRule ? 1 : 0);
+                    i1 = (other instanceof api.androidx.window.embedding.SplitRule ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
@@ -158,25 +158,25 @@ public final class SplitRule {
                     return i2;
                 case 4:
                     i1 = ((api.androidx.window.embedding.SplitRule) self).minWidth;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.window.embedding.SplitRule.class);
-                    i3 = ((api.androidx.window.embedding.SplitRule) arg1).minWidth;
+                    other = bridge.Runtime.cast(other, api.androidx.window.embedding.SplitRule.class);
+                    i3 = ((api.androidx.window.embedding.SplitRule) other).minWidth;
                     if (i1 == i3) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
                     i1 = ((api.androidx.window.embedding.SplitRule) self).minSmallestWidth;
-                    i3 = ((api.androidx.window.embedding.SplitRule) arg1).minSmallestWidth;
+                    i3 = ((api.androidx.window.embedding.SplitRule) other).minSmallestWidth;
                     if (i1 == i3) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
                     i1 = Float.floatToRawIntBits(((api.androidx.window.embedding.SplitRule) self).splitRatio);
-                    i3 = Float.floatToRawIntBits(((api.androidx.window.embedding.SplitRule) arg1).splitRatio);
+                    i3 = Float.floatToRawIntBits(((api.androidx.window.embedding.SplitRule) other).splitRatio);
                     i1 = bridge.Runtime.cmpg(Float.intBitsToFloat(i1), Float.intBitsToFloat(i3));
                     if (i1 != 0) { block = 12; continue; }
                 case 9:
                     i1 = ((api.androidx.window.embedding.SplitRule) self).layoutDirection;
-                    iA1 = ((api.androidx.window.embedding.SplitRule) arg1).layoutDirection;
+                    iA1 = ((api.androidx.window.embedding.SplitRule) other).layoutDirection;
                     if (i1 == iA1) { block = 11; continue; }
                 case 10:
                     return i2;

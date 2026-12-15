@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomMasterTable */
+/** RoomMasterTable.kt (androidx.room.RoomMasterTable) */
 public final class RoomMasterTable {
     public static final String COLUMN_ID = "id";
     public static final String COLUMN_IDENTITY_HASH = "identity_hash";
@@ -28,18 +28,18 @@ public final class RoomMasterTable {
     }
 
     /** createInsertQuery(Ljava/lang/String;)Ljava/lang/String; */
-    public static Object createInsertQuery(Object arg1) throws Throwable {
+    public static Object createInsertQuery(Object hash) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "hash";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(hash, o0);
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         o1 = "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, \'";
         ((api.java.lang.StringBuilder) o0).append(o1);
-        ((api.java.lang.StringBuilder) o0).append(arg1);
-        arg1 = "\')";
-        ((api.java.lang.StringBuilder) o0).append(arg1);
-        arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-        return arg1;
+        ((api.java.lang.StringBuilder) o0).append(hash);
+        hash = "\')";
+        ((api.java.lang.StringBuilder) o0).append(hash);
+        hash = ((api.java.lang.StringBuilder) o0).$toString();
+        return hash;
     }
 }

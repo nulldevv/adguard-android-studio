@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view;
 
-/** androidx.appcompat.view.ViewPropertyAnimatorCompatSet */
+/** ViewPropertyAnimatorCompatSet.java (androidx.appcompat.view.ViewPropertyAnimatorCompatSet) */
 public final class ViewPropertyAnimatorCompatSet {
     /** Ljava/util/ArrayList; */
     public Object mAnimators;

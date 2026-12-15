@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.DateTimeSerializerBase */
+/** DateTimeSerializerBase.java (com.fasterxml.jackson.databind.ser.std.DateTimeSerializerBase) */
 public abstract class DateTimeSerializerBase {
     /** Ljava/text/DateFormat; */
     public Object _customFormat;

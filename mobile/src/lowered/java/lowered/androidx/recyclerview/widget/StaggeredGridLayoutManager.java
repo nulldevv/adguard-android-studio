@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.StaggeredGridLayoutManager */
+/** StaggeredGridLayoutManager.java (androidx.recyclerview.widget.StaggeredGridLayoutManager) */
 public final class StaggeredGridLayoutManager {
     public static final boolean DEBUG = false;
     public static final int GAP_HANDLING_LAZY = 1;

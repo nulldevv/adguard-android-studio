@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.Constraints */
+/** Constraints.kt (androidx.work.Constraints) */
 public final class Constraints {
     /** Landroidx/work/Constraints$Companion; */
     public static Object Companion;
@@ -45,45 +45,45 @@ public final class Constraints {
     }
 
     /** <init>(Landroidx/work/Constraints;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         long l0 = 0L;
         o0 = "other";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(other, o0);
         ((api.java.lang.Object) self).$init();
-        i0 = ((api.androidx.work.Constraints) arg1).requiresCharging;
+        i0 = ((api.androidx.work.Constraints) other).requiresCharging;
         ((api.androidx.work.Constraints) self).requiresCharging = i0;
-        i0 = ((api.androidx.work.Constraints) arg1).requiresDeviceIdle;
+        i0 = ((api.androidx.work.Constraints) other).requiresDeviceIdle;
         ((api.androidx.work.Constraints) self).requiresDeviceIdle = i0;
-        o0 = ((api.androidx.work.Constraints) arg1).requiredNetworkType;
+        o0 = ((api.androidx.work.Constraints) other).requiredNetworkType;
         ((api.androidx.work.Constraints) self).requiredNetworkType = o0;
-        i0 = ((api.androidx.work.Constraints) arg1).requiresBatteryNotLow;
+        i0 = ((api.androidx.work.Constraints) other).requiresBatteryNotLow;
         ((api.androidx.work.Constraints) self).requiresBatteryNotLow = i0;
-        i0 = ((api.androidx.work.Constraints) arg1).requiresStorageNotLow;
+        i0 = ((api.androidx.work.Constraints) other).requiresStorageNotLow;
         ((api.androidx.work.Constraints) self).requiresStorageNotLow = i0;
-        o0 = ((api.androidx.work.Constraints) arg1).contentUriTriggers;
+        o0 = ((api.androidx.work.Constraints) other).contentUriTriggers;
         ((api.androidx.work.Constraints) self).contentUriTriggers = o0;
-        l0 = ((api.androidx.work.Constraints) arg1).contentTriggerUpdateDelayMillis;
+        l0 = ((api.androidx.work.Constraints) other).contentTriggerUpdateDelayMillis;
         ((api.androidx.work.Constraints) self).contentTriggerUpdateDelayMillis = l0;
-        l0 = ((api.androidx.work.Constraints) arg1).contentTriggerMaxDelayMillis;
+        l0 = ((api.androidx.work.Constraints) other).contentTriggerMaxDelayMillis;
         ((api.androidx.work.Constraints) self).contentTriggerMaxDelayMillis = l0;
         return;
     }
 
     /** <init>(Landroidx/work/NetworkType;ZZZ)V */
-    public static void initialize$2(Object self, Object arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object requiredNetworkType, int requiresCharging, int requiresBatteryNotLow, int requiresStorageNotLow) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0;
         o0 = "requiredNetworkType";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(requiredNetworkType, o0);
         i4 = 0;
         o4 = null;
         o1 = self;
-        o2 = arg1;
-        i3 = arg2;
-        i5 = arg3;
-        i6 = arg4;
+        o2 = requiredNetworkType;
+        i3 = requiresCharging;
+        i5 = requiresBatteryNotLow;
+        i6 = requiresStorageNotLow;
         ((api.androidx.work.Constraints) o1).$init(o2, i3, i4, i5, i6);
         return;
     }
@@ -125,13 +125,13 @@ public final class Constraints {
     }
 
     /** <init>(Landroidx/work/NetworkType;ZZZZ)V */
-    public static void initialize$4(Object self, Object arg1, int arg2, int arg3, int arg4, int arg5) throws Throwable {
+    public static void initialize$4(Object self, Object requiredNetworkType, int requiresCharging, int requiresDeviceIdle, int requiresBatteryNotLow, int requiresStorageNotLow) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o11 = null, o13 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0, i11 = 0, i12 = 0, i13 = 0;
         long l7 = 0L, l9 = 0L;
         o0 = "requiredNetworkType";
-        o2 = arg1;
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        o2 = requiredNetworkType;
+        api.kotlin.jvm.internal.Intrinsics.g(requiredNetworkType, o0);
         i12 = 192;
         i13 = 0;
         o13 = null;
@@ -140,10 +140,10 @@ public final class Constraints {
         i11 = 0;
         o11 = null;
         o1 = self;
-        i3 = arg2;
-        i4 = arg3;
-        i5 = arg4;
-        i6 = arg5;
+        i3 = requiresCharging;
+        i4 = requiresDeviceIdle;
+        i5 = requiresBatteryNotLow;
+        i6 = requiresStorageNotLow;
         ((api.androidx.work.Constraints) o1).$init(o2, i3, i4, i5, i6, l7, l9, o11, i12, o13);
         return;
     }
@@ -207,21 +207,21 @@ public final class Constraints {
     }
 
     /** <init>(Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;)V */
-    public static void initialize$6(Object self, Object arg1, int arg2, int arg3, int arg4, int arg5, long arg6, long arg7, Object arg8) throws Throwable {
+    public static void initialize$6(Object self, Object requiredNetworkType, int requiresCharging, int requiresDeviceIdle, int requiresBatteryNotLow, int requiresStorageNotLow, long contentTriggerUpdateDelayMillis, long contentTriggerMaxDelayMillis, Object contentUriTriggers) throws Throwable {
         Object o0 = null;
         o0 = "requiredNetworkType";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(requiredNetworkType, o0);
         o0 = "contentUriTriggers";
-        api.kotlin.jvm.internal.p.g(arg8, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(contentUriTriggers, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.Constraints) self).requiredNetworkType = arg1;
-        ((api.androidx.work.Constraints) self).requiresCharging = arg2;
-        ((api.androidx.work.Constraints) self).requiresDeviceIdle = arg3;
-        ((api.androidx.work.Constraints) self).requiresBatteryNotLow = arg4;
-        ((api.androidx.work.Constraints) self).requiresStorageNotLow = arg5;
-        ((api.androidx.work.Constraints) self).contentTriggerUpdateDelayMillis = arg6;
-        ((api.androidx.work.Constraints) self).contentTriggerMaxDelayMillis = arg7;
-        ((api.androidx.work.Constraints) self).contentUriTriggers = arg8;
+        ((api.androidx.work.Constraints) self).requiredNetworkType = requiredNetworkType;
+        ((api.androidx.work.Constraints) self).requiresCharging = requiresCharging;
+        ((api.androidx.work.Constraints) self).requiresDeviceIdle = requiresDeviceIdle;
+        ((api.androidx.work.Constraints) self).requiresBatteryNotLow = requiresBatteryNotLow;
+        ((api.androidx.work.Constraints) self).requiresStorageNotLow = requiresStorageNotLow;
+        ((api.androidx.work.Constraints) self).contentTriggerUpdateDelayMillis = contentTriggerUpdateDelayMillis;
+        ((api.androidx.work.Constraints) self).contentTriggerMaxDelayMillis = contentTriggerMaxDelayMillis;
+        ((api.androidx.work.Constraints) self).contentUriTriggers = contentUriTriggers;
         return;
     }
 
@@ -316,7 +316,7 @@ public final class Constraints {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         long l1 = 0L, l3 = 0L;
@@ -324,70 +324,70 @@ public final class Constraints {
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     return iA1;
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 == null) { block = 20; continue; }
+                    if (other == null) { block = 20; continue; }
                 case 3:
-                    o1 = ((api.java.lang.Object) arg1).$getClass();
+                    o1 = ((api.java.lang.Object) other).$getClass();
                     o2 = api.androidx.work.Constraints.class;
-                    i1 = api.kotlin.jvm.internal.p.b(o2, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o2, o1);
                     if (i1 != 0) { block = 5; continue; }
                 case 4:
                     block = 20; continue;
                 case 5:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.work.Constraints.class);
+                    other = bridge.Runtime.cast(other, api.androidx.work.Constraints.class);
                     i1 = ((api.androidx.work.Constraints) self).requiresCharging;
-                    i2 = ((api.androidx.work.Constraints) arg1).requiresCharging;
+                    i2 = ((api.androidx.work.Constraints) other).requiresCharging;
                     if (i1 == i2) { block = 7; continue; }
                 case 6:
                     return i0;
                 case 7:
                     i1 = ((api.androidx.work.Constraints) self).requiresDeviceIdle;
-                    i2 = ((api.androidx.work.Constraints) arg1).requiresDeviceIdle;
+                    i2 = ((api.androidx.work.Constraints) other).requiresDeviceIdle;
                     if (i1 == i2) { block = 9; continue; }
                 case 8:
                     return i0;
                 case 9:
                     i1 = ((api.androidx.work.Constraints) self).requiresBatteryNotLow;
-                    i2 = ((api.androidx.work.Constraints) arg1).requiresBatteryNotLow;
+                    i2 = ((api.androidx.work.Constraints) other).requiresBatteryNotLow;
                     if (i1 == i2) { block = 11; continue; }
                 case 10:
                     return i0;
                 case 11:
                     i1 = ((api.androidx.work.Constraints) self).requiresStorageNotLow;
-                    i2 = ((api.androidx.work.Constraints) arg1).requiresStorageNotLow;
+                    i2 = ((api.androidx.work.Constraints) other).requiresStorageNotLow;
                     if (i1 == i2) { block = 13; continue; }
                 case 12:
                     return i0;
                 case 13:
                     l1 = ((api.androidx.work.Constraints) self).contentTriggerUpdateDelayMillis;
-                    l3 = ((api.androidx.work.Constraints) arg1).contentTriggerUpdateDelayMillis;
+                    l3 = ((api.androidx.work.Constraints) other).contentTriggerUpdateDelayMillis;
                     i1 = Long.compare(l1, l3);
                     if (i1 == 0) { block = 15; continue; }
                 case 14:
                     return i0;
                 case 15:
                     l1 = ((api.androidx.work.Constraints) self).contentTriggerMaxDelayMillis;
-                    l3 = ((api.androidx.work.Constraints) arg1).contentTriggerMaxDelayMillis;
+                    l3 = ((api.androidx.work.Constraints) other).contentTriggerMaxDelayMillis;
                     i1 = Long.compare(l1, l3);
                     if (i1 == 0) { block = 17; continue; }
                 case 16:
                     return i0;
                 case 17:
                     o1 = ((api.androidx.work.Constraints) self).requiredNetworkType;
-                    o2 = ((api.androidx.work.Constraints) arg1).requiredNetworkType;
+                    o2 = ((api.androidx.work.Constraints) other).requiredNetworkType;
                     if (o1 == o2) { block = 19; continue; }
                 case 18:
                     block = 20; continue;
                 case 19:
                     o0 = ((api.androidx.work.Constraints) self).contentUriTriggers;
-                    arg1 = ((api.androidx.work.Constraints) arg1).contentUriTriggers;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = ((api.androidx.work.Constraints) other).contentUriTriggers;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                 case 20:
                     return i0;
             }

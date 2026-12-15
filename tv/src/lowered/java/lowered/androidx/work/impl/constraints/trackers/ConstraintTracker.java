@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.constraints.trackers;
 
-/** androidx.work.impl.constraints.trackers.ConstraintTracker */
+/** ConstraintTracker.kt (androidx.work.impl.constraints.trackers.ConstraintTracker) */
 public abstract class ConstraintTracker {
     /** Landroid/content/Context; */
     public Object appContext;
@@ -23,17 +23,17 @@ public abstract class ConstraintTracker {
     public abstract void stopTracking();
 
     /** <init>(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object arg1, Object taskExecutor) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "taskExecutor";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(taskExecutor, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).taskExecutor = arg2;
+        ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).taskExecutor = taskExecutor;
         arg1 = ((api.android.content.Context) arg1).getApplicationContext();
-        arg2 = "context.applicationContext";
-        api.kotlin.jvm.internal.p.e(arg1, arg2);
+        taskExecutor = "context.applicationContext";
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, taskExecutor);
         ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).appContext = arg1;
         arg1 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) arg1).$init();
@@ -53,9 +53,9 @@ public abstract class ConstraintTracker {
             switch (block) {
                 case 0:
                     o0 = "$listenersList";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg1 = ((api.java.lang.Iterable) arg1).iterator();
                 case 1:
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
@@ -79,7 +79,7 @@ public abstract class ConstraintTracker {
     }
 
     /** addListener(Landroidx/work/impl/constraints/ConstraintListener;)V */
-    public static void addListener(Object self, Object arg1) throws Throwable {
+    public static void addListener(Object self, Object listener) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, i2 = 0;
         Throwable caughtError = null;
@@ -88,13 +88,13 @@ public abstract class ConstraintTracker {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
                     o0 = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).lock;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).listeners;
-                        i1 = ((api.java.util.AbstractCollection) o1).add(arg1);
+                        i1 = ((api.java.util.AbstractCollection) o1).add(listener);
                         if (i1 == 0) { block = 6; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -135,7 +135,7 @@ public abstract class ConstraintTracker {
                     }
                 case 4:
                     try {
-                        arg1 = caughtError;
+                        listener = caughtError;
                         block = 8; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -144,14 +144,14 @@ public abstract class ConstraintTracker {
                 case 5:
                     try {
                         o1 = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).currentState;
-                        ((api.androidx.work.impl.constraints.ConstraintListener) arg1).onConstraintChanged(o1);
+                        ((api.androidx.work.impl.constraints.ConstraintListener) listener).onConstraintChanged(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
                     }
                 case 6:
                     try {
-                        arg1 = api.m6.E.a;
+                        listener = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -161,7 +161,7 @@ public abstract class ConstraintTracker {
                     return;
                 case 8:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) listener;
             }
         }
     }
@@ -191,7 +191,7 @@ public abstract class ConstraintTracker {
     }
 
     /** removeListener(Landroidx/work/impl/constraints/ConstraintListener;)V */
-    public static void removeListener(Object self, Object arg1) throws Throwable {
+    public static void removeListener(Object self, Object listener) throws Throwable {
         Object o0 = null, o1 = null;
         int iA1 = 0;
         Throwable caughtError = null;
@@ -200,13 +200,13 @@ public abstract class ConstraintTracker {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
                     o0 = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).lock;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).listeners;
-                        iA1 = ((api.java.util.AbstractCollection) o1).remove(arg1);
+                        iA1 = ((api.java.util.AbstractCollection) o1).remove(listener);
                         if (iA1 == 0) { block = 5; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -214,8 +214,8 @@ public abstract class ConstraintTracker {
                     }
                 case 2:
                     try {
-                        arg1 = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).listeners;
-                        iA1 = ((api.java.util.AbstractCollection) arg1).isEmpty();
+                        listener = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).listeners;
+                        iA1 = ((api.java.util.AbstractCollection) listener).isEmpty();
                         if (iA1 == 0) { block = 5; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -231,7 +231,7 @@ public abstract class ConstraintTracker {
                     }
                 case 4:
                     try {
-                        arg1 = caughtError;
+                        listener = caughtError;
                         block = 7; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -239,7 +239,7 @@ public abstract class ConstraintTracker {
                     }
                 case 5:
                     try {
-                        arg1 = api.m6.E.a;
+                        listener = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -249,7 +249,7 @@ public abstract class ConstraintTracker {
                     return;
                 case 7:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) listener;
             }
         }
     }
@@ -275,7 +275,7 @@ public abstract class ConstraintTracker {
                     }
                 case 2:
                     try {
-                        i1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                        i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -298,7 +298,7 @@ public abstract class ConstraintTracker {
                         o2 = api.androidx.work.impl.constraints.trackers.a.$allocate();
                         ((api.androidx.work.impl.constraints.trackers.a) o2).$init(arg1, self);
                         ((api.java.util.concurrent.Executor) o1).execute(o2);
-                        arg1 = api.m6.E.a;
+                        arg1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;

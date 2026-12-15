@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.AutoCloser */
+/** AutoCloser.kt (androidx.room.AutoCloser) */
 public final class AutoCloser {
     /** Landroidx/room/AutoCloser$Companion; */
     public static Object Companion;
@@ -39,12 +39,12 @@ public final class AutoCloser {
     }
 
     /** <init>(JLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/Executor;)V */
-    public static void initialize(Object self, long arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, long autoCloseTimeoutAmount, Object autoCloseTimeUnit, Object autoCloseExecutor) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         o0 = "autoCloseTimeUnit";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(autoCloseTimeUnit, o0);
         o0 = "autoCloseExecutor";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(autoCloseExecutor, o0);
         ((api.java.lang.Object) self).$init();
         o0 = api.android.os.Handler.$allocate();
         o1 = api.android.os.Looper.getMainLooper();
@@ -53,11 +53,11 @@ public final class AutoCloser {
         o0 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) o0).$init();
         ((api.androidx.room.AutoCloser) self).lock = o0;
-        arg1 = ((api.java.util.concurrent.TimeUnit) arg2).toMillis(arg1);
-        ((api.androidx.room.AutoCloser) self).autoCloseTimeoutInMs = arg1;
-        ((api.androidx.room.AutoCloser) self).executor = arg3;
-        arg1 = api.android.os.SystemClock.uptimeMillis();
-        ((api.androidx.room.AutoCloser) self).lastDecrementRefCountTimeStamp = arg1;
+        autoCloseTimeoutAmount = ((api.java.util.concurrent.TimeUnit) autoCloseTimeUnit).toMillis(autoCloseTimeoutAmount);
+        ((api.androidx.room.AutoCloser) self).autoCloseTimeoutInMs = autoCloseTimeoutAmount;
+        ((api.androidx.room.AutoCloser) self).executor = autoCloseExecutor;
+        autoCloseTimeoutAmount = api.android.os.SystemClock.uptimeMillis();
+        ((api.androidx.room.AutoCloser) self).lastDecrementRefCountTimeStamp = autoCloseTimeoutAmount;
         oA1 = api.androidx.room.a.$allocate();
         ((api.androidx.room.a) oA1).$init(self);
         ((api.androidx.room.AutoCloser) self).executeAutoCloser = oA1;
@@ -84,7 +84,7 @@ public final class AutoCloser {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.room.AutoCloser) arg1).lock;
                     bridge.Runtime.lock(o0);
                 case 1:
@@ -128,7 +128,7 @@ public final class AutoCloser {
                 case 8:
                     try {
                         ((api.java.lang.Runnable) o1).run();
-                        o1 = api.e7.E.a;
+                        o1 = api.e7.Unit.a;
                         block = 11; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -182,7 +182,7 @@ public final class AutoCloser {
                 case 15:
                     try {
                         ((api.androidx.room.AutoCloser) arg1).delegateDatabase = o2;
-                        arg1 = api.e7.E.a;
+                        arg1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
@@ -218,7 +218,7 @@ public final class AutoCloser {
     public static void executeAutoCloser$lambda$0(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = ((api.androidx.room.AutoCloser) arg1).executor;
         arg1 = ((api.androidx.room.AutoCloser) arg1).autoCloser;
         ((api.java.util.concurrent.Executor) o0).execute(arg1);
@@ -267,7 +267,7 @@ public final class AutoCloser {
                         i1 = 0;
                         o1 = null;
                         ((api.androidx.room.AutoCloser) self).delegateDatabase = o1;
-                        o1 = api.e7.E.a;
+                        o1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -344,7 +344,7 @@ public final class AutoCloser {
                     }
                 case 8:
                     try {
-                        o1 = api.e7.E.a;
+                        o1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -379,7 +379,7 @@ public final class AutoCloser {
             switch (block) {
                 case 0:
                     o0 = "block";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.room.AutoCloser) self).incrementCountAndEnsureDbIsOpen();
@@ -400,7 +400,7 @@ public final class AutoCloser {
     }
 
     /** getDelegateDatabase$room_runtime_release()Landroidx/sqlite/db/SupportSQLiteDatabase; */
-    public static Object getDelegateDatabase$room_runtime_release(Object self) throws Throwable {
+    public static Object getDelegateDatabase(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.AutoCloser) self).delegateDatabase;
         return o0;
@@ -420,7 +420,7 @@ public final class AutoCloser {
                     return o0;
                 case 2:
                     o0 = "delegateOpenHelper";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                     return o0;
@@ -429,28 +429,28 @@ public final class AutoCloser {
     }
 
     /** getLastDecrementRefCountTimeStamp$room_runtime_release()J */
-    public static long getLastDecrementRefCountTimeStamp$room_runtime_release(Object self) throws Throwable {
+    public static long getLastDecrementRefCountTimeStamp(Object self) throws Throwable {
         long l0 = 0L;
         l0 = ((api.androidx.room.AutoCloser) self).lastDecrementRefCountTimeStamp;
         return l0;
     }
 
     /** getOnAutoCloseCallback$room_runtime_release()Ljava/lang/Runnable; */
-    public static Object getOnAutoCloseCallback$room_runtime_release(Object self) throws Throwable {
+    public static Object getOnAutoCloseCallback(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.AutoCloser) self).onAutoCloseCallback;
         return o0;
     }
 
     /** getRefCount$room_runtime_release()I */
-    public static int getRefCount$room_runtime_release(Object self) throws Throwable {
+    public static int getRefCount(Object self) throws Throwable {
         int i0 = 0;
         i0 = ((api.androidx.room.AutoCloser) self).refCount;
         return i0;
     }
 
     /** getRefCountForTest$room_runtime_release()I */
-    public static int getRefCountForTest$room_runtime_release(Object self) throws Throwable {
+    public static int getRefCountForTest(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         Throwable caughtError = null;
@@ -558,11 +558,11 @@ public final class AutoCloser {
     }
 
     /** init(Landroidx/sqlite/db/SupportSQLiteOpenHelper;)V */
-    public static void init(Object self, Object arg1) throws Throwable {
+    public static void init(Object self, Object delegateOpenHelper) throws Throwable {
         Object o0 = null;
         o0 = "delegateOpenHelper";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.AutoCloser) self).setDelegateOpenHelper(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(delegateOpenHelper, o0);
+        ((api.androidx.room.AutoCloser) self).setDelegateOpenHelper(delegateOpenHelper);
         return;
     }
 
@@ -575,16 +575,16 @@ public final class AutoCloser {
     }
 
     /** setAutoCloseCallback(Ljava/lang/Runnable;)V */
-    public static void setAutoCloseCallback(Object self, Object arg1) throws Throwable {
+    public static void setAutoCloseCallback(Object self, Object onAutoClose) throws Throwable {
         Object o0 = null;
         o0 = "onAutoClose";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.AutoCloser) self).onAutoCloseCallback = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(onAutoClose, o0);
+        ((api.androidx.room.AutoCloser) self).onAutoCloseCallback = onAutoClose;
         return;
     }
 
     /** setDelegateDatabase$room_runtime_release(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void setDelegateDatabase$room_runtime_release(Object self, Object arg1) throws Throwable {
+    public static void setDelegateDatabase(Object self, Object arg1) throws Throwable {
         ((api.androidx.room.AutoCloser) self).delegateDatabase = arg1;
         return;
     }
@@ -593,25 +593,25 @@ public final class AutoCloser {
     public static void setDelegateOpenHelper(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.room.AutoCloser) self).delegateOpenHelper = arg1;
         return;
     }
 
     /** setLastDecrementRefCountTimeStamp$room_runtime_release(J)V */
-    public static void setLastDecrementRefCountTimeStamp$room_runtime_release(Object self, long arg1) throws Throwable {
+    public static void setLastDecrementRefCountTimeStamp(Object self, long arg1) throws Throwable {
         ((api.androidx.room.AutoCloser) self).lastDecrementRefCountTimeStamp = arg1;
         return;
     }
 
     /** setOnAutoCloseCallback$room_runtime_release(Ljava/lang/Runnable;)V */
-    public static void setOnAutoCloseCallback$room_runtime_release(Object self, Object arg1) throws Throwable {
+    public static void setOnAutoCloseCallback(Object self, Object arg1) throws Throwable {
         ((api.androidx.room.AutoCloser) self).onAutoCloseCallback = arg1;
         return;
     }
 
     /** setRefCount$room_runtime_release(I)V */
-    public static void setRefCount$room_runtime_release(Object self, int arg1) throws Throwable {
+    public static void setRefCount(Object self, int arg1) throws Throwable {
         ((api.androidx.room.AutoCloser) self).refCount = arg1;
         return;
     }

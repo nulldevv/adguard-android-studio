@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.navigationrail;
 
-/** com.google.android.material.navigationrail.NavigationRailView */
+/** NavigationRailView.java (com.google.android.material.navigationrail.NavigationRailView) */
 public final class NavigationRailView {
     public static final int DEFAULT_HEADER_GRAVITY = 49;
     public static final int DEFAULT_MENU_GRAVITY = 49;

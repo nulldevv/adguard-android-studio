@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.SearchView */
+/** SearchView.java (androidx.appcompat.widget.SearchView) */
 public final class SearchView {
     public static final boolean DBG = false;
     public static final String IME_OPTION_NO_MICROPHONE = "nm";
@@ -566,7 +566,7 @@ public final class SearchView {
                     ((api.java.lang.StringBuilder) arg3).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) arg3).$toString();
                     arg3 = "SearchView";
-                    api.io.sentry.android.core.w0.g(arg3, arg1, oA2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(arg3, arg1, oA2);
                     return o0;
             }
         }
@@ -921,7 +921,7 @@ public final class SearchView {
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o1 = "SearchView";
-                    api.io.sentry.android.core.w0.e(o1, arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, arg1, o0);
                 case 5:
                     return;
             }
@@ -2133,7 +2133,7 @@ public final class SearchView {
                 case 7:
                     o0 = "SearchView";
                     o1 = "Could not find voice search activity";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                 case 8:
                     return;
             }

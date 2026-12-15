@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.proxy;
 
-/** com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a */
+/** AppsOperatingThroughOutboundProxyFragment.kt (com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) */
 public final class AppsOperatingThroughOutboundProxyFragment$b$a {
     public String e;
     public String i;
@@ -30,7 +30,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).o = arg8;
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).p = arg9;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -49,33 +49,33 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
             switch (block) {
                 case 0:
                     arg6 = "$openedHolder";
-                    api.kotlin.jvm.internal.p.g(arg1, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, arg6);
                     arg6 = "$setMiddleIcon";
-                    api.kotlin.jvm.internal.p.g(arg2, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg6);
                     arg6 = "$assistant";
-                    api.kotlin.jvm.internal.p.g(arg3, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg6);
                     arg6 = "$this_null";
-                    api.kotlin.jvm.internal.p.g(arg4, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, arg6);
                     arg6 = "$inGroupApps";
-                    api.kotlin.jvm.internal.p.g(arg5, arg6);
-                    arg6 = ((api.C5.a) arg1).a();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, arg6);
+                    arg6 = ((api.C5.Holder) arg1).a();
                     arg6 = bridge.Runtime.cast(arg6, api.java.lang.Boolean.class);
                     iA5 = ((api.java.lang.Boolean) arg6).booleanValue();
-                    o0 = ((api.C5.a) arg1).a();
+                    o0 = ((api.C5.Holder) arg1).a();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
                     i0 = i0 ^ 1;
                     o0 = api.java.lang.Boolean.valueOf(i0);
-                    ((api.C5.a) arg1).b(o0);
-                    arg1 = ((api.C5.a) arg1).a();
+                    ((api.C5.Holder) arg1).b(o0);
+                    arg1 = ((api.C5.Holder) arg1).a();
                     ((api.kotlin.jvm.functions.Function1) arg2).invoke(arg1);
                     if (iA5 == 0) { block = 2; continue; }
                 case 1:
                     iA0 = ((api.java.util.List) arg5).size();
-                    ((api.N4.P$b) arg3).m(arg4, iA0);
+                    ((api.N4.RecyclerAdapter$b) arg3).m(arg4, iA0);
                     block = 3; continue;
                 case 2:
-                    ((api.N4.P$b) arg3).d(arg4, arg5);
+                    ((api.N4.RecyclerAdapter$b) arg3).d(arg4, arg5);
                 case 3:
                     return;
             }
@@ -91,11 +91,11 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "assistant";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).i;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDS) arg2).t(o0, o1);
@@ -116,7 +116,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
                     o8 = null;
                     i6 = 0;
                     o6 = null;
-                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o3, i4, o5, o6, i7, o8);
+                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o3, i4, o5, o6, i7, o8);
                     block = 3; continue;
                 case 2:
                     o0 = o2;
@@ -125,7 +125,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a$b.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a$b) o5).$init(arg2);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).l;
-                    o0 = ((api.C5.a) o0).a();
+                    o0 = ((api.C5.Holder) o0).a();
                     ((api.kotlin.jvm.functions.Function1) o5).invoke(o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).m;
                     o3 = api.java.util.ArrayList.$allocate();
@@ -151,23 +151,23 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).k;
                     o4 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).o;
                     o3 = api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment.D(o3);
-                    o0 = ((api.x5.n) o3).i(o0);
-                    o0 = bridge.Runtime.cast(o0, api.E5.b.class);
+                    o0 = ((api.x5.MemCache) o3).i(o0);
+                    o0 = bridge.Runtime.cast(o0, api.E5.Icon.class);
                     if (o0 == null) { block = 10; continue; }
                 case 8:
-                    o0 = ((api.E5.b) o0).a();
+                    o0 = ((api.E5.Icon) o0).a();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
-                    o0 = api.X4.b.f(o0, o4);
+                    o0 = api.X4.ViewColorStrategyExtensions.f(o0, o4);
                     block = 11; continue;
                 case 10:
                     o0 = o2;
                 case 11:
                     i3 = 2;
-                    api.p5.l$a.b(arg2, o0, i1, i3, o2);
+                    api.p5.StartImage$a.b(arg2, o0, i1, i3, o2);
                 case 12:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).n;
-                    o0 = ((api.C5.a) o0).a();
+                    o0 = ((api.C5.Holder) o0).a();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a$a.$allocate();
@@ -185,7 +185,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
                     ((api.a2.b) o3).$init(o4, o5, o6, o7, o8);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).o;
-                    api.X4.b.h(arg2, arg1);
+                    api.X4.ViewColorStrategyExtensions.h(arg2, arg1);
                     return;
             }
         }
@@ -193,11 +193,11 @@ public final class AppsOperatingThroughOutboundProxyFragment$b$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDS.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$b$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

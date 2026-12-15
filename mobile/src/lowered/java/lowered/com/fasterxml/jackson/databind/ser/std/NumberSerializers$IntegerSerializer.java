@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.NumberSerializers$IntegerSerializer */
+/** NumberSerializers.java (com.fasterxml.jackson.databind.ser.std.NumberSerializers$IntegerSerializer) */
 public final class NumberSerializers$IntegerSerializer {
 
     /** <init>(Ljava/lang/Class;)V */

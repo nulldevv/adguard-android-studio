@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.ByteBufferDeserializer */
+/** ByteBufferDeserializer.java (com.fasterxml.jackson.databind.deser.std.ByteBufferDeserializer) */
 public final class ByteBufferDeserializer {
     public static final long serialVersionUID = 1L;
 

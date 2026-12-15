@@ -1,6 +1,6 @@
 package lowered.K;
 
-/** K.b */
+/** CategorizationAssistant.kt (K.b) */
 public final class b {
     /** LK/b$a; */
     public static Object a;
@@ -11,15 +11,15 @@ public final class b {
     public static void initializeClass() throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
-        o0 = api.K.b$a.$allocate();
+        o0 = api.K.CategorizationAssistant$a.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.K.b$a) o0).$init(o1);
+        ((api.K.CategorizationAssistant$a) o0).$init(o1);
         api.K.b.a = o0;
-        o0 = api.F2.q.a;
+        o0 = api.F2.LoggerFactory.a;
         o1 = api.K.b.class;
-        o1 = api.kotlin.jvm.internal.G.b(o1);
-        o0 = ((api.F2.q) o0).b(o1);
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+        o0 = ((api.F2.LoggerFactory) o0).b(o1);
         api.K.b.b = o0;
         return;
     }
@@ -35,9 +35,9 @@ public final class b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o24 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0;
         o0 = arg2;
-        o1 = ((api.J.c) arg2).p();
-        o2 = ((api.J.c) arg1).p();
-        o9 = ((api.c0.a) o2).u();
+        o1 = ((api.J.DataToImpEx) arg2).p();
+        o2 = ((api.J.DataToImpEx) arg1).p();
+        o9 = ((api.c0.SettingsImpExData) o2).getUserEmail();
         i23 = 0x1fff7f;
         i24 = 0;
         o24 = null;
@@ -81,13 +81,13 @@ public final class b {
         o21 = null;
         i22 = 0;
         o22 = null;
-        o1 = api.c0.a.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, i23, o24);
-        ((api.J.c) o0).H(o1);
-        o1 = ((api.J.c) arg2).l();
-        o2 = ((api.J.c) arg1).l();
-        o2 = ((api.Y.a) o2).b();
-        o1 = ((api.Y.a) o1).a(o2);
-        ((api.J.c) o0).D(o1);
+        o1 = api.c0.SettingsImpExData.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, i23, o24);
+        ((api.J.DataToImpEx) o0).H(o1);
+        o1 = ((api.J.DataToImpEx) arg2).l();
+        o2 = ((api.J.DataToImpEx) arg1).l();
+        o2 = ((api.Y.PlusSettingsImpExData) o2).b();
+        o1 = ((api.Y.PlusSettingsImpExData) o1).a(o2);
+        ((api.J.DataToImpEx) o0).D(o1);
         return;
     }
 
@@ -96,35 +96,35 @@ public final class b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0;
         o0 = arg2;
-        o1 = ((api.J.c) arg2).h();
-        o2 = ((api.J.c) arg1).h();
-        o2 = ((api.U.a) o2).r();
-        o3 = ((api.J.c) arg1).h();
-        o3 = ((api.U.a) o3).o();
-        o4 = ((api.J.c) arg1).h();
-        o4 = ((api.U.a) o4).s();
-        o5 = ((api.J.c) arg1).h();
-        o5 = ((api.U.a) o5).e();
-        o6 = ((api.J.c) arg1).h();
-        o6 = ((api.U.a) o6).g();
-        o7 = ((api.J.c) arg1).h();
-        o7 = ((api.U.a) o7).c();
-        o8 = ((api.J.c) arg1).h();
-        o8 = ((api.U.a) o8).f();
-        o9 = ((api.J.c) arg1).h();
-        o9 = ((api.U.a) o9).h();
-        o10 = ((api.J.c) arg1).h();
-        o10 = ((api.U.a) o10).j();
-        o11 = ((api.J.c) arg1).h();
-        o11 = ((api.U.a) o11).d();
-        o12 = ((api.J.c) arg1).h();
-        o12 = ((api.U.a) o12).i();
-        o13 = ((api.J.c) arg1).h();
-        o13 = ((api.U.a) o13).k();
-        o14 = ((api.J.c) arg1).h();
-        o14 = ((api.U.a) o14).m();
-        o15 = ((api.J.c) arg1).h();
-        o15 = ((api.U.a) o15).n();
+        o1 = ((api.J.DataToImpEx) arg2).h();
+        o2 = ((api.J.DataToImpEx) arg1).h();
+        o2 = ((api.U.HttpsFilteringSettingsImpExData) o2).getHttpsFilteringEnabled();
+        o3 = ((api.J.DataToImpEx) arg1).h();
+        o3 = ((api.U.HttpsFilteringSettingsImpExData) o3).getFilterWithEvCertificate();
+        o4 = ((api.J.DataToImpEx) arg1).h();
+        o4 = ((api.U.HttpsFilteringSettingsImpExData) o4).getMode();
+        o5 = ((api.J.DataToImpEx) arg1).h();
+        o5 = ((api.U.HttpsFilteringSettingsImpExData) o5).getAllowlistEnabled();
+        o6 = ((api.J.DataToImpEx) arg1).h();
+        o6 = ((api.U.HttpsFilteringSettingsImpExData) o6).getBlocklistEnabled();
+        o7 = ((api.J.DataToImpEx) arg1).h();
+        o7 = ((api.U.HttpsFilteringSettingsImpExData) o7).getAllowList();
+        o8 = ((api.J.DataToImpEx) arg1).h();
+        o8 = ((api.U.HttpsFilteringSettingsImpExData) o8).getBlockList();
+        o9 = ((api.J.DataToImpEx) arg1).h();
+        o9 = ((api.U.HttpsFilteringSettingsImpExData) o9).getDeletedAllowlistDefaultRules();
+        o10 = ((api.J.DataToImpEx) arg1).h();
+        o10 = ((api.U.HttpsFilteringSettingsImpExData) o10).getDisabledAllowlistDefaultRules();
+        o11 = ((api.J.DataToImpEx) arg1).h();
+        o11 = ((api.U.HttpsFilteringSettingsImpExData) o11).getAllowlistCustomRules();
+        o12 = ((api.J.DataToImpEx) arg1).h();
+        o12 = ((api.U.HttpsFilteringSettingsImpExData) o12).getDisabledAllowlistCustomRules();
+        o13 = ((api.J.DataToImpEx) arg1).h();
+        o13 = ((api.U.HttpsFilteringSettingsImpExData) o13).getDisabledBlocklistRules();
+        o14 = ((api.J.DataToImpEx) arg1).h();
+        o14 = ((api.U.HttpsFilteringSettingsImpExData) o14).getExcludedSubdomainsAllowlistRules();
+        o15 = ((api.J.DataToImpEx) arg1).h();
+        o15 = ((api.U.HttpsFilteringSettingsImpExData) o15).getExcludedSubdomainsBlocklistRules();
         i20 = 0x3c000;
         i21 = 0;
         o21 = null;
@@ -136,29 +136,29 @@ public final class b {
         o18 = null;
         i19 = 0;
         o19 = null;
-        o1 = api.U.a.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, i20, o21);
-        ((api.J.c) o0).z(o1);
-        o2 = ((api.J.c) arg2).k();
-        o1 = ((api.J.c) arg1).k();
-        o3 = ((api.X.a) o1).d();
-        o1 = ((api.J.c) arg1).k();
-        o4 = ((api.X.a) o1).f();
-        o1 = ((api.J.c) arg1).k();
-        o5 = ((api.X.a) o1).g();
-        o1 = ((api.J.c) arg1).k();
-        o7 = ((api.X.a) o1).e();
+        o1 = api.U.HttpsFilteringSettingsImpExData.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, i20, o21);
+        ((api.J.DataToImpEx) o0).z(o1);
+        o2 = ((api.J.DataToImpEx) arg2).k();
+        o1 = ((api.J.DataToImpEx) arg1).k();
+        o3 = ((api.X.OutboundProxySettingsImpExData) o1).getOutboundProxyEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).k();
+        o4 = ((api.X.OutboundProxySettingsImpExData) o1).getProxies();
+        o1 = ((api.J.DataToImpEx) arg1).k();
+        o5 = ((api.X.OutboundProxySettingsImpExData) o1).getSelectedProxyId();
+        o1 = ((api.J.DataToImpEx) arg1).k();
+        o7 = ((api.X.OutboundProxySettingsImpExData) o1).getPermissionsList();
         i8 = 8;
         i9 = 0;
         o9 = null;
         i6 = 0;
         o6 = null;
-        o1 = api.X.a.b(o2, o3, o4, o5, o6, o7, i8, o9);
-        ((api.J.c) o0).C(o1);
-        o2 = ((api.J.c) arg2).n();
-        o1 = ((api.J.c) arg1).n();
-        o11 = ((api.a0.a) o1).h();
-        o1 = ((api.J.c) arg1).n();
-        o12 = ((api.a0.a) o1).l();
+        o1 = api.X.OutboundProxySettingsImpExData.b(o2, o3, o4, o5, o6, o7, i8, o9);
+        ((api.J.DataToImpEx) o0).C(o1);
+        o2 = ((api.J.DataToImpEx) arg2).n();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o11 = ((api.a0.ProtectionSettingsImpExData) o1).getProxyPort();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o12 = ((api.a0.ProtectionSettingsImpExData) o1).getRoutingMode();
         i19 = 64767;
         i20 = 0;
         o20 = null;
@@ -180,11 +180,11 @@ public final class b {
         o14 = null;
         i15 = 0;
         o15 = null;
-        o1 = api.a0.a.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, i19, o20);
-        ((api.J.c) o0).F(o1);
-        o2 = ((api.J.c) arg2).q();
-        o1 = ((api.J.c) arg1).q();
-        o14 = ((api.d0.a) o1).d();
+        o1 = api.a0.ProtectionSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, i19, o20);
+        ((api.J.DataToImpEx) o0).F(o1);
+        o2 = ((api.J.DataToImpEx) arg2).q();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o14 = ((api.d0.UiSettingsImpExData) o1).getForeverDismissedHttpsFilteringSnackbar();
         i21 = 0x3f7ff;
         i22 = 0;
         o22 = null;
@@ -194,23 +194,23 @@ public final class b {
         o12 = null;
         i19 = 0;
         o19 = null;
-        o1 = api.d0.a.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, i21, o22);
-        ((api.J.c) o0).I(o1);
-        o2 = ((api.J.c) arg2).h();
-        o1 = ((api.J.c) arg1).h();
-        o20 = ((api.U.a) o1).p();
+        o1 = api.d0.UiSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, i21, o22);
+        ((api.J.DataToImpEx) o0).I(o1);
+        o2 = ((api.J.DataToImpEx) arg2).h();
+        o1 = ((api.J.DataToImpEx) arg1).h();
+        o20 = ((api.U.HttpsFilteringSettingsImpExData) o1).getFilteringPermissions();
         i21 = 0x1ffff;
         i14 = 0;
         o14 = null;
-        o1 = api.U.a.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, i21, o22);
-        ((api.J.c) o0).z(o1);
+        o1 = api.U.HttpsFilteringSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, i21, o22);
+        ((api.J.DataToImpEx) o0).z(o1);
         return;
     }
 
     /** C(LJ/c;LJ/c;)V */
     public static void C(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = ((api.J.c) arg1).m();
-        ((api.J.c) arg2).E(arg1);
+        arg1 = ((api.J.DataToImpEx) arg1).m();
+        ((api.J.DataToImpEx) arg2).E(arg1);
         return;
     }
 
@@ -218,63 +218,63 @@ public final class b {
     public static void D(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, o38 = null, o39 = null, o40 = null, o41 = null, o42 = null, o43 = null, o46 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i33 = 0, i34 = 0, i35 = 0, i36 = 0, i37 = 0, i38 = 0, i39 = 0, i40 = 0, i41 = 0, i42 = 0, i43 = 0, i44 = 0, i45 = 0, i46 = 0;
-        o0 = ((api.J.c) arg2).f();
-        o1 = ((api.J.c) arg1).f();
-        o5 = ((api.R.c) o1).O();
-        o1 = ((api.J.c) arg1).f();
-        o6 = ((api.R.c) o1).K();
-        o1 = ((api.J.c) arg1).f();
-        o7 = ((api.R.c) o1).y();
-        o1 = ((api.J.c) arg1).f();
-        o8 = ((api.R.c) o1).L();
-        o1 = ((api.J.c) arg1).f();
-        o9 = ((api.R.c) o1).P();
-        o1 = ((api.J.c) arg1).f();
-        o10 = ((api.R.c) o1).C();
-        o1 = ((api.J.c) arg1).f();
-        o11 = ((api.R.c) o1).s();
-        o1 = ((api.J.c) arg1).f();
-        o12 = ((api.R.c) o1).z();
-        o1 = ((api.J.c) arg1).f();
-        o13 = ((api.R.c) o1).q();
-        o1 = ((api.J.c) arg1).f();
-        o14 = ((api.R.c) o1).A();
-        o1 = ((api.J.c) arg1).f();
-        o15 = ((api.R.c) o1).r();
-        o1 = ((api.J.c) arg1).f();
-        o16 = ((api.R.c) o1).j();
-        o1 = ((api.J.c) arg1).f();
-        o17 = ((api.R.c) o1).k();
-        o1 = ((api.J.c) arg1).f();
-        o18 = ((api.R.c) o1).l();
-        o1 = ((api.J.c) arg1).f();
-        o19 = ((api.R.c) o1).u();
-        o1 = ((api.J.c) arg1).f();
-        o20 = ((api.R.c) o1).t();
-        o1 = ((api.J.c) arg1).f();
-        o21 = ((api.R.c) o1).J();
-        o1 = ((api.J.c) arg1).f();
-        o22 = ((api.R.c) o1).I();
-        o1 = ((api.J.c) arg1).f();
-        o23 = ((api.R.c) o1).n();
-        o1 = ((api.J.c) arg1).f();
-        o24 = ((api.R.c) o1).o();
-        o1 = ((api.J.c) arg1).f();
-        o25 = ((api.R.c) o1).p();
-        o1 = ((api.J.c) arg1).f();
-        o28 = ((api.R.c) o1).N();
-        o1 = ((api.J.c) arg1).f();
-        o26 = ((api.R.c) o1).E();
-        o1 = ((api.J.c) arg1).f();
-        o27 = ((api.R.c) o1).F();
-        o1 = ((api.J.c) arg1).f();
-        o29 = ((api.R.c) o1).D();
-        o1 = ((api.J.c) arg1).f();
-        o30 = ((api.R.c) o1).G();
-        o1 = ((api.J.c) arg1).f();
-        o31 = ((api.R.c) o1).M();
-        o1 = ((api.J.c) arg1).f();
-        o32 = ((api.R.c) o1).B();
+        o0 = ((api.J.DataToImpEx) arg2).f();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o5 = ((api.R.FilteringSettingsImpExData) o1).getStealthModeEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o6 = ((api.R.FilteringSettingsImpExData) o1).getSelfDestructingFirstPartyCookie();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o7 = ((api.R.FilteringSettingsImpExData) o1).getFirstPartyCookieValue();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o8 = ((api.R.FilteringSettingsImpExData) o1).getSelfDestructingThirdPartyCookie();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o9 = ((api.R.FilteringSettingsImpExData) o1).getThirdPartyCookieValue();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o10 = ((api.R.FilteringSettingsImpExData) o1).getHideUserAgent();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o11 = ((api.R.FilteringSettingsImpExData) o1).getCustomUserAgent();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o12 = ((api.R.FilteringSettingsImpExData) o1).getHideIpAddress();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o13 = ((api.R.FilteringSettingsImpExData) o1).getCustomIpAddress();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o14 = ((api.R.FilteringSettingsImpExData) o1).getHideRefererFromThirdParties();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o15 = ((api.R.FilteringSettingsImpExData) o1).getCustomReferer();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o16 = ((api.R.FilteringSettingsImpExData) o1).getBlockLocation();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o17 = ((api.R.FilteringSettingsImpExData) o1).getBlockPushApi();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o18 = ((api.R.FilteringSettingsImpExData) o1).getBlockWebRtc();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o19 = ((api.R.FilteringSettingsImpExData) o1).getDisableThirdPartyRequestsAuthorization();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o20 = ((api.R.FilteringSettingsImpExData) o1).getDisableCacheForThirdPartyRequests();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o21 = ((api.R.FilteringSettingsImpExData) o1).getRemoveXClientDataHeader();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o22 = ((api.R.FilteringSettingsImpExData) o1).getProtectFromDpi();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o23 = ((api.R.FilteringSettingsImpExData) o1).getClientHelloSplitFragmentEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o24 = ((api.R.FilteringSettingsImpExData) o1).getClientHelloSplitFragmentSize();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o25 = ((api.R.FilteringSettingsImpExData) o1).getClientHelloSplitStrategy();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o28 = ((api.R.FilteringSettingsImpExData) o1).getSplitDelayMs();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o26 = ((api.R.FilteringSettingsImpExData) o1).getHttpSplitFragmentEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o27 = ((api.R.FilteringSettingsImpExData) o1).getHttpSplitFragmentSize();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o29 = ((api.R.FilteringSettingsImpExData) o1).getHttpSpaceJuggling();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o30 = ((api.R.FilteringSettingsImpExData) o1).getIncreaseFirstPacketSize();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o31 = ((api.R.FilteringSettingsImpExData) o1).getSendDoNotTrackSignals();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o32 = ((api.R.FilteringSettingsImpExData) o1).getHideSearchQuery();
         i45 = 2047;
         i46 = 0;
         o46 = null;
@@ -309,9 +309,9 @@ public final class b {
         i43 = 0;
         o43 = null;
         i44 = 15;
-        o0 = api.R.c.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
+        o0 = api.R.FilteringSettingsImpExData.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
         o1 = arg2;
-        ((api.J.c) o1).x(o0);
+        ((api.J.DataToImpEx) o1).x(o0);
         return;
     }
 
@@ -319,9 +319,9 @@ public final class b {
     public static void E(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, o38 = null, o39 = null, o40 = null, o41 = null, o42 = null, o43 = null, o46 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i34 = 0, i36 = 0, i37 = 0, i38 = 0, i39 = 0, i40 = 0, i41 = 0, i42 = 0, i43 = 0, i44 = 0, i45 = 0, i46 = 0;
-        o0 = ((api.J.c) arg2).f();
-        o1 = ((api.J.c) arg1).f();
-        o35 = ((api.R.c) o1).Q();
+        o0 = ((api.J.DataToImpEx) arg2).f();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o35 = ((api.R.FilteringSettingsImpExData) o1).getTrafficFilteringPermissions();
         i45 = 2043;
         i46 = 0;
         o46 = null;
@@ -410,9 +410,9 @@ public final class b {
         i43 = 0;
         o43 = null;
         i44 = -1;
-        o0 = api.R.c.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
+        o0 = api.R.FilteringSettingsImpExData.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
         o1 = arg2;
-        ((api.J.c) o1).x(o0);
+        ((api.J.DataToImpEx) o1).x(o0);
         return;
     }
 
@@ -421,9 +421,9 @@ public final class b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o21 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0;
         o0 = arg2;
-        o1 = ((api.J.c) arg2).q();
-        o2 = ((api.J.c) arg1).q();
-        o14 = ((api.d0.a) o2).f();
+        o1 = ((api.J.DataToImpEx) arg2).q();
+        o2 = ((api.J.DataToImpEx) arg1).q();
+        o14 = ((api.d0.UiSettingsImpExData) o2).getIntegrationDialogWasShown();
         i20 = 0x3efff;
         i21 = 0;
         o21 = null;
@@ -461,18 +461,18 @@ public final class b {
         o18 = null;
         i19 = 0;
         o19 = null;
-        o1 = api.d0.a.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, i20, o21);
-        ((api.J.c) o0).I(o1);
-        o1 = ((api.J.c) arg2).i();
-        o2 = ((api.J.c) arg1).i();
-        o2 = ((api.V.a) o2).b();
-        o1 = ((api.V.a) o1).a(o2);
-        ((api.J.c) o0).A(o1);
+        o1 = api.d0.UiSettingsImpExData.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, i20, o21);
+        ((api.J.DataToImpEx) o0).I(o1);
+        o1 = ((api.J.DataToImpEx) arg2).i();
+        o2 = ((api.J.DataToImpEx) arg1).i();
+        o2 = ((api.V.IntegrationSettingsImpExData) o2).b();
+        o1 = ((api.V.IntegrationSettingsImpExData) o1).a(o2);
+        ((api.J.DataToImpEx) o0).A(o1);
         return;
     }
 
     /** a(LJ/c;Ljava/util/List;)LJ/c; */
-    public static Object a(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object a(Object self, Object oldData, Object enabledCategories) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         int block = 0;
@@ -480,19 +480,19 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = "oldData";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(oldData, o0);
                     o0 = "enabledCategories";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = api.J.c.$allocate();
-                    ((api.J.c) o0).$init();
-                    arg2 = ((api.java.lang.Iterable) arg2).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.f(enabledCategories, o0);
+                    o0 = api.J.DataToImpEx.$allocate();
+                    ((api.J.DataToImpEx) o0).$init();
+                    enabledCategories = ((api.java.lang.Iterable) enabledCategories).iterator();
                 case 1:
-                    i1 = ((api.java.util.Iterator) arg2).hasNext();
+                    i1 = ((api.java.util.Iterator) enabledCategories).hasNext();
                     if (i1 == 0) { block = 19; continue; }
                 case 2:
-                    o1 = ((api.java.util.Iterator) arg2).next();
-                    o1 = bridge.Runtime.cast(o1, api.J.a.class);
-                    o2 = api.K.b$b.a;
+                    o1 = ((api.java.util.Iterator) enabledCategories).next();
+                    o1 = bridge.Runtime.cast(o1, api.J.Category.class);
+                    o2 = api.K.CategorizationAssistant$b.a;
                     i1 = ((api.java.lang.Enum) o1).ordinal();
                     i1 = ((int[]) o2)[i1];
                     switch (i1) {
@@ -515,49 +515,49 @@ public final class b {
                 case 3:
                     block = 1; continue;
                 case 4:
-                    ((api.K.b) self).C(arg1, o0);
+                    ((api.K.b) self).C(oldData, o0);
                     block = 1; continue;
                 case 5:
-                    ((api.K.b) self).E(arg1, o0);
+                    ((api.K.b) self).E(oldData, o0);
                     block = 1; continue;
                 case 6:
-                    ((api.K.b) self).B(arg1, o0);
+                    ((api.K.b) self).B(oldData, o0);
                     block = 1; continue;
                 case 7:
-                    ((api.K.b) self).F(arg1, o0);
+                    ((api.K.b) self).F(oldData, o0);
                     block = 1; continue;
                 case 8:
-                    ((api.K.b) self).D(arg1, o0);
+                    ((api.K.b) self).D(oldData, o0);
                     block = 1; continue;
                 case 9:
-                    ((api.K.b) self).y(arg1, o0);
+                    ((api.K.b) self).y(oldData, o0);
                     block = 1; continue;
                 case 10:
-                    ((api.K.b) self).x(arg1, o0);
+                    ((api.K.b) self).x(oldData, o0);
                     block = 1; continue;
                 case 11:
-                    ((api.K.b) self).u(arg1, o0);
+                    ((api.K.b) self).u(oldData, o0);
                     block = 1; continue;
                 case 12:
-                    ((api.K.b) self).s(arg1, o0);
+                    ((api.K.b) self).s(oldData, o0);
                     block = 1; continue;
                 case 13:
-                    ((api.K.b) self).t(arg1, o0);
+                    ((api.K.b) self).t(oldData, o0);
                     block = 1; continue;
                 case 14:
-                    ((api.K.b) self).w(arg1, o0);
+                    ((api.K.b) self).w(oldData, o0);
                     block = 1; continue;
                 case 15:
-                    ((api.K.b) self).r(arg1, o0);
+                    ((api.K.b) self).r(oldData, o0);
                     block = 1; continue;
                 case 16:
-                    ((api.K.b) self).v(arg1, o0);
+                    ((api.K.b) self).v(oldData, o0);
                     block = 1; continue;
                 case 17:
-                    ((api.K.b) self).A(arg1, o0);
+                    ((api.K.b) self).A(oldData, o0);
                     block = 1; continue;
                 case 18:
-                    ((api.K.b) self).z(arg1, o0);
+                    ((api.K.b) self).z(oldData, o0);
                     block = 1; continue;
                 case 19:
                     return o0;
@@ -566,7 +566,7 @@ public final class b {
     }
 
     /** b(LJ/c;)Ljava/util/List; */
-    public static Object b(Object self, Object arg1) throws Throwable {
+    public static Object b(Object self, Object data) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         int block = 0;
@@ -574,98 +574,98 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = "data";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(data, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
-                    i1 = ((api.K.b) self).k(arg1);
+                    i1 = ((api.K.b) self).k(data);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
-                    o1 = api.J.a.GeneralSettings;
+                    o1 = api.J.Category.GeneralSettings;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 2:
-                    i1 = ((api.K.b) self).l(arg1);
+                    i1 = ((api.K.b) self).l(data);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
-                    o1 = api.J.a.LicenseInfo;
+                    o1 = api.J.Category.LicenseInfo;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 4:
-                    i1 = ((api.K.b) self).g(arg1);
+                    i1 = ((api.K.b) self).g(data);
                     if (i1 == 0) { block = 6; continue; }
                 case 5:
-                    o1 = api.J.a.Dns;
+                    o1 = api.J.Category.Dns;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 6:
-                    i1 = ((api.K.b) self).c(arg1);
+                    i1 = ((api.K.b) self).c(data);
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
-                    o1 = api.J.a.AdBlocking;
+                    o1 = api.J.Category.AdBlocking;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 8:
-                    i1 = ((api.K.b) self).h(arg1);
+                    i1 = ((api.K.b) self).h(data);
                     if (i1 == 0) { block = 10; continue; }
                 case 9:
-                    o1 = api.J.a.Extensions;
+                    o1 = api.J.Category.Extensions;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 10:
-                    i1 = ((api.K.b) self).e(arg1);
+                    i1 = ((api.K.b) self).e(data);
                     if (i1 == 0) { block = 12; continue; }
                 case 11:
-                    o1 = api.J.a.Annoyances;
+                    o1 = api.J.Category.Annoyances;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 12:
-                    i1 = ((api.K.b) self).d(arg1);
+                    i1 = ((api.K.b) self).d(data);
                     if (i1 == 0) { block = 14; continue; }
                 case 13:
-                    o1 = api.J.a.AdvancedSettings;
+                    o1 = api.J.Category.AdvancedSettings;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 14:
-                    i1 = ((api.K.b) self).f(arg1);
+                    i1 = ((api.K.b) self).f(data);
                     if (i1 == 0) { block = 16; continue; }
                 case 15:
-                    o1 = api.J.a.BrowsingSecurity;
+                    o1 = api.J.Category.BrowsingSecurity;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 16:
-                    i1 = ((api.K.b) self).i(arg1);
+                    i1 = ((api.K.b) self).i(data);
                     if (i1 == 0) { block = 18; continue; }
                 case 17:
-                    o1 = api.J.a.Filters;
+                    o1 = api.J.Category.Filters;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 18:
-                    i1 = ((api.K.b) self).j(arg1);
+                    i1 = ((api.K.b) self).j(data);
                     if (i1 == 0) { block = 20; continue; }
                 case 19:
-                    o1 = api.J.a.Firewall;
+                    o1 = api.J.Category.Firewall;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 20:
-                    i1 = ((api.K.b) self).o(arg1);
+                    i1 = ((api.K.b) self).o(data);
                     if (i1 == 0) { block = 22; continue; }
                 case 21:
-                    o1 = api.J.a.Tracking;
+                    o1 = api.J.Category.Tracking;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 22:
-                    i1 = ((api.K.b) self).q(arg1);
+                    i1 = ((api.K.b) self).q(data);
                     if (i1 == 0) { block = 24; continue; }
                 case 23:
-                    o1 = api.J.a.VpnIntegration;
+                    o1 = api.J.Category.VpnIntegration;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 24:
-                    i1 = ((api.K.b) self).m(arg1);
+                    i1 = ((api.K.b) self).m(data);
                     if (i1 == 0) { block = 26; continue; }
                 case 25:
-                    o1 = api.J.a.NetworkSettings;
+                    o1 = api.J.Category.NetworkSettings;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 26:
-                    i1 = ((api.K.b) self).p(arg1);
+                    i1 = ((api.K.b) self).p(data);
                     if (i1 == 0) { block = 28; continue; }
                 case 27:
-                    o1 = api.J.a.TrafficFiltering;
+                    o1 = api.J.Category.TrafficFiltering;
                     ((api.java.util.ArrayList) o0).add(o1);
                 case 28:
-                    iA1 = ((api.K.b) self).n(arg1);
+                    iA1 = ((api.K.b) self).n(data);
                     if (iA1 == 0) { block = 30; continue; }
                 case 29:
-                    arg1 = api.J.a.PrivateBrowser;
-                    ((api.java.util.ArrayList) o0).add(arg1);
+                    data = api.J.Category.PrivateBrowser;
+                    ((api.java.util.ArrayList) o0).add(data);
                 case 30:
                     return o0;
             }
@@ -680,64 +680,64 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getAdBlockingEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).R();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getUserFiltersEnabled();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getAllUserRules();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).w();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getDisabledUserRules();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getAllowListEnabled();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getAllAllowListRules();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).v();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getDisabledAllowListRules();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).i();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getBlockAdsPermissions();
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     return i1;
                 case 16:
-                    arg1 = ((api.J.c) arg1).f();
-                    arg1 = ((api.R.c) arg1).H();
+                    arg1 = ((api.J.DataToImpEx) arg1).f();
+                    arg1 = ((api.R.FilteringSettingsImpExData) arg1).getLanguageSpecificAdBlockingEnabled();
                     if (arg1 == null) { block = 18; continue; }
                 case 17:
                     return i1;
                 case 18:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain adBlocking category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -753,334 +753,334 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).S();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getWriteHar();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).v();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getFallbackUpstreamsType();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).u();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getFallbackUpstreams();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getBootstrapUpstreams();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).m();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getDnsBootstrapUpstreamsType();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).t();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getFallbackDomains();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).k();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getDetectSearchDomains();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getBlockEch();
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     return i1;
                 case 16:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).G();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getTryHttp3ForDoH();
                     if (o0 == null) { block = 18; continue; }
                 case 17:
                     return i1;
                 case 18:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).r();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getEnableServfailOnUpstreamsFailure();
                     if (o0 == null) { block = 20; continue; }
                 case 19:
                     return i1;
                 case 20:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).q();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getEnableFallbackForNonFallbackDomains();
                     if (o0 == null) { block = 22; continue; }
                 case 21:
                     return i1;
                 case 22:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).s();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getEnableUpstreamsValidation();
                     if (o0 == null) { block = 24; continue; }
                 case 23:
                     return i1;
                 case 24:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getAdBlockRulesBlockingMode();
                     if (o0 == null) { block = 26; continue; }
                 case 25:
                     return i1;
                 case 26:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).z();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getHostsRulesBlockingMode();
                     if (o0 == null) { block = 28; continue; }
                 case 27:
                     return i1;
                 case 28:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).D();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getRequestTimeout();
                     if (o0 == null) { block = 30; continue; }
                 case 29:
                     return i1;
                 case 30:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getBlockedResponseTtlSecs();
                     if (o0 == null) { block = 32; continue; }
                 case 31:
                     return i1;
                 case 32:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getCustomBlockingIpv4();
                     if (o0 == null) { block = 34; continue; }
                 case 33:
                     return i1;
                 case 34:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).i();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getCustomBlockingIpv6();
                     if (o0 == null) { block = 36; continue; }
                 case 35:
                     return i1;
                 case 36:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).n();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getDnsCacheSize();
                     if (o0 == null) { block = 38; continue; }
                 case 37:
                     return i1;
                 case 38:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).w();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getFilterSecureDnsEnabled();
                     if (o0 == null) { block = 40; continue; }
                 case 39:
                     return i1;
                 case 40:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).x();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getFilterSecureDnsType();
                     if (o0 == null) { block = 42; continue; }
                 case 41:
                     return i1;
                 case 42:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).B();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getPostQuantumCryptographyEnabled();
                     if (o0 == null) { block = 44; continue; }
                 case 43:
                     return i1;
                 case 44:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).H();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getUseSystemDnsResolverForAutomaticDns();
                     if (o0 == null) { block = 46; continue; }
                 case 45:
                     return i1;
                 case 46:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).w();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getWatchdogPeriod();
                     if (o0 == null) { block = 48; continue; }
                 case 47:
                     return i1;
                 case 48:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).v();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getWatchdogEnabled();
                     if (o0 == null) { block = 50; continue; }
                 case 49:
                     return i1;
                 case 50:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).t();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getUseSimplifiedUiMode();
                     if (o0 == null) { block = 52; continue; }
                 case 51:
                     return i1;
                 case 52:
-                    o0 = ((api.J.c) arg1).k();
-                    o0 = ((api.X.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).k();
+                    o0 = ((api.X.OutboundProxySettingsImpExData) o0).getAllowToFilterDnsRequests();
                     if (o0 == null) { block = 54; continue; }
                 case 53:
                     return i1;
                 case 54:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getPortRanges();
                     if (o0 == null) { block = 56; continue; }
                 case 55:
                     return i1;
                 case 56:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).k();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getRemovedHtmlLogEnabled();
                     if (o0 == null) { block = 58; continue; }
                 case 57:
                     return i1;
                 case 58:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).m();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getScriptletsDebuggingEnabled();
                     if (o0 == null) { block = 60; continue; }
                 case 59:
                     return i1;
                 case 60:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getExcludedPackagesAndUids();
                     if (o0 == null) { block = 62; continue; }
                 case 61:
                     return i1;
                 case 62:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).q();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getVpnRevocationRecoveryDelay();
                     if (o0 == null) { block = 64; continue; }
                 case 63:
                     return i1;
                 case 64:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).r();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getVpnRevocationRecoveryRescheduleDelay();
                     if (o0 == null) { block = 66; continue; }
                 case 65:
                     return i1;
                 case 66:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).i();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getQuicBypassPackages();
                     if (o0 == null) { block = 68; continue; }
                 case 67:
                     return i1;
                 case 68:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).o();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getTcpKeepAliveProbes();
                     if (o0 == null) { block = 70; continue; }
                 case 69:
                     return i1;
                 case 70:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).n();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getTcpKeepAliveIdleTimeSeconds();
                     if (o0 == null) { block = 72; continue; }
                 case 71:
                     return i1;
                 case 72:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).p();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getTcpKeepAliveTimeoutSeconds();
                     if (o0 == null) { block = 74; continue; }
                 case 73:
                     return i1;
                 case 74:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getExcludedIPv4Routes();
                     if (o0 == null) { block = 76; continue; }
                 case 75:
                     return i1;
                 case 76:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getExcludedIPv6Routes();
                     if (o0 == null) { block = 78; continue; }
                 case 77:
                     return i1;
                 case 78:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getIpv6FilteringEnabled();
                     if (o0 == null) { block = 80; continue; }
                 case 79:
                     return i1;
                 case 80:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).j();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getReconfigureAutoProxyOnNetworkChange();
                     if (o0 == null) { block = 82; continue; }
                 case 81:
                     return i1;
                 case 82:
-                    o0 = ((api.J.c) arg1).r();
-                    o0 = ((api.e0.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).r();
+                    o0 = ((api.e0.VpnSettingsImpExData) o0).getMtu();
                     if (o0 == null) { block = 84; continue; }
                 case 83:
                     return i1;
                 case 84:
-                    o0 = ((api.J.c) arg1).r();
-                    o0 = ((api.e0.a) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).r();
+                    o0 = ((api.e0.VpnSettingsImpExData) o0).getIpv4Address();
                     if (o0 == null) { block = 86; continue; }
                 case 85:
                     return i1;
                 case 86:
-                    o0 = ((api.J.c) arg1).r();
-                    o0 = ((api.e0.a) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).r();
+                    o0 = ((api.e0.VpnSettingsImpExData) o0).getIncludeGateway();
                     if (o0 == null) { block = 88; continue; }
                 case 87:
                     return i1;
                 case 88:
-                    o0 = ((api.J.c) arg1).r();
-                    o0 = ((api.e0.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).r();
+                    o0 = ((api.e0.VpnSettingsImpExData) o0).getForceIPv4DefaultRoute();
                     if (o0 == null) { block = 90; continue; }
                 case 89:
                     return i1;
                 case 90:
-                    o0 = ((api.J.c) arg1).r();
-                    o0 = ((api.e0.a) o0).b();
+                    o0 = ((api.J.DataToImpEx) arg1).r();
+                    o0 = ((api.e0.VpnSettingsImpExData) o0).getForceIPv4ComplexRoute();
                     if (o0 == null) { block = 92; continue; }
                 case 91:
                     return i1;
                 case 92:
-                    o0 = ((api.J.c) arg1).r();
-                    o0 = ((api.e0.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).r();
+                    o0 = ((api.e0.VpnSettingsImpExData) o0).getIpv6Address();
                     if (o0 == null) { block = 94; continue; }
                 case 93:
                     return i1;
                 case 94:
-                    o0 = ((api.J.c) arg1).r();
-                    o0 = ((api.e0.a) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).r();
+                    o0 = ((api.e0.VpnSettingsImpExData) o0).getWritePcap();
                     if (o0 == null) { block = 96; continue; }
                 case 95:
                     return i1;
                 case 96:
-                    o0 = ((api.J.c) arg1).o();
-                    o0 = ((api.b0.a) o0).b();
+                    o0 = ((api.J.DataToImpEx) arg1).o();
+                    o0 = ((api.b0.SamsungPaySettingsImpExData) o0).b();
                     if (o0 == null) { block = 98; continue; }
                 case 97:
                     return i1;
                 case 98:
-                    o0 = ((api.J.c) arg1).a();
-                    o0 = ((api.N.a) o0).b();
+                    o0 = ((api.J.DataToImpEx) arg1).a();
+                    o0 = ((api.N.AutomationSettingsImpExData) o0).b();
                     if (o0 == null) { block = 100; continue; }
                 case 99:
                     return i1;
                 case 100:
-                    o0 = ((api.J.c) arg1).a();
-                    o0 = ((api.N.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).a();
+                    o0 = ((api.N.AutomationSettingsImpExData) o0).c();
                     if (o0 == null) { block = 102; continue; }
                 case 101:
                     return i1;
                 case 102:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).l();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getEnableEch();
                     if (o0 == null) { block = 104; continue; }
                 case 103:
                     return i1;
                 case 104:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).q();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getHttp3FilteringEnabled();
                     if (o0 == null) { block = 106; continue; }
                 case 105:
                     return i1;
                 case 106:
-                    arg1 = ((api.J.c) arg1).h();
-                    arg1 = ((api.U.a) arg1).t();
+                    arg1 = ((api.J.DataToImpEx) arg1).h();
+                    arg1 = ((api.U.HttpsFilteringSettingsImpExData) arg1).getOcspCheckEnabled();
                     if (arg1 == null) { block = 108; continue; }
                 case 107:
                     return i1;
                 case 108:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain advanced settings category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1096,22 +1096,22 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getAnnoyancesBlockingEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    arg1 = ((api.J.c) arg1).f();
-                    arg1 = ((api.R.c) arg1).g();
+                    arg1 = ((api.J.DataToImpEx) arg1).f();
+                    arg1 = ((api.R.FilteringSettingsImpExData) arg1).getAnnoyancesAndSocialFilters();
                     if (arg1 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain annoyances category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1127,8 +1127,8 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.J.c) arg1).f();
-                    arg1 = ((api.R.c) arg1).m();
+                    arg1 = ((api.J.DataToImpEx) arg1).f();
+                    arg1 = ((api.R.FilteringSettingsImpExData) arg1).getBrowsingSecurityEnabled();
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
@@ -1136,7 +1136,7 @@ public final class b {
                 case 2:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain browsing security category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1152,64 +1152,64 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).p();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getDnsModuleEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).o();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getDnsFilteringEnabled();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).E();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getSelectedServer();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).F();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getSelectedServerId();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).j();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getCustomServers();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).I();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getUserFiltersEnabled();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getAllUserRules();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).l();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getDisabledUserRules();
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     return i1;
                 case 16:
-                    arg1 = ((api.J.c) arg1).c();
-                    arg1 = ((api.P.c) arg1).A();
+                    arg1 = ((api.J.DataToImpEx) arg1).c();
+                    arg1 = ((api.P.DnsSettingsImpExData) arg1).getOutboundProxyUpstreams();
                     if (arg1 == null) { block = 18; continue; }
                 case 17:
                     return i1;
                 case 18:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain DNS category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1225,22 +1225,22 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).d();
-                    o0 = ((api.Q.c) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).d();
+                    o0 = ((api.Q.ExtensionsSettingsImpExData) o0).getExtensionsEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    arg1 = ((api.J.c) arg1).d();
-                    arg1 = ((api.Q.c) arg1).b();
+                    arg1 = ((api.J.DataToImpEx) arg1).d();
+                    arg1 = ((api.Q.ExtensionsSettingsImpExData) arg1).getExtensions();
                     if (arg1 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain extensions category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1256,34 +1256,34 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).c();
-                    o0 = ((api.P.c) o0).y();
+                    o0 = ((api.J.DataToImpEx) arg1).c();
+                    o0 = ((api.P.DnsSettingsImpExData) o0).getFiltersWithPaths();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).x();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getFiltersWithPaths();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).j();
-                    o0 = ((api.W.a) o0).b();
+                    o0 = ((api.J.DataToImpEx) arg1).j();
+                    o0 = ((api.W.LocalizationSettingsImpExData) o0).getFiltersLocalizations();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    arg1 = ((api.J.c) arg1).j();
-                    arg1 = ((api.W.a) arg1).c();
+                    arg1 = ((api.J.DataToImpEx) arg1).j();
+                    arg1 = ((api.W.LocalizationSettingsImpExData) arg1).getTagsLocalization();
                     if (arg1 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain filters category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1299,52 +1299,52 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).g();
-                    o0 = ((api.T.a) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).g();
+                    o0 = ((api.T.FirewallSettingsImpExData) o0).getEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).g();
-                    o0 = ((api.T.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).g();
+                    o0 = ((api.T.FirewallSettingsImpExData) o0).getGlobalRuleEnabled();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).g();
-                    o0 = ((api.T.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).g();
+                    o0 = ((api.T.FirewallSettingsImpExData) o0).getCustomRulesEnabled();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).g();
-                    o0 = ((api.T.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).g();
+                    o0 = ((api.T.FirewallSettingsImpExData) o0).getGlobalRule();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).g();
-                    o0 = ((api.T.a) o0).b();
+                    o0 = ((api.J.DataToImpEx) arg1).g();
+                    o0 = ((api.T.FirewallSettingsImpExData) o0).getCustomRules();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).g();
-                    o0 = ((api.T.a) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).g();
+                    o0 = ((api.T.FirewallSettingsImpExData) o0).getNotificationsEnabled();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    arg1 = ((api.J.c) arg1).g();
-                    arg1 = ((api.T.a) arg1).e();
+                    arg1 = ((api.J.DataToImpEx) arg1).g();
+                    arg1 = ((api.T.FirewallSettingsImpExData) arg1).getFirewallNotificationRules();
                     if (arg1 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain firewall category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1360,256 +1360,256 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).i();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getLogLevel();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getAutoStart();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getHighContrastTheme();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).m();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getPrivacyPolicy();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getAutomaticCrashReporting();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).o();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getTechnicalAndInteractionData();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).j();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getOnboardingFirstShown();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).k();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getOnboardingSecondShown();
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     return i1;
                 case 16:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).n();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getProtectionHasBeenStartedOnce();
                     if (o0 == null) { block = 18; continue; }
                 case 17:
                     return i1;
                 case 18:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).p();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getTheme();
                     if (o0 == null) { block = 20; continue; }
                 case 19:
                     return i1;
                 case 20:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getLanguageCode();
                     if (o0 == null) { block = 22; continue; }
                 case 21:
                     return i1;
                 case 22:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getAutoUpdatePeriod();
                     if (o0 == null) { block = 24; continue; }
                 case 23:
                     return i1;
                 case 24:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).q();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getUpdateChannel();
                     if (o0 == null) { block = 26; continue; }
                 case 25:
                     return i1;
                 case 26:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getAutoUpdateEnabled();
                     if (o0 == null) { block = 28; continue; }
                 case 27:
                     return i1;
                 case 28:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).r();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getUpdateNotificationShowsCount();
                     if (o0 == null) { block = 30; continue; }
                 case 29:
                     return i1;
                 case 30:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).s();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getUpdateOnlyViaWiFi();
                     if (o0 == null) { block = 32; continue; }
                 case 31:
                     return i1;
                 case 32:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).l();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getPauseProtectionDuration();
                     if (o0 == null) { block = 34; continue; }
                 case 33:
                     return i1;
                 case 34:
-                    o0 = ((api.J.c) arg1).e();
-                    o0 = ((api.S.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).e();
+                    o0 = ((api.S.FilteringLogImpExData) o0).getFilterRequestTypes();
                     if (o0 == null) { block = 36; continue; }
                 case 35:
                     return i1;
                 case 36:
-                    o0 = ((api.J.c) arg1).e();
-                    o0 = ((api.S.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).e();
+                    o0 = ((api.S.FilteringLogImpExData) o0).getFilterRequestOrigins();
                     if (o0 == null) { block = 38; continue; }
                 case 37:
                     return i1;
                 case 38:
-                    o0 = ((api.J.c) arg1).e();
-                    o0 = ((api.S.a) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).e();
+                    o0 = ((api.S.FilteringLogImpExData) o0).getFilterEventTypes();
                     if (o0 == null) { block = 40; continue; }
                 case 39:
                     return i1;
                 case 40:
-                    o0 = ((api.J.c) arg1).e();
-                    o0 = ((api.S.a) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).e();
+                    o0 = ((api.S.FilteringLogImpExData) o0).getFilterResourceTypes();
                     if (o0 == null) { block = 42; continue; }
                 case 41:
                     return i1;
                 case 42:
-                    o0 = ((api.J.c) arg1).e();
-                    o0 = ((api.S.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).e();
+                    o0 = ((api.S.FilteringLogImpExData) o0).getFilterApps();
                     if (o0 == null) { block = 44; continue; }
                 case 43:
                     return i1;
                 case 44:
-                    o0 = ((api.J.c) arg1).e();
-                    o0 = ((api.S.a) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).e();
+                    o0 = ((api.S.FilteringLogImpExData) o0).getFilterCompanies();
                     if (o0 == null) { block = 46; continue; }
                 case 45:
                     return i1;
                 case 46:
-                    o0 = ((api.J.c) arg1).e();
-                    o0 = ((api.S.a) o0).i();
+                    o0 = ((api.J.DataToImpEx) arg1).e();
+                    o0 = ((api.S.FilteringLogImpExData) o0).getShowUniqueUrlsOnly();
                     if (o0 == null) { block = 48; continue; }
                 case 47:
                     return i1;
                 case 48:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).p();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedStatisticsDatePeriod();
                     if (o0 == null) { block = 50; continue; }
                 case 49:
                     return i1;
                 case 50:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).k();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedNetworkTypeForRequestsOnStatisticsScreen();
                     if (o0 == null) { block = 52; continue; }
                 case 51:
                     return i1;
                 case 52:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).i();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedNetworkTypeForDataUsageOnStatisticsScreen();
                     if (o0 == null) { block = 54; continue; }
                 case 53:
                     return i1;
                 case 54:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).q();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedStatisticsSortedByForApplications();
                     if (o0 == null) { block = 56; continue; }
                 case 55:
                     return i1;
                 case 56:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).r();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedStatisticsSortedByForCompanies();
                     if (o0 == null) { block = 58; continue; }
                 case 57:
                     return i1;
                 case 58:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).j();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedNetworkTypeForDnsOnStatisticsScreen();
                     if (o0 == null) { block = 60; continue; }
                 case 59:
                     return i1;
                 case 60:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).n();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedSortedByOnAllDomainsStatisticsScreen();
                     if (o0 == null) { block = 62; continue; }
                 case 61:
                     return i1;
                 case 62:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).o();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedSortedByOnAllSubdomainsStatisticsScreen();
                     if (o0 == null) { block = 64; continue; }
                 case 63:
                     return i1;
                 case 64:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).m();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedSortedByForDomainsOnCompanyStatisticsScreen();
                     if (o0 == null) { block = 66; continue; }
                 case 65:
                     return i1;
                 case 66:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).l();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedSortedByForApplicationsOnCompanyStatisticsScreen();
                     if (o0 == null) { block = 68; continue; }
                 case 67:
                     return i1;
                 case 68:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getSelectedNetworkTypeForDataUsageOnCompanyStatisticsScreen();
                     if (o0 == null) { block = 70; continue; }
                 case 69:
                     return i1;
                 case 70:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getExitDialogShouldBeShown();
                     if (o0 == null) { block = 72; continue; }
                 case 71:
                     return i1;
                 case 72:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).t();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getWhatsNewDialogShownLastVersion();
                     if (o0 == null) { block = 74; continue; }
                 case 73:
                     return i1;
                 case 74:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getHiddenHomeCards();
                     if (o0 == null) { block = 76; continue; }
                 case 75:
                     return i1;
                 case 76:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getPrivateBrowserOnboardingShouldBeShown();
                     if (o0 == null) { block = 78; continue; }
                 case 77:
                     return i1;
                 case 78:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).s();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getShowDeveloperToolsOnHomeScreen();
                     if (o0 == null) { block = 80; continue; }
                 case 79:
                     return i1;
                 case 80:
-                    arg1 = ((api.J.c) arg1).b();
-                    arg1 = ((api.O.b) arg1).b();
+                    arg1 = ((api.J.DataToImpEx) arg1).b();
+                    arg1 = ((api.O.ConflictCaseSettingsImpExData) arg1).b();
                     if (arg1 == null) { block = 82; continue; }
                 case 81:
                     return i1;
                 case 82:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain general settings category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1625,22 +1625,22 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).p();
-                    o0 = ((api.c0.a) o0).u();
+                    o0 = ((api.J.DataToImpEx) arg1).p();
+                    o0 = ((api.c0.SettingsImpExData) o0).getUserEmail();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    arg1 = ((api.J.c) arg1).l();
-                    arg1 = ((api.Y.a) arg1).b();
+                    arg1 = ((api.J.DataToImpEx) arg1).l();
+                    arg1 = ((api.Y.PlusSettingsImpExData) arg1).b();
                     if (arg1 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain license info category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1656,142 +1656,142 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).r();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getHttpsFilteringEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).o();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getFilterWithEvCertificate();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).s();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getMode();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getAllowlistEnabled();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getBlocklistEnabled();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getAllowList();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getBlockList();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getDeletedAllowlistDefaultRules();
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     return i1;
                 case 16:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).j();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getDisabledAllowlistDefaultRules();
                     if (o0 == null) { block = 18; continue; }
                 case 17:
                     return i1;
                 case 18:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getAllowlistCustomRules();
                     if (o0 == null) { block = 20; continue; }
                 case 19:
                     return i1;
                 case 20:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).i();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getDisabledAllowlistCustomRules();
                     if (o0 == null) { block = 22; continue; }
                 case 21:
                     return i1;
                 case 22:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).k();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getDisabledBlocklistRules();
                     if (o0 == null) { block = 24; continue; }
                 case 23:
                     return i1;
                 case 24:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).m();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getExcludedSubdomainsAllowlistRules();
                     if (o0 == null) { block = 26; continue; }
                 case 25:
                     return i1;
                 case 26:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).n();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getExcludedSubdomainsBlocklistRules();
                     if (o0 == null) { block = 28; continue; }
                 case 27:
                     return i1;
                 case 28:
-                    o0 = ((api.J.c) arg1).h();
-                    o0 = ((api.U.a) o0).p();
+                    o0 = ((api.J.DataToImpEx) arg1).h();
+                    o0 = ((api.U.HttpsFilteringSettingsImpExData) o0).getFilteringPermissions();
                     if (o0 == null) { block = 30; continue; }
                 case 29:
                     return i1;
                 case 30:
-                    o0 = ((api.J.c) arg1).k();
-                    o0 = ((api.X.a) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).k();
+                    o0 = ((api.X.OutboundProxySettingsImpExData) o0).getOutboundProxyEnabled();
                     if (o0 == null) { block = 32; continue; }
                 case 31:
                     return i1;
                 case 32:
-                    o0 = ((api.J.c) arg1).k();
-                    o0 = ((api.X.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).k();
+                    o0 = ((api.X.OutboundProxySettingsImpExData) o0).getProxies();
                     if (o0 == null) { block = 34; continue; }
                 case 33:
                     return i1;
                 case 34:
-                    o0 = ((api.J.c) arg1).k();
-                    o0 = ((api.X.a) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).k();
+                    o0 = ((api.X.OutboundProxySettingsImpExData) o0).getSelectedProxyId();
                     if (o0 == null) { block = 36; continue; }
                 case 35:
                     return i1;
                 case 36:
-                    o0 = ((api.J.c) arg1).k();
-                    o0 = ((api.X.a) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).k();
+                    o0 = ((api.X.OutboundProxySettingsImpExData) o0).getPermissionsList();
                     if (o0 == null) { block = 38; continue; }
                 case 37:
                     return i1;
                 case 38:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).h();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getProxyPort();
                     if (o0 == null) { block = 40; continue; }
                 case 39:
                     return i1;
                 case 40:
-                    o0 = ((api.J.c) arg1).n();
-                    o0 = ((api.a0.a) o0).l();
+                    o0 = ((api.J.DataToImpEx) arg1).n();
+                    o0 = ((api.a0.ProtectionSettingsImpExData) o0).getRoutingMode();
                     if (o0 == null) { block = 42; continue; }
                 case 41:
                     return i1;
                 case 42:
-                    arg1 = ((api.J.c) arg1).q();
-                    arg1 = ((api.d0.a) arg1).d();
+                    arg1 = ((api.J.DataToImpEx) arg1).q();
+                    arg1 = ((api.d0.UiSettingsImpExData) arg1).getForeverDismissedHttpsFilteringSnackbar();
                     if (arg1 == null) { block = 44; continue; }
                 case 43:
                     return i1;
                 case 44:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain network settings category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1807,52 +1807,52 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).m();
-                    o0 = ((api.Z.b) o0).g();
+                    o0 = ((api.J.DataToImpEx) arg1).m();
+                    o0 = ((api.Z.PrivateBrowserSettingsImpExData) o0).getSearchSuggestionsEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).m();
-                    o0 = ((api.Z.b) o0).e();
+                    o0 = ((api.J.DataToImpEx) arg1).m();
+                    o0 = ((api.Z.PrivateBrowserSettingsImpExData) o0).getEnabledSearchSuggestionsDialogWasShown();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).m();
-                    o0 = ((api.Z.b) o0).d();
+                    o0 = ((api.J.DataToImpEx) arg1).m();
+                    o0 = ((api.Z.PrivateBrowserSettingsImpExData) o0).getCreateShortcutDialogWasShown();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).m();
-                    o0 = ((api.Z.b) o0).c();
+                    o0 = ((api.J.DataToImpEx) arg1).m();
+                    o0 = ((api.Z.PrivateBrowserSettingsImpExData) o0).getCountOfOpeningPrivateBrowser();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).m();
-                    o0 = ((api.Z.b) o0).b();
+                    o0 = ((api.J.DataToImpEx) arg1).m();
+                    o0 = ((api.Z.PrivateBrowserSettingsImpExData) o0).getCanShowCreateShortcutXiaomiDialog();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).m();
-                    o0 = ((api.Z.b) o0).a();
+                    o0 = ((api.J.DataToImpEx) arg1).m();
+                    o0 = ((api.Z.PrivateBrowserSettingsImpExData) o0).getBrowserDefaultDialogWasShown();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    arg1 = ((api.J.c) arg1).m();
-                    arg1 = ((api.Z.b) arg1).f();
+                    arg1 = ((api.J.DataToImpEx) arg1).m();
+                    arg1 = ((api.Z.PrivateBrowserSettingsImpExData) arg1).getSearchEngine();
                     if (arg1 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain private browser category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -1868,178 +1868,178 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).O();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getStealthModeEnabled();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).K();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getSelfDestructingFirstPartyCookie();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).y();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getFirstPartyCookieValue();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).L();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getSelfDestructingThirdPartyCookie();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).P();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getThirdPartyCookieValue();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     return i1;
                 case 10:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).C();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getHideUserAgent();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
                     return i1;
                 case 12:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).s();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getCustomUserAgent();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     return i1;
                 case 14:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).z();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getHideIpAddress();
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     return i1;
                 case 16:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).q();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getCustomIpAddress();
                     if (o0 == null) { block = 18; continue; }
                 case 17:
                     return i1;
                 case 18:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).A();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getHideRefererFromThirdParties();
                     if (o0 == null) { block = 20; continue; }
                 case 19:
                     return i1;
                 case 20:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).r();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getCustomReferer();
                     if (o0 == null) { block = 22; continue; }
                 case 21:
                     return i1;
                 case 22:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).j();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getBlockLocation();
                     if (o0 == null) { block = 24; continue; }
                 case 23:
                     return i1;
                 case 24:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).k();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getBlockPushApi();
                     if (o0 == null) { block = 26; continue; }
                 case 25:
                     return i1;
                 case 26:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).l();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getBlockWebRtc();
                     if (o0 == null) { block = 28; continue; }
                 case 27:
                     return i1;
                 case 28:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).u();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getDisableThirdPartyRequestsAuthorization();
                     if (o0 == null) { block = 30; continue; }
                 case 29:
                     return i1;
                 case 30:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).t();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getDisableCacheForThirdPartyRequests();
                     if (o0 == null) { block = 32; continue; }
                 case 31:
                     return i1;
                 case 32:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).J();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getRemoveXClientDataHeader();
                     if (o0 == null) { block = 34; continue; }
                 case 33:
                     return i1;
                 case 34:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).I();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getProtectFromDpi();
                     if (o0 == null) { block = 36; continue; }
                 case 35:
                     return i1;
                 case 36:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).n();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getClientHelloSplitFragmentEnabled();
                     if (o0 == null) { block = 38; continue; }
                 case 37:
                     return i1;
                 case 38:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).o();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getClientHelloSplitFragmentSize();
                     if (o0 == null) { block = 40; continue; }
                 case 39:
                     return i1;
                 case 40:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).p();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getClientHelloSplitStrategy();
                     if (o0 == null) { block = 42; continue; }
                 case 41:
                     return i1;
                 case 42:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).N();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getSplitDelayMs();
                     if (o0 == null) { block = 44; continue; }
                 case 43:
                     return i1;
                 case 44:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).E();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getHttpSplitFragmentEnabled();
                     if (o0 == null) { block = 46; continue; }
                 case 45:
                     return i1;
                 case 46:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).F();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getHttpSplitFragmentSize();
                     if (o0 == null) { block = 48; continue; }
                 case 47:
                     return i1;
                 case 48:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).D();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getHttpSpaceJuggling();
                     if (o0 == null) { block = 50; continue; }
                 case 49:
                     return i1;
                 case 50:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).G();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getIncreaseFirstPacketSize();
                     if (o0 == null) { block = 52; continue; }
                 case 51:
                     return i1;
                 case 52:
-                    o0 = ((api.J.c) arg1).f();
-                    o0 = ((api.R.c) o0).M();
+                    o0 = ((api.J.DataToImpEx) arg1).f();
+                    o0 = ((api.R.FilteringSettingsImpExData) o0).getSendDoNotTrackSignals();
                     if (o0 == null) { block = 54; continue; }
                 case 53:
                     return i1;
                 case 54:
-                    arg1 = ((api.J.c) arg1).f();
-                    arg1 = ((api.R.c) arg1).B();
+                    arg1 = ((api.J.DataToImpEx) arg1).f();
+                    arg1 = ((api.R.FilteringSettingsImpExData) arg1).getHideSearchQuery();
                     if (arg1 == null) { block = 56; continue; }
                 case 55:
                     return i1;
                 case 56:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain tracking category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -2055,8 +2055,8 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.J.c) arg1).f();
-                    arg1 = ((api.R.c) arg1).Q();
+                    arg1 = ((api.J.DataToImpEx) arg1).f();
+                    arg1 = ((api.R.FilteringSettingsImpExData) arg1).getTrafficFilteringPermissions();
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
@@ -2064,7 +2064,7 @@ public final class b {
                 case 2:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain traffic filtering category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -2080,22 +2080,22 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.J.c) arg1).q();
-                    o0 = ((api.d0.a) o0).f();
+                    o0 = ((api.J.DataToImpEx) arg1).q();
+                    o0 = ((api.d0.UiSettingsImpExData) o0).getIntegrationDialogWasShown();
                     i1 = 1;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    arg1 = ((api.J.c) arg1).i();
-                    arg1 = ((api.V.a) arg1).b();
+                    arg1 = ((api.J.DataToImpEx) arg1).i();
+                    arg1 = ((api.V.IntegrationSettingsImpExData) arg1).b();
                     if (arg1 == null) { block = 4; continue; }
                 case 3:
                     return i1;
                 case 4:
                     arg1 = api.K.b.b;
                     o0 = "DataToImpex doesn\'t contain VPN integration category data";
-                    ((api.F2.n) arg1).debug(o0);
+                    ((api.F2.Logger) arg1).debug(o0);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -2107,25 +2107,25 @@ public final class b {
     public static void r(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, o38 = null, o39 = null, o40 = null, o41 = null, o42 = null, o43 = null, o46 = null;
         int i2 = 0, i3 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i35 = 0, i42 = 0, i43 = 0, i44 = 0, i45 = 0, i46 = 0;
-        o0 = ((api.J.c) arg2).f();
-        o1 = ((api.J.c) arg1).f();
-        o1 = ((api.R.c) o1).c();
-        o2 = ((api.J.c) arg1).f();
-        o36 = ((api.R.c) o2).R();
-        o2 = ((api.J.c) arg1).f();
-        o37 = ((api.R.c) o2).e();
-        o2 = ((api.J.c) arg1).f();
-        o38 = ((api.R.c) o2).w();
-        o2 = ((api.J.c) arg1).f();
-        o39 = ((api.R.c) o2).f();
-        o2 = ((api.J.c) arg1).f();
-        o40 = ((api.R.c) o2).d();
-        o2 = ((api.J.c) arg1).f();
-        o41 = ((api.R.c) o2).v();
-        o2 = ((api.J.c) arg1).f();
-        o34 = ((api.R.c) o2).i();
-        o2 = ((api.J.c) arg1).f();
-        o4 = ((api.R.c) o2).H();
+        o0 = ((api.J.DataToImpEx) arg2).f();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o1 = ((api.R.FilteringSettingsImpExData) o1).getAdBlockingEnabled();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o36 = ((api.R.FilteringSettingsImpExData) o2).getUserFiltersEnabled();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o37 = ((api.R.FilteringSettingsImpExData) o2).getAllUserRules();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o38 = ((api.R.FilteringSettingsImpExData) o2).getDisabledUserRules();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o39 = ((api.R.FilteringSettingsImpExData) o2).getAllowListEnabled();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o40 = ((api.R.FilteringSettingsImpExData) o2).getAllAllowListRules();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o41 = ((api.R.FilteringSettingsImpExData) o2).getDisabledAllowListRules();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o34 = ((api.R.FilteringSettingsImpExData) o2).getBlockAdsPermissions();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o4 = ((api.R.FilteringSettingsImpExData) o2).getLanguageSpecificAdBlockingEnabled();
         i45 = 1541;
         i46 = 0;
         o46 = null;
@@ -2198,9 +2198,9 @@ public final class b {
         i43 = 0;
         o43 = null;
         i44 = -10;
-        o0 = api.R.c.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
+        o0 = api.R.FilteringSettingsImpExData.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
         o1 = arg2;
-        ((api.J.c) o1).x(o0);
+        ((api.J.DataToImpEx) o1).x(o0);
         return;
     }
 
@@ -2209,9 +2209,9 @@ public final class b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, o38 = null, o39 = null, o40 = null, o41 = null, o42 = null, o43 = null, o44 = null, o47 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i35 = 0, i36 = 0, i37 = 0, i38 = 0, i39 = 0, i40 = 0, i41 = 0, i42 = 0, i43 = 0, i44 = 0, i45 = 0, i46 = 0, i47 = 0;
         o0 = arg2;
-        o1 = ((api.J.c) arg2).f();
-        o2 = ((api.J.c) arg1).f();
-        o34 = ((api.R.c) o2).S();
+        o1 = ((api.J.DataToImpEx) arg2).f();
+        o2 = ((api.J.DataToImpEx) arg1).f();
+        o34 = ((api.R.FilteringSettingsImpExData) o2).getWriteHar();
         i46 = 2046;
         i47 = 0;
         o47 = null;
@@ -2300,65 +2300,65 @@ public final class b {
         i44 = 0;
         o44 = null;
         i45 = -1;
-        o1 = api.R.c.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, o44, i45, i46, o47);
-        ((api.J.c) o0).x(o1);
-        o2 = ((api.J.c) arg2).c();
-        o1 = ((api.J.c) arg1).c();
-        o9 = ((api.P.c) o1).v();
-        o1 = ((api.J.c) arg1).c();
-        o10 = ((api.P.c) o1).u();
-        o1 = ((api.J.c) arg1).c();
-        o11 = ((api.P.c) o1).g();
-        o1 = ((api.J.c) arg1).c();
-        o24 = ((api.P.c) o1).m();
-        o1 = ((api.J.c) arg1).c();
-        o12 = ((api.P.c) o1).t();
-        o1 = ((api.J.c) arg1).c();
-        o13 = ((api.P.c) o1).k();
-        o1 = ((api.J.c) arg1).c();
-        o26 = ((api.P.c) o1).e();
-        o1 = ((api.J.c) arg1).c();
-        o27 = ((api.P.c) o1).G();
-        o1 = ((api.J.c) arg1).c();
-        o28 = ((api.P.c) o1).r();
-        o1 = ((api.J.c) arg1).c();
-        o29 = ((api.P.c) o1).q();
-        o1 = ((api.J.c) arg1).c();
-        o30 = ((api.P.c) o1).s();
-        o1 = ((api.J.c) arg1).c();
-        o14 = ((api.P.c) o1).c();
-        o1 = ((api.J.c) arg1).c();
-        o15 = ((api.P.c) o1).z();
-        o1 = ((api.J.c) arg1).c();
-        o16 = ((api.P.c) o1).D();
-        o1 = ((api.J.c) arg1).c();
-        o17 = ((api.P.c) o1).f();
-        o1 = ((api.J.c) arg1).c();
-        o18 = ((api.P.c) o1).h();
-        o1 = ((api.J.c) arg1).c();
-        o19 = ((api.P.c) o1).i();
-        o1 = ((api.J.c) arg1).c();
-        o20 = ((api.P.c) o1).n();
-        o1 = ((api.J.c) arg1).c();
-        o32 = ((api.P.c) o1).w();
-        o1 = ((api.J.c) arg1).c();
-        o33 = ((api.P.c) o1).x();
-        o1 = ((api.J.c) arg1).c();
-        o34 = ((api.P.c) o1).B();
-        o1 = ((api.J.c) arg1).c();
-        o35 = ((api.P.c) o1).H();
+        o1 = api.R.FilteringSettingsImpExData.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, o44, i45, i46, o47);
+        ((api.J.DataToImpEx) o0).x(o1);
+        o2 = ((api.J.DataToImpEx) arg2).c();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o9 = ((api.P.DnsSettingsImpExData) o1).getFallbackUpstreamsType();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o10 = ((api.P.DnsSettingsImpExData) o1).getFallbackUpstreams();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o11 = ((api.P.DnsSettingsImpExData) o1).getBootstrapUpstreams();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o24 = ((api.P.DnsSettingsImpExData) o1).getDnsBootstrapUpstreamsType();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o12 = ((api.P.DnsSettingsImpExData) o1).getFallbackDomains();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o13 = ((api.P.DnsSettingsImpExData) o1).getDetectSearchDomains();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o26 = ((api.P.DnsSettingsImpExData) o1).getBlockEch();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o27 = ((api.P.DnsSettingsImpExData) o1).getTryHttp3ForDoH();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o28 = ((api.P.DnsSettingsImpExData) o1).getEnableServfailOnUpstreamsFailure();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o29 = ((api.P.DnsSettingsImpExData) o1).getEnableFallbackForNonFallbackDomains();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o30 = ((api.P.DnsSettingsImpExData) o1).getEnableUpstreamsValidation();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o14 = ((api.P.DnsSettingsImpExData) o1).getAdBlockRulesBlockingMode();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o15 = ((api.P.DnsSettingsImpExData) o1).getHostsRulesBlockingMode();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o16 = ((api.P.DnsSettingsImpExData) o1).getRequestTimeout();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o17 = ((api.P.DnsSettingsImpExData) o1).getBlockedResponseTtlSecs();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o18 = ((api.P.DnsSettingsImpExData) o1).getCustomBlockingIpv4();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o19 = ((api.P.DnsSettingsImpExData) o1).getCustomBlockingIpv6();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o20 = ((api.P.DnsSettingsImpExData) o1).getDnsCacheSize();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o32 = ((api.P.DnsSettingsImpExData) o1).getFilterSecureDnsEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o33 = ((api.P.DnsSettingsImpExData) o1).getFilterSecureDnsType();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o34 = ((api.P.DnsSettingsImpExData) o1).getPostQuantumCryptographyEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o35 = ((api.P.DnsSettingsImpExData) o1).getUseSystemDnsResolverForAutomaticDns();
         i37 = 0;
         o37 = null;
         i36 = 0x105c003f;
-        o1 = api.P.c.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, i36, i37, o38);
-        ((api.J.c) o0).u(o1);
-        o2 = ((api.J.c) arg2).p();
-        o1 = ((api.J.c) arg1).p();
-        o14 = ((api.c0.a) o1).w();
-        o1 = ((api.J.c) arg1).p();
-        o15 = ((api.c0.a) o1).v();
-        o1 = ((api.J.c) arg1).p();
-        o22 = ((api.c0.a) o1).t();
+        o1 = api.P.DnsSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, i36, i37, o38);
+        ((api.J.DataToImpEx) o0).u(o1);
+        o2 = ((api.J.DataToImpEx) arg2).p();
+        o1 = ((api.J.DataToImpEx) arg1).p();
+        o14 = ((api.c0.SettingsImpExData) o1).getWatchdogPeriod();
+        o1 = ((api.J.DataToImpEx) arg1).p();
+        o15 = ((api.c0.SettingsImpExData) o1).getWatchdogEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).p();
+        o22 = ((api.c0.SettingsImpExData) o1).getUseSimplifiedUiMode();
         i24 = 0x17e7ff;
         i9 = 0;
         o9 = null;
@@ -2380,76 +2380,76 @@ public final class b {
         o19 = null;
         i20 = 0;
         o20 = null;
-        o1 = api.c0.a.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, i24, o25);
-        ((api.J.c) o0).H(o1);
-        o2 = ((api.J.c) arg2).k();
-        o1 = ((api.J.c) arg1).k();
-        o6 = ((api.X.a) o1).c();
+        o1 = api.c0.SettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, i24, o25);
+        ((api.J.DataToImpEx) o0).H(o1);
+        o2 = ((api.J.DataToImpEx) arg2).k();
+        o1 = ((api.J.DataToImpEx) arg1).k();
+        o6 = ((api.X.OutboundProxySettingsImpExData) o1).getAllowToFilterDnsRequests();
         i8 = 23;
-        o1 = api.X.a.b(o2, o3, o4, o5, o6, o7, i8, o9);
-        ((api.J.c) o0).C(o1);
-        o2 = ((api.J.c) arg2).n();
-        o1 = ((api.J.c) arg1).n();
-        o3 = ((api.a0.a) o1).g();
-        o1 = ((api.J.c) arg1).n();
-        o4 = ((api.a0.a) o1).k();
-        o1 = ((api.J.c) arg1).n();
-        o5 = ((api.a0.a) o1).m();
-        o1 = ((api.J.c) arg1).n();
-        o6 = ((api.a0.a) o1).e();
-        o1 = ((api.J.c) arg1).n();
-        o13 = ((api.a0.a) o1).q();
-        o1 = ((api.J.c) arg1).n();
-        o14 = ((api.a0.a) o1).r();
-        o1 = ((api.J.c) arg1).n();
-        o15 = ((api.a0.a) o1).i();
-        o1 = ((api.J.c) arg1).n();
-        o16 = ((api.a0.a) o1).o();
-        o1 = ((api.J.c) arg1).n();
-        o17 = ((api.a0.a) o1).n();
-        o1 = ((api.J.c) arg1).n();
-        o18 = ((api.a0.a) o1).p();
+        o1 = api.X.OutboundProxySettingsImpExData.b(o2, o3, o4, o5, o6, o7, i8, o9);
+        ((api.J.DataToImpEx) o0).C(o1);
+        o2 = ((api.J.DataToImpEx) arg2).n();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o3 = ((api.a0.ProtectionSettingsImpExData) o1).getPortRanges();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o4 = ((api.a0.ProtectionSettingsImpExData) o1).getRemovedHtmlLogEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o5 = ((api.a0.ProtectionSettingsImpExData) o1).getScriptletsDebuggingEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o6 = ((api.a0.ProtectionSettingsImpExData) o1).getExcludedPackagesAndUids();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o13 = ((api.a0.ProtectionSettingsImpExData) o1).getVpnRevocationRecoveryDelay();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o14 = ((api.a0.ProtectionSettingsImpExData) o1).getVpnRevocationRecoveryRescheduleDelay();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o15 = ((api.a0.ProtectionSettingsImpExData) o1).getQuicBypassPackages();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o16 = ((api.a0.ProtectionSettingsImpExData) o1).getTcpKeepAliveProbes();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o17 = ((api.a0.ProtectionSettingsImpExData) o1).getTcpKeepAliveIdleTimeSeconds();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o18 = ((api.a0.ProtectionSettingsImpExData) o1).getTcpKeepAliveTimeoutSeconds();
         i19 = 1008;
         i8 = 0;
         o8 = null;
-        o1 = api.a0.a.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, i19, o20);
-        ((api.J.c) o0).F(o1);
-        o2 = ((api.J.c) arg2).r();
-        o1 = ((api.J.c) arg1).r();
-        o3 = ((api.e0.a) o1).g();
-        o1 = ((api.J.c) arg1).r();
-        o4 = ((api.e0.a) o1).e();
-        o1 = ((api.J.c) arg1).r();
-        o5 = ((api.e0.a) o1).d();
-        o1 = ((api.J.c) arg1).r();
-        o6 = ((api.e0.a) o1).c();
-        o1 = ((api.J.c) arg1).r();
-        o7 = ((api.e0.a) o1).b();
-        o1 = ((api.J.c) arg1).r();
-        o8 = ((api.e0.a) o1).f();
-        o1 = ((api.J.c) arg1).r();
-        o9 = ((api.e0.a) o1).h();
-        o1 = ((api.e0.a) o2).a(o3, o4, o5, o6, o7, o8, o9);
-        ((api.J.c) o0).J(o1);
-        o1 = ((api.J.c) arg2).o();
-        o2 = ((api.J.c) arg1).o();
-        o2 = ((api.b0.a) o2).b();
-        o1 = ((api.b0.a) o1).a(o2);
-        ((api.J.c) o0).G(o1);
-        o1 = ((api.J.c) arg2).a();
-        o2 = ((api.J.c) arg1).a();
-        o2 = ((api.N.a) o2).b();
-        o3 = ((api.J.c) arg1).a();
-        o3 = ((api.N.a) o3).c();
-        o1 = ((api.N.a) o1).a(o2, o3);
-        ((api.J.c) o0).s(o1);
-        o2 = ((api.J.c) arg2).h();
-        o1 = ((api.J.c) arg1).h();
-        o17 = ((api.U.a) o1).l();
-        o1 = ((api.J.c) arg1).h();
-        o18 = ((api.U.a) o1).q();
-        o1 = ((api.J.c) arg1).h();
-        o19 = ((api.U.a) o1).t();
+        o1 = api.a0.ProtectionSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, i19, o20);
+        ((api.J.DataToImpEx) o0).F(o1);
+        o2 = ((api.J.DataToImpEx) arg2).r();
+        o1 = ((api.J.DataToImpEx) arg1).r();
+        o3 = ((api.e0.VpnSettingsImpExData) o1).getMtu();
+        o1 = ((api.J.DataToImpEx) arg1).r();
+        o4 = ((api.e0.VpnSettingsImpExData) o1).getIpv4Address();
+        o1 = ((api.J.DataToImpEx) arg1).r();
+        o5 = ((api.e0.VpnSettingsImpExData) o1).getIncludeGateway();
+        o1 = ((api.J.DataToImpEx) arg1).r();
+        o6 = ((api.e0.VpnSettingsImpExData) o1).getForceIPv4DefaultRoute();
+        o1 = ((api.J.DataToImpEx) arg1).r();
+        o7 = ((api.e0.VpnSettingsImpExData) o1).getForceIPv4ComplexRoute();
+        o1 = ((api.J.DataToImpEx) arg1).r();
+        o8 = ((api.e0.VpnSettingsImpExData) o1).getIpv6Address();
+        o1 = ((api.J.DataToImpEx) arg1).r();
+        o9 = ((api.e0.VpnSettingsImpExData) o1).getWritePcap();
+        o1 = ((api.e0.VpnSettingsImpExData) o2).a(o3, o4, o5, o6, o7, o8, o9);
+        ((api.J.DataToImpEx) o0).J(o1);
+        o1 = ((api.J.DataToImpEx) arg2).o();
+        o2 = ((api.J.DataToImpEx) arg1).o();
+        o2 = ((api.b0.SamsungPaySettingsImpExData) o2).b();
+        o1 = ((api.b0.SamsungPaySettingsImpExData) o1).a(o2);
+        ((api.J.DataToImpEx) o0).G(o1);
+        o1 = ((api.J.DataToImpEx) arg2).a();
+        o2 = ((api.J.DataToImpEx) arg1).a();
+        o2 = ((api.N.AutomationSettingsImpExData) o2).b();
+        o3 = ((api.J.DataToImpEx) arg1).a();
+        o3 = ((api.N.AutomationSettingsImpExData) o3).c();
+        o1 = ((api.N.AutomationSettingsImpExData) o1).a(o2, o3);
+        ((api.J.DataToImpEx) o0).s(o1);
+        o2 = ((api.J.DataToImpEx) arg2).h();
+        o1 = ((api.J.DataToImpEx) arg1).h();
+        o17 = ((api.U.HttpsFilteringSettingsImpExData) o1).getEnableEch();
+        o1 = ((api.J.DataToImpEx) arg1).h();
+        o18 = ((api.U.HttpsFilteringSettingsImpExData) o1).getHttp3FilteringEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).h();
+        o19 = ((api.U.HttpsFilteringSettingsImpExData) o1).getOcspCheckEnabled();
         i21 = 0x23fff;
         i22 = 0;
         o22 = null;
@@ -2475,24 +2475,24 @@ public final class b {
         o15 = null;
         i16 = 0;
         o16 = null;
-        o1 = api.U.a.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, i21, o22);
-        ((api.J.c) o0).z(o1);
-        o2 = ((api.J.c) arg2).n();
-        o1 = ((api.J.c) arg1).n();
-        o7 = ((api.a0.a) o1).c();
-        o1 = ((api.J.c) arg1).n();
-        o8 = ((api.a0.a) o1).d();
-        o1 = ((api.J.c) arg1).n();
-        o9 = ((api.a0.a) o1).f();
-        o1 = ((api.J.c) arg1).n();
-        o10 = ((api.a0.a) o1).j();
+        o1 = api.U.HttpsFilteringSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, i21, o22);
+        ((api.J.DataToImpEx) o0).z(o1);
+        o2 = ((api.J.DataToImpEx) arg2).n();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o7 = ((api.a0.ProtectionSettingsImpExData) o1).getExcludedIPv4Routes();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o8 = ((api.a0.ProtectionSettingsImpExData) o1).getExcludedIPv6Routes();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o9 = ((api.a0.ProtectionSettingsImpExData) o1).getIpv6FilteringEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).n();
+        o10 = ((api.a0.ProtectionSettingsImpExData) o1).getReconfigureAutoProxyOnNetworkChange();
         i19 = 65295;
         i17 = 0;
         o17 = null;
         i18 = 0;
         o18 = null;
-        o1 = api.a0.a.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, i19, o20);
-        ((api.J.c) o0).F(o1);
+        o1 = api.a0.ProtectionSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, i19, o20);
+        ((api.J.DataToImpEx) o0).F(o1);
         return;
     }
 
@@ -2500,11 +2500,11 @@ public final class b {
     public static void t(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, o38 = null, o39 = null, o40 = null, o41 = null, o42 = null, o43 = null, o46 = null;
         int i1 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i34 = 0, i35 = 0, i36 = 0, i37 = 0, i38 = 0, i39 = 0, i40 = 0, i41 = 0, i42 = 0, i44 = 0, i45 = 0, i46 = 0;
-        o0 = ((api.J.c) arg2).f();
-        o1 = ((api.J.c) arg1).f();
-        o2 = ((api.R.c) o1).h();
-        o1 = ((api.J.c) arg1).f();
-        o43 = ((api.R.c) o1).g();
+        o0 = ((api.J.DataToImpEx) arg2).f();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o2 = ((api.R.FilteringSettingsImpExData) o1).getAnnoyancesBlockingEnabled();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o43 = ((api.R.FilteringSettingsImpExData) o1).getAnnoyancesAndSocialFilters();
         i45 = 1023;
         i46 = 0;
         o46 = null;
@@ -2591,9 +2591,9 @@ public final class b {
         i42 = 0;
         o42 = null;
         i44 = -3;
-        o0 = api.R.c.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
+        o0 = api.R.FilteringSettingsImpExData.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
         o1 = arg2;
-        ((api.J.c) o1).x(o0);
+        ((api.J.DataToImpEx) o1).x(o0);
         return;
     }
 
@@ -2601,9 +2601,9 @@ public final class b {
     public static void u(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, o38 = null, o39 = null, o40 = null, o41 = null, o42 = null, o43 = null, o46 = null;
         int i1 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i34 = 0, i35 = 0, i36 = 0, i37 = 0, i38 = 0, i39 = 0, i40 = 0, i41 = 0, i42 = 0, i43 = 0, i44 = 0, i45 = 0, i46 = 0;
-        o0 = ((api.J.c) arg2).f();
-        o1 = ((api.J.c) arg1).f();
-        o3 = ((api.R.c) o1).m();
+        o0 = ((api.J.DataToImpEx) arg2).f();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o3 = ((api.R.FilteringSettingsImpExData) o1).getBrowsingSecurityEnabled();
         i45 = 2047;
         i46 = 0;
         o46 = null;
@@ -2692,9 +2692,9 @@ public final class b {
         i43 = 0;
         o43 = null;
         i44 = -5;
-        o0 = api.R.c.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
+        o0 = api.R.FilteringSettingsImpExData.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, i44, i45, o46);
         o1 = arg2;
-        ((api.J.c) o1).x(o0);
+        ((api.J.DataToImpEx) o1).x(o0);
         return;
     }
 
@@ -2702,27 +2702,27 @@ public final class b {
     public static void v(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o36 = null;
         int i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i34 = 0, i35 = 0, i36 = 0;
-        o0 = ((api.J.c) arg2).c();
-        o1 = ((api.J.c) arg1).c();
-        o1 = ((api.P.c) o1).p();
-        o2 = ((api.J.c) arg1).c();
-        o2 = ((api.P.c) o2).o();
-        o3 = ((api.J.c) arg1).c();
-        o4 = ((api.P.c) o3).E();
-        o3 = ((api.J.c) arg1).c();
-        o3 = ((api.P.c) o3).F();
-        o5 = ((api.J.c) arg1).c();
-        o5 = ((api.P.c) o5).j();
-        o6 = ((api.J.c) arg1).c();
-        o6 = ((api.P.c) o6).C();
-        o7 = ((api.J.c) arg1).c();
-        o19 = ((api.P.c) o7).I();
-        o7 = ((api.J.c) arg1).c();
-        o20 = ((api.P.c) o7).d();
-        o7 = ((api.J.c) arg1).c();
-        o21 = ((api.P.c) o7).l();
-        o7 = ((api.J.c) arg1).c();
-        o29 = ((api.P.c) o7).A();
+        o0 = ((api.J.DataToImpEx) arg2).c();
+        o1 = ((api.J.DataToImpEx) arg1).c();
+        o1 = ((api.P.DnsSettingsImpExData) o1).getDnsModuleEnabled();
+        o2 = ((api.J.DataToImpEx) arg1).c();
+        o2 = ((api.P.DnsSettingsImpExData) o2).getDnsFilteringEnabled();
+        o3 = ((api.J.DataToImpEx) arg1).c();
+        o4 = ((api.P.DnsSettingsImpExData) o3).getSelectedServer();
+        o3 = ((api.J.DataToImpEx) arg1).c();
+        o3 = ((api.P.DnsSettingsImpExData) o3).getSelectedServerId();
+        o5 = ((api.J.DataToImpEx) arg1).c();
+        o5 = ((api.P.DnsSettingsImpExData) o5).getCustomServers();
+        o6 = ((api.J.DataToImpEx) arg1).c();
+        o6 = ((api.P.DnsSettingsImpExData) o6).getPreferredServersByUser();
+        o7 = ((api.J.DataToImpEx) arg1).c();
+        o19 = ((api.P.DnsSettingsImpExData) o7).getUserFiltersEnabled();
+        o7 = ((api.J.DataToImpEx) arg1).c();
+        o20 = ((api.P.DnsSettingsImpExData) o7).getAllUserRules();
+        o7 = ((api.J.DataToImpEx) arg1).c();
+        o21 = ((api.P.DnsSettingsImpExData) o7).getDisabledUserRules();
+        o7 = ((api.J.DataToImpEx) arg1).c();
+        o29 = ((api.P.DnsSettingsImpExData) o7).getOutboundProxyUpstreams();
         i35 = 1;
         i36 = 0;
         o36 = null;
@@ -2773,22 +2773,22 @@ public final class b {
         i33 = 0;
         o33 = null;
         i34 = -270270528;
-        o0 = api.P.c.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, i34, i35, o36);
+        o0 = api.P.DnsSettingsImpExData.b(o0, o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, i34, i35, o36);
         o1 = arg2;
-        ((api.J.c) o1).u(o0);
+        ((api.J.DataToImpEx) o1).u(o0);
         return;
     }
 
     /** w(LJ/c;LJ/c;)V */
     public static void w(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.J.c) arg2).d();
-        o1 = ((api.J.c) arg1).d();
-        o1 = ((api.Q.c) o1).c();
-        arg1 = ((api.J.c) arg1).d();
-        arg1 = ((api.Q.c) arg1).b();
-        arg1 = ((api.Q.c) o0).a(o1, arg1);
-        ((api.J.c) arg2).v(arg1);
+        o0 = ((api.J.DataToImpEx) arg2).d();
+        o1 = ((api.J.DataToImpEx) arg1).d();
+        o1 = ((api.Q.ExtensionsSettingsImpExData) o1).getExtensionsEnabled();
+        arg1 = ((api.J.DataToImpEx) arg1).d();
+        arg1 = ((api.Q.ExtensionsSettingsImpExData) arg1).getExtensions();
+        arg1 = ((api.Q.ExtensionsSettingsImpExData) o0).a(o1, arg1);
+        ((api.J.DataToImpEx) arg2).v(arg1);
         return;
     }
 
@@ -2797,9 +2797,9 @@ public final class b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, o38 = null, o39 = null, o40 = null, o41 = null, o42 = null, o43 = null, o44 = null, o45 = null, o48 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0, i25 = 0, i26 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0, i31 = 0, i32 = 0, i33 = 0, i34 = 0, i35 = 0, i36 = 0, i37 = 0, i38 = 0, i39 = 0, i40 = 0, i41 = 0, i42 = 0, i43 = 0, i45 = 0, i46 = 0, i47 = 0, i48 = 0;
         o0 = arg2;
-        o1 = ((api.J.c) arg2).c();
-        o2 = ((api.J.c) arg1).c();
-        o24 = ((api.P.c) o2).y();
+        o1 = ((api.J.DataToImpEx) arg2).c();
+        o2 = ((api.J.DataToImpEx) arg1).c();
+        o24 = ((api.P.DnsSettingsImpExData) o2).getFiltersWithPaths();
         i36 = 1;
         i37 = 0;
         o37 = null;
@@ -2868,11 +2868,11 @@ public final class b {
         i34 = 0;
         o34 = null;
         i35 = -4194305;
-        o1 = api.P.c.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, i35, i36, o37);
-        ((api.J.c) o0).u(o1);
-        o2 = ((api.J.c) arg2).f();
-        o1 = ((api.J.c) arg1).f();
-        o44 = ((api.R.c) o1).x();
+        o1 = api.P.DnsSettingsImpExData.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, i35, i36, o37);
+        ((api.J.DataToImpEx) o0).u(o1);
+        o2 = ((api.J.DataToImpEx) arg2).f();
+        o1 = ((api.J.DataToImpEx) arg1).f();
+        o44 = ((api.R.FilteringSettingsImpExData) o1).getFiltersWithPaths();
         i47 = 1535;
         i48 = 0;
         o48 = null;
@@ -2897,38 +2897,38 @@ public final class b {
         i45 = 0;
         o45 = null;
         i46 = -1;
-        o1 = api.R.c.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, o44, o45, i46, i47, o48);
-        ((api.J.c) o0).x(o1);
-        o1 = ((api.J.c) arg2).j();
-        o2 = ((api.J.c) arg1).j();
-        o2 = ((api.W.a) o2).b();
-        o3 = ((api.J.c) arg1).j();
-        o3 = ((api.W.a) o3).c();
-        o1 = ((api.W.a) o1).a(o2, o3);
-        ((api.J.c) o0).B(o1);
+        o1 = api.R.FilteringSettingsImpExData.b(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, o23, o24, o25, o26, o27, o28, o29, o30, o31, o32, o33, o34, o35, o36, o37, o38, o39, o40, o41, o42, o43, o44, o45, i46, i47, o48);
+        ((api.J.DataToImpEx) o0).x(o1);
+        o1 = ((api.J.DataToImpEx) arg2).j();
+        o2 = ((api.J.DataToImpEx) arg1).j();
+        o2 = ((api.W.LocalizationSettingsImpExData) o2).getFiltersLocalizations();
+        o3 = ((api.J.DataToImpEx) arg1).j();
+        o3 = ((api.W.LocalizationSettingsImpExData) o3).getTagsLocalization();
+        o1 = ((api.W.LocalizationSettingsImpExData) o1).a(o2, o3);
+        ((api.J.DataToImpEx) o0).B(o1);
         return;
     }
 
     /** y(LJ/c;LJ/c;)V */
     public static void y(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
-        o0 = ((api.J.c) arg2).g();
-        o1 = ((api.J.c) arg1).g();
-        o1 = ((api.T.a) o1).d();
-        o2 = ((api.J.c) arg1).g();
-        o2 = ((api.T.a) o2).g();
-        o3 = ((api.J.c) arg1).g();
-        o3 = ((api.T.a) o3).c();
-        o4 = ((api.J.c) arg1).g();
-        o4 = ((api.T.a) o4).f();
-        o5 = ((api.J.c) arg1).g();
-        o5 = ((api.T.a) o5).b();
-        o6 = ((api.J.c) arg1).g();
-        o6 = ((api.T.a) o6).h();
-        arg1 = ((api.J.c) arg1).g();
-        o7 = ((api.T.a) arg1).e();
-        arg1 = ((api.T.a) o0).a(o1, o2, o3, o4, o5, o6, o7);
-        ((api.J.c) arg2).y(arg1);
+        o0 = ((api.J.DataToImpEx) arg2).g();
+        o1 = ((api.J.DataToImpEx) arg1).g();
+        o1 = ((api.T.FirewallSettingsImpExData) o1).getEnabled();
+        o2 = ((api.J.DataToImpEx) arg1).g();
+        o2 = ((api.T.FirewallSettingsImpExData) o2).getGlobalRuleEnabled();
+        o3 = ((api.J.DataToImpEx) arg1).g();
+        o3 = ((api.T.FirewallSettingsImpExData) o3).getCustomRulesEnabled();
+        o4 = ((api.J.DataToImpEx) arg1).g();
+        o4 = ((api.T.FirewallSettingsImpExData) o4).getGlobalRule();
+        o5 = ((api.J.DataToImpEx) arg1).g();
+        o5 = ((api.T.FirewallSettingsImpExData) o5).getCustomRules();
+        o6 = ((api.J.DataToImpEx) arg1).g();
+        o6 = ((api.T.FirewallSettingsImpExData) o6).getNotificationsEnabled();
+        arg1 = ((api.J.DataToImpEx) arg1).g();
+        o7 = ((api.T.FirewallSettingsImpExData) arg1).getFirewallNotificationRules();
+        arg1 = ((api.T.FirewallSettingsImpExData) o0).a(o1, o2, o3, o4, o5, o6, o7);
+        ((api.J.DataToImpEx) arg2).y(arg1);
         return;
     }
 
@@ -2937,41 +2937,41 @@ public final class b {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null;
         int i9 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0, i21 = 0, i22 = 0, i23 = 0, i24 = 0;
         o0 = arg2;
-        o1 = ((api.J.c) arg2).p();
-        o2 = ((api.J.c) arg1).p();
-        o2 = ((api.c0.a) o2).i();
-        o3 = ((api.J.c) arg1).p();
-        o10 = ((api.c0.a) o3).c();
-        o3 = ((api.J.c) arg1).p();
-        o4 = ((api.c0.a) o3).f();
-        o3 = ((api.J.c) arg1).p();
-        o5 = ((api.c0.a) o3).o();
-        o3 = ((api.J.c) arg1).p();
-        o11 = ((api.c0.a) o3).g();
-        o3 = ((api.J.c) arg1).p();
-        o3 = ((api.c0.a) o3).m();
-        o6 = ((api.J.c) arg1).p();
-        o6 = ((api.c0.a) o6).j();
-        o7 = ((api.J.c) arg1).p();
-        o7 = ((api.c0.a) o7).k();
-        o8 = ((api.J.c) arg1).p();
-        o8 = ((api.c0.a) o8).n();
-        o9 = ((api.J.c) arg1).p();
-        o12 = ((api.c0.a) o9).p();
-        o9 = ((api.J.c) arg1).p();
-        o15 = ((api.c0.a) o9).h();
-        o9 = ((api.J.c) arg1).p();
-        o16 = ((api.c0.a) o9).e();
-        o9 = ((api.J.c) arg1).p();
-        o17 = ((api.c0.a) o9).q();
-        o9 = ((api.J.c) arg1).p();
-        o18 = ((api.c0.a) o9).d();
-        o9 = ((api.J.c) arg1).p();
-        o19 = ((api.c0.a) o9).r();
-        o9 = ((api.J.c) arg1).p();
-        o20 = ((api.c0.a) o9).s();
-        o9 = ((api.J.c) arg1).p();
-        o22 = ((api.c0.a) o9).l();
+        o1 = ((api.J.DataToImpEx) arg2).p();
+        o2 = ((api.J.DataToImpEx) arg1).p();
+        o2 = ((api.c0.SettingsImpExData) o2).getLogLevel();
+        o3 = ((api.J.DataToImpEx) arg1).p();
+        o10 = ((api.c0.SettingsImpExData) o3).getAutoStart();
+        o3 = ((api.J.DataToImpEx) arg1).p();
+        o4 = ((api.c0.SettingsImpExData) o3).getAutomaticCrashReporting();
+        o3 = ((api.J.DataToImpEx) arg1).p();
+        o5 = ((api.c0.SettingsImpExData) o3).getTechnicalAndInteractionData();
+        o3 = ((api.J.DataToImpEx) arg1).p();
+        o11 = ((api.c0.SettingsImpExData) o3).getHighContrastTheme();
+        o3 = ((api.J.DataToImpEx) arg1).p();
+        o3 = ((api.c0.SettingsImpExData) o3).getPrivacyPolicy();
+        o6 = ((api.J.DataToImpEx) arg1).p();
+        o6 = ((api.c0.SettingsImpExData) o6).getOnboardingFirstShown();
+        o7 = ((api.J.DataToImpEx) arg1).p();
+        o7 = ((api.c0.SettingsImpExData) o7).getOnboardingSecondShown();
+        o8 = ((api.J.DataToImpEx) arg1).p();
+        o8 = ((api.c0.SettingsImpExData) o8).getProtectionHasBeenStartedOnce();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o12 = ((api.c0.SettingsImpExData) o9).getTheme();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o15 = ((api.c0.SettingsImpExData) o9).getLanguageCode();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o16 = ((api.c0.SettingsImpExData) o9).getAutoUpdatePeriod();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o17 = ((api.c0.SettingsImpExData) o9).getUpdateChannel();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o18 = ((api.c0.SettingsImpExData) o9).getAutoUpdateEnabled();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o19 = ((api.c0.SettingsImpExData) o9).getUpdateNotificationShowsCount();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o20 = ((api.c0.SettingsImpExData) o9).getUpdateOnlyViaWiFi();
+        o9 = ((api.J.DataToImpEx) arg1).p();
+        o22 = ((api.c0.SettingsImpExData) o9).getPauseProtectionDuration();
         i23 = 0x81880;
         i24 = 0;
         o24 = null;
@@ -2983,69 +2983,69 @@ public final class b {
         o14 = null;
         i21 = 0;
         o21 = null;
-        o1 = api.c0.a.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, i23, o24);
-        ((api.J.c) o0).H(o1);
-        o1 = ((api.J.c) arg2).e();
-        o2 = ((api.J.c) arg1).e();
-        o2 = ((api.S.a) o2).g();
-        ((api.S.a) o1).n(o2);
-        o1 = ((api.J.c) arg2).e();
-        o2 = ((api.J.c) arg1).e();
-        o2 = ((api.S.a) o2).f();
-        ((api.S.a) o1).m(o2);
-        o1 = ((api.J.c) arg2).e();
-        o2 = ((api.J.c) arg1).e();
-        o2 = ((api.S.a) o2).e();
-        ((api.S.a) o1).l(o2);
-        o1 = ((api.J.c) arg2).e();
-        o2 = ((api.J.c) arg1).e();
-        o2 = ((api.S.a) o2).h();
-        ((api.S.a) o1).o(o2);
-        o1 = ((api.J.c) arg2).e();
-        o2 = ((api.J.c) arg1).e();
-        o2 = ((api.S.a) o2).c();
-        ((api.S.a) o1).j(o2);
-        o1 = ((api.J.c) arg2).e();
-        o2 = ((api.J.c) arg1).e();
-        o2 = ((api.S.a) o2).d();
-        ((api.S.a) o1).k(o2);
-        o1 = ((api.J.c) arg2).e();
-        o2 = ((api.J.c) arg1).e();
-        o2 = ((api.S.a) o2).i();
-        ((api.S.a) o1).p(o2);
-        o3 = ((api.J.c) arg2).q();
-        o1 = ((api.J.c) arg1).q();
-        o4 = ((api.d0.a) o1).p();
-        o1 = ((api.J.c) arg1).q();
-        o5 = ((api.d0.a) o1).k();
-        o1 = ((api.J.c) arg1).q();
-        o6 = ((api.d0.a) o1).i();
-        o1 = ((api.J.c) arg1).q();
-        o7 = ((api.d0.a) o1).q();
-        o1 = ((api.J.c) arg1).q();
-        o8 = ((api.d0.a) o1).r();
-        o1 = ((api.J.c) arg1).q();
-        o9 = ((api.d0.a) o1).j();
-        o1 = ((api.J.c) arg1).q();
-        o10 = ((api.d0.a) o1).n();
-        o1 = ((api.J.c) arg1).q();
-        o11 = ((api.d0.a) o1).o();
-        o1 = ((api.J.c) arg1).q();
-        o12 = ((api.d0.a) o1).m();
-        o1 = ((api.J.c) arg1).q();
-        o13 = ((api.d0.a) o1).l();
-        o1 = ((api.J.c) arg1).q();
-        o14 = ((api.d0.a) o1).h();
-        o1 = ((api.J.c) arg1).q();
-        o17 = ((api.d0.a) o1).c();
-        o1 = ((api.J.c) arg1).q();
-        o18 = ((api.d0.a) o1).t();
-        o1 = ((api.J.c) arg1).q();
-        o19 = ((api.d0.a) o1).g();
-        o1 = ((api.J.c) arg1).q();
-        o20 = ((api.d0.a) o1).e();
-        o1 = ((api.J.c) arg1).q();
-        o21 = ((api.d0.a) o1).s();
+        o1 = api.c0.SettingsImpExData.b(o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, o22, i23, o24);
+        ((api.J.DataToImpEx) o0).H(o1);
+        o1 = ((api.J.DataToImpEx) arg2).e();
+        o2 = ((api.J.DataToImpEx) arg1).e();
+        o2 = ((api.S.FilteringLogImpExData) o2).getFilterRequestTypes();
+        ((api.S.FilteringLogImpExData) o1).setFilterRequestTypes(o2);
+        o1 = ((api.J.DataToImpEx) arg2).e();
+        o2 = ((api.J.DataToImpEx) arg1).e();
+        o2 = ((api.S.FilteringLogImpExData) o2).getFilterRequestOrigins();
+        ((api.S.FilteringLogImpExData) o1).setFilterRequestOrigins(o2);
+        o1 = ((api.J.DataToImpEx) arg2).e();
+        o2 = ((api.J.DataToImpEx) arg1).e();
+        o2 = ((api.S.FilteringLogImpExData) o2).getFilterEventTypes();
+        ((api.S.FilteringLogImpExData) o1).setFilterEventTypes(o2);
+        o1 = ((api.J.DataToImpEx) arg2).e();
+        o2 = ((api.J.DataToImpEx) arg1).e();
+        o2 = ((api.S.FilteringLogImpExData) o2).getFilterResourceTypes();
+        ((api.S.FilteringLogImpExData) o1).setFilterResourceTypes(o2);
+        o1 = ((api.J.DataToImpEx) arg2).e();
+        o2 = ((api.J.DataToImpEx) arg1).e();
+        o2 = ((api.S.FilteringLogImpExData) o2).getFilterApps();
+        ((api.S.FilteringLogImpExData) o1).setFilterApps(o2);
+        o1 = ((api.J.DataToImpEx) arg2).e();
+        o2 = ((api.J.DataToImpEx) arg1).e();
+        o2 = ((api.S.FilteringLogImpExData) o2).getFilterCompanies();
+        ((api.S.FilteringLogImpExData) o1).setFilterCompanies(o2);
+        o1 = ((api.J.DataToImpEx) arg2).e();
+        o2 = ((api.J.DataToImpEx) arg1).e();
+        o2 = ((api.S.FilteringLogImpExData) o2).getShowUniqueUrlsOnly();
+        ((api.S.FilteringLogImpExData) o1).setShowUniqueUrlsOnly(o2);
+        o3 = ((api.J.DataToImpEx) arg2).q();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o4 = ((api.d0.UiSettingsImpExData) o1).getSelectedStatisticsDatePeriod();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o5 = ((api.d0.UiSettingsImpExData) o1).getSelectedNetworkTypeForRequestsOnStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o6 = ((api.d0.UiSettingsImpExData) o1).getSelectedNetworkTypeForDataUsageOnStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o7 = ((api.d0.UiSettingsImpExData) o1).getSelectedStatisticsSortedByForApplications();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o8 = ((api.d0.UiSettingsImpExData) o1).getSelectedStatisticsSortedByForCompanies();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o9 = ((api.d0.UiSettingsImpExData) o1).getSelectedNetworkTypeForDnsOnStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o10 = ((api.d0.UiSettingsImpExData) o1).getSelectedSortedByOnAllDomainsStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o11 = ((api.d0.UiSettingsImpExData) o1).getSelectedSortedByOnAllSubdomainsStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o12 = ((api.d0.UiSettingsImpExData) o1).getSelectedSortedByForDomainsOnCompanyStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o13 = ((api.d0.UiSettingsImpExData) o1).getSelectedSortedByForApplicationsOnCompanyStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o14 = ((api.d0.UiSettingsImpExData) o1).getSelectedNetworkTypeForDataUsageOnCompanyStatisticsScreen();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o17 = ((api.d0.UiSettingsImpExData) o1).getExitDialogShouldBeShown();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o18 = ((api.d0.UiSettingsImpExData) o1).getWhatsNewDialogShownLastVersion();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o19 = ((api.d0.UiSettingsImpExData) o1).getPrivateBrowserOnboardingShouldBeShown();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o20 = ((api.d0.UiSettingsImpExData) o1).getHiddenHomeCards();
+        o1 = ((api.J.DataToImpEx) arg1).q();
+        o21 = ((api.d0.UiSettingsImpExData) o1).getShowDeveloperToolsOnHomeScreen();
         i22 = 6144;
         i23 = 0;
         o23 = null;
@@ -3053,13 +3053,13 @@ public final class b {
         o15 = null;
         i16 = 0;
         o16 = null;
-        o1 = api.d0.a.b(o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, i22, o23);
-        ((api.J.c) o0).I(o1);
-        o1 = ((api.J.c) arg2).b();
-        o2 = ((api.J.c) arg1).b();
-        o2 = ((api.O.b) o2).b();
-        o1 = ((api.O.b) o1).a(o2);
-        ((api.J.c) o0).t(o1);
+        o1 = api.d0.UiSettingsImpExData.b(o3, o4, o5, o6, o7, o8, o9, o10, o11, o12, o13, o14, o15, o16, o17, o18, o19, o20, o21, i22, o23);
+        ((api.J.DataToImpEx) o0).I(o1);
+        o1 = ((api.J.DataToImpEx) arg2).b();
+        o2 = ((api.J.DataToImpEx) arg1).b();
+        o2 = ((api.O.ConflictCaseSettingsImpExData) o2).b();
+        o1 = ((api.O.ConflictCaseSettingsImpExData) o1).a(o2);
+        ((api.J.DataToImpEx) o0).t(o1);
         return;
     }
 }

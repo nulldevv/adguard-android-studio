@@ -1,15 +1,15 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavHostKt */
+/** NavHost.kt (androidx.navigation.NavHostKt) */
 public final class NavHostKt {
 
     /** createGraph(Landroidx/navigation/NavHost;IILkotlin/jvm/functions/Function1;)Landroidx/navigation/NavGraph; */
     public static Object createGraph(Object arg1, int arg2, int arg3, Object arg4) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "builder";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         arg1 = ((api.androidx.navigation.NavHost) arg1).getNavController();
         arg1 = ((api.androidx.navigation.NavController) arg1).getNavigatorProvider();
         o0 = api.androidx.navigation.NavGraphBuilder.$allocate();
@@ -20,14 +20,14 @@ public final class NavHostKt {
     }
 
     /** createGraph(Landroidx/navigation/NavHost;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)Landroidx/navigation/NavGraph; */
-    public static Object createGraph$2(Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static Object createGraph2(Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "startDestination";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "builder";
-        api.kotlin.jvm.internal.p.f(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
         arg1 = ((api.androidx.navigation.NavHost) arg1).getNavController();
         arg1 = ((api.androidx.navigation.NavController) arg1).getNavigatorProvider();
         o0 = api.androidx.navigation.NavGraphBuilder.$allocate();
@@ -51,9 +51,9 @@ public final class NavHostKt {
                     oA1 = null;
                 case 2:
                     oA4 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, oA4);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, oA4);
                     oA4 = "builder";
-                    api.kotlin.jvm.internal.p.f(arg4, oA4);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, oA4);
                     arg1 = ((api.androidx.navigation.NavHost) arg1).getNavController();
                     arg1 = ((api.androidx.navigation.NavController) arg1).getNavigatorProvider();
                     oA4 = api.androidx.navigation.NavGraphBuilder.$allocate();
@@ -80,11 +80,11 @@ public final class NavHostKt {
                     arg3 = null;
                 case 2:
                     oA4 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, oA4);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, oA4);
                     oA4 = "startDestination";
-                    api.kotlin.jvm.internal.p.f(arg2, oA4);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, oA4);
                     oA4 = "builder";
-                    api.kotlin.jvm.internal.p.f(arg4, oA4);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, oA4);
                     arg1 = ((api.androidx.navigation.NavHost) arg1).getNavController();
                     arg1 = ((api.androidx.navigation.NavController) arg1).getNavigatorProvider();
                     oA4 = api.androidx.navigation.NavGraphBuilder.$allocate();

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
 
-/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$i */
+/** TrackingProtectionProtectAgainstDpiFragment.kt (com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$i) */
 public final class TrackingProtectionProtectAgainstDpiFragment$i {
     /** Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionProtectAgainstDpiFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$i {
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$i) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$i {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$i) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -32,7 +32,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$i {
         i2 = 0;
         o2 = null;
         i3 = 2;
-        api.Z4.k.p(o0, i1, o2, i3, o2);
+        api.Z4.NavigationFragment.p(o0, i1, o2, i3, o2);
         return;
     }
 }

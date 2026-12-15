@@ -1,12 +1,12 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) */
 public final class RequestDetailsFragment$g {
-    public int g;
-    public int h;
-    public boolean i;
+    public int messageId;
+    public int uid;
+    public boolean globalRule;
     /** LH/w; */
-    public Object j;
+    public Object firewallBlockingStrategy;
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object k;
 
@@ -15,7 +15,7 @@ public final class RequestDetailsFragment$g {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "firewallBlockingStrategy";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).k = arg1;
         i2 = api.e.g.i4;
         o0 = api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g$a.$allocate();
@@ -38,11 +38,11 @@ public final class RequestDetailsFragment$g {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).h = arg3;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).i = arg4;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).j = arg5;
+        ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).messageId = arg2;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).uid = arg3;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).globalRule = arg4;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$g) self).firewallBlockingStrategy = arg5;
         return;
     }
 }

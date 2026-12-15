@@ -1,0 +1,32 @@
+package lowered.M6;
+
+/** InternalUnderlyingValOfInlineClass.kt (M6.h$a) */
+public final class InternalUnderlyingValOfInlineClass$a {
+    /** Ljava/lang/Object; */
+    public Object boundReceiver;
+
+    /** <init>(Ljava/lang/reflect/Method;Ljava/lang/Object;)V */
+    public static void initialize(Object self, Object unboxMethod, Object boundReceiver) throws Throwable {
+        Object o0 = null, o1 = null;
+        int i1 = 0;
+        o0 = "unboxMethod";
+        api.kotlin.jvm.internal.Intrinsics.f(unboxMethod, o0);
+        o0 = api.n6.q.m();
+        i1 = 0;
+        o1 = null;
+        ((api.M6.InternalUnderlyingValOfInlineClass) self).$init(unboxMethod, o0, o1);
+        ((api.M6.InternalUnderlyingValOfInlineClass$a) self).boundReceiver = boundReceiver;
+        return;
+    }
+
+    /** call([Ljava/lang/Object;)Ljava/lang/Object; */
+    public static Object call(Object self, Object args) throws Throwable {
+        Object o0 = null;
+        o0 = "args";
+        api.kotlin.jvm.internal.Intrinsics.f(args, o0);
+        ((api.M6.InternalUnderlyingValOfInlineClass) self).c(args);
+        o0 = ((api.M6.InternalUnderlyingValOfInlineClass$a) self).boundReceiver;
+        args = ((api.M6.InternalUnderlyingValOfInlineClass) self).b(o0, args);
+        return args;
+    }
+}

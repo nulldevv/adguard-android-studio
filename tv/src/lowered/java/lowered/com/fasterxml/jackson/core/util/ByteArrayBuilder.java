@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.ByteArrayBuilder */
+/** ByteArrayBuilder.java (com.fasterxml.jackson.core.util.ByteArrayBuilder) */
 public final class ByteArrayBuilder {
     public static final int DEFAULT_BLOCK_ARRAY_SIZE = 40;
     public static final int INITIAL_BLOCK_SIZE = 500;

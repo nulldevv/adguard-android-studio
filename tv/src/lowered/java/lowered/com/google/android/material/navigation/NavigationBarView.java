@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.navigation;
 
-/** com.google.android.material.navigation.NavigationBarView */
+/** NavigationBarView.java (com.google.android.material.navigation.NavigationBarView) */
 public abstract class NavigationBarView {
     public static final int LABEL_VISIBILITY_AUTO = -1;
     public static final int LABEL_VISIBILITY_LABELED = 1;

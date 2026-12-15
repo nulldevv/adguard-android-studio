@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompatJellybean */
+/** NotificationCompatJellybean.java (androidx.core.app.NotificationCompatJellybean) */
 public final class NotificationCompatJellybean {
     public static final String EXTRA_ALLOW_GENERATED_REPLIES = "android.support.allowGeneratedReplies";
     public static final String EXTRA_DATA_ONLY_REMOTE_INPUTS = "android.support.dataRemoteInputs";
@@ -152,11 +152,11 @@ public final class NotificationCompatJellybean {
                     o3 = caughtError;
                     block = 9; continue;
                 case 8:
-                    api.io.sentry.android.core.w0.e(o1, o0, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, o3);
                     api.androidx.core.app.NotificationCompatJellybean.sActionsAccessFailed = i2;
                     block = 10; continue;
                 case 9:
-                    api.io.sentry.android.core.w0.e(o1, o0, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o0, o3);
                     api.androidx.core.app.NotificationCompatJellybean.sActionsAccessFailed = i2;
                 case 10:
                     i0 = api.androidx.core.app.NotificationCompatJellybean.sActionsAccessFailed;
@@ -365,7 +365,7 @@ public final class NotificationCompatJellybean {
                     try {
                         oA1 = "NotificationCompat";
                         o2 = "Unable to access notification actions";
-                        api.io.sentry.android.core.w0.e(oA1, o2, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(oA1, o2, arg1);
                         iA0 = 1;
                         api.androidx.core.app.NotificationCompatJellybean.sActionsAccessFailed = iA0;
                     } catch (Throwable error) {
@@ -564,7 +564,7 @@ public final class NotificationCompatJellybean {
                         arg1 = caughtError;
                         o1 = "NotificationCompat";
                         o3 = "Unable to access notification actions";
-                        api.io.sentry.android.core.w0.e(o1, o3, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o3, arg1);
                         iA0 = 1;
                         api.androidx.core.app.NotificationCompatJellybean.sActionsAccessFailed = iA0;
                         bridge.Runtime.unlock(o0);
@@ -745,7 +745,7 @@ public final class NotificationCompatJellybean {
                     try {
                         arg1 = "NotificationCompat";
                         o3 = "Notification.extras field is not of type Bundle";
-                        api.io.sentry.android.core.w0.d(arg1, o3);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, o3);
                         api.androidx.core.app.NotificationCompatJellybean.sExtrasFieldAccessFailed = i1;
                     } catch (caught.api.java.lang.IllegalAccessException error) {
                         caughtError = error;
@@ -830,7 +830,7 @@ public final class NotificationCompatJellybean {
                     try {
                         o3 = "NotificationCompat";
                         o4 = "Unable to access notification extras";
-                        api.io.sentry.android.core.w0.e(o3, o4, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o4, arg1);
                         block = 19; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -840,7 +840,7 @@ public final class NotificationCompatJellybean {
                     try {
                         o3 = "NotificationCompat";
                         o4 = "Unable to access notification extras";
-                        api.io.sentry.android.core.w0.e(o3, o4, arg1);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o4, arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;

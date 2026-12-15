@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.BeanAsArrayBuilderDeserializer */
+/** BeanAsArrayBuilderDeserializer.java (com.fasterxml.jackson.databind.deser.impl.BeanAsArrayBuilderDeserializer) */
 public final class BeanAsArrayBuilderDeserializer {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedMethod; */

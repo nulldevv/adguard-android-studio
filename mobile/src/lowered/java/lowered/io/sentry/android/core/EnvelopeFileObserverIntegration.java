@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.EnvelopeFileObserverIntegration */
+/** EnvelopeFileObserverIntegration.java (io.sentry.android.core.EnvelopeFileObserverIntegration) */
 public abstract class EnvelopeFileObserverIntegration {
     /** Lio/sentry/android/core/c0; */
     public Object e;
@@ -54,28 +54,28 @@ public abstract class EnvelopeFileObserverIntegration {
         for (;;) {
             switch (block) {
                 case 0:
-                    o8 = api.io.sentry.R0.$allocate();
-                    o2 = ((api.io.sentry.q2) arg2).getEnvelopeReader();
-                    o3 = ((api.io.sentry.q2) arg2).getSerializer();
-                    o4 = ((api.io.sentry.q2) arg2).getLogger();
-                    l5 = ((api.io.sentry.q2) arg2).getFlushTimeoutMillis();
-                    i7 = ((api.io.sentry.q2) arg2).getMaxQueueSize();
+                    o8 = api.io.sentry.OutboxSender.$allocate();
+                    o2 = ((api.io.sentry.SentryOptions) arg2).getEnvelopeReader();
+                    o3 = ((api.io.sentry.SentryOptions) arg2).getSerializer();
+                    o4 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    l5 = ((api.io.sentry.SentryOptions) arg2).getFlushTimeoutMillis();
+                    i7 = ((api.io.sentry.SentryOptions) arg2).getMaxQueueSize();
                     o0 = o8;
                     o1 = arg1;
-                    ((api.io.sentry.R0) o0).$init(o1, o2, o3, o4, l5, i7);
-                    arg1 = api.io.sentry.android.core.c0.$allocate();
-                    o3 = ((api.io.sentry.q2) arg2).getLogger();
-                    l4 = ((api.io.sentry.q2) arg2).getFlushTimeoutMillis();
+                    ((api.io.sentry.OutboxSender) o0).$init(o1, o2, o3, o4, l5, i7);
+                    arg1 = api.io.sentry.android.core.EnvelopeFileObserver.$allocate();
+                    o3 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    l4 = ((api.io.sentry.SentryOptions) arg2).getFlushTimeoutMillis();
                     o0 = arg1;
                     o1 = arg3;
                     o2 = o8;
-                    ((api.io.sentry.android.core.c0) o0).$init(o1, o2, o3, l4);
+                    ((api.io.sentry.android.core.EnvelopeFileObserver) o0).$init(o1, o2, o3, l4);
                     ((api.io.sentry.android.core.EnvelopeFileObserverIntegration) self).e = arg1;
                 case 1:
                     try {
                         ((api.android.os.FileObserver) arg1).startWatching();
-                        arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                        arg3 = api.io.sentry.h2.DEBUG;
+                        arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        arg3 = api.io.sentry.SentryLevel.DEBUG;
                         o0 = "EnvelopeFileObserverIntegration installed.";
                         i1 = 0;
                         o1 = null;
@@ -89,8 +89,8 @@ public abstract class EnvelopeFileObserverIntegration {
                     block = 4; continue;
                 case 3:
                     arg1 = caughtError;
-                    arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                    arg3 = api.io.sentry.h2.ERROR;
+                    arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    arg3 = api.io.sentry.SentryLevel.ERROR;
                     o0 = "Failed to initialize EnvelopeFileObserverIntegration.";
                     ((api.io.sentry.ILogger) arg2).b(arg3, o0, arg1);
                 case 4:
@@ -127,7 +127,7 @@ public abstract class EnvelopeFileObserverIntegration {
                     o0 = ((api.io.sentry.android.core.EnvelopeFileObserverIntegration) self).i;
                     if (o0 == null) { block = 5; continue; }
                 case 4:
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     o2 = "EnvelopeFileObserverIntegration removed.";
                     i3 = 0;
                     o3 = null;
@@ -216,16 +216,16 @@ public abstract class EnvelopeFileObserverIntegration {
             switch (block) {
                 case 0:
                     o0 = "Hub is required";
-                    api.io.sentry.util.p.c(arg1, o0);
+                    api.io.sentry.util.Objects.c(arg1, o0);
                     o0 = "SentryOptions is required";
-                    api.io.sentry.util.p.c(arg2, o0);
-                    o0 = ((api.io.sentry.q2) arg2).getLogger();
+                    api.io.sentry.util.Objects.c(arg2, o0);
+                    o0 = ((api.io.sentry.SentryOptions) arg2).getLogger();
                     ((api.io.sentry.android.core.EnvelopeFileObserverIntegration) self).i = o0;
                     o0 = ((api.io.sentry.android.core.EnvelopeFileObserverIntegration) self).n(arg2);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     arg1 = ((api.io.sentry.android.core.EnvelopeFileObserverIntegration) self).i;
-                    arg2 = api.io.sentry.h2.WARNING;
+                    arg2 = api.io.sentry.SentryLevel.WARNING;
                     i0 = 0;
                     o0 = null;
                     o0 = new api.java.lang.Object[i0];
@@ -234,16 +234,16 @@ public abstract class EnvelopeFileObserverIntegration {
                     block = 6; continue;
                 case 2:
                     o1 = ((api.io.sentry.android.core.EnvelopeFileObserverIntegration) self).i;
-                    o2 = api.io.sentry.h2.DEBUG;
+                    o2 = api.io.sentry.SentryLevel.DEBUG;
                     o3 = "Registering EnvelopeFileObserverIntegration for path: %s";
                     o4 = new api.java.lang.Object[] {(api.java.lang.Object) o0};
                     ((api.io.sentry.ILogger) o1).c(o2, o3, o4);
                 case 3:
                     try {
-                        o1 = ((api.io.sentry.q2) arg2).getExecutorService();
+                        o1 = ((api.io.sentry.SentryOptions) arg2).getExecutorService();
                         o2 = api.io.sentry.android.core.d0.$allocate();
                         ((api.io.sentry.android.core.d0) o2).$init(self, arg1, arg2, o0);
-                        ((api.io.sentry.Y) o1).submit(o2);
+                        ((api.io.sentry.ISentryExecutorService) o1).submit(o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -253,7 +253,7 @@ public abstract class EnvelopeFileObserverIntegration {
                 case 5:
                     arg1 = caughtError;
                     arg2 = ((api.io.sentry.android.core.EnvelopeFileObserverIntegration) self).i;
-                    o0 = api.io.sentry.h2.DEBUG;
+                    o0 = api.io.sentry.SentryLevel.DEBUG;
                     o1 = "Failed to start EnvelopeFileObserverIntegration on executor thread.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                 case 6:

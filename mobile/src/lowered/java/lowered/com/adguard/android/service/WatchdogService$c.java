@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service;
 
-/** com.adguard.android.service.WatchdogService$c */
+/** WatchdogService.kt (com.adguard.android.service.WatchdogService$c) */
 public final class WatchdogService$c {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -59,7 +59,7 @@ public final class WatchdogService$c {
         api.com.adguard.android.service.WatchdogService$c.DoNotRestore = o0;
         o0 = api.com.adguard.android.service.WatchdogService$c.$values();
         api.com.adguard.android.service.WatchdogService$c.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.service.WatchdogService$c.$ENTRIES = o0;
         return;
     }

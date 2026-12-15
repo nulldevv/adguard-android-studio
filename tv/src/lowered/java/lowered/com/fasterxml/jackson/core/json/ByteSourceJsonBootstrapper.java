@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.ByteSourceJsonBootstrapper */
+/** ByteSourceJsonBootstrapper.java (com.fasterxml.jackson.core.json.ByteSourceJsonBootstrapper) */
 public final class ByteSourceJsonBootstrapper {
     public static final byte UTF8_BOM_1 = -17;
     public static final byte UTF8_BOM_2 = -69;

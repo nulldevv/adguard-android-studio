@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatSeekBar */
+/** AppCompatSeekBar.java (androidx.appcompat.widget.AppCompatSeekBar) */
 public final class AppCompatSeekBar {
     /** Landroidx/appcompat/widget/AppCompatSeekBarHelper; */
     public Object mAppCompatSeekBarHelper;

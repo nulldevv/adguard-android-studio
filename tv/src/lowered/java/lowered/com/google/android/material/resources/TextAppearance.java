@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.resources;
 
-/** com.google.android.material.resources.TextAppearance */
+/** TextAppearance.java (com.google.android.material.resources.TextAppearance) */
 public final class TextAppearance {
     public static final String TAG = "TextAppearance";
     public static final int TYPEFACE_MONOSPACE = 3;

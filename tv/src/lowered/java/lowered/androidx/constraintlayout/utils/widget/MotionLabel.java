@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.utils.widget;
 
-/** androidx.constraintlayout.utils.widget.MotionLabel */
+/** MotionLabel.java (androidx.constraintlayout.utils.widget.MotionLabel) */
 public final class MotionLabel {
     public static final int MONOSPACE = 3;
     public static final int SANS = 1;

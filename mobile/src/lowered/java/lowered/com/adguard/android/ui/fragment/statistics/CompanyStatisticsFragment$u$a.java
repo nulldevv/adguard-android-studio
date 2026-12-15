@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a */
+/** CompanyStatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) */
 public final class CompanyStatisticsFragment$u$a {
     /** LC5/b; */
     public Object e;
@@ -15,7 +15,7 @@ public final class CompanyStatisticsFragment$u$a {
         ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -23,7 +23,7 @@ public final class CompanyStatisticsFragment$u$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -39,20 +39,20 @@ public final class CompanyStatisticsFragment$u$a {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).e;
-                    o2 = ((api.C5.b) o2).a();
-                    o2 = bridge.Runtime.cast(o2, api.V2.f$f.class);
+                    o2 = ((api.C5.OptionalHolder) o2).a();
+                    o2 = bridge.Runtime.cast(o2, api.V2.CompanyStatisticsViewModel$f.class);
                     if (o2 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o3 = ((api.V2.f$f) o2).g();
+                    o3 = ((api.V2.CompanyStatisticsViewModel$f) o2).g();
                     if (o3 != null) { block = 4; continue; }
                 case 3:
                     return;
                 case 4:
-                    o4 = ((api.V2.f$f) o2).h();
+                    o4 = ((api.V2.CompanyStatisticsViewModel$f) o2).h();
                     if (o4 == null) { block = 6; continue; }
                 case 5:
                     o5 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$h.$allocate();
@@ -65,40 +65,40 @@ public final class CompanyStatisticsFragment$u$a {
                     ((api.java.util.List) o1).add(o4);
                     o4 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$l.$allocate();
                     o7 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).i;
-                    o8 = ((api.V2.f$f) o2).e();
-                    o9 = ((api.V2.f$f) o2).f();
-                    o10 = ((api.V2.f$f) o2).i();
-                    o11 = api.C5.a.$allocate();
+                    o8 = ((api.V2.CompanyStatisticsViewModel$f) o2).e();
+                    o9 = ((api.V2.CompanyStatisticsViewModel$f) o2).f();
+                    o10 = ((api.V2.CompanyStatisticsViewModel$f) o2).i();
+                    o11 = api.C5.Holder.$allocate();
                     o5 = api.java.lang.Boolean.FALSE;
-                    ((api.C5.a) o11).$init(o5);
-                    o12 = api.C5.b.$allocate();
+                    ((api.C5.Holder) o11).$init(o5);
+                    o12 = api.C5.OptionalHolder.$allocate();
                     i13 = 0;
                     o13 = null;
                     i14 = 1;
-                    ((api.C5.b) o12).$init(o13, i14, o13);
+                    ((api.C5.OptionalHolder) o12).$init(o13, i14, o13);
                     o6 = o4;
                     ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$l) o6).$init(o7, o8, o9, o10, o11, o12);
                     ((api.java.util.List) o1).add(o4);
                     o4 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$k.$allocate();
                     o6 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).i;
-                    o7 = ((api.t1.c) o3).e();
+                    o7 = ((api.t1.Company) o3).e();
                     ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$k) o4).$init(o6, o7);
                     ((api.java.util.List) o1).add(o4);
                     o4 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$g.$allocate();
                     o6 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).i;
-                    o7 = ((api.V2.f$f) o2).l();
+                    o7 = ((api.V2.CompanyStatisticsViewModel$f) o2).l();
                     o8 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).j;
                     ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$g) o4).$init(o6, o7, o8);
                     ((api.java.util.List) o1).add(o4);
                     o4 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$f.$allocate();
                     o6 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).i;
-                    o17 = ((api.V2.f$f) o2).c();
-                    o18 = ((api.V2.f$f) o2).d();
-                    o19 = ((api.V2.f$f) o2).i();
-                    o7 = api.C5.a.$allocate();
-                    ((api.C5.a) o7).$init(o5);
-                    o5 = api.C5.b.$allocate();
-                    ((api.C5.b) o5).$init(o13, i14, o13);
+                    o17 = ((api.V2.CompanyStatisticsViewModel$f) o2).c();
+                    o18 = ((api.V2.CompanyStatisticsViewModel$f) o2).d();
+                    o19 = ((api.V2.CompanyStatisticsViewModel$f) o2).i();
+                    o7 = api.C5.Holder.$allocate();
+                    ((api.C5.Holder) o7).$init(o5);
+                    o5 = api.C5.OptionalHolder.$allocate();
+                    ((api.C5.OptionalHolder) o5).$init(o13, i14, o13);
                     o15 = o4;
                     o16 = o6;
                     o20 = o7;
@@ -107,12 +107,12 @@ public final class CompanyStatisticsFragment$u$a {
                     ((api.java.util.List) o1).add(o4);
                     o4 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$q.$allocate();
                     o5 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).i;
-                    o6 = ((api.V2.f$f) o2).j();
+                    o6 = ((api.V2.CompanyStatisticsViewModel$f) o2).j();
                     o7 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o0).j;
                     ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$q) o4).$init(o5, o6, o7);
                     ((api.java.util.List) o1).add(o4);
-                    o4 = ((api.V2.f$f) o2).k();
-                    o4 = api.x3.g.b(o4);
+                    o4 = ((api.V2.CompanyStatisticsViewModel$f) o2).k();
+                    o4 = api.x3.CollectionExtensions.b(o4);
                     o4 = bridge.Runtime.cast(o4, api.java.util.List.class);
                     i5 = 10;
                     if (o4 == null) { block = 13; continue; }
@@ -128,13 +128,13 @@ public final class CompanyStatisticsFragment$u$a {
                     if (i6 == 0) { block = 10; continue; }
                 case 9:
                     o6 = ((api.java.util.Iterator) o4).next();
-                    o6 = bridge.Runtime.cast(o6, api.c1.g.class);
+                    o6 = bridge.Runtime.cast(o6, api.c1.DomainRequestsStatisticsData.class);
                     o13 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$i.$allocate();
-                    o8 = ((api.t1.c) o3).e();
-                    o9 = ((api.c1.g) o6).c();
-                    l10 = ((api.c1.g) o6).a();
-                    l16 = ((api.c1.g) o6).b();
-                    l18 = ((api.c1.g) o6).d();
+                    o8 = ((api.t1.Company) o3).e();
+                    o9 = ((api.c1.DomainRequestsStatisticsData) o6).c();
+                    l10 = ((api.c1.DomainRequestsStatisticsData) o6).a();
+                    l16 = ((api.c1.DomainRequestsStatisticsData) o6).b();
+                    l18 = ((api.c1.DomainRequestsStatisticsData) o6).d();
                     o6 = o13;
                     o7 = o14;
                     o21 = o3;
@@ -160,7 +160,7 @@ public final class CompanyStatisticsFragment$u$a {
                     o4 = o14;
                     o0 = o15;
                     ((api.java.util.List) o1).addAll(o5);
-                    i3 = ((api.V2.f$f) o2).n();
+                    i3 = ((api.V2.CompanyStatisticsViewModel$f) o2).n();
                     if (i3 == 0) { block = 12; continue; }
                 case 11:
                     o3 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$o.$allocate();
@@ -178,12 +178,12 @@ public final class CompanyStatisticsFragment$u$a {
                 case 14:
                     o0 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$p.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o3).i;
-                    o5 = ((api.V2.f$f) o2).b();
+                    o5 = ((api.V2.CompanyStatisticsViewModel$f) o2).b();
                     o6 = ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$u$a) o3).j;
                     ((api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$p) o0).$init(o4, o5, o6);
                     ((api.java.util.List) o1).add(o0);
-                    o0 = ((api.V2.f$f) o2).a();
-                    o0 = api.x3.g.b(o0);
+                    o0 = ((api.V2.CompanyStatisticsViewModel$f) o2).a();
+                    o0 = api.x3.CollectionExtensions.b(o0);
                     o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
                     if (o0 == null) { block = 21; continue; }
                 case 15:
@@ -199,15 +199,15 @@ public final class CompanyStatisticsFragment$u$a {
                     if (i4 == 0) { block = 18; continue; }
                 case 17:
                     o4 = ((api.java.util.Iterator) o0).next();
-                    o4 = bridge.Runtime.cast(o4, api.W2.a.class);
+                    o4 = bridge.Runtime.cast(o4, api.W2.AppStatisticsData.class);
                     o13 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$a.$allocate();
-                    o5 = ((api.W2.a) o4).b();
-                    o6 = ((api.h.d$d) o5).b();
-                    o5 = ((api.W2.a) o4).b();
-                    o7 = ((api.h.d$d) o5).a();
-                    l8 = ((api.W2.a) o4).a();
-                    l10 = ((api.W2.a) o4).d();
-                    l16 = ((api.W2.a) o4).c();
+                    o5 = ((api.W2.AppStatisticsData) o4).b();
+                    o6 = ((api.h.AppsProvider$d) o5).b();
+                    o5 = ((api.W2.AppStatisticsData) o4).b();
+                    o7 = ((api.h.AppsProvider$d) o5).a();
+                    l8 = ((api.W2.AppStatisticsData) o4).a();
+                    l10 = ((api.W2.AppStatisticsData) o4).d();
+                    l16 = ((api.W2.AppStatisticsData) o4).c();
                     o4 = o13;
                     o5 = o14;
                     o18 = o0;
@@ -223,7 +223,7 @@ public final class CompanyStatisticsFragment$u$a {
                 case 18:
                     o0 = o12;
                     ((api.java.util.List) o1).addAll(o0);
-                    i0 = ((api.V2.f$f) o2).m();
+                    i0 = ((api.V2.CompanyStatisticsViewModel$f) o2).m();
                     if (i0 == 0) { block = 20; continue; }
                 case 19:
                     o0 = api.com.adguard.android.ui.fragment.statistics.CompanyStatisticsFragment$n.$allocate();

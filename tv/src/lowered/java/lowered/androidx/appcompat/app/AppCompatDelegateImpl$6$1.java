@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatDelegateImpl$6$1 */
+/** AppCompatDelegateImpl.java (androidx.appcompat.app.AppCompatDelegateImpl$6$1) */
 public final class AppCompatDelegateImpl$6$1 {
     /** Landroidx/appcompat/app/AppCompatDelegateImpl$6; */
     public Object this$1;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.TokenBufferSerializer */
+/** TokenBufferSerializer.java (com.fasterxml.jackson.databind.ser.std.TokenBufferSerializer) */
 public final class TokenBufferSerializer {
 
     /** <init>()V */

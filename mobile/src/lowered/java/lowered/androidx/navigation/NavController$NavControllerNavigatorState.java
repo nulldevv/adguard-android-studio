@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavController$NavControllerNavigatorState */
+/** NavController.kt (androidx.navigation.NavController$NavControllerNavigatorState) */
 public final class NavController$NavControllerNavigatorState {
     /** Landroidx/navigation/Navigator; */
     public Object navigator;
@@ -11,7 +11,7 @@ public final class NavController$NavControllerNavigatorState {
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0 = arg1;
         ((api.androidx.navigation.NavigatorState) self).$init();
         ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).navigator = arg2;
@@ -20,30 +20,30 @@ public final class NavController$NavControllerNavigatorState {
 
     /** access$pop$s261051546(Landroidx/navigation/NavController$NavControllerNavigatorState;Landroidx/navigation/NavBackStackEntry;Z)V */
     public static void access$pop$s261051546(Object arg1, Object arg2, int arg3) throws Throwable {
-        ((api.androidx.navigation.NavigatorState) arg1).$parent$pop(arg2, arg3);
+        ((api.androidx.navigation.NavigatorState) arg1).pop2(arg2, arg3);
         return;
     }
 
     /** addInternal(Landroidx/navigation/NavBackStackEntry;)V */
-    public static void addInternal(Object self, Object arg1) throws Throwable {
+    public static void addInternal(Object self, Object backStackEntry) throws Throwable {
         Object o0 = null;
         o0 = "backStackEntry";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.navigation.NavigatorState) self).$parent$push(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(backStackEntry, o0);
+        ((api.androidx.navigation.NavigatorState) self).push2(backStackEntry);
         return;
     }
 
     /** createBackStackEntry(Landroidx/navigation/NavDestination;Landroid/os/Bundle;)Landroidx/navigation/NavBackStackEntry; */
-    public static Object createBackStackEntry(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createBackStackEntry(Object self, Object destination, Object arguments) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o10 = null;
         int i7 = 0, i8 = 0, i9 = 0, i10 = 0;
         o0 = "destination";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(destination, o0);
         o1 = api.androidx.navigation.NavBackStackEntry.Companion;
         o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
         o2 = ((api.androidx.navigation.NavController) o0).getContext();
         o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-        o5 = ((api.androidx.navigation.NavController) o0).getHostLifecycleState$navigation_runtime_release();
+        o5 = ((api.androidx.navigation.NavController) o0).getHostLifecycleState();
         o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
         o6 = api.androidx.navigation.NavController.access$getViewModel$p(o0);
         i9 = 96;
@@ -53,10 +53,10 @@ public final class NavController$NavControllerNavigatorState {
         o7 = null;
         i8 = 0;
         o8 = null;
-        o3 = arg1;
-        o4 = arg2;
-        arg1 = api.androidx.navigation.NavBackStackEntry$Companion.create$default(o1, o2, o3, o4, o5, o6, o7, o8, i9, o10);
-        return arg1;
+        o3 = destination;
+        o4 = arguments;
+        destination = api.androidx.navigation.NavBackStackEntry$Companion.create$default(o1, o2, o3, o4, o5, o6, o7, o8, i9, o10);
+        return destination;
     }
 
     /** getNavigator()Landroidx/navigation/Navigator; */
@@ -67,7 +67,7 @@ public final class NavController$NavControllerNavigatorState {
     }
 
     /** markTransitionComplete(Landroidx/navigation/NavBackStackEntry;)V */
-    public static void markTransitionComplete(Object self, Object arg1) throws Throwable {
+    public static void markTransitionComplete(Object self, Object entry) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -75,31 +75,31 @@ public final class NavController$NavControllerNavigatorState {
             switch (block) {
                 case 0:
                     o0 = "entry";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(entry, o0);
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o0 = api.androidx.navigation.NavController.access$getEntrySavedState$p(o0);
-                    o0 = ((api.java.util.Map) o0).get(arg1);
+                    o0 = ((api.java.util.Map) o0).get(entry);
                     o1 = api.java.lang.Boolean.TRUE;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
-                    ((api.androidx.navigation.NavigatorState) self).$parent$markTransitionComplete(arg1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
+                    ((api.androidx.navigation.NavigatorState) self).markTransitionComplete2(entry);
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o1 = api.androidx.navigation.NavController.access$getEntrySavedState$p(o1);
-                    ((api.java.util.Map) o1).remove(arg1);
+                    ((api.java.util.Map) o1).remove(entry);
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o1 = api.androidx.navigation.NavController.access$getBackQueue$p(o1);
-                    i1 = ((api.f7.h) o1).contains(arg1);
+                    i1 = ((api.f7.ArrayDeque) o1).contains(entry);
                     if (i1 != 0) { block = 14; continue; }
                 case 1:
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    ((api.androidx.navigation.NavController) o1).unlinkChildFromParent$navigation_runtime_release(arg1);
-                    o1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getLifecycle();
+                    ((api.androidx.navigation.NavController) o1).unlinkChildFromParent(entry);
+                    o1 = ((api.androidx.navigation.NavBackStackEntry) entry).getLifecycle();
                     o1 = ((api.androidx.lifecycle.Lifecycle) o1).getCurrentState();
                     o2 = api.androidx.lifecycle.Lifecycle$State.CREATED;
                     i1 = ((api.androidx.lifecycle.Lifecycle$State) o1).isAtLeast(o2);
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = api.androidx.lifecycle.Lifecycle$State.DESTROYED;
-                    ((api.androidx.navigation.NavBackStackEntry) arg1).setMaxLifecycle(o1);
+                    ((api.androidx.navigation.NavBackStackEntry) entry).setMaxLifecycle(o1);
                 case 3:
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o1 = api.androidx.navigation.NavController.access$getBackQueue$p(o1);
@@ -119,8 +119,8 @@ public final class NavController$NavControllerNavigatorState {
                     o2 = ((api.java.util.Iterator) o1).next();
                     o2 = bridge.Runtime.cast(o2, api.androidx.navigation.NavBackStackEntry.class);
                     o2 = ((api.androidx.navigation.NavBackStackEntry) o2).getId();
-                    o3 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
-                    i2 = api.kotlin.jvm.internal.p.b(o2, o3);
+                    o3 = ((api.androidx.navigation.NavBackStackEntry) entry).getId();
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, o3);
                     if (i2 == 0) { block = 7; continue; }
                 case 9:
                     block = 13; continue;
@@ -131,34 +131,34 @@ public final class NavController$NavControllerNavigatorState {
                     o0 = api.androidx.navigation.NavController.access$getViewModel$p(o0);
                     if (o0 == null) { block = 13; continue; }
                 case 12:
-                    arg1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getId();
-                    ((api.androidx.navigation.NavControllerViewModel) o0).clear(arg1);
+                    entry = ((api.androidx.navigation.NavBackStackEntry) entry).getId();
+                    ((api.androidx.navigation.NavControllerViewModel) o0).clear(entry);
                 case 13:
-                    arg1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    ((api.androidx.navigation.NavController) arg1).updateBackStackLifecycle$navigation_runtime_release();
-                    arg1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    arg1 = api.androidx.navigation.NavController.access$get_visibleEntries$p(arg1);
+                    entry = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
+                    ((api.androidx.navigation.NavController) entry).updateBackStackLifecycle();
+                    entry = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
+                    entry = api.androidx.navigation.NavController.access$get_visibleEntries$p(entry);
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    o0 = ((api.androidx.navigation.NavController) o0).populateVisibleEntries$navigation_runtime_release();
-                    ((api.S8.n) arg1).a(o0);
+                    o0 = ((api.androidx.navigation.NavController) o0).populateVisibleEntries();
+                    ((api.S8.SharedFlow$n) entry).a(o0);
                     block = 16; continue;
                 case 14:
                     iA1 = ((api.androidx.navigation.NavigatorState) self).isNavigating();
                     if (iA1 != 0) { block = 16; continue; }
                 case 15:
-                    arg1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    ((api.androidx.navigation.NavController) arg1).updateBackStackLifecycle$navigation_runtime_release();
-                    arg1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    arg1 = api.androidx.navigation.NavController.access$get_currentBackStack$p(arg1);
+                    entry = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
+                    ((api.androidx.navigation.NavController) entry).updateBackStackLifecycle();
+                    entry = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
+                    entry = api.androidx.navigation.NavController.access$get_currentBackStack$p(entry);
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o0 = api.androidx.navigation.NavController.access$getBackQueue$p(o0);
                     o0 = api.f7.q.b1(o0);
-                    ((api.S8.n) arg1).a(o0);
-                    arg1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    arg1 = api.androidx.navigation.NavController.access$get_visibleEntries$p(arg1);
+                    ((api.S8.SharedFlow$n) entry).a(o0);
+                    entry = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
+                    entry = api.androidx.navigation.NavController.access$get_visibleEntries$p(entry);
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
-                    o0 = ((api.androidx.navigation.NavController) o0).populateVisibleEntries$navigation_runtime_release();
-                    ((api.S8.n) arg1).a(o0);
+                    o0 = ((api.androidx.navigation.NavController) o0).populateVisibleEntries();
+                    ((api.S8.SharedFlow$n) entry).a(o0);
                 case 16:
                     return;
             }
@@ -166,7 +166,7 @@ public final class NavController$NavControllerNavigatorState {
     }
 
     /** pop(Landroidx/navigation/NavBackStackEntry;Z)V */
-    public static void pop(Object self, Object arg1, int arg2) throws Throwable {
+    public static void pop(Object self, Object popUpTo, int saveState) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
@@ -174,36 +174,36 @@ public final class NavController$NavControllerNavigatorState {
             switch (block) {
                 case 0:
                     o0 = "popUpTo";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(popUpTo, o0);
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o0 = api.androidx.navigation.NavController.access$get_navigatorProvider$p(o0);
-                    o1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getDestination();
+                    o1 = ((api.androidx.navigation.NavBackStackEntry) popUpTo).getDestination();
                     o1 = ((api.androidx.navigation.NavDestination) o1).getNavigatorName();
-                    o0 = ((api.androidx.navigation.NavigatorProvider) o0).getNavigator$2(o1);
+                    o0 = ((api.androidx.navigation.NavigatorProvider) o0).getNavigator2(o1);
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).navigator;
-                    i1 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i1 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o0 = api.androidx.navigation.NavController.access$getPopFromBackStackHandler$p(o0);
                     if (o0 == null) { block = 3; continue; }
                 case 2:
-                    ((api.kotlin.jvm.functions.Function1) o0).invoke(arg1);
-                    ((api.androidx.navigation.NavigatorState) self).$parent$pop(arg1, arg2);
+                    ((api.kotlin.jvm.functions.Function1) o0).invoke(popUpTo);
+                    ((api.androidx.navigation.NavigatorState) self).pop2(popUpTo, saveState);
                     block = 5; continue;
                 case 3:
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o1 = api.androidx.navigation.NavController$NavControllerNavigatorState$pop$1.$allocate();
-                    ((api.androidx.navigation.NavController$NavControllerNavigatorState$pop$1) o1).$init(self, arg1, arg2);
-                    ((api.androidx.navigation.NavController) o0).popBackStackFromNavigator$navigation_runtime_release(arg1, o1);
+                    ((api.androidx.navigation.NavController$NavControllerNavigatorState$pop$1) o1).$init(self, popUpTo, saveState);
+                    ((api.androidx.navigation.NavController) o0).popBackStackFromNavigator(popUpTo, o1);
                     block = 5; continue;
                 case 4:
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o1 = api.androidx.navigation.NavController.access$getNavigatorState$p(o1);
                     o0 = ((api.java.util.Map) o1).get(o0);
-                    api.kotlin.jvm.internal.p.d(o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(o0);
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavController$NavControllerNavigatorState.class);
-                    ((api.androidx.navigation.NavController$NavControllerNavigatorState) o0).pop(arg1, arg2);
+                    ((api.androidx.navigation.NavController$NavControllerNavigatorState) o0).pop(popUpTo, saveState);
                 case 5:
                     return;
             }
@@ -211,15 +211,15 @@ public final class NavController$NavControllerNavigatorState {
     }
 
     /** popWithTransition(Landroidx/navigation/NavBackStackEntry;Z)V */
-    public static void popWithTransition(Object self, Object arg1, int arg2) throws Throwable {
+    public static void popWithTransition(Object self, Object popUpTo, int saveState) throws Throwable {
         Object o0 = null, oA2 = null;
         o0 = "popUpTo";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.navigation.NavigatorState) self).$parent$popWithTransition(arg1, arg2);
-        oA2 = api.java.lang.Boolean.valueOf(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(popUpTo, o0);
+        ((api.androidx.navigation.NavigatorState) self).popWithTransition2(popUpTo, saveState);
+        oA2 = api.java.lang.Boolean.valueOf(saveState);
         o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
         o0 = api.androidx.navigation.NavController.access$getEntrySavedState$p(o0);
-        ((api.java.util.Map) o0).put(arg1, oA2);
+        ((api.java.util.Map) o0).put(popUpTo, oA2);
         return;
     }
 
@@ -232,11 +232,11 @@ public final class NavController$NavControllerNavigatorState {
             switch (block) {
                 case 0:
                     o0 = "entry";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.androidx.navigation.NavigatorState) self).$parent$prepareForTransition(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    ((api.androidx.navigation.NavigatorState) self).prepareForTransition2(arg1);
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o0 = api.androidx.navigation.NavController.access$getBackQueue$p(o0);
-                    i0 = ((api.f7.h) o0).contains(arg1);
+                    i0 = ((api.f7.ArrayDeque) o0).contains(arg1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.lifecycle.Lifecycle$State.STARTED;
@@ -252,7 +252,7 @@ public final class NavController$NavControllerNavigatorState {
     }
 
     /** push(Landroidx/navigation/NavBackStackEntry;)V */
-    public static void push(Object self, Object arg1) throws Throwable {
+    public static void push(Object self, Object backStackEntry) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
@@ -260,35 +260,35 @@ public final class NavController$NavControllerNavigatorState {
             switch (block) {
                 case 0:
                     o0 = "backStackEntry";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(backStackEntry, o0);
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o0 = api.androidx.navigation.NavController.access$get_navigatorProvider$p(o0);
-                    o1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getDestination();
+                    o1 = ((api.androidx.navigation.NavBackStackEntry) backStackEntry).getDestination();
                     o1 = ((api.androidx.navigation.NavDestination) o1).getNavigatorName();
-                    o0 = ((api.androidx.navigation.NavigatorProvider) o0).getNavigator$2(o1);
+                    o0 = ((api.androidx.navigation.NavigatorProvider) o0).getNavigator2(o1);
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).navigator;
-                    i1 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i1 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
                     o0 = api.androidx.navigation.NavController.access$getAddToBackStackHandler$p(o0);
                     if (o0 == null) { block = 3; continue; }
                 case 2:
-                    ((api.kotlin.jvm.functions.Function1) o0).invoke(arg1);
-                    ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).addInternal(arg1);
+                    ((api.kotlin.jvm.functions.Function1) o0).invoke(backStackEntry);
+                    ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).addInternal(backStackEntry);
                     block = 6; continue;
                 case 3:
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "Ignoring add of destination ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    arg1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getDestination();
-                    ((api.java.lang.StringBuilder) o0).append$2(arg1);
-                    arg1 = " outside of the call to navigate(). ";
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o0).$toString();
+                    backStackEntry = ((api.androidx.navigation.NavBackStackEntry) backStackEntry).getDestination();
+                    ((api.java.lang.StringBuilder) o0).append$2(backStackEntry);
+                    backStackEntry = " outside of the call to navigate(). ";
+                    ((api.java.lang.StringBuilder) o0).append(backStackEntry);
+                    backStackEntry = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "NavController";
-                    api.android.util.Log.i(o0, arg1);
+                    api.android.util.Log.i(o0, backStackEntry);
                     block = 6; continue;
                 case 4:
                     o1 = ((api.androidx.navigation.NavController$NavControllerNavigatorState) self).this$0;
@@ -297,7 +297,7 @@ public final class NavController$NavControllerNavigatorState {
                     if (o0 == null) { block = 7; continue; }
                 case 5:
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavController$NavControllerNavigatorState.class);
-                    ((api.androidx.navigation.NavController$NavControllerNavigatorState) o0).push(arg1);
+                    ((api.androidx.navigation.NavController$NavControllerNavigatorState) o0).push(backStackEntry);
                 case 6:
                     return;
                 case 7:
@@ -305,15 +305,15 @@ public final class NavController$NavControllerNavigatorState {
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "NavigatorBackStack for ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    arg1 = ((api.androidx.navigation.NavBackStackEntry) arg1).getDestination();
-                    arg1 = ((api.androidx.navigation.NavDestination) arg1).getNavigatorName();
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = " should already be created";
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o0).$toString();
+                    backStackEntry = ((api.androidx.navigation.NavBackStackEntry) backStackEntry).getDestination();
+                    backStackEntry = ((api.androidx.navigation.NavDestination) backStackEntry).getNavigatorName();
+                    ((api.java.lang.StringBuilder) o0).append(backStackEntry);
+                    backStackEntry = " should already be created";
+                    ((api.java.lang.StringBuilder) o0).append(backStackEntry);
+                    backStackEntry = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = api.java.lang.IllegalStateException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalStateException) o0).$init(arg1);
+                    backStackEntry = ((api.java.lang.Object) backStackEntry).$toString();
+                    ((api.java.lang.IllegalStateException) o0).$init(backStackEntry);
                     throw (Throwable) o0;
             }
         }

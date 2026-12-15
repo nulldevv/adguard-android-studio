@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.ViewKt */
+/** View.kt (androidx.core.view.ViewKt) */
 public final class ViewKt {
 
     /** a(LB6/a;)V */
@@ -422,12 +422,12 @@ public final class ViewKt {
 
     /** postOnAnimationDelayed$lambda$1(LB6/a;)V */
     public static void postOnAnimationDelayed$lambda$1(Object arg1) throws Throwable {
-        ((api.B6.a) arg1).invoke();
+        ((api.B6.Functions$a) arg1).invoke();
         return;
     }
 
     /** setGone(Landroid/view/View;Z)V */
-    public static void setGone(Object arg1, int arg2) throws Throwable {
+    public static void setIsGone(Object arg1, int arg2) throws Throwable {
         Object oA1 = null;
         int block = 0;
         for (;;) {
@@ -448,7 +448,7 @@ public final class ViewKt {
     }
 
     /** setInvisible(Landroid/view/View;Z)V */
-    public static void setInvisible(Object arg1, int arg2) throws Throwable {
+    public static void setIsInvisible(Object arg1, int arg2) throws Throwable {
         Object oA1 = null;
         int block = 0;
         for (;;) {
@@ -475,7 +475,7 @@ public final class ViewKt {
     }
 
     /** setVisible(Landroid/view/View;Z)V */
-    public static void setVisible(Object arg1, int arg2) throws Throwable {
+    public static void setIsVisible(Object arg1, int arg2) throws Throwable {
         Object oA1 = null;
         int block = 0;
         for (;;) {
@@ -518,13 +518,13 @@ public final class ViewKt {
     }
 
     /** updateLayoutParamsTyped(Landroid/view/View;Lkotlin/jvm/functions/Function1;)V */
-    public static void updateLayoutParamsTyped(Object arg1, Object arg2) throws Throwable {
+    public static void updateLayoutParams2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o2 = null;
         int i1 = 0;
         o0 = ((api.android.view.View) arg1).getLayoutParams();
         i1 = 1;
         o2 = "T";
-        api.kotlin.jvm.internal.p.l(i1, o2);
+        api.kotlin.jvm.internal.Intrinsics.l(i1, o2);
         ((api.kotlin.jvm.functions.Function1) arg2).invoke(o0);
         ((api.android.view.View) arg1).setLayoutParams(o0);
         return;

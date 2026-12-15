@@ -1,25 +1,25 @@
 package lowered.kotlinx.datetime.internal.format.formatter;
 
-/** kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure */
+/** FormatterOperation.kt (kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure) */
 public final class ConstantStringFormatterStructure {
     public String string;
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object string) throws Throwable {
         Object o0 = null;
         o0 = "string";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(string, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure) self).string = arg1;
+        ((api.kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure) self).string = string;
         return;
     }
 
     /** format(Ljava/lang/Object;Ljava/lang/Appendable;Z)V */
-    public static void format(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
-        arg1 = "builder";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
-        arg1 = ((api.kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure) self).string;
-        ((api.java.lang.Appendable) arg2).append(arg1);
+    public static void format(Object self, Object obj, Object builder, int minusNotRequired) throws Throwable {
+        obj = "builder";
+        api.kotlin.jvm.internal.Intrinsics.f(builder, obj);
+        obj = ((api.kotlinx.datetime.internal.format.formatter.ConstantStringFormatterStructure) self).string;
+        ((api.java.lang.Appendable) builder).append(obj);
         return;
     }
 }

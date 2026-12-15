@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.utils;
 
-/** androidx.constraintlayout.motion.utils.ViewTimeCycle */
+/** ViewTimeCycle.java (androidx.constraintlayout.motion.utils.ViewTimeCycle) */
 public abstract class ViewTimeCycle {
     public static final String TAG = "ViewTimeCycle";
 

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.carousel;
 
-/** com.google.android.material.carousel.CarouselLayoutManager */
+/** CarouselLayoutManager.java (com.google.android.material.carousel.CarouselLayoutManager) */
 public final class CarouselLayoutManager {
     public static final String TAG = "CarouselLayoutManager";
     /** Lcom/google/android/material/carousel/CarouselStrategy; */

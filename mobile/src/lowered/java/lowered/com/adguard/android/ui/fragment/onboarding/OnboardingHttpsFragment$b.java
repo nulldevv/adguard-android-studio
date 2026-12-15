@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingHttpsFragment$b */
+/** OnboardingHttpsFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingHttpsFragment$b) */
 public final class OnboardingHttpsFragment$b {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingHttpsFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class OnboardingHttpsFragment$b {
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingHttpsFragment$b) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class OnboardingHttpsFragment$b {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingHttpsFragment$b) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -32,8 +32,8 @@ public final class OnboardingHttpsFragment$b {
             switch (block) {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingHttpsFragment$b) self).e;
-                    o0 = ((api.U1.a) o0).H();
-                    o0 = ((api.com.adguard.android.ui.viewmodel.onboarding.a) o0).w();
+                    o0 = ((api.U1.AnimationOnboardingFragment) o0).getSharedVm();
+                    o0 = ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) o0).getStrategy();
                     o1 = api.com.adguard.android.ui.fragment.onboarding.OnboardingHttpsFragment$b$a.a;
                     i0 = ((api.java.lang.Enum) o0).ordinal();
                     i0 = ((int[]) o1)[i0];
@@ -45,11 +45,11 @@ public final class OnboardingHttpsFragment$b {
                     i2 = 2;
                     i3 = 0;
                     o3 = null;
-                    api.Z4.k.p(o0, i1, o3, i2, o3);
+                    api.Z4.NavigationFragment.p(o0, i1, o3, i2, o3);
                     block = 3; continue;
                 case 2:
                     o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingHttpsFragment$b) self).e;
-                    ((api.U1.a) o0).D();
+                    ((api.U1.AnimationOnboardingFragment) o0).D();
                 case 3:
                     return;
             }

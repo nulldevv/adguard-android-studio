@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.MultiSelectListPreference */
+/** MultiSelectListPreference.java (androidx.preference.MultiSelectListPreference) */
 public final class MultiSelectListPreference {
     /** [Ljava/lang/CharSequence; */
     public Object[] mEntries;

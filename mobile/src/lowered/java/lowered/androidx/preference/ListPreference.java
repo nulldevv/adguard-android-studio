@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.ListPreference */
+/** ListPreference.java (androidx.preference.ListPreference) */
 public final class ListPreference {
     public static final String TAG = "ListPreference";
     /** [Ljava/lang/CharSequence; */
@@ -200,7 +200,7 @@ public final class ListPreference {
                 case 8:
                     o1 = "ListPreference";
                     o2 = "Setting a summary with a String formatting marker is no longer supported. You should use a SummaryProvider instead.";
-                    api.io.sentry.android.core.w0.f(o1, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o2);
                     return o0;
             }
         }

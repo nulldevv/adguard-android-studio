@@ -1,55 +1,55 @@
 package lowered.androidx.room;
 
-/** androidx.room.InvalidationTracker$Observer */
+/** InvalidationTracker.kt (androidx.room.InvalidationTracker$Observer) */
 public abstract class InvalidationTracker$Observer {
     /** [Ljava/lang/String; */
     public String[] tables;
 
     /** onInvalidated(Ljava/util/Set;)V */
-    public abstract void onInvalidated(Object arg1);
+    public abstract void onInvalidated(Object tables);
 
     /** <init>(Ljava/lang/String;[Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object firstTable, Object rest) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         o0 = "firstTable";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(firstTable, o0);
         o0 = "rest";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(rest, o0);
         o0 = api.f7.q.c();
-        api.f7.q.D(o0, arg2);
-        ((api.java.util.List) o0).add(arg1);
-        arg1 = api.f7.q.a(o0);
+        api.f7.q.D(o0, rest);
+        ((api.java.util.List) o0).add(firstTable);
+        firstTable = api.f7.q.a(o0);
         iA2 = 0;
-        arg2 = null;
-        arg2 = new api.java.lang.String[iA2];
-        arg1 = ((api.java.util.Collection) arg1).toArray(arg2);
-        arg2 = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
-        api.kotlin.jvm.internal.p.e(arg1, arg2);
-        arg1 = bridge.Runtime.cast(arg1, api.java.lang.String[].class);
-        ((api.androidx.room.InvalidationTracker$Observer) self).$init(arg1);
+        rest = null;
+        rest = new api.java.lang.String[iA2];
+        firstTable = ((api.java.util.Collection) firstTable).toArray(rest);
+        rest = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
+        api.kotlin.jvm.internal.Intrinsics.e(firstTable, rest);
+        firstTable = bridge.Runtime.cast(firstTable, api.java.lang.String[].class);
+        ((api.androidx.room.InvalidationTracker$Observer) self).$init(firstTable);
         return;
     }
 
     /** <init>([Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object tables) throws Throwable {
         Object o0 = null;
         o0 = "tables";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(tables, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.InvalidationTracker$Observer) self).tables = arg1;
+        ((api.androidx.room.InvalidationTracker$Observer) self).tables = tables;
         return;
     }
 
     /** getTables$room_runtime_release()[Ljava/lang/String; */
-    public static Object getTables$room_runtime_release(Object self) throws Throwable {
+    public static Object getTables(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.room.InvalidationTracker$Observer) self).tables;
         return o0;
     }
 
     /** isRemote$room_runtime_release()Z */
-    public static int isRemote$room_runtime_release(Object self) throws Throwable {
+    public static int isRemote(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         i0 = 0;

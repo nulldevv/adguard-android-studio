@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.DiffUtil$DiffResult */
+/** DiffUtil.java (androidx.recyclerview.widget.DiffUtil$DiffResult) */
 public final class DiffUtil$DiffResult {
     public static final int FLAG_CHANGED = 2;
     public static final int FLAG_IGNORE = 16;

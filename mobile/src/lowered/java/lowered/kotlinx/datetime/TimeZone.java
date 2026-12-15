@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.TimeZone */
+/** TimeZoneJvm.kt (kotlinx.datetime.TimeZone) */
 public final class TimeZone {
     /** Lkotlinx/datetime/TimeZone$Companion; */
     public static Object Companion;
@@ -21,7 +21,7 @@ public final class TimeZone {
         o0 = api.kotlinx.datetime.UtcOffset.$allocate();
         o1 = api.java.time.ZoneOffset.UTC;
         o2 = "UTC";
-        api.kotlin.jvm.internal.p.f(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
         ((api.kotlinx.datetime.UtcOffset) o0).$init(o1);
         o0 = api.kotlinx.datetime.UtcOffsetKt.asTimeZone(o0);
         api.kotlinx.datetime.TimeZone.UTC = o0;
@@ -29,12 +29,12 @@ public final class TimeZone {
     }
 
     /** <init>(Ljava/time/ZoneId;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object zoneId) throws Throwable {
         Object o0 = null;
         o0 = "zoneId";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(zoneId, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.TimeZone) self).zoneId = arg1;
+        ((api.kotlinx.datetime.TimeZone) self).zoneId = zoneId;
         return;
     }
 
@@ -46,28 +46,28 @@ public final class TimeZone {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self == arg1) { block = 5; continue; }
+                    if (self == other) { block = 5; continue; }
                 case 1:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.TimeZone ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.TimeZone ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.TimeZone) self).zoneId;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.TimeZone.class);
-                    arg1 = ((api.kotlinx.datetime.TimeZone) arg1).zoneId;
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.TimeZone.class);
+                    other = ((api.kotlinx.datetime.TimeZone) other).zoneId;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                     block = 6; continue;
                 case 5:
                     iA1 = 1;
@@ -83,12 +83,12 @@ public final class TimeZone {
         o0 = ((api.kotlinx.datetime.TimeZone) self).zoneId;
         o0 = ((api.java.time.ZoneId) o0).getId();
         o1 = "getId(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 
     /** getZoneId$kotlinx_datetime()Ljava/time/ZoneId; */
-    public static Object getZoneId$kotlinx_datetime(Object self) throws Throwable {
+    public static Object getZoneId(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.kotlinx.datetime.TimeZone) self).zoneId;
         return o0;
@@ -107,7 +107,7 @@ public final class TimeZone {
     public static Object toInstant(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = api.kotlinx.datetime.TimeZoneKt.toInstant(arg1, self);
         return arg1;
     }
@@ -116,7 +116,7 @@ public final class TimeZone {
     public static Object toLocalDateTime(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = api.kotlinx.datetime.TimeZoneKt.toLocalDateTime(arg1, self);
         return arg1;
     }
@@ -127,7 +127,7 @@ public final class TimeZone {
         o0 = ((api.kotlinx.datetime.TimeZone) self).zoneId;
         o0 = ((api.java.time.ZoneId) o0).$toString();
         o1 = "toString(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         return o0;
     }
 }

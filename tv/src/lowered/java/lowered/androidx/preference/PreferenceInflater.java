@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.PreferenceInflater */
+/** PreferenceInflater.java (androidx.preference.PreferenceInflater) */
 public final class PreferenceInflater {
     /** Ljava/util/HashMap; */
     public static Object CONSTRUCTOR_MAP;

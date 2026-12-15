@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.ReadableObjectId */
+/** ReadableObjectId.java (com.fasterxml.jackson.databind.deser.impl.ReadableObjectId) */
 public final class ReadableObjectId {
     /** Ljava/lang/Object; */
     public Object _item;

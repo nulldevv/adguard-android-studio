@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.DefaultPrettyPrinter */
+/** DefaultPrettyPrinter.java (com.fasterxml.jackson.core.util.DefaultPrettyPrinter) */
 public final class DefaultPrettyPrinter {
     /** Lcom/fasterxml/jackson/core/io/SerializedString; */
     public static Object DEFAULT_ROOT_VALUE_SEPARATOR;

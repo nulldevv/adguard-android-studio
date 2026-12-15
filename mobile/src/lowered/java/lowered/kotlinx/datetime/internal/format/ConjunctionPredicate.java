@@ -1,22 +1,22 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.ConjunctionPredicate */
+/** Predicate.kt (kotlinx.datetime.internal.format.ConjunctionPredicate) */
 public final class ConjunctionPredicate {
     /** Ljava/util/List; */
     public Object predicates;
 
     /** <init>(Ljava/util/List;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object predicates) throws Throwable {
         Object o0 = null;
         o0 = "predicates";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(predicates, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.internal.format.ConjunctionPredicate) self).predicates = arg1;
+        ((api.kotlinx.datetime.internal.format.ConjunctionPredicate) self).predicates = predicates;
         return;
     }
 
     /** test(Ljava/lang/Object;)Z */
-    public static int test(Object self, Object arg1) throws Throwable {
+    public static int test(Object self, Object value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -40,7 +40,7 @@ public final class ConjunctionPredicate {
                 case 5:
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.kotlinx.datetime.internal.format.Predicate.class);
-                    i1 = ((api.kotlinx.datetime.internal.format.Predicate) o1).test(arg1);
+                    i1 = ((api.kotlinx.datetime.internal.format.Predicate) o1).test(value);
                     if (i1 != 0) { block = 4; continue; }
                 case 6:
                     i2 = 0;

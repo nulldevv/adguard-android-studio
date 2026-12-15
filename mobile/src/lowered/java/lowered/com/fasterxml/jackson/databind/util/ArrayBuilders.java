@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.ArrayBuilders */
+/** ArrayBuilders.java (com.fasterxml.jackson.databind.util.ArrayBuilders) */
 public final class ArrayBuilders {
     /** Lcom/fasterxml/jackson/databind/util/ArrayBuilders$BooleanBuilder; */
     public Object _booleanBuilder;

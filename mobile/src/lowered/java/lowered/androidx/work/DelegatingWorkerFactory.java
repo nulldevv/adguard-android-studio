@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.DelegatingWorkerFactory */
+/** DelegatingWorkerFactory.java (androidx.work.DelegatingWorkerFactory) */
 public final class DelegatingWorkerFactory {
     public static String TAG;
     /** Ljava/util/List; */

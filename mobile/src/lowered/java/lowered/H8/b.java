@@ -1,6 +1,6 @@
 package lowered.H8;
 
-/** H8.b */
+/** modifierChecks.kt (H8.b) */
 public abstract class b {
 
     /** b()Ljava/util/List; */
@@ -21,7 +21,7 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.H8.b) self).b();
                     o0 = ((api.java.util.List) o0).iterator();
                 case 1:

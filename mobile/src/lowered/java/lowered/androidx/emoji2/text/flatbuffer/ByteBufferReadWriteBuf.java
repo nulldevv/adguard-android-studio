@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text.flatbuffer;
 
-/** androidx.emoji2.text.flatbuffer.ByteBufferReadWriteBuf */
+/** ByteBufferReadWriteBuf.java (androidx.emoji2.text.flatbuffer.ByteBufferReadWriteBuf) */
 public final class ByteBufferReadWriteBuf {
     /** Ljava/nio/ByteBuffer; */
     public Object buffer;

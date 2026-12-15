@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$c$a */
+/** QuickActionsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$c$a) */
 public final class QuickActionsFragment$e$a$a$c$a {
     /** Lcom/adguard/android/ui/fragment/protection/firewall/QuickActionsFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class QuickActionsFragment$e$a$a$c$a {
         ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$c$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class QuickActionsFragment$e$a$a$c$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$c$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -38,13 +38,13 @@ public final class QuickActionsFragment$e$a$a$c$a {
         ((api.android.os.Bundle) o3).$init();
         o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$c$a) self).i;
         o5 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$c$a) self).e;
-        o4 = ((api.I2.W$f) o4).a();
-        i4 = ((api.H.C) o4).b();
+        o4 = ((api.I2.QuickActionsViewModel$f) o4).getActivity();
+        i4 = ((api.H.NetworkActivityEvent) o4).b();
         o6 = "uid";
         ((api.android.os.BaseBundle) o3).putInt(o6, i4);
         o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment) o5).T();
-        api.x3.c.i(o3, o4);
-        o4 = api.e7.E.a;
+        api.x3.BundleExtensions.i(o3, o4);
+        o4 = api.e7.Unit.a;
         api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment.L(o0, o1, i2, o3);
         return;
     }

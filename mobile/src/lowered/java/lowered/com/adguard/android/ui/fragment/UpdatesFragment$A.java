@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$A */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$A) */
 public final class UpdatesFragment$A {
     /** Landroid/view/View; */
     public Object e;
@@ -13,7 +13,7 @@ public final class UpdatesFragment$A {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$A) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$A) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -27,13 +27,13 @@ public final class UpdatesFragment$A {
     public static void c(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
         int iA0 = 0, iA1 = 0;
         arg5 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg5);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg5);
         arg5 = "$rootView";
-        api.kotlin.jvm.internal.p.g(arg2, arg5);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg5);
         arg5 = "$it";
-        api.kotlin.jvm.internal.p.g(arg3, arg5);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg5);
         arg5 = "$summary";
-        api.kotlin.jvm.internal.p.g(arg4, arg5);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, arg5);
         api.com.adguard.android.ui.fragment.UpdatesFragment.D(arg1, arg2);
         iA1 = api.com.adguard.android.ui.fragment.UpdatesFragment.R(arg1);
         iA1 = iA1 ^ 1;
@@ -42,7 +42,7 @@ public final class UpdatesFragment$A {
         arg1 = api.java.lang.Boolean.valueOf(iA0);
         arg1 = ((api.kotlin.jvm.functions.Function1) arg4).invoke(arg1);
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.CharSequence.class);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg3).setMiddleSummary$2(arg1);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg3).setMiddleSummary2(arg1);
         return;
     }
 
@@ -55,7 +55,7 @@ public final class UpdatesFragment$A {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$A) self).e;
                     i1 = (o0 instanceof api.android.view.ViewGroup ? 1 : 0);
                     i2 = 0;
@@ -75,19 +75,19 @@ public final class UpdatesFragment$A {
                     api.com.adguard.android.ui.fragment.UpdatesFragment.D(o1, o0);
                     o1 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$A) self).i;
                     o1 = api.com.adguard.android.ui.fragment.UpdatesFragment.U(o1);
-                    o1 = ((api.I2.d0) o1).u();
+                    o1 = ((api.I2.UpdatesViewModel) o1).getExtensionsLiveData();
                     o1 = ((api.androidx.lifecycle.LiveData) o1).getValue();
-                    i3 = (o1 instanceof api.I2.d0$e$a ? 1 : 0);
+                    i3 = (o1 instanceof api.I2.UpdatesViewModel$e$a ? 1 : 0);
                     if (i3 == 0) { block = 7; continue; }
                 case 6:
-                    o1 = bridge.Runtime.cast(o1, api.I2.d0$e$a.class);
+                    o1 = bridge.Runtime.cast(o1, api.I2.UpdatesViewModel$e$a.class);
                     block = 8; continue;
                 case 7:
                     o1 = o2;
                 case 8:
                     if (o1 == null) { block = 12; continue; }
                 case 9:
-                    o1 = ((api.I2.d0$e$a) o1).a();
+                    o1 = ((api.I2.UpdatesViewModel$e$a) o1).a();
                     if (o1 != null) { block = 11; continue; }
                 case 10:
                     block = 12; continue;
@@ -100,14 +100,14 @@ public final class UpdatesFragment$A {
                     o1 = api.java.lang.Boolean.valueOf(i1);
                     o1 = ((api.kotlin.jvm.functions.Function1) o3).invoke(o1);
                     o1 = bridge.Runtime.cast(o1, api.java.lang.CharSequence.class);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setMiddleSummary$2(o1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setMiddleSummary2(o1);
                     i1 = api.e.e.c1;
                     i4 = 0;
                     o4 = null;
                     i5 = 2;
-                    api.p5.l$a.a(arg1, i1, i4, i5, o2);
+                    api.p5.StartImage$a.a(arg1, i1, i4, i5, o2);
                     i1 = api.e.e.b3;
-                    api.p5.d$a.a(arg1, i1, i4, i5, o2);
+                    api.p5.EndImage$a.a(arg1, i1, i4, i5, o2);
                     o1 = api.com.adguard.android.ui.fragment.UpdatesFragment$A$a.$allocate();
                     o2 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$A) self).i;
                     ((api.com.adguard.android.ui.fragment.UpdatesFragment$A$a) o1).$init(o2);
@@ -126,7 +126,7 @@ public final class UpdatesFragment$A {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$A) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

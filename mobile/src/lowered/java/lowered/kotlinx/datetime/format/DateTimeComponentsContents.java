@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.DateTimeComponentsContents */
+/** DateTimeComponents.kt (kotlinx.datetime.format.DateTimeComponentsContents) */
 public final class DateTimeComponentsContents {
     /** Lkotlinx/datetime/format/IncompleteLocalDate; */
     public Object date;
@@ -31,19 +31,19 @@ public final class DateTimeComponentsContents {
     }
 
     /** <init>(Lkotlinx/datetime/format/IncompleteLocalDate;Lkotlinx/datetime/format/IncompleteLocalTime;Lkotlinx/datetime/format/IncompleteUtcOffset;Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize$2(Object self, Object date, Object time, Object offset, Object timeZoneId) throws Throwable {
         Object o0 = null;
         o0 = "date";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(date, o0);
         o0 = "time";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(time, o0);
         o0 = "offset";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(offset, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).date = arg1;
-        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).time = arg2;
-        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).offset = arg3;
-        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).timeZoneId = arg4;
+        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).date = date;
+        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).time = time;
+        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).offset = offset;
+        ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).timeZoneId = timeZoneId;
         return;
     }
 
@@ -135,7 +135,7 @@ public final class DateTimeComponentsContents {
     }
 
     /** copy()Lkotlinx/datetime/format/DateTimeComponentsContents; */
-    public static Object copy$2(Object self) throws Throwable {
+    public static Object copy2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         o0 = api.kotlinx.datetime.format.DateTimeComponentsContents.$allocate();
         o1 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).date;
@@ -150,42 +150,42 @@ public final class DateTimeComponentsContents {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.DateTimeComponentsContents ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.DateTimeComponentsContents ? 1 : 0);
                     if (i0 == 0) { block = 6; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.DateTimeComponentsContents.class);
-                    o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) arg1).date;
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.DateTimeComponentsContents.class);
+                    o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) other).date;
                     o1 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).date;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 6; continue; }
                 case 2:
-                    o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) arg1).time;
+                    o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) other).time;
                     o1 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).time;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 6; continue; }
                 case 3:
-                    o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) arg1).offset;
+                    o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) other).offset;
                     o1 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).offset;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 6; continue; }
                 case 4:
-                    arg1 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) arg1).timeZoneId;
+                    other = ((api.kotlinx.datetime.format.DateTimeComponentsContents) other).timeZoneId;
                     o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).timeZoneId;
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(other, o0);
                     if (iA1 == 0) { block = 6; continue; }
                 case 5:
                     iA1 = 1;
                     block = 7; continue;
                 case 6:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 7:
                     return iA1;
             }
@@ -468,10 +468,10 @@ public final class DateTimeComponentsContents {
     }
 
     /** setNegative(Ljava/lang/Boolean;)V */
-    public static void setNegative(Object self, Object arg1) throws Throwable {
+    public static void setIsNegative(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.kotlinx.datetime.format.DateTimeComponentsContents) self).offset;
-        ((api.kotlinx.datetime.format.IncompleteUtcOffset) o0).setNegative(arg1);
+        ((api.kotlinx.datetime.format.IncompleteUtcOffset) o0).setIsNegative(arg1);
         return;
     }
 

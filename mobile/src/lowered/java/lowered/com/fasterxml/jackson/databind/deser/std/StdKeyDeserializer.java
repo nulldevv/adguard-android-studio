@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.StdKeyDeserializer */
+/** StdKeyDeserializer.java (com.fasterxml.jackson.databind.deser.std.StdKeyDeserializer) */
 public final class StdKeyDeserializer {
     public static final int TYPE_BOOLEAN = 1;
     public static final int TYPE_BYTE = 2;

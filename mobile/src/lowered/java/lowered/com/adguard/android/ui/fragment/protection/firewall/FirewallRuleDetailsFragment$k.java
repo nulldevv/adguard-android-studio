@@ -1,11 +1,11 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k */
+/** FirewallRuleDetailsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) */
 public final class FirewallRuleDetailsFragment$k {
-    public String i;
-    public String j;
+    public String packageName;
+    public String appName;
     /** LX4/a; */
-    public Object k;
+    public Object colorStrategy;
     /** Lcom/adguard/android/ui/fragment/protection/firewall/FirewallRuleDetailsFragment; */
     public Object l;
 
@@ -18,11 +18,11 @@ public final class FirewallRuleDetailsFragment$k {
             switch (block) {
                 case 0:
                     o0 = "packageName";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
                     o0 = "appName";
-                    api.kotlin.jvm.internal.p.g(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
                     o0 = "colorStrategy";
-                    api.kotlin.jvm.internal.p.g(arg6, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg6, o0);
                     ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) self).l = arg1;
                     i3 = api.e.g.A3;
                     if (arg3 == null) { block = 3; continue; }
@@ -42,9 +42,9 @@ public final class FirewallRuleDetailsFragment$k {
                     o2 = arg1;
                     i4 = arg2;
                     ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$j) o1).$init(o2, i3, i4, o5, o6);
-                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) self).i = arg4;
-                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) self).j = arg5;
-                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) self).k = arg6;
+                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) self).packageName = arg4;
+                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) self).appName = arg5;
+                    ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$k) self).colorStrategy = arg6;
                     return;
             }
         }

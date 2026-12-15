@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.YoutubeActivity$a */
+/** YoutubeActivity.kt (com.adguard.android.ui.activity.YoutubeActivity$a) */
 public final class YoutubeActivity$a {
     /** Lcom/adguard/android/ui/activity/YoutubeActivity; */
     public Object e;
@@ -11,7 +11,7 @@ public final class YoutubeActivity$a {
         ((api.com.adguard.android.ui.activity.YoutubeActivity$a) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,13 +19,13 @@ public final class YoutubeActivity$a {
     public static Object a(Object self) throws Throwable {
         Object o0 = null, o2 = null, o3 = null;
         int i1 = 0, i3 = 0;
-        o0 = api.g3.d$d.$allocate();
+        o0 = api.g3.BaseYoutubeActivity$d.$allocate();
         i1 = api.e.e.X0;
         o2 = api.com.adguard.android.ui.activity.YoutubeActivity$a$a.$allocate();
         o3 = ((api.com.adguard.android.ui.activity.YoutubeActivity$a) self).e;
         ((api.com.adguard.android.ui.activity.YoutubeActivity$a$a) o2).$init(o3);
         i3 = 1;
-        ((api.g3.d$d) o0).$init(i1, o2, i3);
+        ((api.g3.BaseYoutubeActivity$d) o0).$init(i1, o2, i3);
         return o0;
     }
 

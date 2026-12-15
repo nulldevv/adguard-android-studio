@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b */
+/** AutomaticDnsFragment.kt (com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) */
 public final class AutomaticDnsFragment$b {
     /** Lcom/adguard/android/ui/fragment/protection/dns/AutomaticDnsFragment; */
     public Object e;
@@ -28,7 +28,7 @@ public final class AutomaticDnsFragment$b {
         ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) self).m = arg6;
         ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) self).n = arg7;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -47,9 +47,9 @@ public final class AutomaticDnsFragment$b {
     /** d(Lcom/adguard/android/ui/fragment/protection/dns/AutomaticDnsFragment;Landroid/view/View;)V */
     public static void d(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         arg1 = api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment.C(arg1);
-        ((api.L2.a) arg1).r();
+        ((api.L2.AutomaticDnsViewModel) arg1).r();
         return;
     }
 
@@ -57,12 +57,12 @@ public final class AutomaticDnsFragment$b {
     public static void e(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "$configuration";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        o0 = ((api.L2.a$d) arg2).g();
-        arg2 = ((api.L2.a$d) arg2).b();
-        api.kotlin.jvm.internal.p.d(arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+        o0 = ((api.L2.AutomaticDnsViewModel$d) arg2).g();
+        arg2 = ((api.L2.AutomaticDnsViewModel$d) arg2).b();
+        api.kotlin.jvm.internal.Intrinsics.d(arg3);
         api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment.F(arg1, o0, arg2, arg3);
         return;
     }
@@ -82,9 +82,9 @@ public final class AutomaticDnsFragment$b {
                     o3 = null;
                     i4 = 1;
                     o5 = "it";
-                    api.kotlin.jvm.internal.p.g(o1, o5);
-                    o5 = ((api.C5.b) arg1).a();
-                    o5 = bridge.Runtime.cast(o5, api.L2.a$d.class);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o5);
+                    o5 = ((api.C5.OptionalHolder) arg1).a();
+                    o5 = bridge.Runtime.cast(o5, api.L2.AutomaticDnsViewModel$d.class);
                     if (o5 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -108,53 +108,53 @@ public final class AutomaticDnsFragment$b {
                     block = 9; continue;
                 case 6:
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
-                    api.kotlin.jvm.internal.p.f(o6, o8);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o8);
                     i8 = api.e.e.M0;
-                    api.p5.l$a.a(o6, i8, i3, i2, o9);
+                    api.p5.StartImage$a.a(o6, i8, i3, i2, o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).j;
-                    api.kotlin.jvm.internal.p.f(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
                     i7 = api.e.e.K0;
-                    api.p5.l$a.a(o6, i7, i3, i2, o9);
+                    api.p5.StartImage$a.a(o6, i7, i3, i2, o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote$2(o9);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote2(o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).j;
                     i7 = api.e.l.p3;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote(i7);
                     block = 9; continue;
                 case 7:
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
-                    api.kotlin.jvm.internal.p.f(o6, o8);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o8);
                     i8 = api.e.e.K0;
-                    api.p5.l$a.a(o6, i8, i3, i2, o9);
+                    api.p5.StartImage$a.a(o6, i8, i3, i2, o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
-                    o8 = ((api.L2.a$d) o5).a();
+                    o8 = ((api.L2.AutomaticDnsViewModel$d) o5).a();
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setStartIconTintByColorStrategy(o8);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).j;
-                    api.kotlin.jvm.internal.p.f(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
                     i7 = api.e.e.M0;
-                    api.p5.l$a.a(o6, i7, i3, i2, o9);
+                    api.p5.StartImage$a.a(o6, i7, i3, i2, o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
                     i7 = api.e.l.p3;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote(i7);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).j;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote$2(o9);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote2(o9);
                     block = 9; continue;
                 case 8:
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
-                    api.kotlin.jvm.internal.p.f(o6, o8);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o8);
                     i8 = api.e.e.M0;
-                    api.p5.l$a.a(o6, i8, i3, i2, o9);
+                    api.p5.StartImage$a.a(o6, i8, i3, i2, o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).j;
-                    api.kotlin.jvm.internal.p.f(o6, o7);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o7);
                     i7 = api.e.e.M0;
-                    api.p5.l$a.a(o6, i7, i3, i2, o9);
+                    api.p5.StartImage$a.a(o6, i7, i3, i2, o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote$2(o9);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote2(o9);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).j;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote$2(o9);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleNote2(o9);
                 case 9:
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).k;
-                    i7 = ((api.L2.a$d) o5).i();
+                    i7 = ((api.L2.AutomaticDnsViewModel$d) o5).i();
                     if (i7 == 0) { block = 11; continue; }
                 case 10:
                     i7 = api.e.l.o3;
@@ -164,7 +164,7 @@ public final class AutomaticDnsFragment$b {
                 case 12:
                     ((api.android.widget.TextView) o6).setText(i7);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).k;
-                    i7 = ((api.L2.a$d) o5).i();
+                    i7 = ((api.L2.AutomaticDnsViewModel$d) o5).i();
                     i7 = i7 ^ i4;
                     ((api.android.view.View) o6).setEnabled(i7);
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).k;
@@ -177,8 +177,8 @@ public final class AutomaticDnsFragment$b {
                     o8 = api.h2.d.$allocate();
                     ((api.h2.d) o8).$init(o7, o5);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) o6).setOnClickListener(o8);
-                    o6 = ((api.L2.a$d) o5).k();
-                    i7 = (o6 instanceof api.L2.a$e$b ? 1 : 0);
+                    o6 = ((api.L2.AutomaticDnsViewModel$d) o5).k();
+                    i7 = (o6 instanceof api.L2.AutomaticDnsViewModel$e$b ? 1 : 0);
                     if (i7 == 0) { block = 14; continue; }
                 case 13:
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).e;
@@ -186,11 +186,11 @@ public final class AutomaticDnsFragment$b {
                     o6 = ((api.androidx.fragment.app.Fragment) o6).getString(i7);
                     block = 16; continue;
                 case 14:
-                    i7 = (o6 instanceof api.L2.a$e$a ? 1 : 0);
+                    i7 = (o6 instanceof api.L2.AutomaticDnsViewModel$e$a ? 1 : 0);
                     if (i7 == 0) { block = 22; continue; }
                 case 15:
-                    o6 = bridge.Runtime.cast(o6, api.L2.a$e$a.class);
-                    o7 = ((api.L2.a$e$a) o6).a();
+                    o6 = bridge.Runtime.cast(o6, api.L2.AutomaticDnsViewModel$e$a.class);
+                    o7 = ((api.L2.AutomaticDnsViewModel$e$a) o6).a();
                     i14 = 62;
                     i15 = 0;
                     o15 = null;
@@ -207,7 +207,7 @@ public final class AutomaticDnsFragment$b {
                     o13 = null;
                     o6 = api.f7.q.u0(o7, o8, o9, o10, i11, o12, o13, i14, o15);
                 case 16:
-                    api.kotlin.jvm.internal.p.d(o6);
+                    api.kotlin.jvm.internal.Intrinsics.d(o6);
                     o7 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).i;
                     o8 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).e;
                     i9 = api.e.l.x3;
@@ -217,16 +217,16 @@ public final class AutomaticDnsFragment$b {
                     o13 = null;
                     i11 = 0;
                     o11 = null;
-                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o8, i9, o10, o11, i12, o13);
+                    o6 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o8, i9, o10, o11, i12, o13);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o7).setMiddleSummary(o6);
-                    o6 = ((api.L2.a$d) o5).g();
+                    o6 = ((api.L2.AutomaticDnsViewModel$d) o5).g();
                     i6 = ((api.java.util.Collection) o6).isEmpty();
                     i6 = i6 ^ i4;
                     if (i6 == 0) { block = 18; continue; }
                 case 17:
                     o7 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).e;
                     i8 = api.e.l.q3;
-                    o9 = ((api.L2.a$d) o5).g();
+                    o9 = ((api.L2.AutomaticDnsViewModel$d) o5).g();
                     i16 = 62;
                     i17 = 0;
                     o17 = null;
@@ -246,7 +246,7 @@ public final class AutomaticDnsFragment$b {
                     i11 = 4;
                     i10 = 0;
                     o10 = null;
-                    o5 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o7, i8, o9, o10, i11, o12);
+                    o5 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o7, i8, o9, o10, i11, o12);
                     block = 19; continue;
                 case 18:
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).e;
@@ -257,14 +257,14 @@ public final class AutomaticDnsFragment$b {
                     o11 = null;
                     i9 = 0;
                     o9 = null;
-                    o5 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o6, i7, o8, o9, i10, o11);
+                    o5 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o6, i7, o8, o9, i10, o11);
                 case 19:
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).j;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) o6).setMiddleSummary(o5);
-                    o7 = api.h5.a.a;
+                    o7 = api.h5.Animation.a;
                     o8 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).l;
                     o5 = "$progress";
-                    api.kotlin.jvm.internal.p.f(o8, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o8, o5);
                     o5 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).m;
                     o6 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).k;
                     o9 = new api.android.view.View[i2];
@@ -275,7 +275,7 @@ public final class AutomaticDnsFragment$b {
                     o12 = null;
                     i10 = 0;
                     o10 = null;
-                    api.h5.a.q(o7, o8, o9, o10, i11, o12);
+                    api.h5.Animation.q(o7, o8, o9, o10, i11, o12);
                     o2 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).e;
                     o3 = ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) o0).n;
                     api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment.E(o2, o3, o1);
@@ -283,12 +283,12 @@ public final class AutomaticDnsFragment$b {
                     o1 = api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment.B(o1);
                     if (o1 == null) { block = 21; continue; }
                 case 20:
-                    ((api.A2.b) o1).c();
+                    ((api.A2.TransitiveWarningHandler) o1).c();
                 case 21:
                     return;
                 case 22:
-                    o1 = api.e7.l.$allocate();
-                    ((api.e7.l) o1).$init();
+                    o1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) o1).$init();
                     throw (Throwable) o1;
             }
         }
@@ -296,9 +296,9 @@ public final class AutomaticDnsFragment$b {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.C5.b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.C5.OptionalHolder.class);
         ((api.com.adguard.android.ui.fragment.protection.dns.AutomaticDnsFragment$b) self).c(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

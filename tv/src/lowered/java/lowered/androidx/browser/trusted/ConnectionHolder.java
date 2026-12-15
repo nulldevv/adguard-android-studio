@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.ConnectionHolder */
+/** ConnectionHolder.java (androidx.browser.trusted.ConnectionHolder) */
 public final class ConnectionHolder {
     public static final int STATE_AWAITING_CONNECTION = 0;
     public static final int STATE_CANCELLED = 3;

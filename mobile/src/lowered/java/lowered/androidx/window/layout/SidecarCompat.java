@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SidecarCompat */
+/** SidecarCompat.kt (androidx.window.layout.SidecarCompat) */
 public final class SidecarCompat {
     /** Landroidx/window/layout/SidecarCompat$Companion; */
     public static Object Companion;
@@ -29,36 +29,36 @@ public final class SidecarCompat {
     }
 
     /** <init>(Landroid/content/Context;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, i2 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
         o0 = api.androidx.window.layout.SidecarCompat.Companion;
-        arg1 = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getSidecarCompat$window_release(arg1);
+        context = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getSidecarCompat(context);
         o0 = api.androidx.window.layout.SidecarAdapter.$allocate();
         i1 = 0;
         o1 = null;
         i2 = 1;
         ((api.androidx.window.layout.SidecarAdapter) o0).$init(o1, i2, o1);
-        ((api.androidx.window.layout.SidecarCompat) self).$init(arg1, o0);
+        ((api.androidx.window.layout.SidecarCompat) self).$init(context, o0);
         return;
     }
 
     /** <init>(Landroidx/window/sidecar/SidecarInterface;Landroidx/window/layout/SidecarAdapter;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$2(Object self, Object sidecar, Object sidecarAdapter) throws Throwable {
         Object o0 = null;
         o0 = "sidecarAdapter";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(sidecarAdapter, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.window.layout.SidecarCompat) self).sidecar = arg1;
-        ((api.androidx.window.layout.SidecarCompat) self).sidecarAdapter = arg2;
-        arg1 = api.java.util.LinkedHashMap.$allocate();
-        ((api.java.util.LinkedHashMap) arg1).$init();
-        ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts = arg1;
-        arg1 = api.java.util.LinkedHashMap.$allocate();
-        ((api.java.util.LinkedHashMap) arg1).$init();
-        ((api.androidx.window.layout.SidecarCompat) self).componentCallbackMap = arg1;
+        ((api.androidx.window.layout.SidecarCompat) self).sidecar = sidecar;
+        ((api.androidx.window.layout.SidecarCompat) self).sidecarAdapter = sidecarAdapter;
+        sidecar = api.java.util.LinkedHashMap.$allocate();
+        ((api.java.util.LinkedHashMap) sidecar).$init();
+        ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts = sidecar;
+        sidecar = api.java.util.LinkedHashMap.$allocate();
+        ((api.java.util.LinkedHashMap) sidecar).$init();
+        ((api.androidx.window.layout.SidecarCompat) self).componentCallbackMap = sidecar;
         return;
     }
 
@@ -81,21 +81,21 @@ public final class SidecarCompat {
     }
 
     /** registerConfigurationChangeListener(Landroid/app/Activity;)V */
-    public static void registerConfigurationChangeListener(Object self, Object arg1) throws Throwable {
+    public static void registerConfigurationChangeListener(Object self, Object activity) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.window.layout.SidecarCompat) self).componentCallbackMap;
-                    o0 = ((api.java.util.Map) o0).get(arg1);
+                    o0 = ((api.java.util.Map) o0).get(activity);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.window.layout.SidecarCompat$registerConfigurationChangeListener$configChangeObserver$1.$allocate();
-                    ((api.androidx.window.layout.SidecarCompat$registerConfigurationChangeListener$configChangeObserver$1) o0).$init(self, arg1);
+                    ((api.androidx.window.layout.SidecarCompat$registerConfigurationChangeListener$configChangeObserver$1) o0).$init(self, activity);
                     o1 = ((api.androidx.window.layout.SidecarCompat) self).componentCallbackMap;
-                    ((api.java.util.Map) o1).put(arg1, o0);
-                    ((api.android.app.Activity) arg1).registerComponentCallbacks(o0);
+                    ((api.java.util.Map) o1).put(activity, o0);
+                    ((api.android.app.Activity) activity).registerComponentCallbacks(o0);
                 case 2:
                     return;
             }
@@ -103,14 +103,14 @@ public final class SidecarCompat {
     }
 
     /** unregisterComponentCallback(Landroid/app/Activity;)V */
-    public static void unregisterComponentCallback(Object self, Object arg1) throws Throwable {
+    public static void unregisterComponentCallback(Object self, Object activity) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.window.layout.SidecarCompat) self).componentCallbackMap;
-        o0 = ((api.java.util.Map) o0).get(arg1);
+        o0 = ((api.java.util.Map) o0).get(activity);
         o0 = bridge.Runtime.cast(o0, api.android.content.ComponentCallbacks.class);
-        ((api.android.app.Activity) arg1).unregisterComponentCallbacks(o0);
+        ((api.android.app.Activity) activity).unregisterComponentCallbacks(o0);
         o0 = ((api.androidx.window.layout.SidecarCompat) self).componentCallbackMap;
-        ((api.java.util.Map) o0).remove(arg1);
+        ((api.java.util.Map) o0).remove(activity);
         return;
     }
 
@@ -122,7 +122,7 @@ public final class SidecarCompat {
     }
 
     /** getWindowLayoutInfo(Landroid/app/Activity;)Landroidx/window/layout/WindowLayoutInfo; */
-    public static Object getWindowLayoutInfo(Object self, Object arg1) throws Throwable {
+    public static Object getWindowLayoutInfo(Object self, Object activity) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         int block = 0;
@@ -130,25 +130,25 @@ public final class SidecarCompat {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
                     o0 = api.androidx.window.layout.SidecarCompat.Companion;
-                    arg1 = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getActivityWindowToken$window_release(arg1);
-                    if (arg1 != null) { block = 2; continue; }
+                    activity = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getActivityWindowToken(activity);
+                    if (activity != null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.androidx.window.layout.WindowLayoutInfo.$allocate();
+                    activity = api.androidx.window.layout.WindowLayoutInfo.$allocate();
                     o0 = api.f7.q.m();
-                    ((api.androidx.window.layout.WindowLayoutInfo) arg1).$init(o0);
-                    return arg1;
+                    ((api.androidx.window.layout.WindowLayoutInfo) activity).$init(o0);
+                    return activity;
                 case 2:
                     o0 = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 4; continue; }
                 case 3:
-                    arg1 = o1;
+                    activity = o1;
                     block = 5; continue;
                 case 4:
-                    arg1 = ((api.androidx.window.sidecar.SidecarInterface) o0).getWindowLayoutInfo(arg1);
+                    activity = ((api.androidx.window.sidecar.SidecarInterface) o0).getWindowLayoutInfo(activity);
                 case 5:
                     o0 = ((api.androidx.window.layout.SidecarCompat) self).sidecarAdapter;
                     o2 = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
@@ -163,33 +163,33 @@ public final class SidecarCompat {
                     o1 = api.androidx.window.sidecar.SidecarDeviceState.$allocate();
                     ((api.androidx.window.sidecar.SidecarDeviceState) o1).$init();
                 case 10:
-                    arg1 = ((api.androidx.window.layout.SidecarAdapter) o0).translate$2(arg1, o1);
-                    return arg1;
+                    activity = ((api.androidx.window.layout.SidecarAdapter) o0).translate3(activity, o1);
+                    return activity;
             }
         }
     }
 
     /** onWindowLayoutChangeListenerAdded(Landroid/app/Activity;)V */
-    public static void onWindowLayoutChangeListenerAdded(Object self, Object arg1) throws Throwable {
+    public static void onWindowLayoutChangeListenerAdded(Object self, Object activity) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
                     o0 = api.androidx.window.layout.SidecarCompat.Companion;
-                    o0 = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getActivityWindowToken$window_release(arg1);
+                    o0 = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getActivityWindowToken(activity);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.androidx.window.layout.SidecarCompat) self).register(o0, arg1);
+                    ((api.androidx.window.layout.SidecarCompat) self).register(o0, activity);
                     block = 3; continue;
                 case 2:
                     o0 = api.androidx.window.layout.SidecarCompat$FirstAttachAdapter.$allocate();
-                    ((api.androidx.window.layout.SidecarCompat$FirstAttachAdapter) o0).$init(self, arg1);
-                    arg1 = ((api.android.app.Activity) arg1).getWindow();
-                    arg1 = ((api.android.view.Window) arg1).getDecorView();
-                    ((api.android.view.View) arg1).addOnAttachStateChangeListener(o0);
+                    ((api.androidx.window.layout.SidecarCompat$FirstAttachAdapter) o0).$init(self, activity);
+                    activity = ((api.android.app.Activity) activity).getWindow();
+                    activity = ((api.android.view.Window) activity).getDecorView();
+                    ((api.android.view.View) activity).addOnAttachStateChangeListener(o0);
                 case 3:
                     return;
             }
@@ -197,7 +197,7 @@ public final class SidecarCompat {
     }
 
     /** onWindowLayoutChangeListenerRemoved(Landroid/app/Activity;)V */
-    public static void onWindowLayoutChangeListenerRemoved(Object self, Object arg1) throws Throwable {
+    public static void onWindowLayoutChangeListenerRemoved(Object self, Object activity) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, iA1 = 0;
         int block = 0;
@@ -205,9 +205,9 @@ public final class SidecarCompat {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
                     o0 = api.androidx.window.layout.SidecarCompat.Companion;
-                    o0 = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getActivityWindowToken$window_release(arg1);
+                    o0 = ((api.androidx.window.layout.SidecarCompat$Companion) o0).getActivityWindowToken(activity);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -219,9 +219,9 @@ public final class SidecarCompat {
                 case 4:
                     ((api.androidx.window.sidecar.SidecarInterface) o1).onWindowLayoutChangeListenerRemoved(o0);
                 case 5:
-                    ((api.androidx.window.layout.SidecarCompat) self).unregisterComponentCallback(arg1);
-                    arg1 = ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts;
-                    iA1 = ((api.java.util.Map) arg1).size();
+                    ((api.androidx.window.layout.SidecarCompat) self).unregisterComponentCallback(activity);
+                    activity = ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts;
+                    iA1 = ((api.java.util.Map) activity).size();
                     i1 = 1;
                     if (iA1 != i1) { block = 7; continue; }
                 case 6:
@@ -229,18 +229,18 @@ public final class SidecarCompat {
                     block = 8; continue;
                 case 7:
                     iA1 = 0;
-                    arg1 = null;
+                    activity = null;
                 case 8:
                     o2 = ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts;
                     ((api.java.util.Map) o2).remove(o0);
                     if (iA1 == 0) { block = 12; continue; }
                 case 9:
-                    arg1 = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
-                    if (arg1 != null) { block = 11; continue; }
+                    activity = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
+                    if (activity != null) { block = 11; continue; }
                 case 10:
                     block = 12; continue;
                 case 11:
-                    ((api.androidx.window.sidecar.SidecarInterface) arg1).onDeviceStateListenersChanged(i1);
+                    ((api.androidx.window.sidecar.SidecarInterface) activity).onDeviceStateListenersChanged(i1);
                 case 12:
                     return;
             }
@@ -248,7 +248,7 @@ public final class SidecarCompat {
     }
 
     /** register(Landroid/os/IBinder;Landroid/app/Activity;)V */
-    public static void register(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void register(Object self, Object windowToken, Object activity) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -256,60 +256,60 @@ public final class SidecarCompat {
             switch (block) {
                 case 0:
                     o0 = "windowToken";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(windowToken, o0);
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
                     o0 = ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts;
-                    ((api.java.util.Map) o0).put(arg1, arg2);
+                    ((api.java.util.Map) o0).put(windowToken, activity);
                     o0 = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
-                    ((api.androidx.window.sidecar.SidecarInterface) o0).onWindowLayoutChangeListenerAdded(arg1);
+                    ((api.androidx.window.sidecar.SidecarInterface) o0).onWindowLayoutChangeListenerAdded(windowToken);
                 case 3:
-                    arg1 = ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts;
-                    iA1 = ((api.java.util.Map) arg1).size();
+                    windowToken = ((api.androidx.window.layout.SidecarCompat) self).windowListenerRegisteredContexts;
+                    iA1 = ((api.java.util.Map) windowToken).size();
                     i0 = 1;
                     if (iA1 != i0) { block = 7; continue; }
                 case 4:
-                    arg1 = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
-                    if (arg1 != null) { block = 6; continue; }
+                    windowToken = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
+                    if (windowToken != null) { block = 6; continue; }
                 case 5:
                     block = 7; continue;
                 case 6:
                     i0 = 0;
                     o0 = null;
-                    ((api.androidx.window.sidecar.SidecarInterface) arg1).onDeviceStateListenersChanged(i0);
+                    ((api.androidx.window.sidecar.SidecarInterface) windowToken).onDeviceStateListenersChanged(i0);
                 case 7:
-                    arg1 = ((api.androidx.window.layout.SidecarCompat) self).extensionCallback;
-                    if (arg1 != null) { block = 9; continue; }
+                    windowToken = ((api.androidx.window.layout.SidecarCompat) self).extensionCallback;
+                    if (windowToken != null) { block = 9; continue; }
                 case 8:
                     block = 10; continue;
                 case 9:
-                    o0 = ((api.androidx.window.layout.SidecarCompat) self).getWindowLayoutInfo(arg2);
-                    ((api.androidx.window.layout.ExtensionInterfaceCompat$ExtensionCallbackInterface) arg1).onWindowLayoutChanged(arg2, o0);
+                    o0 = ((api.androidx.window.layout.SidecarCompat) self).getWindowLayoutInfo(activity);
+                    ((api.androidx.window.layout.ExtensionInterfaceCompat$ExtensionCallbackInterface) windowToken).onWindowLayoutChanged(activity, o0);
                 case 10:
-                    ((api.androidx.window.layout.SidecarCompat) self).registerConfigurationChangeListener(arg2);
+                    ((api.androidx.window.layout.SidecarCompat) self).registerConfigurationChangeListener(activity);
                     return;
             }
         }
     }
 
     /** setExtensionCallback(Landroidx/window/layout/ExtensionInterfaceCompat$ExtensionCallbackInterface;)V */
-    public static void setExtensionCallback(Object self, Object arg1) throws Throwable {
+    public static void setExtensionCallback(Object self, Object extensionCallback) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "extensionCallback";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(extensionCallback, o0);
                     o0 = api.androidx.window.layout.SidecarCompat$DistinctElementCallback.$allocate();
-                    ((api.androidx.window.layout.SidecarCompat$DistinctElementCallback) o0).$init(arg1);
+                    ((api.androidx.window.layout.SidecarCompat$DistinctElementCallback) o0).$init(extensionCallback);
                     ((api.androidx.window.layout.SidecarCompat) self).extensionCallback = o0;
-                    arg1 = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
-                    if (arg1 != null) { block = 2; continue; }
+                    extensionCallback = ((api.androidx.window.layout.SidecarCompat) self).sidecar;
+                    if (extensionCallback != null) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
@@ -320,7 +320,7 @@ public final class SidecarCompat {
                     o2 = bridge.Runtime.cast(o2, api.androidx.window.sidecar.SidecarInterface$SidecarCallback.class);
                     ((api.androidx.window.layout.SidecarCompat$DistinctSidecarElementCallback) o0).$init(o1, o2);
                     o0 = bridge.Runtime.cast(o0, api.androidx.window.sidecar.SidecarInterface$SidecarCallback.class);
-                    ((api.androidx.window.sidecar.SidecarInterface) arg1).setSidecarCallback(o0);
+                    ((api.androidx.window.sidecar.SidecarInterface) extensionCallback).setSidecarCallback(o0);
                 case 3:
                     return;
             }
@@ -403,7 +403,7 @@ public final class SidecarCompat {
                 case 8:
                     try {
                         o2 = api.java.lang.Void.TYPE;
-                        i3 = api.kotlin.jvm.internal.p.b(o0, o2);
+                        i3 = api.kotlin.jvm.internal.Intrinsics.b(o0, o2);
                         if (i3 == 0) { block = 62; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -516,7 +516,7 @@ public final class SidecarCompat {
                 case 24:
                     try {
                         o5 = api.androidx.window.sidecar.SidecarWindowLayoutInfo.class;
-                        i5 = api.kotlin.jvm.internal.p.b(o0, o5);
+                        i5 = api.kotlin.jvm.internal.Intrinsics.b(o0, o5);
                         if (i5 == 0) { block = 61; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -586,7 +586,7 @@ public final class SidecarCompat {
                     }
                 case 33:
                     try {
-                        i5 = api.kotlin.jvm.internal.p.b(o0, o2);
+                        i5 = api.kotlin.jvm.internal.Intrinsics.b(o0, o2);
                         if (i5 == 0) { block = 60; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -656,7 +656,7 @@ public final class SidecarCompat {
                     }
                 case 42:
                     try {
-                        i2 = api.kotlin.jvm.internal.p.b(o0, o2);
+                        i2 = api.kotlin.jvm.internal.Intrinsics.b(o0, o2);
                         if (i2 == 0) { block = 59; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -718,7 +718,7 @@ public final class SidecarCompat {
                         ((api.androidx.window.sidecar.SidecarDisplayFeature) o0).$init();
                         o2 = ((api.androidx.window.sidecar.SidecarDisplayFeature) o0).getRect();
                         o4 = "displayFeature.rect";
-                        api.kotlin.jvm.internal.p.f(o2, o4);
+                        api.kotlin.jvm.internal.Intrinsics.f(o2, o4);
                         ((api.androidx.window.sidecar.SidecarDisplayFeature) o0).setRect(o2);
                         ((api.androidx.window.sidecar.SidecarDisplayFeature) o0).getType();
                         ((api.androidx.window.sidecar.SidecarDisplayFeature) o0).setType(i3);
@@ -764,7 +764,7 @@ public final class SidecarCompat {
                 case 53:
                     try {
                         o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
-                        i0 = api.kotlin.jvm.internal.p.b(o4, o0);
+                        i0 = api.kotlin.jvm.internal.Intrinsics.b(o4, o0);
                         if (i0 == 0) { block = 55; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -821,7 +821,7 @@ public final class SidecarCompat {
                     try {
                         o1 = api.java.lang.NoSuchMethodException.$allocate();
                         o2 = "Illegal return type for \'onWindowLayoutChangeListenerRemoved\': ";
-                        o0 = api.kotlin.jvm.internal.p.p(o2, o0);
+                        o0 = api.kotlin.jvm.internal.Intrinsics.p(o2, o0);
                         ((api.java.lang.NoSuchMethodException) o1).$init(o0);
                         throw (Throwable) o1;
                     } catch (Throwable error) {
@@ -832,7 +832,7 @@ public final class SidecarCompat {
                     try {
                         o1 = api.java.lang.NoSuchMethodException.$allocate();
                         o2 = "Illegal return type for \'onWindowLayoutChangeListenerAdded\': ";
-                        o0 = api.kotlin.jvm.internal.p.p(o2, o0);
+                        o0 = api.kotlin.jvm.internal.Intrinsics.p(o2, o0);
                         ((api.java.lang.NoSuchMethodException) o1).$init(o0);
                         throw (Throwable) o1;
                     } catch (Throwable error) {
@@ -843,7 +843,7 @@ public final class SidecarCompat {
                     try {
                         o1 = api.java.lang.NoSuchMethodException.$allocate();
                         o2 = "Illegal return type for \'getWindowLayoutInfo\': ";
-                        o0 = api.kotlin.jvm.internal.p.p(o2, o0);
+                        o0 = api.kotlin.jvm.internal.Intrinsics.p(o2, o0);
                         ((api.java.lang.NoSuchMethodException) o1).$init(o0);
                         throw (Throwable) o1;
                     } catch (Throwable error) {
@@ -854,7 +854,7 @@ public final class SidecarCompat {
                     try {
                         o1 = api.java.lang.NoSuchMethodException.$allocate();
                         o2 = "Illegal return type for \'setSidecarCallback\': ";
-                        o0 = api.kotlin.jvm.internal.p.p(o2, o0);
+                        o0 = api.kotlin.jvm.internal.Intrinsics.p(o2, o0);
                         ((api.java.lang.NoSuchMethodException) o1).$init(o0);
                         throw (Throwable) o1;
                     } catch (Throwable error) {

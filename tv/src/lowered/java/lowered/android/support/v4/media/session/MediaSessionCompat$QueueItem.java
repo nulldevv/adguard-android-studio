@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaSessionCompat$QueueItem */
+/** MediaSessionCompat.java (android.support.v4.media.session.MediaSessionCompat$QueueItem) */
 public final class MediaSessionCompat$QueueItem {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

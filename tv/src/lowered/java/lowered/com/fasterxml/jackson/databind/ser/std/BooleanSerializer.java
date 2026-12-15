@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.BooleanSerializer */
+/** BooleanSerializer.java (com.fasterxml.jackson.databind.ser.std.BooleanSerializer) */
 public final class BooleanSerializer {
     public static final long serialVersionUID = 1L;
     public boolean _forPrimitive;

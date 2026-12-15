@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.DiffUtil */
+/** DiffUtil.java (androidx.recyclerview.widget.DiffUtil) */
 public final class DiffUtil {
     /** Ljava/util/Comparator; */
     public static Object SNAKE_COMPARATOR;

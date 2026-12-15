@@ -1,6 +1,6 @@
 package lowered.androidx.core.content;
 
-/** androidx.core.content.FileProvider */
+/** FileProvider.java (androidx.core.content.FileProvider) */
 public final class FileProvider {
     public static final String ATTR_NAME = "name";
     public static final String ATTR_PATH = "path";

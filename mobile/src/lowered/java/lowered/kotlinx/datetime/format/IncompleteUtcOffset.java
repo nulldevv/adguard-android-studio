@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.IncompleteUtcOffset */
+/** UtcOffsetFormat.kt (kotlinx.datetime.format.IncompleteUtcOffset) */
 public final class IncompleteUtcOffset {
     /** Ljava/lang/Boolean; */
     public Object isNegative;
@@ -32,12 +32,12 @@ public final class IncompleteUtcOffset {
     }
 
     /** <init>(Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize$2(Object self, Object isNegative, Object totalHoursAbs, Object minutesOfHour, Object secondsOfMinute) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).isNegative = arg1;
-        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).totalHoursAbs = arg2;
-        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).minutesOfHour = arg3;
-        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).secondsOfMinute = arg4;
+        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).isNegative = isNegative;
+        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).totalHoursAbs = totalHoursAbs;
+        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).minutesOfHour = minutesOfHour;
+        ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).secondsOfMinute = secondsOfMinute;
         return;
     }
 
@@ -85,7 +85,7 @@ public final class IncompleteUtcOffset {
     }
 
     /** copy()Lkotlinx/datetime/format/IncompleteUtcOffset; */
-    public static Object copy$2(Object self) throws Throwable {
+    public static Object copy2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         o0 = api.kotlinx.datetime.format.IncompleteUtcOffset.$allocate();
         o1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).isNegative();
@@ -97,42 +97,42 @@ public final class IncompleteUtcOffset {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.IncompleteUtcOffset ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.IncompleteUtcOffset ? 1 : 0);
                     if (i0 == 0) { block = 6; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).isNegative();
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.IncompleteUtcOffset.class);
-                    o1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) arg1).isNegative();
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.IncompleteUtcOffset.class);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) other).isNegative();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 6; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).getTotalHoursAbs();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) arg1).getTotalHoursAbs();
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) other).getTotalHoursAbs();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 6; continue; }
                 case 3:
                     o0 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).getMinutesOfHour();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) arg1).getMinutesOfHour();
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) other).getMinutesOfHour();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 6; continue; }
                 case 4:
                     o0 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).getSecondsOfMinute();
-                    arg1 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) arg1).getSecondsOfMinute();
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = ((api.kotlinx.datetime.format.IncompleteUtcOffset) other).getSecondsOfMinute();
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                     if (iA1 == 0) { block = 6; continue; }
                 case 5:
                     iA1 = 1;
                     block = 7; continue;
                 case 6:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 7:
                     return iA1;
             }
@@ -215,7 +215,7 @@ public final class IncompleteUtcOffset {
     }
 
     /** populateFrom(Lkotlinx/datetime/UtcOffset;)V */
-    public static void populateFrom(Object self, Object arg1) throws Throwable {
+    public static void populateFrom(Object self, Object offset) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -223,8 +223,8 @@ public final class IncompleteUtcOffset {
             switch (block) {
                 case 0:
                     o0 = "offset";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.kotlinx.datetime.UtcOffset) arg1).getTotalSeconds();
+                    api.kotlin.jvm.internal.Intrinsics.g(offset, o0);
+                    i0 = ((api.kotlinx.datetime.UtcOffset) offset).getTotalSeconds();
                     if (i0 >= 0) { block = 2; continue; }
                 case 1:
                     i0 = 1;
@@ -234,8 +234,8 @@ public final class IncompleteUtcOffset {
                     o0 = null;
                 case 3:
                     o0 = api.java.lang.Boolean.valueOf(i0);
-                    ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).setNegative(o0);
-                    iA1 = ((api.kotlinx.datetime.UtcOffset) arg1).getTotalSeconds();
+                    ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).setIsNegative(o0);
+                    iA1 = ((api.kotlinx.datetime.UtcOffset) offset).getTotalSeconds();
                     iA1 = api.java.lang.Math.abs(iA1);
                     i0 = iA1 / 3600;
                     o0 = api.java.lang.Integer.valueOf(i0);
@@ -245,8 +245,8 @@ public final class IncompleteUtcOffset {
                     o0 = api.java.lang.Integer.valueOf(i0);
                     ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).setMinutesOfHour(o0);
                     iA1 = iA1 % 60;
-                    arg1 = api.java.lang.Integer.valueOf(iA1);
-                    ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).setSecondsOfMinute(arg1);
+                    offset = api.java.lang.Integer.valueOf(iA1);
+                    ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).setSecondsOfMinute(offset);
                     return;
             }
         }
@@ -259,7 +259,7 @@ public final class IncompleteUtcOffset {
     }
 
     /** setNegative(Ljava/lang/Boolean;)V */
-    public static void setNegative(Object self, Object arg1) throws Throwable {
+    public static void setIsNegative(Object self, Object arg1) throws Throwable {
         ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).isNegative = arg1;
         return;
     }
@@ -341,7 +341,7 @@ public final class IncompleteUtcOffset {
                 case 0:
                     o0 = ((api.kotlinx.datetime.format.IncompleteUtcOffset) self).isNegative();
                     o1 = api.java.lang.Boolean.TRUE;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     i0 = -1;

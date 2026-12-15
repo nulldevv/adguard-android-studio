@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.EmbeddingAdapter */
+/** EmbeddingAdapter.kt (androidx.window.embedding.EmbeddingAdapter) */
 public final class EmbeddingAdapter {
 
     /** <init>()V */
@@ -34,7 +34,7 @@ public final class EmbeddingAdapter {
     public static Object component1(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = ((api.android.util.Pair) arg1).first;
         return arg1;
     }
@@ -43,7 +43,7 @@ public final class EmbeddingAdapter {
     public static Object component2(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = ((api.android.util.Pair) arg1).second;
         return arg1;
     }
@@ -73,7 +73,7 @@ public final class EmbeddingAdapter {
                 case 0:
                     o0 = ((api.androidx.window.extensions.embedding.SplitInfo) arg1).getPrimaryActivityStack();
                     o1 = "splitInfo.primaryActivityStack";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i1 = 0;
                     o1 = null;
                 case 1:
@@ -91,11 +91,11 @@ public final class EmbeddingAdapter {
                     o3 = api.androidx.window.embedding.ActivityStack.$allocate();
                     o0 = ((api.androidx.window.extensions.embedding.ActivityStack) o0).getActivities();
                     o4 = "primaryActivityStack.activities";
-                    api.kotlin.jvm.internal.p.f(o0, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o4);
                     ((api.androidx.window.embedding.ActivityStack) o3).$init(o0, i2);
                     o0 = ((api.androidx.window.extensions.embedding.SplitInfo) arg1).getSecondaryActivityStack();
                     o2 = "splitInfo.secondaryActivityStack";
-                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o2);
                 case 5:
                     try {
                         i1 = ((api.androidx.window.extensions.embedding.ActivityStack) o0).isEmpty();
@@ -107,7 +107,7 @@ public final class EmbeddingAdapter {
                     o2 = api.androidx.window.embedding.ActivityStack.$allocate();
                     o0 = ((api.androidx.window.extensions.embedding.ActivityStack) o0).getActivities();
                     o4 = "secondaryActivityStack.activities";
-                    api.kotlin.jvm.internal.p.f(o0, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o4);
                     ((api.androidx.window.embedding.ActivityStack) o2).$init(o0, i1);
                     o0 = api.androidx.window.embedding.SplitInfo.$allocate();
                     iA1 = Float.floatToRawIntBits(((api.androidx.window.extensions.embedding.SplitInfo) arg1).getSplitRatio());
@@ -126,11 +126,11 @@ public final class EmbeddingAdapter {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$splitPairFilters";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "(first, second)";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = ((api.androidx.window.embedding.EmbeddingAdapter) arg1).component1(arg3);
                     o0 = bridge.Runtime.cast(o0, api.android.app.Activity.class);
                     arg1 = ((api.androidx.window.embedding.EmbeddingAdapter) arg1).component2(arg3);
@@ -171,11 +171,11 @@ public final class EmbeddingAdapter {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$splitPairFilters";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "(first, second)";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = ((api.androidx.window.embedding.EmbeddingAdapter) arg1).component1(arg3);
                     o0 = bridge.Runtime.cast(o0, api.android.app.Activity.class);
                     arg1 = ((api.androidx.window.embedding.EmbeddingAdapter) arg1).component2(arg3);
@@ -216,7 +216,7 @@ public final class EmbeddingAdapter {
             switch (block) {
                 case 0:
                     o0 = "$activityFilters";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -235,7 +235,7 @@ public final class EmbeddingAdapter {
                     o0 = ((api.java.util.Iterator) arg1).next();
                     o0 = bridge.Runtime.cast(o0, api.androidx.window.embedding.ActivityFilter.class);
                     o2 = "activity";
-                    api.kotlin.jvm.internal.p.f(arg2, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o2);
                     i0 = ((api.androidx.window.embedding.ActivityFilter) o0).matchesActivity(arg2);
                     if (i0 == 0) { block = 4; continue; }
                 case 6:
@@ -255,7 +255,7 @@ public final class EmbeddingAdapter {
             switch (block) {
                 case 0:
                     o0 = "$activityFilters";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -274,7 +274,7 @@ public final class EmbeddingAdapter {
                     o0 = ((api.java.util.Iterator) arg1).next();
                     o0 = bridge.Runtime.cast(o0, api.androidx.window.embedding.ActivityFilter.class);
                     o2 = "intent";
-                    api.kotlin.jvm.internal.p.f(arg2, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o2);
                     i0 = ((api.androidx.window.embedding.ActivityFilter) o0).matchesIntent(arg2);
                     if (i0 == 0) { block = 4; continue; }
                 case 6:
@@ -290,15 +290,15 @@ public final class EmbeddingAdapter {
         Object o0 = null;
         int iA0 = 0;
         o0 = "$splitRule";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "windowMetrics";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         iA0 = ((api.androidx.window.embedding.SplitRule) arg1).checkParentMetrics(arg2);
         return iA0;
     }
 
     /** translate(Ljava/util/List;)Ljava/util/List; */
-    public static Object translate$2(Object self, Object arg1) throws Throwable {
+    public static Object translate2(Object self, Object splitInfoList) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
@@ -306,17 +306,17 @@ public final class EmbeddingAdapter {
             switch (block) {
                 case 0:
                     o0 = "splitInfoList";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(splitInfoList, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
-                    i1 = api.f7.q.x(arg1, i1);
+                    i1 = api.f7.q.x(splitInfoList, i1);
                     ((api.java.util.ArrayList) o0).$init(i1);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    splitInfoList = ((api.java.lang.Iterable) splitInfoList).iterator();
                 case 1:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) splitInfoList).hasNext();
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) splitInfoList).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.extensions.embedding.SplitInfo.class);
                     o1 = ((api.androidx.window.embedding.EmbeddingAdapter) self).translate(o1);
                     ((api.java.util.Collection) o0).add(o1);
@@ -328,7 +328,7 @@ public final class EmbeddingAdapter {
     }
 
     /** translate(Ljava/util/Set;)Ljava/util/Set; */
-    public static Object translate$3(Object self, Object arg1) throws Throwable {
+    public static Object translate3(Object self, Object rules) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -336,17 +336,17 @@ public final class EmbeddingAdapter {
             switch (block) {
                 case 0:
                     o0 = "rules";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(rules, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
-                    i1 = api.f7.q.x(arg1, i1);
+                    i1 = api.f7.q.x(rules, i1);
                     ((api.java.util.ArrayList) o0).$init(i1);
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    rules = ((api.java.lang.Iterable) rules).iterator();
                 case 1:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) rules).hasNext();
                     if (i1 == 0) { block = 10; continue; }
                 case 2:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) rules).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.embedding.EmbeddingRule.class);
                     i2 = (o1 instanceof api.androidx.window.embedding.SplitPairRule ? 1 : 0);
                     if (i2 == 0) { block = 4; continue; }
@@ -373,7 +373,7 @@ public final class EmbeddingAdapter {
                     o1 = ((api.androidx.window.extensions.embedding.SplitPairRule$Builder) o1).setShouldClearTop(i2);
                     o1 = ((api.androidx.window.extensions.embedding.SplitPairRule$Builder) o1).build();
                     o2 = "SplitPairRuleBuilder(\n  \u2026                 .build()";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.extensions.embedding.EmbeddingRule.class);
                     block = 8; continue;
                 case 4:
@@ -397,7 +397,7 @@ public final class EmbeddingAdapter {
                     o1 = ((api.androidx.window.extensions.embedding.SplitPlaceholderRule$Builder) o1).setLayoutDirection(i2);
                     o1 = ((api.androidx.window.extensions.embedding.SplitPlaceholderRule$Builder) o1).build();
                     o2 = "SplitPlaceholderRuleBuil\u2026                 .build()";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.extensions.embedding.EmbeddingRule.class);
                     block = 8; continue;
                 case 6:
@@ -415,70 +415,70 @@ public final class EmbeddingAdapter {
                     o1 = ((api.androidx.window.extensions.embedding.ActivityRule$Builder) o2).setShouldAlwaysExpand(i1);
                     o1 = ((api.androidx.window.extensions.embedding.ActivityRule$Builder) o1).build();
                     o2 = "ActivityRuleBuilder(\n   \u2026                 .build()";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o1 = bridge.Runtime.cast(o1, api.androidx.window.extensions.embedding.EmbeddingRule.class);
                 case 8:
                     ((api.java.util.Collection) o0).add(o1);
                     block = 1; continue;
                 case 9:
-                    arg1 = api.java.lang.IllegalArgumentException.$allocate();
+                    rules = api.java.lang.IllegalArgumentException.$allocate();
                     o0 = "Unsupported rule type";
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalArgumentException) rules).$init(o0);
+                    throw (Throwable) rules;
                 case 10:
-                    arg1 = api.f7.q.d1(o0);
-                    return arg1;
+                    rules = api.f7.q.d1(o0);
+                    return rules;
             }
         }
     }
 
     /** translateActivityIntentPredicates(Ljava/util/Set;)Ljava/util/function/Predicate; */
-    public static Object translateActivityIntentPredicates(Object self, Object arg1) throws Throwable {
+    public static Object translateActivityIntentPredicates(Object self, Object splitPairFilters) throws Throwable {
         Object o0 = null;
         o0 = "splitPairFilters";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(splitPairFilters, o0);
         o0 = api.androidx.window.embedding.d.$allocate();
-        ((api.androidx.window.embedding.d) o0).$init(self, arg1);
+        ((api.androidx.window.embedding.d) o0).$init(self, splitPairFilters);
         return o0;
     }
 
     /** translateActivityPairPredicates(Ljava/util/Set;)Ljava/util/function/Predicate; */
-    public static Object translateActivityPairPredicates(Object self, Object arg1) throws Throwable {
+    public static Object translateActivityPairPredicates(Object self, Object splitPairFilters) throws Throwable {
         Object o0 = null;
         o0 = "splitPairFilters";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(splitPairFilters, o0);
         o0 = api.androidx.window.embedding.c.$allocate();
-        ((api.androidx.window.embedding.c) o0).$init(self, arg1);
+        ((api.androidx.window.embedding.c) o0).$init(self, splitPairFilters);
         return o0;
     }
 
     /** translateActivityPredicates(Ljava/util/Set;)Ljava/util/function/Predicate; */
-    public static Object translateActivityPredicates(Object self, Object arg1) throws Throwable {
+    public static Object translateActivityPredicates(Object self, Object activityFilters) throws Throwable {
         Object o0 = null;
         o0 = "activityFilters";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(activityFilters, o0);
         o0 = api.androidx.window.embedding.e.$allocate();
-        ((api.androidx.window.embedding.e) o0).$init(arg1);
+        ((api.androidx.window.embedding.e) o0).$init(activityFilters);
         return o0;
     }
 
     /** translateIntentPredicates(Ljava/util/Set;)Ljava/util/function/Predicate; */
-    public static Object translateIntentPredicates(Object self, Object arg1) throws Throwable {
+    public static Object translateIntentPredicates(Object self, Object activityFilters) throws Throwable {
         Object o0 = null;
         o0 = "activityFilters";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(activityFilters, o0);
         o0 = api.androidx.window.embedding.a.$allocate();
-        ((api.androidx.window.embedding.a) o0).$init(arg1);
+        ((api.androidx.window.embedding.a) o0).$init(activityFilters);
         return o0;
     }
 
     /** translateParentMetricsPredicate(Landroidx/window/embedding/SplitRule;)Ljava/util/function/Predicate; */
-    public static Object translateParentMetricsPredicate(Object self, Object arg1) throws Throwable {
+    public static Object translateParentMetricsPredicate(Object self, Object splitRule) throws Throwable {
         Object o0 = null;
         o0 = "splitRule";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(splitRule, o0);
         o0 = api.androidx.window.embedding.b.$allocate();
-        ((api.androidx.window.embedding.b) o0).$init(arg1);
+        ((api.androidx.window.embedding.b) o0).$init(splitRule);
         return o0;
     }
 }

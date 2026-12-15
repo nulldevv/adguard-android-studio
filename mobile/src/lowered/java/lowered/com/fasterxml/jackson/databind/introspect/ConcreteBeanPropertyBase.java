@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.ConcreteBeanPropertyBase */
+/** ConcreteBeanPropertyBase.java (com.fasterxml.jackson.databind.introspect.ConcreteBeanPropertyBase) */
 public final class ConcreteBeanPropertyBase {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/List; */

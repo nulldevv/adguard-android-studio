@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.tabs;
 
-/** com.google.android.material.tabs.TabLayout$SlidingTabIndicator */
+/** TabLayout.java (com.google.android.material.tabs.TabLayout$SlidingTabIndicator) */
 public final class TabLayout$SlidingTabIndicator {
     /** Landroid/animation/ValueAnimator; */
     public Object indicatorAnimator;

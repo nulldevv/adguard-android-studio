@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.low_level;
 
-/** com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l */
+/** LowLevelPreferencesBootstrapUpstreamsDetailsFragment.kt (com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l) */
 public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l {
     /** Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesBootstrapUpstreamsDetailsFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l {
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -32,7 +32,7 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$l {
         i2 = 0;
         o2 = null;
         i3 = 2;
-        api.Z4.k.p(o0, i1, o2, i3, o2);
+        api.Z4.NavigationFragment.p(o0, i1, o2, i3, o2);
         return;
     }
 }

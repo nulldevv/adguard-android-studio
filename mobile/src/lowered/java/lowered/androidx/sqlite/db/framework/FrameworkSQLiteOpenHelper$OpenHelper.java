@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db.framework;
 
-/** androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper */
+/** FrameworkSQLiteOpenHelper.kt (androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) */
 public final class FrameworkSQLiteOpenHelper$OpenHelper {
     /** Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper$Companion; */
     public static Object Companion;
@@ -29,7 +29,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
     }
 
     /** <init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$DBRefHolder;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;Z)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, int arg5) throws Throwable {
+    public static void initialize(Object self, Object arg1, Object name, Object dbRef, Object callback, int allowDataLossOnRecovery) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, iA4 = 0;
         int block = 0;
@@ -37,39 +37,39 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "dbRef";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(dbRef, o0);
                     o0 = "callback";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
-                    i5 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) arg4).version;
+                    api.kotlin.jvm.internal.Intrinsics.g(callback, o0);
+                    i5 = ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) callback).version;
                     o6 = api.androidx.sqlite.db.framework.c.$allocate();
-                    ((api.androidx.sqlite.db.framework.c) o6).$init(arg4, arg3);
+                    ((api.androidx.sqlite.db.framework.c) o6).$init(callback, dbRef);
                     i4 = 0;
                     o4 = null;
                     o1 = self;
                     o2 = arg1;
-                    o3 = arg2;
+                    o3 = name;
                     ((api.android.database.sqlite.SQLiteOpenHelper) o1).$init(o2, o3, o4, i5, o6);
                     ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).context = arg1;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).dbRef = arg3;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).callback = arg4;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).allowDataLossOnRecovery = arg5;
-                    arg3 = api.androidx.sqlite.util.ProcessLock.$allocate();
-                    if (arg2 != null) { block = 2; continue; }
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).dbRef = dbRef;
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).callback = callback;
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).allowDataLossOnRecovery = allowDataLossOnRecovery;
+                    dbRef = api.androidx.sqlite.util.ProcessLock.$allocate();
+                    if (name != null) { block = 2; continue; }
                 case 1:
-                    arg2 = api.java.util.UUID.randomUUID();
-                    arg2 = ((api.java.util.UUID) arg2).$toString();
-                    arg4 = "randomUUID().toString()";
-                    api.kotlin.jvm.internal.p.f(arg2, arg4);
+                    name = api.java.util.UUID.randomUUID();
+                    name = ((api.java.util.UUID) name).$toString();
+                    callback = "randomUUID().toString()";
+                    api.kotlin.jvm.internal.Intrinsics.f(name, callback);
                 case 2:
                     arg1 = ((api.android.content.Context) arg1).getCacheDir();
-                    arg4 = "context.cacheDir";
-                    api.kotlin.jvm.internal.p.f(arg1, arg4);
+                    callback = "context.cacheDir";
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, callback);
                     iA4 = 0;
-                    arg4 = null;
-                    ((api.androidx.sqlite.util.ProcessLock) arg3).$init(arg2, arg1, iA4);
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).lock = arg3;
+                    callback = null;
+                    ((api.androidx.sqlite.util.ProcessLock) dbRef).$init(name, arg1, iA4);
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).lock = dbRef;
                     return;
             }
         }
@@ -79,12 +79,12 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
     public static void _init_$lambda$0(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "$callback";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "$dbRef";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.Companion;
         o1 = "dbObj";
-        api.kotlin.jvm.internal.p.f(arg3, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o1);
         arg2 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$Companion) o0).getWrappedDb(arg2, arg3);
         ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) arg1).onCorruption(arg2);
         return;
@@ -97,21 +97,21 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
     }
 
     /** getWritableOrReadableDatabase(Z)Landroid/database/sqlite/SQLiteDatabase; */
-    public static Object getWritableOrReadableDatabase(Object self, int arg1) throws Throwable {
+    public static Object getWritableOrReadableDatabase(Object self, int writable) throws Throwable {
         Object o0 = null, oA1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "{\n                super.\u2026eDatabase()\n            }";
-                    if (arg1 == 0) { block = 2; continue; }
+                    if (writable == 0) { block = 2; continue; }
                 case 1:
                     oA1 = ((api.android.database.sqlite.SQLiteOpenHelper) self).$parent$getWritableDatabase();
-                    api.kotlin.jvm.internal.p.f(oA1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(oA1, o0);
                     block = 3; continue;
                 case 2:
                     oA1 = ((api.android.database.sqlite.SQLiteOpenHelper) self).$parent$getReadableDatabase();
-                    api.kotlin.jvm.internal.p.f(oA1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(oA1, o0);
                 case 3:
                     return oA1;
             }
@@ -119,7 +119,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
     }
 
     /** innerGetDatabase(Z)Landroid/database/sqlite/SQLiteDatabase; */
-    public static Object innerGetDatabase(Object self, int arg1) throws Throwable {
+    public static Object innerGetDatabase(Object self, int writable) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, oA1 = null;
         int i1 = 0, i2 = 0, i3 = 0;
         long l1 = 0L;
@@ -147,10 +147,10 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                     ((api.java.lang.StringBuilder) o2).append$2(o1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
                     o2 = "SupportSQLite";
-                    api.io.sentry.android.core.w0.f(o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o2, o1);
                 case 4:
                     try {
-                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWritableOrReadableDatabase(arg1);
+                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWritableOrReadableDatabase(writable);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -169,7 +169,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                     }
                 case 8:
                     try {
-                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWritableOrReadableDatabase(arg1);
+                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWritableOrReadableDatabase(writable);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 10; continue;
@@ -221,7 +221,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                     ((api.android.content.Context) o1).deleteDatabase(o0);
                 case 23:
                     try {
-                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWritableOrReadableDatabase(arg1);
+                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWritableOrReadableDatabase(writable);
                     } catch (caught.api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException error) {
                         caughtError = error;
                         block = 25; continue;
@@ -307,7 +307,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
     }
 
     /** getSupportDatabase(Z)Landroidx/sqlite/db/SupportSQLiteDatabase; */
-    public static Object getSupportDatabase(Object self, int arg1) throws Throwable {
+    public static Object getSupportDatabase(Object self, int writable) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA1 = null;
         int i1 = 0, i2 = 0;
         Throwable caughtError = null;
@@ -360,7 +360,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                     try {
                         ((api.androidx.sqlite.util.ProcessLock) o0).lock(i1);
                         ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).migrated = i2;
-                        o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).innerGetDatabase(arg1);
+                        o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).innerGetDatabase(writable);
                         i1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).migrated;
                         if (i1 == 0) { block = 8; continue; }
                     } catch (Throwable error) {
@@ -370,7 +370,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                 case 6:
                     try {
                         ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).close();
-                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getSupportDatabase(arg1);
+                        oA1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getSupportDatabase(writable);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -399,18 +399,18 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
     }
 
     /** getWrappedDb(Landroid/database/sqlite/SQLiteDatabase;)Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase; */
-    public static Object getWrappedDb(Object self, Object arg1) throws Throwable {
+    public static Object getWrappedDb(Object self, Object sqLiteDatabase) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "sqLiteDatabase";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(sqLiteDatabase, o0);
         o0 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.Companion;
         o1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).dbRef;
-        arg1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$Companion) o0).getWrappedDb(o1, arg1);
-        return arg1;
+        sqLiteDatabase = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$Companion) o0).getWrappedDb(o1, sqLiteDatabase);
+        return sqLiteDatabase;
     }
 
     /** onConfigure(Landroid/database/sqlite/SQLiteDatabase;)V */
-    public static void onConfigure(Object self, Object arg1) throws Throwable {
+    public static void onConfigure(Object self, Object db) throws Throwable {
         Object o0 = null, o1 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -418,12 +418,12 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(db, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).callback;
-                        arg1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(arg1);
-                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onConfigure(arg1);
+                        db = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(db);
+                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onConfigure(db);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -431,17 +431,17 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                 case 2:
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    db = caughtError;
                     o0 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException.$allocate();
                     o1 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName.ON_CONFIGURE;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) o0).$init(o1, arg1);
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) o0).$init(o1, db);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** onCreate(Landroid/database/sqlite/SQLiteDatabase;)V */
-    public static void onCreate(Object self, Object arg1) throws Throwable {
+    public static void onCreate(Object self, Object sqLiteDatabase) throws Throwable {
         Object o0 = null, o1 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -449,12 +449,12 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
             switch (block) {
                 case 0:
                     o0 = "sqLiteDatabase";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(sqLiteDatabase, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).callback;
-                        arg1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(arg1);
-                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onCreate(arg1);
+                        sqLiteDatabase = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(sqLiteDatabase);
+                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onCreate(sqLiteDatabase);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -462,17 +462,17 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                 case 2:
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    sqLiteDatabase = caughtError;
                     o0 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException.$allocate();
                     o1 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName.ON_CREATE;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) o0).$init(o1, arg1);
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) o0).$init(o1, sqLiteDatabase);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** onDowngrade(Landroid/database/sqlite/SQLiteDatabase;II)V */
-    public static void onDowngrade(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void onDowngrade(Object self, Object db, int oldVersion, int newVersion) throws Throwable {
         Object o0 = null, oA2 = null, oA3 = null;
         int i0 = 0;
         Throwable caughtError = null;
@@ -481,14 +481,14 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(db, o0);
                     i0 = 1;
                     ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).migrated = i0;
                 case 1:
                     try {
                         o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).callback;
-                        arg1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(arg1);
-                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onDowngrade(arg1, arg2, arg3);
+                        db = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(db);
+                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onDowngrade(db, oldVersion, newVersion);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -496,17 +496,17 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                 case 2:
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    db = caughtError;
                     oA2 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException.$allocate();
                     oA3 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName.ON_DOWNGRADE;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) oA2).$init(oA3, arg1);
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) oA2).$init(oA3, db);
                     throw (Throwable) oA2;
             }
         }
     }
 
     /** onOpen(Landroid/database/sqlite/SQLiteDatabase;)V */
-    public static void onOpen(Object self, Object arg1) throws Throwable {
+    public static void onOpen(Object self, Object db) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -515,14 +515,14 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(db, o0);
                     i0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).migrated;
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
                     try {
                         o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).callback;
-                        arg1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(arg1);
-                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onOpen(arg1);
+                        db = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(db);
+                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onOpen(db);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -530,10 +530,10 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg1 = caughtError;
+                    db = caughtError;
                     o0 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException.$allocate();
                     o1 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName.ON_OPEN;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) o0).$init(o1, arg1);
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) o0).$init(o1, db);
                     throw (Throwable) o0;
                 case 4:
                     iA1 = 1;
@@ -544,7 +544,7 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
     }
 
     /** onUpgrade(Landroid/database/sqlite/SQLiteDatabase;II)V */
-    public static void onUpgrade(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void onUpgrade(Object self, Object sqLiteDatabase, int oldVersion, int newVersion) throws Throwable {
         Object o0 = null, oA2 = null, oA3 = null;
         int i0 = 0;
         Throwable caughtError = null;
@@ -553,14 +553,14 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
             switch (block) {
                 case 0:
                     o0 = "sqLiteDatabase";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(sqLiteDatabase, o0);
                     i0 = 1;
                     ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).migrated = i0;
                 case 1:
                     try {
                         o0 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).callback;
-                        arg1 = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(arg1);
-                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onUpgrade(arg1, arg2, arg3);
+                        sqLiteDatabase = ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper) self).getWrappedDb(sqLiteDatabase);
+                        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Callback) o0).onUpgrade(sqLiteDatabase, oldVersion, newVersion);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -568,10 +568,10 @@ public final class FrameworkSQLiteOpenHelper$OpenHelper {
                 case 2:
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    sqLiteDatabase = caughtError;
                     oA2 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException.$allocate();
                     oA3 = api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName.ON_UPGRADE;
-                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) oA2).$init(oA3, arg1);
+                    ((api.androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackException) oA2).$init(oA3, sqLiteDatabase);
                     throw (Throwable) oA2;
             }
         }

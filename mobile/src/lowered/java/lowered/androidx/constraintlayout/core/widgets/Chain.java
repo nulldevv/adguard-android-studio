@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets;
 
-/** androidx.constraintlayout.core.widgets.Chain */
+/** Chain.java (androidx.constraintlayout.core.widgets.Chain) */
 public final class Chain {
     public static boolean DEBUG;
     public static boolean USE_CHAIN_OPTIMIZATION;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.LocalTimeDeserializer */
+/** LocalTimeDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.LocalTimeDeserializer) */
 public final class LocalTimeDeserializer {
     /** Ljava/time/format/DateTimeFormatter; */
     public static Object DEFAULT_FORMATTER;

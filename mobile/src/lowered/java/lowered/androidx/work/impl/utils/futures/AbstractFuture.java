@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils.futures;
 
-/** androidx.work.impl.utils.futures.AbstractFuture */
+/** AbstractFuture.java (androidx.work.impl.utils.futures.AbstractFuture) */
 public final class AbstractFuture {
     /** Landroidx/work/impl/utils/futures/AbstractFuture$AtomicHelper; */
     public static Object ATOMIC_HELPER;
@@ -1243,7 +1243,7 @@ public final class AbstractFuture {
                 case 6:
                     try {
                         o1 = api.androidx.work.impl.utils.futures.DirectExecutor.INSTANCE;
-                        ((api.a6.a) arg1).addListener(o0, o1);
+                        ((api.a6.ListenableFuture) arg1).addListener(o0, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;

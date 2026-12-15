@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteCompat$Api29Impl */
+/** SupportSQLiteCompat.kt (androidx.sqlite.db.SupportSQLiteCompat$Api29Impl) */
 public final class SupportSQLiteCompat$Api29Impl {
     /** Landroidx/sqlite/db/SupportSQLiteCompat$Api29Impl; */
     public static Object INSTANCE;
@@ -21,25 +21,25 @@ public final class SupportSQLiteCompat$Api29Impl {
     }
 
     /** getNotificationUris(Landroid/database/Cursor;)Ljava/util/List; */
-    public static Object getNotificationUris(Object arg1) throws Throwable {
+    public static Object getNotificationUris(Object cursor) throws Throwable {
         Object o0 = null;
         o0 = "cursor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = ((api.android.database.Cursor) arg1).getNotificationUris();
-        api.kotlin.jvm.internal.p.d(arg1);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(cursor, o0);
+        cursor = ((api.android.database.Cursor) cursor).getNotificationUris();
+        api.kotlin.jvm.internal.Intrinsics.d(cursor);
+        return cursor;
     }
 
     /** setNotificationUris(Landroid/database/Cursor;Landroid/content/ContentResolver;Ljava/util/List;)V */
-    public static void setNotificationUris(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void setNotificationUris(Object cursor, Object cr, Object uris) throws Throwable {
         Object o0 = null;
         o0 = "cursor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(cursor, o0);
         o0 = "cr";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(cr, o0);
         o0 = "uris";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
-        ((api.android.database.Cursor) arg1).setNotificationUris(arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(uris, o0);
+        ((api.android.database.Cursor) cursor).setNotificationUris(cr, uris);
         return;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager.widget;
 
-/** androidx.viewpager.widget.PagerAdapter */
+/** PagerAdapter.java (androidx.viewpager.widget.PagerAdapter) */
 public abstract class PagerAdapter {
     public static final int POSITION_NONE = -2;
     public static final int POSITION_UNCHANGED = -1;

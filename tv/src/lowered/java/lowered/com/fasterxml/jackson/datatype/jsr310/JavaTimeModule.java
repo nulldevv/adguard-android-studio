@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310;
 
-/** com.fasterxml.jackson.datatype.jsr310.JavaTimeModule */
+/** JavaTimeModule.java (com.fasterxml.jackson.datatype.jsr310.JavaTimeModule) */
 public final class JavaTimeModule {
     public static final long serialVersionUID = 1L;
 

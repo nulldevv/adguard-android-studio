@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.https_ca_installation;
 
-/** com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i */
+/** HttpsInstallCAFragment.kt (com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) */
 public final class HttpsInstallCAFragment$i {
     /** Lcom/adguard/android/ui/fragment/https_ca_installation/HttpsInstallCAFragment; */
     public Object e;
@@ -19,7 +19,7 @@ public final class HttpsInstallCAFragment$i {
         ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).j = arg3;
         ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).k = arg4;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -33,14 +33,14 @@ public final class HttpsInstallCAFragment$i {
     public static void c(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null;
         arg3 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
         arg3 = "$configuration";
-        api.kotlin.jvm.internal.p.g(arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
         arg3 = api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment.E(arg1);
-        o0 = api.z.d.OpenSettingsInstallationInstructionsClick;
+        o0 = api.z.EventName.OpenSettingsInstallationInstructionsClick;
         o1 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment) arg1).I();
-        ((api.M5.a) arg3).a(o0, o1);
-        arg2 = ((api.I2.I$c) arg2).h();
+        ((api.M5.TelemetryViewModel) arg3).a(o0, o1);
+        arg2 = ((api.I2.HttpsInstallCaViewModel$c) arg2).getSettingsNavigationType();
         api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment.G(arg1, arg2);
         return;
     }
@@ -55,17 +55,17 @@ public final class HttpsInstallCAFragment$i {
                 case 0:
                     i0 = 1;
                     o1 = "configuration";
-                    api.kotlin.jvm.internal.p.g(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o1);
                     o1 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).e;
                     o1 = api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment.D(o1);
                     if (o1 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o2 = api.h5.a.a;
+                    o2 = api.h5.Animation.a;
                     o3 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).i;
                     o4 = "$progress";
-                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o4);
                     o4 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).j;
                     o5 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).k;
                     i6 = 3;
@@ -84,7 +84,7 @@ public final class HttpsInstallCAFragment$i {
                     o4 = o6;
                     i6 = i7;
                     o7 = o8;
-                    api.h5.a.q(o2, o3, o4, o5, i6, o7);
+                    api.h5.Animation.q(o2, o3, o4, o5, i6, o7);
                     o2 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).e;
                     o2 = ((api.androidx.fragment.app.Fragment) o2).getArguments();
                     i3 = 0;
@@ -97,26 +97,26 @@ public final class HttpsInstallCAFragment$i {
                 case 4:
                     o2 = o3;
                 case 5:
-                    i4 = (o2 instanceof api.J.q ? 1 : 0);
+                    i4 = (o2 instanceof api.J.SecurityCertificateType ? 1 : 0);
                     if (i4 == 0) { block = 7; continue; }
                 case 6:
                     o3 = o2;
-                    o3 = bridge.Runtime.cast(o3, api.J.q.class);
+                    o3 = bridge.Runtime.cast(o3, api.J.SecurityCertificateType.class);
                 case 7:
                     if (o3 != null) { block = 9; continue; }
                 case 8:
-                    o3 = api.J.q.Personal;
+                    o3 = api.J.SecurityCertificateType.Personal;
                 case 9:
-                    i2 = ((api.I2.I$c) arg1).e();
+                    i2 = ((api.I2.HttpsInstallCaViewModel$c) arg1).getCertInstalled();
                     if (i2 == 0) { block = 11; continue; }
                 case 10:
-                    o2 = api.J.q.Personal;
+                    o2 = api.J.SecurityCertificateType.Personal;
                     if (o3 == o2) { block = 13; continue; }
                 case 11:
-                    i2 = ((api.I2.I$c) arg1).d();
+                    i2 = ((api.I2.HttpsInstallCaViewModel$c) arg1).getCertAndIntermediateCertInstalled();
                     if (i2 == 0) { block = 15; continue; }
                 case 12:
-                    o2 = api.J.q.Intermediate;
+                    o2 = api.J.SecurityCertificateType.Intermediate;
                     if (o3 != o2) { block = 15; continue; }
                 case 13:
                     o2 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).e;
@@ -125,7 +125,7 @@ public final class HttpsInstallCAFragment$i {
                 case 14:
                     o3 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).e;
                     o3 = api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment.E(o3);
-                    ((api.I2.I) o3).n(i0);
+                    ((api.I2.HttpsInstallCaViewModel) o3).n(i0);
                     i0 = -1;
                     ((api.android.app.Activity) o2).setResult(i0);
                     ((api.android.app.Activity) o2).finish();
@@ -133,7 +133,7 @@ public final class HttpsInstallCAFragment$i {
                     o0 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).e;
                     o2 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).k;
                     o3 = "$recycler";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment.H(o0, o2, arg1);
                     o0 = ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).e;
                     o2 = api.R1.d.$allocate();
@@ -146,9 +146,9 @@ public final class HttpsInstallCAFragment$i {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.I2.I$c.class);
+        arg1 = bridge.Runtime.cast(arg1, api.I2.HttpsInstallCaViewModel$c.class);
         ((api.com.adguard.android.ui.fragment.https_ca_installation.HttpsInstallCAFragment$i) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

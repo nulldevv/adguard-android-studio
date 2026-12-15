@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkerUpdater */
+/** WorkerUpdater.kt (androidx.work.impl.WorkerUpdater) */
 public final class WorkerUpdater {
 
     /** a(Landroidx/work/impl/WorkManagerImpl;Ljava/lang/String;Landroidx/work/impl/OperationImpl;Lt7/a;Landroidx/work/WorkRequest;)V */
@@ -25,11 +25,11 @@ public final class WorkerUpdater {
     public static Object enqueueUniquelyNamedPeriodic(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "name";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "workRequest";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = api.androidx.work.impl.OperationImpl.$allocate();
         ((api.androidx.work.impl.OperationImpl) o0).$init();
         o5 = api.androidx.work.impl.WorkerUpdater$enqueueUniquelyNamedPeriodic$enqueueNew$1.$allocate();
@@ -61,17 +61,17 @@ public final class WorkerUpdater {
                     o1 = arg3;
                     o2 = "$this_enqueueUniquelyNamedPeriodic";
                     o3 = arg1;
-                    api.kotlin.jvm.internal.p.g(o3, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o3, o2);
                     o2 = "$name";
-                    api.kotlin.jvm.internal.p.g(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o0, o2);
                     o2 = "$operation";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = "$enqueueNew";
                     o4 = arg4;
-                    api.kotlin.jvm.internal.p.g(o4, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o4, o2);
                     o2 = "$workRequest";
                     o5 = arg5;
-                    api.kotlin.jvm.internal.p.g(o5, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o5, o2);
                     o2 = ((api.androidx.work.impl.WorkManagerImpl) arg1).getWorkDatabase();
                     o2 = ((api.androidx.work.impl.WorkDatabase) o2).workSpecDao();
                     o6 = ((api.androidx.work.impl.model.WorkSpecDao) o2).getWorkSpecIdAndStatesForName(o0);
@@ -87,7 +87,7 @@ public final class WorkerUpdater {
                     o6 = bridge.Runtime.cast(o6, api.androidx.work.impl.model.WorkSpec$IdAndState.class);
                     if (o6 != null) { block = 4; continue; }
                 case 3:
-                    ((api.t7.a) arg4).invoke();
+                    ((api.t7.Functions$a) arg4).invoke();
                     return;
                 case 4:
                     o7 = ((api.androidx.work.impl.model.WorkSpec$IdAndState) o6).id;
@@ -126,7 +126,7 @@ public final class WorkerUpdater {
                 case 9:
                     o0 = ((api.androidx.work.impl.model.WorkSpec$IdAndState) o6).id;
                     ((api.androidx.work.impl.model.WorkSpecDao) o2).delete(o0);
-                    ((api.t7.a) arg4).invoke();
+                    ((api.t7.Functions$a) arg4).invoke();
                     return;
                 case 10:
                     o7 = ((api.androidx.work.WorkRequest) arg5).getWorkSpec();
@@ -175,16 +175,16 @@ public final class WorkerUpdater {
                     try {
                         o0 = ((api.androidx.work.impl.WorkManagerImpl) arg1).getProcessor();
                         o2 = "processor";
-                        api.kotlin.jvm.internal.p.f(o0, o2);
+                        api.kotlin.jvm.internal.Intrinsics.f(o0, o2);
                         o2 = ((api.androidx.work.impl.WorkManagerImpl) arg1).getWorkDatabase();
                         o4 = "workDatabase";
-                        api.kotlin.jvm.internal.p.f(o2, o4);
+                        api.kotlin.jvm.internal.Intrinsics.f(o2, o4);
                         o4 = ((api.androidx.work.impl.WorkManagerImpl) arg1).getConfiguration();
                         o6 = "configuration";
-                        api.kotlin.jvm.internal.p.f(o4, o6);
+                        api.kotlin.jvm.internal.Intrinsics.f(o4, o6);
                         o3 = ((api.androidx.work.impl.WorkManagerImpl) arg1).getSchedulers();
                         o6 = "schedulers";
-                        api.kotlin.jvm.internal.p.f(o3, o6);
+                        api.kotlin.jvm.internal.Intrinsics.f(o3, o6);
                         o46 = ((api.androidx.work.WorkRequest) arg5).getTags();
                         o41 = o0;
                         o42 = o2;
@@ -225,9 +225,9 @@ public final class WorkerUpdater {
     public static Object updateWorkImpl(Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "workRequest";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = api.androidx.work.impl.utils.futures.SettableFuture.create();
         o1 = ((api.androidx.work.impl.WorkManagerImpl) arg1).getWorkTaskExecutor();
         o1 = ((api.androidx.work.impl.utils.taskexecutor.TaskExecutor) o1).getSerialTaskExecutor();
@@ -235,20 +235,20 @@ public final class WorkerUpdater {
         ((api.androidx.work.impl.h) o2).$init(o0, arg1, arg2);
         ((api.java.util.concurrent.Executor) o1).execute(o2);
         arg1 = "future";
-        api.kotlin.jvm.internal.p.f(o0, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, arg1);
         return o0;
     }
 
     /** updateWorkImpl(Landroidx/work/impl/Processor;Landroidx/work/impl/WorkDatabase;Landroidx/work/Configuration;Ljava/util/List;Landroidx/work/impl/model/WorkSpec;Ljava/util/Set;)Landroidx/work/WorkManager$UpdateResult; */
-    public static Object updateWorkImpl$2(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+    public static Object updateWorkImpl2(Object processor, Object workDatabase, Object configuration, Object schedulers, Object newWorkSpec, Object tags) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i0 = 0, i1 = 0, i7 = 0, iA0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o5 = ((api.androidx.work.impl.model.WorkSpec) arg5).id;
-                    o0 = ((api.androidx.work.impl.WorkDatabase) arg2).workSpecDao();
+                    o5 = ((api.androidx.work.impl.model.WorkSpec) newWorkSpec).id;
+                    o0 = ((api.androidx.work.impl.WorkDatabase) workDatabase).workSpecDao();
                     o2 = ((api.androidx.work.impl.model.WorkSpecDao) o0).getWorkSpec(o5);
                     if (o2 == null) { block = 15; continue; }
                 case 1:
@@ -256,18 +256,18 @@ public final class WorkerUpdater {
                     i0 = ((api.androidx.work.WorkInfo$State) o0).isFinished();
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
-                    arg1 = api.androidx.work.WorkManager$UpdateResult.NOT_APPLIED;
-                    return arg1;
+                    processor = api.androidx.work.WorkManager$UpdateResult.NOT_APPLIED;
+                    return processor;
                 case 3:
                     i0 = ((api.androidx.work.impl.model.WorkSpec) o2).isPeriodic();
-                    i1 = ((api.androidx.work.impl.model.WorkSpec) arg5).isPeriodic();
+                    i1 = ((api.androidx.work.impl.model.WorkSpec) newWorkSpec).isPeriodic();
                     i0 = i0 ^ i1;
                     if (i0 != 0) { block = 14; continue; }
                 case 4:
-                    iA0 = ((api.androidx.work.impl.Processor) arg1).isEnqueued(o5);
+                    iA0 = ((api.androidx.work.impl.Processor) processor).isEnqueued(o5);
                     if (iA0 != 0) { block = 8; continue; }
                 case 5:
-                    o0 = ((api.java.lang.Iterable) arg4).iterator();
+                    o0 = ((api.java.lang.Iterable) schedulers).iterator();
                 case 6:
                     i1 = ((api.java.util.Iterator) o0).hasNext();
                     if (i1 == 0) { block = 8; continue; }
@@ -279,57 +279,57 @@ public final class WorkerUpdater {
                 case 8:
                     o8 = api.androidx.work.impl.g.$allocate();
                     o0 = o8;
-                    o1 = arg2;
-                    o3 = arg5;
-                    o4 = arg4;
-                    o6 = arg6;
+                    o1 = workDatabase;
+                    o3 = newWorkSpec;
+                    o4 = schedulers;
+                    o6 = tags;
                     i7 = iA0;
                     ((api.androidx.work.impl.g) o0).$init(o1, o2, o3, o4, o5, o6, i7);
-                    ((api.androidx.room.RoomDatabase) arg2).runInTransaction$2(o8);
+                    ((api.androidx.room.RoomDatabase) workDatabase).runInTransaction2(o8);
                     if (iA0 != 0) { block = 10; continue; }
                 case 9:
-                    api.androidx.work.impl.Schedulers.schedule(arg3, arg2, arg4);
+                    api.androidx.work.impl.Schedulers.schedule(configuration, workDatabase, schedulers);
                 case 10:
                     if (iA0 == 0) { block = 12; continue; }
                 case 11:
-                    arg1 = api.androidx.work.WorkManager$UpdateResult.APPLIED_FOR_NEXT_RUN;
+                    processor = api.androidx.work.WorkManager$UpdateResult.APPLIED_FOR_NEXT_RUN;
                     block = 13; continue;
                 case 12:
-                    arg1 = api.androidx.work.WorkManager$UpdateResult.APPLIED_IMMEDIATELY;
+                    processor = api.androidx.work.WorkManager$UpdateResult.APPLIED_IMMEDIATELY;
                 case 13:
-                    return arg1;
+                    return processor;
                 case 14:
-                    arg1 = api.androidx.work.impl.WorkerUpdater$updateWorkImpl$type$1.INSTANCE;
-                    arg2 = api.java.lang.UnsupportedOperationException.$allocate();
-                    arg3 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg3).$init();
-                    arg4 = "Can\'t update ";
-                    ((api.java.lang.StringBuilder) arg3).append(arg4);
-                    arg4 = ((api.kotlin.jvm.functions.Function1) arg1).invoke(o2);
-                    arg4 = bridge.Runtime.cast(arg4, api.java.lang.String.class);
-                    ((api.java.lang.StringBuilder) arg3).append(arg4);
-                    arg4 = " Worker to ";
-                    ((api.java.lang.StringBuilder) arg3).append(arg4);
-                    arg1 = ((api.kotlin.jvm.functions.Function1) arg1).invoke(arg5);
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.String.class);
-                    ((api.java.lang.StringBuilder) arg3).append(arg1);
-                    arg1 = " Worker. Update operation must preserve worker\'s type.";
-                    ((api.java.lang.StringBuilder) arg3).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) arg3).$toString();
-                    ((api.java.lang.UnsupportedOperationException) arg2).$init(arg1);
-                    throw (Throwable) arg2;
+                    processor = api.androidx.work.impl.WorkerUpdater$updateWorkImpl$type$1.INSTANCE;
+                    workDatabase = api.java.lang.UnsupportedOperationException.$allocate();
+                    configuration = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) configuration).$init();
+                    schedulers = "Can\'t update ";
+                    ((api.java.lang.StringBuilder) configuration).append(schedulers);
+                    schedulers = ((api.kotlin.jvm.functions.Function1) processor).invoke(o2);
+                    schedulers = bridge.Runtime.cast(schedulers, api.java.lang.String.class);
+                    ((api.java.lang.StringBuilder) configuration).append(schedulers);
+                    schedulers = " Worker to ";
+                    ((api.java.lang.StringBuilder) configuration).append(schedulers);
+                    processor = ((api.kotlin.jvm.functions.Function1) processor).invoke(newWorkSpec);
+                    processor = bridge.Runtime.cast(processor, api.java.lang.String.class);
+                    ((api.java.lang.StringBuilder) configuration).append(processor);
+                    processor = " Worker. Update operation must preserve worker\'s type.";
+                    ((api.java.lang.StringBuilder) configuration).append(processor);
+                    processor = ((api.java.lang.StringBuilder) configuration).$toString();
+                    ((api.java.lang.UnsupportedOperationException) workDatabase).$init(processor);
+                    throw (Throwable) workDatabase;
                 case 15:
-                    arg1 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg2 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg2).$init();
-                    arg3 = "Worker with ";
-                    ((api.java.lang.StringBuilder) arg2).append(arg3);
-                    ((api.java.lang.StringBuilder) arg2).append(o5);
-                    arg3 = " doesn\'t exist";
-                    ((api.java.lang.StringBuilder) arg2).append(arg3);
-                    arg2 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    processor = api.java.lang.IllegalArgumentException.$allocate();
+                    workDatabase = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) workDatabase).$init();
+                    configuration = "Worker with ";
+                    ((api.java.lang.StringBuilder) workDatabase).append(configuration);
+                    ((api.java.lang.StringBuilder) workDatabase).append(o5);
+                    configuration = " doesn\'t exist";
+                    ((api.java.lang.StringBuilder) workDatabase).append(configuration);
+                    workDatabase = ((api.java.lang.StringBuilder) workDatabase).$toString();
+                    ((api.java.lang.IllegalArgumentException) processor).$init(workDatabase);
+                    throw (Throwable) processor;
             }
         }
     }
@@ -350,18 +350,18 @@ public final class WorkerUpdater {
                     o4 = arg3;
                     o5 = "$workDatabase";
                     o15 = arg1;
-                    api.kotlin.jvm.internal.p.g(o15, o5);
+                    api.kotlin.jvm.internal.Intrinsics.g(o15, o5);
                     o5 = "$oldWorkSpec";
-                    api.kotlin.jvm.internal.p.g(o0, o5);
+                    api.kotlin.jvm.internal.Intrinsics.g(o0, o5);
                     o5 = "$newWorkSpec";
                     o13 = arg3;
-                    api.kotlin.jvm.internal.p.g(o13, o5);
+                    api.kotlin.jvm.internal.Intrinsics.g(o13, o5);
                     o5 = "$schedulers";
-                    api.kotlin.jvm.internal.p.g(o1, o5);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o5);
                     o5 = "$workSpecId";
-                    api.kotlin.jvm.internal.p.g(o2, o5);
+                    api.kotlin.jvm.internal.Intrinsics.g(o2, o5);
                     o5 = "$tags";
-                    api.kotlin.jvm.internal.p.g(o3, o5);
+                    api.kotlin.jvm.internal.Intrinsics.g(o3, o5);
                     o14 = ((api.androidx.work.impl.WorkDatabase) arg1).workSpecDao();
                     o11 = ((api.androidx.work.impl.WorkDatabase) arg1).workTagDao();
                     o6 = ((api.androidx.work.impl.model.WorkSpec) o0).state;
@@ -445,9 +445,9 @@ public final class WorkerUpdater {
             switch (block) {
                 case 0:
                     o0 = "$this_updateWorkImpl";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "$workRequest";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     i0 = ((api.androidx.work.impl.utils.futures.AbstractFuture) arg1).isCancelled();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -456,16 +456,16 @@ public final class WorkerUpdater {
                     try {
                         o1 = ((api.androidx.work.impl.WorkManagerImpl) arg2).getProcessor();
                         o0 = "processor";
-                        api.kotlin.jvm.internal.p.f(o1, o0);
+                        api.kotlin.jvm.internal.Intrinsics.f(o1, o0);
                         o2 = ((api.androidx.work.impl.WorkManagerImpl) arg2).getWorkDatabase();
                         o0 = "workDatabase";
-                        api.kotlin.jvm.internal.p.f(o2, o0);
+                        api.kotlin.jvm.internal.Intrinsics.f(o2, o0);
                         o3 = ((api.androidx.work.impl.WorkManagerImpl) arg2).getConfiguration();
                         o0 = "configuration";
-                        api.kotlin.jvm.internal.p.f(o3, o0);
+                        api.kotlin.jvm.internal.Intrinsics.f(o3, o0);
                         o4 = ((api.androidx.work.impl.WorkManagerImpl) arg2).getSchedulers();
                         arg2 = "schedulers";
-                        api.kotlin.jvm.internal.p.f(o4, arg2);
+                        api.kotlin.jvm.internal.Intrinsics.f(o4, arg2);
                         o5 = ((api.androidx.work.WorkRequest) arg3).getWorkSpec();
                         o6 = ((api.androidx.work.WorkRequest) arg3).getTags();
                         arg2 = api.androidx.work.impl.WorkerUpdater.updateWorkImpl(o1, o2, o3, o4, o5, o6);

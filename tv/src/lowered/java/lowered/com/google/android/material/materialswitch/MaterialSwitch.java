@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.materialswitch;
 
-/** com.google.android.material.materialswitch.MaterialSwitch */
+/** MaterialSwitch.java (com.google.android.material.materialswitch.MaterialSwitch) */
 public final class MaterialSwitch {
     public static int DEF_STYLE_RES;
     /** [I */

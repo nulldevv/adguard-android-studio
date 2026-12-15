@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.CoroutineWorker$getForegroundInfoAsync$1 */
+/** CoroutineWorker.kt (androidx.work.CoroutineWorker$getForegroundInfoAsync$1) */
 public final class CoroutineWorker$getForegroundInfoAsync$1 {
     /** Landroidx/work/JobListenableFuture; */
     public Object $jobFuture;
@@ -16,7 +16,7 @@ public final class CoroutineWorker$getForegroundInfoAsync$1 {
         ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).$jobFuture = arg1;
         ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).this$0 = arg2;
         iA1 = 2;
-        ((api.t6.l) self).$init(iA1, arg3);
+        ((api.t6.ContinuationImpl$l) self).$init(iA1, arg3);
         return;
     }
 
@@ -34,15 +34,15 @@ public final class CoroutineWorker$getForegroundInfoAsync$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1.class);
-        arg2 = api.m6.E.a;
+        arg2 = api.m6.Unit.a;
         arg1 = ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.X7.G.class);
-        arg2 = bridge.Runtime.cast(arg2, api.r6.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.X7.CoroutineScope$G.class);
+        arg2 = bridge.Runtime.cast(arg2, api.r6.Continuation$d.class);
         arg1 = ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -64,7 +64,7 @@ public final class CoroutineWorker$getForegroundInfoAsync$1 {
                 case 2:
                     o0 = ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).L$0;
                     o0 = bridge.Runtime.cast(o0, api.androidx.work.JobListenableFuture.class);
-                    api.m6.p.b(arg1);
+                    api.m6.Result$p.b(arg1);
                     block = 7; continue;
                 case 3:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -72,7 +72,7 @@ public final class CoroutineWorker$getForegroundInfoAsync$1 {
                     ((api.java.lang.IllegalStateException) arg1).$init(o0);
                     throw (Throwable) arg1;
                 case 4:
-                    api.m6.p.b(arg1);
+                    api.m6.Result$p.b(arg1);
                     arg1 = ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).$jobFuture;
                     o1 = ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).this$0;
                     ((api.androidx.work.CoroutineWorker$getForegroundInfoAsync$1) self).L$0 = arg1;
@@ -86,7 +86,7 @@ public final class CoroutineWorker$getForegroundInfoAsync$1 {
                     arg1 = o1;
                 case 7:
                     ((api.androidx.work.JobListenableFuture) o0).complete(arg1);
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     return arg1;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.ActionMenuItemView */
+/** ActionMenuItemView.java (androidx.appcompat.view.menu.ActionMenuItemView) */
 public final class ActionMenuItemView {
     public static final int MAX_ICON_SIZE = 32;
     public static final String TAG = "ActionMenuItemView";

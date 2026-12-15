@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1 */
+/** SafeWindowLayoutComponentProvider.kt (androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1) */
 public final class SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1 {
     /** Ljava/lang/ClassLoader; */
     public Object $classLoader;
@@ -11,7 +11,7 @@ public final class SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1 {
         ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1) self).$classLoader = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -33,12 +33,12 @@ public final class SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1 {
                     o2 = ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowExtensionsValid$1) self).$classLoader;
                     o2 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$windowLayoutComponentClass(o0, o2);
                     o3 = "getWindowLayoutComponentMethod";
-                    api.kotlin.jvm.internal.p.e(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o3);
                     i3 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$isPublic(o0, o1);
                     if (i3 == 0) { block = 3; continue; }
                 case 1:
                     o3 = "windowLayoutComponentClass";
-                    api.kotlin.jvm.internal.p.e(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o3);
                     i0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$doesReturn$2(o0, o1, o2);
                     if (i0 == 0) { block = 3; continue; }
                 case 2:

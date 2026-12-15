@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.IteratorSerializer */
+/** IteratorSerializer.java (com.fasterxml.jackson.databind.ser.impl.IteratorSerializer) */
 public final class IteratorSerializer {
 
     /** <init>(Lcom/fasterxml/jackson/databind/JavaType;ZLcom/fasterxml/jackson/databind/jsontype/TypeSerializer;)V */

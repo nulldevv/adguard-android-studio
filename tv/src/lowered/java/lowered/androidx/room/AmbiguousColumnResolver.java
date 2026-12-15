@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.AmbiguousColumnResolver */
+/** AmbiguousColumnResolver.kt (androidx.room.AmbiguousColumnResolver) */
 public final class AmbiguousColumnResolver {
     /** Landroidx/room/AmbiguousColumnResolver; */
     public static Object INSTANCE;
@@ -21,21 +21,21 @@ public final class AmbiguousColumnResolver {
     }
 
     /** dfs(Ljava/util/List;Ljava/util/List;ILkotlin/jvm/functions/Function1;)V */
-    public static void dfs(Object self, Object arg1, Object arg2, int arg3, Object arg4) throws Throwable {
+    public static void dfs(Object self, Object content, Object current, int depth, Object arg4) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.java.util.List) arg1).size();
-                    if (arg3 != i0) { block = 2; continue; }
+                    i0 = ((api.java.util.List) content).size();
+                    if (depth != i0) { block = 2; continue; }
                 case 1:
-                    arg1 = api.n6.q.Z0(arg2);
-                    ((api.kotlin.jvm.functions.Function1) arg4).invoke(arg1);
+                    content = api.n6.q.Z0(current);
+                    ((api.kotlin.jvm.functions.Function1) arg4).invoke(content);
                     return;
                 case 2:
-                    o0 = ((api.java.util.List) arg1).get(arg3);
+                    o0 = ((api.java.util.List) content).get(depth);
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Iterable.class);
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 3:
@@ -43,11 +43,11 @@ public final class AmbiguousColumnResolver {
                     if (i1 == 0) { block = 5; continue; }
                 case 4:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    ((api.java.util.List) arg2).add(o1);
+                    ((api.java.util.List) current).add(o1);
                     o1 = api.androidx.room.AmbiguousColumnResolver.INSTANCE;
-                    i2 = arg3 + 1;
-                    ((api.androidx.room.AmbiguousColumnResolver) o1).dfs(arg1, arg2, i2, arg4);
-                    api.n6.q.L(arg2);
+                    i2 = depth + 1;
+                    ((api.androidx.room.AmbiguousColumnResolver) o1).dfs(content, current, i2, arg4);
+                    api.n6.q.L(current);
                     block = 3; continue;
                 case 5:
                     return;
@@ -82,14 +82,14 @@ public final class AmbiguousColumnResolver {
     }
 
     /** rabinKarpSearch(Ljava/util/List;[Ljava/lang/String;LB6/o;)V */
-    public static void rabinKarpSearch(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void rabinKarpSearch(Object self, Object content, Object pattern, Object onHashMatch) throws Throwable {
         Object o0 = null, o1 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = java.lang.reflect.Array.getLength(arg2);
+                    i0 = java.lang.reflect.Array.getLength(pattern);
                     i1 = 0;
                     o1 = null;
                     i2 = i1;
@@ -97,14 +97,14 @@ public final class AmbiguousColumnResolver {
                 case 1:
                     if (i2 >= i0) { block = 3; continue; }
                 case 2:
-                    o4 = ((Object[]) arg2)[i2];
+                    o4 = ((Object[]) pattern)[i2];
                     i4 = ((api.java.lang.String) o4).$hashCode();
                     i3 = i3 + i4;
                     i2 = i2 + 1;
                     block = 1; continue;
                 case 3:
-                    iA2 = java.lang.reflect.Array.getLength(arg2);
-                    o0 = ((api.java.util.List) arg1).subList(i1, iA2);
+                    iA2 = java.lang.reflect.Array.getLength(pattern);
+                    o0 = ((api.java.util.List) content).subList(i1, iA2);
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                     i2 = i1;
                 case 4:
@@ -122,25 +122,25 @@ public final class AmbiguousColumnResolver {
                 case 7:
                     o0 = api.java.lang.Integer.valueOf(i1);
                     o4 = api.java.lang.Integer.valueOf(iA2);
-                    o5 = ((api.java.util.List) arg1).subList(i1, iA2);
-                    ((api.B6.o) arg3).invoke(o0, o4, o5);
+                    o5 = ((api.java.util.List) content).subList(i1, iA2);
+                    ((api.B6.Functions$o) onHashMatch).invoke(o0, o4, o5);
                 case 8:
                     i0 = i1 + 1;
                     i4 = iA2 + 1;
-                    i5 = ((api.java.util.List) arg1).size();
+                    i5 = ((api.java.util.List) content).size();
                     if (i4 <= i5) { block = 10; continue; }
                 case 9:
                     return;
                 case 10:
-                    o1 = ((api.java.util.List) arg1).get(i1);
+                    o1 = ((api.java.util.List) content).get(i1);
                     o1 = bridge.Runtime.cast(o1, api.androidx.room.AmbiguousColumnResolver$ResultColumn.class);
                     o1 = ((api.androidx.room.AmbiguousColumnResolver$ResultColumn) o1).getName();
                     i1 = ((api.java.lang.String) o1).$hashCode();
                     i2 = i2 - i1;
-                    arg2 = ((api.java.util.List) arg1).get(iA2);
-                    arg2 = bridge.Runtime.cast(arg2, api.androidx.room.AmbiguousColumnResolver$ResultColumn.class);
-                    arg2 = ((api.androidx.room.AmbiguousColumnResolver$ResultColumn) arg2).getName();
-                    iA2 = ((api.java.lang.String) arg2).$hashCode();
+                    pattern = ((api.java.util.List) content).get(iA2);
+                    pattern = bridge.Runtime.cast(pattern, api.androidx.room.AmbiguousColumnResolver$ResultColumn.class);
+                    pattern = ((api.androidx.room.AmbiguousColumnResolver$ResultColumn) pattern).getName();
+                    iA2 = ((api.java.lang.String) pattern).$hashCode();
                     i2 = i2 + iA2;
                     i1 = i0;
                     iA2 = i4;
@@ -150,19 +150,19 @@ public final class AmbiguousColumnResolver {
     }
 
     /** resolve([Ljava/lang/String;[[Ljava/lang/String;)[[I */
-    public static Object resolve(Object arg1, Object arg2) throws Throwable {
+    public static Object resolve(Object resultColumns, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i13 = 0, i14 = 0, i16 = 0, i17 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = arg1;
+                    o0 = resultColumns;
                     o1 = arg2;
                     o2 = "resultColumns";
-                    api.kotlin.jvm.internal.p.f(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o2);
                     o2 = "mappings";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     i2 = java.lang.reflect.Array.getLength(o0);
                     i3 = 0;
                     o3 = null;
@@ -187,12 +187,12 @@ public final class AmbiguousColumnResolver {
                     i9 = i9 - i7;
                     o8 = ((api.java.lang.String) o8).substring(i7, i9);
                     o7 = "this as java.lang.String\u2026ing(startIndex, endIndex)";
-                    api.kotlin.jvm.internal.p.e(o8, o7);
+                    api.kotlin.jvm.internal.Intrinsics.e(o8, o7);
                 case 5:
                     o7 = api.java.util.Locale.US;
-                    api.kotlin.jvm.internal.p.e(o7, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o7, o6);
                     o6 = ((api.java.lang.String) o8).toLowerCase(o7);
-                    api.kotlin.jvm.internal.p.e(o6, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o6, o5);
                     ((Object[]) o0)[i4] = o6;
                     i4 = i4 + 1;
                     block = 1; continue;
@@ -211,9 +211,9 @@ public final class AmbiguousColumnResolver {
                     o10 = ((Object[]) o1)[i4];
                     o11 = ((Object[]) o10)[i9];
                     o12 = api.java.util.Locale.US;
-                    api.kotlin.jvm.internal.p.e(o12, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o12, o6);
                     o11 = ((api.java.lang.String) o11).toLowerCase(o12);
-                    api.kotlin.jvm.internal.p.e(o11, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o11, o5);
                     ((Object[]) o10)[i9] = o11;
                     i9 = i9 + 1;
                     block = 9; continue;
@@ -302,7 +302,7 @@ public final class AmbiguousColumnResolver {
                     o16 = ((api.java.util.Iterator) o15).next();
                     o16 = bridge.Runtime.cast(o16, api.androidx.room.AmbiguousColumnResolver$ResultColumn.class);
                     o3 = ((api.androidx.room.AmbiguousColumnResolver$ResultColumn) o16).getName();
-                    i3 = api.kotlin.jvm.internal.p.a(o13, o3);
+                    i3 = api.kotlin.jvm.internal.Intrinsics.a(o13, o3);
                     if (i3 == 0) { block = 32; continue; }
                 case 31:
                     i3 = ((api.androidx.room.AmbiguousColumnResolver$ResultColumn) o16).getIndex();
@@ -379,11 +379,11 @@ public final class AmbiguousColumnResolver {
                     ((api.java.lang.IllegalStateException) o0).$init(o1);
                     throw (Throwable) o0;
                 case 45:
-                    o0 = api.kotlin.jvm.internal.F.$allocate();
-                    ((api.kotlin.jvm.internal.F) o0).$init();
+                    o0 = api.kotlin.jvm.internal.Ref$F.$allocate();
+                    ((api.kotlin.jvm.internal.Ref$F) o0).$init();
                     o1 = api.androidx.room.AmbiguousColumnResolver$Solution.Companion;
                     o1 = ((api.androidx.room.AmbiguousColumnResolver$Solution$Companion) o1).getNO_SOLUTION();
-                    ((api.kotlin.jvm.internal.F) o0).e = o1;
+                    ((api.kotlin.jvm.internal.Ref$F) o0).e = o1;
                     o8 = api.androidx.room.AmbiguousColumnResolver.INSTANCE;
                     o12 = api.androidx.room.AmbiguousColumnResolver$resolve$4.$allocate();
                     ((api.androidx.room.AmbiguousColumnResolver$resolve$4) o12).$init(o0);
@@ -395,7 +395,7 @@ public final class AmbiguousColumnResolver {
                     i11 = 0;
                     o11 = null;
                     api.androidx.room.AmbiguousColumnResolver.dfs$default(o8, o9, o10, i11, o12, i13, o14);
-                    o0 = ((api.kotlin.jvm.internal.F) o0).e;
+                    o0 = ((api.kotlin.jvm.internal.Ref$F) o0).e;
                     o0 = bridge.Runtime.cast(o0, api.androidx.room.AmbiguousColumnResolver$Solution.class);
                     o0 = ((api.androidx.room.AmbiguousColumnResolver$Solution) o0).getMatches();
                     o1 = api.java.util.ArrayList.$allocate();
@@ -419,7 +419,7 @@ public final class AmbiguousColumnResolver {
                     o0 = new int[i2][];
                     o0 = ((api.java.util.Collection) o1).toArray(o0);
                     o1 = "null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>";
-                    api.kotlin.jvm.internal.p.d(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.d(o0, o1);
                     o0 = bridge.Runtime.cast(o0, int[][].class);
                     return o0;
             }

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.JobIntentService */
+/** JobIntentService.java (androidx.core.app.JobIntentService) */
 public abstract class JobIntentService {
     public static final boolean DEBUG = false;
     public static final String TAG = "JobIntentService";

@@ -1,6 +1,6 @@
 package lowered.androidx.window.core;
 
-/** androidx.window.core.Version$Companion */
+/** Version.kt (androidx.window.core.Version$Companion) */
 public final class Version$Companion {
 
     /** <init>()V */
@@ -44,7 +44,7 @@ public final class Version$Companion {
     }
 
     /** parse(Ljava/lang/String;)Landroidx/window/core/Version; */
-    public static Object parse(Object self, Object arg1) throws Throwable {
+    public static Object parse(Object self, Object versionString) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o6 = null, o7 = null;
         int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i5 = 0, i7 = 0;
         int block = 0;
@@ -53,23 +53,23 @@ public final class Version$Companion {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 == null) { block = 25; continue; }
+                    if (versionString == null) { block = 25; continue; }
                 case 1:
-                    i1 = api.N8.o.y(arg1);
+                    i1 = api.N8.o.y(versionString);
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     block = 25; continue;
                 case 3:
                     o1 = "(\\d+)(?:\\.(\\d+))(?:\\.(\\d+))(?:-(.+))?";
                     o1 = api.java.util.regex.Pattern.compile(o1);
-                    arg1 = ((api.java.util.regex.Pattern) o1).matcher(arg1);
-                    i1 = ((api.java.util.regex.Matcher) arg1).matches();
+                    versionString = ((api.java.util.regex.Pattern) o1).matcher(versionString);
+                    i1 = ((api.java.util.regex.Matcher) versionString).matches();
                     if (i1 != 0) { block = 5; continue; }
                 case 4:
                     return o0;
                 case 5:
                     i1 = 1;
-                    o1 = ((api.java.util.regex.Matcher) arg1).group(i1);
+                    o1 = ((api.java.util.regex.Matcher) versionString).group(i1);
                     if (o1 != null) { block = 7; continue; }
                 case 6:
                     o1 = o0;
@@ -84,7 +84,7 @@ public final class Version$Companion {
                 case 10:
                     i3 = ((api.java.lang.Integer) o1).intValue();
                     i1 = 2;
-                    o1 = ((api.java.util.regex.Matcher) arg1).group(i1);
+                    o1 = ((api.java.util.regex.Matcher) versionString).group(i1);
                     if (o1 != null) { block = 12; continue; }
                 case 11:
                     o1 = o0;
@@ -99,7 +99,7 @@ public final class Version$Companion {
                 case 15:
                     i4 = ((api.java.lang.Integer) o1).intValue();
                     i1 = 3;
-                    o1 = ((api.java.util.regex.Matcher) arg1).group(i1);
+                    o1 = ((api.java.util.regex.Matcher) versionString).group(i1);
                     if (o1 != null) { block = 17; continue; }
                 case 16:
                     o1 = o0;
@@ -114,25 +114,25 @@ public final class Version$Companion {
                 case 20:
                     i5 = ((api.java.lang.Integer) o1).intValue();
                     i0 = 4;
-                    o1 = ((api.java.util.regex.Matcher) arg1).group(i0);
+                    o1 = ((api.java.util.regex.Matcher) versionString).group(i0);
                     if (o1 == null) { block = 23; continue; }
                 case 21:
-                    arg1 = ((api.java.util.regex.Matcher) arg1).group(i0);
+                    versionString = ((api.java.util.regex.Matcher) versionString).group(i0);
                 case 22:
-                    o6 = arg1;
+                    o6 = versionString;
                     block = 24; continue;
                 case 23:
-                    arg1 = "";
+                    versionString = "";
                     block = 22; continue;
                 case 24:
-                    arg1 = api.androidx.window.core.Version.$allocate();
+                    versionString = api.androidx.window.core.Version.$allocate();
                     o0 = "description";
-                    api.kotlin.jvm.internal.p.f(o6, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o0);
                     i7 = 0;
                     o7 = null;
-                    o2 = arg1;
+                    o2 = versionString;
                     ((api.androidx.window.core.Version) o2).$init(i3, i4, i5, o6, o7);
-                    return arg1;
+                    return versionString;
                 case 25:
                     return o0;
             }

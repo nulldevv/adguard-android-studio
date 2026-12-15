@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$j$a$a$a$a */
+/** FirewallRuleDetailsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$j$a$a$a$a) */
 public final class FirewallRuleDetailsFragment$j$a$a$a$a {
     /** Lcom/adguard/android/ui/fragment/protection/firewall/FirewallRuleDetailsFragment; */
     public Object e;
@@ -13,7 +13,7 @@ public final class FirewallRuleDetailsFragment$j$a$a$a$a {
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$j$a$a$a$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class FirewallRuleDetailsFragment$j$a$a$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$j$a$a$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -40,8 +40,8 @@ public final class FirewallRuleDetailsFragment$j$a$a$a$a {
         o6 = "uid";
         ((api.android.os.BaseBundle) o3).putInt(o6, i4);
         o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment) o5).p0();
-        api.x3.c.i(o3, o4);
-        o4 = api.e7.E.a;
+        api.x3.BundleExtensions.i(o3, o4);
+        o4 = api.e7.Unit.a;
         api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment.T(o0, o1, i2, o3);
         return;
     }

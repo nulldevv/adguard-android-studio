@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintLayoutStates */
+/** ConstraintLayoutStates.java (androidx.constraintlayout.widget.ConstraintLayoutStates) */
 public final class ConstraintLayoutStates {
     public static final boolean DEBUG = false;
     public static final String TAG = "ConstraintLayoutStates";
@@ -459,7 +459,7 @@ public final class ConstraintLayoutStates {
                 case 12:
                     o2 = "ConstraintLayoutStates";
                     o3 = "error in parsing id";
-                    api.io.sentry.android.core.w0.d(o2, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o3);
                 case 13:
                     ((api.androidx.constraintlayout.widget.ConstraintSet) o0).load(arg1, arg2);
                     arg1 = ((api.androidx.constraintlayout.widget.ConstraintLayoutStates) self).mConstraintSetMap;

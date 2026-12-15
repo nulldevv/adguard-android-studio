@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.WidgetRun */
+/** WidgetRun.java (androidx.constraintlayout.core.widgets.analyzer.WidgetRun) */
 public abstract class WidgetRun {
     /** Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency; */
     public Object dimension;

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k */
+/** ExtensionDetailsFragment.kt (com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) */
 public final class ExtensionDetailsFragment$k {
     /** Landroid/view/View; */
     public Object e;
@@ -20,7 +20,7 @@ public final class ExtensionDetailsFragment$k {
         ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).k = arg4;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,7 +28,7 @@ public final class ExtensionDetailsFragment$k {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -43,14 +43,14 @@ public final class ExtensionDetailsFragment$k {
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).e;
                     o0 = ((api.android.view.View) o0).getContext();
                     o1 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i1 = api.e.l.h6;
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).i;
-                    o2 = ((api.I2.u$a) o2).b();
-                    o2 = ((api.C.a) o2).d();
+                    o2 = ((api.I2.ExtensionDetailsViewModel$a) o2).getExtension();
+                    o2 = ((api.C.Extension) o2).d();
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).j;
                     o3 = api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment.F(o3);
-                    o2 = ((api.C.c) o2).g(o3);
+                    o2 = ((api.C.ExtensionMeta) o2).g(o3);
                     o2 = new api.java.lang.Object[] {(api.java.lang.Object) o2};
                     if (i1 != 0) { block = 3; continue; }
                 case 1:
@@ -71,7 +71,7 @@ public final class ExtensionDetailsFragment$k {
                 case 5:
                     return;
                 case 6:
-                    o0 = api.A2.a.$allocate();
+                    o0 = api.A2.TransitiveWarningBundle.$allocate();
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).e;
                     o1 = ((api.android.view.View) o1).getContext();
                     i3 = api.e.l.g6;
@@ -102,12 +102,12 @@ public final class ExtensionDetailsFragment$k {
                     i11 = 0;
                     o11 = null;
                     o1 = o0;
-                    ((api.A2.a) o1).$init(o2, o3, o4, o5, o6, o7, o8, i9, i10, i11, i12, o13);
+                    ((api.A2.TransitiveWarningBundle) o1).$init(o2, o3, o4, o5, o6, o7, o8, i9, i10, i11, i12, o13);
                     o0 = api.f7.q.e(o0);
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).j;
-                    o2 = api.A2.b.$allocate();
+                    o2 = api.A2.TransitiveWarningHandler.$allocate();
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment$k) self).e;
-                    ((api.A2.b) o2).$init(o3, o0);
+                    ((api.A2.TransitiveWarningHandler) o2).$init(o3, o0);
                     api.com.adguard.android.ui.fragment.preferences.ExtensionDetailsFragment.H(o1, o2);
                     return;
             }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype;
 
-/** com.fasterxml.jackson.databind.jsontype.PolymorphicTypeValidator$Validity */
+/** PolymorphicTypeValidator.java (com.fasterxml.jackson.databind.jsontype.PolymorphicTypeValidator$Validity) */
 public final class PolymorphicTypeValidator$Validity {
     /** [Lcom/fasterxml/jackson/databind/jsontype/PolymorphicTypeValidator$Validity; */
     public static Object[] $VALUES;

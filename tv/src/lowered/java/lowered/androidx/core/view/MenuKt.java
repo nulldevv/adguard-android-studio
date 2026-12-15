@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.MenuKt */
+/** Menu.kt (androidx.core.view.MenuKt) */
 public final class MenuKt {
 
     /** contains(Landroid/view/Menu;Landroid/view/MenuItem;)Z */
@@ -19,7 +19,7 @@ public final class MenuKt {
                     if (i2 >= i0) { block = 5; continue; }
                 case 2:
                     o3 = ((api.android.view.Menu) arg1).getItem(i2);
-                    i3 = api.kotlin.jvm.internal.p.a(o3, arg2);
+                    i3 = api.kotlin.jvm.internal.Intrinsics.a(o3, arg2);
                     if (i3 == 0) { block = 4; continue; }
                 case 3:
                     iA0 = 1;
@@ -174,7 +174,7 @@ public final class MenuKt {
                 case 1:
                     arg2 = ((api.android.view.MenuItem) oA1).getItemId();
                     ((api.android.view.Menu) arg1).removeItem(arg2);
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     block = 3; continue;
                 case 2:
                     iA0 = 0;

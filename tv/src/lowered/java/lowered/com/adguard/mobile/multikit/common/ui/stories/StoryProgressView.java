@@ -1,32 +1,32 @@
 package lowered.com.adguard.mobile.multikit.common.ui.stories;
 
-/** com.adguard.mobile.multikit.common.ui.stories.StoryProgressView */
+/** StoryProgressView.kt (com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) */
 public final class StoryProgressView {
-    public int e;
-    public int i;
+    public int segmentsCount;
+    public int current;
     /** [F */
-    public float[] j;
+    public float[] progresses;
     /** Landroid/graphics/Paint; */
-    public Object k;
+    public Object backgroundPaint;
     /** Landroid/graphics/Paint; */
-    public Object l;
-    public int m;
-    public boolean n;
-    public boolean o;
-    public long p;
-    public long q;
-    public float r;
+    public Object fillPaint;
+    public int gapPx;
+    public boolean isPlaying;
+    public boolean isPaused;
+    public long startedAtMs;
+    public long durationMs;
+    public float startFraction;
     /** Landroid/content/res/ColorStateList; */
-    public Object s;
+    public Object closeIconTint;
     /** Lcom/adguard/mobile/multikit/common/ui/stories/StoryProgressView$a; */
-    public Object t;
+    public Object progressFrame;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -40,38 +40,38 @@ public final class StoryProgressView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i0 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, iA2 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.android.view.View) self).$init(arg1, arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.android.view.View) self).$init(context, attrs, defStyleAttr);
         i0 = 0;
         o0 = null;
         o1 = new float[i0];
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).j = o1;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).progresses = o1;
         o1 = api.android.graphics.Paint.$allocate();
         i2 = 1;
         ((api.android.graphics.Paint) o1).$init(i2);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).k = o1;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).backgroundPaint = o1;
         o3 = api.android.graphics.Paint.$allocate();
         ((api.android.graphics.Paint) o3).$init(i2);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).l = o3;
-        o2 = ((api.android.content.Context) arg1).getResources();
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).fillPaint = o3;
+        o2 = ((api.android.content.Context) context).getResources();
         i4 = api.l2.c.a;
         i2 = ((api.android.content.res.Resources) o2).getDimensionPixelSize(i4);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).m = i2;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).gapPx = i2;
         o2 = api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView$a.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView$a) o2).$init(self);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).t = o2;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).progressFrame = o2;
         i2 = 0x1010030;
         i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).f(i2, i0);
-        o4 = ((api.android.content.Context) arg1).getTheme();
+        o4 = ((api.android.content.Context) context).getTheme();
         i5 = 0x1010033;
         o5 = new int[] {i5};
         o4 = ((api.android.content.res.Resources$Theme) o4).obtainStyledAttributes(o5);
         o5 = "obtainStyledAttributes(...)";
-        api.kotlin.jvm.internal.p.e(o4, o5);
+        api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
         i6 = 0x3f800000;
         i0 = Float.floatToRawIntBits(((api.android.content.res.TypedArray) o4).getFloat(i0, Float.intBitsToFloat(i6)));
         i7 = 0;
@@ -93,26 +93,26 @@ public final class StoryProgressView {
         i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).f(i0, i2);
         o0 = api.android.content.res.ColorStateList.valueOf(i0);
         o2 = "valueOf(...)";
-        api.kotlin.jvm.internal.p.e(o0, o2);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).s = o0;
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o2);
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).closeIconTint = o0;
         o0 = api.l2.i.i5;
         i2 = api.l2.h.f;
-        arg1 = ((api.android.content.Context) arg1).obtainStyledAttributes(arg2, o0, arg3, i2);
-        api.kotlin.jvm.internal.p.e(arg1, o5);
+        context = ((api.android.content.Context) context).obtainStyledAttributes(attrs, o0, defStyleAttr, i2);
+        api.kotlin.jvm.internal.Intrinsics.e(context, o5);
         iA2 = api.l2.i.l5;
-        arg3 = ((api.android.graphics.Paint) o1).getColor();
-        iA2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e(arg1, iA2, arg3);
+        defStyleAttr = ((api.android.graphics.Paint) o1).getColor();
+        iA2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e(context, iA2, defStyleAttr);
         ((api.android.graphics.Paint) o1).setColor(iA2);
         iA2 = api.l2.i.k5;
-        arg3 = ((api.android.graphics.Paint) o3).getColor();
-        iA2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e(arg1, iA2, arg3);
+        defStyleAttr = ((api.android.graphics.Paint) o3).getColor();
+        iA2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e(context, iA2, defStyleAttr);
         ((api.android.graphics.Paint) o3).setColor(iA2);
         iA2 = api.l2.i.j5;
-        arg3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).m;
-        iA2 = ((api.android.content.res.TypedArray) arg1).getDimensionPixelSize(iA2, arg3);
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).m = iA2;
-        arg2 = api.m6.E.a;
-        ((api.android.content.res.TypedArray) arg1).recycle();
+        defStyleAttr = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).gapPx;
+        iA2 = ((api.android.content.res.TypedArray) context).getDimensionPixelSize(iA2, defStyleAttr);
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).gapPx = iA2;
+        attrs = api.m6.Unit.a;
+        ((api.android.content.res.TypedArray) context).recycle();
         return;
     }
 
@@ -145,7 +145,7 @@ public final class StoryProgressView {
     /** a(Lcom/adguard/mobile/multikit/common/ui/stories/StoryProgressView;)Z */
     public static int a(Object arg1) throws Throwable {
         int iA0 = 0;
-        iA0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) arg1).n;
+        iA0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) arg1).isPlaying;
         return iA0;
     }
 
@@ -163,7 +163,7 @@ public final class StoryProgressView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).n;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).isPlaying;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).g();
@@ -171,7 +171,7 @@ public final class StoryProgressView {
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).d();
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).o = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).isPaused = i0;
                     ((api.android.view.View) self).invalidate();
                     return;
             }
@@ -184,24 +184,24 @@ public final class StoryProgressView {
         int i0 = 0;
         i0 = 0;
         o0 = null;
-        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).n = i0;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).t;
+        ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).isPlaying = i0;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).progressFrame;
         ((api.android.view.View) self).removeCallbacks(o0);
         return;
     }
 
     /** e(Landroid/content/res/TypedArray;II)I */
-    public static int e(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static int e(Object self, Object attributes, int index, int fallback) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.android.content.res.TypedArray) arg1).peekValue(arg2);
+                    o0 = ((api.android.content.res.TypedArray) attributes).peekValue(index);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
-                    return arg3;
+                    return fallback;
                 case 2:
                     i0 = ((api.android.util.TypedValue) o0).type;
                     i1 = 2;
@@ -209,15 +209,15 @@ public final class StoryProgressView {
                 case 3:
                     block = 5; continue;
                 case 4:
-                    arg3 = ((api.android.content.res.TypedArray) arg1).getColor(arg2, arg3);
+                    fallback = ((api.android.content.res.TypedArray) attributes).getColor(index, fallback);
                 case 5:
-                    return arg3;
+                    return fallback;
             }
         }
     }
 
     /** f(II)I */
-    public static int f(Object self, int arg1, int arg2) throws Throwable {
+    public static int f(Object self, int attribute, int fallback) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i1 = 0, i2 = 0;
         int block = 0;
@@ -229,29 +229,29 @@ public final class StoryProgressView {
                     o1 = ((api.android.view.View) self).getContext();
                     o1 = ((api.android.content.Context) o1).getTheme();
                     i2 = 1;
-                    arg1 = ((api.android.content.res.Resources$Theme) o1).resolveAttribute(arg1, o0, i2);
-                    if (arg1 != 0) { block = 2; continue; }
+                    attribute = ((api.android.content.res.Resources$Theme) o1).resolveAttribute(attribute, o0, i2);
+                    if (attribute != 0) { block = 2; continue; }
                 case 1:
-                    return arg2;
+                    return fallback;
                 case 2:
-                    arg1 = ((api.android.util.TypedValue) o0).type;
+                    attribute = ((api.android.util.TypedValue) o0).type;
                     i1 = 28;
-                    if (i1 > arg1) { block = 5; continue; }
+                    if (i1 > attribute) { block = 5; continue; }
                 case 3:
                     i1 = 32;
-                    if (arg1 >= i1) { block = 5; continue; }
+                    if (attribute >= i1) { block = 5; continue; }
                 case 4:
-                    arg2 = ((api.android.util.TypedValue) o0).data;
+                    fallback = ((api.android.util.TypedValue) o0).data;
                     block = 7; continue;
                 case 5:
-                    arg1 = ((api.android.util.TypedValue) o0).resourceId;
-                    if (arg1 == 0) { block = 7; continue; }
+                    attribute = ((api.android.util.TypedValue) o0).resourceId;
+                    if (attribute == 0) { block = 7; continue; }
                 case 6:
                     oA1 = ((api.android.view.View) self).getContext();
-                    arg2 = ((api.android.util.TypedValue) o0).resourceId;
-                    arg2 = api.androidx.core.content.ContextCompat.getColor(oA1, arg2);
+                    fallback = ((api.android.util.TypedValue) o0).resourceId;
+                    fallback = api.androidx.core.content.ContextCompat.getColor(oA1, fallback);
                 case 7:
-                    return arg2;
+                    return fallback;
             }
         }
     }
@@ -267,11 +267,11 @@ public final class StoryProgressView {
                 case 0:
                     o0 = self;
                     l1 = api.android.os.SystemClock.elapsedRealtime();
-                    l3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).p;
+                    l3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).startedAtMs;
                     l1 = l1 - l3;
                     l3 = 0L;
                     l1 = api.H6.l.d(l1, l3);
-                    l5 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).q;
+                    l5 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).durationMs;
                     i3 = Long.compare(l5, l3);
                     i4 = 0x3f800000;
                     if (i3 != 0) { block = 2; continue; }
@@ -279,7 +279,7 @@ public final class StoryProgressView {
                     i3 = i4;
                     block = 3; continue;
                 case 2:
-                    i3 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).r);
+                    i3 = Float.floatToRawIntBits(((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).startFraction);
                     l7 = Double.doubleToRawLongBits((double) Float.intBitsToFloat(i3));
                     i3 = Float.floatToRawIntBits(Float.intBitsToFloat(i4) - Float.intBitsToFloat(i3));
                     l9 = Double.doubleToRawLongBits((double) Float.intBitsToFloat(i3));
@@ -293,19 +293,19 @@ public final class StoryProgressView {
                     l7 = Double.doubleToRawLongBits(Double.longBitsToDouble(l7) + Double.longBitsToDouble(l9));
                     i3 = Float.floatToRawIntBits((float) Double.longBitsToDouble(l7));
                 case 3:
-                    i5 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).e;
-                    i6 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).i;
+                    i5 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).segmentsCount;
+                    i6 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).current;
                     if (i6 < 0) { block = 6; continue; }
                 case 4:
                     if (i6 >= i5) { block = 6; continue; }
                 case 5:
-                    o5 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).j;
+                    o5 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).progresses;
                     i7 = 0;
                     o7 = null;
                     i3 = Float.floatToRawIntBits(api.H6.l.h(Float.intBitsToFloat(i3), Float.intBitsToFloat(i7), Float.intBitsToFloat(i4)));
                     ((float[]) o5)[i6] = Float.intBitsToFloat(i3);
                 case 6:
-                    l3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).q;
+                    l3 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) o0).durationMs;
                     i1 = Long.compare(l1, l3);
                     if (i1 < 0) { block = 8; continue; }
                 case 7:
@@ -317,9 +317,9 @@ public final class StoryProgressView {
     }
 
     /** getCloseIconTint$common_release()Landroid/content/res/ColorStateList; */
-    public static Object getCloseIconTint$common_release(Object self) throws Throwable {
+    public static Object getCloseIconTint(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).s;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).closeIconTint;
         return o0;
     }
 
@@ -331,7 +331,7 @@ public final class StoryProgressView {
     }
 
     /** onDraw(Landroid/graphics/Canvas;)V */
-    public static void onDraw(Object self, Object arg1) throws Throwable {
+    public static void onDraw(Object self, Object canvas) throws Throwable {
         Object o0 = null, o2 = null, o3 = null, o4 = null, o7 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0;
         int block = 0;
@@ -339,31 +339,31 @@ public final class StoryProgressView {
             switch (block) {
                 case 0:
                     o0 = "canvas";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    ((api.android.view.View) self).$parent$onDraw(arg1);
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e;
+                    api.kotlin.jvm.internal.Intrinsics.f(canvas, o0);
+                    ((api.android.view.View) self).$parent$onDraw(canvas);
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount;
                     if (i0 > 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).n;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).isPlaying;
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).g();
                 case 4:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).m;
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).gapPx;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount;
                     i1 = i1 + -1;
                     i0 = i0 * i1;
                     i1 = ((api.android.view.View) self).getWidth();
                     i1 = i1 - i0;
                     i0 = Float.floatToRawIntBits((float) i1);
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount;
                     i1 = Float.floatToRawIntBits((float) i1);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) / Float.intBitsToFloat(i1));
                     i1 = ((api.android.view.View) self).getHeight();
                     i1 = Float.floatToRawIntBits((float) i1);
-                    i8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e;
+                    i8 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount;
                     i2 = 0;
                     o2 = null;
                     i3 = 0;
@@ -376,20 +376,20 @@ public final class StoryProgressView {
                     i11 = Float.floatToRawIntBits(Float.intBitsToFloat(i10) + Float.intBitsToFloat(i0));
                     i4 = 0;
                     o4 = null;
-                    o7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).k;
-                    o2 = arg1;
+                    o7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).backgroundPaint;
+                    o2 = canvas;
                     i3 = i10;
                     i5 = i11;
                     i6 = i1;
                     ((api.android.graphics.Canvas) o2).drawRect(Float.intBitsToFloat(i3), Float.intBitsToFloat(i4), Float.intBitsToFloat(i5), Float.intBitsToFloat(i6), o7);
-                    o2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).j;
+                    o2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).progresses;
                     i2 = Float.floatToRawIntBits(((float[]) o2)[i9]);
                     i2 = Float.floatToRawIntBits(Float.intBitsToFloat(i2) * Float.intBitsToFloat(i0));
                     i5 = Float.floatToRawIntBits(Float.intBitsToFloat(i10) + Float.intBitsToFloat(i2));
-                    o7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).l;
-                    o2 = arg1;
+                    o7 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).fillPaint;
+                    o2 = canvas;
                     ((api.android.graphics.Canvas) o2).drawRect(Float.intBitsToFloat(i3), Float.intBitsToFloat(i4), Float.intBitsToFloat(i5), Float.intBitsToFloat(i6), o7);
-                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).m;
+                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).gapPx;
                     i2 = Float.floatToRawIntBits((float) i2);
                     i10 = Float.floatToRawIntBits(Float.intBitsToFloat(i11) + Float.intBitsToFloat(i2));
                     i9 = i9 + 1;
@@ -401,36 +401,36 @@ public final class StoryProgressView {
     }
 
     /** setCurrent(I)V */
-    public static void setCurrent(Object self, int arg1) throws Throwable {
+    public static void setCurrent(Object self, int index) throws Throwable {
         Object o0 = null, o1 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount;
                     i1 = 0;
                     o1 = null;
                     if (i0 > 0) { block = 2; continue; }
                 case 1:
-                    arg1 = i1;
+                    index = i1;
                     block = 3; continue;
                 case 2:
                     i0 = i0 + -1;
-                    arg1 = api.H6.l.i(arg1, i1, i0);
+                    index = api.H6.l.i(index, i1, i0);
                 case 3:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).i;
-                    if (arg1 == i0) { block = 5; continue; }
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).current;
+                    if (index == i0) { block = 5; continue; }
                 case 4:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).c();
                 case 5:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).i = arg1;
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).current = index;
+                    index = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount;
                 case 6:
-                    if (i1 >= arg1) { block = 15; continue; }
+                    if (i1 >= index) { block = 15; continue; }
                 case 7:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).j;
-                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).i;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).progresses;
+                    i2 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).current;
                     if (i1 >= i2) { block = 9; continue; }
                 case 8:
                     i2 = 0x3f800000;
@@ -461,21 +461,21 @@ public final class StoryProgressView {
     }
 
     /** setProgress(F)V */
-    public static void setProgress(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void setProgress(Object self, float fraction) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(fraction);
         Object o0 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e;
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).i;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).current;
                     if (i1 < 0) { block = 3; continue; }
                 case 1:
                     if (i1 >= i0) { block = 3; continue; }
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).j;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).progresses;
                     i2 = 0;
                     o2 = null;
                     i3 = 0x3f800000;
@@ -497,19 +497,19 @@ public final class StoryProgressView {
             switch (block) {
                 case 0:
                     ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).c();
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).e = arg1;
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).i;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).segmentsCount = arg1;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).current;
                     i1 = arg1 + -1;
                     i2 = 0;
                     o2 = null;
                     i1 = api.H6.l.c(i1, i2);
                     i0 = api.H6.l.i(i0, i2, i1);
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).i = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).current = i0;
                     o0 = new float[arg1];
                 case 1:
                     if (i2 >= arg1) { block = 6; continue; }
                 case 2:
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).i;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).current;
                     if (i2 >= i1) { block = 4; continue; }
                 case 3:
                     i1 = 0x3f800000;
@@ -522,7 +522,7 @@ public final class StoryProgressView {
                     i2 = i2 + 1;
                     block = 1; continue;
                 case 6:
-                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).j = o0;
+                    ((api.com.adguard.mobile.multikit.common.ui.stories.StoryProgressView) self).progresses = o0;
                     ((api.android.view.View) self).invalidate();
                     return;
             }

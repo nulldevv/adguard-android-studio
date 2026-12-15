@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment.low_level;
 
-/** com.adguard.android.ui.fragment.low_level.LowLevelPreferencesFragment$c */
+/** LowLevelPreferencesFragment.kt (com.adguard.android.ui.fragment.low_level.LowLevelPreferencesFragment$c) */
 public final class LowLevelPreferencesFragment$c {
     /** Ljava/lang/CharSequence; */
-    public Object g;
+    public Object title;
     /** Lcom/adguard/android/ui/fragment/low_level/LowLevelPreferencesFragment; */
     public Object h;
 
@@ -12,7 +12,7 @@ public final class LowLevelPreferencesFragment$c {
         Object o0 = null, o1 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i2 = 0, i4 = 0, i7 = 0, i8 = 0, i9 = 0;
         o0 = "title";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesFragment$c) self).h = arg1;
         i2 = api.e.g.Q3;
         o3 = api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesFragment$c$a.$allocate();
@@ -27,8 +27,8 @@ public final class LowLevelPreferencesFragment$c {
         i7 = 0;
         o7 = null;
         o1 = self;
-        ((api.N4.S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
-        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesFragment$c) self).g = arg2;
+        ((api.N4.RecyclerEntities$S) o1).$init(i2, o3, o4, o5, o6, i7, i8, o9);
+        ((api.com.adguard.android.ui.fragment.low_level.LowLevelPreferencesFragment$c) self).title = arg2;
         return;
     }
 }

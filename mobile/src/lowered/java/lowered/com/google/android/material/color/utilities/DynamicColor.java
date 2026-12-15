@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.DynamicColor */
+/** DynamicColor.java (com.google.android.material.color.utilities.DynamicColor) */
 public final class DynamicColor {
     /** Ljava/util/function/Function; */
     public Object background;

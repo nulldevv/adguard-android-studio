@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.ViewConfigurationCompat */
+/** ViewConfigurationCompat.java (androidx.core.view.ViewConfigurationCompat) */
 public final class ViewConfigurationCompat {
     public static final int NO_FLING_MAX_VELOCITY = -2147483648;
     public static final int NO_FLING_MIN_VELOCITY = 2147483647;

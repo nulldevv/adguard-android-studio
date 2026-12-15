@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaSessionCompat$b$b */
+/** MediaSessionCompat.java (android.support.v4.media.session.MediaSessionCompat$b$b) */
 public final class MediaSessionCompat$b$b {
     /** Landroid/support/v4/media/session/MediaSessionCompat$b; */
     public Object a;
@@ -283,7 +283,7 @@ public final class MediaSessionCompat$b$b {
                 case 25:
                     arg1 = "MediaSessionCompat";
                     arg2 = "Could not unparcel the extra data.";
-                    api.io.sentry.android.core.w0.d(arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, arg2);
                 case 26:
                     ((api.android.support.v4.media.session.MediaSessionCompat$b$b) self).a(o0);
                     return;
@@ -533,7 +533,7 @@ public final class MediaSessionCompat$b$b {
                 case 26:
                     arg1 = "MediaSessionCompat";
                     arg2 = "Could not unparcel the data.";
-                    api.io.sentry.android.core.w0.d(arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, arg2);
                 case 27:
                     ((api.android.support.v4.media.session.MediaSessionCompat$b$b) self).a(o0);
                     return;

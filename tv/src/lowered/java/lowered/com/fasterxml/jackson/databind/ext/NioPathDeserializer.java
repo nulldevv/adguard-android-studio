@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ext;
 
-/** com.fasterxml.jackson.databind.ext.NioPathDeserializer */
+/** NioPathDeserializer.java (com.fasterxml.jackson.databind.ext.NioPathDeserializer) */
 public final class NioPathDeserializer {
     public static final boolean areWindowsFilePathsSupported = false;
     public static final long serialVersionUID = 1L;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.splashscreen;
 
-/** androidx.core.splashscreen.SplashScreen$Companion */
+/** SplashScreen.kt (androidx.core.splashscreen.SplashScreen$Companion) */
 public final class SplashScreen$Companion {
 
     /** <init>()V */
@@ -20,7 +20,7 @@ public final class SplashScreen$Companion {
         Object o0 = null, o1 = null;
         int i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.androidx.core.splashscreen.SplashScreen.$allocate();
         i1 = 0;
         o1 = null;

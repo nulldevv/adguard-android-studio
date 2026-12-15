@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.c */
+/** R8$$SyntheticClass (androidx.appcompat.widget.c) */
 public final class c {
 
     /** a()Landroid/view/inspector/InspectionCompanion$UninitializedPropertyMapException; */

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity.tv;
 
-/** com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$e */
+/** TvMigrationSplashActivity.kt (com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$e) */
 public final class TvMigrationSplashActivity$e {
     /** Lcom/adguard/android/ui/activity/tv/TvMigrationSplashActivity; */
     public Object e;
@@ -10,14 +10,14 @@ public final class TvMigrationSplashActivity$e {
         int iA1 = 0;
         ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$e) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$e) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -33,7 +33,7 @@ public final class TvMigrationSplashActivity$e {
                     o0 = null;
                     i1 = 1;
                     o2 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o2);
                     arg1 = ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$e) self).e;
                     arg1 = api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity.o(arg1);
                     if (arg1 == null) { block = 2; continue; }
@@ -63,7 +63,7 @@ public final class TvMigrationSplashActivity$e {
                     o2 = ((api.android.content.Context) o2).getString(i3);
                     ((api.android.widget.TextView) arg1).setText(o2);
                 case 8:
-                    o3 = api.d4.a.a;
+                    o3 = api.d4.Animation.a;
                     arg1 = ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$e) self).e;
                     arg1 = api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity.q(arg1);
                     o4 = new api.android.view.View[i1];
@@ -82,7 +82,7 @@ public final class TvMigrationSplashActivity$e {
                     o5 = null;
                     i7 = 0;
                     o7 = null;
-                    api.d4.a.p(o3, o4, i5, o6, i7, o8, i9, o10);
+                    api.d4.Animation.p(o3, o4, i5, o6, i7, o8, i9, o10);
                     return;
             }
         }

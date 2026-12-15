@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaSessionCompat */
+/** MediaSessionCompat.java (android.support.v4.media.session.MediaSessionCompat) */
 public final class MediaSessionCompat {
     public static int d;
     /** Landroid/support/v4/media/session/MediaSessionCompat$c; */
@@ -75,7 +75,7 @@ public final class MediaSessionCompat {
                 case 4:
                     o0 = "MediaSessionCompat";
                     o1 = "Couldn\'t find a unique registered media button receiver in the given context.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                 case 5:
                     if (arg3 == null) { block = 8; continue; }
                 case 6:
@@ -275,7 +275,7 @@ public final class MediaSessionCompat {
                 case 5:
                     arg1 = "MediaSessionCompat";
                     o1 = "Could not unparcel the data.";
-                    api.io.sentry.android.core.w0.d(arg1, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, o1);
                     return o0;
             }
         }

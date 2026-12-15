@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomsheet;
 
-/** com.google.android.material.bottomsheet.BottomSheetDialogFragment$BottomSheetDismissCallback */
+/** BottomSheetDialogFragment.java (com.google.android.material.bottomsheet.BottomSheetDialogFragment$BottomSheetDismissCallback) */
 public final class BottomSheetDialogFragment$BottomSheetDismissCallback {
     /** Lcom/google/android/material/bottomsheet/BottomSheetDialogFragment; */
     public Object this$0;

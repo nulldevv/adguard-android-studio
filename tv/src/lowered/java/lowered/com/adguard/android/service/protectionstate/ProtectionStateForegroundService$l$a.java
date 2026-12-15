@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service.protectionstate;
 
-/** com.adguard.android.service.protectionstate.ProtectionStateForegroundService$l$a */
+/** ProtectionStateForegroundService.kt (com.adguard.android.service.protectionstate.ProtectionStateForegroundService$l$a) */
 public final class ProtectionStateForegroundService$l$a {
     /** Landroid/content/Intent; */
     public Object e;
@@ -16,7 +16,7 @@ public final class ProtectionStateForegroundService$l$a {
         ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$l$a) self).j = arg3;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -24,7 +24,7 @@ public final class ProtectionStateForegroundService$l$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$l$a) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -55,9 +55,9 @@ public final class ProtectionStateForegroundService$l$a {
                 case 5:
                     o3 = api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService.r;
                     o3 = api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$a.o(o3);
-                    o4 = api.com.adguard.android.service.protectionstate.c.g;
-                    o2 = ((api.a3.c) o3).a(o2, o4);
-                    o2 = bridge.Runtime.cast(o2, api.com.adguard.android.service.protectionstate.c.class);
+                    o4 = api.com.adguard.android.service.protectionstate.State.g;
+                    o2 = ((api.a3.JsonSerializer) o3).a(o2, o4);
+                    o2 = bridge.Runtime.cast(o2, api.com.adguard.android.service.protectionstate.State.class);
                     block = 7; continue;
                 case 6:
                     o2 = o1;
@@ -71,10 +71,10 @@ public final class ProtectionStateForegroundService$l$a {
                 case 9:
                     o3 = o1;
                 case 10:
-                    i4 = (o3 instanceof api.a1.a$a ? 1 : 0);
+                    i4 = (o3 instanceof api.a1.CurrentProtectionSessionStrategy$a ? 1 : 0);
                     if (i4 == 0) { block = 12; continue; }
                 case 11:
-                    o3 = bridge.Runtime.cast(o3, api.a1.a$a.class);
+                    o3 = bridge.Runtime.cast(o3, api.a1.CurrentProtectionSessionStrategy$a.class);
                     block = 13; continue;
                 case 12:
                     o3 = o1;
@@ -116,7 +116,7 @@ public final class ProtectionStateForegroundService$l$a {
                     o1 = api.java.lang.Boolean.valueOf(i1);
                 case 24:
                     o5 = api.java.lang.Boolean.TRUE;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o5);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o5);
                     if (i1 == 0) { block = 26; continue; }
                 case 25:
                     o1 = api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$b$a.a;
@@ -129,7 +129,7 @@ public final class ProtectionStateForegroundService$l$a {
                 case 28:
                     block = 32; continue;
                 case 29:
-                    i1 = api.kotlin.jvm.internal.p.a(o4, o5);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o4, o5);
                     if (i1 != 0) { block = 31; continue; }
                 case 30:
                     o1 = api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$b$c.a;
@@ -156,7 +156,7 @@ public final class ProtectionStateForegroundService$l$a {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append(i5);
                     o5 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.F2.a) o4).info(o5);
+                    ((api.F2.AsyncLoggerDecorator) o4).info(o5);
                     o4 = ((api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService$l$a) self).j;
                     api.com.adguard.android.service.protectionstate.ProtectionStateForegroundService.h(o4, o0, o2, o3, o1);
                     return;

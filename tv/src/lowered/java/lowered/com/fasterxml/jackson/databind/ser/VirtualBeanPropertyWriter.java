@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.VirtualBeanPropertyWriter */
+/** VirtualBeanPropertyWriter.java (com.fasterxml.jackson.databind.ser.VirtualBeanPropertyWriter) */
 public abstract class VirtualBeanPropertyWriter {
     public static final long serialVersionUID = 1L;
 

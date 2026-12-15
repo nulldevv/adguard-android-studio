@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.constraints.trackers;
 
-/** androidx.work.impl.constraints.trackers.NetworkStateTrackerKt */
+/** NetworkStateTracker.kt (androidx.work.impl.constraints.trackers.NetworkStateTrackerKt) */
 public final class NetworkStateTrackerKt {
     public static String TAG;
 
@@ -10,20 +10,20 @@ public final class NetworkStateTrackerKt {
         o0 = "NetworkStateTracker";
         o0 = api.androidx.work.Logger.tagWithPrefix(o0);
         o1 = "tagWithPrefix(\"NetworkStateTracker\")";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         api.androidx.work.impl.constraints.trackers.NetworkStateTrackerKt.TAG = o0;
         return;
     }
 
     /** NetworkStateTracker(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)Landroidx/work/impl/constraints/trackers/ConstraintTracker; */
-    public static Object NetworkStateTracker(Object arg1, Object arg2) throws Throwable {
+    public static Object NetworkStateTracker(Object context, Object taskExecutor) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "taskExecutor";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(taskExecutor, o0);
         o0 = api.androidx.work.impl.constraints.trackers.NetworkStateTracker24.$allocate();
-        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24) o0).$init(arg1, arg2);
+        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24) o0).$init(context, taskExecutor);
         return o0;
     }
 
@@ -43,7 +43,7 @@ public final class NetworkStateTrackerKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.android.net.ConnectivityManager) arg1).getActiveNetworkInfo();
                     i1 = 0;
                     o1 = null;
@@ -89,7 +89,7 @@ public final class NetworkStateTrackerKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = 0;
                     o0 = null;
                 case 1:

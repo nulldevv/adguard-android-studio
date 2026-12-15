@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.Fragment */
+/** Fragment.java (androidx.fragment.app.Fragment) */
 public final class Fragment {
     public static final int ACTIVITY_CREATED = 4;
     public static final int ATTACHED = 0;

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActivityChooserView */
+/** ActivityChooserView.java (androidx.appcompat.widget.ActivityChooserView) */
 public final class ActivityChooserView {
     /** Landroid/view/View; */
     public Object mActivityChooserContent;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.JSR310DeserializerBase */
+/** JSR310DeserializerBase.java (com.fasterxml.jackson.datatype.jsr310.deser.JSR310DeserializerBase) */
 public abstract class JSR310DeserializerBase {
     public static final long serialVersionUID = 1L;
     public boolean _isLenient;

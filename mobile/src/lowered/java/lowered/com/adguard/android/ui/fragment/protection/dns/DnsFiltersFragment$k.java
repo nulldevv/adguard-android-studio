@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$k */
+/** DnsFiltersFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$k) */
 public final class DnsFiltersFragment$k {
     /** Lcom/adguard/android/ui/fragment/protection/dns/DnsFiltersFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class DnsFiltersFragment$k {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$k) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class DnsFiltersFragment$k {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$k) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -45,21 +45,21 @@ public final class DnsFiltersFragment$k {
                     o3 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o3).$init();
                     o4 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment$k) self).i;
-                    o4 = ((api.C5.b) o4).a();
-                    o4 = bridge.Runtime.cast(o4, api.L2.c$b.class);
+                    o4 = ((api.C5.OptionalHolder) o4).a();
+                    o4 = bridge.Runtime.cast(o4, api.L2.DnsFilterViewModel$b.class);
                     if (o4 == null) { block = 4; continue; }
                 case 1:
-                    o4 = ((api.L2.c$b) o4).h();
+                    o4 = ((api.L2.DnsFilterViewModel$b) o4).h();
                     if (o4 == null) { block = 4; continue; }
                 case 2:
-                    o4 = ((api.I0.c) o4).e();
+                    o4 = ((api.I0.OutboundProxy) o4).getId();
                     if (o4 == null) { block = 4; continue; }
                 case 3:
                     i4 = ((api.java.lang.Number) o4).intValue();
                     o5 = "current_proxy_id";
                     ((api.android.os.BaseBundle) o3).putInt(o5, i4);
                 case 4:
-                    o4 = api.e7.E.a;
+                    o4 = api.e7.Unit.a;
                     api.com.adguard.android.ui.fragment.protection.dns.DnsFiltersFragment.E(o0, o1, i2, o3);
                     return;
             }

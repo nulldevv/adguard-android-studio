@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.SpecialEffectsController$Operation$State */
+/** SpecialEffectsController.kt (androidx.fragment.app.SpecialEffectsController$Operation$State) */
 public final class SpecialEffectsController$Operation$State {
     /** [Landroidx/fragment/app/SpecialEffectsController$Operation$State; */
     public static Object[] $VALUES;
@@ -102,7 +102,7 @@ public final class SpecialEffectsController$Operation$State {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.androidx.fragment.app.SpecialEffectsController$Operation$State$WhenMappings.$EnumSwitchMapping$0;
                     i1 = ((api.java.lang.Enum) self).ordinal();
                     i0 = ((int[]) o0)[i1];

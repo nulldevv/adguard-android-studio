@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a */
+/** FiltersGroupFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) */
 public final class FiltersGroupFragment$n$b$c$b$a {
     /** Lkotlin/jvm/internal/G; */
     public Object e;
@@ -28,7 +28,7 @@ public final class FiltersGroupFragment$n$b$c$b$a {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) self).n = arg7;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -43,7 +43,7 @@ public final class FiltersGroupFragment$n$b$c$b$a {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "$inputView";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = api.e.l.d8;
         i1 = 1;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).y(i0, i1);
@@ -54,7 +54,7 @@ public final class FiltersGroupFragment$n$b$c$b$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -75,16 +75,16 @@ public final class FiltersGroupFragment$n$b$c$b$a {
                     o2 = "";
                 case 2:
                     o1 = ((api.kotlin.jvm.functions.Function1) o1).invoke(o2);
-                    ((api.kotlin.jvm.internal.G) o0).e = o1;
+                    ((api.kotlin.jvm.internal.Ref$G) o0).e = o1;
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) self).k;
-                    ((api.D4.j) o0).stop();
+                    ((api.D4.DialogProgressAnimation$j) o0).stop();
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) self).e;
-                    o0 = ((api.kotlin.jvm.internal.G) o0).e;
+                    o0 = ((api.kotlin.jvm.internal.Ref$G) o0).e;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) self).l;
                     i1 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) self).m;
-                    ((api.y4.p) o0).e(i1);
+                    ((api.y4.SceneDialog$p) o0).e(i1);
                     block = 6; continue;
                 case 4:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$c$b$a) self).n;

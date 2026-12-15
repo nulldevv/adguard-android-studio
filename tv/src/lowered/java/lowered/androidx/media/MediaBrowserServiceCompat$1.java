@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat$1 */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat$1) */
 public final class MediaBrowserServiceCompat$1 {
     /** Landroidx/media/MediaBrowserServiceCompat; */
     public Object this$0;
@@ -102,7 +102,7 @@ public final class MediaBrowserServiceCompat$1 {
                     o0 = ((api.androidx.media.MediaBrowserServiceCompat$ConnectionRecord) o0).pkg;
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    api.io.sentry.android.core.w0.f(o2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o2, arg1);
                 case 9:
                     return;
             }

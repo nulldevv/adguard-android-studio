@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.WorkSpecDao_Impl$18 */
+/** WorkSpecDao_Impl.java (androidx.work.impl.model.WorkSpecDao_Impl$18) */
 public final class WorkSpecDao_Impl$18 {
     /** Landroidx/work/impl/model/WorkSpecDao_Impl; */
     public Object this$0;
@@ -31,14 +31,14 @@ public final class WorkSpecDao_Impl$18 {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o2 = "db";
                     o3 = "androidx.work.impl.model.WorkSpecDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o2, o3);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o2, o3);
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -129,8 +129,8 @@ public final class WorkSpecDao_Impl$18 {
                     }
                 case 13:
                     try {
-                        o1 = api.io.sentry.P2.OK;
-                        ((api.io.sentry.a0) o0).a(o1);
+                        o1 = api.io.sentry.SpanStatus.OK;
+                        ((api.io.sentry.ISpan) o0).a(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
@@ -151,7 +151,7 @@ public final class WorkSpecDao_Impl$18 {
                     ((api.androidx.room.RoomDatabase) o1).endTransaction();
                     if (o0 == null) { block = 17; continue; }
                 case 16:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 17:
                     return o3;
                 case 18:
@@ -175,9 +175,9 @@ public final class WorkSpecDao_Impl$18 {
                     if (o0 == null) { block = 23; continue; }
                 case 22:
                     try {
-                        o2 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o2);
-                        ((api.io.sentry.a0) o0).g(o1);
+                        o2 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o2);
+                        ((api.io.sentry.ISpan) o0).g(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 18; continue;
@@ -195,7 +195,7 @@ public final class WorkSpecDao_Impl$18 {
                     ((api.androidx.room.RoomDatabase) o2).endTransaction();
                     if (o0 == null) { block = 26; continue; }
                 case 25:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 26:
                     throw (Throwable) o1;
             }

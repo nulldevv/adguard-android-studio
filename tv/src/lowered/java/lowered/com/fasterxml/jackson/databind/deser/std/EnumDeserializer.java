@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.EnumDeserializer */
+/** EnumDeserializer.java (com.fasterxml.jackson.databind.deser.std.EnumDeserializer) */
 public final class EnumDeserializer {
     public static final long serialVersionUID = 1L;
     /** Ljava/lang/Boolean; */

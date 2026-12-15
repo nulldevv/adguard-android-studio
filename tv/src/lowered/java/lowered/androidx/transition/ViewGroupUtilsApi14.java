@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ViewGroupUtilsApi14 */
+/** ViewGroupUtilsApi14.java (androidx.transition.ViewGroupUtilsApi14) */
 public final class ViewGroupUtilsApi14 {
     public static final int LAYOUT_TRANSITION_CHANGING = 4;
     public static final String TAG = "ViewGroupUtilsApi14";

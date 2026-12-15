@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.MenuItemWrapperICS */
+/** MenuItemWrapperICS.java (androidx.appcompat.view.menu.MenuItemWrapperICS) */
 public final class MenuItemWrapperICS {
     public static final String LOG_TAG = "MenuItemWrapper";
     /** Ljava/lang/reflect/Method; */
@@ -462,7 +462,7 @@ public final class MenuItemWrapperICS {
                 case 5:
                     o0 = "MenuItemWrapper";
                     o1 = "Error while calling setExclusiveCheckable";
-                    api.io.sentry.android.core.w0.g(o0, o1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, o1, oA1);
                 case 6:
                     return;
             }

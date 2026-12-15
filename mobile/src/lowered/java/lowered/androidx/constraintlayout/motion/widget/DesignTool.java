@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.DesignTool */
+/** DesignTool.java (androidx.constraintlayout.motion.widget.DesignTool) */
 public final class DesignTool {
     public static final boolean DEBUG = false;
     public static final String TAG = "DesignTool";

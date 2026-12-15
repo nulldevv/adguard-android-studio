@@ -1,132 +1,132 @@
 package lowered.k1;
 
-/** k1.a */
+/** FiltersUpdater.kt (k1.a) */
 public final class a {
     /** Lk1/a$a; */
     public static Object p;
     /** LC3/n; */
     public static Object q;
     /** Landroid/content/Context; */
-    public Object a;
+    public Object context;
     /** LE/d; */
-    public Object b;
+    public Object flmCrud;
     /** LE/f; */
-    public Object c;
+    public Object flmUpdate;
     /** Lp0/a; */
-    public Object d;
+    public Object localizationManager;
     /** Lcom/adguard/android/management/filtering/a; */
-    public Object e;
+    public Object filteringManager;
     /** Ly/c; */
-    public Object f;
+    public Object dnsFilteringManager;
     /** Lm3/N; */
-    public Object g;
+    public Object threading;
     /** Lt7/a; */
-    public Object h;
+    public Object onDnsFiltersUpdated;
     /** Lt7/a; */
-    public Object i;
+    public Object onStandardFiltersUpdated;
     /** LM3/b; */
-    public Object j;
+    public Object updatableDnsFiltersWithLocalesModule;
     /** LM3/b; */
-    public Object k;
+    public Object updatableFiltersWithLocalesModule;
     /** LM3/b; */
-    public Object l;
+    public Object updatableForcedDnsFiltersWithLocalesModule;
     /** LM3/b; */
-    public Object m;
+    public Object updatableForcedFiltersWithLocalesModule;
     /** LM3/b; */
-    public Object n;
+    public Object updatableDnsFiltersModule;
     /** LM3/b; */
-    public Object o;
+    public Object updatableFiltersModule;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
-        o0 = api.k1.a$a.$allocate();
+        o0 = api.k1.FiltersUpdater$a.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.k1.a$a) o0).$init(o1);
+        ((api.k1.FiltersUpdater$a) o0).$init(o1);
         api.k1.a.p = o0;
-        o0 = api.C3.q.a;
+        o0 = api.C3.LoggerFactory.a;
         o1 = api.k1.a.class;
-        o1 = api.kotlin.jvm.internal.H.b(o1);
-        o0 = ((api.C3.q) o0).b(o1);
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+        o0 = ((api.C3.LoggerFactory) o0).b(o1);
         api.k1.a.q = o0;
         return;
     }
 
     /** <init>(Landroid/content/Context;LE/d;LE/f;Lp0/a;Lcom/adguard/android/management/filtering/a;Ly/c;Lm3/N;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6, Object arg7) throws Throwable {
+    public static void initialize(Object self, Object context, Object flmCrud, Object flmUpdate, Object localizationManager, Object filteringManager, Object dnsFilteringManager, Object threading) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null;
         int i3 = 0, i4 = 0, i5 = 0, iA3 = 0, iA4 = 0, iA5 = 0, iA6 = 0, iA7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
         o0 = "flmCrud";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(flmCrud, o0);
         o0 = "flmUpdate";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(flmUpdate, o0);
         o0 = "localizationManager";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(localizationManager, o0);
         o0 = "filteringManager";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(filteringManager, o0);
         o0 = "dnsFilteringManager";
-        api.kotlin.jvm.internal.p.g(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(dnsFilteringManager, o0);
         o0 = "threading";
-        api.kotlin.jvm.internal.p.g(arg7, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(threading, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.k1.a) self).a = arg1;
-        ((api.k1.a) self).b = arg2;
-        ((api.k1.a) self).c = arg3;
-        ((api.k1.a) self).d = arg4;
-        ((api.k1.a) self).e = arg5;
-        ((api.k1.a) self).f = arg6;
-        ((api.k1.a) self).g = arg7;
-        arg7 = api.k1.a$b.$allocate();
+        ((api.k1.a) self).context = context;
+        ((api.k1.a) self).flmCrud = flmCrud;
+        ((api.k1.a) self).flmUpdate = flmUpdate;
+        ((api.k1.a) self).localizationManager = localizationManager;
+        ((api.k1.a) self).filteringManager = filteringManager;
+        ((api.k1.a) self).dnsFilteringManager = dnsFilteringManager;
+        ((api.k1.a) self).threading = threading;
+        threading = api.k1.a$b.$allocate();
         iA5 = 2;
         iA6 = 0;
-        arg6 = null;
-        arg3 = "dns-filters-with-locales";
+        dnsFilteringManager = null;
+        flmUpdate = "dns-filters-with-locales";
         iA4 = 0;
-        arg4 = null;
-        arg1 = arg7;
-        arg2 = self;
-        ((api.k1.a$b) arg1).$init(arg2, arg3, iA4, iA5, arg6);
-        ((api.k1.a) self).j = arg7;
-        arg1 = api.k1.a$c.$allocate();
+        localizationManager = null;
+        context = threading;
+        flmCrud = self;
+        ((api.k1.a$b) context).$init(flmCrud, flmUpdate, iA4, iA5, dnsFilteringManager);
+        ((api.k1.a) self).updatableDnsFiltersWithLocalesModule = threading;
+        context = api.k1.a$c.$allocate();
         i4 = 2;
         i5 = 0;
         o5 = null;
         o2 = "filters-with-locales";
         i3 = 0;
         o3 = null;
-        o0 = arg1;
+        o0 = context;
         o1 = self;
         ((api.k1.a$c) o0).$init(o1, o2, i3, i4, o5);
-        ((api.k1.a) self).k = arg1;
-        arg1 = api.k1.a$b.$allocate();
-        arg2 = "dns-filters-forced-with-locales";
+        ((api.k1.a) self).updatableFiltersWithLocalesModule = context;
+        context = api.k1.a$b.$allocate();
+        flmCrud = "dns-filters-forced-with-locales";
         iA3 = 1;
-        ((api.k1.a$b) arg1).$init(self, arg2, iA3);
-        ((api.k1.a) self).l = arg1;
-        arg1 = api.k1.a$c.$allocate();
-        arg2 = "filters-forced-with-locales";
-        ((api.k1.a$c) arg1).$init(self, arg2, iA3);
-        ((api.k1.a) self).m = arg1;
-        arg1 = api.k1.a$b.$allocate();
+        ((api.k1.a$b) context).$init(self, flmCrud, iA3);
+        ((api.k1.a) self).updatableForcedDnsFiltersWithLocalesModule = context;
+        context = api.k1.a$c.$allocate();
+        flmCrud = "filters-forced-with-locales";
+        ((api.k1.a$c) context).$init(self, flmCrud, iA3);
+        ((api.k1.a) self).updatableForcedFiltersWithLocalesModule = context;
+        context = api.k1.a$b.$allocate();
         o2 = "dns-filters";
-        o0 = arg1;
+        o0 = context;
         ((api.k1.a$b) o0).$init(o1, o2, i3, i4, o5);
-        ((api.k1.a) self).n = arg1;
-        arg1 = api.k1.a$c.$allocate();
+        ((api.k1.a) self).updatableDnsFiltersModule = context;
+        context = api.k1.a$c.$allocate();
         iA6 = 2;
         iA7 = 0;
-        arg7 = null;
-        arg4 = "filters";
+        threading = null;
+        localizationManager = "filters";
         iA5 = 0;
-        arg5 = null;
-        arg2 = arg1;
-        arg3 = self;
-        ((api.k1.a$c) arg2).$init(arg3, arg4, iA5, iA6, arg7);
-        ((api.k1.a) self).o = arg1;
+        filteringManager = null;
+        flmCrud = context;
+        flmUpdate = self;
+        ((api.k1.a$c) flmCrud).$init(flmUpdate, localizationManager, iA5, iA6, threading);
+        ((api.k1.a) self).updatableFiltersModule = context;
         return;
     }
 
@@ -144,19 +144,19 @@ public final class a {
 
     /** c(Lk1/a;)Ly/c; */
     public static Object c(Object arg1) throws Throwable {
-        arg1 = ((api.k1.a) arg1).f;
+        arg1 = ((api.k1.a) arg1).dnsFilteringManager;
         return arg1;
     }
 
     /** d(Lk1/a;)Lcom/adguard/android/management/filtering/a; */
     public static Object d(Object arg1) throws Throwable {
-        arg1 = ((api.k1.a) arg1).e;
+        arg1 = ((api.k1.a) arg1).filteringManager;
         return arg1;
     }
 
     /** e(Lk1/a;)LE/f; */
     public static Object e(Object arg1) throws Throwable {
-        arg1 = ((api.k1.a) arg1).c;
+        arg1 = ((api.k1.a) arg1).flmUpdate;
         return arg1;
     }
 
@@ -169,13 +169,13 @@ public final class a {
 
     /** g(Lk1/a;)Lp0/a; */
     public static Object g(Object arg1) throws Throwable {
-        arg1 = ((api.k1.a) arg1).d;
+        arg1 = ((api.k1.a) arg1).localizationManager;
         return arg1;
     }
 
     /** h(Lk1/a;)Lm3/N; */
     public static Object h(Object arg1) throws Throwable {
-        arg1 = ((api.k1.a) arg1).g;
+        arg1 = ((api.k1.a) arg1).threading;
         return arg1;
     }
 
@@ -187,7 +187,7 @@ public final class a {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.k1.a) self).a;
+                    o0 = ((api.k1.a) self).context;
                     o1 = "flm_staged_filter_states";
                     i2 = 0;
                     o2 = null;
@@ -214,7 +214,7 @@ public final class a {
                 case 6:
                     o4 = ((api.java.util.Iterator) o1).next();
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
-                    api.kotlin.jvm.internal.p.d(o4);
+                    api.kotlin.jvm.internal.Intrinsics.d(o4);
                     o4 = api.N8.o.m(o4);
                     if (o4 == null) { block = 5; continue; }
                 case 7:
@@ -236,9 +236,9 @@ public final class a {
                     o5 = " filters";
                     ((api.java.lang.StringBuilder) o6).append(o5);
                     o5 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.n) o1).debug(o5);
-                    o1 = ((api.k1.a) self).b;
-                    ((api.E.d) o1).c(o3, i4);
+                    ((api.C3.Logger) o1).debug(o5);
+                    o1 = ((api.k1.a) self).flmCrud;
+                    ((api.E.FlmFilterCrudDelegate) o1).c(o3, i4);
                 case 10:
                     o0 = ((api.android.content.SharedPreferences) o0).edit();
                     o0 = ((api.android.content.SharedPreferences$Editor) o0).remove(o2);
@@ -256,7 +256,7 @@ public final class a {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.k1.a) self).a;
+                    o0 = ((api.k1.a) self).context;
                     o1 = "flm_staged_filter_states";
                     i2 = 0;
                     o2 = null;
@@ -283,7 +283,7 @@ public final class a {
                 case 6:
                     o4 = ((api.java.util.Iterator) o1).next();
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
-                    api.kotlin.jvm.internal.p.d(o4);
+                    api.kotlin.jvm.internal.Intrinsics.d(o4);
                     o4 = api.N8.o.m(o4);
                     if (o4 == null) { block = 5; continue; }
                 case 7:
@@ -305,9 +305,9 @@ public final class a {
                     o5 = " filters";
                     ((api.java.lang.StringBuilder) o6).append(o5);
                     o5 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.C3.n) o1).debug(o5);
-                    o1 = ((api.k1.a) self).b;
-                    ((api.E.d) o1).d(o3, i4);
+                    ((api.C3.Logger) o1).debug(o5);
+                    o1 = ((api.k1.a) self).flmCrud;
+                    ((api.E.FlmFilterCrudDelegate) o1).d(o3, i4);
                 case 10:
                     o0 = ((api.android.content.SharedPreferences) o0).edit();
                     o0 = ((api.android.content.SharedPreferences$Editor) o0).remove(o2);
@@ -318,70 +318,70 @@ public final class a {
     }
 
     /** k()Lt7/a; */
-    public static Object k(Object self) throws Throwable {
+    public static Object getOnDnsFiltersUpdated(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).h;
+        o0 = ((api.k1.a) self).onDnsFiltersUpdated;
         return o0;
     }
 
     /** l()Lt7/a; */
-    public static Object l(Object self) throws Throwable {
+    public static Object getOnStandardFiltersUpdated(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).i;
+        o0 = ((api.k1.a) self).onStandardFiltersUpdated;
         return o0;
     }
 
     /** m()LM3/b; */
-    public static Object m(Object self) throws Throwable {
+    public static Object getUpdatableDnsFiltersModule(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).n;
+        o0 = ((api.k1.a) self).updatableDnsFiltersModule;
         return o0;
     }
 
     /** n()LM3/b; */
-    public static Object n(Object self) throws Throwable {
+    public static Object getUpdatableDnsFiltersWithLocalesModule(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).j;
+        o0 = ((api.k1.a) self).updatableDnsFiltersWithLocalesModule;
         return o0;
     }
 
     /** o()LM3/b; */
-    public static Object o(Object self) throws Throwable {
+    public static Object getUpdatableFiltersModule(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).o;
+        o0 = ((api.k1.a) self).updatableFiltersModule;
         return o0;
     }
 
     /** p()LM3/b; */
-    public static Object p(Object self) throws Throwable {
+    public static Object getUpdatableFiltersWithLocalesModule(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).k;
+        o0 = ((api.k1.a) self).updatableFiltersWithLocalesModule;
         return o0;
     }
 
     /** q()LM3/b; */
-    public static Object q(Object self) throws Throwable {
+    public static Object getUpdatableForcedDnsFiltersWithLocalesModule(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).l;
+        o0 = ((api.k1.a) self).updatableForcedDnsFiltersWithLocalesModule;
         return o0;
     }
 
     /** r()LM3/b; */
-    public static Object r(Object self) throws Throwable {
+    public static Object getUpdatableForcedFiltersWithLocalesModule(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.k1.a) self).m;
+        o0 = ((api.k1.a) self).updatableForcedFiltersWithLocalesModule;
         return o0;
     }
 
     /** s(Lt7/a;)V */
-    public static void s(Object self, Object arg1) throws Throwable {
-        ((api.k1.a) self).h = arg1;
+    public static void setOnDnsFiltersUpdated(Object self, Object arg1) throws Throwable {
+        ((api.k1.a) self).onDnsFiltersUpdated = arg1;
         return;
     }
 
     /** t(Lt7/a;)V */
-    public static void t(Object self, Object arg1) throws Throwable {
-        ((api.k1.a) self).i = arg1;
+    public static void setOnStandardFiltersUpdated(Object self, Object arg1) throws Throwable {
+        ((api.k1.a) self).onStandardFiltersUpdated = arg1;
         return;
     }
 }

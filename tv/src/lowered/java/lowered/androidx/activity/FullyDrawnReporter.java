@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.FullyDrawnReporter */
+/** FullyDrawnReporter.kt (androidx.activity.FullyDrawnReporter) */
 public final class FullyDrawnReporter {
     /** Ljava/util/concurrent/Executor; */
     public Object executor;
@@ -17,24 +17,24 @@ public final class FullyDrawnReporter {
     public int reporterCount;
 
     /** <init>(Ljava/util/concurrent/Executor;LB6/a;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object executor, Object reportFullyDrawn) throws Throwable {
         Object o0 = null;
         o0 = "executor";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(executor, o0);
         o0 = "reportFullyDrawn";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(reportFullyDrawn, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.activity.FullyDrawnReporter) self).executor = arg1;
-        ((api.androidx.activity.FullyDrawnReporter) self).reportFullyDrawn = arg2;
-        arg1 = api.java.lang.Object.$allocate();
-        ((api.java.lang.Object) arg1).$init();
-        ((api.androidx.activity.FullyDrawnReporter) self).lock = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.activity.FullyDrawnReporter) self).onReportCallbacks = arg1;
-        arg1 = api.androidx.activity.j.$allocate();
-        ((api.androidx.activity.j) arg1).$init(self);
-        ((api.androidx.activity.FullyDrawnReporter) self).reportRunnable = arg1;
+        ((api.androidx.activity.FullyDrawnReporter) self).executor = executor;
+        ((api.androidx.activity.FullyDrawnReporter) self).reportFullyDrawn = reportFullyDrawn;
+        executor = api.java.lang.Object.$allocate();
+        ((api.java.lang.Object) executor).$init();
+        ((api.androidx.activity.FullyDrawnReporter) self).lock = executor;
+        executor = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) executor).$init();
+        ((api.androidx.activity.FullyDrawnReporter) self).onReportCallbacks = executor;
+        executor = api.androidx.activity.j.$allocate();
+        ((api.androidx.activity.j) executor).$init(self);
+        ((api.androidx.activity.FullyDrawnReporter) self).reportRunnable = executor;
         return;
     }
 
@@ -79,7 +79,7 @@ public final class FullyDrawnReporter {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.androidx.activity.FullyDrawnReporter) arg1).lock;
                     bridge.Runtime.lock(o0);
                     i1 = 0;
@@ -104,7 +104,7 @@ public final class FullyDrawnReporter {
                 case 3:
                     try {
                         o1 = ((api.androidx.activity.FullyDrawnReporter) arg1).reportFullyDrawn;
-                        ((api.B6.a) o1).invoke();
+                        ((api.B6.Functions$a) o1).invoke();
                         ((api.androidx.activity.FullyDrawnReporter) arg1).fullyDrawnReported();
                         block = 5; continue;
                     } catch (Throwable error) {
@@ -121,7 +121,7 @@ public final class FullyDrawnReporter {
                     }
                 case 5:
                     try {
-                        arg1 = api.m6.E.a;
+                        arg1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -137,7 +137,7 @@ public final class FullyDrawnReporter {
     }
 
     /** addOnReportDrawnListener(LB6/a;)V */
-    public static void addOnReportDrawnListener(Object self, Object arg1) throws Throwable {
+    public static void addOnReportDrawnListener(Object self, Object callback) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         Throwable caughtError = null;
@@ -146,7 +146,7 @@ public final class FullyDrawnReporter {
             switch (block) {
                 case 0:
                     o0 = "callback";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(callback, o0);
                     o0 = ((api.androidx.activity.FullyDrawnReporter) self).lock;
                     bridge.Runtime.lock(o0);
                 case 1:
@@ -168,7 +168,7 @@ public final class FullyDrawnReporter {
                 case 3:
                     try {
                         o1 = ((api.androidx.activity.FullyDrawnReporter) self).onReportCallbacks;
-                        ((api.java.util.Collection) o1).add(arg1);
+                        ((api.java.util.Collection) o1).add(callback);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
@@ -180,13 +180,13 @@ public final class FullyDrawnReporter {
                     bridge.Runtime.unlock(o0);
                     if (i1 == 0) { block = 7; continue; }
                 case 6:
-                    ((api.B6.a) arg1).invoke();
+                    ((api.B6.Functions$a) callback).invoke();
                 case 7:
                     return;
                 case 8:
-                    arg1 = caughtError;
+                    callback = caughtError;
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) callback;
             }
         }
     }
@@ -230,7 +230,7 @@ public final class FullyDrawnReporter {
                     }
                 case 4:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -277,8 +277,8 @@ public final class FullyDrawnReporter {
                 case 3:
                     try {
                         o2 = ((api.java.util.Iterator) o1).next();
-                        o2 = bridge.Runtime.cast(o2, api.B6.a.class);
-                        ((api.B6.a) o2).invoke();
+                        o2 = bridge.Runtime.cast(o2, api.B6.Functions$a.class);
+                        ((api.B6.Functions$a) o2).invoke();
                         block = 2; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -296,7 +296,7 @@ public final class FullyDrawnReporter {
                     try {
                         o1 = ((api.androidx.activity.FullyDrawnReporter) self).onReportCallbacks;
                         ((api.java.util.List) o1).clear();
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -341,7 +341,7 @@ public final class FullyDrawnReporter {
     }
 
     /** removeOnReportDrawnListener(LB6/a;)V */
-    public static void removeOnReportDrawnListener(Object self, Object arg1) throws Throwable {
+    public static void removeOnReportDrawnListener(Object self, Object callback) throws Throwable {
         Object o0 = null, o1 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -349,14 +349,14 @@ public final class FullyDrawnReporter {
             switch (block) {
                 case 0:
                     o0 = "callback";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(callback, o0);
                     o0 = ((api.androidx.activity.FullyDrawnReporter) self).lock;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = ((api.androidx.activity.FullyDrawnReporter) self).onReportCallbacks;
-                        ((api.java.util.Collection) o1).remove(arg1);
-                        arg1 = api.m6.E.a;
+                        ((api.java.util.Collection) o1).remove(callback);
+                        callback = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -365,9 +365,9 @@ public final class FullyDrawnReporter {
                     bridge.Runtime.unlock(o0);
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    callback = caughtError;
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) callback;
             }
         }
     }
@@ -419,7 +419,7 @@ public final class FullyDrawnReporter {
                     }
                 case 5:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;

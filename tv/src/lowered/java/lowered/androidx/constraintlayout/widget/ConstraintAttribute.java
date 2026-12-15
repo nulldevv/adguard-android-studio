@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintAttribute */
+/** ConstraintAttribute.java (androidx.constraintlayout.widget.ConstraintAttribute) */
 public final class ConstraintAttribute {
     public static final String TAG = "TransitionLayout";
     public boolean mBooleanValue;
@@ -647,7 +647,7 @@ public final class ConstraintAttribute {
                     o5 = ((api.java.lang.Class) o3).getName();
                     ((api.java.lang.StringBuilder) o7).append(o5);
                     o5 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.d(o2, o5);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o5);
                     ((api.java.lang.Throwable) o6).printStackTrace();
                     block = 1; continue;
                 case 20:
@@ -659,12 +659,12 @@ public final class ConstraintAttribute {
                     o5 = ((api.java.lang.Class) o3).getName();
                     ((api.java.lang.StringBuilder) o7).append(o5);
                     o5 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.d(o2, o5);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o5);
                     ((api.java.lang.Throwable) o6).printStackTrace();
                     block = 1; continue;
                 case 21:
                     o6 = ((api.java.lang.Throwable) o6).getMessage();
-                    api.io.sentry.android.core.w0.d(o2, o6);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o6);
                     o6 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o6).$init();
                     ((api.java.lang.StringBuilder) o6).append(o1);
@@ -673,7 +673,7 @@ public final class ConstraintAttribute {
                     o5 = ((api.java.lang.Class) o3).getName();
                     ((api.java.lang.StringBuilder) o6).append(o5);
                     o5 = ((api.java.lang.StringBuilder) o6).$toString();
-                    api.io.sentry.android.core.w0.d(o2, o5);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o5);
                     o5 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o5).$init();
                     o6 = ((api.java.lang.Class) o3).getName();
@@ -682,7 +682,7 @@ public final class ConstraintAttribute {
                     ((api.java.lang.StringBuilder) o5).append(o6);
                     ((api.java.lang.StringBuilder) o5).append(o7);
                     o5 = ((api.java.lang.StringBuilder) o5).$toString();
-                    api.io.sentry.android.core.w0.d(o2, o5);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o5);
                     block = 1; continue;
                 case 22:
                     return;
@@ -948,7 +948,7 @@ public final class ConstraintAttribute {
                     o0 = ((api.java.lang.Class) o3).getName();
                     ((api.java.lang.StringBuilder) o5).append(o0);
                     o0 = ((api.java.lang.StringBuilder) o5).$toString();
-                    api.io.sentry.android.core.w0.d(o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o0);
                     ((api.java.lang.Throwable) arg1).printStackTrace();
                     block = 19; continue;
                 case 17:
@@ -960,12 +960,12 @@ public final class ConstraintAttribute {
                     o0 = ((api.java.lang.Class) o3).getName();
                     ((api.java.lang.StringBuilder) o5).append(o0);
                     o0 = ((api.java.lang.StringBuilder) o5).$toString();
-                    api.io.sentry.android.core.w0.d(o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o0);
                     ((api.java.lang.Throwable) arg1).printStackTrace();
                     block = 19; continue;
                 case 18:
                     arg1 = ((api.java.lang.Throwable) arg1).getMessage();
-                    api.io.sentry.android.core.w0.d(o2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, arg1);
                     arg1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) arg1).$init();
                     ((api.java.lang.StringBuilder) arg1).append(o1);
@@ -974,7 +974,7 @@ public final class ConstraintAttribute {
                     o0 = ((api.java.lang.Class) o3).getName();
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    api.io.sentry.android.core.w0.d(o2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, arg1);
                     arg1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) arg1).$init();
                     o0 = ((api.java.lang.Class) o3).getName();
@@ -983,7 +983,7 @@ public final class ConstraintAttribute {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     ((api.java.lang.StringBuilder) arg1).append(o5);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    api.io.sentry.android.core.w0.d(o2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, arg1);
                 case 19:
                     return;
             }
@@ -1689,7 +1689,7 @@ public final class ConstraintAttribute {
                     ((api.java.lang.StringBuilder) o7).append(o2);
                     ((api.java.lang.StringBuilder) o7).append(o3);
                     o2 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.d(o5, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o5, o2);
                     ((api.java.lang.Throwable) o0).printStackTrace();
                     block = 20; continue;
                 case 19:
@@ -1703,7 +1703,7 @@ public final class ConstraintAttribute {
                     ((api.java.lang.StringBuilder) o7).append(o2);
                     ((api.java.lang.StringBuilder) o7).append(o3);
                     o2 = ((api.java.lang.StringBuilder) o7).$toString();
-                    api.io.sentry.android.core.w0.d(o5, o2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o5, o2);
                     ((api.java.lang.Throwable) o0).printStackTrace();
                 case 20:
                     return;

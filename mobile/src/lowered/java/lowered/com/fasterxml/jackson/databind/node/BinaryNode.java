@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.BinaryNode */
+/** BinaryNode.java (com.fasterxml.jackson.databind.node.BinaryNode) */
 public final class BinaryNode {
     /** Lcom/fasterxml/jackson/databind/node/BinaryNode; */
     public static Object EMPTY_BINARY_NODE;

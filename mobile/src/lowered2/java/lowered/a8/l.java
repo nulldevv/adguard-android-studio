@@ -1,6 +1,6 @@
 package lowered.a8;
 
-/** a8.l */
+/** signatureEnhancement.kt (a8.l) */
 public final class l {
     /** La8/d; */
     public Object a;
@@ -9,7 +9,7 @@ public final class l {
     public static void initialize(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "typeEnhancement";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.java.lang.Object) self).$init();
         ((api.a8.l) self).a = arg1;
         return;
@@ -84,7 +84,7 @@ public final class l {
         Object o0 = null;
         int iA1 = 0;
         o0 = api.a8.l$a.e;
-        iA1 = api.A8.t0.c(arg1, o0);
+        iA1 = api.A8.TypeUtils.c(arg1, o0);
         return iA1;
     }
 
@@ -111,10 +111,10 @@ public final class l {
                     ((api.a8.n) o1).$init(o2, i3, o4, o5, i6, i7, o8);
                     o1 = arg1;
                     o2 = ((api.kotlin.jvm.functions.Function1) o0).invoke(arg1);
-                    o2 = bridge.Runtime.cast(o2, api.A8.G.class);
-                    o1 = ((api.J7.b) arg1).e();
+                    o2 = bridge.Runtime.cast(o2, api.A8.KotlinType$G.class);
+                    o1 = ((api.J7.CallableMemberDescriptor) arg1).e();
                     o3 = "getOverriddenDescriptors(...)";
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     o3 = api.java.util.ArrayList.$allocate();
                     i4 = 10;
                     i4 = api.f7.q.x(o1, i4);
@@ -125,10 +125,10 @@ public final class l {
                     if (i4 == 0) { block = 3; continue; }
                 case 2:
                     o4 = ((api.java.util.Iterator) o1).next();
-                    o4 = bridge.Runtime.cast(o4, api.J7.b.class);
-                    api.kotlin.jvm.internal.p.d(o4);
+                    o4 = bridge.Runtime.cast(o4, api.J7.CallableMemberDescriptor.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(o4);
                     o4 = ((api.kotlin.jvm.functions.Function1) o0).invoke(o4);
-                    o4 = bridge.Runtime.cast(o4, api.A8.G.class);
+                    o4 = bridge.Runtime.cast(o4, api.A8.KotlinType$G.class);
                     ((api.java.util.Collection) o3).add(o4);
                     block = 1; continue;
                 case 3:
@@ -147,7 +147,7 @@ public final class l {
         Object o0 = null;
         int iA1 = 0;
         o0 = ((api.a8.l) self).a;
-        arg3 = ((api.a8.a) arg1).b(arg2, arg3, arg4, arg5);
+        arg3 = ((api.a8.AbstractSignatureParts) arg1).b(arg2, arg3, arg4, arg5);
         iA1 = ((api.a8.n) arg1).u();
         arg1 = ((api.a8.d) o0).a(arg2, arg3, iA1);
         return arg1;
@@ -163,20 +163,20 @@ public final class l {
                 case 0:
                     o11 = self;
                     o12 = arg1;
-                    i0 = (o12 instanceof api.U7.a ? 1 : 0);
+                    i0 = (o12 instanceof api.U7.JavaCallableMemberDescriptor ? 1 : 0);
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return o12;
                 case 2:
                     o13 = o12;
-                    o13 = bridge.Runtime.cast(o13, api.U7.a.class);
-                    o0 = ((api.J7.b) o13).j();
-                    o1 = api.J7.b$a.FAKE_OVERRIDE;
+                    o13 = bridge.Runtime.cast(o13, api.U7.JavaCallableMemberDescriptor.class);
+                    o0 = ((api.J7.CallableMemberDescriptor) o13).j();
+                    o1 = api.J7.CallableMemberDescriptor$a.FAKE_OVERRIDE;
                     i7 = 1;
                     if (o0 != o1) { block = 5; continue; }
                 case 3:
-                    o0 = ((api.J7.b) o13).a();
-                    o0 = ((api.J7.b) o0).e();
+                    o0 = ((api.J7.CallableMemberDescriptor) o13).a();
+                    o0 = ((api.J7.CallableMemberDescriptor) o0).e();
                     i0 = ((api.java.util.Collection) o0).size();
                     if (i0 != i7) { block = 5; continue; }
                 case 4:
@@ -185,43 +185,43 @@ public final class l {
                     o0 = ((api.a8.l) self).k(arg1, arg2);
                     o8 = arg2;
                     o9 = api.V7.a.h(o8, o0);
-                    i0 = (o12 instanceof api.U7.f ? 1 : 0);
+                    i0 = (o12 instanceof api.U7.JavaPropertyDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 9; continue; }
                 case 6:
                     o0 = o12;
-                    o0 = bridge.Runtime.cast(o0, api.U7.f.class);
-                    o1 = ((api.M7.C) o0).O0();
+                    o0 = bridge.Runtime.cast(o0, api.U7.JavaPropertyDescriptor.class);
+                    o1 = ((api.M7.PropertyDescriptorImpl) o0).O0();
                     if (o1 == null) { block = 9; continue; }
                 case 7:
-                    i1 = ((api.M7.B) o1).R();
+                    i1 = ((api.M7.PropertyAccessorDescriptorImpl) o1).R();
                     if (i1 != 0) { block = 9; continue; }
                 case 8:
-                    o0 = ((api.M7.C) o0).O0();
-                    api.kotlin.jvm.internal.p.d(o0);
+                    o0 = ((api.M7.PropertyDescriptorImpl) o0).O0();
+                    api.kotlin.jvm.internal.Intrinsics.d(o0);
                     o10 = o0;
                     block = 10; continue;
                 case 9:
                     o10 = o12;
                 case 10:
-                    o0 = ((api.J7.a) o13).e0();
+                    o0 = ((api.J7.CallableDescriptor) o13).e0();
                     i14 = 0;
                     o14 = null;
                     if (o0 == null) { block = 18; continue; }
                 case 11:
-                    i0 = (o10 instanceof api.J7.y ? 1 : 0);
+                    i0 = (o10 instanceof api.J7.FunctionDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 13; continue; }
                 case 12:
                     o0 = o10;
-                    o0 = bridge.Runtime.cast(o0, api.J7.y.class);
+                    o0 = bridge.Runtime.cast(o0, api.J7.FunctionDescriptor.class);
                     block = 14; continue;
                 case 13:
                     o0 = o14;
                 case 14:
                     if (o0 == null) { block = 16; continue; }
                 case 15:
-                    o1 = api.U7.e.N;
-                    o0 = ((api.J7.a) o0).v(o1);
-                    o0 = bridge.Runtime.cast(o0, api.J7.k0.class);
+                    o1 = api.U7.JavaMethodDescriptor.N;
+                    o0 = ((api.J7.CallableDescriptor) o0).v(o1);
+                    o0 = bridge.Runtime.cast(o0, api.J7.ValueParameterDescriptor.class);
                     o2 = o0;
                     block = 17; continue;
                 case 16:
@@ -241,11 +241,11 @@ public final class l {
                 case 18:
                     o15 = o14;
                 case 19:
-                    i0 = (o12 instanceof api.U7.e ? 1 : 0);
+                    i0 = (o12 instanceof api.U7.JavaMethodDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 21; continue; }
                 case 20:
                     o0 = o12;
-                    o0 = bridge.Runtime.cast(o0, api.U7.e.class);
+                    o0 = bridge.Runtime.cast(o0, api.U7.JavaMethodDescriptor.class);
                     block = 22; continue;
                 case 21:
                     o0 = o14;
@@ -254,11 +254,11 @@ public final class l {
                     o6 = null;
                     if (o0 == null) { block = 25; continue; }
                 case 23:
-                    o1 = api.b8.A.a;
-                    o2 = ((api.M7.k) o0).b();
+                    o1 = api.b8.SignatureBuildingComponents.a;
+                    o2 = ((api.M7.DeclarationDescriptorNonRootImpl) o0).b();
                     o3 = "null cannot be cast to non-null type org.jetbrains.kotlin.descriptors.ClassDescriptor";
-                    api.kotlin.jvm.internal.p.e(o2, o3);
-                    o2 = bridge.Runtime.cast(o2, api.J7.e.class);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o3);
+                    o2 = bridge.Runtime.cast(o2, api.J7.ClassDescriptor.class);
                     i3 = 3;
                     o0 = api.b8.y.c(o0, i6, i6, i3, o14);
                     o0 = api.b8.x.a(o1, o2, o0);
@@ -276,7 +276,7 @@ public final class l {
                 case 27:
                     o0 = ((api.a8.k) o16).a();
                     ((api.java.util.List) o0).size();
-                    o0 = ((api.J7.a) o13).i();
+                    o0 = ((api.J7.CallableDescriptor) o13).i();
                     ((api.java.util.List) o0).size();
                 case 28:
                     o0 = ((api.V7.g) arg2).a();
@@ -297,9 +297,9 @@ public final class l {
                 case 32:
                     i8 = i6;
                 case 33:
-                    o0 = ((api.J7.a) o10).i();
+                    o0 = ((api.J7.CallableDescriptor) o10).i();
                     o5 = "getValueParameters(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o5);
                     o4 = api.java.util.ArrayList.$allocate();
                     i3 = 10;
                     i1 = api.f7.q.x(o0, i3);
@@ -311,13 +311,13 @@ public final class l {
                 case 35:
                     o0 = ((api.java.util.Iterator) o17).next();
                     o2 = o0;
-                    o2 = bridge.Runtime.cast(o2, api.J7.k0.class);
+                    o2 = bridge.Runtime.cast(o2, api.J7.ValueParameterDescriptor.class);
                     if (o16 == null) { block = 38; continue; }
                 case 36:
                     o0 = ((api.a8.k) o16).a();
                     if (o0 == null) { block = 38; continue; }
                 case 37:
-                    i1 = ((api.J7.k0) o2).f();
+                    i1 = ((api.J7.ValueParameterDescriptor) o2).f();
                     o0 = api.f7.q.o0(o0, i1);
                     o0 = bridge.Runtime.cast(o0, api.a8.q.class);
                     o18 = o0;
@@ -351,11 +351,11 @@ public final class l {
                     o14 = o4;
                     o20 = o5;
                     i18 = i6;
-                    i0 = (o12 instanceof api.J7.V ? 1 : 0);
+                    i0 = (o12 instanceof api.J7.PropertyDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 42; continue; }
                 case 41:
                     o0 = o12;
-                    o0 = bridge.Runtime.cast(o0, api.J7.V.class);
+                    o0 = bridge.Runtime.cast(o0, api.J7.PropertyDescriptor.class);
                     block = 43; continue;
                 case 42:
                     i0 = 0;
@@ -363,15 +363,15 @@ public final class l {
                 case 43:
                     if (o0 == null) { block = 47; continue; }
                 case 44:
-                    i0 = api.W7.c.a(o0);
+                    i0 = api.W7.JavaDescriptorUtil.a(o0);
                     if (i0 != i7) { block = 47; continue; }
                 case 45:
-                    o0 = api.S7.b.FIELD;
+                    o0 = api.S7.AnnotationQualifierApplicabilityType.FIELD;
                 case 46:
                     o5 = o0;
                     block = 48; continue;
                 case 47:
-                    o0 = api.S7.b.METHOD_RETURN_TYPE;
+                    o0 = api.S7.AnnotationQualifierApplicabilityType.METHOD_RETURN_TYPE;
                     block = 46; continue;
                 case 48:
                     if (o16 == null) { block = 50; continue; }
@@ -397,24 +397,24 @@ public final class l {
                     i9 = i16;
                     o10 = o17;
                     o0 = api.a8.l.d(o0, o1, o2, i3, o4, o5, o6, i7, o8, i9, o10);
-                    o1 = ((api.J7.a) o13).getReturnType();
-                    api.kotlin.jvm.internal.p.d(o1);
+                    o1 = ((api.J7.CallableDescriptor) o13).getReturnType();
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
                     i1 = ((api.a8.l) o11).a(o1);
                     o2 = "getType(...)";
                     if (i1 != 0) { block = 63; continue; }
                 case 52:
-                    o1 = ((api.J7.a) o13).e0();
+                    o1 = ((api.J7.CallableDescriptor) o13).e0();
                     if (o1 == null) { block = 55; continue; }
                 case 53:
-                    o1 = ((api.J7.j0) o1).getType();
+                    o1 = ((api.J7.ValueDescriptor) o1).getType();
                     if (o1 == null) { block = 55; continue; }
                 case 54:
                     i1 = ((api.a8.l) o11).a(o1);
                     if (i1 != 0) { block = 63; continue; }
                 case 55:
-                    o1 = ((api.J7.a) o13).i();
+                    o1 = ((api.J7.CallableDescriptor) o13).i();
                     o3 = o20;
-                    api.kotlin.jvm.internal.p.f(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o3);
                     i3 = (o1 instanceof api.java.util.Collection ? 1 : 0);
                     if (i3 == 0) { block = 58; continue; }
                 case 56:
@@ -429,9 +429,9 @@ public final class l {
                     if (i3 == 0) { block = 62; continue; }
                 case 60:
                     o3 = ((api.java.util.Iterator) o1).next();
-                    o3 = bridge.Runtime.cast(o3, api.J7.k0.class);
-                    o3 = ((api.J7.j0) o3).getType();
-                    api.kotlin.jvm.internal.p.f(o3, o2);
+                    o3 = bridge.Runtime.cast(o3, api.J7.ValueParameterDescriptor.class);
+                    o3 = ((api.J7.ValueDescriptor) o3).getType();
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o2);
                     i3 = ((api.a8.l) o11).a(o3);
                     if (i3 == 0) { block = 59; continue; }
                 case 61:
@@ -441,10 +441,10 @@ public final class l {
                     o1 = null;
                     block = 64; continue;
                 case 63:
-                    o1 = api.p8.d.a();
+                    o1 = api.p8.DescriptorBasedDeprecationInfo$d.a();
                     o3 = api.S7.j.$allocate();
                     ((api.S7.j) o3).$init(o12);
-                    o1 = api.e7.t.a(o1, o3);
+                    o1 = api.e7.Tuples$t.a(o1, o3);
                 case 64:
                     if (o15 != null) { block = 75; continue; }
                 case 65:
@@ -461,7 +461,7 @@ public final class l {
                     if (i4 == 0) { block = 72; continue; }
                 case 70:
                     o4 = ((api.java.util.Iterator) o3).next();
-                    o4 = bridge.Runtime.cast(o4, api.A8.G.class);
+                    o4 = bridge.Runtime.cast(o4, api.A8.KotlinType$G.class);
                     if (o4 == null) { block = 69; continue; }
                 case 71:
                     block = 75; continue;
@@ -474,10 +474,10 @@ public final class l {
                 case 75:
                     if (o15 != null) { block = 79; continue; }
                 case 76:
-                    o3 = ((api.J7.a) o13).e0();
+                    o3 = ((api.J7.CallableDescriptor) o13).e0();
                     if (o3 == null) { block = 78; continue; }
                 case 77:
-                    o3 = ((api.J7.j0) o3).getType();
+                    o3 = ((api.J7.ValueDescriptor) o3).getType();
                     o15 = o3;
                     block = 79; continue;
                 case 78:
@@ -500,14 +500,14 @@ public final class l {
                 case 82:
                     api.f7.q.w();
                 case 83:
-                    o5 = bridge.Runtime.cast(o5, api.A8.G.class);
+                    o5 = bridge.Runtime.cast(o5, api.A8.KotlinType$G.class);
                     if (o5 != null) { block = 85; continue; }
                 case 84:
-                    o5 = ((api.J7.a) o13).i();
+                    o5 = ((api.J7.CallableDescriptor) o13).i();
                     o5 = ((api.java.util.List) o5).get(i6);
-                    o5 = bridge.Runtime.cast(o5, api.J7.k0.class);
-                    o5 = ((api.J7.j0) o5).getType();
-                    api.kotlin.jvm.internal.p.f(o5, o2);
+                    o5 = bridge.Runtime.cast(o5, api.J7.ValueParameterDescriptor.class);
+                    o5 = ((api.J7.ValueDescriptor) o5).getType();
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o2);
                 case 85:
                     ((api.java.util.Collection) o3).add(o5);
                     i6 = i7;
@@ -515,12 +515,12 @@ public final class l {
                 case 86:
                     if (o0 != null) { block = 88; continue; }
                 case 87:
-                    o0 = ((api.J7.a) o13).getReturnType();
-                    api.kotlin.jvm.internal.p.d(o0);
+                    o0 = ((api.J7.CallableDescriptor) o13).getReturnType();
+                    api.kotlin.jvm.internal.Intrinsics.d(o0);
                 case 88:
-                    o0 = ((api.U7.a) o13).F(o15, o3, o0, o1);
+                    o0 = ((api.U7.JavaCallableMemberDescriptor) o13).F(o15, o3, o0, o1);
                     o1 = "null cannot be cast to non-null type D of org.jetbrains.kotlin.load.java.typeEnhancement.SignatureEnhancement.enhanceSignature";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     return o0;
             }
         }
@@ -535,9 +535,9 @@ public final class l {
             switch (block) {
                 case 0:
                     o0 = "c";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "platformSignatures";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.f7.q.x(arg2, i1);
@@ -548,7 +548,7 @@ public final class l {
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) arg2).next();
-                    o1 = bridge.Runtime.cast(o1, api.J7.b.class);
+                    o1 = bridge.Runtime.cast(o1, api.J7.CallableMemberDescriptor.class);
                     o1 = ((api.a8.l) self).f(o1, arg1);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 1; continue;
@@ -567,11 +567,11 @@ public final class l {
             switch (block) {
                 case 0:
                     o0 = "type";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = api.a8.n.$allocate();
-                    o5 = api.S7.b.TYPE_USE;
+                    o5 = api.S7.AnnotationQualifierApplicabilityType.TYPE_USE;
                     i6 = 1;
                     i2 = 0;
                     o2 = null;
@@ -612,11 +612,11 @@ public final class l {
             switch (block) {
                 case 0:
                     o0 = "typeParameter";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "bounds";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.f7.q.x(arg2, i1);
@@ -627,15 +627,15 @@ public final class l {
                     if (i1 == 0) { block = 8; continue; }
                 case 2:
                     o1 = ((api.java.util.Iterator) arg2).next();
-                    o1 = bridge.Runtime.cast(o1, api.A8.G.class);
+                    o1 = bridge.Runtime.cast(o1, api.A8.KotlinType$G.class);
                     o2 = api.a8.l$e.e;
-                    i2 = api.F8.a.b(o1, o2);
+                    i2 = api.F8.TypeUtils.b(o1, o2);
                     if (i2 == 0) { block = 4; continue; }
                 case 3:
                     block = 7; continue;
                 case 4:
                     o11 = api.a8.n.$allocate();
-                    o7 = api.S7.b.TYPE_PARAMETER_BOUNDS;
+                    o7 = api.S7.AnnotationQualifierApplicabilityType.TYPE_PARAMETER_BOUNDS;
                     i9 = 16;
                     i10 = 0;
                     o10 = null;
@@ -682,7 +682,7 @@ public final class l {
                 case 0:
                     if (arg2 == null) { block = 4; continue; }
                 case 1:
-                    o0 = ((api.K7.a) arg2).getAnnotations();
+                    o0 = ((api.K7.Annotations$a) arg2).getAnnotations();
                     o0 = api.V7.a.h(arg3, o0);
                     if (o0 != null) { block = 3; continue; }
                 case 2:
@@ -693,7 +693,7 @@ public final class l {
                 case 4:
                     o4 = arg3;
                 case 5:
-                    o5 = api.S7.b.VALUE_PARAMETER;
+                    o5 = api.S7.AnnotationQualifierApplicabilityType.VALUE_PARAMETER;
                     i3 = 0;
                     o3 = null;
                     o0 = self;
@@ -719,22 +719,22 @@ public final class l {
                     o0 = api.J7.s.a(arg1);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.K7.a) arg1).getAnnotations();
+                    arg1 = ((api.K7.Annotations$a) arg1).getAnnotations();
                     return arg1;
                 case 2:
-                    i1 = (o0 instanceof api.W7.f ? 1 : 0);
+                    i1 = (o0 instanceof api.W7.LazyJavaClassDescriptor ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
-                    o0 = bridge.Runtime.cast(o0, api.W7.f.class);
+                    o0 = bridge.Runtime.cast(o0, api.W7.LazyJavaClassDescriptor.class);
                     block = 5; continue;
                 case 4:
                     o0 = o2;
                 case 5:
                     if (o0 == null) { block = 7; continue; }
                 case 6:
-                    o2 = ((api.W7.f) o0).N0();
+                    o2 = ((api.W7.LazyJavaClassDescriptor) o0).N0();
                 case 7:
                     if (o2 == null) { block = 14; continue; }
                 case 8:
@@ -754,19 +754,19 @@ public final class l {
                 case 12:
                     o2 = ((api.java.util.Iterator) o1).next();
                     o2 = bridge.Runtime.cast(o2, api.Z7.a.class);
-                    o3 = api.W7.e.$allocate();
+                    o3 = api.W7.LazyJavaAnnotationDescriptor.$allocate();
                     i4 = 1;
-                    ((api.W7.e) o3).$init(arg2, o2, i4);
+                    ((api.W7.LazyJavaAnnotationDescriptor) o3).$init(arg2, o2, i4);
                     ((api.java.util.Collection) o0).add(o3);
                     block = 11; continue;
                 case 13:
-                    arg2 = api.K7.g.a;
-                    arg1 = ((api.K7.a) arg1).getAnnotations();
+                    arg2 = api.K7.Annotations$g.a;
+                    arg1 = ((api.K7.Annotations$a) arg1).getAnnotations();
                     arg1 = api.f7.q.F0(arg1, o0);
-                    arg1 = ((api.K7.g$a) arg2).a(arg1);
+                    arg1 = ((api.K7.Annotations$a$g$a) arg2).a(arg1);
                     return arg1;
                 case 14:
-                    arg1 = ((api.K7.a) arg1).getAnnotations();
+                    arg1 = ((api.K7.Annotations$a) arg1).getAnnotations();
                     return arg1;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.IMultiInstanceInvalidationService$Stub */
+/** IMultiInstanceInvalidationService.java (androidx.room.IMultiInstanceInvalidationService$Stub) */
 public final class IMultiInstanceInvalidationService$Stub {
     public static final int TRANSACTION_broadcastInvalidation = 3;
     public static final int TRANSACTION_registerCallback = 1;

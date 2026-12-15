@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.divider;
 
-/** com.google.android.material.divider.MaterialDividerItemDecoration */
+/** MaterialDividerItemDecoration.java (com.google.android.material.divider.MaterialDividerItemDecoration) */
 public final class MaterialDividerItemDecoration {
     public static final int DEF_STYLE_RES = 0;
     public static final int HORIZONTAL = 0;

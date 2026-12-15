@@ -1,6 +1,6 @@
 package lowered.androidx.palette.graphics;
 
-/** androidx.palette.graphics.Palette */
+/** Palette.java (androidx.palette.graphics.Palette) */
 public final class Palette {
     public static final int DEFAULT_CALCULATE_NUMBER_COLORS = 16;
     /** Landroidx/palette/graphics/Palette$Filter; */

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$BigPictureStyle */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$BigPictureStyle) */
 public final class NotificationCompat$BigPictureStyle {
     public static final String TEMPLATE_CLASS_NAME = "androidx.core.app.NotificationCompat$BigPictureStyle";
     /** Landroidx/core/graphics/drawable/IconCompat; */

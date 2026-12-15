@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.WorkInfo */
+/** WorkInfo.kt (androidx.work.WorkInfo) */
 public final class WorkInfo {
     /** Landroidx/work/WorkInfo$Companion; */
     public static Object Companion;
@@ -64,13 +64,13 @@ public final class WorkInfo {
         o3 = arg3;
         o4 = "id";
         o5 = arg1;
-        api.kotlin.jvm.internal.p.g(o5, o4);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o4);
         o4 = "state";
         o5 = arg2;
-        api.kotlin.jvm.internal.p.g(o5, o4);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o4);
         o4 = "tags";
         o5 = arg3;
-        api.kotlin.jvm.internal.p.g(o5, o4);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o4);
         i15 = 4088;
         i16 = 0;
         o16 = null;
@@ -106,16 +106,16 @@ public final class WorkInfo {
         o4 = arg4;
         o5 = "id";
         o6 = arg1;
-        api.kotlin.jvm.internal.p.g(o6, o5);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o5);
         o5 = "state";
         o6 = arg2;
-        api.kotlin.jvm.internal.p.g(o6, o5);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o5);
         o5 = "tags";
         o6 = arg3;
-        api.kotlin.jvm.internal.p.g(o6, o5);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o5);
         o5 = "outputData";
         o6 = arg4;
-        api.kotlin.jvm.internal.p.g(o6, o5);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o5);
         i15 = 4080;
         i16 = 0;
         o16 = null;
@@ -150,19 +150,19 @@ public final class WorkInfo {
         o5 = arg5;
         o6 = "id";
         o7 = arg1;
-        api.kotlin.jvm.internal.p.g(o7, o6);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o6);
         o6 = "state";
         o7 = arg2;
-        api.kotlin.jvm.internal.p.g(o7, o6);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o6);
         o6 = "tags";
         o7 = arg3;
-        api.kotlin.jvm.internal.p.g(o7, o6);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o6);
         o6 = "outputData";
         o7 = arg4;
-        api.kotlin.jvm.internal.p.g(o7, o6);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o6);
         o6 = "progress";
         o7 = arg5;
-        api.kotlin.jvm.internal.p.g(o7, o6);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o6);
         i15 = 4064;
         i16 = 0;
         o16 = null;
@@ -196,19 +196,19 @@ public final class WorkInfo {
         i6 = arg6;
         o7 = "id";
         o8 = arg1;
-        api.kotlin.jvm.internal.p.g(o8, o7);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o7);
         o7 = "state";
         o8 = arg2;
-        api.kotlin.jvm.internal.p.g(o8, o7);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o7);
         o7 = "tags";
         o8 = arg3;
-        api.kotlin.jvm.internal.p.g(o8, o7);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o7);
         o7 = "outputData";
         o8 = arg4;
-        api.kotlin.jvm.internal.p.g(o8, o7);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o7);
         o7 = "progress";
         o8 = arg5;
-        api.kotlin.jvm.internal.p.g(o8, o7);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o7);
         i15 = 4032;
         i16 = 0;
         o16 = null;
@@ -241,19 +241,19 @@ public final class WorkInfo {
         i7 = arg7;
         o8 = "id";
         o9 = arg1;
-        api.kotlin.jvm.internal.p.g(o9, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o8);
         o8 = "state";
         o9 = arg2;
-        api.kotlin.jvm.internal.p.g(o9, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o8);
         o8 = "tags";
         o9 = arg3;
-        api.kotlin.jvm.internal.p.g(o9, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o8);
         o8 = "outputData";
         o9 = arg4;
-        api.kotlin.jvm.internal.p.g(o9, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o8);
         o8 = "progress";
         o9 = arg5;
-        api.kotlin.jvm.internal.p.g(o9, o8);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o8);
         i15 = 3968;
         i16 = 0;
         o16 = null;
@@ -285,22 +285,22 @@ public final class WorkInfo {
         o8 = arg8;
         o9 = "id";
         o10 = arg1;
-        api.kotlin.jvm.internal.p.g(o10, o9);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o9);
         o9 = "state";
         o10 = arg2;
-        api.kotlin.jvm.internal.p.g(o10, o9);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o9);
         o9 = "tags";
         o10 = arg3;
-        api.kotlin.jvm.internal.p.g(o10, o9);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o9);
         o9 = "outputData";
         o10 = arg4;
-        api.kotlin.jvm.internal.p.g(o10, o9);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o9);
         o9 = "progress";
         o10 = arg5;
-        api.kotlin.jvm.internal.p.g(o10, o9);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o9);
         o9 = "constraints";
         o10 = arg8;
-        api.kotlin.jvm.internal.p.g(o10, o9);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o9);
         i15 = 3840;
         i16 = 0;
         o16 = null;
@@ -331,22 +331,22 @@ public final class WorkInfo {
         l9 = arg9;
         o11 = "id";
         o12 = arg1;
-        api.kotlin.jvm.internal.p.g(o12, o11);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o11);
         o11 = "state";
         o12 = arg2;
-        api.kotlin.jvm.internal.p.g(o12, o11);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o11);
         o11 = "tags";
         o12 = arg3;
-        api.kotlin.jvm.internal.p.g(o12, o11);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o11);
         o11 = "outputData";
         o12 = arg4;
-        api.kotlin.jvm.internal.p.g(o12, o11);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o11);
         o11 = "progress";
         o12 = arg5;
-        api.kotlin.jvm.internal.p.g(o12, o11);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o11);
         o11 = "constraints";
         o12 = arg8;
-        api.kotlin.jvm.internal.p.g(o12, o11);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o11);
         i15 = 3584;
         i16 = 0;
         o16 = null;
@@ -377,22 +377,22 @@ public final class WorkInfo {
         o11 = arg10;
         o12 = "id";
         o13 = arg1;
-        api.kotlin.jvm.internal.p.g(o13, o12);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o12);
         o12 = "state";
         o13 = arg2;
-        api.kotlin.jvm.internal.p.g(o13, o12);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o12);
         o12 = "tags";
         o13 = arg3;
-        api.kotlin.jvm.internal.p.g(o13, o12);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o12);
         o12 = "outputData";
         o13 = arg4;
-        api.kotlin.jvm.internal.p.g(o13, o12);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o12);
         o12 = "progress";
         o13 = arg5;
-        api.kotlin.jvm.internal.p.g(o13, o12);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o12);
         o12 = "constraints";
         o13 = arg8;
-        api.kotlin.jvm.internal.p.g(o13, o12);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o12);
         i15 = 3072;
         i16 = 0;
         o16 = null;
@@ -422,22 +422,22 @@ public final class WorkInfo {
         l12 = arg11;
         o14 = "id";
         o15 = arg1;
-        api.kotlin.jvm.internal.p.g(o15, o14);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o14);
         o14 = "state";
         o15 = arg2;
-        api.kotlin.jvm.internal.p.g(o15, o14);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o14);
         o14 = "tags";
         o15 = arg3;
-        api.kotlin.jvm.internal.p.g(o15, o14);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o14);
         o14 = "outputData";
         o15 = arg4;
-        api.kotlin.jvm.internal.p.g(o15, o14);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o14);
         o14 = "progress";
         o15 = arg5;
-        api.kotlin.jvm.internal.p.g(o15, o14);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o14);
         o14 = "constraints";
         o15 = arg8;
-        api.kotlin.jvm.internal.p.g(o15, o14);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o14);
         i15 = 2048;
         i16 = 0;
         o16 = null;
@@ -448,33 +448,33 @@ public final class WorkInfo {
     }
 
     /** <init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JI)V */
-    public static void initialize$10(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, int arg6, int arg7, Object arg8, long arg9, Object arg10, long arg11, int arg12) throws Throwable {
+    public static void initialize$10(Object self, Object id, Object state, Object tags, Object outputData, Object progress, int runAttemptCount, int generation, Object constraints, long initialDelayMillis, Object periodicityInfo, long nextScheduleTimeMillis, int stopReason) throws Throwable {
         Object o0 = null;
         o0 = "id";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(id, o0);
         o0 = "state";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(state, o0);
         o0 = "tags";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(tags, o0);
         o0 = "outputData";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(outputData, o0);
         o0 = "progress";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(progress, o0);
         o0 = "constraints";
-        api.kotlin.jvm.internal.p.g(arg8, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(constraints, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.WorkInfo) self).id = arg1;
-        ((api.androidx.work.WorkInfo) self).state = arg2;
-        ((api.androidx.work.WorkInfo) self).tags = arg3;
-        ((api.androidx.work.WorkInfo) self).outputData = arg4;
-        ((api.androidx.work.WorkInfo) self).progress = arg5;
-        ((api.androidx.work.WorkInfo) self).runAttemptCount = arg6;
-        ((api.androidx.work.WorkInfo) self).generation = arg7;
-        ((api.androidx.work.WorkInfo) self).constraints = arg8;
-        ((api.androidx.work.WorkInfo) self).initialDelayMillis = arg9;
-        ((api.androidx.work.WorkInfo) self).periodicityInfo = arg10;
-        ((api.androidx.work.WorkInfo) self).nextScheduleTimeMillis = arg11;
-        ((api.androidx.work.WorkInfo) self).stopReason = arg12;
+        ((api.androidx.work.WorkInfo) self).id = id;
+        ((api.androidx.work.WorkInfo) self).state = state;
+        ((api.androidx.work.WorkInfo) self).tags = tags;
+        ((api.androidx.work.WorkInfo) self).outputData = outputData;
+        ((api.androidx.work.WorkInfo) self).progress = progress;
+        ((api.androidx.work.WorkInfo) self).runAttemptCount = runAttemptCount;
+        ((api.androidx.work.WorkInfo) self).generation = generation;
+        ((api.androidx.work.WorkInfo) self).constraints = constraints;
+        ((api.androidx.work.WorkInfo) self).initialDelayMillis = initialDelayMillis;
+        ((api.androidx.work.WorkInfo) self).periodicityInfo = periodicityInfo;
+        ((api.androidx.work.WorkInfo) self).nextScheduleTimeMillis = nextScheduleTimeMillis;
+        ((api.androidx.work.WorkInfo) self).stopReason = stopReason;
         return;
     }
 
@@ -493,7 +493,7 @@ public final class WorkInfo {
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     o1 = api.androidx.work.Data.EMPTY;
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o7 = o1;
                     block = 3; continue;
                 case 2:
@@ -503,7 +503,7 @@ public final class WorkInfo {
                     if (i1 == 0) { block = 5; continue; }
                 case 4:
                     o1 = api.androidx.work.Data.EMPTY;
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     o8 = o1;
                     block = 6; continue;
                 case 5:
@@ -584,7 +584,7 @@ public final class WorkInfo {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         long l1 = 0L, l3 = 0L;
@@ -592,99 +592,99 @@ public final class WorkInfo {
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     return iA1;
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 == null) { block = 28; continue; }
+                    if (other == null) { block = 28; continue; }
                 case 3:
-                    o1 = ((api.java.lang.Object) arg1).$getClass();
+                    o1 = ((api.java.lang.Object) other).$getClass();
                     o2 = api.androidx.work.WorkInfo.class;
-                    i1 = api.kotlin.jvm.internal.p.b(o2, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o2, o1);
                     if (i1 != 0) { block = 5; continue; }
                 case 4:
                     block = 28; continue;
                 case 5:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.work.WorkInfo.class);
+                    other = bridge.Runtime.cast(other, api.androidx.work.WorkInfo.class);
                     i1 = ((api.androidx.work.WorkInfo) self).runAttemptCount;
-                    i2 = ((api.androidx.work.WorkInfo) arg1).runAttemptCount;
+                    i2 = ((api.androidx.work.WorkInfo) other).runAttemptCount;
                     if (i1 == i2) { block = 7; continue; }
                 case 6:
                     return i0;
                 case 7:
                     i1 = ((api.androidx.work.WorkInfo) self).generation;
-                    i2 = ((api.androidx.work.WorkInfo) arg1).generation;
+                    i2 = ((api.androidx.work.WorkInfo) other).generation;
                     if (i1 == i2) { block = 9; continue; }
                 case 8:
                     return i0;
                 case 9:
                     o1 = ((api.androidx.work.WorkInfo) self).id;
-                    o2 = ((api.androidx.work.WorkInfo) arg1).id;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.work.WorkInfo) other).id;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 != 0) { block = 11; continue; }
                 case 10:
                     return i0;
                 case 11:
                     o1 = ((api.androidx.work.WorkInfo) self).state;
-                    o2 = ((api.androidx.work.WorkInfo) arg1).state;
+                    o2 = ((api.androidx.work.WorkInfo) other).state;
                     if (o1 == o2) { block = 13; continue; }
                 case 12:
                     return i0;
                 case 13:
                     o1 = ((api.androidx.work.WorkInfo) self).outputData;
-                    o2 = ((api.androidx.work.WorkInfo) arg1).outputData;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.work.WorkInfo) other).outputData;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 != 0) { block = 15; continue; }
                 case 14:
                     return i0;
                 case 15:
                     o1 = ((api.androidx.work.WorkInfo) self).constraints;
-                    o2 = ((api.androidx.work.WorkInfo) arg1).constraints;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.work.WorkInfo) other).constraints;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 != 0) { block = 17; continue; }
                 case 16:
                     return i0;
                 case 17:
                     l1 = ((api.androidx.work.WorkInfo) self).initialDelayMillis;
-                    l3 = ((api.androidx.work.WorkInfo) arg1).initialDelayMillis;
+                    l3 = ((api.androidx.work.WorkInfo) other).initialDelayMillis;
                     i1 = Long.compare(l1, l3);
                     if (i1 == 0) { block = 19; continue; }
                 case 18:
                     return i0;
                 case 19:
                     o1 = ((api.androidx.work.WorkInfo) self).periodicityInfo;
-                    o2 = ((api.androidx.work.WorkInfo) arg1).periodicityInfo;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.work.WorkInfo) other).periodicityInfo;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 != 0) { block = 21; continue; }
                 case 20:
                     return i0;
                 case 21:
                     l1 = ((api.androidx.work.WorkInfo) self).nextScheduleTimeMillis;
-                    l3 = ((api.androidx.work.WorkInfo) arg1).nextScheduleTimeMillis;
+                    l3 = ((api.androidx.work.WorkInfo) other).nextScheduleTimeMillis;
                     i1 = Long.compare(l1, l3);
                     if (i1 == 0) { block = 23; continue; }
                 case 22:
                     return i0;
                 case 23:
                     i1 = ((api.androidx.work.WorkInfo) self).stopReason;
-                    i2 = ((api.androidx.work.WorkInfo) arg1).stopReason;
+                    i2 = ((api.androidx.work.WorkInfo) other).stopReason;
                     if (i1 == i2) { block = 25; continue; }
                 case 24:
                     return i0;
                 case 25:
                     o1 = ((api.androidx.work.WorkInfo) self).tags;
-                    o2 = ((api.androidx.work.WorkInfo) arg1).tags;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o2);
+                    o2 = ((api.androidx.work.WorkInfo) other).tags;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o2);
                     if (i1 != 0) { block = 27; continue; }
                 case 26:
                     block = 28; continue;
                 case 27:
                     o0 = ((api.androidx.work.WorkInfo) self).progress;
-                    arg1 = ((api.androidx.work.WorkInfo) arg1).progress;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = ((api.androidx.work.WorkInfo) other).progress;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                 case 28:
                     return i0;
             }

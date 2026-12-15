@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.PruneWorkRunnable */
+/** PruneWorkRunnable.java (androidx.work.impl.utils.PruneWorkRunnable) */
 public final class PruneWorkRunnable {
     /** Landroidx/work/impl/OperationImpl; */
     public Object mOperation;

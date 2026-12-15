@@ -1,6 +1,6 @@
 package lowered.androidx.security.crypto;
 
-/** androidx.security.crypto.EncryptedSharedPreferences$Editor */
+/** EncryptedSharedPreferences.java (androidx.security.crypto.EncryptedSharedPreferences$Editor) */
 public final class EncryptedSharedPreferences$Editor {
     /** Ljava/util/concurrent/atomic/AtomicBoolean; */
     public Object mClearRequested;

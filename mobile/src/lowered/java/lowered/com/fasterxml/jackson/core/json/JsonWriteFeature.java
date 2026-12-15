@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.JsonWriteFeature */
+/** JsonWriteFeature.java (com.fasterxml.jackson.core.json.JsonWriteFeature) */
 public final class JsonWriteFeature {
     /** [Lcom/fasterxml/jackson/core/json/JsonWriteFeature; */
     public static Object[] $VALUES;

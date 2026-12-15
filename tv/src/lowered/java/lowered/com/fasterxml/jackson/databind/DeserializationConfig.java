@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.DeserializationConfig */
+/** DeserializationConfig.java (com.fasterxml.jackson.databind.DeserializationConfig) */
 public final class DeserializationConfig {
     public static final int DESER_FEATURE_DEFAULTS = 0;
     public static final long serialVersionUID = 2L;

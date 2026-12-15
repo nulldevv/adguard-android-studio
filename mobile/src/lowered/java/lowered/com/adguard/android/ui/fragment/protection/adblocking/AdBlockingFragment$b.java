@@ -1,8 +1,8 @@
 package lowered.com.adguard.android.ui.fragment.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$b */
+/** AdBlockingFragment.kt (com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$b) */
 public final class AdBlockingFragment$b {
-    public boolean g;
+    public boolean enabled;
     /** Lcom/adguard/android/ui/fragment/protection/adblocking/AdBlockingFragment; */
     public Object h;
 
@@ -25,15 +25,15 @@ public final class AdBlockingFragment$b {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$b) self).g = arg2;
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$b) self).enabled = arg2;
         return;
     }
 
     /** i(Lcom/adguard/android/ui/fragment/protection/adblocking/AdBlockingFragment$b;)Z */
     public static int i(Object arg1) throws Throwable {
         int iA0 = 0;
-        iA0 = ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$b) arg1).g;
+        iA0 = ((api.com.adguard.android.ui.fragment.protection.adblocking.AdBlockingFragment$b) arg1).enabled;
         return iA0;
     }
 }

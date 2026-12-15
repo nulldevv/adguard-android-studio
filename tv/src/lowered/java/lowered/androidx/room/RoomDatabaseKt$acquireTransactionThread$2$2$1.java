@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1 */
+/** RoomDatabaseExt.kt (androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) */
 public final class RoomDatabaseKt$acquireTransactionThread$2$2$1 {
     /** LX7/l; */
     public Object $continuation;
@@ -16,7 +16,7 @@ public final class RoomDatabaseKt$acquireTransactionThread$2$2$1 {
         ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).$continuation = arg1;
         ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).$controlJob = arg2;
         iA1 = 2;
-        ((api.t6.l) self).$init(iA1, arg3);
+        ((api.t6.ContinuationImpl$l) self).$init(iA1, arg3);
         return;
     }
 
@@ -35,15 +35,15 @@ public final class RoomDatabaseKt$acquireTransactionThread$2$2$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1.class);
-        arg2 = api.m6.E.a;
+        arg2 = api.m6.Unit.a;
         arg1 = ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.X7.G.class);
-        arg2 = bridge.Runtime.cast(arg2, api.r6.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.X7.CoroutineScope$G.class);
+        arg2 = bridge.Runtime.cast(arg2, api.r6.Continuation$d.class);
         arg1 = ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -63,7 +63,7 @@ public final class RoomDatabaseKt$acquireTransactionThread$2$2$1 {
                 case 1:
                     if (i1 != i2) { block = 3; continue; }
                 case 2:
-                    api.m6.p.b(arg1);
+                    api.m6.Result$p.b(arg1);
                     block = 6; continue;
                 case 3:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -71,25 +71,25 @@ public final class RoomDatabaseKt$acquireTransactionThread$2$2$1 {
                     ((api.java.lang.IllegalStateException) arg1).$init(o0);
                     throw (Throwable) arg1;
                 case 4:
-                    api.m6.p.b(arg1);
+                    api.m6.Result$p.b(arg1);
                     arg1 = ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).L$0;
-                    arg1 = bridge.Runtime.cast(arg1, api.X7.G.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.X7.CoroutineScope$G.class);
                     o1 = ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).$continuation;
-                    o3 = api.m6.o.e;
-                    arg1 = ((api.X7.G) arg1).getCoroutineContext();
-                    o3 = api.r6.e.h;
-                    arg1 = ((api.r6.g) arg1).get(o3);
-                    api.kotlin.jvm.internal.p.c(arg1);
-                    arg1 = api.m6.o.a(arg1);
-                    ((api.r6.d) o1).resumeWith(arg1);
+                    o3 = api.m6.Result$o.e;
+                    arg1 = ((api.X7.CoroutineScope$G) arg1).getCoroutineContext();
+                    o3 = api.r6.ContinuationInterceptor.h;
+                    arg1 = ((api.r6.CoroutineContext) arg1).get(o3);
+                    api.kotlin.jvm.internal.Intrinsics.c(arg1);
+                    arg1 = api.m6.Result$o.a(arg1);
+                    ((api.r6.Continuation$d) o1).resumeWith(arg1);
                     arg1 = ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).$controlJob;
                     ((api.androidx.room.RoomDatabaseKt$acquireTransactionThread$2$2$1) self).label = i2;
-                    arg1 = ((api.X7.n0) arg1).s0(self);
+                    arg1 = ((api.X7.Job$n0) arg1).s0(self);
                     if (arg1 != o0) { block = 6; continue; }
                 case 5:
                     return o0;
                 case 6:
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     return arg1;
             }
         }

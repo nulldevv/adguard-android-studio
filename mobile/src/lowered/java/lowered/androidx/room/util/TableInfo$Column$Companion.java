@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.TableInfo$Column$Companion */
+/** TableInfo.kt (androidx.room.util.TableInfo$Column$Companion) */
 public final class TableInfo$Column$Companion {
 
     /** <init>()V */
@@ -16,14 +16,14 @@ public final class TableInfo$Column$Companion {
     }
 
     /** containsSurroundingParenthesis(Ljava/lang/String;)Z */
-    public static int containsSurroundingParenthesis(Object self, Object arg1) throws Throwable {
+    public static int containsSurroundingParenthesis(Object self, Object current) throws Throwable {
         Object o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.java.lang.CharSequence) arg1).length();
+                    i0 = ((api.java.lang.CharSequence) current).length();
                     i1 = 0;
                     o1 = null;
                     if (i0 != 0) { block = 2; continue; }
@@ -34,11 +34,11 @@ public final class TableInfo$Column$Companion {
                     i2 = i0;
                     i3 = i2;
                 case 3:
-                    i4 = ((api.java.lang.CharSequence) arg1).length();
+                    i4 = ((api.java.lang.CharSequence) current).length();
                     i5 = 1;
                     if (i0 >= i4) { block = 14; continue; }
                 case 4:
-                    i4 = ((api.java.lang.CharSequence) arg1).charAt(i0);
+                    i4 = ((api.java.lang.CharSequence) current).charAt(i0);
                     i6 = i3 + 1;
                     i7 = 40;
                     if (i3 != 0) { block = 7; continue; }
@@ -58,7 +58,7 @@ public final class TableInfo$Column$Companion {
                     i2 = i2 + -1;
                     if (i2 != 0) { block = 13; continue; }
                 case 11:
-                    i4 = ((api.java.lang.String) arg1).length();
+                    i4 = ((api.java.lang.String) current).length();
                     i4 = i4 - i5;
                     if (i3 == i4) { block = 13; continue; }
                 case 12:
@@ -78,7 +78,7 @@ public final class TableInfo$Column$Companion {
     }
 
     /** defaultValueEquals(Ljava/lang/String;Ljava/lang/String;)Z */
-    public static int defaultValueEquals(Object self, Object arg1, Object arg2) throws Throwable {
+    public static int defaultValueEquals(Object self, Object current, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
@@ -86,28 +86,28 @@ public final class TableInfo$Column$Companion {
             switch (block) {
                 case 0:
                     o0 = "current";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(current, o0);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(current, other);
                     i1 = 1;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    i0 = ((api.androidx.room.util.TableInfo$Column$Companion) self).containsSurroundingParenthesis(arg1);
+                    i0 = ((api.androidx.room.util.TableInfo$Column$Companion) self).containsSurroundingParenthesis(current);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    i0 = ((api.java.lang.String) arg1).length();
+                    i0 = ((api.java.lang.String) current).length();
                     i0 = i0 - i1;
-                    arg1 = ((api.java.lang.String) arg1).substring(i1, i0);
+                    current = ((api.java.lang.String) current).substring(i1, i0);
                     o0 = "this as java.lang.String\u2026ing(startIndex, endIndex)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = api.N8.o.c1(arg1);
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(current, o0);
+                    current = api.N8.o.c1(current);
+                    current = ((api.java.lang.Object) current).$toString();
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(current, other);
                     return iA1;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    current = null;
                     return iA1;
             }
         }

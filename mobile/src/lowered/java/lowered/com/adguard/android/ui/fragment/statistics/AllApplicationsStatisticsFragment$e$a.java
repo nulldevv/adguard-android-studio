@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$e$a */
+/** AllApplicationsStatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$e$a) */
 public final class AllApplicationsStatisticsFragment$e$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class AllApplicationsStatisticsFragment$e$a {
         ((api.com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$e$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$e$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class AllApplicationsStatisticsFragment$e$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$e$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -35,15 +35,15 @@ public final class AllApplicationsStatisticsFragment$e$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$e$a) self).e;
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.V2.a$b.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.V2.AllApplicationsStatisticsViewModel$b.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = ((api.V2.a$b) o0).c();
+                    o0 = ((api.V2.AllApplicationsStatisticsViewModel$b) o0).c();
                     o11 = ((api.com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$e$a) self).i;
                     o12 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
@@ -55,13 +55,13 @@ public final class AllApplicationsStatisticsFragment$e$a {
                     if (i1 == 0) { block = 5; continue; }
                 case 4:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.V2.a$a.class);
+                    o1 = bridge.Runtime.cast(o1, api.V2.AllApplicationsStatisticsViewModel$a.class);
                     o13 = api.com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$a.$allocate();
-                    o3 = ((api.V2.a$a) o1).c();
-                    o4 = ((api.V2.a$a) o1).d();
-                    l5 = ((api.V2.a$a) o1).a();
-                    l7 = ((api.V2.a$a) o1).b();
-                    l9 = ((api.V2.a$a) o1).e();
+                    o3 = ((api.V2.AllApplicationsStatisticsViewModel$a) o1).c();
+                    o4 = ((api.V2.AllApplicationsStatisticsViewModel$a) o1).d();
+                    l5 = ((api.V2.AllApplicationsStatisticsViewModel$a) o1).a();
+                    l7 = ((api.V2.AllApplicationsStatisticsViewModel$a) o1).b();
+                    l9 = ((api.V2.AllApplicationsStatisticsViewModel$a) o1).e();
                     o1 = o13;
                     o2 = o11;
                     ((api.com.adguard.android.ui.fragment.statistics.AllApplicationsStatisticsFragment$a) o1).$init(o2, o3, o4, l5, l7, l9);

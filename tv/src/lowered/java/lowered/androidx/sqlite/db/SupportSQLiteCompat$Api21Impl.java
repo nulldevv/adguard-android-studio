@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteCompat$Api21Impl */
+/** SupportSQLiteCompat.kt (androidx.sqlite.db.SupportSQLiteCompat$Api21Impl) */
 public final class SupportSQLiteCompat$Api21Impl {
     /** Landroidx/sqlite/db/SupportSQLiteCompat$Api21Impl; */
     public static Object INSTANCE;
@@ -24,10 +24,10 @@ public final class SupportSQLiteCompat$Api21Impl {
     public static Object getNoBackupFilesDir(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = ((api.android.content.Context) arg1).getNoBackupFilesDir();
         o0 = "context.noBackupFilesDir";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
         return arg1;
     }
 }

@@ -1,16 +1,16 @@
 package lowered.L6;
 
-/** L6.G */
+/** moduleByClassLoader.kt (L6.G) */
 public final class G {
     /** Ljava/util/concurrent/ConcurrentMap; */
-    public static Object a;
+    public static Object moduleByClassLoader;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
         Object o0 = null;
         o0 = api.java.util.concurrent.ConcurrentHashMap.$allocate();
         ((api.java.util.concurrent.ConcurrentHashMap) o0).$init();
-        api.L6.G.a = o0;
+        api.L6.G.moduleByClassLoader = o0;
         return;
     }
 
@@ -24,31 +24,31 @@ public final class G {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = api.X6.d.e(arg1);
                     o0 = api.L6.O.$allocate();
                     ((api.L6.O) o0).$init(arg1);
-                    o1 = api.L6.G.a;
+                    o1 = api.L6.G.moduleByClassLoader;
                     o2 = ((api.java.util.Map) o1).get(o0);
                     o2 = bridge.Runtime.cast(o2, api.java.lang.ref.WeakReference.class);
                     if (o2 == null) { block = 4; continue; }
                 case 1:
                     o3 = ((api.java.lang.ref.Reference) o2).get();
-                    o3 = bridge.Runtime.cast(o3, api.W6.k.class);
+                    o3 = bridge.Runtime.cast(o3, api.W6.RuntimeModuleData.class);
                     if (o3 == null) { block = 3; continue; }
                 case 2:
                     return o3;
                 case 3:
                     ((api.java.util.concurrent.ConcurrentMap) o1).remove(o0, o2);
                 case 4:
-                    o1 = api.W6.k.c;
-                    arg1 = ((api.W6.k$a) o1).a(arg1);
+                    o1 = api.W6.RuntimeModuleData.c;
+                    arg1 = ((api.W6.RuntimeModuleData$a) o1).a(arg1);
                 case 5:
                     i1 = 0;
                     o1 = null;
                 case 6:
                     try {
-                        o2 = api.L6.G.a;
+                        o2 = api.L6.G.moduleByClassLoader;
                         o3 = api.java.lang.ref.WeakReference.$allocate();
                         ((api.java.lang.ref.WeakReference) o3).$init(arg1);
                         o3 = ((api.java.util.concurrent.ConcurrentMap) o2).putIfAbsent(o0, o3);
@@ -65,7 +65,7 @@ public final class G {
                 case 9:
                     try {
                         o4 = ((api.java.lang.ref.Reference) o3).get();
-                        o4 = bridge.Runtime.cast(o4, api.W6.k.class);
+                        o4 = bridge.Runtime.cast(o4, api.W6.RuntimeModuleData.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 14; continue;

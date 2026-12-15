@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.radiobutton;
 
-/** com.google.android.material.radiobutton.MaterialRadioButton */
+/** MaterialRadioButton.java (com.google.android.material.radiobutton.MaterialRadioButton) */
 public final class MaterialRadioButton {
     public static int DEF_STYLE_RES;
     /** [[I */

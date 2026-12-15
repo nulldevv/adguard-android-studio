@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.CreatorProperty */
+/** CreatorProperty.java (com.fasterxml.jackson.databind.deser.CreatorProperty) */
 public final class CreatorProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedParameter; */

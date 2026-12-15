@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.MaterialColorUtilitiesHelper */
+/** MaterialColorUtilitiesHelper.java (com.google.android.material.color.MaterialColorUtilitiesHelper) */
 public final class MaterialColorUtilitiesHelper {
     /** Ljava/util/Map; */
     public static Object colorResourceIdToColorValue;

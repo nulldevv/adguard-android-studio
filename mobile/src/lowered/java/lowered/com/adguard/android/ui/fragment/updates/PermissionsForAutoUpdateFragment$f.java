@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.updates;
 
-/** com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f */
+/** PermissionsForAutoUpdateFragment.kt (com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f) */
 public final class PermissionsForAutoUpdateFragment$f {
     /** Lcom/adguard/android/ui/fragment/updates/PermissionsForAutoUpdateFragment; */
     public Object e;
@@ -17,7 +17,7 @@ public final class PermissionsForAutoUpdateFragment$f {
         ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f) self).j = arg3;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -25,7 +25,7 @@ public final class PermissionsForAutoUpdateFragment$f {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -40,16 +40,16 @@ public final class PermissionsForAutoUpdateFragment$f {
         i3 = 1;
         i4 = 0;
         o4 = null;
-        api.I2.O.f(o0, l1, i3, o4);
-        o0 = api.a5.h.$allocate();
+        api.I2.PermissionsForAutoUpdateViewModel.f(o0, l1, i3, o4);
+        o0 = api.a5.Snack$h.$allocate();
         o1 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f) self).i;
-        ((api.a5.h) o0).$init(o1);
+        ((api.a5.Snack$h) o0).$init(o1);
         i1 = api.e.e.d1;
         i2 = 2;
         i3 = 0;
         o3 = null;
-        o0 = api.a5.j$a.b(o0, i1, i3, i2, o4);
-        o0 = bridge.Runtime.cast(o0, api.a5.h.class);
+        o0 = api.a5.SnackMessageBuilder$a.b(o0, i1, i3, i2, o4);
+        o0 = bridge.Runtime.cast(o0, api.a5.Snack$h.class);
         o4 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f) self).e;
         i5 = api.e.l.Rg;
         o6 = new api.java.lang.Object[i3];
@@ -58,17 +58,17 @@ public final class PermissionsForAutoUpdateFragment$f {
         o9 = null;
         i7 = 0;
         o7 = null;
-        o1 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o4, i5, o6, o7, i8, o9);
+        o1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o4, i5, o6, o7, i8, o9);
         o2 = api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f$a.$allocate();
         o3 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f) self).j;
         o4 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f) self).e;
         ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$f$a) o2).$init(o3, o4);
-        o0 = ((api.a5.e) o0).E(o1, o2);
-        o0 = bridge.Runtime.cast(o0, api.a5.h.class);
+        o0 = ((api.a5.DefaultSnackBuilder) o0).E(o1, o2);
+        o0 = bridge.Runtime.cast(o0, api.a5.Snack$h.class);
         i1 = api.e.l.Qg;
-        o0 = ((api.a5.b) o0).r(i1);
-        o0 = bridge.Runtime.cast(o0, api.a5.h.class);
-        ((api.a5.b) o0).y();
+        o0 = ((api.a5.AbstractSnackBuilder) o0).r(i1);
+        o0 = bridge.Runtime.cast(o0, api.a5.Snack$h.class);
+        ((api.a5.AbstractSnackBuilder) o0).y();
         return;
     }
 }

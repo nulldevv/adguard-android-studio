@@ -1,6 +1,6 @@
 package lowered.E6;
 
-/** E6.j$a */
+/** reflection.kt (E6.j$a) */
 public final class j$a {
     /** Ljava/lang/Class; */
     public Object e;
@@ -14,7 +14,7 @@ public final class j$a {
         ((api.E6.j$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -27,19 +27,19 @@ public final class j$a {
             switch (block) {
                 case 0:
                     o0 = ((api.E6.j$a) self).e;
-                    o1 = api.com.squareup.wire.h.class;
+                    o1 = api.com.squareup.wire.KotlinConstructorBuilder$h.class;
                     i0 = ((api.java.lang.Class) o0).isAssignableFrom(o1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = api.com.squareup.wire.h.$allocate();
+                    o0 = api.com.squareup.wire.KotlinConstructorBuilder$h.$allocate();
                     o1 = ((api.E6.j$a) self).i;
-                    ((api.com.squareup.wire.h) o0).$init(o1);
+                    ((api.com.squareup.wire.KotlinConstructorBuilder$h) o0).$init(o1);
                     block = 3; continue;
                 case 2:
                     o0 = ((api.E6.j$a) self).e;
                     o0 = ((api.java.lang.Class) o0).newInstance();
-                    api.kotlin.jvm.internal.p.d(o0);
-                    o0 = bridge.Runtime.cast(o0, api.com.squareup.wire.m$a.class);
+                    api.kotlin.jvm.internal.Intrinsics.d(o0);
+                    o0 = bridge.Runtime.cast(o0, api.com.squareup.wire.Message$a.class);
                 case 3:
                     return o0;
             }

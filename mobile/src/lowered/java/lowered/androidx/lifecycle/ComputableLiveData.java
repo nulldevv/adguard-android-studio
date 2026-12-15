@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ComputableLiveData */
+/** ComputableLiveData.kt (androidx.lifecycle.ComputableLiveData) */
 public abstract class ComputableLiveData {
     /** Landroidx/lifecycle/LiveData; */
     public Object _liveData;
@@ -32,32 +32,32 @@ public abstract class ComputableLiveData {
     }
 
     /** <init>(Ljava/util/concurrent/Executor;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object executor) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "executor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(executor, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.lifecycle.ComputableLiveData) self).executor = arg1;
-        arg1 = api.androidx.lifecycle.ComputableLiveData$_liveData$1.$allocate();
-        ((api.androidx.lifecycle.ComputableLiveData$_liveData$1) arg1).$init(self);
-        ((api.androidx.lifecycle.ComputableLiveData) self)._liveData = arg1;
-        ((api.androidx.lifecycle.ComputableLiveData) self).liveData = arg1;
-        arg1 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
+        ((api.androidx.lifecycle.ComputableLiveData) self).executor = executor;
+        executor = api.androidx.lifecycle.ComputableLiveData$_liveData$1.$allocate();
+        ((api.androidx.lifecycle.ComputableLiveData$_liveData$1) executor).$init(self);
+        ((api.androidx.lifecycle.ComputableLiveData) self)._liveData = executor;
+        ((api.androidx.lifecycle.ComputableLiveData) self).liveData = executor;
+        executor = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
         i0 = 1;
-        ((api.java.util.concurrent.atomic.AtomicBoolean) arg1).$init(i0);
-        ((api.androidx.lifecycle.ComputableLiveData) self).invalid = arg1;
-        arg1 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
+        ((api.java.util.concurrent.atomic.AtomicBoolean) executor).$init(i0);
+        ((api.androidx.lifecycle.ComputableLiveData) self).invalid = executor;
+        executor = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
         i0 = 0;
         o0 = null;
-        ((api.java.util.concurrent.atomic.AtomicBoolean) arg1).$init(i0);
-        ((api.androidx.lifecycle.ComputableLiveData) self).computing = arg1;
-        arg1 = api.androidx.lifecycle.a.$allocate();
-        ((api.androidx.lifecycle.a) arg1).$init(self);
-        ((api.androidx.lifecycle.ComputableLiveData) self).refreshRunnable = arg1;
-        arg1 = api.androidx.lifecycle.b.$allocate();
-        ((api.androidx.lifecycle.b) arg1).$init(self);
-        ((api.androidx.lifecycle.ComputableLiveData) self).invalidationRunnable = arg1;
+        ((api.java.util.concurrent.atomic.AtomicBoolean) executor).$init(i0);
+        ((api.androidx.lifecycle.ComputableLiveData) self).computing = executor;
+        executor = api.androidx.lifecycle.a.$allocate();
+        ((api.androidx.lifecycle.a) executor).$init(self);
+        ((api.androidx.lifecycle.ComputableLiveData) self).refreshRunnable = executor;
+        executor = api.androidx.lifecycle.b.$allocate();
+        ((api.androidx.lifecycle.b) executor).$init(self);
+        ((api.androidx.lifecycle.ComputableLiveData) self).invalidationRunnable = executor;
         return;
     }
 
@@ -73,7 +73,7 @@ public abstract class ComputableLiveData {
                 case 1:
                     arg1 = api.androidx.arch.core.executor.ArchTaskExecutor.getIOThreadExecutor();
                     oA2 = "getIOThreadExecutor()";
-                    api.kotlin.jvm.internal.p.f(arg1, oA2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, oA2);
                 case 2:
                     ((api.androidx.lifecycle.ComputableLiveData) self).$init(arg1);
                     return;
@@ -112,7 +112,7 @@ public abstract class ComputableLiveData {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.lifecycle.ComputableLiveData) arg1).getLiveData();
                     i0 = ((api.androidx.lifecycle.LiveData) o0).hasActiveObservers();
                     o1 = ((api.androidx.lifecycle.ComputableLiveData) arg1).invalid;
@@ -143,7 +143,7 @@ public abstract class ComputableLiveData {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                 case 1:
                     o0 = ((api.androidx.lifecycle.ComputableLiveData) arg1).computing;
                     i1 = 0;
@@ -217,21 +217,21 @@ public abstract class ComputableLiveData {
     }
 
     /** getComputing$lifecycle_livedata_release()Ljava/util/concurrent/atomic/AtomicBoolean; */
-    public static Object getComputing$lifecycle_livedata_release(Object self) throws Throwable {
+    public static Object getComputing(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.lifecycle.ComputableLiveData) self).computing;
         return o0;
     }
 
     /** getExecutor$lifecycle_livedata_release()Ljava/util/concurrent/Executor; */
-    public static Object getExecutor$lifecycle_livedata_release(Object self) throws Throwable {
+    public static Object getExecutor(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.lifecycle.ComputableLiveData) self).executor;
         return o0;
     }
 
     /** getInvalid$lifecycle_livedata_release()Ljava/util/concurrent/atomic/AtomicBoolean; */
-    public static Object getInvalid$lifecycle_livedata_release(Object self) throws Throwable {
+    public static Object getInvalid(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.lifecycle.ComputableLiveData) self).invalid;
         return o0;

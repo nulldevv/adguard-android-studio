@@ -1,6 +1,6 @@
 package lowered.androidx.core.util;
 
-/** androidx.core.util.AtomicFileKt */
+/** AtomicFile.kt (androidx.core.util.AtomicFileKt) */
 public final class AtomicFileKt {
 
     /** readBytes(Landroid/util/AtomicFile;)[B */
@@ -27,7 +27,7 @@ public final class AtomicFileKt {
                     arg3 = arg3 & 1;
                     if (arg3 == 0) { block = 2; continue; }
                 case 1:
-                    arg2 = api.V7.d.b;
+                    arg2 = api.V7.Charsets.b;
                 case 2:
                     arg1 = api.androidx.core.util.AtomicFileKt.readText(arg1, arg2);
                     return arg1;
@@ -99,7 +99,7 @@ public final class AtomicFileKt {
     public static void writeText(Object arg1, Object arg2, Object arg3) throws Throwable {
         arg2 = ((api.java.lang.String) arg2).getBytes(arg3);
         arg3 = "this as java.lang.String).getBytes(charset)";
-        api.kotlin.jvm.internal.p.e(arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.e(arg2, arg3);
         api.androidx.core.util.AtomicFileKt.writeBytes(arg1, arg2);
         return;
     }
@@ -113,7 +113,7 @@ public final class AtomicFileKt {
                     arg4 = arg4 & 2;
                     if (arg4 == 0) { block = 2; continue; }
                 case 1:
-                    arg3 = api.V7.d.b;
+                    arg3 = api.V7.Charsets.b;
                 case 2:
                     api.androidx.core.util.AtomicFileKt.writeText(arg1, arg2, arg3);
                     return;

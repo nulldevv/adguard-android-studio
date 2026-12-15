@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.shape;
 
-/** com.google.android.material.shape.AdjustedCornerSize */
+/** AdjustedCornerSize.java (com.google.android.material.shape.AdjustedCornerSize) */
 public final class AdjustedCornerSize {
     public float adjustment;
     /** Lcom/google/android/material/shape/CornerSize; */

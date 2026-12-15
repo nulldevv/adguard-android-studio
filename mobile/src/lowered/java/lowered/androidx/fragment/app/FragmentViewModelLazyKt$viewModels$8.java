@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentViewModelLazyKt$viewModels$8 */
+/** FragmentViewModelLazy.kt (androidx.fragment.app.FragmentViewModelLazyKt$viewModels$8) */
 public final class FragmentViewModelLazyKt$viewModels$8 {
     /** Le7/g; */
     public Object $owner$delegate;
@@ -14,7 +14,7 @@ public final class FragmentViewModelLazyKt$viewModels$8 {
         ((api.androidx.fragment.app.FragmentViewModelLazyKt$viewModels$8) self).$owner$delegate = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -45,7 +45,7 @@ public final class FragmentViewModelLazyKt$viewModels$8 {
                     o0 = ((api.androidx.fragment.app.FragmentViewModelLazyKt$viewModels$8) self).$this_viewModels;
                     o0 = ((api.androidx.fragment.app.Fragment) o0).getDefaultViewModelProviderFactory();
                     o1 = "defaultViewModelProviderFactory";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                 case 6:
                     return o0;
             }

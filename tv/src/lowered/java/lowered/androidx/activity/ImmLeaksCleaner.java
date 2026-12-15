@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.ImmLeaksCleaner */
+/** ImmLeaksCleaner.java (androidx.activity.ImmLeaksCleaner) */
 public final class ImmLeaksCleaner {
     public static final int INIT_FAILED = 2;
     public static final int INIT_SUCCESS = 1;

@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 */
+/** RepeatOnLifecycle.kt (androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) */
 public final class RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 {
     /** Lkotlin/jvm/functions/Function2; */
     public Object $block;
@@ -18,7 +18,7 @@ public final class RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 {
         ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).$mutex = arg1;
         ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).$block = arg2;
         iA1 = 2;
-        ((api.l7.l) self).$init(iA1, arg3);
+        ((api.l7.ContinuationImpl$l) self).$init(iA1, arg3);
         return;
     }
 
@@ -36,15 +36,15 @@ public final class RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1.class);
-        arg2 = api.e7.E.a;
+        arg2 = api.e7.Unit.a;
         arg1 = ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.P8.G.class);
-        arg2 = bridge.Runtime.cast(arg2, api.j7.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.P8.CoroutineScope$G.class);
+        arg2 = bridge.Runtime.cast(arg2, api.j7.Continuation$d.class);
         arg1 = ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -74,7 +74,7 @@ public final class RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 {
                     o0 = bridge.Runtime.cast(o0, api.Y8.a.class);
                 case 4:
                     try {
-                        api.e7.p.b(arg1);
+                        api.e7.Result$p.b(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -94,11 +94,11 @@ public final class RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 {
                     o1 = bridge.Runtime.cast(o1, api.kotlin.jvm.functions.Function2.class);
                     o3 = ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).L$0;
                     o3 = bridge.Runtime.cast(o3, api.Y8.a.class);
-                    api.e7.p.b(arg1);
+                    api.e7.Result$p.b(arg1);
                     arg1 = o3;
                     block = 11; continue;
                 case 9:
-                    api.e7.p.b(arg1);
+                    api.e7.Result$p.b(arg1);
                     arg1 = ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).$mutex;
                     o1 = ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).$block;
                     ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).L$0 = arg1;
@@ -115,7 +115,7 @@ public final class RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 {
                         ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).L$0 = arg1;
                         ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).L$1 = o4;
                         ((api.androidx.lifecycle.RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1) self).label = i2;
-                        o1 = api.P8.H.b(o3, self);
+                        o1 = api.P8.CoroutineScope$H.b(o3, self);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 17; continue;
@@ -128,14 +128,14 @@ public final class RepeatOnLifecycleKt$repeatOnLifecycle$3$1$1$1$1 {
                     o0 = arg1;
                 case 15:
                     try {
-                        arg1 = api.e7.E.a;
+                        arg1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
                     }
                 case 16:
                     ((api.Y8.a) o0).b(o4);
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
                 case 17:
                     o0 = caughtError;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.telephony;
 
-/** androidx.core.telephony.TelephonyManagerCompat */
+/** TelephonyManagerCompat.java (androidx.core.telephony.TelephonyManagerCompat) */
 public final class TelephonyManagerCompat {
     /** Ljava/lang/reflect/Method; */
     public static Object sGetDeviceIdMethod;

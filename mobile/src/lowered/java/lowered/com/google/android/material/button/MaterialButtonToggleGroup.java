@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.button;
 
-/** com.google.android.material.button.MaterialButtonToggleGroup */
+/** MaterialButtonToggleGroup.java (com.google.android.material.button.MaterialButtonToggleGroup) */
 public final class MaterialButtonToggleGroup {
     public static final int DEF_STYLE_RES = 0;
     public static final String LOG_TAG = "MButtonToggleGroup";
@@ -201,7 +201,7 @@ public final class MaterialButtonToggleGroup {
                     ((api.java.lang.StringBuilder) oA2).append(arg1);
                     oA1 = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = "MButtonToggleGroup";
-                    api.io.sentry.android.core.w0.d(oA2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA2, oA1);
                     return;
                 case 2:
                     o0 = api.java.util.HashSet.$allocate();
@@ -744,7 +744,7 @@ public final class MaterialButtonToggleGroup {
                 case 1:
                     arg1 = "MButtonToggleGroup";
                     oA2 = "Child views must be of type MaterialButton.";
-                    api.io.sentry.android.core.w0.d(arg1, oA2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, oA2);
                     return;
                 case 2:
                     ((api.android.view.ViewGroup) self).$parent$addView(arg1, arg2, arg3);
@@ -890,7 +890,7 @@ public final class MaterialButtonToggleGroup {
                 case 4:
                     oA1 = "MButtonToggleGroup";
                     o0 = "Child order wasn\'t updated";
-                    api.io.sentry.android.core.w0.f(oA1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(oA1, o0);
                     return arg2;
             }
         }

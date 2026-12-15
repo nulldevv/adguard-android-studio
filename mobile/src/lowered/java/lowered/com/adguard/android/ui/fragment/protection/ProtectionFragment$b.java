@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.ProtectionFragment$b */
+/** ProtectionFragment.kt (com.adguard.android.ui.fragment.protection.ProtectionFragment$b) */
 public final class ProtectionFragment$b {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -45,7 +45,7 @@ public final class ProtectionFragment$b {
         api.com.adguard.android.ui.fragment.protection.ProtectionFragment$b.FullFunctionalityUnavailable = o0;
         o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment$b.$values();
         api.com.adguard.android.ui.fragment.protection.ProtectionFragment$b.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.protection.ProtectionFragment$b.$ENTRIES = o0;
         return;
     }

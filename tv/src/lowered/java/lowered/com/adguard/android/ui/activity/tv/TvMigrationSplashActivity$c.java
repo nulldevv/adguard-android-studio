@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity.tv;
 
-/** com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c */
+/** TvMigrationSplashActivity.kt (com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c) */
 public final class TvMigrationSplashActivity$c {
     /** Lcom/adguard/android/ui/activity/tv/TvMigrationSplashActivity; */
     public Object e;
@@ -10,14 +10,14 @@ public final class TvMigrationSplashActivity$c {
         int iA1 = 0;
         ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -33,7 +33,7 @@ public final class TvMigrationSplashActivity$c {
                     i1 = 0;
                     o1 = null;
                     o2 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o2);
                     arg1 = ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c) self).e;
                     arg1 = api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity.o(arg1);
                     if (arg1 == null) { block = 2; continue; }
@@ -54,8 +54,8 @@ public final class TvMigrationSplashActivity$c {
                 case 5:
                     arg1 = ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c) self).e;
                     i2 = api.e.b.h;
-                    iA1 = api.B2.c.a(arg1, i2);
-                    arg1 = api.B2.c.c(iA1, i1);
+                    iA1 = api.B2.ColorExtensions.a(arg1, i2);
+                    arg1 = api.B2.ColorExtensions.c(iA1, i1);
                     o2 = ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c) self).e;
                     o2 = api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity.s(o2);
                     if (o2 != null) { block = 7; continue; }
@@ -78,7 +78,7 @@ public final class TvMigrationSplashActivity$c {
                 case 10:
                     ((api.android.widget.TextView) o2).setText(arg1);
                 case 11:
-                    o3 = api.d4.a.a;
+                    o3 = api.d4.Animation.a;
                     arg1 = ((api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity$c) self).e;
                     arg1 = api.com.adguard.android.ui.activity.tv.TvMigrationSplashActivity.q(arg1);
                     o4 = new api.android.view.View[i0];
@@ -97,7 +97,7 @@ public final class TvMigrationSplashActivity$c {
                     o5 = null;
                     i7 = 0;
                     o7 = null;
-                    api.d4.a.p(o3, o4, i5, o6, i7, o8, i9, o10);
+                    api.d4.Animation.p(o3, o4, i5, o6, i7, o8, i9, o10);
                     return;
             }
         }

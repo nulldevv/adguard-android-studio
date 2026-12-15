@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ActivityCompat */
+/** ActivityCompat.java (androidx.core.app.ActivityCompat) */
 public final class ActivityCompat {
     /** Landroidx/core/app/ActivityCompat$PermissionCompatDelegate; */
     public static Object sDelegate;

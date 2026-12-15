@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h */
+/** TvUpdatesFragment.kt (com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) */
 public final class TvUpdatesFragment$h {
     /** Lcom/adguard/android/ui/fragment/tv/TvUpdatesFragment; */
     public Object e;
@@ -28,14 +28,14 @@ public final class TvUpdatesFragment$h {
         ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).m = arg6;
         ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).n = arg7;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -44,7 +44,7 @@ public final class TvUpdatesFragment$h {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, iA1 = 0;
         o0 = "it";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o1 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).e;
         arg1 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).i;
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).j;
@@ -57,7 +57,7 @@ public final class TvUpdatesFragment$h {
         ((Object[]) o2)[iA1] = o0;
         o3 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).k;
         arg1 = "$loadingContainer";
-        api.kotlin.jvm.internal.p.e(o3, arg1);
+        api.kotlin.jvm.internal.Intrinsics.e(o3, arg1);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -72,8 +72,8 @@ public final class TvUpdatesFragment$h {
         ((api.android.widget.TextView) arg1).setText(o0);
         arg1 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$h) self).n;
         o0 = "$loadingSummary";
-        api.kotlin.jvm.internal.p.e(arg1, o0);
-        api.T3.p.c(arg1);
+        api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
+        api.T3.VisibilityExtensions.c(arg1);
         return;
     }
 }

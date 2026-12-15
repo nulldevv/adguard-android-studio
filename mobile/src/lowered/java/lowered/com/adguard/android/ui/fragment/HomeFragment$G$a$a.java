@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$G$a$a */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$G$a$a) */
 public final class HomeFragment$G$a$a {
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object e;
@@ -10,7 +10,7 @@ public final class HomeFragment$G$a$a {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.HomeFragment$G$a$a) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -37,11 +37,11 @@ public final class HomeFragment$G$a$a {
         Object o0 = null, o1 = null;
         int i0 = 0;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "dialog";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         i0 = api.e.f.t7;
         o0 = ((api.android.view.View) arg2).findViewById(i0);
         o1 = api.P1.m0.$allocate();
@@ -59,20 +59,20 @@ public final class HomeFragment$G$a$a {
     public static void f(Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
         Object o0 = null, o1 = null;
         arg4 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg4);
         arg4 = "$view";
-        api.kotlin.jvm.internal.p.g(arg2, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg4);
         arg4 = "$dialog";
-        api.kotlin.jvm.internal.p.g(arg3, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg4);
         arg4 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-        o0 = api.z.d.EnableNotificationsClick;
-        o1 = api.z.e.EnableNotificationsModal;
-        ((api.M5.a) arg4).a(o0, o1);
+        o0 = api.z.EventName.EnableNotificationsClick;
+        o1 = api.z.EventRefererPage.EnableNotificationsModal;
+        ((api.M5.TelemetryViewModel) arg4).a(o0, o1);
         arg4 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-        arg4 = ((api.I2.G) arg4).a0();
-        ((api.I2.G$j) arg4).j();
+        arg4 = ((api.I2.HomeViewModel) arg4).getQueueDialogsHandler();
+        ((api.I2.HomeViewModel$j) arg4).j();
         api.com.adguard.android.ui.fragment.HomeFragment.R(arg1, arg2);
-        ((api.y4.d) arg3).dismiss();
+        ((api.y4.DialogInterface) arg3).dismiss();
         return;
     }
 
@@ -80,16 +80,16 @@ public final class HomeFragment$G$a$a {
     public static void g(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null;
         arg3 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
         arg3 = "$dialog";
-        api.kotlin.jvm.internal.p.g(arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
         arg3 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-        o0 = api.z.d.DontShowAgainNotificationsClick;
-        o1 = api.z.e.EnableNotificationsModal;
-        ((api.M5.a) arg3).a(o0, o1);
+        o0 = api.z.EventName.DontShowAgainNotificationsClick;
+        o1 = api.z.EventRefererPage.EnableNotificationsModal;
+        ((api.M5.TelemetryViewModel) arg3).a(o0, o1);
         arg1 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-        ((api.I2.G) arg1).e0();
-        ((api.y4.d) arg2).dismiss();
+        ((api.I2.HomeViewModel) arg1).e0();
+        ((api.y4.DialogInterface) arg2).dismiss();
         return;
     }
 
@@ -97,19 +97,19 @@ public final class HomeFragment$G$a$a {
     public static void d(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "$this$customView";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$G$a$a) self).e;
         o1 = api.P1.l0.$allocate();
         ((api.P1.l0) o1).$init(o0);
-        ((api.D4.s) arg1).a(o1);
+        ((api.D4.ViewConfiguration$s) arg1).a(o1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.D4.s.class);
+        arg1 = bridge.Runtime.cast(arg1, api.D4.ViewConfiguration$s.class);
         ((api.com.adguard.android.ui.fragment.HomeFragment$G$a$a) self).d(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintSet$Layout */
+/** ConstraintSet.java (androidx.constraintlayout.widget.ConstraintSet$Layout) */
 public final class ConstraintSet$Layout {
     public static final int BARRIER_ALLOWS_GONE_WIDGETS = 75;
     public static final int BARRIER_DIRECTION = 72;
@@ -872,7 +872,7 @@ public final class ConstraintSet$Layout {
                     i3 = ((api.android.util.SparseIntArray) o5).get(i3);
                     ((api.java.lang.StringBuilder) o4).append(i3);
                     o3 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.f(o7, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o7, o3);
                     block = 78; continue;
                 case 11:
                     i4 = ((api.androidx.constraintlayout.widget.ConstraintSet$Layout) self).goneBaselineMargin;
@@ -910,7 +910,7 @@ public final class ConstraintSet$Layout {
                     i3 = ((api.android.util.SparseIntArray) o5).get(i3);
                     ((api.java.lang.StringBuilder) o4).append(i3);
                     o3 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.f(o7, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o7, o3);
                     block = 78; continue;
                 case 17:
                     i4 = ((api.androidx.constraintlayout.widget.ConstraintSet$Layout) self).mBarrierAllowsGoneWidgets;
@@ -933,7 +933,7 @@ public final class ConstraintSet$Layout {
                     block = 78; continue;
                 case 21:
                     o3 = "CURRENTLY UNSUPPORTED";
-                    api.io.sentry.android.core.w0.d(o7, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o7, o3);
                     block = 78; continue;
                 case 22:
                     i3 = Float.floatToRawIntBits(((api.android.content.res.TypedArray) arg1).getFloat(i3, Float.intBitsToFloat(i5)));

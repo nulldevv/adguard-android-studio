@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.ColumnInfo */
+/** ColumnInfo.kt (androidx.room.ColumnInfo) */
 public abstract class ColumnInfo {
     public static final int BINARY = 2;
     public static final int BLOB = 5;
@@ -19,19 +19,19 @@ public abstract class ColumnInfo {
     public static final String VALUE_UNSPECIFIED = "[value-unspecified]";
 
     /** collate()I */
-    public abstract int collate();
+    public abstract int getCollate();
 
     /** defaultValue()Ljava/lang/String; */
-    public abstract String defaultValue();
+    public abstract String getDefaultValue();
 
     /** index()Z */
-    public abstract boolean index();
+    public abstract boolean getIndex();
 
     /** name()Ljava/lang/String; */
-    public abstract String name();
+    public abstract String getName();
 
     /** typeAffinity()I */
-    public abstract int typeAffinity();
+    public abstract int getTypeAffinity();
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {

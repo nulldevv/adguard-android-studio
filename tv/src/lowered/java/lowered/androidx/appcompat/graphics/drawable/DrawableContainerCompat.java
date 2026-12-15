@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.graphics.drawable;
 
-/** androidx.appcompat.graphics.drawable.DrawableContainerCompat */
+/** DrawableContainerCompat.java (androidx.appcompat.graphics.drawable.DrawableContainerCompat) */
 public final class DrawableContainerCompat {
     public static final boolean DEBUG = false;
     public static final boolean DEFAULT_DITHER = true;

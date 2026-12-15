@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatSpinner */
+/** AppCompatSpinner.java (androidx.appcompat.widget.AppCompatSpinner) */
 public final class AppCompatSpinner {
     /** [I */
     public static int[] ATTRS_ANDROID_SPINNERMODE;

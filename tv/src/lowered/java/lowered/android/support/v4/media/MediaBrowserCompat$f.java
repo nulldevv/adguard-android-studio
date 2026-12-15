@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.MediaBrowserCompat$f */
+/** MediaBrowserCompat.java (android.support.v4.media.MediaBrowserCompat$f) */
 public final class MediaBrowserCompat$f {
     /** Landroid/content/Context; */
     public Object a;
@@ -273,7 +273,7 @@ public final class MediaBrowserCompat$f {
                 case 9:
                     o0 = "extra_session_binder";
                     o0 = api.androidx.core.app.BundleCompat.getBinder(o1, o0);
-                    o0 = api.android.support.v4.media.session.b$a.n0(o0);
+                    o0 = api.android.support.v4.media.session.IMediaSession$a.n0(o0);
                     if (o0 == null) { block = 11; continue; }
                 case 10:
                     o1 = ((api.android.support.v4.media.MediaBrowserCompat$f) self).b;
@@ -285,7 +285,7 @@ public final class MediaBrowserCompat$f {
                 case 12:
                     o1 = caughtError;
                     o2 = "Unexpected IllegalStateException";
-                    api.io.sentry.android.core.w0.e(o0, o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, o2, o1);
                     return;
             }
         }

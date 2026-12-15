@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomDatabase$Builder */
+/** RoomDatabase.kt (androidx.room.RoomDatabase$Builder) */
 public final class RoomDatabase$Builder {
     public boolean allowDestructiveMigrationOnDowngrade;
     public boolean allowMainThreadQueries;
@@ -48,64 +48,64 @@ public final class RoomDatabase$Builder {
     public Object typeConverters;
 
     /** <init>(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object context, Object klass, Object name) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         long lA1 = 0L;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
         o0 = "klass";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(klass, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.RoomDatabase$Builder) self).context = arg1;
-        ((api.androidx.room.RoomDatabase$Builder) self).klass = arg2;
-        ((api.androidx.room.RoomDatabase$Builder) self).name = arg3;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.room.RoomDatabase$Builder) self).callbacks = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.room.RoomDatabase$Builder) self).typeConverters = arg1;
-        arg1 = api.java.util.ArrayList.$allocate();
-        ((api.java.util.ArrayList) arg1).$init();
-        ((api.androidx.room.RoomDatabase$Builder) self).autoMigrationSpecs = arg1;
-        arg1 = api.androidx.room.RoomDatabase$JournalMode.AUTOMATIC;
-        ((api.androidx.room.RoomDatabase$Builder) self).journalMode = arg1;
+        ((api.androidx.room.RoomDatabase$Builder) self).context = context;
+        ((api.androidx.room.RoomDatabase$Builder) self).klass = klass;
+        ((api.androidx.room.RoomDatabase$Builder) self).name = name;
+        context = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) context).$init();
+        ((api.androidx.room.RoomDatabase$Builder) self).callbacks = context;
+        context = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) context).$init();
+        ((api.androidx.room.RoomDatabase$Builder) self).typeConverters = context;
+        context = api.java.util.ArrayList.$allocate();
+        ((api.java.util.ArrayList) context).$init();
+        ((api.androidx.room.RoomDatabase$Builder) self).autoMigrationSpecs = context;
+        context = api.androidx.room.RoomDatabase$JournalMode.AUTOMATIC;
+        ((api.androidx.room.RoomDatabase$Builder) self).journalMode = context;
         iA1 = 1;
         ((api.androidx.room.RoomDatabase$Builder) self).requireMigration = iA1;
         lA1 = -1L;
         ((api.androidx.room.RoomDatabase$Builder) self).autoCloseTimeout = lA1;
-        arg1 = api.androidx.room.RoomDatabase$MigrationContainer.$allocate();
-        ((api.androidx.room.RoomDatabase$MigrationContainer) arg1).$init();
-        ((api.androidx.room.RoomDatabase$Builder) self).migrationContainer = arg1;
-        arg1 = api.java.util.LinkedHashSet.$allocate();
-        ((api.java.util.LinkedHashSet) arg1).$init();
-        ((api.androidx.room.RoomDatabase$Builder) self).migrationsNotRequiredFrom = arg1;
+        context = api.androidx.room.RoomDatabase$MigrationContainer.$allocate();
+        ((api.androidx.room.RoomDatabase$MigrationContainer) context).$init();
+        ((api.androidx.room.RoomDatabase$Builder) self).migrationContainer = context;
+        context = api.java.util.LinkedHashSet.$allocate();
+        ((api.java.util.LinkedHashSet) context).$init();
+        ((api.androidx.room.RoomDatabase$Builder) self).migrationsNotRequiredFrom = context;
         return;
     }
 
     /** addAutoMigrationSpec(Landroidx/room/migration/AutoMigrationSpec;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object addAutoMigrationSpec(Object self, Object arg1) throws Throwable {
+    public static Object addAutoMigrationSpec(Object self, Object autoMigrationSpec) throws Throwable {
         Object o0 = null;
         o0 = "autoMigrationSpec";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(autoMigrationSpec, o0);
         o0 = ((api.androidx.room.RoomDatabase$Builder) self).autoMigrationSpecs;
-        ((api.java.util.List) o0).add(arg1);
+        ((api.java.util.List) o0).add(autoMigrationSpec);
         return self;
     }
 
     /** addCallback(Landroidx/room/RoomDatabase$Callback;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object addCallback(Object self, Object arg1) throws Throwable {
+    public static Object addCallback(Object self, Object callback) throws Throwable {
         Object o0 = null;
         o0 = "callback";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(callback, o0);
         o0 = ((api.androidx.room.RoomDatabase$Builder) self).callbacks;
-        ((api.java.util.List) o0).add(arg1);
+        ((api.java.util.List) o0).add(callback);
         return self;
     }
 
     /** addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object addMigrations(Object self, Object arg1) throws Throwable {
+    public static Object addMigrations(Object self, Object migrations) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i4 = 0;
         int block = 0;
@@ -113,7 +113,7 @@ public final class RoomDatabase$Builder {
             switch (block) {
                 case 0:
                     o0 = "migrations";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(migrations, o0);
                     o0 = ((api.androidx.room.RoomDatabase$Builder) self).migrationStartAndEndVersions;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
@@ -121,20 +121,20 @@ public final class RoomDatabase$Builder {
                     ((api.java.util.HashSet) o0).$init();
                     ((api.androidx.room.RoomDatabase$Builder) self).migrationStartAndEndVersions = o0;
                 case 2:
-                    i0 = java.lang.reflect.Array.getLength(arg1);
+                    i0 = java.lang.reflect.Array.getLength(migrations);
                     i1 = 0;
                     o1 = null;
                 case 3:
                     if (i1 >= i0) { block = 5; continue; }
                 case 4:
-                    o2 = ((Object[]) arg1)[i1];
+                    o2 = ((Object[]) migrations)[i1];
                     o3 = ((api.androidx.room.RoomDatabase$Builder) self).migrationStartAndEndVersions;
-                    api.kotlin.jvm.internal.p.d(o3);
+                    api.kotlin.jvm.internal.Intrinsics.d(o3);
                     i4 = ((api.androidx.room.migration.Migration) o2).startVersion;
                     o4 = api.java.lang.Integer.valueOf(i4);
                     ((api.java.util.Set) o3).add(o4);
                     o3 = ((api.androidx.room.RoomDatabase$Builder) self).migrationStartAndEndVersions;
-                    api.kotlin.jvm.internal.p.d(o3);
+                    api.kotlin.jvm.internal.Intrinsics.d(o3);
                     i2 = ((api.androidx.room.migration.Migration) o2).endVersion;
                     o2 = api.java.lang.Integer.valueOf(i2);
                     ((api.java.util.Set) o3).add(o2);
@@ -142,22 +142,22 @@ public final class RoomDatabase$Builder {
                     block = 3; continue;
                 case 5:
                     o0 = ((api.androidx.room.RoomDatabase$Builder) self).migrationContainer;
-                    i1 = java.lang.reflect.Array.getLength(arg1);
-                    arg1 = api.java.util.Arrays.copyOf(arg1, i1);
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.room.migration.Migration[].class);
-                    ((api.androidx.room.RoomDatabase$MigrationContainer) o0).addMigrations(arg1);
+                    i1 = java.lang.reflect.Array.getLength(migrations);
+                    migrations = api.java.util.Arrays.copyOf(migrations, i1);
+                    migrations = bridge.Runtime.cast(migrations, api.androidx.room.migration.Migration[].class);
+                    ((api.androidx.room.RoomDatabase$MigrationContainer) o0).addMigrations(migrations);
                     return self;
             }
         }
     }
 
     /** addTypeConverter(Ljava/lang/Object;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object addTypeConverter(Object self, Object arg1) throws Throwable {
+    public static Object addTypeConverter(Object self, Object typeConverter) throws Throwable {
         Object o0 = null;
         o0 = "typeConverter";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(typeConverter, o0);
         o0 = ((api.androidx.room.RoomDatabase$Builder) self).typeConverters;
-        ((api.java.util.List) o0).add(arg1);
+        ((api.java.util.List) o0).add(typeConverter);
         return self;
     }
 
@@ -207,7 +207,7 @@ public final class RoomDatabase$Builder {
                     i2 = 1;
                     if (o1 == null) { block = 14; continue; }
                 case 9:
-                    api.kotlin.jvm.internal.p.d(o1);
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
                     o1 = ((api.java.util.Set) o1).iterator();
                 case 10:
                     i3 = ((api.java.util.Iterator) o1).hasNext();
@@ -428,65 +428,65 @@ public final class RoomDatabase$Builder {
     }
 
     /** createFromAsset(Ljava/lang/String;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object createFromAsset(Object self, Object arg1) throws Throwable {
+    public static Object createFromAsset(Object self, Object databaseFilePath) throws Throwable {
         Object o0 = null;
         o0 = "databaseFilePath";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).copyFromAssetPath = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(databaseFilePath, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).copyFromAssetPath = databaseFilePath;
         return self;
     }
 
     /** createFromAsset(Ljava/lang/String;Landroidx/room/RoomDatabase$PrepackagedDatabaseCallback;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object createFromAsset$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createFromAsset2(Object self, Object databaseFilePath, Object callback) throws Throwable {
         Object o0 = null;
         o0 = "databaseFilePath";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(databaseFilePath, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).prepackagedDatabaseCallback = arg2;
-        ((api.androidx.room.RoomDatabase$Builder) self).copyFromAssetPath = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(callback, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).prepackagedDatabaseCallback = callback;
+        ((api.androidx.room.RoomDatabase$Builder) self).copyFromAssetPath = databaseFilePath;
         return self;
     }
 
     /** createFromFile(Ljava/io/File;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object createFromFile(Object self, Object arg1) throws Throwable {
+    public static Object createFromFile(Object self, Object databaseFile) throws Throwable {
         Object o0 = null;
         o0 = "databaseFile";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).copyFromFile = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(databaseFile, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).copyFromFile = databaseFile;
         return self;
     }
 
     /** createFromFile(Ljava/io/File;Landroidx/room/RoomDatabase$PrepackagedDatabaseCallback;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object createFromFile$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createFromFile2(Object self, Object databaseFile, Object callback) throws Throwable {
         Object o0 = null;
         o0 = "databaseFile";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(databaseFile, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).prepackagedDatabaseCallback = arg2;
-        ((api.androidx.room.RoomDatabase$Builder) self).copyFromFile = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(callback, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).prepackagedDatabaseCallback = callback;
+        ((api.androidx.room.RoomDatabase$Builder) self).copyFromFile = databaseFile;
         return self;
     }
 
     /** createFromInputStream(Ljava/util/concurrent/Callable;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object createFromInputStream(Object self, Object arg1) throws Throwable {
+    public static Object createFromInputStream(Object self, Object inputStreamCallable) throws Throwable {
         Object o0 = null;
         o0 = "inputStreamCallable";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).copyFromInputStream = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(inputStreamCallable, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).copyFromInputStream = inputStreamCallable;
         return self;
     }
 
     /** createFromInputStream(Ljava/util/concurrent/Callable;Landroidx/room/RoomDatabase$PrepackagedDatabaseCallback;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object createFromInputStream$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createFromInputStream2(Object self, Object inputStreamCallable, Object callback) throws Throwable {
         Object o0 = null;
         o0 = "inputStreamCallable";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(inputStreamCallable, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).prepackagedDatabaseCallback = arg2;
-        ((api.androidx.room.RoomDatabase$Builder) self).copyFromInputStream = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(callback, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).prepackagedDatabaseCallback = callback;
+        ((api.androidx.room.RoomDatabase$Builder) self).copyFromInputStream = inputStreamCallable;
         return self;
     }
 
@@ -529,7 +529,7 @@ public final class RoomDatabase$Builder {
     }
 
     /** fallbackToDestructiveMigrationFrom([I)Landroidx/room/RoomDatabase$Builder; */
-    public static Object fallbackToDestructiveMigrationFrom(Object self, Object arg1) throws Throwable {
+    public static Object fallbackToDestructiveMigrationFrom(Object self, Object startVersions) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -537,14 +537,14 @@ public final class RoomDatabase$Builder {
             switch (block) {
                 case 0:
                     o0 = "startVersions";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = java.lang.reflect.Array.getLength(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(startVersions, o0);
+                    i0 = java.lang.reflect.Array.getLength(startVersions);
                     i1 = 0;
                     o1 = null;
                 case 1:
                     if (i1 >= i0) { block = 3; continue; }
                 case 2:
-                    i2 = ((int[]) arg1)[i1];
+                    i2 = ((int[]) startVersions)[i1];
                     o3 = ((api.androidx.room.RoomDatabase$Builder) self).migrationsNotRequiredFrom;
                     o2 = api.java.lang.Integer.valueOf(i2);
                     ((api.java.util.Set) o3).add(o2);
@@ -566,13 +566,13 @@ public final class RoomDatabase$Builder {
     }
 
     /** openHelperFactory(Landroidx/sqlite/db/SupportSQLiteOpenHelper$Factory;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object openHelperFactory(Object self, Object arg1) throws Throwable {
-        ((api.androidx.room.RoomDatabase$Builder) self).factory = arg1;
+    public static Object openHelperFactory(Object self, Object factory) throws Throwable {
+        ((api.androidx.room.RoomDatabase$Builder) self).factory = factory;
         return self;
     }
 
     /** setAutoCloseTimeout(JLjava/util/concurrent/TimeUnit;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object setAutoCloseTimeout(Object self, long arg1, Object arg2) throws Throwable {
+    public static Object setAutoCloseTimeout(Object self, long arg1, Object autoCloseTimeUnit) throws Throwable {
         Object o0 = null, oA1 = null, oA2 = null;
         int i0 = 0;
         long l0 = 0L;
@@ -581,13 +581,13 @@ public final class RoomDatabase$Builder {
             switch (block) {
                 case 0:
                     o0 = "autoCloseTimeUnit";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(autoCloseTimeUnit, o0);
                     l0 = 0L;
                     i0 = Long.compare(arg1, l0);
                     if (i0 < 0) { block = 2; continue; }
                 case 1:
                     ((api.androidx.room.RoomDatabase$Builder) self).autoCloseTimeout = arg1;
-                    ((api.androidx.room.RoomDatabase$Builder) self).autoCloseTimeUnit = arg2;
+                    ((api.androidx.room.RoomDatabase$Builder) self).autoCloseTimeUnit = autoCloseTimeUnit;
                     return self;
                 case 2:
                     oA1 = api.java.lang.IllegalArgumentException.$allocate();
@@ -600,16 +600,16 @@ public final class RoomDatabase$Builder {
     }
 
     /** setJournalMode(Landroidx/room/RoomDatabase$JournalMode;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object setJournalMode(Object self, Object arg1) throws Throwable {
+    public static Object setJournalMode(Object self, Object journalMode) throws Throwable {
         Object o0 = null;
         o0 = "journalMode";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).journalMode = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(journalMode, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).journalMode = journalMode;
         return self;
     }
 
     /** setMultiInstanceInvalidationServiceIntent(Landroid/content/Intent;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object setMultiInstanceInvalidationServiceIntent(Object self, Object arg1) throws Throwable {
+    public static Object setMultiInstanceInvalidationServiceIntent(Object self, Object invalidationServiceIntent) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -617,48 +617,48 @@ public final class RoomDatabase$Builder {
             switch (block) {
                 case 0:
                     o0 = "invalidationServiceIntent";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(invalidationServiceIntent, o0);
                     o0 = ((api.androidx.room.RoomDatabase$Builder) self).name;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    invalidationServiceIntent = null;
                 case 3:
-                    ((api.androidx.room.RoomDatabase$Builder) self).multiInstanceInvalidationIntent = arg1;
+                    ((api.androidx.room.RoomDatabase$Builder) self).multiInstanceInvalidationIntent = invalidationServiceIntent;
                     return self;
             }
         }
     }
 
     /** setQueryCallback(Landroidx/room/RoomDatabase$QueryCallback;Ljava/util/concurrent/Executor;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object setQueryCallback(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object setQueryCallback(Object self, Object queryCallback, Object executor) throws Throwable {
         Object o0 = null;
         o0 = "queryCallback";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(queryCallback, o0);
         o0 = "executor";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).queryCallback = arg1;
-        ((api.androidx.room.RoomDatabase$Builder) self).queryCallbackExecutor = arg2;
+        api.kotlin.jvm.internal.Intrinsics.g(executor, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).queryCallback = queryCallback;
+        ((api.androidx.room.RoomDatabase$Builder) self).queryCallbackExecutor = executor;
         return self;
     }
 
     /** setQueryExecutor(Ljava/util/concurrent/Executor;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object setQueryExecutor(Object self, Object arg1) throws Throwable {
+    public static Object setQueryExecutor(Object self, Object executor) throws Throwable {
         Object o0 = null;
         o0 = "executor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).queryExecutor = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(executor, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).queryExecutor = executor;
         return self;
     }
 
     /** setTransactionExecutor(Ljava/util/concurrent/Executor;)Landroidx/room/RoomDatabase$Builder; */
-    public static Object setTransactionExecutor(Object self, Object arg1) throws Throwable {
+    public static Object setTransactionExecutor(Object self, Object executor) throws Throwable {
         Object o0 = null;
         o0 = "executor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.room.RoomDatabase$Builder) self).transactionExecutor = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(executor, o0);
+        ((api.androidx.room.RoomDatabase$Builder) self).transactionExecutor = executor;
         return self;
     }
 }

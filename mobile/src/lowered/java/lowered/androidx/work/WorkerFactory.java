@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.WorkerFactory */
+/** WorkerFactory.java (androidx.work.WorkerFactory) */
 public abstract class WorkerFactory {
     public static String TAG;
 

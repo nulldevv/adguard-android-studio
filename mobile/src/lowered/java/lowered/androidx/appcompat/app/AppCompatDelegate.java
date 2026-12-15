@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatDelegate */
+/** AppCompatDelegate.java (androidx.appcompat.app.AppCompatDelegate) */
 public abstract class AppCompatDelegate {
     public static final String APP_LOCALES_META_DATA_HOLDER_SERVICE_NAME = "androidx.appcompat.app.AppLocalesMetadataHolderService";
     public static final boolean DEBUG = false;

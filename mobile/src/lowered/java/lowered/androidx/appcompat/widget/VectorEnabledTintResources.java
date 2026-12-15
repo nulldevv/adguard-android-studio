@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.VectorEnabledTintResources */
+/** VectorEnabledTintResources.java (androidx.appcompat.widget.VectorEnabledTintResources) */
 public final class VectorEnabledTintResources {
     public static final int MAX_SDK_WHERE_REQUIRED = 20;
     public static boolean sCompatVectorFromResourcesEnabled;

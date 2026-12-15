@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.TokenBufferDeserializer */
+/** TokenBufferDeserializer.java (com.fasterxml.jackson.databind.deser.std.TokenBufferDeserializer) */
 public final class TokenBufferDeserializer {
     public static final long serialVersionUID = 1L;
 

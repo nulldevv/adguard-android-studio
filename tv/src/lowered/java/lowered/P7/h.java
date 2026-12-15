@@ -1,6 +1,6 @@
 package lowered.P7;
 
-/** P7.h */
+/** modifierChecks.kt (P7.h) */
 public final class h {
     /** Lq7/f; */
     public Object a;
@@ -18,11 +18,11 @@ public final class h {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i3 = 0;
         o0 = "regex";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "checks";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "additionalChecks";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         i0 = java.lang.reflect.Array.getLength(arg2);
         arg2 = api.java.util.Arrays.copyOf$2(arg2, i0);
         o5 = arg2;
@@ -60,11 +60,11 @@ public final class h {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         o0 = "nameList";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "checks";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "additionalChecks";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         i0 = java.lang.reflect.Array.getLength(arg2);
         arg2 = api.java.util.Arrays.copyOf$2(arg2, i0);
         o5 = arg2;
@@ -113,11 +113,11 @@ public final class h {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i0 = 0, i2 = 0, i3 = 0;
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "checks";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "additionalChecks";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         i0 = java.lang.reflect.Array.getLength(arg2);
         arg2 = api.java.util.Arrays.copyOf$2(arg2, i0);
         o5 = arg2;
@@ -159,7 +159,7 @@ public final class h {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.P7.h) self).e;
                     i1 = java.lang.reflect.Array.getLength(o0);
                     i2 = 0;
@@ -202,15 +202,15 @@ public final class h {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.P7.h) self).a;
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 3; continue; }
                 case 1:
-                    o0 = ((api.R6.J) arg1).getName();
+                    o0 = ((api.R6.Named) arg1).getName();
                     o2 = ((api.P7.h) self).a;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o2);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o2);
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
                     return i1;
@@ -218,12 +218,12 @@ public final class h {
                     o0 = ((api.P7.h) self).b;
                     if (o0 == null) { block = 6; continue; }
                 case 4:
-                    o0 = ((api.R6.J) arg1).getName();
-                    o0 = ((api.q7.f) o0).e();
+                    o0 = ((api.R6.Named) arg1).getName();
+                    o0 = ((api.q7.Name) o0).e();
                     o2 = "asString(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o2);
                     o2 = ((api.P7.h) self).b;
-                    i0 = ((api.V7.k) o2).e(o0);
+                    i0 = ((api.V7.Regex$k) o2).e(o0);
                     if (i0 != 0) { block = 6; continue; }
                 case 5:
                     return i1;
@@ -231,7 +231,7 @@ public final class h {
                     o0 = ((api.P7.h) self).c;
                     if (o0 == null) { block = 9; continue; }
                 case 7:
-                    arg1 = ((api.R6.J) arg1).getName();
+                    arg1 = ((api.R6.Named) arg1).getName();
                     iA1 = ((api.java.util.Collection) o0).contains(arg1);
                     if (iA1 != 0) { block = 9; continue; }
                 case 8:

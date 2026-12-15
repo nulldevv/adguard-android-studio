@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.SubTypeValidator */
+/** SubTypeValidator.java (com.fasterxml.jackson.databind.jsontype.impl.SubTypeValidator) */
 public final class SubTypeValidator {
     /** Ljava/util/Set; */
     public static Object DEFAULT_NO_DESER_CLASS_NAMES;

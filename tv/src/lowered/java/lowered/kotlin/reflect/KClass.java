@@ -1,32 +1,32 @@
 package lowered.kotlin.reflect;
 
-/** kotlin.reflect.KClass */
+/** KClass.kt (kotlin.reflect.KClass) */
 public abstract class KClass {
 
     /** a()Ljava/util/Collection; */
-    public abstract Object a();
+    public abstract Object getMembers();
 
     /** b()Ljava/lang/String; */
-    public abstract String b();
+    public abstract String getQualifiedName();
 
     /** c()Z */
-    public abstract boolean c();
+    public abstract boolean isSealed();
 
     /** d()Ljava/util/Collection; */
-    public abstract Object d();
+    public abstract Object getNestedClasses();
 
     /** g()Ljava/util/Collection; */
-    public abstract Object g();
+    public abstract Object getConstructors();
 
     /** l()Ljava/util/List; */
-    public abstract Object l();
+    public abstract Object getSealedSubclasses();
 
     /** o()Ljava/lang/String; */
-    public abstract String o();
+    public abstract String getSimpleName();
 
     /** p()Ljava/lang/Object; */
-    public abstract Object p();
+    public abstract Object getObjectInstance();
 
     /** r()Z */
-    public abstract boolean r();
+    public abstract boolean isCompanion();
 }

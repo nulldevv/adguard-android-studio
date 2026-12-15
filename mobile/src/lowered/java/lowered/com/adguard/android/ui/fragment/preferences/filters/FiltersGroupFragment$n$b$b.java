@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b */
+/** FiltersGroupFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b) */
 public final class FiltersGroupFragment$n$b$b {
     /** Lkotlin/jvm/internal/G; */
     public Object e;
@@ -15,7 +15,7 @@ public final class FiltersGroupFragment$n$b$b {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -34,13 +34,13 @@ public final class FiltersGroupFragment$n$b$b {
             switch (block) {
                 case 0:
                     o0 = "$input";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$textSetter";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
                     o0 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
                     iA4 = (arg4 instanceof api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT ? 1 : 0);
                     i0 = 0;
                     o0 = null;
@@ -59,14 +59,14 @@ public final class FiltersGroupFragment$n$b$b {
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg4).setLabelText(iA4);
                     arg5 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b$a.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b$a) arg5).$init(arg4);
-                    ((api.kotlin.jvm.internal.G) arg2).e = arg5;
+                    ((api.kotlin.jvm.internal.Ref$G) arg2).e = arg5;
                     if (arg3 == null) { block = 6; continue; }
                 case 5:
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg4).setText(arg3);
                 case 6:
                     o0 = arg4;
                 case 7:
-                    ((api.kotlin.jvm.internal.G) arg1).e = o0;
+                    ((api.kotlin.jvm.internal.Ref$G) arg1).e = o0;
                     return;
             }
         }
@@ -76,21 +76,21 @@ public final class FiltersGroupFragment$n$b$b {
     public static void b(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         o0 = "$this$customView";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b) self).e;
         o1 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b) self).i;
         o2 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b) self).j;
         o3 = api.X1.n.$allocate();
         ((api.X1.n) o3).$init(o0, o1, o2);
-        ((api.E4.e) arg1).a(o3);
+        ((api.E4.ActViewConfiguration$e) arg1).a(o3);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.E4.e.class);
+        arg1 = bridge.Runtime.cast(arg1, api.E4.ActViewConfiguration$e.class);
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$n$b$b) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

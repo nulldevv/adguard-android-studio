@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.UserRulesFragment$p */
+/** UserRulesFragment.kt (com.adguard.android.ui.fragment.protection.UserRulesFragment$p) */
 public final class UserRulesFragment$p {
     /** Lcom/adguard/android/ui/fragment/protection/UserRulesFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class UserRulesFragment$p {
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$p) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class UserRulesFragment$p {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$p) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -45,23 +45,23 @@ public final class UserRulesFragment$p {
                     o3 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o3).$init();
                     o4 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$p) self).i;
-                    o4 = ((api.C5.b) o4).a();
-                    o4 = bridge.Runtime.cast(o4, api.X2.c$d.class);
-                    i5 = (o4 instanceof api.X2.c$d$a ? 1 : 0);
+                    o4 = ((api.C5.OptionalHolder) o4).a();
+                    o4 = bridge.Runtime.cast(o4, api.X2.UserRulesViewModel$d.class);
+                    i5 = (o4 instanceof api.X2.UserRulesViewModel$d$a ? 1 : 0);
                     if (i5 == 0) { block = 4; continue; }
                 case 1:
-                    o4 = bridge.Runtime.cast(o4, api.X2.c$d$a.class);
-                    o4 = ((api.X2.c$d$a) o4).k();
+                    o4 = bridge.Runtime.cast(o4, api.X2.UserRulesViewModel$d$a.class);
+                    o4 = ((api.X2.UserRulesViewModel$d$a) o4).k();
                     if (o4 == null) { block = 4; continue; }
                 case 2:
-                    o4 = ((api.I0.c) o4).e();
+                    o4 = ((api.I0.OutboundProxy) o4).getId();
                     if (o4 == null) { block = 4; continue; }
                 case 3:
                     i4 = ((api.java.lang.Number) o4).intValue();
                     o5 = "current_proxy_id";
                     ((api.android.os.BaseBundle) o3).putInt(o5, i4);
                 case 4:
-                    o4 = api.e7.E.a;
+                    o4 = api.e7.Unit.a;
                     api.com.adguard.android.ui.fragment.protection.UserRulesFragment.P(o0, o1, i2, o3);
                     return;
             }

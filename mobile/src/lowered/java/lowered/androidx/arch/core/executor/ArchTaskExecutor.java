@@ -1,6 +1,6 @@
 package lowered.androidx.arch.core.executor;
 
-/** androidx.arch.core.executor.ArchTaskExecutor */
+/** ArchTaskExecutor.java (androidx.arch.core.executor.ArchTaskExecutor) */
 public final class ArchTaskExecutor {
     /** Ljava/util/concurrent/Executor; */
     public static Object sIOThreadExecutor;

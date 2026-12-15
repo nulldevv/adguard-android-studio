@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomsheet;
 
-/** com.google.android.material.bottomsheet.BottomSheetDialog */
+/** BottomSheetDialog.java (com.google.android.material.bottomsheet.BottomSheetDialog) */
 public final class BottomSheetDialog {
     /** Lcom/google/android/material/bottomsheet/BottomSheetBehavior; */
     public Object behavior;
@@ -425,7 +425,7 @@ public final class BottomSheetDialog {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.androidx.activity.ComponentDialog) self).$parent$onStart();
+                    ((api.androidx.activity.ComponentDialog) self).onStart();
                     o0 = ((api.com.google.android.material.bottomsheet.BottomSheetDialog) self).behavior;
                     if (o0 == null) { block = 3; continue; }
                 case 1:

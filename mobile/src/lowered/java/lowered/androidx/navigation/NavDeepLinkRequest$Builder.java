@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDeepLinkRequest$Builder */
+/** NavDeepLinkRequest.kt (androidx.navigation.NavDeepLinkRequest$Builder) */
 public final class NavDeepLinkRequest$Builder {
     /** Landroidx/navigation/NavDeepLinkRequest$Builder$Companion; */
     public static Object Companion;
@@ -77,7 +77,7 @@ public final class NavDeepLinkRequest$Builder {
             switch (block) {
                 case 0:
                     o0 = "action";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.java.lang.CharSequence) arg1).length();
                     if (i0 <= 0) { block = 2; continue; }
                 case 1:
@@ -102,11 +102,11 @@ public final class NavDeepLinkRequest$Builder {
             switch (block) {
                 case 0:
                     o0 = "mimeType";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = api.N8.k.$allocate();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    o0 = api.N8.Regex$k.$allocate();
                     o1 = "^[-\\w*.]+/[-\\w+*.]+$";
-                    ((api.N8.k) o0).$init(o1);
-                    i0 = ((api.N8.k) o0).e(arg1);
+                    ((api.N8.Regex$k) o0).$init(o1);
+                    i0 = ((api.N8.Regex$k) o0).e(arg1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     ((api.androidx.navigation.NavDeepLinkRequest$Builder) self).mimeType = arg1;
@@ -129,11 +129,11 @@ public final class NavDeepLinkRequest$Builder {
     }
 
     /** setUri(Landroid/net/Uri;)Landroidx/navigation/NavDeepLinkRequest$Builder; */
-    public static Object setUri(Object self, Object arg1) throws Throwable {
+    public static Object setUri(Object self, Object uri) throws Throwable {
         Object o0 = null;
         o0 = "uri";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.navigation.NavDeepLinkRequest$Builder) self).uri = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(uri, o0);
+        ((api.androidx.navigation.NavDeepLinkRequest$Builder) self).uri = uri;
         return self;
     }
 }

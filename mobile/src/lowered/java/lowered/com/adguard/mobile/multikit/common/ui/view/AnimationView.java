@@ -1,16 +1,16 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view;
 
-/** com.adguard.mobile.multikit.common.ui.view.AnimationView */
+/** AnimationView.kt (com.adguard.mobile.multikit.common.ui.view.AnimationView) */
 public final class AnimationView {
-    public boolean e;
-    public boolean i;
+    public boolean startInfinitelyOnCreate;
+    public boolean startedInfinitely;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -24,7 +24,7 @@ public final class AnimationView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, oA3 = null;
         int i4 = 0, i5 = 0, iA1 = 0;
         int block = 0;
@@ -32,21 +32,21 @@ public final class AnimationView {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.androidx.appcompat.widget.AppCompatImageView) self).$init(arg1, arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+                    ((api.androidx.appcompat.widget.AppCompatImageView) self).$init(context, attrs, defStyleAttr);
                     o3 = api.i3.j.n;
                     oA3 = "AnimationView";
-                    api.kotlin.jvm.internal.p.f(o3, oA3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, oA3);
                     o6 = api.com.adguard.mobile.multikit.common.ui.view.AnimationView$a.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView$a) o6).$init(self);
                     i4 = 0;
                     o4 = null;
                     i5 = 0;
                     o5 = null;
-                    o1 = arg1;
-                    o2 = arg2;
-                    api.y3.j.d(o1, o2, o3, i4, i5, o6);
-                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).e;
+                    o1 = context;
+                    o2 = attrs;
+                    api.y3.ResourceExtensions.d(o1, o2, o3, i4, i5, o6);
+                    iA1 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).startInfinitelyOnCreate;
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).d();
@@ -85,13 +85,13 @@ public final class AnimationView {
     /** a(Lcom/adguard/mobile/multikit/common/ui/view/AnimationView;)Z */
     public static int a(Object arg1) throws Throwable {
         int iA0 = 0;
-        iA0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) arg1).i;
+        iA0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) arg1).startedInfinitely;
         return iA0;
     }
 
     /** b(Lcom/adguard/mobile/multikit/common/ui/view/AnimationView;Z)V */
     public static void b(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) arg1).e = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) arg1).startInfinitelyOnCreate = arg2;
         return;
     }
 
@@ -146,7 +146,7 @@ public final class AnimationView {
                     bridge.Runtime.lock(self);
                 case 1:
                     try {
-                        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).i;
+                        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).startedInfinitely;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -160,7 +160,7 @@ public final class AnimationView {
                     i0 = 1;
                 case 5:
                     try {
-                        ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).i = i0;
+                        ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).startedInfinitely = i0;
                         i0 = 0;
                         o0 = null;
                         ((api.android.view.View) self).setVisibility(i0);
@@ -188,7 +188,7 @@ public final class AnimationView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).i;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).startedInfinitely;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return;
@@ -215,7 +215,7 @@ public final class AnimationView {
                     ((api.android.view.View) self).setVisibility(i0);
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).i = i0;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).startedInfinitely = i0;
                     return;
             }
         }
@@ -228,7 +228,7 @@ public final class AnimationView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).i;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).startedInfinitely;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) self).e();

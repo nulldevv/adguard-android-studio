@@ -1,17 +1,17 @@
 package lowered.D3;
 
-/** D3.a */
+/** DownloadProvider.kt (D3.a) */
 public final class a {
     /** LD3/a; */
     public static Object a;
     /** LC3/n; */
-    public static Object b;
+    public static Object LOG;
     /** Lx5/u; */
-    public static Object c;
+    public static Object threader;
     /** Ljava/util/concurrent/atomic/AtomicInteger; */
-    public static Object d;
+    public static Object ids;
     /** Ljava/util/concurrent/ConcurrentHashMap; */
-    public static Object e;
+    public static Object tasks;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -20,23 +20,23 @@ public final class a {
         o0 = api.D3.a.$allocate();
         ((api.D3.a) o0).$init();
         api.D3.a.a = o0;
-        o0 = api.C3.q.a;
+        o0 = api.C3.LoggerFactory.a;
         o1 = api.D3.a.class;
-        o1 = api.kotlin.jvm.internal.H.b(o1);
-        o0 = ((api.C3.q) o0).b(o1);
-        api.D3.a.b = o0;
-        o0 = api.x5.v.$allocate();
-        ((api.x5.v) o0).$init();
-        o0 = ((api.x5.v) o0).a();
-        api.D3.a.c = o0;
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+        o0 = ((api.C3.LoggerFactory) o0).b(o1);
+        api.D3.a.LOG = o0;
+        o0 = api.x5.ThreaderFactory.$allocate();
+        ((api.x5.ThreaderFactory) o0).$init();
+        o0 = ((api.x5.ThreaderFactory) o0).a();
+        api.D3.a.threader = o0;
         o0 = api.java.util.concurrent.atomic.AtomicInteger.$allocate();
         i1 = 0;
         o1 = null;
         ((api.java.util.concurrent.atomic.AtomicInteger) o0).$init(i1);
-        api.D3.a.d = o0;
+        api.D3.a.ids = o0;
         o0 = api.java.util.concurrent.ConcurrentHashMap.$allocate();
         ((api.java.util.concurrent.ConcurrentHashMap) o0).$init();
-        api.D3.a.e = o0;
+        api.D3.a.tasks = o0;
         return;
     }
 
@@ -49,21 +49,21 @@ public final class a {
     /** a()LC3/n; */
     public static Object a() throws Throwable {
         Object o0 = null;
-        o0 = api.D3.a.b;
+        o0 = api.D3.a.LOG;
         return o0;
     }
 
     /** b()Ljava/util/concurrent/ConcurrentHashMap; */
     public static Object b() throws Throwable {
         Object o0 = null;
-        o0 = api.D3.a.e;
+        o0 = api.D3.a.tasks;
         return o0;
     }
 
     /** c()Lx5/u; */
     public static Object c() throws Throwable {
         Object o0 = null;
-        o0 = api.D3.a.c;
+        o0 = api.D3.a.threader;
         return o0;
     }
 
@@ -84,7 +84,7 @@ public final class a {
                     if (arg5 == 0) { block = 2; continue; }
                 case 1:
                     arg3 = api.D3.a$b.$allocate();
-                    oA4 = api.D3.a.b;
+                    oA4 = api.D3.a.LOG;
                     ((api.D3.a$b) arg3).$init(oA4);
                 case 2:
                     ((api.D3.a) arg1).g(arg2, arg3, arg4);
@@ -94,17 +94,17 @@ public final class a {
     }
 
     /** e(I)V */
-    public static void e(Object self, int arg1) throws Throwable {
+    public static void e(Object self, int id) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null, oA1 = null;
         int i2 = 0, i4 = 0, i5 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.D3.a.e;
-                    oA1 = api.java.lang.Integer.valueOf(arg1);
+                    o0 = api.D3.a.tasks;
+                    oA1 = api.java.lang.Integer.valueOf(id);
                     oA1 = ((api.java.util.concurrent.ConcurrentHashMap) o0).remove(oA1);
-                    oA1 = bridge.Runtime.cast(oA1, api.D3.a$a.class);
+                    oA1 = bridge.Runtime.cast(oA1, api.D3.DownloadProvider$a.class);
                     if (oA1 == null) { block = 2; continue; }
                 case 1:
                     o0 = api.D3.a.a;
@@ -116,7 +116,7 @@ public final class a {
                     o3 = "Cancel task";
                     o1 = oA1;
                     api.D3.a.h(o0, o1, o2, o3, i4, o5);
-                    ((api.D3.a$a) oA1).l();
+                    ((api.D3.DownloadProvider$a) oA1).l();
                 case 2:
                     return;
             }
@@ -124,7 +124,7 @@ public final class a {
     }
 
     /** f(Ljava/io/File;Ljava/lang/String;LD3/b;)I */
-    public static int f(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static int f(Object self, Object arg1, Object url, Object listener) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, iA1 = 0, iA3 = 0;
         Throwable caughtError = null;
@@ -136,12 +136,12 @@ public final class a {
                 case 1:
                     try {
                         o0 = "file";
-                        api.kotlin.jvm.internal.p.g(arg1, o0);
+                        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                         o0 = "url";
-                        api.kotlin.jvm.internal.p.g(arg2, o0);
+                        api.kotlin.jvm.internal.Intrinsics.g(url, o0);
                         o0 = "listener";
-                        api.kotlin.jvm.internal.p.g(arg3, o0);
-                        o0 = api.D3.a.e;
+                        api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+                        o0 = api.D3.a.tasks;
                         o0 = ((api.java.util.Map) o0).entrySet();
                         o0 = ((api.java.util.Set) o0).iterator();
                     } catch (Throwable error) {
@@ -161,11 +161,11 @@ public final class a {
                         o1 = ((api.java.util.Iterator) o0).next();
                         o1 = bridge.Runtime.cast(o1, api.java.util.Map$Entry.class);
                         o2 = ((api.java.util.Map$Entry) o1).getValue();
-                        o2 = bridge.Runtime.cast(o2, api.D3.a$a.class);
-                        o2 = ((api.D3.a$a) o2).o();
+                        o2 = bridge.Runtime.cast(o2, api.D3.DownloadProvider$a.class);
+                        o2 = ((api.D3.DownloadProvider$a) o2).getFile();
                         o2 = ((api.java.io.File) o2).getAbsolutePath();
                         o3 = ((api.java.io.File) arg1).getAbsolutePath();
-                        i2 = api.kotlin.jvm.internal.p.b(o2, o3);
+                        i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, o3);
                         if (i2 == 0) { block = 2; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -174,9 +174,9 @@ public final class a {
                 case 4:
                     try {
                         o2 = ((api.java.util.Map$Entry) o1).getValue();
-                        o2 = bridge.Runtime.cast(o2, api.D3.a$a.class);
-                        o2 = ((api.D3.a$a) o2).q();
-                        i2 = api.kotlin.jvm.internal.p.b(o2, arg2);
+                        o2 = bridge.Runtime.cast(o2, api.D3.DownloadProvider$a.class);
+                        o2 = ((api.D3.DownloadProvider$a) o2).getUrl();
+                        i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, url);
                         if (i2 == 0) { block = 2; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -184,8 +184,8 @@ public final class a {
                     }
                 case 5:
                     try {
-                        arg2 = ((api.java.util.Map$Entry) o1).getValue();
-                        arg2 = bridge.Runtime.cast(arg2, api.D3.a$a.class);
+                        url = ((api.java.util.Map$Entry) o1).getValue();
+                        url = bridge.Runtime.cast(url, api.D3.DownloadProvider$a.class);
                         o2 = api.D3.a.a;
                         arg1 = ((api.java.io.File) arg1).getAbsolutePath();
                         o0 = ((api.java.util.Map$Entry) o1).getKey();
@@ -203,9 +203,9 @@ public final class a {
                         o7 = null;
                         i4 = 0;
                         o4 = null;
-                        o3 = arg2;
+                        o3 = url;
                         api.D3.a.h(o2, o3, o4, o5, i6, o7);
-                        ((api.D3.a$a) arg2).k(arg3);
+                        ((api.D3.DownloadProvider$a) url).k(listener);
                         arg1 = ((api.java.util.Map$Entry) o1).getKey();
                         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Number.class);
                         iA1 = ((api.java.lang.Number) arg1).intValue();
@@ -222,35 +222,35 @@ public final class a {
                 case 8:
                     try {
                         o0 = api.v3.d.a;
-                        o1 = api.m3.N.class;
-                        o1 = api.kotlin.jvm.internal.H.b(o1);
+                        o1 = api.m3.Threading.class;
+                        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
                         i2 = 0;
                         o2 = null;
                         o0 = ((api.v3.d) o0).f(o1, o2);
-                        o0 = bridge.Runtime.cast(o0, api.m3.N.class);
-                        o6 = ((api.m3.N) o0).getBackground();
-                        o7 = api.D3.a$a.$allocate();
-                        o0 = api.D3.a.d;
+                        o0 = bridge.Runtime.cast(o0, api.m3.Threading.class);
+                        o6 = ((api.m3.Threading) o0).getBackground();
+                        o7 = api.D3.DownloadProvider$a.$allocate();
+                        o0 = api.D3.a.ids;
                         i2 = ((api.java.util.concurrent.atomic.AtomicInteger) o0).getAndIncrement();
                         o1 = o7;
                         o3 = arg1;
-                        o4 = arg2;
-                        o5 = arg3;
-                        ((api.D3.a$a) o1).$init(i2, o3, o4, o5, o6);
-                        arg3 = api.D3.a.e;
-                        i0 = ((api.D3.a$a) o7).p();
+                        o4 = url;
+                        o5 = listener;
+                        ((api.D3.DownloadProvider$a) o1).$init(i2, o3, o4, o5, o6);
+                        listener = api.D3.a.tasks;
+                        i0 = ((api.D3.DownloadProvider$a) o7).getId();
                         o0 = api.java.lang.Integer.valueOf(i0);
-                        ((api.java.util.Map) arg3).put(o0, o7);
+                        ((api.java.util.Map) listener).put(o0, o7);
                         arg1 = ((api.java.io.File) arg1).getAbsolutePath();
-                        arg3 = api.java.lang.StringBuilder.$allocate();
-                        ((api.java.lang.StringBuilder) arg3).$init();
+                        listener = api.java.lang.StringBuilder.$allocate();
+                        ((api.java.lang.StringBuilder) listener).$init();
                         o0 = "Created to download file from ";
-                        ((api.java.lang.StringBuilder) arg3).append(o0);
-                        ((api.java.lang.StringBuilder) arg3).append(arg2);
-                        arg2 = " to ";
-                        ((api.java.lang.StringBuilder) arg3).append(arg2);
-                        ((api.java.lang.StringBuilder) arg3).append(arg1);
-                        o3 = ((api.java.lang.StringBuilder) arg3).$toString();
+                        ((api.java.lang.StringBuilder) listener).append(o0);
+                        ((api.java.lang.StringBuilder) listener).append(url);
+                        url = " to ";
+                        ((api.java.lang.StringBuilder) listener).append(url);
+                        ((api.java.lang.StringBuilder) listener).append(arg1);
+                        o3 = ((api.java.lang.StringBuilder) listener).$toString();
                         i4 = 1;
                         i5 = 0;
                         o5 = null;
@@ -265,14 +265,14 @@ public final class a {
                     }
                 case 9:
                     try {
-                        ((api.D3.a$a) o7).n();
+                        ((api.D3.DownloadProvider$a) o7).n();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
                     }
                 case 10:
                     try {
-                        iA1 = ((api.D3.a$a) o7).p();
+                        iA1 = ((api.D3.DownloadProvider$a) o7).getId();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -284,10 +284,10 @@ public final class a {
                     arg1 = caughtError;
                 case 13:
                     try {
-                        arg2 = api.D3.a.e;
-                        iA3 = ((api.D3.a$a) o7).p();
-                        arg3 = api.java.lang.Integer.valueOf(iA3);
-                        ((api.java.util.concurrent.ConcurrentHashMap) arg2).remove(arg3);
+                        url = api.D3.a.tasks;
+                        iA3 = ((api.D3.DownloadProvider$a) o7).getId();
+                        listener = api.java.lang.Integer.valueOf(iA3);
+                        ((api.java.util.concurrent.ConcurrentHashMap) url).remove(listener);
                         throw (Throwable) arg1;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -304,7 +304,7 @@ public final class a {
     public static void g(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null, o1 = null;
         int iA1 = 0;
-        iA1 = ((api.D3.a$a) arg1).p();
+        iA1 = ((api.D3.DownloadProvider$a) arg1).getId();
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         o1 = "DownloadTask #";

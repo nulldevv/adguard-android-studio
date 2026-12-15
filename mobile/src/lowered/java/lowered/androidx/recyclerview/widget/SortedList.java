@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.SortedList */
+/** SortedList.java (androidx.recyclerview.widget.SortedList) */
 public final class SortedList {
     public static final int CAPACITY_GROWTH = 10;
     public static final int DELETION = 2;

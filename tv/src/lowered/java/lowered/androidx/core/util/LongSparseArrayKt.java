@@ -1,6 +1,6 @@
 package lowered.androidx.core.util;
 
-/** androidx.core.util.LongSparseArrayKt */
+/** LongSparseArray.kt (androidx.core.util.LongSparseArrayKt) */
 public final class LongSparseArrayKt {
 
     /** contains(Landroid/util/LongSparseArray;J)Z */
@@ -120,7 +120,7 @@ public final class LongSparseArrayKt {
                     arg1 = ((api.android.util.LongSparseArray) arg1).get(arg2);
                     if (arg1 != null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.B6.a) arg3).invoke();
+                    arg1 = ((api.B6.Functions$a) arg3).invoke();
                 case 2:
                     return arg1;
             }
@@ -236,7 +236,7 @@ public final class LongSparseArrayKt {
                     if (iA1 < 0) { block = 3; continue; }
                 case 1:
                     oA2 = ((api.android.util.LongSparseArray) arg1).valueAt(iA1);
-                    iA2 = api.kotlin.jvm.internal.p.a(arg3, oA2);
+                    iA2 = api.kotlin.jvm.internal.Intrinsics.a(arg3, oA2);
                     if (iA2 == 0) { block = 3; continue; }
                 case 2:
                     ((api.android.util.LongSparseArray) arg1).removeAt(iA1);

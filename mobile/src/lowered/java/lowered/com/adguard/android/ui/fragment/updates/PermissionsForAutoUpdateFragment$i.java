@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.updates;
 
-/** com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i */
+/** PermissionsForAutoUpdateFragment.kt (com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) */
 public final class PermissionsForAutoUpdateFragment$i {
     /** Landroid/widget/LinearLayout; */
     public Object e;
@@ -16,14 +16,14 @@ public final class PermissionsForAutoUpdateFragment$i {
         ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -32,10 +32,10 @@ public final class PermissionsForAutoUpdateFragment$i {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null, o8 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i6 = 0, i7 = 0, i8 = 0, iA1 = 0;
         o0 = "it";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) self).e;
         ((api.android.view.ViewGroup) arg1).removeAllViews();
-        o0 = api.h5.a.a;
+        o0 = api.h5.Animation.a;
         arg1 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) self).i;
         arg1 = api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment.F(arg1);
         i1 = 1;
@@ -60,7 +60,7 @@ public final class PermissionsForAutoUpdateFragment$i {
         i2 = iA1;
         o3 = o4;
         i4 = i8;
-        api.h5.a.r(o0, o1, i2, o3, i4, o5, i6, o7);
+        api.h5.Animation.r(o0, o1, i2, o3, i4, o5, i6, o7);
         arg1 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) self).e;
         o0 = ((api.com.adguard.android.ui.fragment.updates.PermissionsForAutoUpdateFragment$i) self).i;
         i1 = api.e.g.S3;

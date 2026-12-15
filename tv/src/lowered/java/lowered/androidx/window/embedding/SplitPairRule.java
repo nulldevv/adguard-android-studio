@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.SplitPairRule */
+/** SplitPairRule.kt (androidx.window.embedding.SplitPairRule) */
 public final class SplitPairRule {
     public boolean clearTop;
     /** Ljava/util/Set; */
@@ -9,17 +9,17 @@ public final class SplitPairRule {
     public boolean finishSecondaryWithPrimary;
 
     /** <init>(Ljava/util/Set;ZZZIIFI)V */
-    public static void initialize(Object self, Object arg1, int arg2, int arg3, int arg4, int arg5, int arg6, float arg7, int arg8) throws Throwable {
-        int bits7 = Float.floatToRawIntBits(arg7);
+    public static void initialize(Object self, Object filters, int finishPrimaryWithSecondary, int finishSecondaryWithPrimary, int clearTop, int minWidth, int minSmallestWidth, float splitRatio, int layoutDir) throws Throwable {
+        int bits7 = Float.floatToRawIntBits(splitRatio);
         Object o0 = null;
         o0 = "filters";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.window.embedding.SplitRule) self).$init(arg5, arg6, Float.intBitsToFloat(bits7), arg8);
-        ((api.androidx.window.embedding.SplitPairRule) self).finishPrimaryWithSecondary = arg2;
-        ((api.androidx.window.embedding.SplitPairRule) self).finishSecondaryWithPrimary = arg3;
-        ((api.androidx.window.embedding.SplitPairRule) self).clearTop = arg4;
-        arg1 = api.n6.q.d1(arg1);
-        ((api.androidx.window.embedding.SplitPairRule) self).filters = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(filters, o0);
+        ((api.androidx.window.embedding.SplitRule) self).$init(minWidth, minSmallestWidth, Float.intBitsToFloat(bits7), layoutDir);
+        ((api.androidx.window.embedding.SplitPairRule) self).finishPrimaryWithSecondary = finishPrimaryWithSecondary;
+        ((api.androidx.window.embedding.SplitPairRule) self).finishSecondaryWithPrimary = finishSecondaryWithPrimary;
+        ((api.androidx.window.embedding.SplitPairRule) self).clearTop = clearTop;
+        filters = api.n6.q.d1(filters);
+        ((api.androidx.window.embedding.SplitPairRule) self).filters = filters;
         return;
     }
 
@@ -106,7 +106,7 @@ public final class SplitPairRule {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -114,44 +114,44 @@ public final class SplitPairRule {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.window.embedding.SplitPairRule ? 1 : 0);
+                    i1 = (other instanceof api.androidx.window.embedding.SplitPairRule ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     return i2;
                 case 4:
-                    i1 = ((api.androidx.window.embedding.SplitRule) self).$parent$$equals(arg1);
+                    i1 = ((api.androidx.window.embedding.SplitRule) self).$parent$$equals(other);
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
                     o1 = ((api.androidx.window.embedding.SplitPairRule) self).filters;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.window.embedding.SplitPairRule.class);
-                    o3 = ((api.androidx.window.embedding.SplitPairRule) arg1).filters;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    other = bridge.Runtime.cast(other, api.androidx.window.embedding.SplitPairRule.class);
+                    o3 = ((api.androidx.window.embedding.SplitPairRule) other).filters;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o3);
                     if (i1 != 0) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
                     i1 = ((api.androidx.window.embedding.SplitPairRule) self).finishPrimaryWithSecondary;
-                    i3 = ((api.androidx.window.embedding.SplitPairRule) arg1).finishPrimaryWithSecondary;
+                    i3 = ((api.androidx.window.embedding.SplitPairRule) other).finishPrimaryWithSecondary;
                     if (i1 == i3) { block = 10; continue; }
                 case 9:
                     return i2;
                 case 10:
                     i1 = ((api.androidx.window.embedding.SplitPairRule) self).finishSecondaryWithPrimary;
-                    i3 = ((api.androidx.window.embedding.SplitPairRule) arg1).finishSecondaryWithPrimary;
+                    i3 = ((api.androidx.window.embedding.SplitPairRule) other).finishSecondaryWithPrimary;
                     if (i1 == i3) { block = 12; continue; }
                 case 11:
                     return i2;
                 case 12:
                     i1 = ((api.androidx.window.embedding.SplitPairRule) self).clearTop;
-                    iA1 = ((api.androidx.window.embedding.SplitPairRule) arg1).clearTop;
+                    iA1 = ((api.androidx.window.embedding.SplitPairRule) other).clearTop;
                     if (i1 == iA1) { block = 14; continue; }
                 case 13:
                     return i2;
@@ -214,17 +214,17 @@ public final class SplitPairRule {
     }
 
     /** plus$window_release(Landroidx/window/embedding/SplitPairFilter;)Landroidx/window/embedding/SplitPairRule; */
-    public static Object plus$window_release(Object self, Object arg1) throws Throwable {
+    public static Object plus(Object self, Object filter) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0;
         o0 = "filter";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(filter, o0);
         o0 = api.java.util.LinkedHashSet.$allocate();
         ((api.java.util.LinkedHashSet) o0).$init();
         o1 = ((api.androidx.window.embedding.SplitPairRule) self).filters;
         ((api.java.util.Set) o0).addAll(o1);
-        ((api.java.util.Set) o0).add(arg1);
-        arg1 = api.androidx.window.embedding.SplitPairRule.$allocate();
+        ((api.java.util.Set) o0).add(filter);
+        filter = api.androidx.window.embedding.SplitPairRule.$allocate();
         o3 = api.n6.q.d1(o0);
         i4 = ((api.androidx.window.embedding.SplitPairRule) self).finishPrimaryWithSecondary;
         i5 = ((api.androidx.window.embedding.SplitPairRule) self).finishSecondaryWithPrimary;
@@ -233,8 +233,8 @@ public final class SplitPairRule {
         i8 = ((api.androidx.window.embedding.SplitRule) self).getMinSmallestWidth();
         i9 = Float.floatToRawIntBits(((api.androidx.window.embedding.SplitRule) self).getSplitRatio());
         i10 = ((api.androidx.window.embedding.SplitRule) self).getLayoutDirection();
-        o2 = arg1;
+        o2 = filter;
         ((api.androidx.window.embedding.SplitPairRule) o2).$init(o3, i4, i5, i6, i7, i8, Float.intBitsToFloat(i9), i10);
-        return arg1;
+        return filter;
     }
 }

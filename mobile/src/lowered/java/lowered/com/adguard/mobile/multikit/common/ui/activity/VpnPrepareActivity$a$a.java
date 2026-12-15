@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.activity;
 
-/** com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$a$a */
+/** VpnPrepareActivity.kt (com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$a$a) */
 public final class VpnPrepareActivity$a$a {
     /** Landroid/content/Context; */
     public Object e;
@@ -11,7 +11,7 @@ public final class VpnPrepareActivity$a$a {
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$a$a) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class VpnPrepareActivity$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -33,7 +33,7 @@ public final class VpnPrepareActivity$a$a {
             switch (block) {
                 case 0:
                     try {
-                        o0 = api.g5.k.a;
+                        o0 = api.g5.Navigation.a;
                         o1 = ((api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity$a$a) self).e;
                         o2 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity.class;
                         i7 = 28;
@@ -46,7 +46,7 @@ public final class VpnPrepareActivity$a$a {
                         i5 = 0;
                         o5 = null;
                         i6 = 0x50000000;
-                        api.g5.k.x(o0, o1, o2, o3, o4, o5, i6, i7, o8);
+                        api.g5.Navigation.x(o0, o1, o2, o3, o4, o5, i6, i7, o8);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 2; continue;
@@ -57,7 +57,7 @@ public final class VpnPrepareActivity$a$a {
                     o0 = caughtError;
                     o1 = api.com.adguard.mobile.multikit.common.ui.activity.VpnPrepareActivity.n();
                     o2 = "Failed to execute the \'redirectToActivity\' method";
-                    ((api.C3.a) o1).error(o2, o0);
+                    ((api.C3.AsyncLoggerDecorator) o1).error(o2, o0);
                 case 3:
                     return;
             }

@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaSessionCompat$d$a */
+/** MediaSessionCompat.java (android.support.v4.media.session.MediaSessionCompat$d$a) */
 public final class MediaSessionCompat$d$a {
     /** Landroid/support/v4/media/session/MediaSessionCompat$d; */
     public Object c;
@@ -8,7 +8,7 @@ public final class MediaSessionCompat$d$a {
     /** <init>(Landroid/support/v4/media/session/MediaSessionCompat$d;)V */
     public static void initialize(Object self, Object arg1) throws Throwable {
         ((api.android.support.v4.media.session.MediaSessionCompat$d$a) self).c = arg1;
-        ((api.android.support.v4.media.session.b$a) self).$init();
+        ((api.android.support.v4.media.session.IMediaSession$a) self).$init();
         return;
     }
 

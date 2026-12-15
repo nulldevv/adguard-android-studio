@@ -1,14 +1,14 @@
 package lowered.v3;
 
-/** v3.d */
+/** DI.kt (v3.d) */
 public final class d {
     /** Lv3/d; */
     public static Object a;
     /** Lv3/i; */
-    public static Object b;
-    public static String c;
+    public static Object runtimeHolder;
+    public static String rootScopeName;
     /** Ljava/util/HashMap; */
-    public static Object d;
+    public static Object scopes;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -16,14 +16,14 @@ public final class d {
         o0 = api.v3.d.$allocate();
         ((api.v3.d) o0).$init();
         api.v3.d.a = o0;
-        o0 = api.v3.i.$allocate();
-        ((api.v3.i) o0).$init();
-        api.v3.d.b = o0;
+        o0 = api.v3.DIRuntimeHolder.$allocate();
+        ((api.v3.DIRuntimeHolder) o0).$init();
+        api.v3.d.runtimeHolder = o0;
         o0 = "root";
-        api.v3.d.c = o0;
+        api.v3.d.rootScopeName = o0;
         o0 = api.java.util.HashMap.$allocate();
         ((api.java.util.HashMap) o0).$init();
-        api.v3.d.d = o0;
+        api.v3.d.scopes = o0;
         return;
     }
 
@@ -66,111 +66,111 @@ public final class d {
     }
 
     /** b(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object; */
-    public static Object b(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object b(Object self, Object type, Object scopeName) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.v3.d) self).d();
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
+        o0 = ((api.v3.d) self).getRuntime();
         o1 = api.v3.d$a.$allocate();
-        ((api.v3.d$a) o1).$init(arg2, arg1);
-        arg1 = api.v3.j.a(o0, self, o1);
-        return arg1;
+        ((api.v3.d$a) o1).$init(scopeName, type);
+        type = api.v3.DIRuntime$j.a(o0, self, o1);
+        return type;
     }
 
     /** c(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object; */
-    public static Object c(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object c(Object self, Object type, Object scopeName) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.v3.d) self).d();
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
+        o0 = ((api.v3.d) self).getRuntime();
         o1 = api.v3.d$b.$allocate();
-        ((api.v3.d$b) o1).$init(arg2, arg1);
-        arg1 = api.v3.j.a(o0, self, o1);
-        return arg1;
+        ((api.v3.d$b) o1).$init(scopeName, type);
+        type = api.v3.DIRuntime$j.a(o0, self, o1);
+        return type;
     }
 
     /** d()Lv3/h; */
-    public static Object d(Object self) throws Throwable {
+    public static Object getRuntime(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.v3.d.b;
-        o0 = ((api.v3.i) o0).a();
+        o0 = api.v3.d.runtimeHolder;
+        o0 = ((api.v3.DIRuntimeHolder) o0).a();
         return o0;
     }
 
     /** e(Ljava/lang/String;)Lv3/l; */
-    public static Object e(Object self, Object arg1) throws Throwable {
+    public static Object e(Object self, Object scopeName) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.v3.d) self).j(arg1);
-                    o0 = api.v3.d.d;
-                    o1 = ((api.java.util.Map) o0).get(arg1);
+                    scopeName = ((api.v3.d) self).j(scopeName);
+                    o0 = api.v3.d.scopes;
+                    o1 = ((api.java.util.Map) o0).get(scopeName);
                     if (o1 != null) { block = 2; continue; }
                 case 1:
-                    o1 = api.v3.l.$allocate();
+                    o1 = api.v3.DIScope$l.$allocate();
                     o2 = api.java.util.HashMap.$allocate();
                     ((api.java.util.HashMap) o2).$init();
-                    ((api.v3.l) o1).$init(arg1, o2);
-                    ((api.java.util.Map) o0).put(arg1, o1);
+                    ((api.v3.DIScope$l) o1).$init(scopeName, o2);
+                    ((api.java.util.Map) o0).put(scopeName, o1);
                 case 2:
-                    o1 = bridge.Runtime.cast(o1, api.v3.l.class);
+                    o1 = bridge.Runtime.cast(o1, api.v3.DIScope$l.class);
                     return o1;
             }
         }
     }
 
     /** f(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object; */
-    public static Object f(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object f(Object self, Object type, Object scopeName) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.v3.d) self).d();
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
+        o0 = ((api.v3.d) self).getRuntime();
         o1 = api.v3.d$c.$allocate();
-        ((api.v3.d$c) o1).$init(arg2, arg1);
-        arg1 = api.v3.j.a(o0, self, o1);
-        return arg1;
+        ((api.v3.d$c) o1).$init(scopeName, type);
+        type = api.v3.DIRuntime$j.a(o0, self, o1);
+        return type;
     }
 
     /** g(Lv3/g;Ljava/lang/String;ZLkotlin/jvm/functions/Function2;)V */
-    public static void g(Object self, Object arg1, Object arg2, int arg3, Object arg4) throws Throwable {
+    public static void g(Object self, Object requisite, Object scopeName, int overrideExistingDependencies, Object arg4) throws Throwable {
         Object o0 = null;
         o0 = "requisite";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(requisite, o0);
         o0 = "block";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
-        o0 = api.v3.e.$allocate();
-        ((api.v3.e) o0).$init();
-        ((api.kotlin.jvm.functions.Function2) arg4).invoke(o0, arg1);
-        arg1 = ((api.v3.d) self).d();
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
+        o0 = api.v3.DIDependencyBundle.$allocate();
+        ((api.v3.DIDependencyBundle) o0).$init();
+        ((api.kotlin.jvm.functions.Function2) arg4).invoke(o0, requisite);
+        requisite = ((api.v3.d) self).getRuntime();
         arg4 = api.v3.d$d.$allocate();
-        ((api.v3.d$d) arg4).$init(arg2, o0, arg3);
-        api.v3.j.a(arg1, self, arg4);
+        ((api.v3.d$d) arg4).$init(scopeName, o0, overrideExistingDependencies);
+        api.v3.DIRuntime$j.a(requisite, self, arg4);
         return;
     }
 
     /** i(Lv3/h;)V */
-    public static void i(Object self, Object arg1) throws Throwable {
+    public static void i(Object self, Object runtime) throws Throwable {
         Object o0 = null;
         o0 = "runtime";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.v3.d.b;
-        ((api.v3.i) o0).b(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(runtime, o0);
+        o0 = api.v3.d.runtimeHolder;
+        ((api.v3.DIRuntimeHolder) o0).b(runtime);
         return;
     }
 
     /** j(Ljava/lang/String;)Ljava/lang/String; */
-    public static Object j(Object self, Object arg1) throws Throwable {
+    public static Object j(Object self, Object scopeName) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 != null) { block = 2; continue; }
+                    if (scopeName != null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.v3.d.c;
+                    scopeName = api.v3.d.rootScopeName;
                 case 2:
-                    return arg1;
+                    return scopeName;
             }
         }
     }

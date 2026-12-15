@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.LinearLayoutManager */
+/** LinearLayoutManager.java (androidx.recyclerview.widget.LinearLayoutManager) */
 public final class LinearLayoutManager {
     public static final boolean DEBUG = false;
     public static final int HORIZONTAL = 0;

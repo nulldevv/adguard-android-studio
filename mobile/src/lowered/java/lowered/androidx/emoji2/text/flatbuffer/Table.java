@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text.flatbuffer;
 
-/** androidx.emoji2.text.flatbuffer.Table */
+/** Table.java (androidx.emoji2.text.flatbuffer.Table) */
 public final class Table {
     /** Ljava/nio/ByteBuffer; */
     public Object bb;

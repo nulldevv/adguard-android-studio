@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.progressindicator;
 
-/** com.google.android.material.progressindicator.LinearProgressIndicator */
+/** LinearProgressIndicator.java (com.google.android.material.progressindicator.LinearProgressIndicator) */
 public final class LinearProgressIndicator {
     public static final int DEF_STYLE_RES = 0;
     public static final int INDETERMINATE_ANIMATION_TYPE_CONTIGUOUS = 0;

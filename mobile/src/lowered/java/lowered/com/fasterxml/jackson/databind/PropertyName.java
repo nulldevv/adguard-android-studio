@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.PropertyName */
+/** PropertyName.java (com.fasterxml.jackson.databind.PropertyName) */
 public final class PropertyName {
     /** Lcom/fasterxml/jackson/databind/PropertyName; */
     public static Object NO_NAME;

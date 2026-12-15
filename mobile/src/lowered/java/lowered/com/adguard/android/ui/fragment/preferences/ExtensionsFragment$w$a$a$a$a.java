@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a */
+/** ExtensionsFragment.kt (com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a) */
 public final class ExtensionsFragment$w$a$a$a$a {
     /** Ljava/util/Set; */
     public Object e;
@@ -19,7 +19,7 @@ public final class ExtensionsFragment$w$a$a$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a) self).j = arg3;
         ((api.com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a) self).k = arg4;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -27,7 +27,7 @@ public final class ExtensionsFragment$w$a$a$a$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -40,7 +40,7 @@ public final class ExtensionsFragment$w$a$a$a$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a) self).e;
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a) self).i;
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.ExtensionsFragment$w$a$a$a$a) self).j;

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.PackageManagerHelper */
+/** PackageManagerHelper.java (androidx.work.impl.utils.PackageManagerHelper) */
 public final class PackageManagerHelper {
     public static String TAG;
 

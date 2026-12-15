@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d */
+/** AnnoyancesBlockingFragment.kt (com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) */
 public final class AnnoyancesBlockingFragment$d {
     /** Landroid/widget/ImageView; */
     public Object e;
@@ -28,7 +28,7 @@ public final class AnnoyancesBlockingFragment$d {
         ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).m = arg6;
         ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).n = arg7;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -43,8 +43,8 @@ public final class AnnoyancesBlockingFragment$d {
                     i0 = 0;
                     o0 = null;
                     i1 = 1;
-                    o2 = ((api.C5.b) arg1).a();
-                    o2 = bridge.Runtime.cast(o2, api.I2.h$a.class);
+                    o2 = ((api.C5.OptionalHolder) arg1).a();
+                    o2 = bridge.Runtime.cast(o2, api.I2.AnnoyanceBlockingViewModel$a.class);
                     if (o2 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -54,35 +54,35 @@ public final class AnnoyancesBlockingFragment$d {
                 case 3:
                     i4 = api.e.e.b0;
                     ((api.android.widget.ImageView) o3).setImageResource(i4);
-                    o4 = ((api.I2.h$a) o2).h();
-                    api.X4.b.g(o3, o4);
+                    o4 = ((api.I2.AnnoyanceBlockingViewModel$a) o2).h();
+                    api.X4.ViewColorStrategyExtensions.g(o3, o4);
                 case 4:
                     o3 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).i;
                     if (o3 == null) { block = 10; continue; }
                 case 5:
-                    i4 = ((api.I2.h$a) o2).a();
+                    i4 = ((api.I2.AnnoyanceBlockingViewModel$a) o2).a();
                     if (i4 == 0) { block = 9; continue; }
                 case 6:
-                    i4 = ((api.I2.h$a) o2).j();
+                    i4 = ((api.I2.AnnoyanceBlockingViewModel$a) o2).j();
                     if (i4 == 0) { block = 8; continue; }
                 case 7:
                     block = 9; continue;
                 case 8:
-                    api.W4.r.c(o3);
+                    api.W4.VisibilityExtensions.c(o3);
                     block = 10; continue;
                 case 9:
                     i4 = 0;
                     o4 = null;
-                    api.W4.r.b(o3, i0, i1, o4);
+                    api.W4.VisibilityExtensions.b(o3, i0, i1, o4);
                 case 10:
                     o3 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).j;
                     if (o3 == null) { block = 12; continue; }
                 case 11:
                     o4 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).k;
                     o5 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).i;
-                    o6 = ((api.I2.h$a) o2).h();
-                    api.X4.b.h(o3, o6);
-                    i6 = ((api.I2.h$a) o2).a();
+                    o6 = ((api.I2.AnnoyanceBlockingViewModel$a) o2).h();
+                    api.X4.ViewColorStrategyExtensions.h(o3, o6);
+                    i6 = ((api.I2.AnnoyanceBlockingViewModel$a) o2).a();
                     o7 = api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d$a.$allocate();
                     ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d$a) o7).$init(o4, o5, o2);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) o3).w(i6, o7);
@@ -91,13 +91,13 @@ public final class AnnoyancesBlockingFragment$d {
                     o2 = api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment.D(o2);
                     if (o2 == null) { block = 14; continue; }
                 case 13:
-                    ((api.N4.Q) o2).a();
+                    ((api.N4.RecyclerAssistant) o2).a();
                     return;
                 case 14:
-                    o3 = api.h5.a.a;
+                    o3 = api.h5.Animation.a;
                     o2 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).l;
                     ((api.com.adguard.mobile.multikit.common.ui.view.AnimationView) o2).e();
-                    o4 = api.e7.E.a;
+                    o4 = api.e7.Unit.a;
                     o4 = new api.android.view.View[i1];
                     ((Object[]) o4)[i0] = o2;
                     o2 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).m;
@@ -115,12 +115,12 @@ public final class AnnoyancesBlockingFragment$d {
                     o7 = null;
                     i8 = 0;
                     o8 = null;
-                    api.h5.a.r(o3, o4, i5, o6, i7, o8, i9, o10);
+                    api.h5.Animation.r(o3, o4, i5, o6, i7, o8, i9, o10);
                     o0 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).k;
                     o1 = ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).m;
                     o2 = "$recyclerView";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
-                    api.kotlin.jvm.internal.p.d(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1);
                     arg1 = api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment.H(o0, o1, arg1);
                     api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment.G(o0, arg1);
                     return;
@@ -130,9 +130,9 @@ public final class AnnoyancesBlockingFragment$d {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.C5.b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.C5.OptionalHolder.class);
         ((api.com.adguard.android.ui.fragment.protection.AnnoyancesBlockingFragment$d) self).a(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

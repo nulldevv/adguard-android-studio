@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.SimpleObjectIdResolver */
+/** SimpleObjectIdResolver.java (com.fasterxml.jackson.annotation.SimpleObjectIdResolver) */
 public final class SimpleObjectIdResolver {
     /** Ljava/util/Map; */
     public Object _items;

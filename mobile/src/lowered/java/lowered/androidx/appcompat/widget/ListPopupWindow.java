@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ListPopupWindow */
+/** ListPopupWindow.java (androidx.appcompat.widget.ListPopupWindow) */
 public final class ListPopupWindow {
     public static final boolean DEBUG = false;
     public static final int EXPAND_LIST_TIMEOUT = 250;
@@ -290,7 +290,7 @@ public final class ListPopupWindow {
                     ((api.java.lang.StringBuilder) o0).append(i5);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o5 = "ListPopupWindow";
-                    api.io.sentry.android.core.w0.d(o5, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o5, o0);
                     block = 11; continue;
                 case 9:
                     ((api.android.view.ViewGroup) o7).addView(o5, o0);
@@ -1609,7 +1609,7 @@ public final class ListPopupWindow {
                     o0 = caughtError;
                     o1 = "ListPopupWindow";
                     o2 = "Could not invoke setEpicenterBounds on PopupWindow";
-                    api.io.sentry.android.core.w0.e(o1, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                     block = 55; continue;
                 case 54:
                     o0 = ((api.androidx.appcompat.widget.ListPopupWindow) self).mPopup;

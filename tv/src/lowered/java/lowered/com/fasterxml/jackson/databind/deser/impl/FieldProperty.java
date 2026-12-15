@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.FieldProperty */
+/** FieldProperty.java (com.fasterxml.jackson.databind.deser.impl.FieldProperty) */
 public final class FieldProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/introspect/AnnotatedField; */

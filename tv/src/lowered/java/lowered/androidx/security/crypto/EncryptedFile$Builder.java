@@ -1,6 +1,6 @@
 package lowered.androidx.security.crypto;
 
-/** androidx.security.crypto.EncryptedFile$Builder */
+/** EncryptedFile.java (androidx.security.crypto.EncryptedFile$Builder) */
 public final class EncryptedFile$Builder {
     /** Ljava/lang/Object; */
     public static Object sLock;
@@ -64,16 +64,16 @@ public final class EncryptedFile$Builder {
         for (;;) {
             switch (block) {
                 case 0:
-                    api.l5.d.b();
-                    o0 = api.e5.a$b.$allocate();
-                    ((api.e5.a$b) o0).$init();
+                    api.l5.StreamingAeadConfig.b();
+                    o0 = api.e5.AndroidKeysetManager$b.$allocate();
+                    ((api.e5.AndroidKeysetManager$b) o0).$init();
                     o1 = ((api.androidx.security.crypto.EncryptedFile$Builder) self).mFileEncryptionScheme;
                     o1 = ((api.androidx.security.crypto.EncryptedFile$FileEncryptionScheme) o1).getKeyTemplate();
-                    o0 = ((api.e5.a$b) o0).l(o1);
+                    o0 = ((api.e5.AndroidKeysetManager$b) o0).l(o1);
                     o1 = ((api.androidx.security.crypto.EncryptedFile$Builder) self).mContext;
                     o2 = ((api.androidx.security.crypto.EncryptedFile$Builder) self).mKeysetAlias;
                     o3 = ((api.androidx.security.crypto.EncryptedFile$Builder) self).mKeysetPrefName;
-                    o0 = ((api.e5.a$b) o0).n(o1, o2, o3);
+                    o0 = ((api.e5.AndroidKeysetManager$b) o0).n(o1, o2, o3);
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "android-keystore://";
@@ -81,22 +81,22 @@ public final class EncryptedFile$Builder {
                     o2 = ((api.androidx.security.crypto.EncryptedFile$Builder) self).mMasterKeyAlias;
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    o0 = ((api.e5.a$b) o0).m(o1);
+                    o0 = ((api.e5.AndroidKeysetManager$b) o0).m(o1);
                     o1 = api.androidx.security.crypto.EncryptedFile$Builder.sLock;
                     bridge.Runtime.lock(o1);
                 case 1:
                     try {
-                        o0 = ((api.e5.a$b) o0).f();
+                        o0 = ((api.e5.AndroidKeysetManager$b) o0).f();
                         bridge.Runtime.unlock(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 2:
-                    o0 = ((api.e5.a) o0).d();
-                    o1 = api.X4.z.class;
-                    o0 = ((api.X4.n) o0).k(o1);
-                    o0 = bridge.Runtime.cast(o0, api.X4.z.class);
+                    o0 = ((api.e5.AndroidKeysetManager) o0).d();
+                    o1 = api.X4.StreamingAead.class;
+                    o0 = ((api.X4.KeysetHandle) o0).k(o1);
+                    o0 = bridge.Runtime.cast(o0, api.X4.StreamingAead.class);
                     o1 = api.androidx.security.crypto.EncryptedFile.$allocate();
                     o2 = ((api.androidx.security.crypto.EncryptedFile$Builder) self).mFile;
                     o3 = ((api.androidx.security.crypto.EncryptedFile$Builder) self).mKeysetAlias;

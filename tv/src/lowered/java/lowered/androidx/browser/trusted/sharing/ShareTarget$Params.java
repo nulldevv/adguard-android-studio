@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted.sharing;
 
-/** androidx.browser.trusted.sharing.ShareTarget$Params */
+/** ShareTarget.java (androidx.browser.trusted.sharing.ShareTarget$Params) */
 public final class ShareTarget$Params {
     public static final String KEY_FILES = "androidx.browser.trusted.sharing.KEY_FILES";
     public static final String KEY_TEXT = "androidx.browser.trusted.sharing.KEY_TEXT";

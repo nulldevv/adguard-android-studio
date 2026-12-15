@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view;
 
-/** com.adguard.mobile.multikit.common.ui.view.ConstructSwitch */
+/** ConstructSwitch.kt (com.adguard.mobile.multikit.common.ui.view.ConstructSwitch) */
 public final class ConstructSwitch {
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
@@ -8,7 +8,7 @@ public final class ConstructSwitch {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -22,17 +22,17 @@ public final class ConstructSwitch {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.com.google.android.material.switchmaterial.SwitchMaterial) self).$init(arg1, arg2, arg3);
-        arg1 = api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$a.$allocate();
-        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$a) arg1).$init();
-        ((api.android.view.View) self).setOnTouchListener(arg1);
-        arg1 = api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$b.$allocate();
-        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$b) arg1).$init();
-        ((api.android.view.View) self).setOnLongClickListener(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.com.google.android.material.switchmaterial.SwitchMaterial) self).$init(context, attrs, defStyleAttr);
+        context = api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$a.$allocate();
+        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$a) context).$init();
+        ((api.android.view.View) self).setOnTouchListener(context);
+        context = api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$b.$allocate();
+        ((api.com.adguard.mobile.multikit.common.ui.view.ConstructSwitch$b) context).$init();
+        ((api.android.view.View) self).setOnLongClickListener(context);
         return;
     }
 
@@ -61,18 +61,18 @@ public final class ConstructSwitch {
     }
 
     /** dispatchRestoreInstanceState(Landroid/util/SparseArray;)V */
-    public static void dispatchRestoreInstanceState(Object self, Object arg1) throws Throwable {
+    public static void dispatchRestoreInstanceState(Object self, Object container) throws Throwable {
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 2; continue; }
+                    if (container == null) { block = 2; continue; }
                 case 1:
                     i0 = ((api.android.view.View) self).getId();
-                    ((api.android.util.SparseArray) arg1).remove(i0);
+                    ((api.android.util.SparseArray) container).remove(i0);
                 case 2:
-                    ((api.android.view.View) self).$parent$dispatchRestoreInstanceState(arg1);
+                    ((api.android.view.View) self).$parent$dispatchRestoreInstanceState(container);
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.AmbiguousColumnResolver$Solution$Companion */
+/** AmbiguousColumnResolver.kt (androidx.room.AmbiguousColumnResolver$Solution$Companion) */
 public final class AmbiguousColumnResolver$Solution$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class AmbiguousColumnResolver$Solution$Companion {
     }
 
     /** build(Ljava/util/List;)Landroidx/room/AmbiguousColumnResolver$Solution; */
-    public static Object build(Object self, Object arg1) throws Throwable {
+    public static Object build(Object self, Object matches) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o5 = null, o6 = null, o8 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         int block = 0;
@@ -24,8 +24,8 @@ public final class AmbiguousColumnResolver$Solution$Companion {
             switch (block) {
                 case 0:
                     o0 = "matches";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.java.lang.Iterable) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.g(matches, o0);
+                    o0 = ((api.java.lang.Iterable) matches).iterator();
                     i1 = 0;
                     o1 = null;
                     i2 = i1;
@@ -37,9 +37,9 @@ public final class AmbiguousColumnResolver$Solution$Companion {
                     o3 = ((api.java.util.Iterator) o0).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.room.AmbiguousColumnResolver$Match.class);
                     o5 = ((api.androidx.room.AmbiguousColumnResolver$Match) o3).getResultRange();
-                    i5 = ((api.z7.f) o5).c();
+                    i5 = ((api.z7.Progressions$f) o5).getLast();
                     o6 = ((api.androidx.room.AmbiguousColumnResolver$Match) o3).getResultRange();
-                    i6 = ((api.z7.f) o6).b();
+                    i6 = ((api.z7.Progressions$f) o6).getFirst();
                     i5 = i5 - i6;
                     i5 = i5 + i4;
                     o3 = ((api.androidx.room.AmbiguousColumnResolver$Match) o3).getResultIndices();
@@ -48,14 +48,14 @@ public final class AmbiguousColumnResolver$Solution$Companion {
                     i2 = i2 + i5;
                     block = 1; continue;
                 case 3:
-                    o0 = ((api.java.lang.Iterable) arg1).iterator();
+                    o0 = ((api.java.lang.Iterable) matches).iterator();
                     i3 = ((api.java.util.Iterator) o0).hasNext();
                     if (i3 == 0) { block = 28; continue; }
                 case 4:
                     o3 = ((api.java.util.Iterator) o0).next();
                     o3 = bridge.Runtime.cast(o3, api.androidx.room.AmbiguousColumnResolver$Match.class);
                     o3 = ((api.androidx.room.AmbiguousColumnResolver$Match) o3).getResultRange();
-                    i3 = ((api.z7.f) o3).b();
+                    i3 = ((api.z7.Progressions$f) o3).getFirst();
                 case 5:
                     i5 = ((api.java.util.Iterator) o0).hasNext();
                     if (i5 == 0) { block = 8; continue; }
@@ -63,20 +63,20 @@ public final class AmbiguousColumnResolver$Solution$Companion {
                     o5 = ((api.java.util.Iterator) o0).next();
                     o5 = bridge.Runtime.cast(o5, api.androidx.room.AmbiguousColumnResolver$Match.class);
                     o5 = ((api.androidx.room.AmbiguousColumnResolver$Match) o5).getResultRange();
-                    i5 = ((api.z7.f) o5).b();
+                    i5 = ((api.z7.Progressions$f) o5).getFirst();
                     if (i3 <= i5) { block = 5; continue; }
                 case 7:
                     i3 = i5;
                     block = 5; continue;
                 case 8:
-                    o0 = ((api.java.lang.Iterable) arg1).iterator();
+                    o0 = ((api.java.lang.Iterable) matches).iterator();
                     i5 = ((api.java.util.Iterator) o0).hasNext();
                     if (i5 == 0) { block = 27; continue; }
                 case 9:
                     o5 = ((api.java.util.Iterator) o0).next();
                     o5 = bridge.Runtime.cast(o5, api.androidx.room.AmbiguousColumnResolver$Match.class);
                     o5 = ((api.androidx.room.AmbiguousColumnResolver$Match) o5).getResultRange();
-                    i5 = ((api.z7.f) o5).c();
+                    i5 = ((api.z7.Progressions$f) o5).getLast();
                 case 10:
                     i6 = ((api.java.util.Iterator) o0).hasNext();
                     if (i6 == 0) { block = 13; continue; }
@@ -84,14 +84,14 @@ public final class AmbiguousColumnResolver$Solution$Companion {
                     o6 = ((api.java.util.Iterator) o0).next();
                     o6 = bridge.Runtime.cast(o6, api.androidx.room.AmbiguousColumnResolver$Match.class);
                     o6 = ((api.androidx.room.AmbiguousColumnResolver$Match) o6).getResultRange();
-                    i6 = ((api.z7.f) o6).c();
+                    i6 = ((api.z7.Progressions$f) o6).getLast();
                     if (i5 >= i6) { block = 10; continue; }
                 case 12:
                     i5 = i6;
                     block = 10; continue;
                 case 13:
-                    o0 = api.z7.h.$allocate();
-                    ((api.z7.h) o0).$init(i3, i5);
+                    o0 = api.z7.PrimitiveRanges$h.$allocate();
+                    ((api.z7.PrimitiveRanges$h) o0).$init(i3, i5);
                     i3 = (o0 instanceof api.java.util.Collection ? 1 : 0);
                     if (i3 == 0) { block = 16; continue; }
                 case 14:
@@ -109,9 +109,9 @@ public final class AmbiguousColumnResolver$Solution$Companion {
                     if (i5 == 0) { block = 25; continue; }
                 case 18:
                     o5 = o0;
-                    o5 = bridge.Runtime.cast(o5, api.f7.I.class);
-                    i5 = ((api.f7.I) o5).nextInt();
-                    o6 = ((api.java.lang.Iterable) arg1).iterator();
+                    o5 = bridge.Runtime.cast(o5, api.f7.PrimitiveIterators$I.class);
+                    i5 = ((api.f7.PrimitiveIterators$I) o5).nextInt();
+                    o6 = ((api.java.lang.Iterable) matches).iterator();
                     i7 = i1;
                 case 19:
                     i8 = ((api.java.util.Iterator) o6).hasNext();
@@ -120,7 +120,7 @@ public final class AmbiguousColumnResolver$Solution$Companion {
                     o8 = ((api.java.util.Iterator) o6).next();
                     o8 = bridge.Runtime.cast(o8, api.androidx.room.AmbiguousColumnResolver$Match.class);
                     o8 = ((api.androidx.room.AmbiguousColumnResolver$Match) o8).getResultRange();
-                    i8 = ((api.z7.h) o8).h(i5);
+                    i8 = ((api.z7.PrimitiveRanges$h) o8).h(i5);
                     if (i8 == 0) { block = 22; continue; }
                 case 21:
                     i7 = i7 + 1;
@@ -136,16 +136,16 @@ public final class AmbiguousColumnResolver$Solution$Companion {
                     i1 = i3;
                 case 26:
                     o0 = api.androidx.room.AmbiguousColumnResolver$Solution.$allocate();
-                    ((api.androidx.room.AmbiguousColumnResolver$Solution) o0).$init(arg1, i2, i1);
+                    ((api.androidx.room.AmbiguousColumnResolver$Solution) o0).$init(matches, i2, i1);
                     return o0;
                 case 27:
-                    arg1 = api.java.util.NoSuchElementException.$allocate();
-                    ((api.java.util.NoSuchElementException) arg1).$init();
-                    throw (Throwable) arg1;
+                    matches = api.java.util.NoSuchElementException.$allocate();
+                    ((api.java.util.NoSuchElementException) matches).$init();
+                    throw (Throwable) matches;
                 case 28:
-                    arg1 = api.java.util.NoSuchElementException.$allocate();
-                    ((api.java.util.NoSuchElementException) arg1).$init();
-                    throw (Throwable) arg1;
+                    matches = api.java.util.NoSuchElementException.$allocate();
+                    ((api.java.util.NoSuchElementException) matches).$init();
+                    throw (Throwable) matches;
             }
         }
     }

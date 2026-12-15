@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.LinearLayoutCompat$InspectionCompanion */
+/** LinearLayoutCompat$InspectionCompanion.java (androidx.appcompat.widget.LinearLayoutCompat$InspectionCompanion) */
 public final class LinearLayoutCompat$InspectionCompanion {
     public int mBaselineAlignedChildIndexId;
     public int mBaselineAlignedId;

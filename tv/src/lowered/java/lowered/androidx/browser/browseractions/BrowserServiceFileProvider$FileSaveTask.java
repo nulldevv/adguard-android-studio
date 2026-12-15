@@ -1,6 +1,6 @@
 package lowered.androidx.browser.browseractions;
 
-/** androidx.browser.browseractions.BrowserServiceFileProvider$FileSaveTask */
+/** BrowserServiceFileProvider.java (androidx.browser.browseractions.BrowserServiceFileProvider$FileSaveTask) */
 public final class BrowserServiceFileProvider$FileSaveTask {
     /** Landroid/content/Context; */
     public Object mAppContext;

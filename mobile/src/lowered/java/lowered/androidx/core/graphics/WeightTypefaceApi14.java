@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.WeightTypefaceApi14 */
+/** WeightTypefaceApi14.java (androidx.core.graphics.WeightTypefaceApi14) */
 public final class WeightTypefaceApi14 {
     public static final String NATIVE_INSTANCE_FIELD = "native_instance";
     public static final String TAG = "WeightTypeface";
@@ -37,7 +37,7 @@ public final class WeightTypefaceApi14 {
                     o1 = ((api.java.lang.Object) o0).$getClass();
                     o1 = ((api.java.lang.Class) o1).getName();
                     o2 = "WeightTypeface";
-                    api.io.sentry.android.core.w0.e(o2, o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o1, o0);
                     i0 = 0;
                     o0 = null;
                 case 3:

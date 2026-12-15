@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AlertController$AlertParams */
+/** AlertController.java (androidx.appcompat.app.AlertController$AlertParams) */
 public final class AlertController$AlertParams {
     /** Landroid/widget/ListAdapter; */
     public Object mAdapter;

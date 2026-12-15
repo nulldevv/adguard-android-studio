@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.DatePeriod */
+/** DateTimePeriod.kt (kotlinx.datetime.DatePeriod) */
 public final class DatePeriod {
     /** Lkotlinx/datetime/DatePeriod$Companion; */
     public static Object Companion;
@@ -20,21 +20,21 @@ public final class DatePeriod {
     }
 
     /** <init>(II)V */
-    public static void initialize(Object self, int arg1, int arg2) throws Throwable {
+    public static void initialize(Object self, int totalMonths, int days) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         i0 = 0;
         o0 = null;
         ((api.kotlinx.datetime.DateTimePeriod) self).$init(o0);
-        ((api.kotlinx.datetime.DatePeriod) self).totalMonths = arg1;
-        ((api.kotlinx.datetime.DatePeriod) self).days = arg2;
+        ((api.kotlinx.datetime.DatePeriod) self).totalMonths = totalMonths;
+        ((api.kotlinx.datetime.DatePeriod) self).days = days;
         return;
     }
 
     /** <init>(III)V */
-    public static void initialize$2(Object self, int arg1, int arg2, int arg3) throws Throwable {
-        arg1 = api.kotlinx.datetime.DateTimePeriodKt.access$totalMonths(arg1, arg2);
-        ((api.kotlinx.datetime.DatePeriod) self).$init(arg1, arg3);
+    public static void initialize$2(Object self, int years, int months, int days) throws Throwable {
+        years = api.kotlinx.datetime.DateTimePeriodKt.access$totalMonths(years, months);
+        ((api.kotlinx.datetime.DatePeriod) self).$init(years, days);
         return;
     }
 
@@ -113,14 +113,14 @@ public final class DatePeriod {
     }
 
     /** getTotalMonths$kotlinx_datetime()I */
-    public static int getTotalMonths$kotlinx_datetime(Object self) throws Throwable {
+    public static int getTotalMonths(Object self) throws Throwable {
         int i0 = 0;
         i0 = ((api.kotlinx.datetime.DatePeriod) self).totalMonths;
         return i0;
     }
 
     /** getTotalNanoseconds$kotlinx_datetime()J */
-    public static long getTotalNanoseconds$kotlinx_datetime(Object self) throws Throwable {
+    public static long getTotalNanoseconds(Object self) throws Throwable {
         long l0 = 0L;
         l0 = 0L;
         return l0;

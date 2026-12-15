@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.viewmodel.browser;
 
-/** com.adguard.android.ui.viewmodel.browser.BrowserViewModel$o */
+/** BrowserViewModel.kt (com.adguard.android.ui.viewmodel.browser.BrowserViewModel$o) */
 public final class BrowserViewModel$o {
     public String e;
     /** Lcom/adguard/android/ui/viewmodel/browser/BrowserViewModel; */
@@ -13,7 +13,7 @@ public final class BrowserViewModel$o {
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$o) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class BrowserViewModel$o {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$o) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -43,7 +43,7 @@ public final class BrowserViewModel$o {
                     o1 = " and provide opened tabs\' received";
                     ((api.java.lang.StringBuilder) o2).append(o1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$o) self).i;
                     o0 = api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.p(o0);
                     o1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$o) self).e;
@@ -63,12 +63,12 @@ public final class BrowserViewModel$o {
                     if (i4 == 0) { block = 9; continue; }
                 case 5:
                     o4 = ((api.java.util.Iterator) o0).next();
-                    o4 = bridge.Runtime.cast(o4, api.s1.d.class);
-                    i5 = ((api.s1.d) o4).f();
+                    o4 = bridge.Runtime.cast(o4, api.s1.Tab.class);
+                    i5 = ((api.s1.Tab) o4).getPendingDelete();
                     if (i5 != 0) { block = 4; continue; }
                 case 6:
-                    o4 = ((api.s1.d) o4).g();
-                    i4 = api.kotlin.jvm.internal.p.b(o4, o1);
+                    o4 = ((api.s1.Tab) o4).getSessionId();
+                    i4 = api.kotlin.jvm.internal.Intrinsics.b(o4, o1);
                     if (i4 != 0) { block = 4; continue; }
                 case 7:
                     i2 = i2 + 1;
@@ -97,7 +97,7 @@ public final class BrowserViewModel$o {
                     o1 = " and provide opened tabs\' processed";
                     ((api.java.lang.StringBuilder) o2).append(o1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.AccessPattern */
+/** AccessPattern.java (com.fasterxml.jackson.databind.util.AccessPattern) */
 public final class AccessPattern {
     /** [Lcom/fasterxml/jackson/databind/util/AccessPattern; */
     public static Object[] $VALUES;

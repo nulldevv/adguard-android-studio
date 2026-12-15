@@ -1,0 +1,31 @@
+package com.adguard.android.ui.fragment.preferences.network.https;
+
+import com.adguard.android.management.https.HttpsFilteringMode;
+
+/** HttpsExclusionsFragment.kt */
+@kotlin.Metadata(
+    k = 3,
+    mv = {1, 9, 0},
+    xi = 48
+)
+public final class HttpsExclusionsFragment$q$c {
+    private HttpsExclusionsFragment$q$c() {}
+
+    public static final int[] a;
+
+    static {
+        int[] caseByOrdinal = new int[HttpsFilteringMode.values().length];
+
+        try {
+            caseByOrdinal[HttpsFilteringMode.AllExceptDomainsFromList.ordinal()] = 1;
+        } catch (NoSuchFieldError noSuchFieldError) {
+        }
+
+        try {
+            caseByOrdinal[HttpsFilteringMode.OnlyDomainsFromList.ordinal()] = 2;
+        } catch (NoSuchFieldError noSuchFieldError2) {
+        }
+
+        a = caseByOrdinal;
+    }
+}

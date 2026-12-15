@@ -1,6 +1,6 @@
 package lowered.com.squareup.wire;
 
-/** com.squareup.wire.AndroidMessage */
+/** AndroidMessage.kt (com.squareup.wire.AndroidMessage) */
 public final class AndroidMessage {
     /** Lcom/squareup/wire/AndroidMessage$a; */
     public static Object e;
@@ -27,12 +27,12 @@ public final class AndroidMessage {
     }
 
     /** writeToParcel(Landroid/os/Parcel;I)V */
-    public static void writeToParcel(Object self, Object arg1, int arg2) throws Throwable {
+    public static void writeToParcel(Object self, Object dest, int flags) throws Throwable {
         Object oA2 = null;
         oA2 = "dest";
-        api.kotlin.jvm.internal.p.g(arg1, oA2);
-        oA2 = ((api.com.squareup.wire.m) self).encode();
-        ((api.android.os.Parcel) arg1).writeByteArray(oA2);
+        api.kotlin.jvm.internal.Intrinsics.g(dest, oA2);
+        oA2 = ((api.com.squareup.wire.Message) self).encode();
+        ((api.android.os.Parcel) dest).writeByteArray(oA2);
         return;
     }
 }

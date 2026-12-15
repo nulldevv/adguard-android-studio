@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomOpenHelper$Companion */
+/** RoomOpenHelper.kt (androidx.room.RoomOpenHelper$Companion) */
 public final class RoomOpenHelper$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class RoomOpenHelper$Companion {
     }
 
     /** hasEmptySchema$room_runtime_release(Landroidx/sqlite/db/SupportSQLiteDatabase;)Z */
-    public static int hasEmptySchema$room_runtime_release(Object self, Object arg1) throws Throwable {
+    public static int hasEmptySchema(Object self, Object db) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         Throwable caughtError = null;
@@ -25,12 +25,12 @@ public final class RoomOpenHelper$Companion {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(db, o0);
                     o0 = "SELECT count(*) FROM sqlite_master WHERE name != \'android_metadata\'";
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).query$2(o0);
+                    db = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).query$2(o0);
                 case 1:
                     try {
-                        i0 = ((api.android.database.Cursor) arg1).moveToFirst();
+                        i0 = ((api.android.database.Cursor) db).moveToFirst();
                         i1 = 0;
                         o1 = null;
                         if (i0 == 0) { block = 6; continue; }
@@ -40,7 +40,7 @@ public final class RoomOpenHelper$Companion {
                     }
                 case 2:
                     try {
-                        i0 = ((api.android.database.Cursor) arg1).getInt(i1);
+                        i0 = ((api.android.database.Cursor) db).getInt(i1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -56,7 +56,7 @@ public final class RoomOpenHelper$Companion {
                 case 6:
                     i0 = 0;
                     o0 = null;
-                    api.y6.c.a(arg1, o0);
+                    api.y6.Closeable.a(db, o0);
                     return i1;
                 case 7:
                     try {
@@ -67,14 +67,14 @@ public final class RoomOpenHelper$Companion {
                     }
                 case 8:
                     o1 = caughtError;
-                    api.y6.c.a(arg1, o0);
+                    api.y6.Closeable.a(db, o0);
                     throw (Throwable) o1;
             }
         }
     }
 
     /** hasRoomMasterTable$room_runtime_release(Landroidx/sqlite/db/SupportSQLiteDatabase;)Z */
-    public static int hasRoomMasterTable$room_runtime_release(Object self, Object arg1) throws Throwable {
+    public static int hasRoomMasterTable(Object self, Object db) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         Throwable caughtError = null;
@@ -83,12 +83,12 @@ public final class RoomOpenHelper$Companion {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(db, o0);
                     o0 = "SELECT 1 FROM sqlite_master WHERE type = \'table\' AND name=\'room_master_table\'";
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).query$2(o0);
+                    db = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).query$2(o0);
                 case 1:
                     try {
-                        i0 = ((api.android.database.Cursor) arg1).moveToFirst();
+                        i0 = ((api.android.database.Cursor) db).moveToFirst();
                         i1 = 0;
                         o1 = null;
                         if (i0 == 0) { block = 6; continue; }
@@ -98,7 +98,7 @@ public final class RoomOpenHelper$Companion {
                     }
                 case 2:
                     try {
-                        i0 = ((api.android.database.Cursor) arg1).getInt(i1);
+                        i0 = ((api.android.database.Cursor) db).getInt(i1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -114,7 +114,7 @@ public final class RoomOpenHelper$Companion {
                 case 6:
                     i0 = 0;
                     o0 = null;
-                    api.y6.c.a(arg1, o0);
+                    api.y6.Closeable.a(db, o0);
                     return i1;
                 case 7:
                     try {
@@ -125,7 +125,7 @@ public final class RoomOpenHelper$Companion {
                     }
                 case 8:
                     o1 = caughtError;
-                    api.y6.c.a(arg1, o0);
+                    api.y6.Closeable.a(db, o0);
                     throw (Throwable) o1;
             }
         }

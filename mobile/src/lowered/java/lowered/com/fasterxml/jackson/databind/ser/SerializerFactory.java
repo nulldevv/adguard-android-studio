@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.SerializerFactory */
+/** SerializerFactory.java (com.fasterxml.jackson.databind.ser.SerializerFactory) */
 public abstract class SerializerFactory {
 
     /** createKeySerializer(Lcom/fasterxml/jackson/databind/SerializationConfig;Lcom/fasterxml/jackson/databind/JavaType;Lcom/fasterxml/jackson/databind/JsonSerializer;)Lcom/fasterxml/jackson/databind/JsonSerializer; */

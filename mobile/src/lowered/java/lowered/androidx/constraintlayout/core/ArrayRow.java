@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core;
 
-/** androidx.constraintlayout.core.ArrayRow */
+/** ArrayRow.java (androidx.constraintlayout.core.ArrayRow) */
 public final class ArrayRow {
     public static boolean DEBUG;
     public static boolean FULL_NEW_CHECK;

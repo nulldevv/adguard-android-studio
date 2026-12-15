@@ -1,16 +1,16 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.tv;
 
-/** com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout */
+/** TvFocusDistributingLayout.kt (com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) */
 public final class TvFocusDistributingLayout {
     /** Ls4/j; */
-    public Object e;
+    public Object tabFocusHandler;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -26,11 +26,11 @@ public final class TvFocusDistributingLayout {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.android.widget.LinearLayout) self).$init(arg1, arg2, arg3, arg4);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.android.widget.LinearLayout) self).$init(context, attrs, defStyleAttr, defStyleRes);
         return;
     }
 
@@ -69,52 +69,52 @@ public final class TvFocusDistributingLayout {
     /** getTabFocusHandler()Ls4/j; */
     public static Object getTabFocusHandler(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).e;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).tabFocusHandler;
         return o0;
     }
 
     /** requestFocus(ILandroid/graphics/Rect;)Z */
-    public static int requestFocus(Object self, int arg1, Object arg2) throws Throwable {
+    public static int requestFocus(Object self, int direction, Object previouslyFocusedRect) throws Throwable {
         Object oA1 = null;
         int iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).e;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).tabFocusHandler;
                     if (oA1 == null) { block = 9; continue; }
                 case 1:
-                    arg1 = ((api.s4.j) oA1).c();
-                    if (arg1 != 0) { block = 9; continue; }
+                    direction = ((api.s4.TvTabFocusHandler) oA1).getHasFocus();
+                    if (direction != 0) { block = 9; continue; }
                 case 2:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).e;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).tabFocusHandler;
                     iA2 = 1;
                     if (oA1 != null) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
-                    ((api.s4.j) oA1).k(iA2);
+                    ((api.s4.TvTabFocusHandler) oA1).setHasFocus(iA2);
                 case 5:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).e;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).tabFocusHandler;
                     if (oA1 == null) { block = 8; continue; }
                 case 6:
-                    oA1 = ((api.s4.j) oA1).d();
+                    oA1 = ((api.s4.TvTabFocusHandler) oA1).getSelectedDestination();
                     if (oA1 == null) { block = 8; continue; }
                 case 7:
                     ((api.android.view.View) oA1).requestFocus();
                 case 8:
                     return iA2;
                 case 9:
-                    arg1 = 0;
+                    direction = 0;
                     oA1 = null;
-                    return arg1;
+                    return direction;
             }
         }
     }
 
     /** setTabFocusHandler(Ls4/j;)V */
     public static void setTabFocusHandler(Object self, Object arg1) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).e = arg1;
+        ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvFocusDistributingLayout) self).tabFocusHandler = arg1;
         return;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.core.net;
 
-/** androidx.core.net.TrafficStatsCompat */
+/** TrafficStatsCompat.java (androidx.core.net.TrafficStatsCompat) */
 public final class TrafficStatsCompat {
 
     /** <init>()V */

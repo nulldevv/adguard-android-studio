@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.search;
 
-/** com.google.android.material.search.SearchViewAnimationHelper */
+/** SearchViewAnimationHelper.java (com.google.android.material.search.SearchViewAnimationHelper) */
 public final class SearchViewAnimationHelper {
     public static final float CONTENT_FROM_SCALE = 0x1.e666660000000p-1f;
     public static final long HIDE_CLEAR_BUTTON_ALPHA_DURATION_MS = 42L;

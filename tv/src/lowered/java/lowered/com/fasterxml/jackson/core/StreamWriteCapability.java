@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.StreamWriteCapability */
+/** StreamWriteCapability.java (com.fasterxml.jackson.core.StreamWriteCapability) */
 public final class StreamWriteCapability {
     /** [Lcom/fasterxml/jackson/core/StreamWriteCapability; */
     public static Object[] $VALUES;

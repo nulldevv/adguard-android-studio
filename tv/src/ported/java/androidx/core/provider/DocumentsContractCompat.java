@@ -26,7 +26,7 @@ public final class DocumentsContractCompat {
         return androidx.core.provider.DocumentsContractCompat$DocumentsContractApi21Impl.buildTreeDocumentUri(text, text2);
     }
 
-    public static android.net.Uri createDocument(android.content.ContentResolver contentResolver, android.net.Uri uri, String text, String text2) {
+    public static android.net.Uri createDocument(android.content.ContentResolver contentResolver, android.net.Uri uri, String text, String text2) throws java.io.FileNotFoundException {
         return androidx.core.provider.DocumentsContractCompat$DocumentsContractApi21Impl.createDocument(contentResolver, uri, text, text2);
     }
 
@@ -46,11 +46,11 @@ public final class DocumentsContractCompat {
         return androidx.core.provider.DocumentsContractCompat$DocumentsContractApi24Impl.isTreeUri(uri);
     }
 
-    public static boolean removeDocument(android.content.ContentResolver contentResolver, android.net.Uri uri, android.net.Uri uri2) {
+    public static boolean removeDocument(android.content.ContentResolver contentResolver, android.net.Uri uri, android.net.Uri uri2) throws java.io.FileNotFoundException {
         return androidx.core.provider.DocumentsContractCompat$DocumentsContractApi24Impl.removeDocument(contentResolver, uri, uri2);
     }
 
-    public static android.net.Uri renameDocument(android.content.ContentResolver contentResolver, android.net.Uri uri, String text) {
+    public static android.net.Uri renameDocument(android.content.ContentResolver contentResolver, android.net.Uri uri, String text) throws java.io.FileNotFoundException {
         return androidx.core.provider.DocumentsContractCompat$DocumentsContractApi21Impl.renameDocument(contentResolver, uri, text);
     }
 }

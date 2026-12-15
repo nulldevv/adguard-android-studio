@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.CursorUtil */
+/** CursorUtil.kt (androidx.room.util.CursorUtil) */
 public final class CursorUtil {
 
     /** copyAndClose(Landroid/database/Cursor;)Landroid/database/Cursor; */
@@ -14,7 +14,7 @@ public final class CursorUtil {
             switch (block) {
                 case 0:
                     o0 = "c";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                 case 1:
                     try {
                         o0 = api.android.database.MatrixCursor.$allocate();
@@ -173,7 +173,7 @@ public final class CursorUtil {
                 case 19:
                     block = 2; continue;
                 case 20:
-                    api.y6.c.a(arg1, o2);
+                    api.y6.Closeable.a(arg1, o2);
                     return o0;
                 case 21:
                     try {
@@ -184,21 +184,21 @@ public final class CursorUtil {
                     }
                 case 22:
                     o1 = caughtError;
-                    api.y6.c.a(arg1, o0);
+                    api.y6.Closeable.a(arg1, o0);
                     throw (Throwable) o1;
             }
         }
     }
 
     /** findColumnIndexBySuffix(Landroid/database/Cursor;Ljava/lang/String;)I */
-    public static int findColumnIndexBySuffix(Object arg1, Object arg2) throws Throwable {
+    public static int findColumnIndexBySuffix(Object cursor, Object name) throws Throwable {
         int iA0 = 0;
         iA0 = -1;
         return iA0;
     }
 
     /** findColumnIndexBySuffix([Ljava/lang/String;Ljava/lang/String;)I */
-    public static int findColumnIndexBySuffix$2(Object arg1, Object arg2) throws Throwable {
+    public static int findColumnIndexBySuffix2(Object columnNames, Object name) throws Throwable {
         Object o0 = null, o2 = null, o4 = null, o7 = null, o9 = null;
         int i1 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, iA0 = 0;
         int block = 0;
@@ -206,23 +206,23 @@ public final class CursorUtil {
             switch (block) {
                 case 0:
                     o0 = "columnNames";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(columnNames, o0);
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(name, o0);
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     i1 = 46;
                     ((api.java.lang.StringBuilder) o0).append$2(i1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
+                    ((api.java.lang.StringBuilder) o0).append(name);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o2 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o2).$init();
                     ((api.java.lang.StringBuilder) o2).append$2(i1);
-                    ((api.java.lang.StringBuilder) o2).append(arg2);
+                    ((api.java.lang.StringBuilder) o2).append(name);
                     i1 = 96;
                     ((api.java.lang.StringBuilder) o2).append$2(i1);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
-                    i3 = java.lang.reflect.Array.getLength(arg1);
+                    i3 = java.lang.reflect.Array.getLength(columnNames);
                     i4 = 0;
                     o4 = null;
                     i5 = i4;
@@ -230,10 +230,10 @@ public final class CursorUtil {
                 case 1:
                     if (i5 >= i3) { block = 9; continue; }
                 case 2:
-                    o7 = ((Object[]) arg1)[i5];
+                    o7 = ((Object[]) columnNames)[i5];
                     i8 = i6 + 1;
                     i9 = ((api.java.lang.String) o7).length();
-                    i10 = ((api.java.lang.String) arg2).length();
+                    i10 = ((api.java.lang.String) name).length();
                     i11 = 2;
                     i10 = i10 + i11;
                     if (i9 < i10) { block = 8; continue; }
@@ -264,7 +264,7 @@ public final class CursorUtil {
     }
 
     /** getColumnIndex(Landroid/database/Cursor;Ljava/lang/String;)I */
-    public static int getColumnIndex(Object arg1, Object arg2) throws Throwable {
+    public static int getColumnIndex(Object arg1, Object name) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -272,10 +272,10 @@ public final class CursorUtil {
             switch (block) {
                 case 0:
                     o0 = "c";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.android.database.Cursor) arg1).getColumnIndex(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(name, o0);
+                    i0 = ((api.android.database.Cursor) arg1).getColumnIndex(name);
                     if (i0 < 0) { block = 2; continue; }
                 case 1:
                     return i0;
@@ -284,7 +284,7 @@ public final class CursorUtil {
                     ((api.java.lang.StringBuilder) o0).$init();
                     i1 = 96;
                     ((api.java.lang.StringBuilder) o0).append$2(i1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
+                    ((api.java.lang.StringBuilder) o0).append(name);
                     ((api.java.lang.StringBuilder) o0).append$2(i1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     i0 = ((api.android.database.Cursor) arg1).getColumnIndex(o0);
@@ -292,7 +292,7 @@ public final class CursorUtil {
                 case 3:
                     block = 5; continue;
                 case 4:
-                    i0 = api.androidx.room.util.CursorUtil.findColumnIndexBySuffix(arg1, arg2);
+                    i0 = api.androidx.room.util.CursorUtil.findColumnIndexBySuffix(arg1, name);
                 case 5:
                     return i0;
             }
@@ -300,7 +300,7 @@ public final class CursorUtil {
     }
 
     /** getColumnIndexOrThrow(Landroid/database/Cursor;Ljava/lang/String;)I */
-    public static int getColumnIndexOrThrow(Object arg1, Object arg2) throws Throwable {
+    public static int getColumnIndexOrThrow(Object arg1, Object name) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o9 = null;
         int i0 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0;
         Throwable caughtError = null;
@@ -309,10 +309,10 @@ public final class CursorUtil {
             switch (block) {
                 case 0:
                     o0 = "c";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = api.androidx.room.util.CursorUtil.getColumnIndex(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(name, o0);
+                    i0 = api.androidx.room.util.CursorUtil.getColumnIndex(arg1, name);
                     if (i0 < 0) { block = 2; continue; }
                 case 1:
                     return i0;
@@ -320,7 +320,7 @@ public final class CursorUtil {
                     try {
                         o1 = ((api.android.database.Cursor) arg1).getColumnNames();
                         arg1 = "c.columnNames";
-                        api.kotlin.jvm.internal.p.e(o1, arg1);
+                        api.kotlin.jvm.internal.Intrinsics.e(o1, arg1);
                         i8 = 63;
                         i9 = 0;
                         o9 = null;
@@ -355,9 +355,9 @@ public final class CursorUtil {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "column \'";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg2);
-                    arg2 = "\' does not exist. Available columns: ";
-                    ((api.java.lang.StringBuilder) o1).append(arg2);
+                    ((api.java.lang.StringBuilder) o1).append(name);
+                    name = "\' does not exist. Available columns: ";
+                    ((api.java.lang.StringBuilder) o1).append(name);
                     ((api.java.lang.StringBuilder) o1).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
                     ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
@@ -376,9 +376,9 @@ public final class CursorUtil {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "block";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     i0 = 1;
                 case 1:
                     try {
@@ -391,7 +391,7 @@ public final class CursorUtil {
                     api.kotlin.jvm.internal.o.b(i0);
                     i1 = 0;
                     o1 = null;
-                    api.y6.c.a(arg1, o1);
+                    api.y6.Closeable.a(arg1, o1);
                     api.kotlin.jvm.internal.o.a(i0);
                     return arg2;
                 case 3:
@@ -406,7 +406,7 @@ public final class CursorUtil {
                 case 5:
                     o1 = caughtError;
                     api.kotlin.jvm.internal.o.b(i0);
-                    api.y6.c.a(arg1, arg2);
+                    api.y6.Closeable.a(arg1, arg2);
                     api.kotlin.jvm.internal.o.a(i0);
                     throw (Throwable) o1;
             }
@@ -414,7 +414,7 @@ public final class CursorUtil {
     }
 
     /** wrapMappedColumns(Landroid/database/Cursor;[Ljava/lang/String;[I)Landroid/database/Cursor; */
-    public static Object wrapMappedColumns(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object wrapMappedColumns(Object cursor, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -422,24 +422,24 @@ public final class CursorUtil {
             switch (block) {
                 case 0:
                     o0 = "cursor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(cursor, o0);
                     o0 = "columnNames";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "mapping";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     i0 = java.lang.reflect.Array.getLength(arg2);
                     i1 = java.lang.reflect.Array.getLength(arg3);
                     if (i0 != i1) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.room.util.CursorUtil$wrapMappedColumns$2.$allocate();
-                    ((api.androidx.room.util.CursorUtil$wrapMappedColumns$2) o0).$init(arg1, arg2, arg3);
+                    ((api.androidx.room.util.CursorUtil$wrapMappedColumns$2) o0).$init(cursor, arg2, arg3);
                     return o0;
                 case 2:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    cursor = api.java.lang.IllegalStateException.$allocate();
                     arg2 = "Expected columnNames.length == mapping.length";
                     arg2 = ((api.java.lang.Object) arg2).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) cursor).$init(arg2);
+                    throw (Throwable) cursor;
             }
         }
     }

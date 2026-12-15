@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.MigrationSplashActivity$b */
+/** MigrationSplashActivity.kt (com.adguard.android.ui.activity.MigrationSplashActivity$b) */
 public final class MigrationSplashActivity$b {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -45,7 +45,7 @@ public final class MigrationSplashActivity$b {
         api.com.adguard.android.ui.activity.MigrationSplashActivity$b.Success = o0;
         o0 = api.com.adguard.android.ui.activity.MigrationSplashActivity$b.$values();
         api.com.adguard.android.ui.activity.MigrationSplashActivity$b.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.activity.MigrationSplashActivity$b.$ENTRIES = o0;
         return;
     }

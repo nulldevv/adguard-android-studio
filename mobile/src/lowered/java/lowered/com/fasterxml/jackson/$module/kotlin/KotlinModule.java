@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.KotlinModule */
+/** KotlinModule.kt (com.fasterxml.jackson.module.kotlin.KotlinModule) */
 public final class KotlinModule {
     /** Lcom/fasterxml/jackson/module/kotlin/KotlinModule$Companion; */
     public static Object Companion;
@@ -52,7 +52,7 @@ public final class KotlinModule {
     }
 
     /** <init>(IZZ)V */
-    public static void initialize$2(Object self, int arg1, int arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, int reflectionCacheSize, int nullToEmptyCollection, int nullToEmptyMap) throws Throwable {
         Object o0 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         i7 = 48;
@@ -65,9 +65,9 @@ public final class KotlinModule {
         i6 = 0;
         o6 = null;
         o0 = self;
-        i1 = arg1;
-        i2 = arg2;
-        i3 = arg3;
+        i1 = reflectionCacheSize;
+        i2 = nullToEmptyCollection;
+        i3 = nullToEmptyMap;
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) o0).$init(i1, i2, i3, i4, o5, i6, i7, o8);
         return;
     }
@@ -104,7 +104,7 @@ public final class KotlinModule {
     }
 
     /** <init>(IZZZ)V */
-    public static void initialize$4(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$4(Object self, int reflectionCacheSize, int nullToEmptyCollection, int nullToEmptyMap, int nullIsSameAsDefault) throws Throwable {
         Object o0 = null, o5 = null, o6 = null, o8 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         i7 = 48;
@@ -115,10 +115,10 @@ public final class KotlinModule {
         i6 = 0;
         o6 = null;
         o0 = self;
-        i1 = arg1;
-        i2 = arg2;
-        i3 = arg3;
-        i4 = arg4;
+        i1 = reflectionCacheSize;
+        i2 = nullToEmptyCollection;
+        i3 = nullToEmptyMap;
+        i4 = nullIsSameAsDefault;
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) o0).$init(i1, i2, i3, i4, o5, i6, i7, o8);
         return;
     }
@@ -160,18 +160,18 @@ public final class KotlinModule {
     }
 
     /** <init>(IZZZLcom/fasterxml/jackson/module/kotlin/SingletonSupport;Z)V */
-    public static void initialize$6(Object self, int arg1, int arg2, int arg3, int arg4, Object arg5, int arg6) throws Throwable {
+    public static void initialize$6(Object self, int reflectionCacheSize, int nullToEmptyCollection, int nullToEmptyMap, int nullIsSameAsDefault, Object singletonSupport, int strictNullChecks) throws Throwable {
         Object o0 = null, oA1 = null;
         o0 = "singletonSupport";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(singletonSupport, o0);
         o0 = api.com.fasterxml.jackson.$module.kotlin.PackageVersion.VERSION;
         ((api.com.fasterxml.jackson.databind.$module.SimpleModule) self).$init(o0);
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).reflectionCacheSize = arg1;
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullToEmptyCollection = arg2;
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullToEmptyMap = arg3;
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullIsSameAsDefault = arg4;
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).singletonSupport = arg5;
-        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).strictNullChecks = arg6;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).reflectionCacheSize = reflectionCacheSize;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullToEmptyCollection = nullToEmptyCollection;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullToEmptyMap = nullToEmptyMap;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullIsSameAsDefault = nullIsSameAsDefault;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).singletonSupport = singletonSupport;
+        ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).strictNullChecks = strictNullChecks;
         oA1 = api.f7.V.d();
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).ignoredClassesForImplyingJsonCreator = oA1;
         return;
@@ -243,15 +243,15 @@ public final class KotlinModule {
     }
 
     /** <init>(Lcom/fasterxml/jackson/module/kotlin/KotlinModule$Builder;)V */
-    public static void initialize$8(Object self, Object arg1) throws Throwable {
+    public static void initialize$8(Object self, Object builder) throws Throwable {
         Object o0 = null, o5 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i6 = 0;
-        i1 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) arg1).getReflectionCacheSize();
-        i2 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) arg1).getNullToEmptyCollection();
-        i3 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) arg1).getNullToEmptyMap();
-        i4 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) arg1).getNullIsSameAsDefault();
-        o5 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) arg1).getSingletonSupport();
-        i6 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) arg1).getStrictNullChecks();
+        i1 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) builder).getReflectionCacheSize();
+        i2 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) builder).getNullToEmptyCollection();
+        i3 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) builder).getNullToEmptyMap();
+        i4 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) builder).getNullIsSameAsDefault();
+        o5 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) builder).getSingletonSupport();
+        i6 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$Builder) builder).getStrictNullChecks();
         o0 = self;
         ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) o0).$init(i1, i2, i3, i4, o5, i6);
         return;
@@ -306,7 +306,7 @@ public final class KotlinModule {
     }
 
     /** setupModule(Lcom/fasterxml/jackson/databind/Module$SetupContext;)V */
-    public static void setupModule(Object self, Object arg1) throws Throwable {
+    public static void setupModule(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o7 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0;
         int block = 0;
@@ -314,10 +314,10 @@ public final class KotlinModule {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.com.fasterxml.jackson.databind.$module.SimpleModule) self).$parent$setupModule(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+                    ((api.com.fasterxml.jackson.databind.$module.SimpleModule) self).$parent$setupModule(context);
                     o0 = api.com.fasterxml.jackson.databind.MapperFeature.USE_ANNOTATIONS;
-                    i0 = ((api.com.fasterxml.jackson.databind.Module$SetupContext) arg1).isEnabled$2(o0);
+                    i0 = ((api.com.fasterxml.jackson.databind.Module$SetupContext) context).isEnabled$2(o0);
                     if (i0 == 0) { block = 5; continue; }
                 case 1:
                     o0 = api.com.fasterxml.jackson.$module.kotlin.ReflectionCache.$allocate();
@@ -331,7 +331,7 @@ public final class KotlinModule {
                     o1 = o7;
                     o2 = o0;
                     ((api.com.fasterxml.jackson.$module.kotlin.KotlinInstantiators) o1).$init(o2, i3, i4, i5, i6);
-                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) arg1).addValueInstantiators(o7);
+                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) context).addValueInstantiators(o7);
                     o1 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).singletonSupport;
                     o2 = api.com.fasterxml.jackson.$module.kotlin.KotlinModule$WhenMappings.$EnumSwitchMapping$0;
                     i1 = ((api.java.lang.Enum) o1).ordinal();
@@ -342,44 +342,44 @@ public final class KotlinModule {
                     block = 4; continue;
                 case 3:
                     o1 = api.com.fasterxml.jackson.$module.kotlin.KotlinBeanDeserializerModifier.INSTANCE;
-                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) arg1).addBeanDeserializerModifier(o1);
+                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) context).addBeanDeserializerModifier(o1);
                 case 4:
                     o7 = api.com.fasterxml.jackson.$module.kotlin.KotlinAnnotationIntrospector.$allocate();
                     i4 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullToEmptyCollection;
                     i5 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullToEmptyMap;
                     i6 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).nullIsSameAsDefault;
                     o1 = o7;
-                    o2 = arg1;
+                    o2 = context;
                     o3 = o0;
                     ((api.com.fasterxml.jackson.$module.kotlin.KotlinAnnotationIntrospector) o1).$init(o2, o3, i4, i5, i6);
-                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) arg1).insertAnnotationIntrospector(o7);
+                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) context).insertAnnotationIntrospector(o7);
                     o1 = api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector.$allocate();
                     o2 = ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule) self).ignoredClassesForImplyingJsonCreator;
                     ((api.com.fasterxml.jackson.$module.kotlin.KotlinNamesAnnotationIntrospector) o1).$init(self, o0, o2);
-                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) arg1).appendAnnotationIntrospector(o1);
+                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) context).appendAnnotationIntrospector(o1);
                     o0 = api.com.fasterxml.jackson.$module.kotlin.KotlinDeserializers.$allocate();
                     ((api.com.fasterxml.jackson.$module.kotlin.KotlinDeserializers) o0).$init();
-                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) arg1).addDeserializers(o0);
+                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) context).addDeserializers(o0);
                     o0 = api.com.fasterxml.jackson.$module.kotlin.KotlinSerializers.$allocate();
                     ((api.com.fasterxml.jackson.$module.kotlin.KotlinSerializers) o0).$init();
-                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) arg1).addSerializers(o0);
+                    ((api.com.fasterxml.jackson.databind.Module$SetupContext) context).addSerializers(o0);
                     o0 = api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1.$allocate();
-                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).$init(arg1);
-                    arg1 = api.z7.h.class;
+                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).$init(context);
+                    context = api.z7.PrimitiveRanges$h.class;
                     o1 = api.com.fasterxml.jackson.$module.kotlin.ClosedRangeMixin.class;
-                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(arg1, o1);
-                    arg1 = api.z7.c.class;
-                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(arg1, o1);
-                    arg1 = api.z7.k.class;
-                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(arg1, o1);
-                    arg1 = api.z7.e.class;
-                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(arg1, o1);
+                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(context, o1);
+                    context = api.z7.PrimitiveRanges$c.class;
+                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(context, o1);
+                    context = api.z7.PrimitiveRanges$k.class;
+                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(context, o1);
+                    context = api.z7.Range.class;
+                    ((api.com.fasterxml.jackson.$module.kotlin.KotlinModule$setupModule$1) o0).invoke(context, o1);
                     return;
                 case 5:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    context = api.java.lang.IllegalStateException.$allocate();
                     o0 = "The Jackson Kotlin module requires USE_ANNOTATIONS to be true or it cannot function";
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) context).$init(o0);
+                    throw (Throwable) context;
             }
         }
     }

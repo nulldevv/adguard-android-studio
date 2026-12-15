@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.viewsintegration;
 
-/** androidx.emoji2.viewsintegration.EmojiEditableFactory */
+/** EmojiEditableFactory.java (androidx.emoji2.viewsintegration.EmojiEditableFactory) */
 public final class EmojiEditableFactory {
     /** Ljava/lang/Object; */
     public static Object INSTANCE_LOCK;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.tooltip;
 
-/** com.google.android.material.tooltip.TooltipDrawable */
+/** TooltipDrawable.java (com.google.android.material.tooltip.TooltipDrawable) */
 public final class TooltipDrawable {
     public static int DEFAULT_STYLE;
     public static int DEFAULT_THEME_ATTR;

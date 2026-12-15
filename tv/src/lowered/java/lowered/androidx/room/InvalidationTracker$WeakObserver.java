@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.InvalidationTracker$WeakObserver */
+/** InvalidationTracker.kt (androidx.room.InvalidationTracker$WeakObserver) */
 public final class InvalidationTracker$WeakObserver {
     /** Ljava/lang/ref/WeakReference; */
     public Object delegateRef;
@@ -8,18 +8,18 @@ public final class InvalidationTracker$WeakObserver {
     public Object tracker;
 
     /** <init>(Landroidx/room/InvalidationTracker;Landroidx/room/InvalidationTracker$Observer;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object tracker, Object delegate) throws Throwable {
         Object o0 = null;
         o0 = "tracker";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(tracker, o0);
         o0 = "delegate";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        o0 = ((api.androidx.room.InvalidationTracker$Observer) arg2).getTables$room_runtime_release();
+        api.kotlin.jvm.internal.Intrinsics.f(delegate, o0);
+        o0 = ((api.androidx.room.InvalidationTracker$Observer) delegate).getTables();
         ((api.androidx.room.InvalidationTracker$Observer) self).$init(o0);
-        ((api.androidx.room.InvalidationTracker$WeakObserver) self).tracker = arg1;
-        arg1 = api.java.lang.ref.WeakReference.$allocate();
-        ((api.java.lang.ref.WeakReference) arg1).$init(arg2);
-        ((api.androidx.room.InvalidationTracker$WeakObserver) self).delegateRef = arg1;
+        ((api.androidx.room.InvalidationTracker$WeakObserver) self).tracker = tracker;
+        tracker = api.java.lang.ref.WeakReference.$allocate();
+        ((api.java.lang.ref.WeakReference) tracker).$init(delegate);
+        ((api.androidx.room.InvalidationTracker$WeakObserver) self).delegateRef = tracker;
         return;
     }
 
@@ -38,24 +38,24 @@ public final class InvalidationTracker$WeakObserver {
     }
 
     /** onInvalidated(Ljava/util/Set;)V */
-    public static void onInvalidated(Object self, Object arg1) throws Throwable {
+    public static void onInvalidated(Object self, Object tables) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "tables";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(tables, o0);
                     o0 = ((api.androidx.room.InvalidationTracker$WeakObserver) self).delegateRef;
                     o0 = ((api.java.lang.ref.Reference) o0).get();
                     o0 = bridge.Runtime.cast(o0, api.androidx.room.InvalidationTracker$Observer.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.androidx.room.InvalidationTracker$WeakObserver) self).tracker;
-                    ((api.androidx.room.InvalidationTracker) arg1).removeObserver(self);
+                    tables = ((api.androidx.room.InvalidationTracker$WeakObserver) self).tracker;
+                    ((api.androidx.room.InvalidationTracker) tables).removeObserver(self);
                     block = 3; continue;
                 case 2:
-                    ((api.androidx.room.InvalidationTracker$Observer) o0).onInvalidated(arg1);
+                    ((api.androidx.room.InvalidationTracker$Observer) o0).onInvalidated(tables);
                 case 3:
                     return;
             }

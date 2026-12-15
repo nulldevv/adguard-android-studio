@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.POJOPropertiesCollector */
+/** POJOPropertiesCollector.java (com.fasterxml.jackson.databind.introspect.POJOPropertiesCollector) */
 public final class POJOPropertiesCollector {
     /** Lcom/fasterxml/jackson/databind/introspect/AccessorNamingStrategy; */
     public Object _accessorNaming;

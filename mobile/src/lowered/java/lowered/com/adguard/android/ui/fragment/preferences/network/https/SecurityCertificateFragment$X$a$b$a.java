@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a */
+/** SecurityCertificateFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a) */
 public final class SecurityCertificateFragment$X$a$b$a {
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment; */
     public Object e;
@@ -24,7 +24,7 @@ public final class SecurityCertificateFragment$X$a$b$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a) self).m = arg6;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a) self).n = arg7;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -40,21 +40,21 @@ public final class SecurityCertificateFragment$X$a$b$a {
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0, i9 = 0;
         o0 = "this$0";
         o10 = arg1;
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "$personalCertDeleted";
         o8 = arg6;
-        api.kotlin.jvm.internal.p.g(o8, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o0);
         o0 = "$intermediateCertDeleted";
         o9 = arg7;
-        api.kotlin.jvm.internal.p.g(o9, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o0);
         o0 = "dialog";
         o11 = arg8;
-        api.kotlin.jvm.internal.p.g(o11, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o11, o0);
         o0 = "preloader";
         o1 = arg9;
-        api.kotlin.jvm.internal.p.g(o1, o0);
-        ((api.D4.j) arg9).start();
-        o0 = api.J.q.Personal;
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
+        ((api.D4.DialogProgressAnimation$j) arg9).start();
+        o0 = api.J.SecurityCertificateType.Personal;
         o12 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a$a.$allocate();
         o1 = o12;
         o2 = arg1;
@@ -90,10 +90,10 @@ public final class SecurityCertificateFragment$X$a$b$a {
         Object o0 = null, o2 = null, o3 = null, o8 = null, o9 = null;
         int i1 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "$this$negative";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = ((api.E4.i) arg1).c();
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+        o0 = ((api.E4.ActButtons$i) arg1).c();
         i1 = api.e.l.Cr;
-        ((api.i5.d) o0).h(i1);
+        ((api.i5.TextLambdaHolder) o0).h(i1);
         o3 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a) self).e;
         i4 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a) self).i;
         i5 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a) self).j;
@@ -104,15 +104,15 @@ public final class SecurityCertificateFragment$X$a$b$a {
         o0 = api.Z1.D.$allocate();
         o2 = o0;
         ((api.Z1.D) o2).$init(o3, i4, i5, i6, i7, o8, o9);
-        ((api.E4.i) arg1).d(o0);
+        ((api.E4.ActButtons$i) arg1).d(o0);
         return;
     }
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.E4.i.class);
+        arg1 = bridge.Runtime.cast(arg1, api.E4.ActButtons$i.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X$a$b$a) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

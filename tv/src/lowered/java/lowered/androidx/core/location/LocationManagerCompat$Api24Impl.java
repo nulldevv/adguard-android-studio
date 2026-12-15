@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.LocationManagerCompat$Api24Impl */
+/** LocationManagerCompat.java (androidx.core.location.LocationManagerCompat$Api24Impl) */
 public final class LocationManagerCompat$Api24Impl {
 
     /** <init>()V */

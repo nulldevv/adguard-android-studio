@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NoOpNavigator */
+/** NoOpNavigator.kt (androidx.navigation.NoOpNavigator) */
 public final class NoOpNavigator {
 
     /** <init>()V */
@@ -18,10 +18,10 @@ public final class NoOpNavigator {
     }
 
     /** navigate(Landroidx/navigation/NavDestination;Landroid/os/Bundle;Landroidx/navigation/NavOptions;Landroidx/navigation/Navigator$Extras;)Landroidx/navigation/NavDestination; */
-    public static Object navigate(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
-        arg2 = "destination";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
-        return arg1;
+    public static Object navigate(Object self, Object destination, Object args, Object navOptions, Object navigatorExtras) throws Throwable {
+        args = "destination";
+        api.kotlin.jvm.internal.Intrinsics.f(destination, args);
+        return destination;
     }
 
     /** popBackStack()Z */

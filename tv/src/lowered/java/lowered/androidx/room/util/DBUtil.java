@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.DBUtil */
+/** DBUtil.kt (androidx.room.util.DBUtil) */
 public final class DBUtil {
 
     /** createCancellationSignal()Landroid/os/CancellationSignal; */
@@ -11,7 +11,7 @@ public final class DBUtil {
     }
 
     /** dropFtsSyncTriggers(Landroidx/sqlite/db/SupportSQLiteDatabase;)V */
-    public static void dropFtsSyncTriggers(Object arg1) throws Throwable {
+    public static void dropFtsSyncTriggers(Object db) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0;
         Throwable caughtError = null;
@@ -20,10 +20,10 @@ public final class DBUtil {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(db, o0);
                     o0 = api.n6.q.c();
                     o1 = "SELECT name FROM sqlite_master WHERE type = \'trigger\'";
-                    o1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).query$2(o1);
+                    o1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).query$2(o1);
                 case 1:
                     try {
                         i2 = ((api.android.database.Cursor) o1).moveToNext();
@@ -45,7 +45,7 @@ public final class DBUtil {
                     }
                 case 3:
                     try {
-                        arg1 = caughtError;
+                        db = caughtError;
                         block = 10; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -53,7 +53,7 @@ public final class DBUtil {
                     }
                 case 4:
                     try {
-                        o2 = api.m6.E.a;
+                        o2 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -61,7 +61,7 @@ public final class DBUtil {
                 case 5:
                     i2 = 0;
                     o2 = null;
-                    api.y6.c.a(o1, o2);
+                    api.y6.Closeable.a(o1, o2);
                     o0 = api.n6.q.a(o0);
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 6:
@@ -71,7 +71,7 @@ public final class DBUtil {
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.String.class);
                     o4 = "triggerName";
-                    api.kotlin.jvm.internal.p.e(o1, o4);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o4);
                     o4 = "room_fts_content_sync_";
                     i5 = 2;
                     i4 = api.V7.o.K(o1, o4, i3, i5, o2);
@@ -83,27 +83,27 @@ public final class DBUtil {
                     ((api.java.lang.StringBuilder) o4).append(o5);
                     ((api.java.lang.StringBuilder) o4).append(o1);
                     o1 = ((api.java.lang.StringBuilder) o4).$toString();
-                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).execSQL(o1);
+                    ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).execSQL(o1);
                     block = 6; continue;
                 case 9:
                     return;
                 case 10:
                     try {
-                        throw (Throwable) arg1;
+                        throw (Throwable) db;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
                     }
                 case 11:
                     o0 = caughtError;
-                    api.y6.c.a(o1, arg1);
+                    api.y6.Closeable.a(o1, db);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** foreignKeyCheck(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)V */
-    public static void foreignKeyCheck(Object arg1, Object arg2) throws Throwable {
+    public static void foreignKeyCheck(Object db, Object tableName) throws Throwable {
         Object o0 = null, o1 = null;
         int iA1 = 0;
         Throwable caughtError = null;
@@ -112,21 +112,21 @@ public final class DBUtil {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(db, o0);
                     o0 = "tableName";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(tableName, o0);
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "PRAGMA foreign_key_check(`";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
-                    arg2 = "`)";
-                    ((api.java.lang.StringBuilder) o0).append(arg2);
-                    arg2 = ((api.java.lang.StringBuilder) o0).$toString();
-                    arg1 = ((api.androidx.sqlite.db.SupportSQLiteDatabase) arg1).query$2(arg2);
+                    ((api.java.lang.StringBuilder) o0).append(tableName);
+                    tableName = "`)";
+                    ((api.java.lang.StringBuilder) o0).append(tableName);
+                    tableName = ((api.java.lang.StringBuilder) o0).$toString();
+                    db = ((api.androidx.sqlite.db.SupportSQLiteDatabase) db).query$2(tableName);
                 case 1:
                     try {
-                        iA1 = ((api.android.database.Cursor) arg1).getCount();
+                        iA1 = ((api.android.database.Cursor) db).getCount();
                         if (iA1 > 0) { block = 5; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -134,24 +134,24 @@ public final class DBUtil {
                     }
                 case 2:
                     try {
-                        arg2 = api.m6.E.a;
+                        tableName = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
                     }
                 case 3:
                     iA1 = 0;
-                    arg2 = null;
-                    api.y6.c.a(arg1, arg2);
+                    tableName = null;
+                    api.y6.Closeable.a(db, tableName);
                     return;
                 case 4:
-                    arg2 = caughtError;
+                    tableName = caughtError;
                     block = 6; continue;
                 case 5:
                     try {
-                        arg2 = api.androidx.room.util.DBUtil.processForeignKeyCheckFailure(arg1);
+                        tableName = api.androidx.room.util.DBUtil.processForeignKeyCheckFailure(db);
                         o0 = api.android.database.sqlite.SQLiteConstraintException.$allocate();
-                        ((api.android.database.sqlite.SQLiteConstraintException) o0).$init(arg2);
+                        ((api.android.database.sqlite.SQLiteConstraintException) o0).$init(tableName);
                         throw (Throwable) o0;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -159,14 +159,14 @@ public final class DBUtil {
                     }
                 case 6:
                     try {
-                        throw (Throwable) arg2;
+                        throw (Throwable) tableName;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
                     }
                 case 7:
                     o0 = caughtError;
-                    api.y6.c.a(arg1, arg2);
+                    api.y6.Closeable.a(db, tableName);
                     throw (Throwable) o0;
             }
         }
@@ -207,11 +207,11 @@ public final class DBUtil {
                     if (i4 != 0) { block = 1; continue; }
                 case 5:
                     o4 = "constraintIndex";
-                    api.kotlin.jvm.internal.p.e(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o4);
                     i4 = 2;
                     o4 = ((api.android.database.Cursor) arg1).getString(i4);
                     o5 = "cursor.getString(2)";
-                    api.kotlin.jvm.internal.p.e(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
                     ((api.java.util.Map) o2).put(o3, o4);
                     block = 1; continue;
                 case 6:
@@ -251,28 +251,28 @@ public final class DBUtil {
                 case 9:
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "StringBuilder().apply(builderAction).toString()";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     return arg1;
             }
         }
     }
 
     /** query(Landroidx/room/RoomDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;Z)Landroid/database/Cursor; */
-    public static Object query(Object arg1, Object arg2, int arg3) throws Throwable {
+    public static Object query(Object db, Object sqLiteQuery, int maybeCopy) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "db";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(db, o0);
         o0 = "sqLiteQuery";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(sqLiteQuery, o0);
         i0 = 0;
         o0 = null;
-        arg1 = api.androidx.room.util.DBUtil.query(arg1, arg2, arg3, o0);
-        return arg1;
+        db = api.androidx.room.util.DBUtil.query(db, sqLiteQuery, maybeCopy, o0);
+        return db;
     }
 
     /** query(Landroidx/room/RoomDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;ZLandroid/os/CancellationSignal;)Landroid/database/Cursor; */
-    public static Object query$2(Object arg1, Object arg2, int arg3, Object arg4) throws Throwable {
+    public static Object query2(Object db, Object sqLiteQuery, int maybeCopy, Object signal) throws Throwable {
         Object o0 = null;
         int iA1 = 0, iA3 = 0;
         int block = 0;
@@ -280,38 +280,38 @@ public final class DBUtil {
             switch (block) {
                 case 0:
                     o0 = "db";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(db, o0);
                     o0 = "sqLiteQuery";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg1 = ((api.androidx.room.RoomDatabase) arg1).query(arg2, arg4);
-                    if (arg3 == 0) { block = 7; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(sqLiteQuery, o0);
+                    db = ((api.androidx.room.RoomDatabase) db).query(sqLiteQuery, signal);
+                    if (maybeCopy == 0) { block = 7; continue; }
                 case 1:
-                    iA1 = (arg1 instanceof api.android.database.AbstractWindowedCursor ? 1 : 0);
+                    iA1 = (db instanceof api.android.database.AbstractWindowedCursor ? 1 : 0);
                     if (iA1 == 0) { block = 7; continue; }
                 case 2:
-                    arg2 = arg1;
-                    arg2 = bridge.Runtime.cast(arg2, api.android.database.AbstractWindowedCursor.class);
-                    arg3 = ((api.android.database.AbstractCursor) arg2).getCount();
-                    iA3 = ((api.android.database.AbstractWindowedCursor) arg2).hasWindow();
+                    sqLiteQuery = db;
+                    sqLiteQuery = bridge.Runtime.cast(sqLiteQuery, api.android.database.AbstractWindowedCursor.class);
+                    maybeCopy = ((api.android.database.AbstractCursor) sqLiteQuery).getCount();
+                    iA3 = ((api.android.database.AbstractWindowedCursor) sqLiteQuery).hasWindow();
                     if (iA3 == 0) { block = 4; continue; }
                 case 3:
-                    arg2 = ((api.android.database.AbstractWindowedCursor) arg2).getWindow();
-                    iA1 = ((api.android.database.CursorWindow) arg2).getNumRows();
+                    sqLiteQuery = ((api.android.database.AbstractWindowedCursor) sqLiteQuery).getWindow();
+                    iA1 = ((api.android.database.CursorWindow) sqLiteQuery).getNumRows();
                     block = 5; continue;
                 case 4:
-                    iA1 = arg3;
+                    iA1 = maybeCopy;
                 case 5:
-                    if (iA1 >= arg3) { block = 7; continue; }
+                    if (iA1 >= maybeCopy) { block = 7; continue; }
                 case 6:
-                    arg1 = api.androidx.room.util.CursorUtil.copyAndClose(arg1);
+                    db = api.androidx.room.util.CursorUtil.copyAndClose(db);
                 case 7:
-                    return arg1;
+                    return db;
             }
         }
     }
 
     /** readVersion(Ljava/io/File;)I */
-    public static int readVersion(Object arg1) throws Throwable {
+    public static int readVersion(Object databaseFile) throws Throwable {
         Object o0 = null, o1 = null, o7 = null;
         int i0 = 0, i1 = 0, i5 = 0, i6 = 0;
         long l0 = 0L, l1 = 0L, l3 = 0L;
@@ -321,11 +321,11 @@ public final class DBUtil {
             switch (block) {
                 case 0:
                     o0 = "databaseFile";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(databaseFile, o0);
                     o0 = api.java.io.FileInputStream.$allocate();
-                    ((api.java.io.FileInputStream) o0).$init(arg1);
-                    arg1 = api.io.sentry.instrumentation.file.h$b.a(o0, arg1);
-                    arg1 = ((api.java.io.FileInputStream) arg1).getChannel();
+                    ((api.java.io.FileInputStream) o0).$init(databaseFile);
+                    databaseFile = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o0, databaseFile);
+                    databaseFile = ((api.java.io.FileInputStream) databaseFile).getChannel();
                     i6 = 4;
                 case 1:
                     try {
@@ -333,11 +333,11 @@ public final class DBUtil {
                         l3 = 4L;
                         i5 = 1;
                         l1 = 60L;
-                        o0 = arg1;
+                        o0 = databaseFile;
                         ((api.java.nio.channels.FileChannel) o0).tryLock(l1, l3, i5);
                         l0 = 60L;
-                        ((api.java.nio.channels.FileChannel) arg1).position(l0);
-                        i0 = ((api.java.nio.channels.FileChannel) arg1).read(o7);
+                        ((api.java.nio.channels.FileChannel) databaseFile).position(l0);
+                        i0 = ((api.java.nio.channels.FileChannel) databaseFile).read(o7);
                         if (i0 != i6) { block = 5; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -354,7 +354,7 @@ public final class DBUtil {
                 case 3:
                     i1 = 0;
                     o1 = null;
-                    api.y6.c.a(arg1, o1);
+                    api.y6.Closeable.a(databaseFile, o1);
                     return i0;
                 case 4:
                     o0 = caughtError;
@@ -378,7 +378,7 @@ public final class DBUtil {
                     }
                 case 7:
                     o1 = caughtError;
-                    api.y6.c.a(arg1, o0);
+                    api.y6.Closeable.a(databaseFile, o0);
                     throw (Throwable) o1;
             }
         }

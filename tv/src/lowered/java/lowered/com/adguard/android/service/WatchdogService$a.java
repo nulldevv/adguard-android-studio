@@ -1,55 +1,55 @@
 package lowered.com.adguard.android.service;
 
-/** com.adguard.android.service.WatchdogService$a */
+/** WatchdogService.kt (com.adguard.android.service.WatchdogService$a) */
 public final class WatchdogService$a {
     /** Landroid/content/Context; */
-    public Object a;
+    public Object context;
     /** LN0/g; */
-    public Object b;
+    public Object protectionManager;
     /** LU0/a; */
-    public Object c;
+    public Object settingsManager;
 
     /** <init>(Landroid/content/Context;LN0/g;LU0/a;Lp2/e;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize(Object self, Object context, Object protectionManager, Object settingsManager, Object bus) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o10 = null, o11 = null;
         int i7 = 0, i8 = 0, i9 = 0;
         o0 = self;
-        o1 = arg1;
-        o2 = arg2;
-        o3 = arg3;
+        o1 = context;
+        o2 = protectionManager;
+        o3 = settingsManager;
         o4 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o4);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o4);
         o4 = "protectionManager";
-        api.kotlin.jvm.internal.p.f(arg2, o4);
+        api.kotlin.jvm.internal.Intrinsics.f(protectionManager, o4);
         o4 = "settingsManager";
-        api.kotlin.jvm.internal.p.f(arg3, o4);
+        api.kotlin.jvm.internal.Intrinsics.f(settingsManager, o4);
         o4 = "bus";
-        o11 = arg4;
-        api.kotlin.jvm.internal.p.f(o11, o4);
+        o11 = bus;
+        api.kotlin.jvm.internal.Intrinsics.f(o11, o4);
         ((api.java.lang.Object) self).$init();
-        ((api.com.adguard.android.service.WatchdogService$a) o0).a = o1;
-        ((api.com.adguard.android.service.WatchdogService$a) o0).b = o2;
-        ((api.com.adguard.android.service.WatchdogService$a) o0).c = o3;
+        ((api.com.adguard.android.service.WatchdogService$a) o0).context = o1;
+        ((api.com.adguard.android.service.WatchdogService$a) o0).protectionManager = o2;
+        ((api.com.adguard.android.service.WatchdogService$a) o0).settingsManager = o3;
         o10 = api.com.adguard.android.service.WatchdogService$a$a.$allocate();
         ((api.com.adguard.android.service.WatchdogService$a$a) o10).$init(self);
-        o1 = api.N0.i.class;
-        o6 = api.kotlin.jvm.internal.G.b(o1);
+        o1 = api.N0.StateInfo.class;
+        o6 = api.kotlin.jvm.internal.Reflection.b(o1);
         i7 = 0;
         o7 = null;
         i8 = 0;
         o8 = null;
         i9 = 1;
-        o5 = arg4;
-        ((api.p2.e) o5).c(o6, i7, i8, i9, o10);
+        o5 = bus;
+        ((api.p2.Bus) o5).c(o6, i7, i8, i9, o10);
         o10 = api.com.adguard.android.service.WatchdogService$a$b.$allocate();
         ((api.com.adguard.android.service.WatchdogService$a$b) o10).$init(self);
-        o1 = api.h3.b.class;
-        o6 = api.kotlin.jvm.internal.G.b(o1);
-        ((api.p2.e) o5).c(o6, i7, i8, i9, o10);
+        o1 = api.h3.StorageChanged.class;
+        o6 = api.kotlin.jvm.internal.Reflection.b(o1);
+        ((api.p2.Bus) o5).c(o6, i7, i8, i9, o10);
         o1 = api.com.adguard.android.service.WatchdogService.o;
         o1 = api.com.adguard.android.service.WatchdogService$b.n(o1);
         o2 = "WatchdogService.BusListener has been initialized";
-        ((api.F2.a) o1).info(o2);
+        ((api.F2.AsyncLoggerDecorator) o1).info(o2);
         return;
     }
 
@@ -77,8 +77,8 @@ public final class WatchdogService$a {
                     bridge.Runtime.lock(self);
                 case 1:
                     try {
-                        o0 = ((api.com.adguard.android.service.WatchdogService$a) self).c;
-                        i0 = ((api.U0.a) o0).d0();
+                        o0 = ((api.com.adguard.android.service.WatchdogService$a) self).settingsManager;
+                        i0 = ((api.U0.SettingsManager) o0).d0();
                         if (i0 != 0) { block = 4; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -104,8 +104,8 @@ public final class WatchdogService$a {
                     }
                 case 4:
                     try {
-                        o0 = ((api.N0.i) arg1).f();
-                        o1 = api.N0.i$d.Paused;
+                        o0 = ((api.N0.StateInfo) arg1).f();
+                        o1 = api.N0.StateInfo$d.Paused;
                         if (o0 != o1) { block = 6; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -123,8 +123,8 @@ public final class WatchdogService$a {
                     }
                 case 6:
                     try {
-                        o0 = ((api.N0.i) arg1).f();
-                        o1 = api.N0.i$d.Stopped;
+                        o0 = ((api.N0.StateInfo) arg1).f();
+                        o1 = api.N0.StateInfo$d.Stopped;
                         if (o0 != o1) { block = 8; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -142,8 +142,8 @@ public final class WatchdogService$a {
                     }
                 case 8:
                     try {
-                        o0 = ((api.N0.i) arg1).f();
-                        o1 = api.N0.i$d.Started;
+                        o0 = ((api.N0.StateInfo) arg1).f();
+                        o1 = api.N0.StateInfo$d.Started;
                         if (o0 != o1) { block = 10; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -162,7 +162,7 @@ public final class WatchdogService$a {
                 case 10:
                     try {
                         o0 = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
-                        arg1 = ((api.N0.i) arg1).f();
+                        arg1 = ((api.N0.StateInfo) arg1).f();
                         o1 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o1).$init();
                         o2 = "Protection\'s state ";
@@ -180,7 +180,7 @@ public final class WatchdogService$a {
                 case 11:
                     try {
                         ((api.com.adguard.android.service.WatchdogService$a) self).e(arg1);
-                        arg1 = api.m6.E.a;
+                        arg1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -196,7 +196,7 @@ public final class WatchdogService$a {
     }
 
     /** d(Lh3/b;)V */
-    public static void d(Object self, Object arg1) throws Throwable {
+    public static void d(Object self, Object event) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -207,8 +207,8 @@ public final class WatchdogService$a {
                     bridge.Runtime.lock(self);
                 case 1:
                     try {
-                        o0 = ((api.h3.b) arg1).a();
-                        i1 = (o0 instanceof api.o1.p ? 1 : 0);
+                        o0 = ((api.h3.StorageChanged) event).a();
+                        i1 = (o0 instanceof api.o1.StorageKey ? 1 : 0);
                         if (i1 == 0) { block = 4; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -216,7 +216,7 @@ public final class WatchdogService$a {
                     }
                 case 2:
                     try {
-                        o0 = bridge.Runtime.cast(o0, api.o1.p.class);
+                        o0 = bridge.Runtime.cast(o0, api.o1.StorageKey.class);
                         block = 5; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -224,7 +224,7 @@ public final class WatchdogService$a {
                     }
                 case 3:
                     try {
-                        arg1 = caughtError;
+                        event = caughtError;
                         block = 23; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -249,14 +249,14 @@ public final class WatchdogService$a {
                     try {
                         o0 = api.com.adguard.android.service.WatchdogService.o;
                         o0 = api.com.adguard.android.service.WatchdogService$b.n(o0);
-                        arg1 = ((api.h3.b) arg1).a();
+                        event = ((api.h3.StorageChanged) event).a();
                         o1 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o1).$init();
                         o2 = "Unknown storage key: ";
                         ((api.java.lang.StringBuilder) o1).append(o2);
-                        ((api.java.lang.StringBuilder) o1).append$2(arg1);
-                        arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                        ((api.F2.a) o0).debug(arg1);
+                        ((api.java.lang.StringBuilder) o1).append$2(event);
+                        event = ((api.java.lang.StringBuilder) o1).$toString();
+                        ((api.F2.AsyncLoggerDecorator) o0).debug(event);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -266,9 +266,9 @@ public final class WatchdogService$a {
                     return;
                 case 8:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$d.a;
+                        event = api.com.adguard.android.service.WatchdogService$a$d.a;
                         i1 = ((api.java.lang.Enum) o0).ordinal();
-                        iA1 = ((int[]) arg1)[i1];
+                        iA1 = ((int[]) event)[i1];
                         i1 = 1;
                         if (iA1 == i1) { block = 16; continue; }
                     } catch (Throwable error) {
@@ -285,7 +285,7 @@ public final class WatchdogService$a {
                     }
                 case 10:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
+                        event = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
                         o1 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o1).$init();
                         o2 = "Setting ";
@@ -294,7 +294,7 @@ public final class WatchdogService$a {
                         o0 = " doesn\'t influence Watchdog";
                         ((api.java.lang.StringBuilder) o1).append(o0);
                         o0 = ((api.java.lang.StringBuilder) o1).$toString();
-                        ((api.com.adguard.android.service.WatchdogService$a$c$a) arg1).$init(o0);
+                        ((api.com.adguard.android.service.WatchdogService$a$c$a) event).$init(o0);
                         block = 21; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -302,8 +302,8 @@ public final class WatchdogService$a {
                     }
                 case 11:
                     try {
-                        arg1 = ((api.com.adguard.android.service.WatchdogService$a) self).c;
-                        iA1 = ((api.U0.a) arg1).d0();
+                        event = ((api.com.adguard.android.service.WatchdogService$a) self).settingsManager;
+                        iA1 = ((api.U0.SettingsManager) event).d0();
                         if (iA1 != 0) { block = 13; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -311,9 +311,9 @@ public final class WatchdogService$a {
                     }
                 case 12:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
+                        event = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
                         o0 = "Watchdog is disabled";
-                        ((api.com.adguard.android.service.WatchdogService$a$c$a) arg1).$init(o0);
+                        ((api.com.adguard.android.service.WatchdogService$a$c$a) event).$init(o0);
                         block = 21; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -321,8 +321,8 @@ public final class WatchdogService$a {
                     }
                 case 13:
                     try {
-                        arg1 = ((api.com.adguard.android.service.WatchdogService$a) self).b;
-                        iA1 = ((api.N0.g) arg1).z0();
+                        event = ((api.com.adguard.android.service.WatchdogService$a) self).protectionManager;
+                        iA1 = ((api.N0.ProtectionManager) event).z0();
                         if (iA1 != 0) { block = 15; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -330,9 +330,9 @@ public final class WatchdogService$a {
                     }
                 case 14:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$c$b.$allocate();
+                        event = api.com.adguard.android.service.WatchdogService$a$c$b.$allocate();
                         o0 = "Watchdog has been started and Protection is running";
-                        ((api.com.adguard.android.service.WatchdogService$a$c$b) arg1).$init(o0);
+                        ((api.com.adguard.android.service.WatchdogService$a$c$b) event).$init(o0);
                         block = 21; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -340,9 +340,9 @@ public final class WatchdogService$a {
                     }
                 case 15:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
+                        event = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
                         o0 = "";
-                        ((api.com.adguard.android.service.WatchdogService$a$c$a) arg1).$init(o0);
+                        ((api.com.adguard.android.service.WatchdogService$a$c$a) event).$init(o0);
                         block = 21; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -350,8 +350,8 @@ public final class WatchdogService$a {
                     }
                 case 16:
                     try {
-                        arg1 = ((api.com.adguard.android.service.WatchdogService$a) self).c;
-                        iA1 = ((api.U0.a) arg1).d0();
+                        event = ((api.com.adguard.android.service.WatchdogService$a) self).settingsManager;
+                        iA1 = ((api.U0.SettingsManager) event).d0();
                         if (iA1 != 0) { block = 18; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -359,9 +359,9 @@ public final class WatchdogService$a {
                     }
                 case 17:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$c$c.$allocate();
+                        event = api.com.adguard.android.service.WatchdogService$a$c$c.$allocate();
                         o0 = "Watchdog has been disabled";
-                        ((api.com.adguard.android.service.WatchdogService$a$c$c) arg1).$init(o0);
+                        ((api.com.adguard.android.service.WatchdogService$a$c$c) event).$init(o0);
                         block = 21; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -369,8 +369,8 @@ public final class WatchdogService$a {
                     }
                 case 18:
                     try {
-                        arg1 = ((api.com.adguard.android.service.WatchdogService$a) self).b;
-                        iA1 = ((api.N0.g) arg1).z0();
+                        event = ((api.com.adguard.android.service.WatchdogService$a) self).protectionManager;
+                        iA1 = ((api.N0.ProtectionManager) event).z0();
                         if (iA1 != 0) { block = 20; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -378,9 +378,9 @@ public final class WatchdogService$a {
                     }
                 case 19:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$c$b.$allocate();
+                        event = api.com.adguard.android.service.WatchdogService$a$c$b.$allocate();
                         o0 = "Watchdog has been enabled and Protection is running";
-                        ((api.com.adguard.android.service.WatchdogService$a$c$b) arg1).$init(o0);
+                        ((api.com.adguard.android.service.WatchdogService$a$c$b) event).$init(o0);
                         block = 21; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -388,17 +388,17 @@ public final class WatchdogService$a {
                     }
                 case 20:
                     try {
-                        arg1 = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
+                        event = api.com.adguard.android.service.WatchdogService$a$c$a.$allocate();
                         o0 = "";
-                        ((api.com.adguard.android.service.WatchdogService$a$c$a) arg1).$init(o0);
+                        ((api.com.adguard.android.service.WatchdogService$a$c$a) event).$init(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 21:
                     try {
-                        ((api.com.adguard.android.service.WatchdogService$a) self).e(arg1);
-                        arg1 = api.m6.E.a;
+                        ((api.com.adguard.android.service.WatchdogService$a) self).e(event);
+                        event = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -408,13 +408,13 @@ public final class WatchdogService$a {
                     return;
                 case 23:
                     bridge.Runtime.unlock(self);
-                    throw (Throwable) arg1;
+                    throw (Throwable) event;
             }
         }
     }
 
     /** e(Lcom/adguard/android/service/WatchdogService$a$c;)V */
-    public static void e(Object self, Object arg1) throws Throwable {
+    public static void e(Object self, Object action) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, iA1 = 0;
         int block = 0;
@@ -423,7 +423,7 @@ public final class WatchdogService$a {
                 case 0:
                     o0 = api.com.adguard.android.service.WatchdogService.o;
                     o1 = api.com.adguard.android.service.WatchdogService$b.n(o0);
-                    o2 = ((api.com.adguard.android.service.WatchdogService$a$c) arg1).a();
+                    o2 = ((api.com.adguard.android.service.WatchdogService$a$c) action).a();
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
                     o4 = "Action on Bus event is \'";
@@ -432,22 +432,22 @@ public final class WatchdogService$a {
                     o2 = "\'";
                     ((api.java.lang.StringBuilder) o3).append(o2);
                     o2 = ((api.java.lang.StringBuilder) o3).$toString();
-                    ((api.F2.a) o1).debug(o2);
-                    i1 = (arg1 instanceof api.com.adguard.android.service.WatchdogService$a$c$b ? 1 : 0);
+                    ((api.F2.AsyncLoggerDecorator) o1).debug(o2);
+                    i1 = (action instanceof api.com.adguard.android.service.WatchdogService$a$c$b ? 1 : 0);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.com.adguard.android.service.WatchdogService$a) self).a;
-                    ((api.g3.a) o0).e(arg1);
+                    action = ((api.com.adguard.android.service.WatchdogService$a) self).context;
+                    ((api.g3.AbstractServiceCompanion) o0).e(action);
                     block = 5; continue;
                 case 2:
-                    i1 = (arg1 instanceof api.com.adguard.android.service.WatchdogService$a$c$c ? 1 : 0);
+                    i1 = (action instanceof api.com.adguard.android.service.WatchdogService$a$c$c ? 1 : 0);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
-                    arg1 = ((api.com.adguard.android.service.WatchdogService$a) self).a;
-                    ((api.com.adguard.android.service.WatchdogService$b) o0).k(arg1);
+                    action = ((api.com.adguard.android.service.WatchdogService$a) self).context;
+                    ((api.com.adguard.android.service.WatchdogService$b) o0).k(action);
                     block = 5; continue;
                 case 4:
-                    iA1 = (arg1 instanceof api.com.adguard.android.service.WatchdogService$a$c$a ? 1 : 0);
+                    iA1 = (action instanceof api.com.adguard.android.service.WatchdogService$a$c$a ? 1 : 0);
                 case 5:
                     return;
             }

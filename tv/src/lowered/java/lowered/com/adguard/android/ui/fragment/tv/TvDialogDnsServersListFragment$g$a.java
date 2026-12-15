@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$g$a */
+/** TvDialogDnsServersListFragment.kt (com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$g$a) */
 public final class TvDialogDnsServersListFragment$g$a {
     public int e;
 
@@ -8,7 +8,7 @@ public final class TvDialogDnsServersListFragment$g$a {
     public static void initialize(Object self, int arg1) throws Throwable {
         ((api.com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$g$a) self).e = arg1;
         arg1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -21,11 +21,11 @@ public final class TvDialogDnsServersListFragment$g$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.f(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.f(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, arg1);
                     iA1 = (arg2 instanceof api.android.widget.TextView ? 1 : 0);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
@@ -47,11 +47,11 @@ public final class TvDialogDnsServersListFragment$g$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.L3.v$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.L3.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-        arg3 = bridge.Runtime.cast(arg3, api.L3.n$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.L3.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$g$a) self).a(arg1, arg2, arg3);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 }

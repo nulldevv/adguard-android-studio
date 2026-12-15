@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state;
 
-/** androidx.constraintlayout.core.state.WidgetFrame */
+/** WidgetFrame.java (androidx.constraintlayout.core.state.WidgetFrame) */
 public final class WidgetFrame {
     public static final boolean OLD_SYSTEM = true;
     public static float phone_orientation;

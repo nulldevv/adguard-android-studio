@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21$ExtraBinderRequestResultReceiver */
+/** MediaControllerCompat.java (android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21$ExtraBinderRequestResultReceiver) */
 public final class MediaControllerCompat$MediaControllerImplApi21$ExtraBinderRequestResultReceiver {
     /** Ljava/lang/ref/WeakReference; */
     public Object e;
@@ -42,7 +42,7 @@ public final class MediaControllerCompat$MediaControllerImplApi21$ExtraBinderReq
                         o1 = ((api.android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21) oA1).e;
                         o2 = "android.support.v4.media.session.EXTRA_BINDER";
                         o2 = api.androidx.core.app.BundleCompat.getBinder(arg2, o2);
-                        o2 = api.android.support.v4.media.session.b$a.n0(o2);
+                        o2 = api.android.support.v4.media.session.IMediaSession$a.n0(o2);
                         ((api.android.support.v4.media.session.MediaSessionCompat$Token) o1).g(o2);
                         o1 = ((api.android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21) oA1).e;
                         o2 = "android.support.v4.media.session.SESSION_TOKEN2";

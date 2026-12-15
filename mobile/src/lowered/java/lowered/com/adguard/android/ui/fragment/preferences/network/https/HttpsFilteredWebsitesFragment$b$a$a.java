@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment$b$a$a */
+/** HttpsFilteredWebsitesFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment$b$a$a) */
 public final class HttpsFilteredWebsitesFragment$b$a$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class HttpsFilteredWebsitesFragment$b$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment$b$a$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment$b$a$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class HttpsFilteredWebsitesFragment$b$a$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment$b$a$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -34,15 +34,15 @@ public final class HttpsFilteredWebsitesFragment$b$a$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment$b$a$a) self).e;
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.S2.c$a.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.S2.HttpsFilteredWebsitesViewModel$a.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = ((api.S2.c$a) o0).d();
+                    o0 = ((api.S2.HttpsFilteredWebsitesViewModel$a) o0).d();
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment$b$a$a) self).i;
                     o2 = api.java.util.ArrayList.$allocate();
                     i3 = 10;
@@ -54,11 +54,11 @@ public final class HttpsFilteredWebsitesFragment$b$a$a {
                     if (i3 == 0) { block = 5; continue; }
                 case 4:
                     o3 = ((api.java.util.Iterator) o0).next();
-                    o3 = bridge.Runtime.cast(o3, api.o2.k.class);
-                    o4 = ((api.o2.k) o3).a();
+                    o3 = bridge.Runtime.cast(o3, api.o2.CatalogRow.class);
+                    o4 = ((api.o2.CatalogRow) o3).a();
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredWebsitesFragment.B(o1);
-                    o3 = ((api.o2.k) o3).b();
-                    o3 = api.o2.q.a(o4, o5, o3);
+                    o3 = ((api.o2.CatalogRow) o3).b();
+                    o3 = api.o2.EntityAdapter.a(o4, o5, o3);
                     ((api.java.util.Collection) o2).add(o3);
                     block = 3; continue;
                 case 5:

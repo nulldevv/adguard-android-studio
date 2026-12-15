@@ -1,11 +1,11 @@
 package lowered.H6;
 
-/** H6.n */
+/** _Ranges.kt (H6.n) */
 public final class n {
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
-        ((api.H6.m) self).$init();
+        ((api.H6.Ranges$m) self).$init();
         return;
     }
 
@@ -268,38 +268,38 @@ public final class n {
             switch (block) {
                 case 0:
                     o0 = "range";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = (arg2 instanceof api.H6.d ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = (arg2 instanceof api.H6.Ranges$d ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     oA0 = api.java.lang.Long.valueOf(arg1);
-                    arg2 = bridge.Runtime.cast(arg2, api.H6.d.class);
+                    arg2 = bridge.Runtime.cast(arg2, api.H6.Ranges$d.class);
                     oA0 = api.H6.n.l(oA0, arg2);
                     oA0 = bridge.Runtime.cast(oA0, api.java.lang.Number.class);
                     arg1 = ((api.java.lang.Number) oA0).longValue();
                     return arg1;
                 case 2:
-                    i0 = ((api.H6.e) arg2).isEmpty();
+                    i0 = ((api.H6.Range) arg2).isEmpty();
                     if (i0 != 0) { block = 8; continue; }
                 case 3:
-                    o0 = ((api.H6.e) arg2).getStart();
+                    o0 = ((api.H6.Range) arg2).getStart();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Number.class);
                     l0 = ((api.java.lang.Number) o0).longValue();
                     i0 = Long.compare(arg1, l0);
                     if (i0 >= 0) { block = 5; continue; }
                 case 4:
-                    oA0 = ((api.H6.e) arg2).getStart();
+                    oA0 = ((api.H6.Range) arg2).getStart();
                     oA0 = bridge.Runtime.cast(oA0, api.java.lang.Number.class);
                     arg1 = ((api.java.lang.Number) oA0).longValue();
                     block = 7; continue;
                 case 5:
-                    o0 = ((api.H6.e) arg2).getEndInclusive();
+                    o0 = ((api.H6.Range) arg2).getEndInclusive();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.Number.class);
                     l0 = ((api.java.lang.Number) o0).longValue();
                     i0 = Long.compare(arg1, l0);
                     if (i0 <= 0) { block = 7; continue; }
                 case 6:
-                    oA0 = ((api.H6.e) arg2).getEndInclusive();
+                    oA0 = ((api.H6.Range) arg2).getEndInclusive();
                     oA0 = bridge.Runtime.cast(oA0, api.java.lang.Number.class);
                     arg1 = ((api.java.lang.Number) oA0).longValue();
                 case 7:
@@ -329,32 +329,32 @@ public final class n {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "range";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.H6.d) arg2).isEmpty();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.H6.Ranges$d) arg2).isEmpty();
                     if (i0 != 0) { block = 8; continue; }
                 case 1:
-                    o0 = ((api.H6.e) arg2).getStart();
-                    i0 = ((api.H6.d) arg2).a(arg1, o0);
+                    o0 = ((api.H6.Range) arg2).getStart();
+                    i0 = ((api.H6.Ranges$d) arg2).a(arg1, o0);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
-                    o0 = ((api.H6.e) arg2).getStart();
-                    i0 = ((api.H6.d) arg2).a(o0, arg1);
+                    o0 = ((api.H6.Range) arg2).getStart();
+                    i0 = ((api.H6.Ranges$d) arg2).a(o0, arg1);
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
-                    arg1 = ((api.H6.e) arg2).getStart();
+                    arg1 = ((api.H6.Range) arg2).getStart();
                     block = 7; continue;
                 case 4:
-                    o0 = ((api.H6.e) arg2).getEndInclusive();
-                    i0 = ((api.H6.d) arg2).a(o0, arg1);
+                    o0 = ((api.H6.Range) arg2).getEndInclusive();
+                    i0 = ((api.H6.Ranges$d) arg2).a(o0, arg1);
                     if (i0 == 0) { block = 7; continue; }
                 case 5:
-                    o0 = ((api.H6.e) arg2).getEndInclusive();
-                    i0 = ((api.H6.d) arg2).a(arg1, o0);
+                    o0 = ((api.H6.Range) arg2).getEndInclusive();
+                    i0 = ((api.H6.Ranges$d) arg2).a(arg1, o0);
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
-                    arg1 = ((api.H6.e) arg2).getEndInclusive();
+                    arg1 = ((api.H6.Range) arg2).getEndInclusive();
                 case 7:
                     return arg1;
                 case 8:
@@ -377,9 +377,9 @@ public final class n {
     public static Object m(int arg1, int arg2) throws Throwable {
         Object o0 = null, oA0 = null;
         int i1 = 0;
-        o0 = api.H6.f.k;
+        o0 = api.H6.Progressions$f.k;
         i1 = -1;
-        oA0 = ((api.H6.f$a) o0).a(arg1, arg2, i1);
+        oA0 = ((api.H6.Progressions$a$f$a) o0).a(arg1, arg2, i1);
         return oA0;
     }
 
@@ -393,7 +393,7 @@ public final class n {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     l0 = 0L;
                     i2 = Long.compare(arg2, l0);
                     if (i2 <= 0) { block = 2; continue; }
@@ -405,11 +405,11 @@ public final class n {
                     o2 = null;
                 case 3:
                     o3 = api.java.lang.Long.valueOf(arg2);
-                    api.H6.m.a(i2, o3);
-                    o4 = api.H6.i.k;
-                    l5 = ((api.H6.i) arg1).b();
-                    l7 = ((api.H6.i) arg1).c();
-                    l2 = ((api.H6.i) arg1).d();
+                    api.H6.Ranges$m.a(i2, o3);
+                    o4 = api.H6.Progressions$i.k;
+                    l5 = ((api.H6.Progressions$i) arg1).getFirst();
+                    l7 = ((api.H6.Progressions$i) arg1).getLast();
+                    l2 = ((api.H6.Progressions$i) arg1).getStep();
                     iA0 = Long.compare(l2, l0);
                     if (iA0 <= 0) { block = 5; continue; }
                 case 4:
@@ -419,7 +419,7 @@ public final class n {
                     arg2 = -arg2;
                     block = 4; continue;
                 case 6:
-                    arg1 = ((api.H6.i$a) o4).a(l5, l7, l9);
+                    arg1 = ((api.H6.Progressions$a$i$a) o4).a(l5, l7, l9);
                     return arg1;
             }
         }
@@ -436,13 +436,13 @@ public final class n {
                     i0 = -2147483648;
                     if (arg2 > i0) { block = 2; continue; }
                 case 1:
-                    oA0 = api.H6.h.l;
-                    oA0 = ((api.H6.h$a) oA0).a();
+                    oA0 = api.H6.PrimitiveRanges$h.l;
+                    oA0 = ((api.H6.PrimitiveRanges$a$h$a) oA0).a();
                     return oA0;
                 case 2:
-                    o0 = api.H6.h.$allocate();
+                    o0 = api.H6.PrimitiveRanges$h.$allocate();
                     arg2 = arg2 + -1;
-                    ((api.H6.h) o0).$init(arg1, arg2);
+                    ((api.H6.PrimitiveRanges$h) o0).$init(arg1, arg2);
                     return o0;
             }
         }
@@ -461,14 +461,14 @@ public final class n {
                     i0 = Long.compare(arg2, l0);
                     if (i0 > 0) { block = 2; continue; }
                 case 1:
-                    oA0 = api.H6.k.l;
-                    oA0 = ((api.H6.k$a) oA0).a();
+                    oA0 = api.H6.PrimitiveRanges$k.l;
+                    oA0 = ((api.H6.PrimitiveRanges$a$k$a) oA0).a();
                     return oA0;
                 case 2:
-                    o0 = api.H6.k.$allocate();
+                    o0 = api.H6.PrimitiveRanges$k.$allocate();
                     l1 = 1L;
                     arg2 = arg2 - l1;
-                    ((api.H6.k) o0).$init(arg1, arg2);
+                    ((api.H6.PrimitiveRanges$k) o0).$init(arg1, arg2);
                     return o0;
             }
         }

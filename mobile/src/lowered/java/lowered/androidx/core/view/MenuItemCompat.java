@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.MenuItemCompat */
+/** MenuItemCompat.java (androidx.core.view.MenuItemCompat) */
 public final class MenuItemCompat {
     public static final int SHOW_AS_ACTION_ALWAYS = 2;
     public static final int SHOW_AS_ACTION_COLLAPSE_ACTION_VIEW = 8;
@@ -46,7 +46,7 @@ public final class MenuItemCompat {
                 case 2:
                     arg1 = "MenuItemCompat";
                     o0 = "getActionProvider: item does not implement SupportMenuItem; returning null";
-                    api.io.sentry.android.core.w0.f(arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, o0);
                     iA0 = 0;
                     arg1 = null;
                     return arg1;
@@ -204,7 +204,7 @@ public final class MenuItemCompat {
                 case 2:
                     arg2 = "MenuItemCompat";
                     o0 = "setActionProvider: item does not implement SupportMenuItem; ignoring";
-                    api.io.sentry.android.core.w0.f(arg2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg2, o0);
                     return arg1;
             }
         }

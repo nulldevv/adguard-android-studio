@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.ObjectMapper$DefaultTypeResolverBuilder */
+/** ObjectMapper.java (com.fasterxml.jackson.databind.ObjectMapper$DefaultTypeResolverBuilder) */
 public final class ObjectMapper$DefaultTypeResolverBuilder {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/ObjectMapper$DefaultTyping; */

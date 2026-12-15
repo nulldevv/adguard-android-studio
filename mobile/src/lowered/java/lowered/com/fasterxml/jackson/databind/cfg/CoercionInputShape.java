@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.cfg;
 
-/** com.fasterxml.jackson.databind.cfg.CoercionInputShape */
+/** CoercionInputShape.java (com.fasterxml.jackson.databind.cfg.CoercionInputShape) */
 public final class CoercionInputShape {
     /** [Lcom/fasterxml/jackson/databind/cfg/CoercionInputShape; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.GridLayoutManager */
+/** GridLayoutManager.java (androidx.recyclerview.widget.GridLayoutManager) */
 public final class GridLayoutManager {
     public static final boolean DEBUG = false;
     public static final int DEFAULT_SPAN_COUNT = -1;
@@ -523,7 +523,7 @@ public final class GridLayoutManager {
                     ((api.java.lang.StringBuilder) arg1).append(arg3);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     arg2 = "GridLayoutManager";
-                    api.io.sentry.android.core.w0.f(arg2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg2, arg1);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -568,7 +568,7 @@ public final class GridLayoutManager {
                     ((api.java.lang.StringBuilder) arg1).append(arg3);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     arg2 = "GridLayoutManager";
-                    api.io.sentry.android.core.w0.f(arg2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg2, arg1);
                     iA1 = 0;
                     arg1 = null;
                     return iA1;
@@ -612,7 +612,7 @@ public final class GridLayoutManager {
                     ((api.java.lang.StringBuilder) arg1).append(arg3);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     arg2 = "GridLayoutManager";
-                    api.io.sentry.android.core.w0.f(arg2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg2, arg1);
                     iA1 = 1;
                     return iA1;
                 case 6:

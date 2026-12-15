@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json.async;
 
-/** com.fasterxml.jackson.core.json.async.NonBlockingJsonParser */
+/** NonBlockingJsonParser.java (com.fasterxml.jackson.core.json.async.NonBlockingJsonParser) */
 public final class NonBlockingJsonParser {
     public static int FEAT_MASK_ALLOW_JAVA_COMMENTS;
     public static int FEAT_MASK_ALLOW_MISSING;

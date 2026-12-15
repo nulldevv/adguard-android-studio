@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.ProfileInstaller */
+/** ProfileInstaller.java (androidx.profileinstaller.ProfileInstaller) */
 public final class ProfileInstaller {
     public static final int DIAGNOSTIC_CURRENT_PROFILE_DOES_NOT_EXIST = 2;
     public static final int DIAGNOSTIC_CURRENT_PROFILE_EXISTS = 1;
@@ -121,7 +121,7 @@ public final class ProfileInstaller {
                         arg2 = api.java.io.DataInputStream.$allocate();
                         o2 = api.java.io.FileInputStream.$allocate();
                         ((api.java.io.FileInputStream) o2).$init(o0);
-                        o0 = api.io.sentry.instrumentation.file.h$b.a(o2, o0);
+                        o0 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o2, o0);
                         ((api.java.io.DataInputStream) arg2).$init(o0);
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;
@@ -218,7 +218,7 @@ public final class ProfileInstaller {
                         arg2 = api.java.io.DataOutputStream.$allocate();
                         o1 = api.java.io.FileOutputStream.$allocate();
                         ((api.java.io.FileOutputStream) o1).$init(o0);
-                        o0 = api.io.sentry.instrumentation.file.l$b.a(o1, o0);
+                        o0 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.a(o1, o0);
                         ((api.java.io.DataOutputStream) arg2).$init(o0);
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;

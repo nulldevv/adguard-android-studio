@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.ClockFaceView */
+/** ClockFaceView.java (com.google.android.material.timepicker.ClockFaceView) */
 public final class ClockFaceView {
     public static final float EPSILON = 0x1.0624de0000000p-10f;
     public static final int INITIAL_CAPACITY = 12;

@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.MediaBrowserCompat$SearchResultReceiver */
+/** MediaBrowserCompat.java (android.support.v4.media.MediaBrowserCompat$SearchResultReceiver) */
 public final class MediaBrowserCompat$SearchResultReceiver {
     public String k;
     /** Landroid/os/Bundle; */

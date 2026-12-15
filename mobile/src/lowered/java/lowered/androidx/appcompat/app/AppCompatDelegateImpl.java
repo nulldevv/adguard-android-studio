@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatDelegateImpl */
+/** AppCompatDelegateImpl.java (androidx.appcompat.app.AppCompatDelegateImpl) */
 public final class AppCompatDelegateImpl {
     public static final String EXCEPTION_HANDLER_MESSAGE_SUFFIX = ". If the resource you are trying to use is a vector resource, you may be referencing it in an unsupported way. See AppCompatDelegate.setCompatVectorFromResourcesEnabled() for more info.";
     public static boolean IS_PRE_LOLLIPOP;
@@ -1438,7 +1438,7 @@ public final class AppCompatDelegateImpl {
                 case 23:
                     oA1 = "AppCompatDelegate";
                     arg2 = "Couldn\'t get audio manager";
-                    api.io.sentry.android.core.w0.f(oA1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(oA1, arg2);
                 case 24:
                     return i0;
             }

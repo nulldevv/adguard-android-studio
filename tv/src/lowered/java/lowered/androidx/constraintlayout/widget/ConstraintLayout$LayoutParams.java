@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.widget;
 
-/** androidx.constraintlayout.widget.ConstraintLayout$LayoutParams */
+/** ConstraintLayout.java (androidx.constraintlayout.widget.ConstraintLayout$LayoutParams) */
 public final class ConstraintLayout$LayoutParams {
     public static final int BASELINE = 5;
     public static final int BOTTOM = 4;
@@ -535,7 +535,7 @@ public final class ConstraintLayout$LayoutParams {
                     if (i4 != i5) { block = 90; continue; }
                 case 42:
                     o4 = "layout_constraintHeight_default=\"wrap\" is deprecated.\nUse layout_height=\"WRAP_CONTENT\" and layout_constrainedHeight=\"true\" instead.";
-                    api.io.sentry.android.core.w0.d(o7, o4);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o7, o4);
                     block = 90; continue;
                 case 43:
                     i4 = ((api.android.content.res.TypedArray) arg1).getInt(i4, i2);
@@ -543,7 +543,7 @@ public final class ConstraintLayout$LayoutParams {
                     if (i4 != i5) { block = 90; continue; }
                 case 44:
                     o4 = "layout_constraintWidth_default=\"wrap\" is deprecated.\nUse layout_width=\"WRAP_CONTENT\" and layout_constrainedWidth=\"true\" instead.";
-                    api.io.sentry.android.core.w0.d(o7, o4);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o7, o4);
                     block = 90; continue;
                 case 45:
                     i6 = Float.floatToRawIntBits(((api.androidx.constraintlayout.widget.ConstraintLayout$LayoutParams) self).verticalBias);

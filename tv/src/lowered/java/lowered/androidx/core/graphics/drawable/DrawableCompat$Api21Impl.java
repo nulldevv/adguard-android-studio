@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics.drawable;
 
-/** androidx.core.graphics.drawable.DrawableCompat$Api21Impl */
+/** DrawableCompat.java (androidx.core.graphics.drawable.DrawableCompat$Api21Impl) */
 public final class DrawableCompat$Api21Impl {
 
     /** <init>()V */

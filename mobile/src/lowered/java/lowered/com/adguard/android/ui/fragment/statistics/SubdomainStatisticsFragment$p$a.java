@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a */
+/** SubdomainStatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) */
 public final class SubdomainStatisticsFragment$p$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class SubdomainStatisticsFragment$p$a {
         ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class SubdomainStatisticsFragment$p$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -37,41 +37,41 @@ public final class SubdomainStatisticsFragment$p$a {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) o0).e;
-                    o2 = ((api.C5.b) o2).a();
-                    o2 = bridge.Runtime.cast(o2, api.V2.n$f.class);
+                    o2 = ((api.C5.OptionalHolder) o2).a();
+                    o2 = bridge.Runtime.cast(o2, api.V2.SubdomainStatisticsViewModel$f.class);
                     if (o2 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     o3 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$l.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) o0).i;
-                    o5 = ((api.V2.n$f) o2).j();
+                    o5 = ((api.V2.SubdomainStatisticsViewModel$f) o2).j();
                     ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$l) o3).$init(o4, o5);
                     ((api.java.util.List) o1).add(o3);
                     o3 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$h.$allocate();
                     o7 = ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) o0).i;
-                    o8 = ((api.V2.n$f) o2).g();
-                    o9 = ((api.V2.n$f) o2).f();
-                    o10 = ((api.V2.n$f) o2).h();
-                    o11 = ((api.V2.n$f) o2).j();
+                    o8 = ((api.V2.SubdomainStatisticsViewModel$f) o2).g();
+                    o9 = ((api.V2.SubdomainStatisticsViewModel$f) o2).f();
+                    o10 = ((api.V2.SubdomainStatisticsViewModel$f) o2).h();
+                    o11 = ((api.V2.SubdomainStatisticsViewModel$f) o2).j();
                     o6 = o3;
                     ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$h) o6).$init(o7, o8, o9, o10, o11);
                     ((api.java.util.List) o1).add(o3);
                     o3 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$j.$allocate();
                     o13 = ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) o0).i;
-                    o14 = ((api.V2.n$f) o2).d();
-                    o15 = ((api.V2.n$f) o2).e();
-                    o16 = ((api.V2.n$f) o2).g();
-                    o4 = api.C5.a.$allocate();
+                    o14 = ((api.V2.SubdomainStatisticsViewModel$f) o2).d();
+                    o15 = ((api.V2.SubdomainStatisticsViewModel$f) o2).e();
+                    o16 = ((api.V2.SubdomainStatisticsViewModel$f) o2).g();
+                    o4 = api.C5.Holder.$allocate();
                     o5 = api.java.lang.Boolean.FALSE;
-                    ((api.C5.a) o4).$init(o5);
-                    o6 = api.C5.b.$allocate();
+                    ((api.C5.Holder) o4).$init(o5);
+                    o6 = api.C5.OptionalHolder.$allocate();
                     i7 = 0;
                     o7 = null;
                     i8 = 1;
-                    ((api.C5.b) o6).$init(o7, i8, o7);
+                    ((api.C5.OptionalHolder) o6).$init(o7, i8, o7);
                     o12 = o3;
                     o17 = o4;
                     o18 = o6;
@@ -79,13 +79,13 @@ public final class SubdomainStatisticsFragment$p$a {
                     ((api.java.util.List) o1).add(o3);
                     o3 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$g.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) o0).i;
-                    o19 = ((api.V2.n$f) o2).b();
-                    o20 = ((api.V2.n$f) o2).c();
-                    o21 = ((api.V2.n$f) o2).g();
-                    o6 = api.C5.a.$allocate();
-                    ((api.C5.a) o6).$init(o5);
-                    o5 = api.C5.b.$allocate();
-                    ((api.C5.b) o5).$init(o7, i8, o7);
+                    o19 = ((api.V2.SubdomainStatisticsViewModel$f) o2).b();
+                    o20 = ((api.V2.SubdomainStatisticsViewModel$f) o2).c();
+                    o21 = ((api.V2.SubdomainStatisticsViewModel$f) o2).g();
+                    o6 = api.C5.Holder.$allocate();
+                    ((api.C5.Holder) o6).$init(o5);
+                    o5 = api.C5.OptionalHolder.$allocate();
+                    ((api.C5.OptionalHolder) o5).$init(o7, i8, o7);
                     o17 = o3;
                     o18 = o4;
                     o22 = o6;
@@ -94,15 +94,15 @@ public final class SubdomainStatisticsFragment$p$a {
                     ((api.java.util.List) o1).add(o3);
                     o3 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$i.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) o0).i;
-                    o5 = ((api.V2.n$f) o2).h();
+                    o5 = ((api.V2.SubdomainStatisticsViewModel$f) o2).h();
                     ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$i) o3).$init(o4, o5);
                     ((api.java.util.List) o1).add(o3);
                     o3 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$c.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$p$a) o0).i;
                     ((api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$c) o3).$init(o4);
                     ((api.java.util.List) o1).add(o3);
-                    o3 = ((api.V2.n$f) o2).a();
-                    o3 = api.x3.g.b(o3);
+                    o3 = ((api.V2.SubdomainStatisticsViewModel$f) o2).a();
+                    o3 = api.x3.CollectionExtensions.b(o3);
                     o3 = bridge.Runtime.cast(o3, api.java.util.List.class);
                     if (o3 == null) { block = 8; continue; }
                 case 3:
@@ -117,15 +117,15 @@ public final class SubdomainStatisticsFragment$p$a {
                     if (i4 == 0) { block = 6; continue; }
                 case 5:
                     o4 = ((api.java.util.Iterator) o3).next();
-                    o4 = bridge.Runtime.cast(o4, api.W2.a.class);
+                    o4 = bridge.Runtime.cast(o4, api.W2.AppStatisticsData.class);
                     o12 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$a.$allocate();
-                    o5 = ((api.W2.a) o4).b();
-                    o6 = ((api.h.d$d) o5).b();
-                    o5 = ((api.W2.a) o4).b();
-                    o7 = ((api.h.d$d) o5).a();
-                    l8 = ((api.W2.a) o4).a();
-                    l10 = ((api.W2.a) o4).d();
-                    l16 = ((api.W2.a) o4).c();
+                    o5 = ((api.W2.AppStatisticsData) o4).b();
+                    o6 = ((api.h.AppsProvider$d) o5).b();
+                    o5 = ((api.W2.AppStatisticsData) o4).b();
+                    o7 = ((api.h.AppsProvider$d) o5).a();
+                    l8 = ((api.W2.AppStatisticsData) o4).a();
+                    l10 = ((api.W2.AppStatisticsData) o4).d();
+                    l16 = ((api.W2.AppStatisticsData) o4).c();
                     o4 = o12;
                     o5 = o14;
                     o18 = o3;
@@ -137,7 +137,7 @@ public final class SubdomainStatisticsFragment$p$a {
                     block = 4; continue;
                 case 6:
                     ((api.java.util.List) o1).addAll(o15);
-                    i2 = ((api.V2.n$f) o2).i();
+                    i2 = ((api.V2.SubdomainStatisticsViewModel$f) o2).i();
                     if (i2 == 0) { block = 9; continue; }
                 case 7:
                     o2 = api.com.adguard.android.ui.fragment.statistics.SubdomainStatisticsFragment$k.$allocate();

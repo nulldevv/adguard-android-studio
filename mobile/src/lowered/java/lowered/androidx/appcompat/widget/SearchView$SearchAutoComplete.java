@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.SearchView$SearchAutoComplete */
+/** SearchView.java (androidx.appcompat.widget.SearchView$SearchAutoComplete) */
 public final class SearchView$SearchAutoComplete {
     public boolean mHasPendingShowSoftInputRequest;
     /** Ljava/lang/Runnable; */

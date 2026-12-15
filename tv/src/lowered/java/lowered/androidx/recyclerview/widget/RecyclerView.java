@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.RecyclerView */
+/** RecyclerView.java (androidx.recyclerview.widget.RecyclerView) */
 public final class RecyclerView {
     public static final boolean ALLOW_SIZE_IN_UNSPECIFIED_SPEC = false;
     public static final boolean ALLOW_THREAD_GAP_WORK = false;
@@ -1834,7 +1834,7 @@ public final class RecyclerView {
                     ((api.java.lang.StringBuilder) oA1).append(oA2);
                     oA1 = ((api.java.lang.StringBuilder) oA1).$toString();
                     oA2 = "RecyclerView";
-                    api.io.sentry.android.core.w0.d(oA2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA2, oA1);
                     return;
             }
         }
@@ -3080,7 +3080,7 @@ public final class RecyclerView {
                     ((api.java.lang.IllegalStateException) arg1).$init(o0);
                     o0 = "RecyclerView";
                     o1 = "Cannot call this method in a scroll callback. Scroll callbacks mightbe run during a measure & layout pass where you cannot change theRecyclerView data. Any method call that might change the structureof the RecyclerView or the adapter contents should be postponed tothe next frame.";
-                    api.io.sentry.android.core.w0.g(o0, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, o1, arg1);
                 case 6:
                     return;
             }
@@ -3626,14 +3626,14 @@ public final class RecyclerView {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "No adapter attached; skipping layout";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                     return;
                 case 2:
                     o0 = ((api.androidx.recyclerview.widget.RecyclerView) self).mLayout;
                     if (o0 != null) { block = 4; continue; }
                 case 3:
                     o0 = "No layout manager attached; skipping layout";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                     return;
                 case 4:
                     o0 = ((api.androidx.recyclerview.widget.RecyclerView) self).mState;
@@ -4659,7 +4659,7 @@ public final class RecyclerView {
                 case 1:
                     oA1 = "RecyclerView";
                     oA2 = "Cannot fling without a LayoutManager set. Call setLayoutManager with a non-null argument.";
-                    api.io.sentry.android.core.w0.d(oA1, oA2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, oA2);
                     return i1;
                 case 2:
                     i2 = ((api.androidx.recyclerview.widget.RecyclerView) self).mLayoutSuppressed;
@@ -6386,7 +6386,7 @@ public final class RecyclerView {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     o0 = "RecyclerView";
-                    api.io.sentry.android.core.w0.d(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o0, arg1);
                     return i1;
                 case 20:
                     i5 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX(i4));
@@ -6846,7 +6846,7 @@ public final class RecyclerView {
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "RecyclerView";
-                    api.io.sentry.android.core.w0.d(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o1, o0);
                     return i8;
                 case 23:
                     i1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) o7).getX(i0));
@@ -7529,7 +7529,7 @@ public final class RecyclerView {
                 case 1:
                     oA1 = "RecyclerView";
                     oA2 = "Cannot scroll without a LayoutManager set. Call setLayoutManager with a non-null argument.";
-                    api.io.sentry.android.core.w0.d(oA1, oA2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, oA2);
                     return;
                 case 2:
                     i1 = ((api.androidx.recyclerview.widget.RecyclerView) self).mLayoutSuppressed;
@@ -7756,7 +7756,7 @@ public final class RecyclerView {
         Object oA1 = null, oA2 = null;
         oA1 = "RecyclerView";
         oA2 = "RecyclerView does not support scrolling to an absolute position. Use scrollToPosition instead";
-        api.io.sentry.android.core.w0.f(oA1, oA2);
+        api.io.sentry.android.core.SentryLogcatAdapter.f(oA1, oA2);
         return;
     }
 
@@ -7779,7 +7779,7 @@ public final class RecyclerView {
                 case 3:
                     oA1 = "RecyclerView";
                     o0 = "Cannot scroll to position a LayoutManager set. Call setLayoutManager with a non-null argument.";
-                    api.io.sentry.android.core.w0.d(oA1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, o0);
                     return;
                 case 4:
                     ((api.androidx.recyclerview.widget.RecyclerView$LayoutManager) o0).scrollToPosition(arg1);
@@ -8159,7 +8159,7 @@ public final class RecyclerView {
                     ((api.java.lang.StringBuilder) o1).append(oA1);
                     oA1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o1 = "RecyclerView";
-                    api.io.sentry.android.core.w0.f(o1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, oA1);
                     block = 4; continue;
                 case 3:
                     arg1 = ((api.android.view.ViewConfiguration) o0).getScaledPagingTouchSlop();
@@ -8265,7 +8265,7 @@ public final class RecyclerView {
                 case 1:
                     oA1 = "RecyclerView";
                     oA2 = "Cannot smooth scroll without a LayoutManager set. Call setLayoutManager with a non-null argument.";
-                    api.io.sentry.android.core.w0.d(oA1, oA2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, oA2);
                     return;
                 case 2:
                     i1 = ((api.androidx.recyclerview.widget.RecyclerView) self).mLayoutSuppressed;
@@ -8339,7 +8339,7 @@ public final class RecyclerView {
                 case 3:
                     oA1 = "RecyclerView";
                     o0 = "Cannot smooth scroll without a LayoutManager set. Call setLayoutManager with a non-null argument.";
-                    api.io.sentry.android.core.w0.d(oA1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, o0);
                     return;
                 case 4:
                     o1 = ((api.androidx.recyclerview.widget.RecyclerView) self).mState;

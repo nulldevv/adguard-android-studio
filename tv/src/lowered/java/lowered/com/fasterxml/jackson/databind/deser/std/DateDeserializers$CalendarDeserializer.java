@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.DateDeserializers$CalendarDeserializer */
+/** DateDeserializers.java (com.fasterxml.jackson.databind.deser.std.DateDeserializers$CalendarDeserializer) */
 public final class DateDeserializers$CalendarDeserializer {
     /** Ljava/lang/reflect/Constructor; */
     public Object _defaultCtor;

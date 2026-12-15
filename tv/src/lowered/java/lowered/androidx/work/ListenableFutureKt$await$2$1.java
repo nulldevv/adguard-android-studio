@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.ListenableFutureKt$await$2$1 */
+/** ListenableFuture.kt (androidx.work.ListenableFutureKt$await$2$1) */
 public final class ListenableFutureKt$await$2$1 {
     /** LX7/l; */
     public Object $cancellableContinuation;
@@ -26,11 +26,11 @@ public final class ListenableFutureKt$await$2$1 {
                 case 0:
                     try {
                         o0 = ((api.androidx.work.ListenableFutureKt$await$2$1) self).$cancellableContinuation;
-                        o1 = api.m6.o.e;
+                        o1 = api.m6.Result$o.e;
                         o1 = ((api.androidx.work.ListenableFutureKt$await$2$1) self).$this_await;
                         o1 = ((api.java.util.concurrent.Future) o1).get();
-                        o1 = api.m6.o.a(o1);
-                        ((api.r6.d) o0).resumeWith(o1);
+                        o1 = api.m6.Result$o.a(o1);
+                        ((api.r6.Continuation$d) o0).resumeWith(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 2; continue;
@@ -48,14 +48,14 @@ public final class ListenableFutureKt$await$2$1 {
                     if (i0 == 0) { block = 6; continue; }
                 case 5:
                     o0 = ((api.androidx.work.ListenableFutureKt$await$2$1) self).$cancellableContinuation;
-                    ((api.X7.l) o0).j(o1);
+                    ((api.X7.CancellableContinuation$l) o0).j(o1);
                     block = 7; continue;
                 case 6:
                     o0 = ((api.androidx.work.ListenableFutureKt$await$2$1) self).$cancellableContinuation;
-                    o2 = api.m6.o.e;
-                    o1 = api.m6.p.a(o1);
-                    o1 = api.m6.o.a(o1);
-                    ((api.r6.d) o0).resumeWith(o1);
+                    o2 = api.m6.Result$o.e;
+                    o1 = api.m6.Result$p.a(o1);
+                    o1 = api.m6.Result$o.a(o1);
+                    ((api.r6.Continuation$d) o0).resumeWith(o1);
                 case 7:
                     return;
             }

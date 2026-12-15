@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.StdKeySerializers$Default */
+/** StdKeySerializers.java (com.fasterxml.jackson.databind.ser.std.StdKeySerializers$Default) */
 public final class StdKeySerializers$Default {
     public static final int TYPE_BYTE_ARRAY = 7;
     public static final int TYPE_CALENDAR = 2;

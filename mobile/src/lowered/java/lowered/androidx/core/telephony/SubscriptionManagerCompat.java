@@ -1,6 +1,6 @@
 package lowered.androidx.core.telephony;
 
-/** androidx.core.telephony.SubscriptionManagerCompat */
+/** SubscriptionManagerCompat.java (androidx.core.telephony.SubscriptionManagerCompat) */
 public final class SubscriptionManagerCompat {
     /** Ljava/lang/reflect/Method; */
     public static Object sGetSlotIndexMethod;

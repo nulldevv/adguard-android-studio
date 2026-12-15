@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomsheet;
 
-/** com.google.android.material.bottomsheet.BottomSheetBehavior$3 */
+/** BottomSheetBehavior.java (com.google.android.material.bottomsheet.BottomSheetBehavior$3) */
 public final class BottomSheetBehavior$3 {
     /** Lcom/google/android/material/bottomsheet/BottomSheetBehavior; */
     public Object this$0;

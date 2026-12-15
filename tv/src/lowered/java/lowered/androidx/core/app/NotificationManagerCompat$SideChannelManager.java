@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationManagerCompat$SideChannelManager */
+/** NotificationManagerCompat.java (androidx.core.app.NotificationManagerCompat$SideChannelManager) */
 public final class NotificationManagerCompat$SideChannelManager {
     public static final int MSG_QUEUE_TASK = 0;
     public static final int MSG_RETRY_LISTENER_QUEUE = 3;
@@ -78,7 +78,7 @@ public final class NotificationManagerCompat$SideChannelManager {
                     ((api.java.lang.StringBuilder) o0).append$2(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "NotifManCompat";
-                    api.io.sentry.android.core.w0.f(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, o0);
                     o0 = ((api.androidx.core.app.NotificationManagerCompat$SideChannelManager) self).mContext;
                     ((api.android.content.Context) o0).unbindService(self);
                 case 5:
@@ -173,7 +173,7 @@ public final class NotificationManagerCompat$SideChannelManager {
                     arg1 = bridge.Runtime.cast(arg1, api.androidx.core.app.NotificationManagerCompat$SideChannelManager$ListenerRecord.class);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg2 = api.android.support.v4.app.a$a.asInterface(arg2);
+                    arg2 = api.android.support.v4.app.INotificationSideChannel$a.asInterface(arg2);
                     ((api.androidx.core.app.NotificationManagerCompat$SideChannelManager$ListenerRecord) arg1).service = arg2;
                     iA2 = 0;
                     arg2 = null;
@@ -316,7 +316,7 @@ public final class NotificationManagerCompat$SideChannelManager {
                     o3 = ((api.androidx.core.app.NotificationManagerCompat$SideChannelManager$ListenerRecord) arg1).componentName;
                     ((api.java.lang.StringBuilder) o2).append$2(o3);
                     o2 = ((api.java.lang.StringBuilder) o2).$toString();
-                    api.io.sentry.android.core.w0.g(o0, o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o0, o2, o1);
                     block = 17; continue;
                 case 15:
                     i1 = api.android.util.Log.isLoggable(o0, i1);
@@ -387,7 +387,7 @@ public final class NotificationManagerCompat$SideChannelManager {
                     o1 = " retries";
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    api.io.sentry.android.core.w0.f(o4, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o4, o0);
                     arg1 = ((api.androidx.core.app.NotificationManagerCompat$SideChannelManager$ListenerRecord) arg1).taskQueue;
                     ((api.java.util.ArrayDeque) arg1).clear();
                     return;
@@ -479,7 +479,7 @@ public final class NotificationManagerCompat$SideChannelManager {
                     o5 = ", not adding listener record.";
                     ((api.java.lang.StringBuilder) o3).append(o5);
                     o3 = ((api.java.lang.StringBuilder) o3).$toString();
-                    api.io.sentry.android.core.w0.f(o4, o3);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o4, o3);
                     block = 3; continue;
                 case 8:
                     ((api.java.util.Set) o2).add(o5);

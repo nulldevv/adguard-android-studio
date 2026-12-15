@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.SettableAnyProperty */
+/** SettableAnyProperty.java (com.fasterxml.jackson.databind.deser.SettableAnyProperty) */
 public final class SettableAnyProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/KeyDeserializer; */

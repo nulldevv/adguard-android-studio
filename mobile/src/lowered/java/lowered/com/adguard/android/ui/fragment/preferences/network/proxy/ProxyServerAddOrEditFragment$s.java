@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.proxy;
 
-/** com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$s */
+/** ProxyServerAddOrEditFragment.kt (com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$s) */
 public final class ProxyServerAddOrEditFragment$s {
     /** Lcom/adguard/android/ui/fragment/preferences/network/proxy/ProxyServerAddOrEditFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class ProxyServerAddOrEditFragment$s {
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$s) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class ProxyServerAddOrEditFragment$s {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.ProxyServerAddOrEditFragment$s) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -32,7 +32,7 @@ public final class ProxyServerAddOrEditFragment$s {
         i2 = 0;
         o2 = null;
         i3 = 2;
-        api.Z4.k.p(o0, i1, o2, i3, o2);
+        api.Z4.NavigationFragment.p(o0, i1, o2, i3, o2);
         return;
     }
 }

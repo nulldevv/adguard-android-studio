@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.ViewUtilsApi19 */
+/** ViewUtilsApi19.java (androidx.transition.ViewUtilsApi19) */
 public final class ViewUtilsApi19 {
     public static boolean sTryHiddenTransitionAlpha;
 

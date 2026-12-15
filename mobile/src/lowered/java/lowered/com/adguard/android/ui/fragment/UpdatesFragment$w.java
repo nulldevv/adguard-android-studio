@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.UpdatesFragment$w */
+/** UpdatesFragment.kt (com.adguard.android.ui.fragment.UpdatesFragment$w) */
 public final class UpdatesFragment$w {
     /** Landroid/view/View; */
     public Object e;
@@ -13,7 +13,7 @@ public final class UpdatesFragment$w {
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$w) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$w) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,7 +28,7 @@ public final class UpdatesFragment$w {
         Object o1 = null, o2 = null;
         int i0 = 0, i2 = 0, iA1 = 0;
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
         iA1 = api.e.f.k5;
         i0 = api.e.f.v4;
         arg2 = new int[] {iA1, i0};
@@ -36,9 +36,9 @@ public final class UpdatesFragment$w {
         o1 = api.android.os.Bundle.$allocate();
         ((api.android.os.Bundle) o1).$init();
         o2 = ((api.com.adguard.android.ui.fragment.UpdatesFragment) arg1).j0();
-        o1 = api.x3.c.i(o1, o2);
+        o1 = api.x3.BundleExtensions.i(o1, o2);
         i2 = api.e.f.A5;
-        o1 = api.x3.c.h(o1, i2);
+        o1 = api.x3.BundleExtensions.h(o1, i2);
         api.com.adguard.android.ui.fragment.UpdatesFragment.W(arg1, arg2, i0, o1);
         return;
     }
@@ -52,7 +52,7 @@ public final class UpdatesFragment$w {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$w) self).e;
                     i1 = (o0 instanceof api.android.view.ViewGroup ? 1 : 0);
                     i2 = 0;
@@ -76,7 +76,7 @@ public final class UpdatesFragment$w {
                     i1 = 0;
                     o1 = null;
                     i3 = 2;
-                    api.p5.l$a.a(arg1, i0, i1, i3, o2);
+                    api.p5.StartImage$a.a(arg1, i0, i1, i3, o2);
                     i0 = 8;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setEndIconVisibility(i0);
                     o0 = ((api.com.adguard.android.ui.fragment.UpdatesFragment$w) self).i;
@@ -92,7 +92,7 @@ public final class UpdatesFragment$w {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
         ((api.com.adguard.android.ui.fragment.UpdatesFragment$w) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

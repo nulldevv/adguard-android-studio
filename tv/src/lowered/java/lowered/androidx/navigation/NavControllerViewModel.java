@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavControllerViewModel */
+/** NavControllerViewModel.kt (androidx.navigation.NavControllerViewModel) */
 public final class NavControllerViewModel {
     /** Landroidx/navigation/NavControllerViewModel$Companion; */
     public static Object Companion;
@@ -50,20 +50,20 @@ public final class NavControllerViewModel {
     }
 
     /** clear(Ljava/lang/String;)V */
-    public static void clear(Object self, Object arg1) throws Throwable {
+    public static void clear(Object self, Object backStackEntryId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "backStackEntryId";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(backStackEntryId, o0);
                     o0 = ((api.androidx.navigation.NavControllerViewModel) self).viewModelStores;
-                    arg1 = ((api.java.util.Map) o0).remove(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.lifecycle.ViewModelStore.class);
-                    if (arg1 == null) { block = 2; continue; }
+                    backStackEntryId = ((api.java.util.Map) o0).remove(backStackEntryId);
+                    backStackEntryId = bridge.Runtime.cast(backStackEntryId, api.androidx.lifecycle.ViewModelStore.class);
+                    if (backStackEntryId == null) { block = 2; continue; }
                 case 1:
-                    ((api.androidx.lifecycle.ViewModelStore) arg1).clear();
+                    ((api.androidx.lifecycle.ViewModelStore) backStackEntryId).clear();
                 case 2:
                     return;
             }
@@ -71,23 +71,23 @@ public final class NavControllerViewModel {
     }
 
     /** getViewModelStore(Ljava/lang/String;)Landroidx/lifecycle/ViewModelStore; */
-    public static Object getViewModelStore(Object self, Object arg1) throws Throwable {
+    public static Object getViewModelStore(Object self, Object backStackEntryId) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "backStackEntryId";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(backStackEntryId, o0);
                     o0 = ((api.androidx.navigation.NavControllerViewModel) self).viewModelStores;
-                    o0 = ((api.java.util.Map) o0).get(arg1);
+                    o0 = ((api.java.util.Map) o0).get(backStackEntryId);
                     o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.ViewModelStore.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.lifecycle.ViewModelStore.$allocate();
                     ((api.androidx.lifecycle.ViewModelStore) o0).$init();
                     o1 = ((api.androidx.navigation.NavControllerViewModel) self).viewModelStores;
-                    ((api.java.util.Map) o1).put(arg1, o0);
+                    ((api.java.util.Map) o1).put(backStackEntryId, o0);
                 case 2:
                     return o0;
             }
@@ -158,7 +158,7 @@ public final class NavControllerViewModel {
                     ((api.java.lang.StringBuilder) o0).append$2(i1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o1 = "sb.toString()";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     return o0;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$h$c$c */
+/** FiltersFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$h$c$c) */
 public final class FiltersFragment$h$c$c {
     /** Lcom/adguard/android/ui/fragment/preferences/filters/FiltersFragment$h$c$c; */
     public static Object e;
@@ -18,7 +18,7 @@ public final class FiltersFragment$h$c$c {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -26,7 +26,7 @@ public final class FiltersFragment$h$c$c {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$h$c$c) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -39,7 +39,7 @@ public final class FiltersFragment$h$c$c {
             switch (block) {
                 case 0:
                     o0 = "entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     o1 = ((api.java.util.Collection) arg1).iterator();
@@ -61,9 +61,9 @@ public final class FiltersFragment$h$c$c {
                     i4 = i2 + 1;
                     o4 = api.f7.q.f0(arg1, i4);
                 case 5:
-                    o4 = bridge.Runtime.cast(o4, api.N4.S.class);
+                    o4 = bridge.Runtime.cast(o4, api.N4.RecyclerEntities$S.class);
                     o5 = o3;
-                    o5 = bridge.Runtime.cast(o5, api.N4.S.class);
+                    o5 = bridge.Runtime.cast(o5, api.N4.RecyclerEntities$S.class);
                     i5 = (o5 instanceof api.com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$c ? 1 : 0);
                     if (i5 == 0) { block = 10; continue; }
                 case 6:

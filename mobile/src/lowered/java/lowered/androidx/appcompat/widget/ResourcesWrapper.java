@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ResourcesWrapper */
+/** ResourcesWrapper.java (androidx.appcompat.widget.ResourcesWrapper) */
 public final class ResourcesWrapper {
     /** Landroid/content/res/Resources; */
     public Object mResources;

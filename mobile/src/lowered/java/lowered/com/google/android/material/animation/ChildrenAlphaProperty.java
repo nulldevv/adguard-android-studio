@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.animation;
 
-/** com.google.android.material.animation.ChildrenAlphaProperty */
+/** ChildrenAlphaProperty.java (com.google.android.material.animation.ChildrenAlphaProperty) */
 public final class ChildrenAlphaProperty {
     /** Landroid/util/Property; */
     public static Object CHILDREN_ALPHA;

@@ -1,42 +1,42 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.ConcatenatedFormatStructure */
+/** FormatStructure.kt (kotlinx.datetime.internal.format.ConcatenatedFormatStructure) */
 public final class ConcatenatedFormatStructure {
     /** Ljava/util/List; */
     public Object formats;
 
     /** <init>(Ljava/util/List;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object formats) throws Throwable {
         Object o0 = null;
         o0 = "formats";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(formats, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure) self).formats = arg1;
+        ((api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure) self).formats = formats;
         return;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure) self).formats;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure.class);
-                    arg1 = ((api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure) arg1).formats;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure.class);
+                    other = ((api.kotlinx.datetime.internal.format.ConcatenatedFormatStructure) other).formats;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     iA1 = 1;
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 4:
                     return iA1;
             }

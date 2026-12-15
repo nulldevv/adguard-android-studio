@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.search;
 
-/** com.google.android.material.search.SearchBar */
+/** SearchBar.java (com.google.android.material.search.SearchBar) */
 public final class SearchBar {
     public static final int DEFAULT_SCROLL_FLAGS = 53;
     public static final int DEF_STYLE_RES = 0;

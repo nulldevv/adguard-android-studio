@@ -1,8 +1,8 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$f */
+/** TvDialogDnsServersListFragment.kt (com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$f) */
 public final class TvDialogDnsServersListFragment$f {
-    public int g;
+    public int subtitleId;
     /** Lcom/adguard/android/ui/fragment/tv/TvDialogDnsServersListFragment; */
     public Object h;
 
@@ -24,8 +24,8 @@ public final class TvDialogDnsServersListFragment$f {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.L3.p) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$f) self).g = arg2;
+        ((api.L3.RecyclerEntities$p) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.tv.TvDialogDnsServersListFragment$f) self).subtitleId = arg2;
         return;
     }
 }

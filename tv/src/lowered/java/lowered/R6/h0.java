@@ -1,6 +1,6 @@
 package lowered.R6;
 
-/** R6.h0 */
+/** typeParameterUtils.kt (R6.h0) */
 public final class h0 {
 
     /** a(LI7/G;)LR6/T; */
@@ -12,13 +12,13 @@ public final class h0 {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.I7.G) arg1).J0();
-                    o0 = ((api.I7.h0) o0).q();
-                    i1 = (o0 instanceof api.R6.i ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    o0 = ((api.I7.KotlinType$G) arg1).J0();
+                    o0 = ((api.I7.TypeConstructor) o0).q();
+                    i1 = (o0 instanceof api.R6.ClassifierDescriptorWithTypeParameters ? 1 : 0);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = bridge.Runtime.cast(o0, api.R6.i.class);
+                    o0 = bridge.Runtime.cast(o0, api.R6.ClassifierDescriptorWithTypeParameters.class);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -44,40 +44,40 @@ public final class h0 {
                     o0 = null;
                     if (arg2 == null) { block = 10; continue; }
                 case 1:
-                    i1 = api.K7.k.m(arg2);
+                    i1 = api.K7.ErrorUtils.m(arg2);
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     block = 10; continue;
                 case 3:
-                    o1 = ((api.R6.i) arg2).t();
+                    o1 = ((api.R6.ClassifierDescriptorWithTypeParameters) arg2).t();
                     i1 = ((api.java.util.List) o1).size();
                     i1 = i1 + arg3;
-                    i2 = ((api.R6.i) arg2).J();
+                    i2 = ((api.R6.ClassifierDescriptorWithTypeParameters) arg2).J();
                     if (i2 != 0) { block = 7; continue; }
                 case 4:
-                    o2 = ((api.I7.G) arg1).H0();
+                    o2 = ((api.I7.KotlinType$G) arg1).H0();
                     i2 = ((api.java.util.List) o2).size();
                     if (i1 == i2) { block = 6; continue; }
                 case 5:
-                    i1 = api.u7.f.E(arg2);
+                    i1 = api.u7.DescriptorUtils.E(arg2);
                 case 6:
                     o1 = api.R6.T.$allocate();
-                    o2 = ((api.I7.G) arg1).H0();
-                    arg1 = ((api.I7.G) arg1).H0();
+                    o2 = ((api.I7.KotlinType$G) arg1).H0();
+                    arg1 = ((api.I7.KotlinType$G) arg1).H0();
                     iA0 = ((api.java.util.List) arg1).size();
                     arg1 = ((api.java.util.List) o2).subList(arg3, iA0);
                     ((api.R6.T) o1).$init(arg2, arg1, o0);
                     return o1;
                 case 7:
-                    o2 = ((api.I7.G) arg1).H0();
+                    o2 = ((api.I7.KotlinType$G) arg1).H0();
                     oA2 = ((api.java.util.List) o2).subList(arg3, i1);
                     o2 = api.R6.T.$allocate();
-                    o3 = ((api.R6.n) arg2).b();
-                    i4 = (o3 instanceof api.R6.i ? 1 : 0);
+                    o3 = ((api.R6.DeclarationDescriptorNonRoot) arg2).b();
+                    i4 = (o3 instanceof api.R6.ClassifierDescriptorWithTypeParameters ? 1 : 0);
                     if (i4 == 0) { block = 9; continue; }
                 case 8:
                     o0 = o3;
-                    o0 = bridge.Runtime.cast(o0, api.R6.i.class);
+                    o0 = bridge.Runtime.cast(o0, api.R6.ClassifierDescriptorWithTypeParameters.class);
                 case 9:
                     arg1 = api.R6.h0.b(arg1, o0, i1);
                     ((api.R6.T) o2).$init(arg2, oA2, arg1);
@@ -105,20 +105,20 @@ public final class h0 {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.R6.i) arg1).t();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    o0 = ((api.R6.ClassifierDescriptorWithTypeParameters) arg1).t();
                     o1 = "getDeclaredTypeParameters(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    i2 = ((api.R6.i) arg1).J();
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    i2 = ((api.R6.ClassifierDescriptorWithTypeParameters) arg1).J();
                     if (i2 != 0) { block = 3; continue; }
                 case 1:
-                    o2 = ((api.R6.n) arg1).b();
-                    i2 = (o2 instanceof api.R6.a ? 1 : 0);
+                    o2 = ((api.R6.DeclarationDescriptorNonRoot) arg1).b();
+                    i2 = (o2 instanceof api.R6.CallableDescriptor ? 1 : 0);
                     if (i2 != 0) { block = 3; continue; }
                 case 2:
                     return o0;
                 case 3:
-                    o2 = api.y7.c.r(arg1);
+                    o2 = api.y7.DescriptorUtils.r(arg1);
                     o3 = api.R6.h0$a.e;
                     o2 = api.U7.k.C(o2, o3);
                     o3 = api.R6.h0$b.e;
@@ -126,8 +126,8 @@ public final class h0 {
                     o3 = api.R6.h0$c.e;
                     o2 = api.U7.k.s(o2, o3);
                     o2 = api.U7.k.E(o2);
-                    o3 = api.y7.c.r(arg1);
-                    o3 = ((api.U7.h) o3).iterator();
+                    o3 = api.y7.DescriptorUtils.r(arg1);
+                    o3 = ((api.U7.Sequence) o3).iterator();
                 case 4:
                     i4 = ((api.java.util.Iterator) o3).hasNext();
                     i5 = 0;
@@ -135,20 +135,20 @@ public final class h0 {
                     if (i4 == 0) { block = 7; continue; }
                 case 5:
                     o4 = ((api.java.util.Iterator) o3).next();
-                    i6 = (o4 instanceof api.R6.e ? 1 : 0);
+                    i6 = (o4 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i6 == 0) { block = 4; continue; }
                 case 6:
                     block = 8; continue;
                 case 7:
                     o4 = o5;
                 case 8:
-                    o4 = bridge.Runtime.cast(o4, api.R6.e.class);
+                    o4 = bridge.Runtime.cast(o4, api.R6.ClassDescriptor.class);
                     if (o4 == null) { block = 11; continue; }
                 case 9:
-                    o3 = ((api.R6.h) o4).h();
+                    o3 = ((api.R6.ClassifierDescriptor) o4).h();
                     if (o3 == null) { block = 11; continue; }
                 case 10:
-                    o5 = ((api.I7.h0) o3).getParameters();
+                    o5 = ((api.I7.TypeConstructor) o3).getParameters();
                 case 11:
                     if (o5 != null) { block = 13; continue; }
                 case 12:
@@ -160,8 +160,8 @@ public final class h0 {
                     i3 = ((api.java.util.List) o5).isEmpty();
                     if (i3 == 0) { block = 16; continue; }
                 case 15:
-                    arg1 = ((api.R6.i) arg1).t();
-                    api.kotlin.jvm.internal.p.e(arg1, o1);
+                    arg1 = ((api.R6.ClassifierDescriptorWithTypeParameters) arg1).t();
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o1);
                     return arg1;
                 case 16:
                     o1 = api.n6.q.H0(o2, o5);
@@ -175,8 +175,8 @@ public final class h0 {
                     if (i3 == 0) { block = 19; continue; }
                 case 18:
                     o3 = ((api.java.util.Iterator) o1).next();
-                    o3 = bridge.Runtime.cast(o3, api.R6.g0.class);
-                    api.kotlin.jvm.internal.p.c(o3);
+                    o3 = bridge.Runtime.cast(o3, api.R6.TypeParameterDescriptor.class);
+                    api.kotlin.jvm.internal.Intrinsics.c(o3);
                     i4 = ((api.java.util.List) o0).size();
                     o3 = api.R6.h0.c(o3, arg1, i4);
                     ((api.java.util.Collection) o2).add(o3);

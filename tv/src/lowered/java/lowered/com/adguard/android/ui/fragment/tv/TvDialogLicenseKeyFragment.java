@@ -1,44 +1,44 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment */
+/** TvDialogLicenseKeyFragment.kt (com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) */
 public final class TvDialogLicenseKeyFragment {
     /** Lm6/g; */
     public Object j;
     /** Lf4/e; */
-    public Object k;
+    public Object softInputAssistant;
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructLEIT; */
-    public Object l;
+    public Object keyInput;
     /** Lcom/adguard/mobile/multikit/common/ui/view/tv/TvProgressButton; */
-    public Object m;
+    public Object continueButton;
     /** LF4/a; */
-    public Object n;
+    public Object stateBox;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.G3.b) self).$init();
+        ((api.G3.TvDialogFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$h.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$h) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$i.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$i) o2).$init(self);
-        o3 = api.m6.k.NONE;
+        o3 = api.m6.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$j.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$j) o4).$init(o2);
         o2 = api.m6.h.b(o3, o4);
-        o3 = api.b2.x.class;
-        o3 = api.kotlin.jvm.internal.G.b(o3);
+        o3 = api.b2.TvLogInLicenseKeyViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$k.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$k) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$l.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$l) o5).$init(o1, o2);
         o0 = api.androidx.fragment.app.FragmentViewModelLazyKt.createViewModelLazy(self, o3, o4, o5, o0);
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).j = o0;
-        o0 = api.f4.e.$allocate();
-        ((api.f4.e) o0).$init(self);
-        ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).k = o0;
+        o0 = api.f4.TvSoftInputModeAssistant.$allocate();
+        ((api.f4.TvSoftInputModeAssistant) o0).$init(self);
+        ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).softInputAssistant = o0;
         return;
     }
 
@@ -50,8 +50,8 @@ public final class TvDialogLicenseKeyFragment {
             switch (block) {
                 case 0:
                     arg2 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, arg2);
-                    arg2 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).l;
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
+                    arg2 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).keyInput;
                     if (arg2 == null) { block = 2; continue; }
                 case 1:
                     arg2 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg2).getTrimmedText();
@@ -74,25 +74,25 @@ public final class TvDialogLicenseKeyFragment {
 
     /** s(Lcom/adguard/android/ui/fragment/tv/TvDialogLicenseKeyFragment;)V */
     public static void s(Object arg1) throws Throwable {
-        ((api.G3.b) arg1).dismiss();
+        ((api.G3.TvDialogFragment) arg1).dismiss();
         return;
     }
 
     /** t(Lcom/adguard/android/ui/fragment/tv/TvDialogLicenseKeyFragment;)Lcom/adguard/mobile/multikit/common/ui/view/tv/TvProgressButton; */
     public static Object t(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).m;
+        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).continueButton;
         return arg1;
     }
 
     /** u(Lcom/adguard/android/ui/fragment/tv/TvDialogLicenseKeyFragment;)Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructLEIT; */
     public static Object u(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).l;
+        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).keyInput;
         return arg1;
     }
 
     /** v(Lcom/adguard/android/ui/fragment/tv/TvDialogLicenseKeyFragment;)LF4/a; */
     public static Object v(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).n;
+        arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) arg1).stateBox;
         return arg1;
     }
 
@@ -105,35 +105,35 @@ public final class TvDialogLicenseKeyFragment {
     /** A()V */
     public static void A(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).z();
-        o0 = ((api.b2.x) o0).c();
+        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).getVm();
+        o0 = ((api.b2.TvLogInLicenseKeyViewModel) o0).c();
         o1 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o2 = "getViewLifecycleOwner(...)";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         o2 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$b.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$b) o2).$init(self);
         o3 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$e.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$e) o3).$init(o2);
-        ((api.c4.h) o0).observe(o1, o3);
+        ((api.c4.RealTimeLiveData) o0).observe(o1, o3);
         return;
     }
 
     /** C()LF4/a; */
     public static Object C(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
-        o0 = api.F4.b.$allocate();
+        o0 = api.F4.StateBoxBuilder.$allocate();
         o1 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) o1).$init();
-        ((api.F4.b) o0).$init(o1);
+        ((api.F4.StateBoxBuilder) o0).$init(o1);
         o1 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a.Ready;
         o2 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$f.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$f) o2).$init(self);
-        o0 = ((api.F4.b) o0).a(o1, o2);
+        o0 = ((api.F4.StateBoxBuilder) o0).a(o1, o2);
         o2 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a.InProgress;
         o3 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$g.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$g) o3).$init(self);
-        o0 = ((api.F4.b) o0).a(o2, o3);
-        o0 = ((api.F4.b) o0).c(o1);
+        o0 = ((api.F4.StateBoxBuilder) o0).a(o2, o3);
+        o0 = ((api.F4.StateBoxBuilder) o0).c(o1);
         return o0;
     }
 
@@ -159,25 +159,25 @@ public final class TvDialogLicenseKeyFragment {
     /** m()Landroid/view/View; */
     public static Object m(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).l;
+        o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).keyInput;
         return o0;
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.f(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.f(inflater, savedInstanceState);
         iA3 = api.e.f.y;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i2 = 0, i3 = 0, iA2 = 0;
         int block = 0;
@@ -185,18 +185,18 @@ public final class TvDialogLicenseKeyFragment {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(arg1, arg2);
-                    arg2 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).k;
+                    api.kotlin.jvm.internal.Intrinsics.f(view, o0);
+                    ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(view, savedInstanceState);
+                    savedInstanceState = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).softInputAssistant;
                     i0 = api.e.e.q1;
-                    o0 = ((api.android.view.View) arg1).findViewById(i0);
+                    o0 = ((api.android.view.View) view).findViewById(i0);
                     o1 = "findViewById(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    ((api.f4.e) arg2).g(o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    ((api.f4.TvSoftInputModeAssistant) savedInstanceState).g(o0);
                     iA2 = api.e.e.K0;
-                    arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-                    arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT.class);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg2).getEditTextView();
+                    savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT.class);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) savedInstanceState).getEditTextView();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
@@ -211,22 +211,22 @@ public final class TvDialogLicenseKeyFragment {
                     ((api.android.widget.TextView) o0).setFilters(o2);
                 case 3:
                     o0 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$c.$allocate();
-                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$c) o0).$init(arg2);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg2).setEndIconClickListener(o0);
-                    api.kotlin.jvm.internal.p.c(arg2);
+                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$c) o0).$init(savedInstanceState);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) savedInstanceState).setEndIconClickListener(o0);
+                    api.kotlin.jvm.internal.Intrinsics.c(savedInstanceState);
                     o0 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$d.$allocate();
                     ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$d) o0).$init(self);
-                    api.T3.b.a(arg2, o0);
-                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).l = arg2;
+                    api.T3.ConstructLEITExtensions.a(savedInstanceState, o0);
+                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).keyInput = savedInstanceState;
                     iA2 = api.e.e.a0;
-                    arg1 = ((api.android.view.View) arg1).findViewById(iA2);
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton.class);
-                    arg2 = api.G1.x.$allocate();
-                    ((api.G1.x) arg2).$init(self);
-                    ((api.android.view.View) arg1).setOnClickListener(arg2);
-                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).m = arg1;
-                    arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).C();
-                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).n = arg1;
+                    view = ((api.android.view.View) view).findViewById(iA2);
+                    view = bridge.Runtime.cast(view, api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton.class);
+                    savedInstanceState = api.G1.x.$allocate();
+                    ((api.G1.x) savedInstanceState).$init(self);
+                    ((api.android.view.View) view).setOnClickListener(savedInstanceState);
+                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).continueButton = view;
+                    view = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).C();
+                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).stateBox = view;
                     ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).A();
                     return;
             }
@@ -234,40 +234,40 @@ public final class TvDialogLicenseKeyFragment {
     }
 
     /** x(Ljava/lang/String;)V */
-    public static void x(Object self, Object arg1) throws Throwable {
+    public static void x(Object self, Object key) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == null) { block = 8; continue; }
+                    if (key == null) { block = 8; continue; }
                 case 1:
-                    i0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).y(arg1);
+                    i0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).y(key);
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
                     block = 8; continue;
                 case 3:
-                    o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).n;
+                    o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).stateBox;
                     if (o0 == null) { block = 5; continue; }
                 case 4:
                     o1 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a.InProgress;
-                    ((api.F4.a) o0).a(o1);
+                    ((api.F4.StateBox) o0).a(o1);
                 case 5:
-                    o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).z();
-                    ((api.b2.x) o0).b(arg1);
-                    arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).m;
-                    if (arg1 == null) { block = 7; continue; }
+                    o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).getVm();
+                    ((api.b2.TvLogInLicenseKeyViewModel) o0).b(key);
+                    key = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).continueButton;
+                    if (key == null) { block = 7; continue; }
                 case 6:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) arg1).k();
+                    ((api.com.adguard.mobile.multikit.common.ui.view.tv.TvProgressButton) key).k();
                 case 7:
                     return;
                 case 8:
-                    arg1 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).l;
-                    if (arg1 == null) { block = 10; continue; }
+                    key = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).keyInput;
+                    if (key == null) { block = 10; continue; }
                 case 9:
                     i0 = api.e.j.S0;
-                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).D(arg1, i0);
+                    ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).D(key, i0);
                 case 10:
                     return;
             }
@@ -275,14 +275,14 @@ public final class TvDialogLicenseKeyFragment {
     }
 
     /** y(Ljava/lang/String;)Z */
-    public static int y(Object self, Object arg1) throws Throwable {
+    public static int y(Object self, Object value) throws Throwable {
         Object o2 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = api.V7.o.y(arg1);
+                    i0 = api.V7.o.y(value);
                     i1 = 1;
                     i0 = i0 ^ i1;
                     i2 = 0;
@@ -293,7 +293,7 @@ public final class TvDialogLicenseKeyFragment {
                     i3 = 0;
                     o3 = null;
                     o4 = " ";
-                    iA1 = api.V7.o.P(arg1, o4, i2, i0, o3);
+                    iA1 = api.V7.o.P(value, o4, i2, i0, o3);
                     if (iA1 != 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
@@ -306,11 +306,11 @@ public final class TvDialogLicenseKeyFragment {
     }
 
     /** z()Lb2/x; */
-    public static Object z(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment) self).j;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.b2.x.class);
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.b2.TvLogInLicenseKeyViewModel.class);
         return o0;
     }
 }

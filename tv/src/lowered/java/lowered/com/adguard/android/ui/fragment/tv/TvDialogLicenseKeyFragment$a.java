@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a */
+/** TvDialogLicenseKeyFragment.kt (com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a) */
 public final class TvDialogLicenseKeyFragment$a {
     /** Lu6/a; */
     public static Object $ENTRIES;
@@ -37,7 +37,7 @@ public final class TvDialogLicenseKeyFragment$a {
         api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a.InProgress = o0;
         o0 = api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a.$values();
         api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a.$VALUES = o0;
-        o0 = api.u6.b.a(o0);
+        o0 = api.u6.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.tv.TvDialogLicenseKeyFragment$a.$ENTRIES = o0;
         return;
     }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.TokenBuffer */
+/** TokenBuffer.java (com.fasterxml.jackson.databind.util.TokenBuffer) */
 public final class TokenBuffer {
     public static int DEFAULT_GENERATOR_FEATURES;
     public int _appendAt;

@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDeepLink$Builder */
+/** NavDeepLink.kt (androidx.navigation.NavDeepLink$Builder) */
 public final class NavDeepLink$Builder {
     /** Landroidx/navigation/NavDeepLink$Builder$Companion; */
     public static Object Companion;
@@ -70,7 +70,7 @@ public final class NavDeepLink$Builder {
             switch (block) {
                 case 0:
                     o0 = "action";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.java.lang.CharSequence) arg1).length();
                     if (i0 <= 0) { block = 2; continue; }
                 case 1:
@@ -87,20 +87,20 @@ public final class NavDeepLink$Builder {
     }
 
     /** setMimeType(Ljava/lang/String;)Landroidx/navigation/NavDeepLink$Builder; */
-    public static Object setMimeType(Object self, Object arg1) throws Throwable {
+    public static Object setMimeType(Object self, Object mimeType) throws Throwable {
         Object o0 = null;
         o0 = "mimeType";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.navigation.NavDeepLink$Builder) self).mimeType = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(mimeType, o0);
+        ((api.androidx.navigation.NavDeepLink$Builder) self).mimeType = mimeType;
         return self;
     }
 
     /** setUriPattern(Ljava/lang/String;)Landroidx/navigation/NavDeepLink$Builder; */
-    public static Object setUriPattern(Object self, Object arg1) throws Throwable {
+    public static Object setUriPattern(Object self, Object uriPattern) throws Throwable {
         Object o0 = null;
         o0 = "uriPattern";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.navigation.NavDeepLink$Builder) self).uriPattern = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(uriPattern, o0);
+        ((api.androidx.navigation.NavDeepLink$Builder) self).uriPattern = uriPattern;
         return self;
     }
 }

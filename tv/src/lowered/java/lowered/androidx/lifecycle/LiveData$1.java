@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.LiveData$1 */
+/** LiveData.java (androidx.lifecycle.LiveData$1) */
 public final class LiveData$1 {
     /** Landroidx/lifecycle/LiveData; */
     public Object this$0;

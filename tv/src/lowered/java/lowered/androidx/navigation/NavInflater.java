@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavInflater */
+/** NavInflater.kt (androidx.navigation.NavInflater) */
 public final class NavInflater {
     public static final String APPLICATION_ID_PLACEHOLDER = "${applicationId}";
     /** Landroidx/navigation/NavInflater$Companion; */
@@ -32,20 +32,20 @@ public final class NavInflater {
     }
 
     /** <init>(Landroid/content/Context;Landroidx/navigation/NavigatorProvider;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object context, Object navigatorProvider) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "navigatorProvider";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(navigatorProvider, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavInflater) self).context = arg1;
-        ((api.androidx.navigation.NavInflater) self).navigatorProvider = arg2;
+        ((api.androidx.navigation.NavInflater) self).context = context;
+        ((api.androidx.navigation.NavInflater) self).navigatorProvider = navigatorProvider;
         return;
     }
 
     /** inflate(Landroid/content/res/Resources;Landroid/content/res/XmlResourceParser;Landroid/util/AttributeSet;I)Landroidx/navigation/NavDestination; */
-    public static Object inflate(Object self, Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+    public static Object inflate(Object self, Object arg1, Object arg2, Object attrs, int graphResId) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0, i2 = 0, i3 = 0, i6 = 0, i7 = 0, i8 = 0;
         int block = 0;
@@ -55,11 +55,11 @@ public final class NavInflater {
                     o0 = ((api.androidx.navigation.NavInflater) self).navigatorProvider;
                     o1 = ((api.org.xmlpull.v1.XmlPullParser) arg2).getName();
                     o2 = "parser.name";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
-                    o0 = ((api.androidx.navigation.NavigatorProvider) o0).getNavigator$2(o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+                    o0 = ((api.androidx.navigation.NavigatorProvider) o0).getNavigator2(o1);
                     o0 = ((api.androidx.navigation.Navigator) o0).createDestination();
                     o1 = ((api.androidx.navigation.NavInflater) self).context;
-                    ((api.androidx.navigation.NavDestination) o0).onInflate(o1, arg3);
+                    ((api.androidx.navigation.NavDestination) o0).onInflate(o1, attrs);
                     i1 = ((api.org.xmlpull.v1.XmlPullParser) arg2).getDepth();
                     i7 = 1;
                     i8 = i1 + 1;
@@ -84,43 +84,43 @@ public final class NavInflater {
                 case 8:
                     o1 = ((api.org.xmlpull.v1.XmlPullParser) arg2).getName();
                     o2 = "argument";
-                    i2 = api.kotlin.jvm.internal.p.a(o2, o1);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, o1);
                     if (i2 == 0) { block = 10; continue; }
                 case 9:
-                    ((api.androidx.navigation.NavInflater) self).inflateArgumentForDestination(arg1, o0, arg3, arg4);
+                    ((api.androidx.navigation.NavInflater) self).inflateArgumentForDestination(arg1, o0, attrs, graphResId);
                     block = 1; continue;
                 case 10:
                     o2 = "deepLink";
-                    i2 = api.kotlin.jvm.internal.p.a(o2, o1);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, o1);
                     if (i2 == 0) { block = 12; continue; }
                 case 11:
-                    ((api.androidx.navigation.NavInflater) self).inflateDeepLink(arg1, o0, arg3);
+                    ((api.androidx.navigation.NavInflater) self).inflateDeepLink(arg1, o0, attrs);
                     block = 1; continue;
                 case 12:
                     o2 = "action";
-                    i2 = api.kotlin.jvm.internal.p.a(o2, o1);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, o1);
                     if (i2 == 0) { block = 14; continue; }
                 case 13:
                     o1 = self;
                     o2 = arg1;
                     o3 = o0;
-                    o4 = arg3;
+                    o4 = attrs;
                     o5 = arg2;
-                    i6 = arg4;
+                    i6 = graphResId;
                     ((api.androidx.navigation.NavInflater) o1).inflateAction(o2, o3, o4, o5, i6);
                     block = 1; continue;
                 case 14:
                     o2 = "include";
-                    i1 = api.kotlin.jvm.internal.p.a(o2, o1);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o2, o1);
                     if (i1 == 0) { block = 17; continue; }
                 case 15:
                     i1 = (o0 instanceof api.androidx.navigation.NavGraph ? 1 : 0);
                     if (i1 == 0) { block = 17; continue; }
                 case 16:
                     o1 = api.androidx.navigation.R$styleable.NavInclude;
-                    o1 = ((api.android.content.res.Resources) arg1).obtainAttributes(arg3, o1);
+                    o1 = ((api.android.content.res.Resources) arg1).obtainAttributes(attrs, o1);
                     o2 = "res.obtainAttributes(att\u2026n.R.styleable.NavInclude)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     i2 = api.androidx.navigation.R$styleable.NavInclude_graph;
                     i3 = 0;
                     o3 = null;
@@ -129,7 +129,7 @@ public final class NavInflater {
                     o3 = bridge.Runtime.cast(o3, api.androidx.navigation.NavGraph.class);
                     o2 = ((api.androidx.navigation.NavInflater) self).inflate(i2);
                     ((api.androidx.navigation.NavGraph) o3).addDestination(o2);
-                    o2 = api.m6.E.a;
+                    o2 = api.m6.Unit.a;
                     ((api.android.content.res.TypedArray) o1).recycle();
                     block = 1; continue;
                 case 17:
@@ -138,7 +138,7 @@ public final class NavInflater {
                 case 18:
                     o1 = o0;
                     o1 = bridge.Runtime.cast(o1, api.androidx.navigation.NavGraph.class);
-                    o2 = ((api.androidx.navigation.NavInflater) self).inflate(arg1, arg2, arg3, arg4);
+                    o2 = ((api.androidx.navigation.NavInflater) self).inflate(arg1, arg2, attrs, graphResId);
                     ((api.androidx.navigation.NavGraph) o1).addDestination(o2);
                     block = 1; continue;
                 case 19:
@@ -148,7 +148,7 @@ public final class NavInflater {
     }
 
     /** inflateAction(Landroid/content/res/Resources;Landroidx/navigation/NavDestination;Landroid/util/AttributeSet;Landroid/content/res/XmlResourceParser;I)V */
-    public static void inflateAction(Object self, Object arg1, Object arg2, Object arg3, Object arg4, int arg5) throws Throwable {
+    public static void inflateAction(Object self, Object res, Object dest, Object attrs, Object parser, int graphResId) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null, o7 = null, o9 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, iA1 = 0;
         int block = 0;
@@ -158,10 +158,10 @@ public final class NavInflater {
                     o0 = ((api.androidx.navigation.NavInflater) self).context;
                     o1 = api.androidx.navigation.common.R$styleable.NavAction;
                     o2 = "NavAction";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     i2 = 0;
                     o2 = null;
-                    o0 = ((api.android.content.Context) o0).obtainStyledAttributes(arg3, o1, i2, i2);
+                    o0 = ((api.android.content.Context) o0).obtainStyledAttributes(attrs, o1, i2, i2);
                     i1 = api.androidx.navigation.common.R$styleable.NavAction_android_id;
                     i1 = ((api.android.content.res.TypedArray) o0).getResourceId(i1, i2);
                     i3 = api.androidx.navigation.common.R$styleable.NavAction_destination;
@@ -208,14 +208,14 @@ public final class NavInflater {
                     ((api.androidx.navigation.NavAction) o3).setNavOptions(o2);
                     o2 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o2).$init();
-                    i4 = ((api.org.xmlpull.v1.XmlPullParser) arg4).getDepth();
+                    i4 = ((api.org.xmlpull.v1.XmlPullParser) parser).getDepth();
                     i5 = 1;
                     i4 = i4 + i5;
                 case 1:
-                    i6 = ((api.org.xmlpull.v1.XmlPullParser) arg4).next();
+                    i6 = ((api.org.xmlpull.v1.XmlPullParser) parser).next();
                     if (i6 == i5) { block = 10; continue; }
                 case 2:
-                    i7 = ((api.org.xmlpull.v1.XmlPullParser) arg4).getDepth();
+                    i7 = ((api.org.xmlpull.v1.XmlPullParser) parser).getDepth();
                     if (i7 >= i4) { block = 4; continue; }
                 case 3:
                     i8 = 3;
@@ -230,12 +230,12 @@ public final class NavInflater {
                 case 7:
                     block = 1; continue;
                 case 8:
-                    o6 = ((api.org.xmlpull.v1.XmlPullParser) arg4).getName();
+                    o6 = ((api.org.xmlpull.v1.XmlPullParser) parser).getName();
                     o7 = "argument";
-                    i6 = api.kotlin.jvm.internal.p.a(o7, o6);
+                    i6 = api.kotlin.jvm.internal.Intrinsics.a(o7, o6);
                     if (i6 == 0) { block = 1; continue; }
                 case 9:
-                    ((api.androidx.navigation.NavInflater) self).inflateArgumentForBundle(arg1, o2, arg3, arg5);
+                    ((api.androidx.navigation.NavInflater) self).inflateArgumentForBundle(res, o2, attrs, graphResId);
                     block = 1; continue;
                 case 10:
                     iA1 = ((api.android.os.BaseBundle) o2).isEmpty();
@@ -243,7 +243,7 @@ public final class NavInflater {
                 case 11:
                     ((api.androidx.navigation.NavAction) o3).setDefaultArguments(o2);
                 case 12:
-                    ((api.androidx.navigation.NavDestination) arg2).putAction(i1, o3);
+                    ((api.androidx.navigation.NavDestination) dest).putAction(i1, o3);
                     ((api.android.content.res.TypedArray) o0).recycle();
                     return;
             }
@@ -251,7 +251,7 @@ public final class NavInflater {
     }
 
     /** inflateArgument(Landroid/content/res/TypedArray;Landroid/content/res/Resources;I)Landroidx/navigation/NavArgument; */
-    public static Object inflateArgument(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static Object inflateArgument(Object self, Object arg1, Object res, int graphResId) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, oA3 = null;
         int i1 = 0, i2 = 0, i5 = 0, i7 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -281,16 +281,16 @@ public final class NavInflater {
                     if (o8 == null) { block = 4; continue; }
                 case 3:
                     o4 = api.androidx.navigation.NavType.Companion;
-                    oA3 = ((api.android.content.res.Resources) arg2).getResourcePackageName(arg3);
+                    oA3 = ((api.android.content.res.Resources) res).getResourcePackageName(graphResId);
                     oA3 = ((api.androidx.navigation.NavType$Companion) o4).fromArgType(o8, oA3);
                     o6 = oA3;
                     block = 5; continue;
                 case 4:
                     o6 = o1;
                 case 5:
-                    arg3 = api.androidx.navigation.common.R$styleable.NavArgument_android_defaultValue;
-                    arg3 = ((api.android.content.res.TypedArray) arg1).getValue(arg3, o3);
-                    if (arg3 == 0) { block = 37; continue; }
+                    graphResId = api.androidx.navigation.common.R$styleable.NavArgument_android_defaultValue;
+                    graphResId = ((api.android.content.res.TypedArray) arg1).getValue(graphResId, o3);
+                    if (graphResId == 0) { block = 37; continue; }
                 case 6:
                     oA3 = api.androidx.navigation.NavType.ReferenceType;
                     o1 = "\' for ";
@@ -314,18 +314,18 @@ public final class NavInflater {
                     block = 37; continue;
                 case 12:
                     arg1 = api.org.xmlpull.v1.XmlPullParserException.$allocate();
-                    arg2 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg2).$init();
-                    ((api.java.lang.StringBuilder) arg2).append(o4);
+                    res = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) res).$init();
+                    ((api.java.lang.StringBuilder) res).append(o4);
                     oA3 = ((api.android.util.TypedValue) o3).string;
-                    ((api.java.lang.StringBuilder) arg2).append$2(oA3);
-                    ((api.java.lang.StringBuilder) arg2).append(o1);
+                    ((api.java.lang.StringBuilder) res).append$2(oA3);
+                    ((api.java.lang.StringBuilder) res).append(o1);
                     oA3 = ((api.androidx.navigation.NavType) o6).getName();
-                    ((api.java.lang.StringBuilder) arg2).append(oA3);
+                    ((api.java.lang.StringBuilder) res).append(oA3);
                     oA3 = ". Must be a reference to a resource.";
-                    ((api.java.lang.StringBuilder) arg2).append(oA3);
-                    arg2 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(arg2);
+                    ((api.java.lang.StringBuilder) res).append(oA3);
+                    res = ((api.java.lang.StringBuilder) res).$toString();
+                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(res);
                     throw (Throwable) arg1;
                 case 13:
                     i7 = ((api.android.util.TypedValue) o3).resourceId;
@@ -338,22 +338,22 @@ public final class NavInflater {
                     block = 37; continue;
                 case 16:
                     arg1 = api.org.xmlpull.v1.XmlPullParserException.$allocate();
-                    arg2 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg2).$init();
-                    ((api.java.lang.StringBuilder) arg2).append(o4);
+                    res = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) res).$init();
+                    ((api.java.lang.StringBuilder) res).append(o4);
                     o0 = ((api.android.util.TypedValue) o3).string;
-                    ((api.java.lang.StringBuilder) arg2).append$2(o0);
-                    ((api.java.lang.StringBuilder) arg2).append(o1);
+                    ((api.java.lang.StringBuilder) res).append$2(o0);
+                    ((api.java.lang.StringBuilder) res).append(o1);
                     o0 = ((api.androidx.navigation.NavType) o6).getName();
-                    ((api.java.lang.StringBuilder) arg2).append(o0);
+                    ((api.java.lang.StringBuilder) res).append(o0);
                     o0 = ". You must use a \"";
-                    ((api.java.lang.StringBuilder) arg2).append(o0);
+                    ((api.java.lang.StringBuilder) res).append(o0);
                     oA3 = ((api.androidx.navigation.NavType) oA3).getName();
-                    ((api.java.lang.StringBuilder) arg2).append(oA3);
+                    ((api.java.lang.StringBuilder) res).append(oA3);
                     oA3 = "\" type to reference other resources.";
-                    ((api.java.lang.StringBuilder) arg2).append(oA3);
-                    arg2 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(arg2);
+                    ((api.java.lang.StringBuilder) res).append(oA3);
+                    res = ((api.java.lang.StringBuilder) res).$toString();
+                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(res);
                     throw (Throwable) arg1;
                 case 17:
                     oA3 = api.androidx.navigation.NavType.StringType;
@@ -364,14 +364,14 @@ public final class NavInflater {
                     block = 37; continue;
                 case 19:
                     iA1 = ((api.android.util.TypedValue) o3).type;
-                    arg3 = 3;
-                    if (iA1 == arg3) { block = 34; continue; }
+                    graphResId = 3;
+                    if (iA1 == graphResId) { block = 34; continue; }
                 case 20:
-                    arg3 = 4;
-                    if (iA1 == arg3) { block = 33; continue; }
+                    graphResId = 4;
+                    if (iA1 == graphResId) { block = 33; continue; }
                 case 21:
-                    arg3 = 5;
-                    if (iA1 == arg3) { block = 32; continue; }
+                    graphResId = 5;
+                    if (iA1 == graphResId) { block = 32; continue; }
                 case 22:
                     iA2 = 18;
                     if (iA1 == iA2) { block = 29; continue; }
@@ -387,7 +387,7 @@ public final class NavInflater {
                     o4 = api.androidx.navigation.NavInflater.Companion;
                     o9 = "float";
                     o5 = o3;
-                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType$navigation_runtime_release(o5, o6, o7, o8, o9);
+                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType(o5, o6, o7, o8, o9);
                     iA1 = ((api.android.util.TypedValue) o3).data;
                     iA1 = Float.floatToRawIntBits((float) iA1);
                     o1 = api.java.lang.Float.valueOf(Float.intBitsToFloat(iA1));
@@ -397,27 +397,27 @@ public final class NavInflater {
                     o7 = api.androidx.navigation.NavType.IntType;
                     o9 = "integer";
                     o5 = o3;
-                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType$navigation_runtime_release(o5, o6, o7, o8, o9);
+                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType(o5, o6, o7, o8, o9);
                     iA1 = ((api.android.util.TypedValue) o3).data;
                     o1 = api.java.lang.Integer.valueOf(iA1);
                     block = 37; continue;
                 case 28:
                     arg1 = api.org.xmlpull.v1.XmlPullParserException.$allocate();
-                    arg2 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg2).$init();
+                    res = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) res).$init();
                     oA3 = "unsupported argument type ";
-                    ((api.java.lang.StringBuilder) arg2).append(oA3);
-                    arg3 = ((api.android.util.TypedValue) o3).type;
-                    ((api.java.lang.StringBuilder) arg2).append(arg3);
-                    arg2 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(arg2);
+                    ((api.java.lang.StringBuilder) res).append(oA3);
+                    graphResId = ((api.android.util.TypedValue) o3).type;
+                    ((api.java.lang.StringBuilder) res).append(graphResId);
+                    res = ((api.java.lang.StringBuilder) res).$toString();
+                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(res);
                     throw (Throwable) arg1;
                 case 29:
                     o4 = api.androidx.navigation.NavInflater.Companion;
                     o7 = api.androidx.navigation.NavType.BoolType;
                     o9 = "boolean";
                     o5 = o3;
-                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType$navigation_runtime_release(o5, o6, o7, o8, o9);
+                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType(o5, o6, o7, o8, o9);
                     iA1 = ((api.android.util.TypedValue) o3).data;
                     if (iA1 == 0) { block = 31; continue; }
                 case 30:
@@ -430,8 +430,8 @@ public final class NavInflater {
                     o7 = api.androidx.navigation.NavType.IntType;
                     o9 = "dimension";
                     o5 = o3;
-                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType$navigation_runtime_release(o5, o6, o7, o8, o9);
-                    arg1 = ((api.android.content.res.Resources) arg2).getDisplayMetrics();
+                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType(o5, o6, o7, o8, o9);
+                    arg1 = ((api.android.content.res.Resources) res).getDisplayMetrics();
                     iA1 = Float.floatToRawIntBits(((api.android.util.TypedValue) o3).getDimension(arg1));
                     iA1 = (int) Float.intBitsToFloat(iA1);
                     o1 = api.java.lang.Integer.valueOf(iA1);
@@ -441,7 +441,7 @@ public final class NavInflater {
                     o7 = api.androidx.navigation.NavType.FloatType;
                     o9 = "float";
                     o5 = o3;
-                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType$navigation_runtime_release(o5, o6, o7, o8, o9);
+                    o6 = ((api.androidx.navigation.NavInflater$Companion) o4).checkNavType(o5, o6, o7, o8, o9);
                     iA1 = Float.floatToRawIntBits(((api.android.util.TypedValue) o3).getFloat());
                     o1 = api.java.lang.Float.valueOf(Float.intBitsToFloat(iA1));
                     block = 37; continue;
@@ -450,8 +450,8 @@ public final class NavInflater {
                     arg1 = ((api.java.lang.Object) arg1).$toString();
                     if (o6 != null) { block = 36; continue; }
                 case 35:
-                    arg2 = api.androidx.navigation.NavType.Companion;
-                    o6 = ((api.androidx.navigation.NavType$Companion) arg2).inferFromValue(arg1);
+                    res = api.androidx.navigation.NavType.Companion;
+                    o6 = ((api.androidx.navigation.NavType$Companion) res).inferFromValue(arg1);
                 case 36:
                     o1 = ((api.androidx.navigation.NavType) o6).parseValue(arg1);
                 case 37:
@@ -470,7 +470,7 @@ public final class NavInflater {
     }
 
     /** inflateArgumentForBundle(Landroid/content/res/Resources;Landroid/os/Bundle;Landroid/util/AttributeSet;I)V */
-    public static void inflateArgumentForBundle(Object self, Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+    public static void inflateArgumentForBundle(Object self, Object arg1, Object bundle, Object attrs, int graphResId) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -478,35 +478,35 @@ public final class NavInflater {
             switch (block) {
                 case 0:
                     o0 = api.androidx.navigation.common.R$styleable.NavArgument;
-                    arg3 = ((api.android.content.res.Resources) arg1).obtainAttributes(arg3, o0);
+                    attrs = ((api.android.content.res.Resources) arg1).obtainAttributes(attrs, o0);
                     o0 = "res.obtainAttributes(att\u2026 R.styleable.NavArgument)";
-                    api.kotlin.jvm.internal.p.e(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(attrs, o0);
                     i0 = api.androidx.navigation.common.R$styleable.NavArgument_android_name;
-                    o0 = ((api.android.content.res.TypedArray) arg3).getString(i0);
+                    o0 = ((api.android.content.res.TypedArray) attrs).getString(i0);
                     if (o0 == null) { block = 4; continue; }
                 case 1:
                     o1 = "array.getString(R.stylea\u2026uments must have a name\")";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    arg1 = ((api.androidx.navigation.NavInflater) self).inflateArgument(arg3, arg1, arg4);
-                    arg4 = ((api.androidx.navigation.NavArgument) arg1).isDefaultValuePresent();
-                    if (arg4 == 0) { block = 3; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    arg1 = ((api.androidx.navigation.NavInflater) self).inflateArgument(attrs, arg1, graphResId);
+                    graphResId = ((api.androidx.navigation.NavArgument) arg1).isDefaultValuePresent();
+                    if (graphResId == 0) { block = 3; continue; }
                 case 2:
-                    ((api.androidx.navigation.NavArgument) arg1).putDefaultValue(o0, arg2);
+                    ((api.androidx.navigation.NavArgument) arg1).putDefaultValue(o0, bundle);
                 case 3:
-                    arg1 = api.m6.E.a;
-                    ((api.android.content.res.TypedArray) arg3).recycle();
+                    arg1 = api.m6.Unit.a;
+                    ((api.android.content.res.TypedArray) attrs).recycle();
                     return;
                 case 4:
                     arg1 = api.org.xmlpull.v1.XmlPullParserException.$allocate();
-                    arg2 = "Arguments must have a name";
-                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(arg2);
+                    bundle = "Arguments must have a name";
+                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(bundle);
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** inflateArgumentForDestination(Landroid/content/res/Resources;Landroidx/navigation/NavDestination;Landroid/util/AttributeSet;I)V */
-    public static void inflateArgumentForDestination(Object self, Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+    public static void inflateArgumentForDestination(Object self, Object arg1, Object dest, Object attrs, int graphResId) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -514,31 +514,31 @@ public final class NavInflater {
             switch (block) {
                 case 0:
                     o0 = api.androidx.navigation.common.R$styleable.NavArgument;
-                    arg3 = ((api.android.content.res.Resources) arg1).obtainAttributes(arg3, o0);
+                    attrs = ((api.android.content.res.Resources) arg1).obtainAttributes(attrs, o0);
                     o0 = "res.obtainAttributes(att\u2026 R.styleable.NavArgument)";
-                    api.kotlin.jvm.internal.p.e(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(attrs, o0);
                     i0 = api.androidx.navigation.common.R$styleable.NavArgument_android_name;
-                    o0 = ((api.android.content.res.TypedArray) arg3).getString(i0);
+                    o0 = ((api.android.content.res.TypedArray) attrs).getString(i0);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "array.getString(R.stylea\u2026uments must have a name\")";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    arg1 = ((api.androidx.navigation.NavInflater) self).inflateArgument(arg3, arg1, arg4);
-                    ((api.androidx.navigation.NavDestination) arg2).addArgument(o0, arg1);
-                    arg1 = api.m6.E.a;
-                    ((api.android.content.res.TypedArray) arg3).recycle();
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    arg1 = ((api.androidx.navigation.NavInflater) self).inflateArgument(attrs, arg1, graphResId);
+                    ((api.androidx.navigation.NavDestination) dest).addArgument(o0, arg1);
+                    arg1 = api.m6.Unit.a;
+                    ((api.android.content.res.TypedArray) attrs).recycle();
                     return;
                 case 2:
                     arg1 = api.org.xmlpull.v1.XmlPullParserException.$allocate();
-                    arg2 = "Arguments must have a name";
-                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(arg2);
+                    dest = "Arguments must have a name";
+                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(dest);
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** inflateDeepLink(Landroid/content/res/Resources;Landroidx/navigation/NavDestination;Landroid/util/AttributeSet;)V */
-    public static void inflateDeepLink(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void inflateDeepLink(Object self, Object arg1, Object dest, Object attrs) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
         int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, iA3 = 0;
         int block = 0;
@@ -546,13 +546,13 @@ public final class NavInflater {
             switch (block) {
                 case 0:
                     o0 = api.androidx.navigation.common.R$styleable.NavDeepLink;
-                    arg1 = ((api.android.content.res.Resources) arg1).obtainAttributes(arg3, o0);
-                    arg3 = "res.obtainAttributes(att\u2026 R.styleable.NavDeepLink)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg3);
+                    arg1 = ((api.android.content.res.Resources) arg1).obtainAttributes(attrs, o0);
+                    attrs = "res.obtainAttributes(att\u2026 R.styleable.NavDeepLink)";
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, attrs);
                     iA3 = api.androidx.navigation.common.R$styleable.NavDeepLink_uri;
                     o0 = ((api.android.content.res.TypedArray) arg1).getString(iA3);
                     iA3 = api.androidx.navigation.common.R$styleable.NavDeepLink_action;
-                    arg3 = ((api.android.content.res.TypedArray) arg1).getString(iA3);
+                    attrs = ((api.android.content.res.TypedArray) arg1).getString(iA3);
                     i1 = api.androidx.navigation.common.R$styleable.NavDeepLink_mimeType;
                     o7 = ((api.android.content.res.TypedArray) arg1).getString(i1);
                     if (o0 == null) { block = 2; continue; }
@@ -560,9 +560,9 @@ public final class NavInflater {
                     i1 = ((api.java.lang.CharSequence) o0).length();
                     if (i1 != 0) { block = 6; continue; }
                 case 2:
-                    if (arg3 == null) { block = 4; continue; }
+                    if (attrs == null) { block = 4; continue; }
                 case 3:
-                    i1 = ((api.java.lang.CharSequence) arg3).length();
+                    i1 = ((api.java.lang.CharSequence) attrs).length();
                     if (i1 != 0) { block = 6; continue; }
                 case 4:
                     if (o7 == null) { block = 15; continue; }
@@ -577,7 +577,7 @@ public final class NavInflater {
                 case 7:
                     o1 = ((api.androidx.navigation.NavInflater) self).context;
                     o2 = ((api.android.content.Context) o1).getPackageName();
-                    api.kotlin.jvm.internal.p.e(o2, o9);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o9);
                     i4 = 4;
                     i5 = 0;
                     o5 = null;
@@ -587,58 +587,58 @@ public final class NavInflater {
                     o0 = api.V7.o.E(o0, o1, o2, i3, i4, o5);
                     ((api.androidx.navigation.NavDeepLink$Builder) o8).setUriPattern(o0);
                 case 8:
-                    if (arg3 == null) { block = 12; continue; }
+                    if (attrs == null) { block = 12; continue; }
                 case 9:
-                    i0 = ((api.java.lang.CharSequence) arg3).length();
+                    i0 = ((api.java.lang.CharSequence) attrs).length();
                     if (i0 != 0) { block = 11; continue; }
                 case 10:
                     block = 12; continue;
                 case 11:
                     o0 = ((api.androidx.navigation.NavInflater) self).context;
                     o3 = ((api.android.content.Context) o0).getPackageName();
-                    api.kotlin.jvm.internal.p.e(o3, o9);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o9);
                     i5 = 4;
                     i6 = 0;
                     o6 = null;
                     o2 = "${applicationId}";
                     i4 = 0;
                     o4 = null;
-                    o1 = arg3;
-                    arg3 = api.V7.o.E(o1, o2, o3, i4, i5, o6);
-                    ((api.androidx.navigation.NavDeepLink$Builder) o8).setAction(arg3);
+                    o1 = attrs;
+                    attrs = api.V7.o.E(o1, o2, o3, i4, i5, o6);
+                    ((api.androidx.navigation.NavDeepLink$Builder) o8).setAction(attrs);
                 case 12:
                     if (o7 == null) { block = 14; continue; }
                 case 13:
-                    arg3 = ((api.androidx.navigation.NavInflater) self).context;
-                    o4 = ((api.android.content.Context) arg3).getPackageName();
-                    api.kotlin.jvm.internal.p.e(o4, o9);
+                    attrs = ((api.androidx.navigation.NavInflater) self).context;
+                    o4 = ((api.android.content.Context) attrs).getPackageName();
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o9);
                     i6 = 4;
                     iA3 = 0;
-                    arg3 = null;
+                    attrs = null;
                     o3 = "${applicationId}";
                     i5 = 0;
                     o5 = null;
                     o2 = o7;
-                    o7 = arg3;
-                    arg3 = api.V7.o.E(o2, o3, o4, i5, i6, o7);
-                    ((api.androidx.navigation.NavDeepLink$Builder) o8).setMimeType(arg3);
+                    o7 = attrs;
+                    attrs = api.V7.o.E(o2, o3, o4, i5, i6, o7);
+                    ((api.androidx.navigation.NavDeepLink$Builder) o8).setMimeType(attrs);
                 case 14:
-                    arg3 = ((api.androidx.navigation.NavDeepLink$Builder) o8).build();
-                    ((api.androidx.navigation.NavDestination) arg2).addDeepLink(arg3);
-                    arg2 = api.m6.E.a;
+                    attrs = ((api.androidx.navigation.NavDeepLink$Builder) o8).build();
+                    ((api.androidx.navigation.NavDestination) dest).addDeepLink(attrs);
+                    dest = api.m6.Unit.a;
                     ((api.android.content.res.TypedArray) arg1).recycle();
                     return;
                 case 15:
                     arg1 = api.org.xmlpull.v1.XmlPullParserException.$allocate();
-                    arg2 = "Every <deepLink> must include at least one of app:uri, app:action, or app:mimeType";
-                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(arg2);
+                    dest = "Every <deepLink> must include at least one of app:uri, app:action, or app:mimeType";
+                    ((api.org.xmlpull.v1.XmlPullParserException) arg1).$init(dest);
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** inflate(I)Landroidx/navigation/NavGraph; */
-    public static Object inflate$2(Object self, int arg1) throws Throwable {
+    public static Object inflate2(Object self, int arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, oA1 = null;
         int i3 = 0, i4 = 0, i5 = 0;
         Throwable caughtError = null;
@@ -650,7 +650,7 @@ public final class NavInflater {
                     o0 = ((api.android.content.Context) o0).getResources();
                     o1 = ((api.android.content.res.Resources) o0).getXml(arg1);
                     o2 = "res.getXml(graphResId)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     o2 = api.android.util.Xml.asAttributeSet(o1);
                 case 1:
                     try {
@@ -689,9 +689,9 @@ public final class NavInflater {
                     try {
                         o3 = ((api.org.xmlpull.v1.XmlPullParser) o1).getName();
                         o4 = "res";
-                        api.kotlin.jvm.internal.p.e(o0, o4);
+                        api.kotlin.jvm.internal.Intrinsics.e(o0, o4);
                         o4 = "attrs";
-                        api.kotlin.jvm.internal.p.e(o2, o4);
+                        api.kotlin.jvm.internal.Intrinsics.e(o2, o4);
                         o2 = ((api.androidx.navigation.NavInflater) self).inflate(o0, o1, o2, arg1);
                         i4 = (o2 instanceof api.androidx.navigation.NavGraph ? 1 : 0);
                         if (i4 == 0) { block = 9; continue; }

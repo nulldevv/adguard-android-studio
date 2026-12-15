@@ -1,15 +1,15 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.WindowMetricsCalculator */
+/** WindowMetricsCalculator.kt (androidx.window.layout.WindowMetricsCalculator) */
 public abstract class WindowMetricsCalculator {
     /** Landroidx/window/layout/WindowMetricsCalculator$Companion; */
     public static Object Companion;
 
     /** computeCurrentWindowMetrics(Landroid/app/Activity;)Landroidx/window/layout/WindowMetrics; */
-    public abstract Object computeCurrentWindowMetrics(Object arg1);
+    public abstract Object computeCurrentWindowMetrics(Object activity);
 
     /** computeMaximumWindowMetrics(Landroid/app/Activity;)Landroidx/window/layout/WindowMetrics; */
-    public abstract Object computeMaximumWindowMetrics(Object arg1);
+    public abstract Object computeMaximumWindowMetrics(Object activity);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$i$w$a$b */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$i$w$a$b) */
 public final class HomeFragment$i$w$a$b {
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object e;
@@ -10,7 +10,7 @@ public final class HomeFragment$i$w$a$b {
         int iA1 = 0;
         ((api.com.adguard.android.ui.fragment.HomeFragment$i$w$a$b) self).e = arg1;
         iA1 = 2;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -23,9 +23,9 @@ public final class HomeFragment$i$w$a$b {
             switch (block) {
                 case 0:
                     o0 = "duration";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "dialog";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$w$a$b) self).e;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment.K(o0);
                     o1 = api.com.adguard.android.ui.fragment.HomeFragment$i$w$a$b$a.a;
@@ -40,27 +40,27 @@ public final class HomeFragment$i$w$a$b {
                     i2 = 3;
                     if (i1 != i2) { block = 4; continue; }
                 case 3:
-                    o1 = api.z.d.PauseDuration5mClick;
+                    o1 = api.z.EventName.PauseDuration5mClick;
                     block = 7; continue;
                 case 4:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 5:
-                    o1 = api.z.d.PauseDuration2mClick;
+                    o1 = api.z.EventName.PauseDuration2mClick;
                     block = 7; continue;
                 case 6:
-                    o1 = api.z.d.PauseDuration30sClick;
+                    o1 = api.z.EventName.PauseDuration30sClick;
                 case 7:
-                    o2 = api.z.e.PauseDurationModal;
-                    ((api.M5.a) o0).a(o1, o2);
+                    o2 = api.z.EventRefererPage.PauseDurationModal;
+                    ((api.M5.TelemetryViewModel) o0).a(o1, o2);
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$w$a$b) self).e;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment.K(o0);
-                    ((api.I2.G) o0).G0(arg1);
+                    ((api.I2.HomeViewModel) o0).G0(arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.HomeFragment$i$w$a$b) self).e;
                     arg1 = api.com.adguard.android.ui.fragment.HomeFragment.K(arg1);
-                    ((api.I2.G) arg1).k0();
-                    ((api.y4.d) arg2).dismiss();
+                    ((api.I2.HomeViewModel) arg1).k0();
+                    ((api.y4.DialogInterface) arg2).dismiss();
                     return;
             }
         }
@@ -69,9 +69,9 @@ public final class HomeFragment$i$w$a$b {
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.com.adguard.android.management.protection.PauseDuration.class);
-        arg2 = bridge.Runtime.cast(arg2, api.y4.b.class);
+        arg2 = bridge.Runtime.cast(arg2, api.y4.Dialog$b.class);
         ((api.com.adguard.android.ui.fragment.HomeFragment$i$w$a$b) self).a(arg1, arg2);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

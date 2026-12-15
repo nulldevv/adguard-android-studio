@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.PropertyValueBuffer */
+/** PropertyValueBuffer.java (com.fasterxml.jackson.databind.deser.impl.PropertyValueBuffer) */
 public final class PropertyValueBuffer {
     /** Lcom/fasterxml/jackson/databind/deser/impl/PropertyValue; */
     public Object _buffered;

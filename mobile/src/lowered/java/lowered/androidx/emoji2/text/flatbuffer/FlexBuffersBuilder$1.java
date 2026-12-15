@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text.flatbuffer;
 
-/** androidx.emoji2.text.flatbuffer.FlexBuffersBuilder$1 */
+/** FlexBuffersBuilder.java (androidx.emoji2.text.flatbuffer.FlexBuffersBuilder$1) */
 public final class FlexBuffersBuilder$1 {
     /** Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder; */
     public Object this$0;

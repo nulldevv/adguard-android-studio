@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.TimeModel */
+/** TimeModel.java (com.google.android.material.timepicker.TimeModel) */
 public final class TimeModel {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

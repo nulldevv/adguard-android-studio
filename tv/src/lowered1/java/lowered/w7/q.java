@@ -1,6 +1,6 @@
 package lowered.w7;
 
-/** w7.q */
+/** constantValues.kt (w7.q) */
 public final class q {
     /** Lw7/q$a; */
     public static Object b;
@@ -21,9 +21,9 @@ public final class q {
     public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
         Object o0 = null;
         o0 = "classId";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = api.w7.f.$allocate();
-        ((api.w7.f) o0).$init(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+        o0 = api.w7.ClassLiteralValue.$allocate();
+        ((api.w7.ClassLiteralValue) o0).$init(arg1, arg2);
         ((api.w7.q) self).$init(o0);
         return;
     }
@@ -32,7 +32,7 @@ public final class q {
     public static void initialize$2(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.w7.q$b$b.$allocate();
         ((api.w7.q$b$b) o0).$init(arg1);
         ((api.w7.q) self).$init$2(o0);
@@ -43,7 +43,7 @@ public final class q {
     public static void initialize$3(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         ((api.w7.g) self).$init(arg1);
         return;
     }
@@ -52,18 +52,18 @@ public final class q {
     public static Object a(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         o0 = "module";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        o0 = api.I7.d0.i;
-        o0 = ((api.I7.d0$a) o0).i();
-        o1 = ((api.R6.H) arg1).n();
-        o1 = ((api.O6.h) o1).E();
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+        o0 = api.I7.TypeAttributes$d0.i;
+        o0 = ((api.I7.TypeAttributes$a) o0).i();
+        o1 = ((api.R6.ModuleDescriptor) arg1).n();
+        o1 = ((api.O6.KotlinBuiltIns) o1).E();
         o2 = "getKClass(...)";
-        api.kotlin.jvm.internal.p.e(o1, o2);
-        o2 = api.I7.n0.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+        o2 = api.I7.TypeProjectionImpl.$allocate();
         arg1 = ((api.w7.q) self).c(arg1);
-        ((api.I7.n0) o2).$init(arg1);
+        ((api.I7.TypeProjectionImpl) o2).$init(arg1);
         arg1 = api.n6.q.e(o2);
-        arg1 = api.I7.H.g(o0, o1, arg1);
+        arg1 = api.I7.KotlinTypeFactory$H.g(o0, o1, arg1);
         return arg1;
     }
 
@@ -76,7 +76,7 @@ public final class q {
             switch (block) {
                 case 0:
                     o0 = "module";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.w7.g) self).b();
                     o0 = bridge.Runtime.cast(o0, api.w7.q$b.class);
                     i1 = (o0 instanceof api.w7.q$b$a ? 1 : 0);
@@ -93,41 +93,41 @@ public final class q {
                     o0 = ((api.w7.g) self).b();
                     o0 = bridge.Runtime.cast(o0, api.w7.q$b$b.class);
                     o0 = ((api.w7.q$b$b) o0).c();
-                    o1 = ((api.w7.f) o0).a();
-                    i0 = ((api.w7.f) o0).b();
+                    o1 = ((api.w7.ClassLiteralValue) o0).a();
+                    i0 = ((api.w7.ClassLiteralValue) o0).b();
                     o2 = api.R6.x.a(arg1, o1);
                     if (o2 != null) { block = 5; continue; }
                 case 4:
-                    arg1 = api.K7.j.UNRESOLVED_KCLASS_CONSTANT_VALUE;
-                    o1 = ((api.q7.b) o1).$toString();
+                    arg1 = api.K7.ErrorTypeKind.UNRESOLVED_KCLASS_CONSTANT_VALUE;
+                    o1 = ((api.q7.ClassId) o1).$toString();
                     o2 = "toString(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                     o0 = api.java.lang.String.valueOf$2(i0);
                     o0 = new api.java.lang.String[] {(api.java.lang.String) o1, (api.java.lang.String) o0};
-                    arg1 = api.K7.k.d(arg1, o0);
+                    arg1 = api.K7.ErrorUtils.d(arg1, o0);
                     return arg1;
                 case 5:
-                    o1 = ((api.R6.e) o2).r();
+                    o1 = ((api.R6.ClassDescriptor) o2).r();
                     o2 = "getDefaultType(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
-                    o1 = api.N7.a.y(o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+                    o1 = api.N7.TypeUtils.y(o1);
                     i2 = 0;
                     o2 = null;
                 case 6:
                     if (i2 >= i0) { block = 8; continue; }
                 case 7:
-                    o3 = ((api.R6.H) arg1).n();
-                    o4 = api.I7.x0.INVARIANT;
-                    o1 = ((api.O6.h) o3).l(o4, o1);
+                    o3 = ((api.R6.ModuleDescriptor) arg1).n();
+                    o4 = api.I7.Variance.INVARIANT;
+                    o1 = ((api.O6.KotlinBuiltIns) o3).l(o4, o1);
                     o3 = "getArrayType(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o3);
                     i2 = i2 + 1;
                     block = 6; continue;
                 case 8:
                     return o1;
                 case 9:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
+                    arg1 = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }

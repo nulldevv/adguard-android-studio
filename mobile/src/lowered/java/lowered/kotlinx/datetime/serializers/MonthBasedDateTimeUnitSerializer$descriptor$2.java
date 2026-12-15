@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.MonthBasedDateTimeUnitSerializer$descriptor$2 */
+/** DateTimeUnitSerializers.kt (kotlinx.datetime.serializers.MonthBasedDateTimeUnitSerializer$descriptor$2) */
 public final class MonthBasedDateTimeUnitSerializer$descriptor$2 {
     /** Lkotlinx/datetime/serializers/MonthBasedDateTimeUnitSerializer$descriptor$2; */
     public static Object INSTANCE;
@@ -20,7 +20,7 @@ public final class MonthBasedDateTimeUnitSerializer$descriptor$2 {
         int i0 = 0;
         i0 = 0;
         o0 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 

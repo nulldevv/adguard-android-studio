@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager.widget;
 
-/** androidx.viewpager.widget.ViewPager */
+/** ViewPager.java (androidx.viewpager.widget.ViewPager) */
 public final class ViewPager {
     public static final int CLOSE_ENOUGH = 2;
     /** Ljava/util/Comparator; */
@@ -1736,7 +1736,7 @@ public final class ViewPager {
                     ((api.java.lang.StringBuilder) o0).append(o2);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
                     o2 = "ViewPager";
-                    api.io.sentry.android.core.w0.d(o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o0);
                     block = 1; continue;
                 case 12:
                     o1 = api.android.view.FocusFinder.getInstance();
@@ -4801,7 +4801,7 @@ public final class ViewPager {
                     ((api.java.lang.StringBuilder) o1).append(i0);
                     oA1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o1 = "ViewPager";
-                    api.io.sentry.android.core.w0.f(o1, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o1, oA1);
                     arg1 = i0;
                 case 2:
                     i0 = ((api.androidx.viewpager.widget.ViewPager) self).mOffscreenPageLimit;

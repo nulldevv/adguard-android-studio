@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity.tv;
 
-/** com.adguard.android.ui.activity.tv.TvSuccessLicenseOrTrialActivationActivity */
+/** TvSuccessLicenseOrTrialActivationActivity.kt (com.adguard.android.ui.activity.tv.TvSuccessLicenseOrTrialActivationActivity) */
 public final class TvSuccessLicenseOrTrialActivationActivity {
 
     /** <init>()V */
@@ -13,16 +13,16 @@ public final class TvSuccessLicenseOrTrialActivationActivity {
         o2 = null;
         i3 = 0;
         o3 = null;
-        ((api.W3.f) self).$init(i0, i3, i1, o2);
+        ((api.W3.NavigationFragmentActivity) self).$init(i0, i3, i1, o2);
         return;
     }
 
     /** k(Landroid/os/Bundle;)V */
-    public static void k(Object self, Object arg1) throws Throwable {
+    public static void k(Object self, Object savedInstanceState) throws Throwable {
         int iA1 = 0;
-        ((api.Q3.d) self).$parent$k(arg1);
+        ((api.Q3.SymbioticActivity) self).$parent$k(savedInstanceState);
         iA1 = api.e.f.e;
-        ((api.Q3.d) self).setContentView(iA1);
+        ((api.Q3.SymbioticActivity) self).setContentView(iA1);
         return;
     }
 }

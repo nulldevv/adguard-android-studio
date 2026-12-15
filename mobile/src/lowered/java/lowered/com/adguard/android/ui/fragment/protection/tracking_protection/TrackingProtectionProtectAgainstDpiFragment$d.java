@@ -1,9 +1,9 @@
 package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
 
-/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d */
+/** TrackingProtectionProtectAgainstDpiFragment.kt (com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d) */
 public final class TrackingProtectionProtectAgainstDpiFragment$d {
     /** LX4/a; */
-    public Object g;
+    public Object colorStrategy;
     /** Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionProtectAgainstDpiFragment; */
     public Object h;
 
@@ -15,15 +15,15 @@ public final class TrackingProtectionProtectAgainstDpiFragment$d {
         o10 = arg8;
         o0 = "switchState";
         o5 = arg5;
-        api.kotlin.jvm.internal.p.g(o5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o0);
         o0 = "onCheckChanged";
         o7 = arg6;
-        api.kotlin.jvm.internal.p.g(o7, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o0);
         o0 = "configuration";
         o6 = arg7;
-        api.kotlin.jvm.internal.p.g(o6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o0);
         o0 = "colorStrategy";
-        api.kotlin.jvm.internal.p.g(o10, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o0);
         o0 = arg1;
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d) o9).h = o0;
         i8 = api.e.g.K4;
@@ -48,8 +48,8 @@ public final class TrackingProtectionProtectAgainstDpiFragment$d {
         i1 = i8;
         o2 = o11;
         o8 = o12;
-        ((api.N4.B) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d) o9).g = o10;
+        ((api.N4.RecyclerEntities$B) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d) o9).colorStrategy = o10;
         return;
     }
 
@@ -86,9 +86,9 @@ public final class TrackingProtectionProtectAgainstDpiFragment$d {
     }
 
     /** i()LX4/a; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getColorStrategy(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d) self).g;
+        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$d) self).colorStrategy;
         return o0;
     }
 }

@@ -1,13 +1,13 @@
 package lowered.com.adguard.android.management.filtering;
 
-/** com.adguard.android.management.filtering.ClientHelloSplitStrategy$Companion */
+/** ClientHelloSplitStrategy.kt (com.adguard.android.management.filtering.ClientHelloSplitStrategy$Companion) */
 public final class ClientHelloSplitStrategy$Companion {
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null;
         o0 = api.com.adguard.android.management.filtering.ClientHelloSplitStrategy$Companion$a.e;
-        ((api.x5.e$a) self).$init(o0);
+        ((api.x5.Countable$a) self).$init(o0);
         return;
     }
 
@@ -26,7 +26,7 @@ public final class ClientHelloSplitStrategy$Companion {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.com.adguard.android.management.filtering.ClientHelloSplitStrategy$Companion$b.a;
                     iA1 = ((api.java.lang.Enum) arg1).ordinal();
                     iA1 = ((int[]) o0)[iA1];
@@ -39,8 +39,8 @@ public final class ClientHelloSplitStrategy$Companion {
                         case 6: block = 2; continue;
                     }
                 case 1:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 2:
                     arg1 = api.com.adguard.android.management.filtering.ClientHelloSplitStrategy.SniRandom;
@@ -74,7 +74,7 @@ public final class ClientHelloSplitStrategy$Companion {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.com.adguard.android.management.filtering.ClientHelloSplitStrategy$Companion$b.b;
                     iA1 = ((api.java.lang.Enum) arg1).ordinal();
                     iA1 = ((int[]) o0)[iA1];
@@ -87,8 +87,8 @@ public final class ClientHelloSplitStrategy$Companion {
                         case 6: block = 2; continue;
                     }
                 case 1:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 2:
                     arg1 = api.com.adguard.corelibs.proxy.SplitStrategy.SNI_RANDOM;

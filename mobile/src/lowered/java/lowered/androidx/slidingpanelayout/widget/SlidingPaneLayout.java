@@ -1,6 +1,6 @@
 package lowered.androidx.slidingpanelayout.widget;
 
-/** androidx.slidingpanelayout.widget.SlidingPaneLayout */
+/** SlidingPaneLayout.java (androidx.slidingpanelayout.widget.SlidingPaneLayout) */
 public final class SlidingPaneLayout {
     public static final String ACCESSIBILITY_CLASS_NAME = "androidx.slidingpanelayout.widget.SlidingPaneLayout";
     public static final int LOCK_MODE_LOCKED = 3;
@@ -1510,7 +1510,7 @@ public final class SlidingPaneLayout {
                 case 7:
                     o12 = "SlidingPaneLayout";
                     o13 = "onMeasure: More than two child views are not supported.";
-                    api.io.sentry.android.core.w0.d(o12, o13);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o12, o13);
                 case 8:
                     i12 = 0;
                     o12 = null;

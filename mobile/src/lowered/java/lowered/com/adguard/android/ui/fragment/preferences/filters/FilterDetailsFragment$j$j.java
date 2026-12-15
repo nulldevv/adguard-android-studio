@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$j$j */
+/** FilterDetailsFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$j$j) */
 public final class FilterDetailsFragment$j$j {
     /** Lcom/adguard/android/ui/fragment/preferences/filters/FilterDetailsFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class FilterDetailsFragment$j$j {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$j$j) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class FilterDetailsFragment$j$j {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$j$j) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -37,7 +37,7 @@ public final class FilterDetailsFragment$j$j {
         o5 = null;
         i3 = 0;
         o3 = null;
-        api.Z4.k.t(o0, o1, i2, o3, i4, o5);
+        api.Z4.NavigationFragment.t(o0, o1, i2, o3, i4, o5);
         return;
     }
 }

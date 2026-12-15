@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.ReferenceTypeDeserializer */
+/** ReferenceTypeDeserializer.java (com.fasterxml.jackson.databind.deser.std.ReferenceTypeDeserializer) */
 public abstract class ReferenceTypeDeserializer {
     public static final long serialVersionUID = 2L;
     /** Lcom/fasterxml/jackson/databind/JavaType; */

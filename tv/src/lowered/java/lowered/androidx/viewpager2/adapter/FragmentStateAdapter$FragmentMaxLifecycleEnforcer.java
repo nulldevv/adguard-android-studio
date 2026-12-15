@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.adapter;
 
-/** androidx.viewpager2.adapter.FragmentStateAdapter$FragmentMaxLifecycleEnforcer */
+/** FragmentStateAdapter.java (androidx.viewpager2.adapter.FragmentStateAdapter$FragmentMaxLifecycleEnforcer) */
 public final class FragmentStateAdapter$FragmentMaxLifecycleEnforcer {
     /** Landroidx/recyclerview/widget/RecyclerView$AdapterDataObserver; */
     public Object mDataObserver;

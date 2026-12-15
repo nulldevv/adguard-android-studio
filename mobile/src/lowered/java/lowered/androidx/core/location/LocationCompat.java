@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.LocationCompat */
+/** LocationCompat.java (androidx.core.location.LocationCompat) */
 public final class LocationCompat {
     public static final String EXTRA_BEARING_ACCURACY = "bearingAccuracy";
     public static final String EXTRA_IS_MOCK = "mockLocation";

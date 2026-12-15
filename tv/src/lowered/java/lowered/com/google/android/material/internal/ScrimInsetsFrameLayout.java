@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.ScrimInsetsFrameLayout */
+/** ScrimInsetsFrameLayout.java (com.google.android.material.internal.ScrimInsetsFrameLayout) */
 public final class ScrimInsetsFrameLayout {
     public boolean drawBottomInsetForeground;
     public boolean drawLeftInsetForeground;

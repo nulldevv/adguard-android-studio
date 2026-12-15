@@ -1,6 +1,6 @@
 package lowered.P7;
 
-/** P7.m */
+/** modifierChecks.kt (P7.m) */
 public final class m {
     /** LP7/m; */
     public static Object a;
@@ -32,10 +32,10 @@ public final class m {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.R6.a) arg1).i();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    arg1 = ((api.R6.CallableDescriptor) arg1).i();
                     o0 = "getValueParameters(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     i1 = 1;
                     if (i0 == 0) { block = 3; continue; }
@@ -51,12 +51,12 @@ public final class m {
                     if (i0 == 0) { block = 9; continue; }
                 case 5:
                     o0 = ((api.java.util.Iterator) arg1).next();
-                    o0 = bridge.Runtime.cast(o0, api.R6.k0.class);
-                    api.kotlin.jvm.internal.p.c(o0);
-                    i2 = api.y7.c.c(o0);
+                    o0 = bridge.Runtime.cast(o0, api.R6.ValueParameterDescriptor.class);
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
+                    i2 = api.y7.DescriptorUtils.c(o0);
                     if (i2 != 0) { block = 8; continue; }
                 case 6:
-                    o0 = ((api.R6.k0) o0).g0();
+                    o0 = ((api.R6.ValueParameterDescriptor) o0).g0();
                     if (o0 != null) { block = 8; continue; }
                 case 7:
                     block = 4; continue;

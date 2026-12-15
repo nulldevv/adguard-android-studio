@@ -1,6 +1,6 @@
 package lowered.androidx.navigation.fragment;
 
-/** androidx.navigation.fragment.FragmentNavigator$attachObservers$1 */
+/** FragmentNavigator.kt (androidx.navigation.fragment.FragmentNavigator$attachObservers$1) */
 public final class FragmentNavigator$attachObservers$1 {
     /** Landroidx/navigation/NavBackStackEntry; */
     public Object $entry;
@@ -16,7 +16,7 @@ public final class FragmentNavigator$attachObservers$1 {
         ((api.androidx.navigation.fragment.FragmentNavigator$attachObservers$1) self).$fragment = arg2;
         ((api.androidx.navigation.fragment.FragmentNavigator$attachObservers$1) self).$entry = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -24,7 +24,7 @@ public final class FragmentNavigator$attachObservers$1 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.androidx.lifecycle.LifecycleOwner.class);
         ((api.androidx.navigation.fragment.FragmentNavigator$attachObservers$1) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -37,7 +37,7 @@ public final class FragmentNavigator$attachObservers$1 {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.navigation.fragment.FragmentNavigator$attachObservers$1) self).this$0;
-                    o0 = ((api.androidx.navigation.fragment.FragmentNavigator) o0).getPendingOps$navigation_fragment_release();
+                    o0 = ((api.androidx.navigation.fragment.FragmentNavigator) o0).getPendingOps();
                     o1 = ((api.androidx.navigation.fragment.FragmentNavigator$attachObservers$1) self).$fragment;
                     i2 = (o0 instanceof api.java.util.Collection ? 1 : 0);
                     i3 = 0;
@@ -55,10 +55,10 @@ public final class FragmentNavigator$attachObservers$1 {
                     if (i2 == 0) { block = 7; continue; }
                 case 5:
                     o2 = ((api.java.util.Iterator) o0).next();
-                    o2 = bridge.Runtime.cast(o2, api.e7.n.class);
-                    o2 = ((api.e7.n) o2).c();
+                    o2 = bridge.Runtime.cast(o2, api.e7.Tuples$n.class);
+                    o2 = ((api.e7.Tuples$n) o2).c();
                     o4 = ((api.androidx.fragment.app.Fragment) o1).getTag();
-                    i2 = api.kotlin.jvm.internal.p.b(o2, o4);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, o4);
                     if (i2 == 0) { block = 4; continue; }
                 case 6:
                     i3 = 1;

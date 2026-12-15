@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomsheet;
 
-/** com.google.android.material.bottomsheet.BottomSheetBehavior */
+/** BottomSheetBehavior.java (com.google.android.material.bottomsheet.BottomSheetBehavior) */
 public final class BottomSheetBehavior {
     public static final int CORNER_ANIMATION_DURATION = 500;
     public static final int DEFAULT_SIGNIFICANT_VEL_THRESHOLD = 500;
@@ -2580,7 +2580,7 @@ public final class BottomSheetBehavior {
                 case 0:
                     o0 = "BottomSheetBehavior";
                     o1 = "BottomSheetBehavior now supports multiple callbacks. `setBottomSheetCallback()` removes all existing callbacks, including ones set internally by library authors, which may result in unintended behavior. This may change in the future. Please use `addBottomSheetCallback()` and `removeBottomSheetCallback()` instead to set your own callbacks.";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     o0 = ((api.com.google.android.material.bottomsheet.BottomSheetBehavior) self).callbacks;
                     ((api.java.util.ArrayList) o0).clear();
                     if (arg1 == null) { block = 2; continue; }
@@ -2850,7 +2850,7 @@ public final class BottomSheetBehavior {
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     oA1 = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "BottomSheetBehavior";
-                    api.io.sentry.android.core.w0.f(o0, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, oA1);
                     return;
                 case 6:
                     i0 = 6;

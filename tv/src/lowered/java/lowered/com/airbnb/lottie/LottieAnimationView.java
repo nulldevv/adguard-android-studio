@@ -1,6 +1,6 @@
 package lowered.com.airbnb.lottie;
 
-/** com.airbnb.lottie.LottieAnimationView */
+/** LottieAnimationView.java (com.airbnb.lottie.LottieAnimationView) */
 public final class LottieAnimationView {
     public static final String v = "LottieAnimationView";
     /** Lcom/airbnb/lottie/F; */
@@ -51,8 +51,8 @@ public final class LottieAnimationView {
         iA1 = 0;
         arg1 = null;
         ((api.com.airbnb.lottie.LottieAnimationView) self).k = iA1;
-        o0 = api.com.airbnb.lottie.D.$allocate();
-        ((api.com.airbnb.lottie.D) o0).$init();
+        o0 = api.com.airbnb.lottie.LottieDrawable.$allocate();
+        ((api.com.airbnb.lottie.LottieDrawable) o0).$init();
         ((api.com.airbnb.lottie.LottieAnimationView) self).l = o0;
         ((api.com.airbnb.lottie.LottieAnimationView) self).o = iA1;
         ((api.com.airbnb.lottie.LottieAnimationView) self).p = iA1;
@@ -83,8 +83,8 @@ public final class LottieAnimationView {
         iA1 = 0;
         arg1 = null;
         ((api.com.airbnb.lottie.LottieAnimationView) self).k = iA1;
-        o0 = api.com.airbnb.lottie.D.$allocate();
-        ((api.com.airbnb.lottie.D) o0).$init();
+        o0 = api.com.airbnb.lottie.LottieDrawable.$allocate();
+        ((api.com.airbnb.lottie.LottieDrawable) o0).$init();
         ((api.com.airbnb.lottie.LottieAnimationView) self).l = o0;
         ((api.com.airbnb.lottie.LottieAnimationView) self).o = iA1;
         ((api.com.airbnb.lottie.LottieAnimationView) self).p = iA1;
@@ -146,11 +146,11 @@ public final class LottieAnimationView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = api.U4.h.k(arg1);
+                    i0 = api.U4.Utils.k(arg1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = "Unable to load composition.";
-                    api.U4.d.d(o0, arg1);
+                    api.U4.Logger.d(o0, arg1);
                     return;
                 case 2:
                     o0 = api.java.lang.IllegalStateException.$allocate();
@@ -170,9 +170,9 @@ public final class LottieAnimationView {
         ((api.com.airbnb.lottie.LottieAnimationView) self).k();
         ((api.com.airbnb.lottie.LottieAnimationView) self).j();
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).e;
-        arg1 = ((api.com.airbnb.lottie.L) arg1).d(o0);
+        arg1 = ((api.com.airbnb.lottie.LottieTask) arg1).d(o0);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).i;
-        arg1 = ((api.com.airbnb.lottie.L) arg1).c(o0);
+        arg1 = ((api.com.airbnb.lottie.LottieTask) arg1).c(o0);
         ((api.com.airbnb.lottie.LottieAnimationView) self).t = arg1;
         return;
     }
@@ -181,7 +181,7 @@ public final class LottieAnimationView {
     public static void g(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).p(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).p(arg1);
         return;
     }
 
@@ -190,7 +190,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).F();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).F();
         return i0;
     }
 
@@ -213,7 +213,7 @@ public final class LottieAnimationView {
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).u;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.h) o0).d());
+                    i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.LottieComposition) o0).d());
                     l0 = (long) Float.intBitsToFloat(i0);
                     block = 3; continue;
                 case 2:
@@ -229,7 +229,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).J();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).J();
         return i0;
     }
 
@@ -237,7 +237,7 @@ public final class LottieAnimationView {
     public static Object getImageAssetsFolder(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        o0 = ((api.com.airbnb.lottie.D) o0).L();
+        o0 = ((api.com.airbnb.lottie.LottieDrawable) o0).L();
         return o0;
     }
 
@@ -246,7 +246,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).N();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).N();
         return i0;
     }
 
@@ -255,7 +255,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.D) o0).O());
+        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.LottieDrawable) o0).O());
         return Float.intBitsToFloat(i0);
     }
 
@@ -264,7 +264,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.D) o0).P());
+        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.LottieDrawable) o0).P());
         return Float.intBitsToFloat(i0);
     }
 
@@ -272,7 +272,7 @@ public final class LottieAnimationView {
     public static Object getPerformanceTracker(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        o0 = ((api.com.airbnb.lottie.D) o0).Q();
+        o0 = ((api.com.airbnb.lottie.LottieDrawable) o0).Q();
         return o0;
     }
 
@@ -281,7 +281,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.D) o0).R());
+        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.LottieDrawable) o0).R());
         return Float.intBitsToFloat(i0);
     }
 
@@ -289,7 +289,7 @@ public final class LottieAnimationView {
     public static Object getRenderMode(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        o0 = ((api.com.airbnb.lottie.D) o0).S();
+        o0 = ((api.com.airbnb.lottie.LottieDrawable) o0).S();
         return o0;
     }
 
@@ -298,7 +298,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).T();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).T();
         return i0;
     }
 
@@ -307,7 +307,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).U();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).U();
         return i0;
     }
 
@@ -316,7 +316,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.D) o0).V());
+        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.LottieDrawable) o0).V());
         return Float.intBitsToFloat(i0);
     }
 
@@ -324,7 +324,7 @@ public final class LottieAnimationView {
     public static void h(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).q(arg1, arg2, arg3);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).q(arg1, arg2, arg3);
         return;
     }
 
@@ -335,7 +335,7 @@ public final class LottieAnimationView {
         o1 = api.com.airbnb.lottie.LottieAnimationView$b.PLAY_OPTION;
         ((api.java.util.Set) o0).add(o1);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).t();
+        ((api.com.airbnb.lottie.LottieDrawable) o0).t();
         return;
     }
 
@@ -349,16 +349,16 @@ public final class LottieAnimationView {
                 case 0:
                     ((api.android.view.View) self).$parent$invalidate();
                     o0 = ((api.android.widget.ImageView) self).getDrawable();
-                    i1 = (o0 instanceof api.com.airbnb.lottie.D ? 1 : 0);
+                    i1 = (o0 instanceof api.com.airbnb.lottie.LottieDrawable ? 1 : 0);
                     if (i1 == 0) { block = 3; continue; }
                 case 1:
-                    o0 = bridge.Runtime.cast(o0, api.com.airbnb.lottie.D.class);
-                    o0 = ((api.com.airbnb.lottie.D) o0).S();
-                    o1 = api.com.airbnb.lottie.P.SOFTWARE;
+                    o0 = bridge.Runtime.cast(o0, api.com.airbnb.lottie.LottieDrawable.class);
+                    o0 = ((api.com.airbnb.lottie.LottieDrawable) o0).S();
+                    o1 = api.com.airbnb.lottie.RenderMode.SOFTWARE;
                     if (o0 != o1) { block = 3; continue; }
                 case 2:
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-                    ((api.com.airbnb.lottie.D) o0).invalidateSelf();
+                    ((api.com.airbnb.lottie.LottieDrawable) o0).invalidateSelf();
                 case 3:
                     return;
             }
@@ -397,10 +397,10 @@ public final class LottieAnimationView {
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = ((api.com.airbnb.lottie.LottieAnimationView) self).e;
-                    ((api.com.airbnb.lottie.L) o0).j(o1);
+                    ((api.com.airbnb.lottie.LottieTask) o0).j(o1);
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).t;
                     o1 = ((api.com.airbnb.lottie.LottieAnimationView) self).i;
-                    ((api.com.airbnb.lottie.L) o0).i(o1);
+                    ((api.com.airbnb.lottie.LottieTask) o0).i(o1);
                 case 2:
                     return;
             }
@@ -415,7 +415,7 @@ public final class LottieAnimationView {
         o0 = null;
         ((api.com.airbnb.lottie.LottieAnimationView) self).u = o0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).u();
+        ((api.com.airbnb.lottie.LottieDrawable) o0).u();
         return;
     }
 
@@ -423,7 +423,7 @@ public final class LottieAnimationView {
     public static void l(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).z(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).z(arg1);
         return;
     }
 
@@ -438,24 +438,24 @@ public final class LottieAnimationView {
                     i0 = ((api.android.view.View) self).isInEditMode();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = api.com.airbnb.lottie.L.$allocate();
+                    o0 = api.com.airbnb.lottie.LottieTask.$allocate();
                     o1 = api.com.airbnb.lottie.d.$allocate();
                     ((api.com.airbnb.lottie.d) o1).$init(self, arg1);
                     iA1 = 1;
-                    ((api.com.airbnb.lottie.L) o0).$init(o1, iA1);
+                    ((api.com.airbnb.lottie.LottieTask) o0).$init(o1, iA1);
                     return o0;
                 case 2:
                     i0 = ((api.com.airbnb.lottie.LottieAnimationView) self).q;
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     o0 = ((api.android.view.View) self).getContext();
-                    arg1 = api.com.airbnb.lottie.p.j(o0, arg1);
+                    arg1 = api.com.airbnb.lottie.LottieCompositionFactory.j(o0, arg1);
                     block = 5; continue;
                 case 4:
                     o0 = ((api.android.view.View) self).getContext();
                     i1 = 0;
                     o1 = null;
-                    arg1 = api.com.airbnb.lottie.p.k(o0, arg1, o1);
+                    arg1 = api.com.airbnb.lottie.LottieCompositionFactory.k(o0, arg1, o1);
                 case 5:
                     return arg1;
             }
@@ -473,24 +473,24 @@ public final class LottieAnimationView {
                     i0 = ((api.android.view.View) self).isInEditMode();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = api.com.airbnb.lottie.L.$allocate();
+                    o0 = api.com.airbnb.lottie.LottieTask.$allocate();
                     o1 = api.com.airbnb.lottie.f.$allocate();
                     ((api.com.airbnb.lottie.f) o1).$init(self, arg1);
                     arg1 = 1;
-                    ((api.com.airbnb.lottie.L) o0).$init(o1, arg1);
+                    ((api.com.airbnb.lottie.LottieTask) o0).$init(o1, arg1);
                     return o0;
                 case 2:
                     i0 = ((api.com.airbnb.lottie.LottieAnimationView) self).q;
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     o0 = ((api.android.view.View) self).getContext();
-                    oA1 = api.com.airbnb.lottie.p.s(o0, arg1);
+                    oA1 = api.com.airbnb.lottie.LottieCompositionFactory.s(o0, arg1);
                     block = 5; continue;
                 case 4:
                     o0 = ((api.android.view.View) self).getContext();
                     i1 = 0;
                     o1 = null;
-                    oA1 = api.com.airbnb.lottie.p.t(o0, arg1, o1);
+                    oA1 = api.com.airbnb.lottie.LottieCompositionFactory.t(o0, arg1, o1);
                 case 5:
                     return oA1;
             }
@@ -572,7 +572,7 @@ public final class LottieAnimationView {
                     if (arg2 == 0) { block = 17; continue; }
                 case 16:
                     oA2 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-                    ((api.com.airbnb.lottie.D) oA2).Q0(i1);
+                    ((api.com.airbnb.lottie.LottieDrawable) oA2).Q0(i1);
                 case 17:
                     arg2 = api.com.airbnb.lottie.O.R;
                     arg2 = ((api.android.content.res.TypedArray) arg1).hasValue(arg2);
@@ -626,16 +626,16 @@ public final class LottieAnimationView {
                     arg2 = ((api.android.content.res.TypedArray) arg1).getResourceId(arg2, i1);
                     o1 = ((api.android.view.View) self).getContext();
                     oA2 = api.androidx.appcompat.content.res.AppCompatResources.getColorStateList(o1, arg2);
-                    o1 = api.com.airbnb.lottie.Q.$allocate();
+                    o1 = api.com.airbnb.lottie.SimpleColorFilter.$allocate();
                     arg2 = ((api.android.content.res.ColorStateList) oA2).getDefaultColor();
-                    ((api.com.airbnb.lottie.Q) o1).$init(arg2);
-                    oA2 = api.N4.e.$allocate();
+                    ((api.com.airbnb.lottie.SimpleColorFilter) o1).$init(arg2);
+                    oA2 = api.N4.KeyPath.$allocate();
                     o4 = "**";
                     o4 = new api.java.lang.String[] {(api.java.lang.String) o4};
-                    ((api.N4.e) oA2).$init(o4);
-                    o4 = api.V4.c.$allocate();
-                    ((api.V4.c) o4).$init(o1);
-                    o1 = api.com.airbnb.lottie.I.K;
+                    ((api.N4.KeyPath) oA2).$init(o4);
+                    o4 = api.V4.LottieValueCallback.$allocate();
+                    ((api.V4.LottieValueCallback) o4).$init(o1);
+                    o1 = api.com.airbnb.lottie.LottieProperty.K;
                     ((api.com.airbnb.lottie.LottieAnimationView) self).h(oA2, o1, o4);
                 case 27:
                     arg2 = api.com.airbnb.lottie.O.P;
@@ -643,16 +643,16 @@ public final class LottieAnimationView {
                     if (arg2 == 0) { block = 31; continue; }
                 case 28:
                     arg2 = api.com.airbnb.lottie.O.P;
-                    o1 = api.com.airbnb.lottie.P.AUTOMATIC;
+                    o1 = api.com.airbnb.lottie.RenderMode.AUTOMATIC;
                     i4 = ((api.java.lang.Enum) o1).ordinal();
                     arg2 = ((api.android.content.res.TypedArray) arg1).getInt(arg2, i4);
-                    o4 = api.com.airbnb.lottie.P.values();
+                    o4 = api.com.airbnb.lottie.RenderMode.values();
                     i4 = java.lang.reflect.Array.getLength(o4);
                     if (arg2 < i4) { block = 30; continue; }
                 case 29:
                     arg2 = ((api.java.lang.Enum) o1).ordinal();
                 case 30:
-                    o1 = api.com.airbnb.lottie.P.values();
+                    o1 = api.com.airbnb.lottie.RenderMode.values();
                     oA2 = ((Object[]) o1)[arg2];
                     ((api.com.airbnb.lottie.LottieAnimationView) self).setRenderMode(oA2);
                 case 31:
@@ -662,14 +662,14 @@ public final class LottieAnimationView {
                     ((api.android.content.res.TypedArray) arg1).recycle();
                     arg1 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
                     oA2 = ((api.android.view.View) self).getContext();
-                    arg2 = Float.floatToRawIntBits(api.U4.h.f(oA2));
+                    arg2 = Float.floatToRawIntBits(api.U4.Utils.f(oA2));
                     arg2 = bridge.Runtime.cmpl(Float.intBitsToFloat(arg2), Float.intBitsToFloat(i3));
                     if (arg2 == 0) { block = 33; continue; }
                 case 32:
                     i2 = i0;
                 case 33:
                     oA2 = api.java.lang.Boolean.valueOf(i2);
-                    ((api.com.airbnb.lottie.D) arg1).U0(oA2);
+                    ((api.com.airbnb.lottie.LottieDrawable) arg1).U0(oA2);
                     return;
             }
         }
@@ -691,7 +691,7 @@ public final class LottieAnimationView {
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-                    ((api.com.airbnb.lottie.D) o0).q0();
+                    ((api.com.airbnb.lottie.LottieDrawable) o0).q0();
                 case 3:
                     return;
             }
@@ -799,19 +799,19 @@ public final class LottieAnimationView {
         i0 = ((api.com.airbnb.lottie.LottieAnimationView) self).n;
         ((api.com.airbnb.lottie.LottieAnimationView$SavedState) o1).i = i0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.D) o0).R());
+        i0 = Float.floatToRawIntBits(((api.com.airbnb.lottie.LottieDrawable) o0).R());
         ((api.com.airbnb.lottie.LottieAnimationView$SavedState) o1).j = Float.intBitsToFloat(i0);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).a0();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).a0();
         ((api.com.airbnb.lottie.LottieAnimationView$SavedState) o1).k = i0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        o0 = ((api.com.airbnb.lottie.D) o0).L();
+        o0 = ((api.com.airbnb.lottie.LottieDrawable) o0).L();
         ((api.com.airbnb.lottie.LottieAnimationView$SavedState) o1).l = o0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).U();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).U();
         ((api.com.airbnb.lottie.LottieAnimationView$SavedState) o1).m = i0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).T();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).T();
         ((api.com.airbnb.lottie.LottieAnimationView$SavedState) o1).n = i0;
         return o1;
     }
@@ -821,7 +821,7 @@ public final class LottieAnimationView {
         Object o0 = null;
         int i0 = 0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        i0 = ((api.com.airbnb.lottie.D) o0).Z();
+        i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).Z();
         return i0;
     }
 
@@ -837,13 +837,13 @@ public final class LottieAnimationView {
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.android.view.View) self).getContext();
-                    arg1 = api.com.airbnb.lottie.p.l(o0, arg1);
+                    arg1 = api.com.airbnb.lottie.LottieCompositionFactory.l(o0, arg1);
                     block = 3; continue;
                 case 2:
                     o0 = ((api.android.view.View) self).getContext();
                     i1 = 0;
                     o1 = null;
-                    arg1 = api.com.airbnb.lottie.p.m(o0, arg1, o1);
+                    arg1 = api.com.airbnb.lottie.LottieCompositionFactory.m(o0, arg1, o1);
                 case 3:
                     return arg1;
             }
@@ -862,13 +862,13 @@ public final class LottieAnimationView {
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.android.view.View) self).getContext();
-                    oA1 = api.com.airbnb.lottie.p.u(o0, arg1);
+                    oA1 = api.com.airbnb.lottie.LottieCompositionFactory.u(o0, arg1);
                     block = 3; continue;
                 case 2:
                     o0 = ((api.android.view.View) self).getContext();
                     i1 = 0;
                     o1 = null;
-                    oA1 = api.com.airbnb.lottie.p.v(o0, arg1, o1);
+                    oA1 = api.com.airbnb.lottie.LottieCompositionFactory.v(o0, arg1, o1);
                 case 3:
                     return oA1;
             }
@@ -923,13 +923,13 @@ public final class LottieAnimationView {
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.android.view.View) self).getContext();
-                    arg1 = api.com.airbnb.lottie.p.w(o0, arg1);
+                    arg1 = api.com.airbnb.lottie.LottieCompositionFactory.w(o0, arg1);
                     block = 3; continue;
                 case 2:
                     o0 = ((api.android.view.View) self).getContext();
                     i1 = 0;
                     o1 = null;
-                    arg1 = api.com.airbnb.lottie.p.x(o0, arg1, o1);
+                    arg1 = api.com.airbnb.lottie.LottieCompositionFactory.x(o0, arg1, o1);
                 case 3:
                     ((api.com.airbnb.lottie.LottieAnimationView) self).setCompositionTask(arg1);
                     return;
@@ -941,7 +941,7 @@ public final class LottieAnimationView {
     public static void setApplyingOpacityToLayersEnabled(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).v0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).v0(arg1);
         return;
     }
 
@@ -955,7 +955,7 @@ public final class LottieAnimationView {
     public static void setClipToCompositionBounds(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).w0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).w0(arg1);
         return;
     }
 
@@ -985,7 +985,7 @@ public final class LottieAnimationView {
                     i0 = 1;
                     ((api.com.airbnb.lottie.LottieAnimationView) self).o = i0;
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-                    i0 = ((api.com.airbnb.lottie.D) o0).x0(arg1);
+                    i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).x0(arg1);
                     i1 = 0;
                     o1 = null;
                     ((api.com.airbnb.lottie.LottieAnimationView) self).o = i1;
@@ -1011,8 +1011,8 @@ public final class LottieAnimationView {
                     if (i1 == 0) { block = 10; continue; }
                 case 9:
                     o1 = ((api.java.util.Iterator) o0).next();
-                    o1 = bridge.Runtime.cast(o1, api.com.airbnb.lottie.H.class);
-                    ((api.com.airbnb.lottie.H) o1).a(arg1);
+                    o1 = bridge.Runtime.cast(o1, api.com.airbnb.lottie.LottieOnCompositionLoadedListener.class);
+                    ((api.com.airbnb.lottie.LottieOnCompositionLoadedListener) o1).a(arg1);
                     block = 8; continue;
                 case 10:
                     return;
@@ -1036,7 +1036,7 @@ public final class LottieAnimationView {
     public static void setFontAssetDelegate(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).y0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).y0(arg1);
         return;
     }
 
@@ -1044,7 +1044,7 @@ public final class LottieAnimationView {
     public static void setFrame(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).z0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).z0(arg1);
         return;
     }
 
@@ -1052,7 +1052,7 @@ public final class LottieAnimationView {
     public static void setIgnoreDisabledSystemAnimations(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).A0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).A0(arg1);
         return;
     }
 
@@ -1060,7 +1060,7 @@ public final class LottieAnimationView {
     public static void setImageAssetDelegate(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).B0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).B0(arg1);
         return;
     }
 
@@ -1068,7 +1068,7 @@ public final class LottieAnimationView {
     public static void setImageAssetsFolder(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).C0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).C0(arg1);
         return;
     }
 
@@ -1097,7 +1097,7 @@ public final class LottieAnimationView {
     public static void setMaintainOriginalImageBounds(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).D0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).D0(arg1);
         return;
     }
 
@@ -1105,7 +1105,7 @@ public final class LottieAnimationView {
     public static void setMaxFrame(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).E0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).E0(arg1);
         return;
     }
 
@@ -1113,7 +1113,7 @@ public final class LottieAnimationView {
     public static void setMaxFrame$2(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).F0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).F0(arg1);
         return;
     }
 
@@ -1122,7 +1122,7 @@ public final class LottieAnimationView {
         int bits1 = Float.floatToRawIntBits(arg1);
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).G0(Float.intBitsToFloat(bits1));
+        ((api.com.airbnb.lottie.LottieDrawable) o0).G0(Float.intBitsToFloat(bits1));
         return;
     }
 
@@ -1130,7 +1130,7 @@ public final class LottieAnimationView {
     public static void setMinAndMaxFrame(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).I0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).I0(arg1);
         return;
     }
 
@@ -1138,7 +1138,7 @@ public final class LottieAnimationView {
     public static void setMinFrame(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).J0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).J0(arg1);
         return;
     }
 
@@ -1146,7 +1146,7 @@ public final class LottieAnimationView {
     public static void setMinFrame$2(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).K0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).K0(arg1);
         return;
     }
 
@@ -1155,7 +1155,7 @@ public final class LottieAnimationView {
         int bits1 = Float.floatToRawIntBits(arg1);
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).L0(Float.intBitsToFloat(bits1));
+        ((api.com.airbnb.lottie.LottieDrawable) o0).L0(Float.intBitsToFloat(bits1));
         return;
     }
 
@@ -1163,7 +1163,7 @@ public final class LottieAnimationView {
     public static void setOutlineMasksAndMattes(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).M0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).M0(arg1);
         return;
     }
 
@@ -1171,7 +1171,7 @@ public final class LottieAnimationView {
     public static void setPerformanceTrackingEnabled(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).N0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).N0(arg1);
         return;
     }
 
@@ -1183,7 +1183,7 @@ public final class LottieAnimationView {
         o1 = api.com.airbnb.lottie.LottieAnimationView$b.SET_PROGRESS;
         ((api.java.util.Set) o0).add(o1);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).O0(Float.intBitsToFloat(bits1));
+        ((api.com.airbnb.lottie.LottieDrawable) o0).O0(Float.intBitsToFloat(bits1));
         return;
     }
 
@@ -1191,7 +1191,7 @@ public final class LottieAnimationView {
     public static void setRenderMode(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).P0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).P0(arg1);
         return;
     }
 
@@ -1202,7 +1202,7 @@ public final class LottieAnimationView {
         o1 = api.com.airbnb.lottie.LottieAnimationView$b.SET_REPEAT_COUNT;
         ((api.java.util.Set) o0).add(o1);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).Q0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).Q0(arg1);
         return;
     }
 
@@ -1213,7 +1213,7 @@ public final class LottieAnimationView {
         o1 = api.com.airbnb.lottie.LottieAnimationView$b.SET_REPEAT_MODE;
         ((api.java.util.Set) o0).add(o1);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).R0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).R0(arg1);
         return;
     }
 
@@ -1221,7 +1221,7 @@ public final class LottieAnimationView {
     public static void setSafeMode(Object self, int arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).S0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).S0(arg1);
         return;
     }
 
@@ -1230,7 +1230,7 @@ public final class LottieAnimationView {
         int bits1 = Float.floatToRawIntBits(arg1);
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).T0(Float.intBitsToFloat(bits1));
+        ((api.com.airbnb.lottie.LottieDrawable) o0).T0(Float.intBitsToFloat(bits1));
         return;
     }
 
@@ -1238,7 +1238,7 @@ public final class LottieAnimationView {
     public static void setTextDelegate(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).V0(arg1);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).V0(arg1);
         return;
     }
 
@@ -1250,7 +1250,7 @@ public final class LottieAnimationView {
         o0 = null;
         ((api.com.airbnb.lottie.LottieAnimationView) self).p = i0;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).p0();
+        ((api.com.airbnb.lottie.LottieDrawable) o0).p0();
         return;
     }
 
@@ -1261,7 +1261,7 @@ public final class LottieAnimationView {
         o1 = api.com.airbnb.lottie.LottieAnimationView$b.PLAY_OPTION;
         ((api.java.util.Set) o0).add(o1);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).q0();
+        ((api.com.airbnb.lottie.LottieDrawable) o0).q0();
         return;
     }
 
@@ -1279,7 +1279,7 @@ public final class LottieAnimationView {
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
                     if (arg1 != o0) { block = 4; continue; }
                 case 2:
-                    i0 = ((api.com.airbnb.lottie.D) o0).Z();
+                    i0 = ((api.com.airbnb.lottie.LottieDrawable) o0).Z();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     ((api.com.airbnb.lottie.LottieAnimationView) self).t();
@@ -1288,15 +1288,15 @@ public final class LottieAnimationView {
                     i0 = ((api.com.airbnb.lottie.LottieAnimationView) self).o;
                     if (i0 != 0) { block = 8; continue; }
                 case 5:
-                    i0 = (arg1 instanceof api.com.airbnb.lottie.D ? 1 : 0);
+                    i0 = (arg1 instanceof api.com.airbnb.lottie.LottieDrawable ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 6:
                     o0 = arg1;
-                    o0 = bridge.Runtime.cast(o0, api.com.airbnb.lottie.D.class);
-                    i1 = ((api.com.airbnb.lottie.D) o0).Z();
+                    o0 = bridge.Runtime.cast(o0, api.com.airbnb.lottie.LottieDrawable.class);
+                    i1 = ((api.com.airbnb.lottie.LottieDrawable) o0).Z();
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
-                    ((api.com.airbnb.lottie.D) o0).p0();
+                    ((api.com.airbnb.lottie.LottieDrawable) o0).p0();
                 case 8:
                     ((api.android.view.View) self).$parent$unscheduleDrawable(arg1);
                     return;
@@ -1311,13 +1311,13 @@ public final class LottieAnimationView {
         o1 = api.com.airbnb.lottie.LottieAnimationView$b.PLAY_OPTION;
         ((api.java.util.Set) o0).add(o1);
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).t0();
+        ((api.com.airbnb.lottie.LottieDrawable) o0).t0();
         return;
     }
 
     /** w(Ljava/io/InputStream;Ljava/lang/String;)V */
     public static void w(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = api.com.airbnb.lottie.p.n(arg1, arg2);
+        arg1 = api.com.airbnb.lottie.LottieCompositionFactory.n(arg1, arg2);
         ((api.com.airbnb.lottie.LottieAnimationView) self).setCompositionTask(arg1);
         return;
     }
@@ -1349,7 +1349,7 @@ public final class LottieAnimationView {
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-                    ((api.com.airbnb.lottie.D) o0).t0();
+                    ((api.com.airbnb.lottie.LottieDrawable) o0).t0();
                 case 2:
                     return;
             }
@@ -1360,7 +1360,7 @@ public final class LottieAnimationView {
     public static void z(Object self, int arg1, int arg2) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.airbnb.lottie.LottieAnimationView) self).l;
-        ((api.com.airbnb.lottie.D) o0).H0(arg1, arg2);
+        ((api.com.airbnb.lottie.LottieDrawable) o0).H0(arg1, arg2);
         return;
     }
 }

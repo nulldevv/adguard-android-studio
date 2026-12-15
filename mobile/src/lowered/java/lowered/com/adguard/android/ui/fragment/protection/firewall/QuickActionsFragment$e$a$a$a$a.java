@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$a$a */
+/** QuickActionsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$a$a) */
 public final class QuickActionsFragment$e$a$a$a$a {
     /** Lcom/adguard/android/ui/fragment/protection/firewall/QuickActionsFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class QuickActionsFragment$e$a$a$a$a {
         ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$a$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class QuickActionsFragment$e$a$a$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -38,9 +38,9 @@ public final class QuickActionsFragment$e$a$a$a$a {
         ((api.android.os.Bundle) o3).$init();
         o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment$e$a$a$a$a) self).i;
         o5 = "search query";
-        o4 = ((api.I2.W$f) o4).f();
+        o4 = ((api.I2.QuickActionsViewModel$f) o4).getPackageName();
         ((api.android.os.BaseBundle) o3).putString(o5, o4);
-        o4 = api.e7.E.a;
+        o4 = api.e7.Unit.a;
         api.com.adguard.android.ui.fragment.protection.firewall.QuickActionsFragment.L(o0, o1, i2, o3);
         return;
     }

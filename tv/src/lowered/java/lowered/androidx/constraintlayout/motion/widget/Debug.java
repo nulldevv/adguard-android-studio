@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.Debug */
+/** Debug.java (androidx.constraintlayout.motion.widget.Debug) */
 public final class Debug {
 
     /** <init>()V */

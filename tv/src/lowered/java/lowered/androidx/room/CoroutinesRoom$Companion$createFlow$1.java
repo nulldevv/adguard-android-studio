@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.CoroutinesRoom$Companion$createFlow$1 */
+/** CoroutinesRoom.kt (androidx.room.CoroutinesRoom$Companion$createFlow$1) */
 public final class CoroutinesRoom$Companion$createFlow$1 {
     /** Ljava/util/concurrent/Callable; */
     public Object $callable;
@@ -20,7 +20,7 @@ public final class CoroutinesRoom$Companion$createFlow$1 {
         ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).$tableNames = arg3;
         ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).$callable = arg4;
         arg1 = 2;
-        ((api.t6.l) self).$init(arg1, arg5);
+        ((api.t6.ContinuationImpl$l) self).$init(arg1, arg5);
         return;
     }
 
@@ -44,15 +44,15 @@ public final class CoroutinesRoom$Companion$createFlow$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.room.CoroutinesRoom$Companion$createFlow$1.class);
-        arg2 = api.m6.E.a;
+        arg2 = api.m6.Unit.a;
         arg1 = ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.a8.f.class);
-        arg2 = bridge.Runtime.cast(arg2, api.r6.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.a8.FlowCollector.class);
+        arg2 = bridge.Runtime.cast(arg2, api.r6.Continuation$d.class);
         arg1 = ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -72,7 +72,7 @@ public final class CoroutinesRoom$Companion$createFlow$1 {
                 case 1:
                     if (i1 != i2) { block = 3; continue; }
                 case 2:
-                    api.m6.p.b(arg1);
+                    api.m6.Result$p.b(arg1);
                     block = 6; continue;
                 case 3:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -80,10 +80,10 @@ public final class CoroutinesRoom$Companion$createFlow$1 {
                     ((api.java.lang.IllegalStateException) arg1).$init(o0);
                     throw (Throwable) arg1;
                 case 4:
-                    api.m6.p.b(arg1);
+                    api.m6.Result$p.b(arg1);
                     arg1 = ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).L$0;
                     o6 = arg1;
-                    o6 = bridge.Runtime.cast(o6, api.a8.f.class);
+                    o6 = bridge.Runtime.cast(o6, api.a8.FlowCollector.class);
                     arg1 = api.androidx.room.CoroutinesRoom$Companion$createFlow$1$1.$allocate();
                     i4 = ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).$inTransaction;
                     o5 = ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).$db;
@@ -94,12 +94,12 @@ public final class CoroutinesRoom$Companion$createFlow$1 {
                     o3 = arg1;
                     ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1$1) o3).$init(i4, o5, o6, o7, o8, o9);
                     ((api.androidx.room.CoroutinesRoom$Companion$createFlow$1) self).label = i2;
-                    arg1 = api.X7.H.b(arg1, self);
+                    arg1 = api.X7.CoroutineScope$H.b(arg1, self);
                     if (arg1 != o0) { block = 6; continue; }
                 case 5:
                     return o0;
                 case 6:
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     return arg1;
             }
         }

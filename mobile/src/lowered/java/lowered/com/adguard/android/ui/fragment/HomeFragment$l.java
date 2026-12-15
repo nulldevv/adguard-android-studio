@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$l */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$l) */
 public final class HomeFragment$l {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -181,7 +181,7 @@ public final class HomeFragment$l {
         api.com.adguard.android.ui.fragment.HomeFragment$l.RestartingDueToFirewallDisabled = o0;
         o0 = api.com.adguard.android.ui.fragment.HomeFragment$l.$values();
         api.com.adguard.android.ui.fragment.HomeFragment$l.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.HomeFragment$l.$ENTRIES = o0;
         return;
     }

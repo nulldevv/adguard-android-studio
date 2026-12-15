@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.ReferenceType */
+/** ReferenceType.java (com.fasterxml.jackson.databind.type.ReferenceType) */
 public final class ReferenceType {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/JavaType; */

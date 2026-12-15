@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.TouchResponse */
+/** TouchResponse.java (androidx.constraintlayout.motion.widget.TouchResponse) */
 public final class TouchResponse {
     public static final int COMPLETE_MODE_CONTINUOUS_VELOCITY = 0;
     public static final int COMPLETE_MODE_SPRING = 1;
@@ -1139,7 +1139,7 @@ public final class TouchResponse {
                 case 8:
                     o9 = "TouchResponse";
                     o12 = "could not find view to animate to";
-                    api.io.sentry.android.core.w0.d(o9, o12);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o9, o12);
                     block = 10; continue;
                 case 9:
                     o3 = ((api.androidx.constraintlayout.motion.widget.TouchResponse) o0).mMotionLayout;
@@ -1872,7 +1872,7 @@ public final class TouchResponse {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
                     o2 = "TouchResponse";
-                    api.io.sentry.android.core.w0.d(o2, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o1);
                     block = 4; continue;
                 case 3:
                     i0 = 0;

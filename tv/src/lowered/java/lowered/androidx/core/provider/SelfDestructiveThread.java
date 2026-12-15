@@ -1,6 +1,6 @@
 package lowered.androidx.core.provider;
 
-/** androidx.core.provider.SelfDestructiveThread */
+/** SelfDestructiveThread.java (androidx.core.provider.SelfDestructiveThread) */
 public final class SelfDestructiveThread {
     public static final int MSG_DESTRUCTION = 0;
     public static final int MSG_INVOKE_RUNNABLE = 1;

@@ -15,7 +15,7 @@ public final class ResilientFileOutputStream {
         ((api.ch.qos.logback.core.recovery.ResilientFileOutputStream) self).file = arg1;
         o0 = api.java.io.FileOutputStream.$allocate();
         ((api.java.io.FileOutputStream) o0).$init(arg1, arg2);
-        arg1 = api.io.sentry.instrumentation.file.l$b.b(o0, arg1, arg2);
+        arg1 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.b(o0, arg1, arg2);
         ((api.ch.qos.logback.core.recovery.ResilientFileOutputStream) self).fos = arg1;
         arg1 = api.java.io.BufferedOutputStream.$allocate();
         oA2 = ((api.ch.qos.logback.core.recovery.ResilientFileOutputStream) self).fos;
@@ -79,7 +79,7 @@ public final class ResilientFileOutputStream {
         o1 = ((api.ch.qos.logback.core.recovery.ResilientFileOutputStream) self).file;
         i2 = 1;
         ((api.java.io.FileOutputStream) o0).$init(o1, i2);
-        o0 = api.io.sentry.instrumentation.file.l$b.b(o0, o1, i2);
+        o0 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.b(o0, o1, i2);
         ((api.ch.qos.logback.core.recovery.ResilientFileOutputStream) self).fos = o0;
         o0 = api.java.io.BufferedOutputStream.$allocate();
         o1 = ((api.ch.qos.logback.core.recovery.ResilientFileOutputStream) self).fos;

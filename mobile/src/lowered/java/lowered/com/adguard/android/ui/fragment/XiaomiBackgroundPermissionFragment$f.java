@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.XiaomiBackgroundPermissionFragment$f */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.XiaomiBackgroundPermissionFragment$f) */
 public final class XiaomiBackgroundPermissionFragment$f {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class XiaomiBackgroundPermissionFragment$f {
         ((api.com.adguard.android.ui.fragment.XiaomiBackgroundPermissionFragment$f) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

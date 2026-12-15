@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.NodeCursor$RootCursor */
+/** NodeCursor.java (com.fasterxml.jackson.databind.node.NodeCursor$RootCursor) */
 public final class NodeCursor$RootCursor {
     public boolean _done;
     /** Lcom/fasterxml/jackson/databind/JsonNode; */

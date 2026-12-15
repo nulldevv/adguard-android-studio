@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.res;
 
-/** androidx.core.content.res.GradientColorInflaterCompat */
+/** GradientColorInflaterCompat.java (androidx.core.content.res.GradientColorInflaterCompat) */
 public final class GradientColorInflaterCompat {
     public static final int TILE_MODE_CLAMP = 0;
     public static final int TILE_MODE_MIRROR = 2;

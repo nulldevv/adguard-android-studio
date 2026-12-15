@@ -1,6 +1,6 @@
 package lowered.androidx.palette.graphics;
 
-/** androidx.palette.graphics.Palette$Builder */
+/** Palette.java (androidx.palette.graphics.Palette$Builder) */
 public final class Palette$Builder {
     /** Landroid/graphics/Bitmap; */
     public Object mBitmap;

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatButton */
+/** AppCompatButton.java (androidx.appcompat.widget.AppCompatButton) */
 public final class AppCompatButton {
     /** Landroidx/appcompat/widget/AppCompatEmojiTextHelper; */
     public Object mAppCompatEmojiTextHelper;

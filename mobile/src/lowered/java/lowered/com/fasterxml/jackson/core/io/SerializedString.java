@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.io;
 
-/** com.fasterxml.jackson.core.io.SerializedString */
+/** SerializedString.java (com.fasterxml.jackson.core.io.SerializedString) */
 public final class SerializedString {
     /** Lcom/fasterxml/jackson/core/io/JsonStringEncoder; */
     public static Object JSON_ENCODER;

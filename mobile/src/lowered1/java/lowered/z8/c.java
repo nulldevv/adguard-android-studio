@@ -1,6 +1,6 @@
 package lowered.z8;
 
-/** z8.c */
+/** locks.kt (z8.c) */
 public final class c {
     /** Ljava/lang/Runnable; */
     public Object c;
@@ -11,9 +11,9 @@ public final class c {
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "checkCancelled";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "interruptedExceptionHandler";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = api.java.util.concurrent.locks.ReentrantLock.$allocate();
         ((api.java.util.concurrent.locks.ReentrantLock) o0).$init();
         ((api.z8.c) self).$init(o0, arg1, arg2);
@@ -24,11 +24,11 @@ public final class c {
     public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = "lock";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "checkCancelled";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "interruptedExceptionHandler";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.z8.d) self).$init(arg1);
         ((api.z8.c) self).c = arg2;
         ((api.z8.c) self).d = arg3;

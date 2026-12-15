@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a$a */
+/** StatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a$a) */
 public final class StatisticsFragment$a$a$a {
     /** Lcom/adguard/android/ui/fragment/statistics/StatisticsFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class StatisticsFragment$a$a$a {
         ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class StatisticsFragment$a$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -36,9 +36,9 @@ public final class StatisticsFragment$a$a$a {
         ((api.android.os.Bundle) o2).$init();
         o3 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a$a) self).i;
         o4 = "package_name";
-        o3 = ((api.W2.b) o3).d();
+        o3 = ((api.W2.AppStatisticsToShow) o3).d();
         ((api.android.os.BaseBundle) o2).putString(o4, o3);
-        o3 = api.e7.E.a;
+        o3 = api.e7.Unit.a;
         api.com.adguard.android.ui.fragment.statistics.StatisticsFragment.J(o0, i1, o2);
         return;
     }

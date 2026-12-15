@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavArgsLazy */
+/** NavArgsLazy.kt (androidx.navigation.NavArgsLazy) */
 public final class NavArgsLazy {
     /** LB6/a; */
     public Object argumentProducer;
@@ -10,15 +10,15 @@ public final class NavArgsLazy {
     public Object navArgsClass;
 
     /** <init>(Lkotlin/reflect/KClass;LB6/a;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object navArgsClass, Object argumentProducer) throws Throwable {
         Object o0 = null;
         o0 = "navArgsClass";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(navArgsClass, o0);
         o0 = "argumentProducer";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(argumentProducer, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.navigation.NavArgsLazy) self).navArgsClass = arg1;
-        ((api.androidx.navigation.NavArgsLazy) self).argumentProducer = arg2;
+        ((api.androidx.navigation.NavArgsLazy) self).navArgsClass = navArgsClass;
+        ((api.androidx.navigation.NavArgsLazy) self).argumentProducer = argumentProducer;
         return;
     }
 
@@ -34,7 +34,7 @@ public final class NavArgsLazy {
                     if (o0 != null) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavArgsLazy) self).argumentProducer;
-                    o0 = ((api.B6.a) o0).invoke();
+                    o0 = ((api.B6.Functions$a) o0).invoke();
                     o0 = bridge.Runtime.cast(o0, api.android.os.Bundle.class);
                     o1 = api.androidx.navigation.NavArgsLazyKt.getMethodMap();
                     o2 = ((api.androidx.navigation.NavArgsLazy) self).navArgsClass;
@@ -43,7 +43,7 @@ public final class NavArgsLazy {
                     if (o1 != null) { block = 3; continue; }
                 case 2:
                     o1 = ((api.androidx.navigation.NavArgsLazy) self).navArgsClass;
-                    o1 = api.A6.a.b(o1);
+                    o1 = api.A6.JvmClassMapping.b(o1);
                     o2 = api.androidx.navigation.NavArgsLazyKt.getMethodSignature();
                     i3 = java.lang.reflect.Array.getLength(o2);
                     o2 = api.java.util.Arrays.copyOf$2(o2, i3);
@@ -54,14 +54,14 @@ public final class NavArgsLazy {
                     o3 = ((api.androidx.navigation.NavArgsLazy) self).navArgsClass;
                     ((api.java.util.Map) o2).put(o3, o1);
                     o2 = "navArgsClass.java.getMet\u2026hod\n                    }";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
                 case 3:
                     i2 = 0;
                     o2 = null;
                     o0 = new api.java.lang.Object[] {(api.java.lang.Object) o0};
                     o0 = ((api.java.lang.reflect.Method) o1).invoke(o2, o0);
                     o1 = "null cannot be cast to non-null type Args of androidx.navigation.NavArgsLazy";
-                    api.kotlin.jvm.internal.p.d(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.d(o0, o1);
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.NavArgs.class);
                     ((api.androidx.navigation.NavArgsLazy) self).cached = o0;
                 case 4:

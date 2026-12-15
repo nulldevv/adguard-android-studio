@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.NumberSerializer */
+/** NumberSerializer.java (com.fasterxml.jackson.databind.ser.std.NumberSerializer) */
 public final class NumberSerializer {
     public static final int MAX_BIG_DECIMAL_SCALE = 9999;
     /** Lcom/fasterxml/jackson/databind/ser/std/NumberSerializer; */

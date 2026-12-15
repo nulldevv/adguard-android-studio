@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatTextHelper */
+/** AppCompatTextHelper.java (androidx.appcompat.widget.AppCompatTextHelper) */
 public final class AppCompatTextHelper {
     public static final int MONOSPACE = 3;
     public static final int SANS = 1;

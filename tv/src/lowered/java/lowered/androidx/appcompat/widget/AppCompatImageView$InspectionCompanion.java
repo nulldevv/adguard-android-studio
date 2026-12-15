@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatImageView$InspectionCompanion */
+/** AppCompatImageView$InspectionCompanion.java (androidx.appcompat.widget.AppCompatImageView$InspectionCompanion) */
 public final class AppCompatImageView$InspectionCompanion {
     public int mBackgroundTintId;
     public int mBackgroundTintModeId;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.GpsStatusWrapper */
+/** GpsStatusWrapper.java (androidx.core.location.GpsStatusWrapper) */
 public final class GpsStatusWrapper {
     public static final int BEIDOU_PRN_COUNT = 35;
     public static final int BEIDOU_PRN_OFFSET = 200;

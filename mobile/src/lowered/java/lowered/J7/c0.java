@@ -1,6 +1,6 @@
 package lowered.J7;
 
-/** J7.c0 */
+/** SourceFile.java (J7.c0) */
 public abstract class c0 {
     /** LJ7/c0; */
     public static Object a;

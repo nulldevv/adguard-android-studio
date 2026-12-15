@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.POJONode */
+/** POJONode.java (com.fasterxml.jackson.databind.node.POJONode) */
 public final class POJONode {
     public static final long serialVersionUID = 2L;
     /** Ljava/lang/Object; */

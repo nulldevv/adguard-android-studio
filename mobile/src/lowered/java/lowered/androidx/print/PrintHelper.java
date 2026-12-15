@@ -1,6 +1,6 @@
 package lowered.androidx.print;
 
-/** androidx.print.PrintHelper */
+/** PrintHelper.java (androidx.print.PrintHelper) */
 public final class PrintHelper {
     public static final int COLOR_MODE_COLOR = 2;
     public static final int COLOR_MODE_MONOCHROME = 1;
@@ -234,7 +234,7 @@ public final class PrintHelper {
                     block = 9; continue;
                 case 8:
                     arg1 = caughtError;
-                    api.io.sentry.android.core.w0.g(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o1, o0, arg1);
                 case 9:
                     return arg2;
                 case 10:
@@ -256,7 +256,7 @@ public final class PrintHelper {
                     block = 16; continue;
                 case 15:
                     arg1 = caughtError;
-                    api.io.sentry.android.core.w0.g(o1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o1, o0, arg1);
                 case 16:
                     throw (Throwable) arg2;
                 case 17:

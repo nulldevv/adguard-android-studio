@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.ColorResourcesLoaderCreator */
+/** ColorResourcesLoaderCreator.java (com.google.android.material.color.ColorResourcesLoaderCreator) */
 public final class ColorResourcesLoaderCreator {
     public static final String TAG = "ColorResourcesLoaderCreator";
 
@@ -61,7 +61,7 @@ public final class ColorResourcesLoaderCreator {
                     try {
                         o1 = api.java.io.FileOutputStream.$allocate();
                         ((api.java.io.FileOutputStream) o1).$init$2(arg2);
-                        o1 = api.io.sentry.instrumentation.file.l$b.c(o1, arg2);
+                        o1 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.c(o1, arg2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 18; continue;
@@ -199,7 +199,7 @@ public final class ColorResourcesLoaderCreator {
                 case 34:
                     arg2 = api.com.google.android.material.color.ColorResourcesLoaderCreator.TAG;
                     o1 = "Failed to create the ColorResourcesTableCreator.";
-                    api.io.sentry.android.core.w0.e(arg2, o1, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(arg2, o1, arg1);
                     return o0;
             }
         }

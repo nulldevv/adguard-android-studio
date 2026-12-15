@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b */
+/** DnsProviderDetailsFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b) */
 public final class DnsProviderDetailsFragment$t$a$b {
     /** LL2/e$b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class DnsProviderDetailsFragment$t$a$b {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b) self).i = arg2;
         iA1 = 2;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -26,12 +26,12 @@ public final class DnsProviderDetailsFragment$t$a$b {
             switch (block) {
                 case 0:
                     o0 = "dnsServerType";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "dialog";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b) self).e;
-                    o0 = ((api.L2.e$b) o0).h();
-                    o0 = ((api.I3.a) o0).g();
+                    o0 = ((api.L2.DnsProviderDetailsViewModel$b) o0).h();
+                    o0 = ((api.I3.DnsProvider) o0).getServers();
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 1:
                     i1 = ((api.java.util.Iterator) o0).hasNext();
@@ -39,8 +39,8 @@ public final class DnsProviderDetailsFragment$t$a$b {
                 case 2:
                     o1 = ((api.java.util.Iterator) o0).next();
                     o2 = o1;
-                    o2 = bridge.Runtime.cast(o2, api.I3.e.class);
-                    o2 = ((api.I3.b) o2).c();
+                    o2 = bridge.Runtime.cast(o2, api.I3.FeaturedDnsServer.class);
+                    o2 = ((api.I3.DnsServer) o2).getType();
                     if (o2 != arg1) { block = 1; continue; }
                 case 3:
                     block = 5; continue;
@@ -48,18 +48,18 @@ public final class DnsProviderDetailsFragment$t$a$b {
                     i1 = 0;
                     o1 = null;
                 case 5:
-                    o1 = bridge.Runtime.cast(o1, api.I3.e.class);
+                    o1 = bridge.Runtime.cast(o1, api.I3.FeaturedDnsServer.class);
                     if (o1 == null) { block = 7; continue; }
                 case 6:
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b) self).i;
                     o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b) self).e;
                     arg1 = api.com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment.z(arg1);
-                    o2 = ((api.L2.e$b) o0).h();
-                    i2 = ((api.I3.a) o2).d();
-                    i0 = ((api.L2.e$b) o0).i();
-                    ((api.L2.e) arg1).p(i2, o1, i0);
+                    o2 = ((api.L2.DnsProviderDetailsViewModel$b) o0).h();
+                    i2 = ((api.I3.DnsProvider) o2).getId();
+                    i0 = ((api.L2.DnsProviderDetailsViewModel$b) o0).i();
+                    ((api.L2.DnsProviderDetailsViewModel) arg1).p(i2, o1, i0);
                 case 7:
-                    ((api.y4.d) arg2).dismiss();
+                    ((api.y4.DialogInterface) arg2).dismiss();
                     return;
             }
         }
@@ -67,10 +67,10 @@ public final class DnsProviderDetailsFragment$t$a$b {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.I3.c.class);
-        arg2 = bridge.Runtime.cast(arg2, api.y4.b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.I3.DnsServerType.class);
+        arg2 = bridge.Runtime.cast(arg2, api.y4.Dialog$b.class);
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsProviderDetailsFragment$t$a$b) self).a(arg1, arg2);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

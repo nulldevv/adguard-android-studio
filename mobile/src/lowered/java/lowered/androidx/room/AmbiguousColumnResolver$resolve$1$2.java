@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.AmbiguousColumnResolver$resolve$1$2 */
+/** AmbiguousColumnResolver.kt (androidx.room.AmbiguousColumnResolver$resolve$1$2) */
 public final class AmbiguousColumnResolver$resolve$1$2 {
     public int $mappingIndex;
     /** Ljava/util/List; */
@@ -12,7 +12,7 @@ public final class AmbiguousColumnResolver$resolve$1$2 {
         ((api.androidx.room.AmbiguousColumnResolver$resolve$1$2) self).$mappingMatches = arg1;
         ((api.androidx.room.AmbiguousColumnResolver$resolve$1$2) self).$mappingIndex = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -20,7 +20,7 @@ public final class AmbiguousColumnResolver$resolve$1$2 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.androidx.room.AmbiguousColumnResolver$resolve$1$2) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -33,7 +33,7 @@ public final class AmbiguousColumnResolver$resolve$1$2 {
             switch (block) {
                 case 0:
                     o0 = "indices";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.java.lang.Iterable) arg1).iterator();
                     i1 = ((api.java.util.Iterator) o0).hasNext();
                     if (i1 == 0) { block = 12; continue; }
@@ -77,8 +77,8 @@ public final class AmbiguousColumnResolver$resolve$1$2 {
                     o0 = ((api.java.util.List) o0).get(i3);
                     o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
                     o3 = api.androidx.room.AmbiguousColumnResolver$Match.$allocate();
-                    o4 = api.z7.h.$allocate();
-                    ((api.z7.h) o4).$init(i1, i2);
+                    o4 = api.z7.PrimitiveRanges$h.$allocate();
+                    ((api.z7.PrimitiveRanges$h) o4).$init(i1, i2);
                     ((api.androidx.room.AmbiguousColumnResolver$Match) o3).$init(o4, arg1);
                     ((api.java.util.List) o0).add(o3);
                     return;

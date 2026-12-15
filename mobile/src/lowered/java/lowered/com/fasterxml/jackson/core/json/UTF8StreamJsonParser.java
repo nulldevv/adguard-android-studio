@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.UTF8StreamJsonParser */
+/** UTF8StreamJsonParser.java (com.fasterxml.jackson.core.json.UTF8StreamJsonParser) */
 public final class UTF8StreamJsonParser {
     public static final byte BYTE_LF = 10;
     public static int FEAT_MASK_ALLOW_JAVA_COMMENTS;

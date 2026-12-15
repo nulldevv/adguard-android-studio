@@ -1,11 +1,11 @@
 package lowered.n6;
 
-/** n6.Y */
+/** _Sets.kt (n6.Y) */
 public final class Y {
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
-        ((api.n6.X) self).$init();
+        ((api.n6.Sets$X) self).$init();
         return;
     }
 
@@ -18,10 +18,10 @@ public final class Y {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "elements";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg2 = api.n6.x.E(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    arg2 = api.n6.MutableCollections.E(arg2);
                     i0 = ((api.java.util.Collection) arg2).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -64,7 +64,7 @@ public final class Y {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = api.java.util.LinkedHashSet.$allocate();
                     i1 = ((api.java.util.Set) arg1).size();
                     i1 = api.n6.L.d(i1);
@@ -81,7 +81,7 @@ public final class Y {
                     i4 = 1;
                     if (i2 != 0) { block = 5; continue; }
                 case 3:
-                    i5 = api.kotlin.jvm.internal.p.a(o3, arg2);
+                    i5 = api.kotlin.jvm.internal.Intrinsics.a(o3, arg2);
                     if (i5 == 0) { block = 5; continue; }
                 case 4:
                     i2 = i4;
@@ -106,10 +106,10 @@ public final class Y {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "elements";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = api.n6.t.y(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o0 = api.n6.Iterables$t.y(arg2);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     i0 = ((api.java.lang.Number) o0).intValue();
@@ -135,7 +135,7 @@ public final class Y {
         Object o0 = null;
         int i1 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.java.util.LinkedHashSet.$allocate();
         i1 = ((api.java.util.Set) arg1).size();
         i1 = i1 + 1;
@@ -151,9 +151,9 @@ public final class Y {
         Object o0 = null;
         int i1 = 0, i2 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "elements";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = api.java.util.LinkedHashSet.$allocate();
         i1 = ((api.java.util.Set) arg1).size();
         i2 = java.lang.reflect.Array.getLength(arg2);

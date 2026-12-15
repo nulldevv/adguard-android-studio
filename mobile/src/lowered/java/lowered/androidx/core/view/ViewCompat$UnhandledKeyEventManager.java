@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.ViewCompat$UnhandledKeyEventManager */
+/** ViewCompat.java (androidx.core.view.ViewCompat$UnhandledKeyEventManager) */
 public final class ViewCompat$UnhandledKeyEventManager {
     /** Ljava/util/ArrayList; */
     public static Object sViewsWithListeners;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.StdArraySerializers$CharArraySerializer */
+/** StdArraySerializers.java (com.fasterxml.jackson.databind.ser.std.StdArraySerializers$CharArraySerializer) */
 public final class StdArraySerializers$CharArraySerializer {
 
     /** <init>()V */

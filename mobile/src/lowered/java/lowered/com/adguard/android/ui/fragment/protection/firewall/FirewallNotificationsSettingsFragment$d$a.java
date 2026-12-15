@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$d$a */
+/** FirewallNotificationsSettingsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$d$a) */
 public final class FirewallNotificationsSettingsFragment$d$a {
     /** LX4/a; */
     public Object e;
@@ -15,7 +15,7 @@ public final class FirewallNotificationsSettingsFragment$d$a {
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$d$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$d$a) self).j = arg3;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,8 +28,8 @@ public final class FirewallNotificationsSettingsFragment$d$a {
     /** c(Lcom/adguard/android/ui/fragment/protection/firewall/FirewallNotificationsSettingsFragment;Landroid/view/View;)V */
     public static void c(Object arg1, Object arg2) throws Throwable {
         arg2 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        api.com.adguard.mobile.multikit.common.ui.extension.i.h(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.h(arg1);
         return;
     }
 
@@ -42,21 +42,21 @@ public final class FirewallNotificationsSettingsFragment$d$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "<anonymous parameter 0>";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     arg2 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg2);
                     iA2 = api.e.f.V5;
-                    arg2 = ((api.N4.e0$a) arg1).b(iA2);
+                    arg2 = ((api.N4.UniversalViewHolder$a) arg1).b(iA2);
                     arg2 = bridge.Runtime.cast(arg2, api.android.widget.ImageView.class);
                     if (arg2 == null) { block = 2; continue; }
                 case 1:
                     arg3 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$d$a) self).e;
-                    api.X4.b.g(arg2, arg3);
+                    api.X4.ViewColorStrategyExtensions.g(arg2, arg3);
                 case 2:
                     iA2 = api.e.f.n1;
-                    arg2 = ((api.N4.e0$a) arg1).b(iA2);
+                    arg2 = ((api.N4.UniversalViewHolder$a) arg1).b(iA2);
                     arg2 = bridge.Runtime.cast(arg2, api.android.widget.ImageView.class);
                     if (arg2 == null) { block = 4; continue; }
                 case 3:
@@ -66,7 +66,7 @@ public final class FirewallNotificationsSettingsFragment$d$a {
                     ((api.android.view.View) arg2).setOnClickListener(o0);
                 case 4:
                     iA2 = api.e.f.Y6;
-                    arg1 = ((api.N4.e0$a) arg1).b(iA2);
+                    arg1 = ((api.N4.UniversalViewHolder$a) arg1).b(iA2);
                     arg1 = bridge.Runtime.cast(arg1, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS.class);
                     if (arg1 == null) { block = 6; continue; }
                 case 5:
@@ -82,9 +82,9 @@ public final class FirewallNotificationsSettingsFragment$d$a {
                     o1 = null;
                     i2 = 0;
                     o2 = null;
-                    api.p5.l$a.a(arg1, iA2, i2, i0, o1);
+                    api.p5.StartImage$a.a(arg1, iA2, i2, i0, o1);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITS) arg1).setStartIconTintByColorStrategy(arg3);
-                    api.X4.b.h(arg1, arg3);
+                    api.X4.ViewColorStrategyExtensions.h(arg1, arg3);
                 case 6:
                     return;
             }
@@ -93,11 +93,11 @@ public final class FirewallNotificationsSettingsFragment$d$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallNotificationsSettingsFragment$d$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

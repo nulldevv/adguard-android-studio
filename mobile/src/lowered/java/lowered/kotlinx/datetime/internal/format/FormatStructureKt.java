@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.FormatStructureKt */
+/** FormatStructure.kt (kotlinx.datetime.internal.format.FormatStructureKt) */
 public final class FormatStructureKt {
 
     /** access$basicFormats(Lkotlinx/datetime/internal/format/FormatStructure;)Ljava/util/List; */
@@ -10,12 +10,12 @@ public final class FormatStructureKt {
     }
 
     /** basicFormats(Lkotlinx/datetime/internal/format/FormatStructure;)Ljava/util/List; */
-    public static Object basicFormats(Object arg1) throws Throwable {
+    public static Object basicFormats(Object format) throws Throwable {
         Object o0 = null;
         o0 = api.f7.q.c();
-        api.kotlinx.datetime.internal.format.FormatStructureKt.basicFormats$lambda$2$rec(o0, arg1);
-        arg1 = api.f7.q.a(o0);
-        return arg1;
+        api.kotlinx.datetime.internal.format.FormatStructureKt.basicFormats$lambda$2$rec(o0, format);
+        format = api.f7.q.a(o0);
+        return format;
     }
 
     /** basicFormats$lambda$2$rec(Ljava/util/List;Lkotlinx/datetime/internal/format/FormatStructure;)V */

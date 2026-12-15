@@ -48,7 +48,7 @@ public final class BasicLogcatConfigurator {
     /** configureDefaultContext()V */
     public static void configureDefaultContext() throws Throwable {
         Object o0 = null;
-        o0 = api.r8.d.h();
+        o0 = api.r8.LoggerFactory.h();
         o0 = bridge.Runtime.cast(o0, api.ch.qos.logback.classic.LoggerContext.class);
         api.ch.qos.logback.classic.android.BasicLogcatConfigurator.configure(o0);
         return;

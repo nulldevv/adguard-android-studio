@@ -1,6 +1,6 @@
 package lowered.j7;
 
-/** j7.g */
+/** descriptorBasedTypeSignatureMapping.kt (j7.g) */
 public final class g {
 
     /** a(LR6/e;Lj7/B;)Ljava/lang/String; */
@@ -12,37 +12,37 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "klass";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeMappingConfiguration";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = ((api.j7.B) arg2).c(arg1);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     return o0;
                 case 2:
-                    o0 = ((api.R6.e) arg1).b();
+                    o0 = ((api.R6.ClassDescriptor) arg1).b();
                     o1 = "getContainingDeclaration(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    o1 = ((api.R6.J) arg1).getName();
-                    o1 = api.q7.h.b(o1);
-                    o1 = ((api.q7.f) o1).g();
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    o1 = ((api.R6.Named) arg1).getName();
+                    o1 = api.q7.SpecialNames.b(o1);
+                    o1 = ((api.q7.Name) o1).g();
                     o2 = "getIdentifier(...)";
-                    api.kotlin.jvm.internal.p.e(o1, o2);
-                    i2 = (o0 instanceof api.R6.L ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
+                    i2 = (o0 instanceof api.R6.PackageFragmentDescriptor ? 1 : 0);
                     if (i2 == 0) { block = 7; continue; }
                 case 3:
-                    o0 = bridge.Runtime.cast(o0, api.R6.L.class);
-                    arg1 = ((api.R6.L) o0).d();
-                    iA1 = ((api.q7.c) arg1).d();
+                    o0 = bridge.Runtime.cast(o0, api.R6.PackageFragmentDescriptor.class);
+                    arg1 = ((api.R6.PackageFragmentDescriptor) o0).d();
+                    iA1 = ((api.q7.FqName) arg1).d();
                     if (iA1 == 0) { block = 5; continue; }
                 case 4:
                     block = 6; continue;
                 case 5:
                     arg2 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) arg2).$init();
-                    o2 = ((api.q7.c) arg1).b();
+                    o2 = ((api.q7.FqName) arg1).b();
                     arg1 = "asString(...)";
-                    api.kotlin.jvm.internal.p.e(o2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, arg1);
                     i6 = 4;
                     i7 = 0;
                     o7 = null;
@@ -59,11 +59,11 @@ public final class g {
                 case 6:
                     return o1;
                 case 7:
-                    i2 = (o0 instanceof api.R6.e ? 1 : 0);
+                    i2 = (o0 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i2 == 0) { block = 9; continue; }
                 case 8:
                     o2 = o0;
-                    o2 = bridge.Runtime.cast(o2, api.R6.e.class);
+                    o2 = bridge.Runtime.cast(o2, api.R6.ClassDescriptor.class);
                     block = 10; continue;
                 case 9:
                     i2 = 0;
@@ -127,24 +127,24 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "descriptor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.R6.l ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    i0 = (arg1 instanceof api.R6.ConstructorDescriptor ? 1 : 0);
                     i1 = 1;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return i1;
                 case 2:
-                    o0 = ((api.R6.a) arg1).getReturnType();
-                    api.kotlin.jvm.internal.p.c(o0);
-                    i0 = api.O6.h.C0(o0);
+                    o0 = ((api.R6.CallableDescriptor) arg1).getReturnType();
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
+                    i0 = api.O6.KotlinBuiltIns.C0(o0);
                     if (i0 == 0) { block = 6; continue; }
                 case 3:
-                    o0 = ((api.R6.a) arg1).getReturnType();
-                    api.kotlin.jvm.internal.p.c(o0);
-                    i0 = api.I7.t0.l(o0);
+                    o0 = ((api.R6.CallableDescriptor) arg1).getReturnType();
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
+                    i0 = api.I7.TypeUtils.l(o0);
                     if (i0 != 0) { block = 6; continue; }
                 case 4:
-                    iA0 = (arg1 instanceof api.R6.W ? 1 : 0);
+                    iA0 = (arg1 instanceof api.R6.PropertyGetterDescriptor ? 1 : 0);
                     if (iA0 != 0) { block = 6; continue; }
                 case 5:
                     block = 7; continue;
@@ -166,15 +166,15 @@ public final class g {
             switch (block) {
                 case 0:
                     o0 = "kotlinType";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "factory";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "mode";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "typeMappingConfiguration";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                     o0 = "writeGenericType";
-                    api.kotlin.jvm.internal.p.f(arg6, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg6, o0);
                     o1 = ((api.j7.B) arg4).b(arg1);
                     if (o1 == null) { block = 2; continue; }
                 case 1:
@@ -198,27 +198,27 @@ public final class g {
                     arg1 = api.j7.g.d(o1, o2, o3, o4, o5, o6);
                     return arg1;
                 case 4:
-                    o0 = api.J7.q.a;
+                    o0 = api.J7.NewKotlinTypeChecker$q.a;
                     o1 = api.j7.E.b(o0, arg1, arg2, arg3);
                     if (o1 == null) { block = 6; continue; }
                 case 5:
-                    iA3 = ((api.j7.D) arg3).d();
+                    iA3 = ((api.j7.TypeMappingMode) arg3).d();
                     arg2 = api.j7.E.a(arg2, o1, iA3);
-                    ((api.B6.o) arg6).invoke(arg1, arg2, arg3);
+                    ((api.B6.Functions$o) arg6).invoke(arg1, arg2, arg3);
                     return arg2;
                 case 6:
-                    o1 = ((api.I7.G) arg1).J0();
-                    i2 = (o1 instanceof api.I7.F ? 1 : 0);
+                    o1 = ((api.I7.KotlinType$G) arg1).J0();
+                    i2 = (o1 instanceof api.I7.IntersectionTypeConstructor ? 1 : 0);
                     if (i2 == 0) { block = 10; continue; }
                 case 7:
-                    o1 = bridge.Runtime.cast(o1, api.I7.F.class);
-                    arg1 = ((api.I7.F) o1).e();
+                    o1 = bridge.Runtime.cast(o1, api.I7.IntersectionTypeConstructor.class);
+                    arg1 = ((api.I7.IntersectionTypeConstructor) o1).e();
                     if (arg1 != null) { block = 9; continue; }
                 case 8:
-                    arg1 = ((api.I7.F) o1).o();
+                    arg1 = ((api.I7.IntersectionTypeConstructor) o1).o();
                     arg1 = ((api.j7.B) arg4).d(arg1);
                 case 9:
-                    o0 = api.N7.a.y(arg1);
+                    o0 = api.N7.TypeUtils.y(arg1);
                     o1 = arg2;
                     o2 = arg3;
                     o3 = arg4;
@@ -227,49 +227,49 @@ public final class g {
                     arg1 = api.j7.g.d(o0, o1, o2, o3, o4, o5);
                     return arg1;
                 case 10:
-                    o1 = ((api.I7.h0) o1).q();
+                    o1 = ((api.I7.TypeConstructor) o1).q();
                     if (o1 == null) { block = 43; continue; }
                 case 11:
-                    i2 = api.K7.k.m(o1);
+                    i2 = api.K7.ErrorUtils.m(o1);
                     if (i2 == 0) { block = 13; continue; }
                 case 12:
                     arg3 = "error/NonExistentClass";
                     arg2 = ((api.j7.p) arg2).d(arg3);
-                    o1 = bridge.Runtime.cast(o1, api.R6.e.class);
+                    o1 = bridge.Runtime.cast(o1, api.R6.ClassDescriptor.class);
                     ((api.j7.B) arg4).f(arg1, o1);
                     return arg2;
                 case 13:
-                    i2 = (o1 instanceof api.R6.e ? 1 : 0);
+                    i2 = (o1 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i2 == 0) { block = 21; continue; }
                 case 14:
-                    i3 = api.O6.h.c0(arg1);
+                    i3 = api.O6.KotlinBuiltIns.c0(arg1);
                     if (i3 == 0) { block = 21; continue; }
                 case 15:
-                    o0 = ((api.I7.G) arg1).H0();
+                    o0 = ((api.I7.KotlinType$G) arg1).H0();
                     i0 = ((api.java.util.List) o0).size();
                     i1 = 1;
                     if (i0 != i1) { block = 20; continue; }
                 case 16:
-                    arg1 = ((api.I7.G) arg1).H0();
+                    arg1 = ((api.I7.KotlinType$G) arg1).H0();
                     i0 = 0;
                     o0 = null;
                     arg1 = ((api.java.util.List) arg1).get(i0);
-                    arg1 = bridge.Runtime.cast(arg1, api.I7.l0.class);
-                    o2 = ((api.I7.l0) arg1).getType();
+                    arg1 = bridge.Runtime.cast(arg1, api.I7.TypeProjection.class);
+                    o2 = ((api.I7.TypeProjection) arg1).getType();
                     o0 = "getType(...)";
-                    api.kotlin.jvm.internal.p.e(o2, o0);
-                    o0 = ((api.I7.l0) arg1).a();
-                    o3 = api.I7.x0.IN_VARIANCE;
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o0);
+                    o0 = ((api.I7.TypeProjection) arg1).a();
+                    o3 = api.I7.Variance.IN_VARIANCE;
                     if (o0 != o3) { block = 18; continue; }
                 case 17:
                     arg1 = "java/lang/Object";
                     arg1 = ((api.j7.p) arg2).d(arg1);
                     block = 19; continue;
                 case 18:
-                    arg1 = ((api.I7.l0) arg1).a();
+                    arg1 = ((api.I7.TypeProjection) arg1).a();
                     o0 = "getProjectionKind(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
-                    o4 = ((api.j7.D) arg3).f(arg1, i1);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
+                    o4 = ((api.j7.TypeMappingMode) arg3).f(arg1, i1);
                     o3 = arg2;
                     o5 = arg4;
                     o6 = arg5;
@@ -296,15 +296,15 @@ public final class g {
                     i2 = api.u7.h.b(o1);
                     if (i2 == 0) { block = 26; continue; }
                 case 23:
-                    i2 = ((api.j7.D) arg3).c();
+                    i2 = ((api.j7.TypeMappingMode) arg3).c();
                     if (i2 != 0) { block = 26; continue; }
                 case 24:
                     o0 = api.I7.z.a(o0, arg1);
                     o2 = o0;
-                    o2 = bridge.Runtime.cast(o2, api.I7.G.class);
+                    o2 = bridge.Runtime.cast(o2, api.I7.KotlinType$G.class);
                     if (o2 == null) { block = 26; continue; }
                 case 25:
-                    o4 = ((api.j7.D) arg3).g();
+                    o4 = ((api.j7.TypeMappingMode) arg3).g();
                     o3 = arg2;
                     o5 = arg4;
                     o6 = arg5;
@@ -312,54 +312,54 @@ public final class g {
                     arg1 = api.j7.g.d(o2, o3, o4, o5, o6, o7);
                     return arg1;
                 case 26:
-                    iA4 = ((api.j7.D) arg3).e();
+                    iA4 = ((api.j7.TypeMappingMode) arg3).e();
                     if (iA4 == 0) { block = 29; continue; }
                 case 27:
                     arg5 = o1;
-                    arg5 = bridge.Runtime.cast(arg5, api.R6.e.class);
-                    iA4 = api.O6.h.l0(arg5);
+                    arg5 = bridge.Runtime.cast(arg5, api.R6.ClassDescriptor.class);
+                    iA4 = api.O6.KotlinBuiltIns.l0(arg5);
                     if (iA4 == 0) { block = 29; continue; }
                 case 28:
                     arg2 = ((api.j7.p) arg2).f();
                     block = 34; continue;
                 case 29:
-                    o1 = bridge.Runtime.cast(o1, api.R6.e.class);
-                    arg5 = ((api.R6.e) o1).a();
+                    o1 = bridge.Runtime.cast(o1, api.R6.ClassDescriptor.class);
+                    arg5 = ((api.R6.ClassDescriptor) o1).a();
                     o0 = "getOriginal(...)";
-                    api.kotlin.jvm.internal.p.e(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg5, o0);
                     arg5 = ((api.j7.B) arg4).e(arg5);
                     if (arg5 != null) { block = 33; continue; }
                 case 30:
-                    arg5 = ((api.R6.e) o1).j();
-                    o2 = api.R6.f.ENUM_ENTRY;
+                    arg5 = ((api.R6.ClassDescriptor) o1).j();
+                    o2 = api.R6.ClassKind.ENUM_ENTRY;
                     if (arg5 != o2) { block = 32; continue; }
                 case 31:
-                    arg5 = ((api.R6.e) o1).b();
+                    arg5 = ((api.R6.ClassDescriptor) o1).b();
                     o1 = "null cannot be cast to non-null type org.jetbrains.kotlin.descriptors.ClassDescriptor";
-                    api.kotlin.jvm.internal.p.d(arg5, o1);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg5, o1);
                     o1 = arg5;
-                    o1 = bridge.Runtime.cast(o1, api.R6.e.class);
+                    o1 = bridge.Runtime.cast(o1, api.R6.ClassDescriptor.class);
                 case 32:
-                    arg5 = ((api.R6.e) o1).a();
-                    api.kotlin.jvm.internal.p.e(arg5, o0);
+                    arg5 = ((api.R6.ClassDescriptor) o1).a();
+                    api.kotlin.jvm.internal.Intrinsics.e(arg5, o0);
                     arg4 = api.j7.g.a(arg5, arg4);
                     arg2 = ((api.j7.p) arg2).d(arg4);
                     block = 34; continue;
                 case 33:
                     arg2 = arg5;
                 case 34:
-                    ((api.B6.o) arg6).invoke(arg1, arg2, arg3);
+                    ((api.B6.Functions$o) arg6).invoke(arg1, arg2, arg3);
                     return arg2;
                 case 35:
-                    i0 = (o1 instanceof api.R6.g0 ? 1 : 0);
+                    i0 = (o1 instanceof api.R6.TypeParameterDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 39; continue; }
                 case 36:
-                    o1 = bridge.Runtime.cast(o1, api.R6.g0.class);
-                    arg5 = api.N7.a.j(o1);
-                    iA0 = ((api.I7.G) arg1).K0();
+                    o1 = bridge.Runtime.cast(o1, api.R6.TypeParameterDescriptor.class);
+                    arg5 = api.N7.TypeUtils.j(o1);
+                    iA0 = ((api.I7.KotlinType$G) arg1).K0();
                     if (iA0 == 0) { block = 38; continue; }
                 case 37:
-                    arg5 = api.N7.a.w(arg5);
+                    arg5 = api.N7.TypeUtils.w(arg5);
                 case 38:
                     o0 = arg5;
                     o5 = api.S7.e.b();
@@ -371,14 +371,14 @@ public final class g {
                     arg1 = api.j7.g.d(o0, o1, o2, o3, o4, o5);
                     return arg1;
                 case 39:
-                    i0 = (o1 instanceof api.R6.f0 ? 1 : 0);
+                    i0 = (o1 instanceof api.R6.TypeAliasDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 42; continue; }
                 case 40:
-                    i0 = ((api.j7.D) arg3).b();
+                    i0 = ((api.j7.TypeMappingMode) arg3).b();
                     if (i0 == 0) { block = 42; continue; }
                 case 41:
-                    o1 = bridge.Runtime.cast(o1, api.R6.f0.class);
-                    o2 = ((api.R6.f0) o1).T();
+                    o1 = bridge.Runtime.cast(o1, api.R6.TypeAliasDescriptor.class);
+                    o2 = ((api.R6.TypeAliasDescriptor) o1).T();
                     o3 = arg2;
                     o4 = arg3;
                     o5 = arg4;

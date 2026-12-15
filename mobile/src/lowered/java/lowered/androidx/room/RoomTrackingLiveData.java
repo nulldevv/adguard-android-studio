@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.RoomTrackingLiveData */
+/** RoomTrackingLiveData.kt (androidx.room.RoomTrackingLiveData) */
 public final class RoomTrackingLiveData {
     /** Ljava/util/concurrent/Callable; */
     public Object computeFunction;
@@ -23,43 +23,43 @@ public final class RoomTrackingLiveData {
     public Object registeredObserver;
 
     /** <init>(Landroidx/room/RoomDatabase;Landroidx/room/InvalidationLiveDataContainer;ZLjava/util/concurrent/Callable;[Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, int arg3, Object arg4, Object arg5) throws Throwable {
+    public static void initialize(Object self, Object database, Object container, int inTransaction, Object computeFunction, Object tableNames) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         o0 = "database";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(database, o0);
         o0 = "container";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(container, o0);
         o0 = "computeFunction";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(computeFunction, o0);
         o0 = "tableNames";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(tableNames, o0);
         ((api.androidx.lifecycle.LiveData) self).$init();
-        ((api.androidx.room.RoomTrackingLiveData) self).database = arg1;
-        ((api.androidx.room.RoomTrackingLiveData) self).container = arg2;
-        ((api.androidx.room.RoomTrackingLiveData) self).inTransaction = arg3;
-        ((api.androidx.room.RoomTrackingLiveData) self).computeFunction = arg4;
-        arg1 = api.androidx.room.RoomTrackingLiveData$observer$1.$allocate();
-        ((api.androidx.room.RoomTrackingLiveData$observer$1) arg1).$init(arg5, self);
-        ((api.androidx.room.RoomTrackingLiveData) self).observer = arg1;
-        arg1 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
+        ((api.androidx.room.RoomTrackingLiveData) self).database = database;
+        ((api.androidx.room.RoomTrackingLiveData) self).container = container;
+        ((api.androidx.room.RoomTrackingLiveData) self).inTransaction = inTransaction;
+        ((api.androidx.room.RoomTrackingLiveData) self).computeFunction = computeFunction;
+        database = api.androidx.room.RoomTrackingLiveData$observer$1.$allocate();
+        ((api.androidx.room.RoomTrackingLiveData$observer$1) database).$init(tableNames, self);
+        ((api.androidx.room.RoomTrackingLiveData) self).observer = database;
+        database = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
         iA2 = 1;
-        ((api.java.util.concurrent.atomic.AtomicBoolean) arg1).$init(iA2);
-        ((api.androidx.room.RoomTrackingLiveData) self).invalid = arg1;
-        arg1 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
+        ((api.java.util.concurrent.atomic.AtomicBoolean) database).$init(iA2);
+        ((api.androidx.room.RoomTrackingLiveData) self).invalid = database;
+        database = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
         iA2 = 0;
-        arg2 = null;
-        ((api.java.util.concurrent.atomic.AtomicBoolean) arg1).$init(iA2);
-        ((api.androidx.room.RoomTrackingLiveData) self).computing = arg1;
-        arg1 = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
-        ((api.java.util.concurrent.atomic.AtomicBoolean) arg1).$init(iA2);
-        ((api.androidx.room.RoomTrackingLiveData) self).registeredObserver = arg1;
-        arg1 = api.androidx.room.x.$allocate();
-        ((api.androidx.room.x) arg1).$init(self);
-        ((api.androidx.room.RoomTrackingLiveData) self).refreshRunnable = arg1;
-        arg1 = api.androidx.room.y.$allocate();
-        ((api.androidx.room.y) arg1).$init(self);
-        ((api.androidx.room.RoomTrackingLiveData) self).invalidationRunnable = arg1;
+        container = null;
+        ((api.java.util.concurrent.atomic.AtomicBoolean) database).$init(iA2);
+        ((api.androidx.room.RoomTrackingLiveData) self).computing = database;
+        database = api.java.util.concurrent.atomic.AtomicBoolean.$allocate();
+        ((api.java.util.concurrent.atomic.AtomicBoolean) database).$init(iA2);
+        ((api.androidx.room.RoomTrackingLiveData) self).registeredObserver = database;
+        database = api.androidx.room.x.$allocate();
+        ((api.androidx.room.x) database).$init(self);
+        ((api.androidx.room.RoomTrackingLiveData) self).refreshRunnable = database;
+        database = api.androidx.room.y.$allocate();
+        ((api.androidx.room.y) database).$init(self);
+        ((api.androidx.room.RoomTrackingLiveData) self).invalidationRunnable = database;
         return;
     }
 
@@ -84,7 +84,7 @@ public final class RoomTrackingLiveData {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = ((api.androidx.lifecycle.LiveData) arg1).hasActiveObservers();
                     o1 = ((api.androidx.room.RoomTrackingLiveData) arg1).invalid;
                     i2 = 0;
@@ -114,7 +114,7 @@ public final class RoomTrackingLiveData {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.androidx.room.RoomTrackingLiveData) arg1).registeredObserver;
                     i1 = 0;
                     o1 = null;
@@ -299,7 +299,7 @@ public final class RoomTrackingLiveData {
         ((api.androidx.lifecycle.LiveData) self).$parent$onActive();
         o0 = ((api.androidx.room.RoomTrackingLiveData) self).container;
         o1 = "null cannot be cast to non-null type androidx.lifecycle.LiveData<kotlin.Any>";
-        api.kotlin.jvm.internal.p.e(self, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(self, o1);
         ((api.androidx.room.InvalidationLiveDataContainer) o0).onActive(self);
         o0 = ((api.androidx.room.RoomTrackingLiveData) self).getQueryExecutor();
         o1 = ((api.androidx.room.RoomTrackingLiveData) self).refreshRunnable;
@@ -313,7 +313,7 @@ public final class RoomTrackingLiveData {
         ((api.androidx.lifecycle.LiveData) self).$parent$onInactive();
         o0 = ((api.androidx.room.RoomTrackingLiveData) self).container;
         o1 = "null cannot be cast to non-null type androidx.lifecycle.LiveData<kotlin.Any>";
-        api.kotlin.jvm.internal.p.e(self, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(self, o1);
         ((api.androidx.room.InvalidationLiveDataContainer) o0).onInactive(self);
         return;
     }

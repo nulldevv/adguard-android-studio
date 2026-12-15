@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.EmojiProcessor */
+/** EmojiProcessor.java (androidx.emoji2.text.EmojiProcessor) */
 public final class EmojiProcessor {
     public static final int ACTION_ADVANCE_BOTH = 1;
     public static final int ACTION_ADVANCE_END = 2;

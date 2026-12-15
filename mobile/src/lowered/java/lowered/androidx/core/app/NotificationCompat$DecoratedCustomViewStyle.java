@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$DecoratedCustomViewStyle */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$DecoratedCustomViewStyle) */
 public final class NotificationCompat$DecoratedCustomViewStyle {
     public static final int MAX_ACTION_BUTTONS = 3;
     public static final String TEMPLATE_CLASS_NAME = "androidx.core.app.NotificationCompat$DecoratedCustomViewStyle";

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonLocation */
+/** JsonLocation.java (com.fasterxml.jackson.core.JsonLocation) */
 public final class JsonLocation {
     public static final int MAX_CONTENT_SNIPPET = 500;
     /** Lcom/fasterxml/jackson/core/JsonLocation; */

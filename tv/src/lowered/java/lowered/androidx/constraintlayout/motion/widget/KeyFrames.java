@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.KeyFrames */
+/** KeyFrames.java (androidx.constraintlayout.motion.widget.KeyFrames) */
 public final class KeyFrames {
     public static final String CUSTOM_ATTRIBUTE = "CustomAttribute";
     public static final String CUSTOM_METHOD = "CustomMethod";
@@ -61,7 +61,7 @@ public final class KeyFrames {
                     o0 = caughtError;
                     o1 = "KeyFrames";
                     o2 = "unable to load";
-                    api.io.sentry.android.core.w0.e(o1, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                 case 4:
                     return;
             }
@@ -266,7 +266,7 @@ public final class KeyFrames {
                     try {
                         o3 = "KeyFrames";
                         o4 = "unable to create ";
-                        api.io.sentry.android.core.w0.e(o3, o4, o2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o3, o4, o2);
                         block = 15; continue;
                     } catch (caught.api.org.xmlpull.v1.XmlPullParserException error) {
                         caughtError = error;

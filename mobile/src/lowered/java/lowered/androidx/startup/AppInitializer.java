@@ -1,6 +1,6 @@
 package lowered.androidx.startup;
 
-/** androidx.startup.AppInitializer */
+/** AppInitializer.java (androidx.startup.AppInitializer) */
 public final class AppInitializer {
     public static final String SECTION_NAME = "Startup";
     /** Landroidx/startup/AppInitializer; */

@@ -1,6 +1,6 @@
 package lowered.androidx.slidingpanelayout.widget;
 
-/** androidx.slidingpanelayout.widget.FoldingFeatureObserver */
+/** FoldingFeatureObserver.kt (androidx.slidingpanelayout.widget.FoldingFeatureObserver) */
 public final class FoldingFeatureObserver {
     /** Ljava/util/concurrent/Executor; */
     public Object executor;
@@ -12,15 +12,15 @@ public final class FoldingFeatureObserver {
     public Object windowInfoTracker;
 
     /** <init>(Landroidx/window/layout/WindowInfoTracker;Ljava/util/concurrent/Executor;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object windowInfoTracker, Object executor) throws Throwable {
         Object o0 = null;
         o0 = "windowInfoTracker";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(windowInfoTracker, o0);
         o0 = "executor";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(executor, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).windowInfoTracker = arg1;
-        ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).executor = arg2;
+        ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).windowInfoTracker = windowInfoTracker;
+        ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).executor = executor;
         return;
     }
 
@@ -43,22 +43,22 @@ public final class FoldingFeatureObserver {
     }
 
     /** getFoldingFeature(Landroidx/window/layout/WindowLayoutInfo;)Landroidx/window/layout/FoldingFeature; */
-    public static Object getFoldingFeature(Object self, Object arg1) throws Throwable {
+    public static Object getFoldingFeature(Object self, Object windowLayoutInfo) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.androidx.window.layout.WindowLayoutInfo) arg1).getDisplayFeatures();
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    windowLayoutInfo = ((api.androidx.window.layout.WindowLayoutInfo) windowLayoutInfo).getDisplayFeatures();
+                    windowLayoutInfo = ((api.java.lang.Iterable) windowLayoutInfo).iterator();
                 case 1:
-                    i0 = ((api.java.util.Iterator) arg1).hasNext();
+                    i0 = ((api.java.util.Iterator) windowLayoutInfo).hasNext();
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
-                    o0 = ((api.java.util.Iterator) arg1).next();
+                    o0 = ((api.java.util.Iterator) windowLayoutInfo).next();
                     o2 = o0;
                     o2 = bridge.Runtime.cast(o2, api.androidx.window.layout.DisplayFeature.class);
                     i2 = (o2 instanceof api.androidx.window.layout.FoldingFeature ? 1 : 0);
@@ -80,7 +80,7 @@ public final class FoldingFeatureObserver {
     }
 
     /** registerLayoutStateChangeCallback(Landroid/app/Activity;)V */
-    public static void registerLayoutStateChangeCallback(Object self, Object arg1) throws Throwable {
+    public static void registerLayoutStateChangeCallback(Object self, Object activity) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i6 = 0, i7 = 0;
         int block = 0;
@@ -88,7 +88,7 @@ public final class FoldingFeatureObserver {
             switch (block) {
                 case 0:
                     o0 = "activity";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
                     o0 = ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).job;
                     i1 = 0;
                     o1 = null;
@@ -97,13 +97,13 @@ public final class FoldingFeatureObserver {
                     block = 3; continue;
                 case 2:
                     i2 = 1;
-                    api.P8.n0$a.a(o0, o1, i2, o1);
+                    api.P8.Job$a.a(o0, o1, i2, o1);
                 case 3:
                     o0 = ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).executor;
-                    o0 = api.P8.f0.a(o0);
-                    o2 = api.P8.H.a(o0);
+                    o0 = api.P8.Executors$f0.a(o0);
+                    o2 = api.P8.CoroutineScope$H.a(o0);
                     o5 = api.androidx.slidingpanelayout.widget.FoldingFeatureObserver$registerLayoutStateChangeCallback$1.$allocate();
-                    ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver$registerLayoutStateChangeCallback$1) o5).$init(self, arg1, o1);
+                    ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver$registerLayoutStateChangeCallback$1) o5).$init(self, activity, o1);
                     i6 = 3;
                     i7 = 0;
                     o7 = null;
@@ -111,19 +111,19 @@ public final class FoldingFeatureObserver {
                     o3 = null;
                     i4 = 0;
                     o4 = null;
-                    arg1 = api.P8.g.b(o2, o3, o4, o5, i6, o7);
-                    ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).job = arg1;
+                    activity = api.P8.g.b(o2, o3, o4, o5, i6, o7);
+                    ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).job = activity;
                     return;
             }
         }
     }
 
     /** setOnFoldingFeatureChangeListener(Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener;)V */
-    public static void setOnFoldingFeatureChangeListener(Object self, Object arg1) throws Throwable {
+    public static void setOnFoldingFeatureChangeListener(Object self, Object onFoldingFeatureChangeListener) throws Throwable {
         Object o0 = null;
         o0 = "onFoldingFeatureChangeListener";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).onFoldingFeatureChangeListener = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(onFoldingFeatureChangeListener, o0);
+        ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver) self).onFoldingFeatureChangeListener = onFoldingFeatureChangeListener;
         return;
     }
 
@@ -143,7 +143,7 @@ public final class FoldingFeatureObserver {
                     i1 = 1;
                     i2 = 0;
                     o2 = null;
-                    api.P8.n0$a.a(o0, o2, i1, o2);
+                    api.P8.Job$a.a(o0, o2, i1, o2);
                 case 3:
                     return;
             }

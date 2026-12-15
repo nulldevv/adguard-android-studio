@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader */
+/** FontRequestEmojiCompatConfig.java (androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader) */
 public final class FontRequestEmojiCompatConfig$FontRequestMetadataLoader {
     public static final String S_TRACE_BUILD_TYPEFACE = "EmojiCompat.FontRequestEmojiCompatConfig.buildTypeface";
     /** Landroidx/emoji2/text/EmojiCompat$MetadataRepoLoaderCallback; */

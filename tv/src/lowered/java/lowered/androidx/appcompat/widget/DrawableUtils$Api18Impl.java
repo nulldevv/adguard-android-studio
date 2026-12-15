@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.DrawableUtils$Api18Impl */
+/** DrawableUtils.java (androidx.appcompat.widget.DrawableUtils$Api18Impl) */
 public final class DrawableUtils$Api18Impl {
     /** Ljava/lang/reflect/Field; */
     public static Object sBottom;

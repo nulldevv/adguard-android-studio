@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.ToolbarUtils */
+/** ToolbarUtils.java (com.google.android.material.internal.ToolbarUtils) */
 public final class ToolbarUtils {
     /** Ljava/util/Comparator; */
     public static Object VIEW_TOP_COMPARATOR;

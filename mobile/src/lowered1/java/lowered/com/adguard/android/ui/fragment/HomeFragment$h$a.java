@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$h$a */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$h$a) */
 public final class HomeFragment$h$a {
     /** [I */
     public static int[] a;

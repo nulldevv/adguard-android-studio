@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.utils;
 
-/** androidx.constraintlayout.core.motion.utils.KeyCycleOscillator */
+/** KeyCycleOscillator.java (androidx.constraintlayout.core.motion.utils.KeyCycleOscillator) */
 public final class KeyCycleOscillator {
     public static final String TAG = "KeyCycleOscillator";
     /** Landroidx/constraintlayout/core/motion/utils/CurveFit; */

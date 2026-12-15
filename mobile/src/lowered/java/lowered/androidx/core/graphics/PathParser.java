@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.PathParser */
+/** PathParser.java (androidx.core.graphics.PathParser) */
 public final class PathParser {
     public static final String LOGTAG = "PathParser";
 

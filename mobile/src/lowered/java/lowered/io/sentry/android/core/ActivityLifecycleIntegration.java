@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.ActivityLifecycleIntegration */
+/** ActivityLifecycleIntegration.java (io.sentry.android.core.ActivityLifecycleIntegration) */
 public final class ActivityLifecycleIntegration {
     /** Landroid/app/Application; */
     public Object e;
@@ -57,11 +57,11 @@ public final class ActivityLifecycleIntegration {
                     o1 = api.java.util.WeakHashMap.$allocate();
                     ((api.java.util.WeakHashMap) o1).$init();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s = o1;
-                    o1 = api.io.sentry.k2.$allocate();
+                    o1 = api.io.sentry.SentryNanotimeDate.$allocate();
                     o2 = api.java.util.Date.$allocate();
                     l3 = 0L;
                     ((api.java.util.Date) o2).$init(l3);
-                    ((api.io.sentry.k2) o1).$init(o2, l3);
+                    ((api.io.sentry.SentryNanotimeDate) o1).$init(o2, l3);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t = o1;
                     o1 = api.android.os.Handler.$allocate();
                     o2 = api.android.os.Looper.getMainLooper();
@@ -72,18 +72,18 @@ public final class ActivityLifecycleIntegration {
                     ((api.java.util.WeakHashMap) o0).$init();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).w = o0;
                     o0 = "Application is required";
-                    arg1 = api.io.sentry.util.p.c(arg1, o0);
+                    arg1 = api.io.sentry.util.Objects.c(arg1, o0);
                     arg1 = bridge.Runtime.cast(arg1, api.android.app.Application.class);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).e = arg1;
                     arg1 = "BuildInfoProvider is required";
-                    arg1 = api.io.sentry.util.p.c(arg2, arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.T.class);
+                    arg1 = api.io.sentry.util.Objects.c(arg2, arg1);
+                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.BuildInfoProvider.class);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).i = arg1;
                     arg1 = "ActivityFramesTracker is required";
-                    arg1 = api.io.sentry.util.p.c(arg3, arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.h.class);
+                    arg1 = api.io.sentry.util.Objects.c(arg3, arg1);
+                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.ActivityFramesTracker.class);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).x = arg1;
-                    iA1 = ((api.io.sentry.android.core.T) arg2).d();
+                    iA1 = ((api.io.sentry.android.core.BuildInfoProvider) arg2).d();
                     iA2 = 29;
                     if (iA1 < iA2) { block = 2; continue; }
                 case 1:
@@ -140,7 +140,7 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg3 != arg1) { block = 2; continue; }
                 case 1:
-                    ((api.io.sentry.V) arg2).e();
+                    ((api.io.sentry.IScope) arg2).e();
                 case 2:
                     return;
             }
@@ -149,7 +149,7 @@ public final class ActivityLifecycleIntegration {
 
     /** d1(Ljava/lang/String;Lio/sentry/V;)V */
     public static void d1(Object arg1, Object arg2) throws Throwable {
-        ((api.io.sentry.V) arg2).q(arg1);
+        ((api.io.sentry.IScope) arg2).q(arg1);
         return;
     }
 
@@ -186,10 +186,10 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg1 == null) { block = 3; continue; }
                 case 1:
-                    i0 = ((api.io.sentry.a0) arg1).d();
+                    i0 = ((api.io.sentry.ISpan) arg1).d();
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
-                    ((api.io.sentry.a0) arg1).j();
+                    ((api.io.sentry.ISpan) arg1).j();
                 case 3:
                     return;
             }
@@ -215,22 +215,22 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg1 == null) { block = 8; continue; }
                 case 1:
-                    i0 = ((api.io.sentry.a0) arg1).d();
+                    i0 = ((api.io.sentry.ISpan) arg1).d();
                     if (i0 != 0) { block = 8; continue; }
                 case 2:
                     if (arg3 == null) { block = 4; continue; }
                 case 3:
                     block = 7; continue;
                 case 4:
-                    arg3 = ((api.io.sentry.a0) arg1).r();
+                    arg3 = ((api.io.sentry.ISpan) arg1).r();
                     if (arg3 == null) { block = 6; continue; }
                 case 5:
-                    arg3 = ((api.io.sentry.a0) arg1).r();
+                    arg3 = ((api.io.sentry.ISpan) arg1).r();
                     block = 7; continue;
                 case 6:
-                    arg3 = api.io.sentry.P2.OK;
+                    arg3 = api.io.sentry.SpanStatus.OK;
                 case 7:
-                    ((api.io.sentry.a0) arg1).u(arg3, arg2);
+                    ((api.io.sentry.ISpan) arg1).u(arg3, arg2);
                 case 8:
                     return;
             }
@@ -246,10 +246,10 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg1 == null) { block = 3; continue; }
                 case 1:
-                    i0 = ((api.io.sentry.a0) arg1).d();
+                    i0 = ((api.io.sentry.ISpan) arg1).d();
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
-                    ((api.io.sentry.a0) arg1).h(arg2);
+                    ((api.io.sentry.ISpan) arg1).h(arg2);
                 case 3:
                     return;
             }
@@ -266,27 +266,27 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg1 == null) { block = 7; continue; }
                 case 1:
-                    i0 = ((api.io.sentry.a0) arg1).d();
+                    i0 = ((api.io.sentry.ISpan) arg1).d();
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
                     return;
                 case 3:
-                    o0 = api.io.sentry.P2.DEADLINE_EXCEEDED;
+                    o0 = api.io.sentry.SpanStatus.DEADLINE_EXCEEDED;
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).Q0(arg2, o0);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).x0(arg3, arg2);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l0();
-                    arg2 = ((api.io.sentry.a0) arg1).r();
+                    arg2 = ((api.io.sentry.ISpan) arg1).r();
                     if (arg2 != null) { block = 5; continue; }
                 case 4:
-                    arg2 = api.io.sentry.P2.OK;
+                    arg2 = api.io.sentry.SpanStatus.OK;
                 case 5:
-                    ((api.io.sentry.a0) arg1).h(arg2);
+                    ((api.io.sentry.ISpan) arg1).h(arg2);
                     arg2 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j;
                     if (arg2 == null) { block = 7; continue; }
                 case 6:
                     arg3 = api.io.sentry.android.core.m.$allocate();
                     ((api.io.sentry.android.core.m) arg3).$init(self, arg1);
-                    ((api.io.sentry.O) arg2).s(arg3);
+                    ((api.io.sentry.IHub) arg2).s(arg3);
                 case 7:
                     return;
             }
@@ -337,7 +337,7 @@ public final class ActivityLifecycleIntegration {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.io.sentry.a0) arg1).getDescription();
+                    o0 = ((api.io.sentry.ISpan) arg1).getDescription();
                     o1 = " - Deadline Exceeded";
                     if (o0 == null) { block = 3; continue; }
                 case 1:
@@ -348,7 +348,7 @@ public final class ActivityLifecycleIntegration {
                 case 3:
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
-                    arg1 = ((api.io.sentry.a0) arg1).getDescription();
+                    arg1 = ((api.io.sentry.ISpan) arg1).getDescription();
                     ((api.java.lang.StringBuilder) o0).append(arg1);
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
@@ -388,7 +388,7 @@ public final class ActivityLifecycleIntegration {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.io.sentry.q2) arg1).isTracingEnabled();
+                    i0 = ((api.io.sentry.SentryOptions) arg1).isTracingEnabled();
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     iA1 = ((api.io.sentry.android.core.SentryAndroidOptions) arg1).isEnableAutoActivityLifecycleTracing();
@@ -423,15 +423,15 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg3 != null) { block = 2; continue; }
                 case 1:
-                    ((api.io.sentry.V) arg1).x(arg2);
+                    ((api.io.sentry.IScope) arg1).x(arg2);
                     block = 4; continue;
                 case 2:
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
                     if (arg1 == null) { block = 4; continue; }
                 case 3:
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    arg3 = api.io.sentry.h2.DEBUG;
-                    arg2 = ((api.io.sentry.b0) arg2).getName();
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    arg3 = api.io.sentry.SentryLevel.DEBUG;
+                    arg2 = ((api.io.sentry.ITransaction) arg2).getName();
                     arg2 = new api.java.lang.Object[] {(api.java.lang.Object) arg2};
                     o0 = "Transaction \'%s\' won\'t be bound to the Scope since there\'s one already in there.";
                     ((api.io.sentry.ILogger) arg1).c(arg3, o0, arg2);
@@ -460,8 +460,8 @@ public final class ActivityLifecycleIntegration {
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.io.sentry.q2) o0).getLogger();
-                    o1 = api.io.sentry.h2.DEBUG;
+                    o0 = ((api.io.sentry.SentryOptions) o0).getLogger();
+                    o1 = api.io.sentry.SentryLevel.DEBUG;
                     i2 = 0;
                     o2 = null;
                     o2 = new api.java.lang.Object[i2];
@@ -469,7 +469,7 @@ public final class ActivityLifecycleIntegration {
                     ((api.io.sentry.ILogger) o0).c(o1, o3, o2);
                 case 2:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).x;
-                    ((api.io.sentry.android.core.h) o0).p();
+                    ((api.io.sentry.android.core.ActivityFramesTracker) o0).p();
                     return;
             }
         }
@@ -486,7 +486,7 @@ public final class ActivityLifecycleIntegration {
         Object o0 = null;
         o0 = api.io.sentry.android.core.r.$allocate();
         ((api.io.sentry.android.core.r) o0).$init(self, arg1, arg2);
-        ((api.io.sentry.V) arg1).w(o0);
+        ((api.io.sentry.IScope) arg1).w(o0);
         return;
     }
 
@@ -508,15 +508,15 @@ public final class ActivityLifecycleIntegration {
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
                     arg2 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).x;
-                    arg3 = ((api.io.sentry.b0) arg3).n();
-                    ((api.io.sentry.android.core.h) arg2).n(arg1, arg3);
+                    arg3 = ((api.io.sentry.ITransaction) arg3).n();
+                    ((api.io.sentry.android.core.ActivityFramesTracker) arg2).n(arg1, arg3);
                     block = 4; continue;
                 case 2:
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
                     if (arg1 == null) { block = 4; continue; }
                 case 3:
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    arg3 = api.io.sentry.h2.WARNING;
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    arg3 = api.io.sentry.SentryLevel.WARNING;
                     o0 = "Unable to track activity frames as the Activity %s has been destroyed.";
                     arg2 = new api.java.lang.Object[] {(api.java.lang.Object) arg2};
                     ((api.io.sentry.ILogger) arg1).c(arg3, o0, arg2);
@@ -547,24 +547,24 @@ public final class ActivityLifecycleIntegration {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.android.core.performance.e.n();
-                    o1 = ((api.io.sentry.android.core.performance.e) o0).h();
-                    o0 = ((api.io.sentry.android.core.performance.e) o0).o();
-                    i2 = ((api.io.sentry.android.core.performance.f) o1).q();
+                    o0 = api.io.sentry.android.core.performance.AppStartMetrics.n();
+                    o1 = ((api.io.sentry.android.core.performance.AppStartMetrics) o0).h();
+                    o0 = ((api.io.sentry.android.core.performance.AppStartMetrics) o0).o();
+                    i2 = ((api.io.sentry.android.core.performance.TimeSpan) o1).q();
                     if (i2 == 0) { block = 3; continue; }
                 case 1:
-                    i2 = ((api.io.sentry.android.core.performance.f) o1).p();
+                    i2 = ((api.io.sentry.android.core.performance.TimeSpan) o1).p();
                     if (i2 == 0) { block = 3; continue; }
                 case 2:
-                    ((api.io.sentry.android.core.performance.f) o1).w();
+                    ((api.io.sentry.android.core.performance.TimeSpan) o1).w();
                 case 3:
-                    i1 = ((api.io.sentry.android.core.performance.f) o0).q();
+                    i1 = ((api.io.sentry.android.core.performance.TimeSpan) o0).q();
                     if (i1 == 0) { block = 6; continue; }
                 case 4:
-                    i1 = ((api.io.sentry.android.core.performance.f) o0).p();
+                    i1 = ((api.io.sentry.android.core.performance.TimeSpan) o0).p();
                     if (i1 == 0) { block = 6; continue; }
                 case 5:
-                    ((api.io.sentry.android.core.performance.f) o0).w();
+                    ((api.io.sentry.android.core.performance.TimeSpan) o0).w();
                 case 6:
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s0();
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
@@ -572,25 +572,25 @@ public final class ActivityLifecycleIntegration {
                 case 7:
                     if (arg2 == null) { block = 12; continue; }
                 case 8:
-                    o0 = ((api.io.sentry.q2) o0).getDateProvider();
-                    o0 = ((api.io.sentry.A1) o0).now();
-                    o1 = ((api.io.sentry.a0) arg2).x();
-                    l1 = ((api.io.sentry.z1) o0).d(o1);
+                    o0 = ((api.io.sentry.SentryOptions) o0).getDateProvider();
+                    o0 = ((api.io.sentry.SentryDateProvider) o0).now();
+                    o1 = ((api.io.sentry.ISpan) arg2).x();
+                    l1 = ((api.io.sentry.SentryDate) o0).d(o1);
                     o3 = api.java.util.concurrent.TimeUnit.NANOSECONDS;
                     l1 = ((api.java.util.concurrent.TimeUnit) o3).toMillis(l1);
                     o3 = api.java.lang.Long.valueOf(l1);
-                    o4 = api.io.sentry.u0$a.MILLISECOND;
+                    o4 = api.io.sentry.MeasurementUnit$a.MILLISECOND;
                     o5 = "time_to_initial_display";
-                    ((api.io.sentry.a0) arg2).k(o5, o3, o4);
+                    ((api.io.sentry.ISpan) arg2).k(o5, o3, o4);
                     if (arg1 == null) { block = 11; continue; }
                 case 9:
-                    i3 = ((api.io.sentry.a0) arg1).d();
+                    i3 = ((api.io.sentry.ISpan) arg1).d();
                     if (i3 == 0) { block = 11; continue; }
                 case 10:
-                    ((api.io.sentry.a0) arg1).f(o0);
+                    ((api.io.sentry.ISpan) arg1).f(o0);
                     arg1 = api.java.lang.Long.valueOf(l1);
                     o1 = "time_to_full_display";
-                    ((api.io.sentry.a0) arg2).k(o1, arg1, o4);
+                    ((api.io.sentry.ISpan) arg2).k(o1, arg1, o4);
                 case 11:
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).I0(arg2, o0);
                     block = 13; continue;
@@ -616,23 +616,23 @@ public final class ActivityLifecycleIntegration {
                     if (o0 == null) { block = 3; continue; }
                 case 1:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t;
-                    l3 = ((api.io.sentry.z1) o0).j();
+                    l3 = ((api.io.sentry.SentryDate) o0).j();
                     i0 = Long.compare(l3, l1);
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j;
-                    o0 = ((api.io.sentry.O) o0).v();
-                    o0 = ((api.io.sentry.q2) o0).getDateProvider();
-                    o0 = ((api.io.sentry.A1) o0).now();
+                    o0 = ((api.io.sentry.IHub) o0).v();
+                    o0 = ((api.io.sentry.SentryOptions) o0).getDateProvider();
+                    o0 = ((api.io.sentry.SentryDateProvider) o0).now();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t = o0;
                     block = 5; continue;
                 case 3:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t;
-                    l3 = ((api.io.sentry.z1) o0).j();
+                    l3 = ((api.io.sentry.SentryDate) o0).j();
                     i0 = Long.compare(l3, l1);
                     if (i0 != 0) { block = 5; continue; }
                 case 4:
-                    o0 = api.io.sentry.android.core.t.a();
+                    o0 = api.io.sentry.android.core.AndroidDateUtils.a();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t = o0;
                 case 5:
                     i0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).o;
@@ -644,15 +644,15 @@ public final class ActivityLifecycleIntegration {
                     i0 = ((api.io.sentry.android.core.SentryAndroidOptions) o0).isEnablePerformanceV2();
                     if (i0 != 0) { block = 12; continue; }
                 case 8:
-                    o0 = api.io.sentry.android.core.performance.e.n();
+                    o0 = api.io.sentry.android.core.performance.AppStartMetrics.n();
                     if (arg1 != null) { block = 10; continue; }
                 case 9:
-                    arg1 = api.io.sentry.android.core.performance.e$a.COLD;
+                    arg1 = api.io.sentry.android.core.performance.AppStartMetrics$a.COLD;
                     block = 11; continue;
                 case 10:
-                    arg1 = api.io.sentry.android.core.performance.e$a.WARM;
+                    arg1 = api.io.sentry.android.core.performance.AppStartMetrics$a.WARM;
                 case 11:
-                    ((api.io.sentry.android.core.performance.e) o0).u(arg1);
+                    ((api.io.sentry.android.core.performance.AppStartMetrics) o0).u(arg1);
                 case 12:
                     return;
             }
@@ -691,9 +691,9 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.io.sentry.a0) arg1).q();
+                    arg1 = ((api.io.sentry.ISpan) arg1).q();
                     o0 = "auto.ui.activity";
-                    ((api.io.sentry.L2) arg1).m(o0);
+                    ((api.io.sentry.SpanContext) arg1).m(o0);
                 case 2:
                     return;
             }
@@ -722,18 +722,18 @@ public final class ActivityLifecycleIntegration {
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).w;
-                    o1 = api.io.sentry.I0.y();
+                    o1 = api.io.sentry.NoOpTransaction.y();
                     ((api.java.util.WeakHashMap) o0).put(arg1, o1);
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j;
-                    api.io.sentry.util.z.h(arg1);
+                    api.io.sentry.util.TracingUtils.h(arg1);
                     block = 32; continue;
                 case 4:
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).n1();
                     o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).S0(arg1);
-                    o2 = api.io.sentry.android.core.performance.e.n();
+                    o2 = api.io.sentry.android.core.performance.AppStartMetrics.n();
                     o3 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                    o2 = ((api.io.sentry.android.core.performance.e) o2).i(o3);
-                    i3 = api.io.sentry.android.core.W.n();
+                    o2 = ((api.io.sentry.android.core.performance.AppStartMetrics) o2).i(o3);
+                    i3 = api.io.sentry.android.core.ContextUtils.n();
                     i4 = 0;
                     o4 = null;
                     i5 = 0;
@@ -741,13 +741,13 @@ public final class ActivityLifecycleIntegration {
                     i6 = 1;
                     if (i3 == 0) { block = 10; continue; }
                 case 5:
-                    i3 = ((api.io.sentry.android.core.performance.f) o2).q();
+                    i3 = ((api.io.sentry.android.core.performance.TimeSpan) o2).q();
                     if (i3 == 0) { block = 10; continue; }
                 case 6:
-                    o2 = ((api.io.sentry.android.core.performance.f) o2).k();
-                    o3 = api.io.sentry.android.core.performance.e.n();
-                    o3 = ((api.io.sentry.android.core.performance.e) o3).j();
-                    o7 = api.io.sentry.android.core.performance.e$a.COLD;
+                    o2 = ((api.io.sentry.android.core.performance.TimeSpan) o2).k();
+                    o3 = api.io.sentry.android.core.performance.AppStartMetrics.n();
+                    o3 = ((api.io.sentry.android.core.performance.AppStartMetrics) o3).j();
+                    o7 = api.io.sentry.android.core.performance.AppStartMetrics$a.COLD;
                     if (o3 != o7) { block = 8; continue; }
                 case 7:
                     i3 = i6;
@@ -761,24 +761,24 @@ public final class ActivityLifecycleIntegration {
                     o2 = o5;
                     o3 = o2;
                 case 11:
-                    o7 = api.io.sentry.a3.$allocate();
-                    ((api.io.sentry.a3) o7).$init();
+                    o7 = api.io.sentry.TransactionOptions.$allocate();
+                    ((api.io.sentry.TransactionOptions) o7).$init();
                     l8 = 30000L;
                     o10 = api.java.lang.Long.valueOf(l8);
-                    ((api.io.sentry.a3) o7).n(o10);
+                    ((api.io.sentry.TransactionOptions) o7).n(o10);
                     o10 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
                     i10 = ((api.io.sentry.android.core.SentryAndroidOptions) o10).isEnableActivityLifecycleTracingAutoFinish();
                     if (i10 == 0) { block = 13; continue; }
                 case 12:
                     o10 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                    o10 = ((api.io.sentry.q2) o10).getIdleTimeout();
-                    ((api.io.sentry.a3) o7).o(o10);
-                    ((api.io.sentry.O2) o7).d(i6);
+                    o10 = ((api.io.sentry.SentryOptions) o10).getIdleTimeout();
+                    ((api.io.sentry.TransactionOptions) o7).o(o10);
+                    ((api.io.sentry.SpanOptions) o7).d(i6);
                 case 13:
-                    ((api.io.sentry.a3) o7).r(i6);
+                    ((api.io.sentry.TransactionOptions) o7).r(i6);
                     o10 = api.io.sentry.android.core.o.$allocate();
                     ((api.io.sentry.android.core.o) o10).$init(self, o0, o1);
-                    ((api.io.sentry.a3) o7).q(o10);
+                    ((api.io.sentry.TransactionOptions) o7).q(o10);
                     i0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).o;
                     if (i0 != 0) { block = 17; continue; }
                 case 14:
@@ -786,28 +786,28 @@ public final class ActivityLifecycleIntegration {
                 case 15:
                     if (o3 == null) { block = 17; continue; }
                 case 16:
-                    o0 = api.io.sentry.android.core.performance.e.n();
-                    o0 = ((api.io.sentry.android.core.performance.e) o0).g();
-                    o10 = api.io.sentry.android.core.performance.e.n();
-                    ((api.io.sentry.android.core.performance.e) o10).t(o5);
+                    o0 = api.io.sentry.android.core.performance.AppStartMetrics.n();
+                    o0 = ((api.io.sentry.android.core.performance.AppStartMetrics) o0).g();
+                    o10 = api.io.sentry.android.core.performance.AppStartMetrics.n();
+                    ((api.io.sentry.android.core.performance.AppStartMetrics) o10).t(o5);
                     o5 = o0;
                     o0 = o2;
                     block = 18; continue;
                 case 17:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t;
                 case 18:
-                    ((api.io.sentry.a3) o7).p(o0);
+                    ((api.io.sentry.TransactionOptions) o7).p(o0);
                     if (o5 == null) { block = 20; continue; }
                 case 19:
                     i4 = i6;
                 case 20:
-                    ((api.io.sentry.a3) o7).m(i4);
+                    ((api.io.sentry.TransactionOptions) o7).m(i4);
                     o4 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j;
-                    o6 = api.io.sentry.Y2.$allocate();
-                    o10 = api.io.sentry.protocol.A.COMPONENT;
+                    o6 = api.io.sentry.TransactionContext.$allocate();
+                    o10 = api.io.sentry.protocol.TransactionNameSource.COMPONENT;
                     o11 = "ui.load";
-                    ((api.io.sentry.Y2) o6).$init(o1, o10, o11, o5);
-                    o4 = ((api.io.sentry.O) o4).q(o6, o7);
+                    ((api.io.sentry.TransactionContext) o6).$init(o1, o10, o11, o5);
+                    o4 = ((api.io.sentry.IHub) o4).q(o6, o7);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l1(o4);
                     i5 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).o;
                     if (i5 != 0) { block = 24; continue; }
@@ -820,16 +820,16 @@ public final class ActivityLifecycleIntegration {
                     o5 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).U0(i5);
                     i3 = ((api.java.lang.Boolean) o3).booleanValue();
                     o3 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).T0(i3);
-                    o6 = api.io.sentry.e0.SENTRY;
-                    o2 = ((api.io.sentry.a0) o4).i(o5, o3, o2, o6);
+                    o6 = api.io.sentry.Instrumenter.SENTRY;
+                    o2 = ((api.io.sentry.ISpan) o4).i(o5, o3, o2, o6);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).q = o2;
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l1(o2);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s0();
                 case 24:
                     o2 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).X0(o1);
-                    o3 = api.io.sentry.e0.SENTRY;
+                    o3 = api.io.sentry.Instrumenter.SENTRY;
                     o5 = "ui.load.initial_display";
-                    o2 = ((api.io.sentry.a0) o4).i(o5, o2, o0, o3);
+                    o2 = ((api.io.sentry.ISpan) o4).i(o5, o2, o0, o3);
                     o5 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).r;
                     ((api.java.util.WeakHashMap) o5).put(arg1, o2);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l1(o2);
@@ -844,17 +844,17 @@ public final class ActivityLifecycleIntegration {
                 case 27:
                     o5 = "ui.load.full_display";
                     o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).W0(o1);
-                    o0 = ((api.io.sentry.a0) o4).i(o5, o1, o0, o3);
+                    o0 = ((api.io.sentry.ISpan) o4).i(o5, o1, o0, o3);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l1(o0);
                 case 28:
                     try {
                         o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s;
                         ((api.java.util.WeakHashMap) o1).put(arg1, o0);
                         o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                        o1 = ((api.io.sentry.q2) o1).getExecutorService();
+                        o1 = ((api.io.sentry.SentryOptions) o1).getExecutorService();
                         o3 = api.io.sentry.android.core.p.$allocate();
                         ((api.io.sentry.android.core.p) o3).$init(self, o0, o2);
-                        o0 = ((api.io.sentry.Y) o1).b(o3, l8);
+                        o0 = ((api.io.sentry.ISentryExecutorService) o1).b(o3, l8);
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).v = o0;
                     } catch (caught.api.java.util.concurrent.RejectedExecutionException error) {
                         caughtError = error;
@@ -865,15 +865,15 @@ public final class ActivityLifecycleIntegration {
                 case 30:
                     o0 = caughtError;
                     o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                    o1 = ((api.io.sentry.q2) o1).getLogger();
-                    o2 = api.io.sentry.h2.ERROR;
+                    o1 = ((api.io.sentry.SentryOptions) o1).getLogger();
+                    o2 = api.io.sentry.SentryLevel.ERROR;
                     o3 = "Failed to call the executor. Time to full display span will not be finished automatically. Did you call Sentry.close()?";
                     ((api.io.sentry.ILogger) o1).b(o2, o3, o0);
                 case 31:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j;
                     o1 = api.io.sentry.android.core.q.$allocate();
                     ((api.io.sentry.android.core.q) o1).$init(self, o4);
-                    ((api.io.sentry.O) o0).s(o1);
+                    ((api.io.sentry.IHub) o0).s(o1);
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).w;
                     ((api.java.util.WeakHashMap) o0).put(arg1, o4);
                 case 32:
@@ -900,15 +900,15 @@ public final class ActivityLifecycleIntegration {
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.java.util.Map$Entry.class);
                     o2 = ((api.java.util.Map$Entry) o1).getValue();
-                    o2 = bridge.Runtime.cast(o2, api.io.sentry.b0.class);
+                    o2 = bridge.Runtime.cast(o2, api.io.sentry.ITransaction.class);
                     o3 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).r;
                     o4 = ((api.java.util.Map$Entry) o1).getKey();
                     o3 = ((api.java.util.WeakHashMap) o3).get(o4);
-                    o3 = bridge.Runtime.cast(o3, api.io.sentry.a0.class);
+                    o3 = bridge.Runtime.cast(o3, api.io.sentry.ISpan.class);
                     o4 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s;
                     o1 = ((api.java.util.Map$Entry) o1).getKey();
                     o1 = ((api.java.util.WeakHashMap) o4).get(o1);
-                    o1 = bridge.Runtime.cast(o1, api.io.sentry.a0.class);
+                    o1 = bridge.Runtime.cast(o1, api.io.sentry.ISpan.class);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).R0(o2, o3, o1);
                     block = 1; continue;
                 case 3:
@@ -932,7 +932,7 @@ public final class ActivityLifecycleIntegration {
                 case 2:
                     oA2 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).w;
                     arg1 = ((api.java.util.WeakHashMap) oA2).get(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.b0.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.ITransaction.class);
                     arg2 = 0;
                     oA2 = null;
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).R0(arg1, oA2, oA2);
@@ -971,7 +971,7 @@ public final class ActivityLifecycleIntegration {
                     }
                 case 3:
                     try {
-                        iA2 = ((api.io.sentry.q2) arg2).isEnableScreenTracking();
+                        iA2 = ((api.io.sentry.SentryOptions) arg2).isEnableScreenTracking();
                         if (iA2 == 0) { block = 6; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -979,11 +979,11 @@ public final class ActivityLifecycleIntegration {
                     }
                 case 4:
                     try {
-                        arg2 = api.io.sentry.android.core.internal.util.d.a(arg1);
+                        arg2 = api.io.sentry.android.core.internal.util.ClassUtil.a(arg1);
                         o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j;
                         o1 = api.io.sentry.android.core.i.$allocate();
                         ((api.io.sentry.android.core.i) o1).$init(arg2);
-                        ((api.io.sentry.O) o0).s(o1);
+                        ((api.io.sentry.IHub) o0).s(o1);
                         block = 6; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1002,7 +1002,7 @@ public final class ActivityLifecycleIntegration {
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).m1(arg1);
                         arg2 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s;
                         arg1 = ((api.java.util.WeakHashMap) arg2).get(arg1);
-                        arg1 = bridge.Runtime.cast(arg1, api.io.sentry.a0.class);
+                        arg1 = bridge.Runtime.cast(arg1, api.io.sentry.ISpan.class);
                         iA2 = 1;
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).o = iA2;
                         iA2 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l;
@@ -1030,7 +1030,7 @@ public final class ActivityLifecycleIntegration {
                     try {
                         o0 = api.io.sentry.android.core.j.$allocate();
                         ((api.io.sentry.android.core.j) o0).$init(self, arg1);
-                        ((api.io.sentry.B) arg2).b(o0);
+                        ((api.io.sentry.FullyDisplayedReporter) arg2).b(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
@@ -1066,15 +1066,15 @@ public final class ActivityLifecycleIntegration {
                 case 2:
                     try {
                         o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).q;
-                        o1 = api.io.sentry.P2.CANCELLED;
+                        o1 = api.io.sentry.SpanStatus.CANCELLED;
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).Q0(o0, o1);
                         o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).r;
                         o0 = ((api.java.util.WeakHashMap) o0).get(arg1);
-                        o0 = bridge.Runtime.cast(o0, api.io.sentry.a0.class);
+                        o0 = bridge.Runtime.cast(o0, api.io.sentry.ISpan.class);
                         o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s;
                         o1 = ((api.java.util.WeakHashMap) o1).get(arg1);
-                        o1 = bridge.Runtime.cast(o1, api.io.sentry.a0.class);
-                        o2 = api.io.sentry.P2.DEADLINE_EXCEEDED;
+                        o1 = bridge.Runtime.cast(o1, api.io.sentry.ISpan.class);
+                        o2 = api.io.sentry.SpanStatus.DEADLINE_EXCEEDED;
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).Q0(o0, o2);
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).x0(o1, o0);
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l0();
@@ -1147,7 +1147,7 @@ public final class ActivityLifecycleIntegration {
                     }
                 case 3:
                     try {
-                        arg1 = api.io.sentry.android.core.t.a();
+                        arg1 = api.io.sentry.android.core.AndroidDateUtils.a();
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t = arg1;
                         block = 6; continue;
                     } catch (Throwable error) {
@@ -1164,9 +1164,9 @@ public final class ActivityLifecycleIntegration {
                     }
                 case 5:
                     try {
-                        arg1 = ((api.io.sentry.O) arg1).v();
-                        arg1 = ((api.io.sentry.q2) arg1).getDateProvider();
-                        arg1 = ((api.io.sentry.A1) arg1).now();
+                        arg1 = ((api.io.sentry.IHub) arg1).v();
+                        arg1 = ((api.io.sentry.SentryOptions) arg1).getDateProvider();
+                        arg1 = ((api.io.sentry.SentryDateProvider) arg1).now();
                         ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t = arg1;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1202,13 +1202,13 @@ public final class ActivityLifecycleIntegration {
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j;
                     if (arg1 != null) { block = 3; continue; }
                 case 2:
-                    arg1 = api.io.sentry.android.core.t.a();
+                    arg1 = api.io.sentry.android.core.AndroidDateUtils.a();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t = arg1;
                     block = 4; continue;
                 case 3:
-                    arg1 = ((api.io.sentry.O) arg1).v();
-                    arg1 = ((api.io.sentry.q2) arg1).getDateProvider();
-                    arg1 = ((api.io.sentry.A1) arg1).now();
+                    arg1 = ((api.io.sentry.IHub) arg1).v();
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getDateProvider();
+                    arg1 = ((api.io.sentry.SentryDateProvider) arg1).now();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).t = arg1;
                 case 4:
                     return;
@@ -1238,10 +1238,10 @@ public final class ActivityLifecycleIntegration {
                     try {
                         o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).r;
                         o0 = ((api.java.util.WeakHashMap) o0).get(arg1);
-                        o0 = bridge.Runtime.cast(o0, api.io.sentry.a0.class);
+                        o0 = bridge.Runtime.cast(o0, api.io.sentry.ISpan.class);
                         o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).s;
                         o1 = ((api.java.util.WeakHashMap) o1).get(arg1);
-                        o1 = bridge.Runtime.cast(o1, api.io.sentry.a0.class);
+                        o1 = bridge.Runtime.cast(o1, api.io.sentry.ISpan.class);
                         i2 = 0x1020002;
                         arg1 = ((api.android.app.Activity) arg1).findViewById(i2);
                         if (arg1 == null) { block = 5; continue; }
@@ -1254,7 +1254,7 @@ public final class ActivityLifecycleIntegration {
                         o2 = api.io.sentry.android.core.k.$allocate();
                         ((api.io.sentry.android.core.k) o2).$init(self, o1, o0);
                         o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).i;
-                        api.io.sentry.android.core.internal.util.k.g(arg1, o2, o0);
+                        api.io.sentry.android.core.internal.util.FirstDrawDoneListener.g(arg1, o2, o0);
                         block = 6; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -1316,7 +1316,7 @@ public final class ActivityLifecycleIntegration {
                 case 2:
                     try {
                         o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).x;
-                        ((api.io.sentry.android.core.h) o0).e(arg1);
+                        ((api.io.sentry.android.core.ActivityFramesTracker) o0).e(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -1348,7 +1348,7 @@ public final class ActivityLifecycleIntegration {
         Object o0 = null;
         o0 = api.io.sentry.android.core.n.$allocate();
         ((api.io.sentry.android.core.n) o0).$init(arg2, arg1);
-        ((api.io.sentry.V) arg1).w(o0);
+        ((api.io.sentry.IScope) arg1).w(o0);
         return;
     }
 
@@ -1360,10 +1360,10 @@ public final class ActivityLifecycleIntegration {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.android.core.performance.e.n();
+                    o0 = api.io.sentry.android.core.performance.AppStartMetrics.n();
                     o1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                    o0 = ((api.io.sentry.android.core.performance.e) o0).i(o1);
-                    o0 = ((api.io.sentry.android.core.performance.f) o0).f();
+                    o0 = ((api.io.sentry.android.core.performance.AppStartMetrics) o0).i(o1);
+                    o0 = ((api.io.sentry.android.core.performance.TimeSpan) o0).f();
                     i1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l;
                     if (i1 == 0) { block = 3; continue; }
                 case 1:
@@ -1395,34 +1395,34 @@ public final class ActivityLifecycleIntegration {
                     arg2 = null;
                 case 3:
                     o0 = "SentryAndroidOptions is required";
-                    arg2 = api.io.sentry.util.p.c(arg2, o0);
+                    arg2 = api.io.sentry.util.Objects.c(arg2, o0);
                     arg2 = bridge.Runtime.cast(arg2, api.io.sentry.android.core.SentryAndroidOptions.class);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k = arg2;
                     arg2 = "Hub is required";
-                    arg1 = api.io.sentry.util.p.c(arg1, arg2);
-                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.O.class);
+                    arg1 = api.io.sentry.util.Objects.c(arg1, arg2);
+                    arg1 = bridge.Runtime.cast(arg1, api.io.sentry.IHub.class);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).j = arg1;
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
                     iA1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).Y0(arg1);
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).l = iA1;
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                    arg1 = ((api.io.sentry.q2) arg1).getFullyDisplayedReporter();
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getFullyDisplayedReporter();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).p = arg1;
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                    iA1 = ((api.io.sentry.q2) arg1).isEnableTimeToFullDisplayTracing();
+                    iA1 = ((api.io.sentry.SentryOptions) arg1).isEnableTimeToFullDisplayTracing();
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).m = iA1;
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).e;
                     ((api.android.app.Application) arg1).registerActivityLifecycleCallbacks(self);
                     arg1 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).k;
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    arg2 = api.io.sentry.h2.DEBUG;
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    arg2 = api.io.sentry.SentryLevel.DEBUG;
                     i0 = 0;
                     o0 = null;
                     o0 = new api.java.lang.Object[i0];
                     o1 = "ActivityLifecycleIntegration installed.";
                     ((api.io.sentry.ILogger) arg1).c(arg2, o1, o0);
                     arg1 = "ActivityLifecycle";
-                    api.io.sentry.util.k.a(arg1);
+                    api.io.sentry.util.IntegrationUtils.a(arg1);
                     return;
             }
         }
@@ -1438,16 +1438,16 @@ public final class ActivityLifecycleIntegration {
                 case 0:
                     if (arg1 == null) { block = 10; continue; }
                 case 1:
-                    i0 = ((api.io.sentry.a0) arg1).d();
+                    i0 = ((api.io.sentry.ISpan) arg1).d();
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
                     block = 10; continue;
                 case 3:
                     o0 = ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).V0(arg1);
-                    ((api.io.sentry.a0) arg1).m(o0);
+                    ((api.io.sentry.ISpan) arg1).m(o0);
                     if (arg2 == null) { block = 5; continue; }
                 case 4:
-                    arg2 = ((api.io.sentry.a0) arg2).s();
+                    arg2 = ((api.io.sentry.ISpan) arg2).s();
                     block = 6; continue;
                 case 5:
                     iA2 = 0;
@@ -1457,9 +1457,9 @@ public final class ActivityLifecycleIntegration {
                 case 7:
                     block = 9; continue;
                 case 8:
-                    arg2 = ((api.io.sentry.a0) arg1).x();
+                    arg2 = ((api.io.sentry.ISpan) arg1).x();
                 case 9:
-                    o0 = api.io.sentry.P2.DEADLINE_EXCEEDED;
+                    o0 = api.io.sentry.SpanStatus.DEADLINE_EXCEEDED;
                     ((api.io.sentry.android.core.ActivityLifecycleIntegration) self).P0(arg1, arg2, o0);
                 case 10:
                     return;

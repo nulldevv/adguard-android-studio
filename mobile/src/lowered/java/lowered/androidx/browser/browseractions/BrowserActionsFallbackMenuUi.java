@@ -1,6 +1,6 @@
 package lowered.androidx.browser.browseractions;
 
-/** androidx.browser.browseractions.BrowserActionsFallbackMenuUi */
+/** BrowserActionsFallbackMenuUi.java (androidx.browser.browseractions.BrowserActionsFallbackMenuUi) */
 public final class BrowserActionsFallbackMenuUi {
     public static final String TAG = "BrowserActionskMenuUi";
     /** Landroidx/browser/browseractions/BrowserActionsFallbackMenuDialog; */
@@ -188,7 +188,7 @@ public final class BrowserActionsFallbackMenuUi {
                 case 3:
                     arg1 = caughtError;
                     arg2 = "Failed to send custom item action";
-                    api.io.sentry.android.core.w0.e(oA3, arg2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA3, arg2, arg1);
                     block = 6; continue;
                 case 4:
                     arg2 = ((api.androidx.browser.browseractions.BrowserActionItem) arg1).getRunnableAction();
@@ -201,7 +201,7 @@ public final class BrowserActionsFallbackMenuUi {
                     if (arg1 != null) { block = 8; continue; }
                 case 7:
                     arg1 = "Cannot dismiss dialog, it has already been dismissed.";
-                    api.io.sentry.android.core.w0.d(oA3, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA3, arg1);
                     return;
                 case 8:
                     ((api.androidx.browser.browseractions.BrowserActionsFallbackMenuDialog) arg1).dismiss();

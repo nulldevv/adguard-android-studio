@@ -1,10 +1,10 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i */
+/** FirewallRuleDetailsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i) */
 public final class FirewallRuleDetailsFragment$i {
-    public String i;
+    public String appNames;
     /** LX4/a; */
-    public Object j;
+    public Object colorStrategy;
     /** Lcom/adguard/android/ui/fragment/protection/firewall/FirewallRuleDetailsFragment; */
     public Object k;
 
@@ -13,11 +13,11 @@ public final class FirewallRuleDetailsFragment$i {
         Object o0 = null, o1 = null, o2 = null, o5 = null, o6 = null;
         int i3 = 0, i4 = 0;
         o0 = "packageName";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
         o0 = "appNames";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg5, o0);
         o0 = "colorStrategy";
-        api.kotlin.jvm.internal.p.g(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg6, o0);
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i) self).k = arg1;
         i3 = api.e.g.A3;
         o6 = api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i$a.$allocate();
@@ -27,8 +27,8 @@ public final class FirewallRuleDetailsFragment$i {
         i4 = arg2;
         o5 = arg3;
         ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$j) o1).$init(o2, i3, i4, o5, o6);
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i) self).i = arg5;
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i) self).j = arg6;
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i) self).appNames = arg5;
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$i) self).colorStrategy = arg6;
         return;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.security.crypto;
 
-/** androidx.security.crypto.MasterKeys */
+/** MasterKeys.java (androidx.security.crypto.MasterKeys) */
 public final class MasterKeys {
     /** Landroid/security/keystore/KeyGenParameterSpec; */
     public static Object AES256_GCM_SPEC;

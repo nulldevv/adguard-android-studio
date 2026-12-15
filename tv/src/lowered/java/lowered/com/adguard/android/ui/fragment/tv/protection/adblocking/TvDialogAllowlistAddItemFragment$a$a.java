@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistAddItemFragment$a$a */
+/** TvDialogAllowlistAddItemFragment.kt (com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistAddItemFragment$a$a) */
 public final class TvDialogAllowlistAddItemFragment$a$a {
     /** [I */
     public static int[] a;
@@ -14,12 +14,12 @@ public final class TvDialogAllowlistAddItemFragment$a$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.b2.l$a.values();
+                    o0 = api.b2.TvDialogAllowlistViewModel$a.values();
                     i0 = java.lang.reflect.Array.getLength(o0);
                     o0 = new int[i0];
                 case 1:
                     try {
-                        o1 = api.b2.l$a.Added;
+                        o1 = api.b2.TvDialogAllowlistViewModel$a.Added;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 1;
                         ((int[]) o0)[i1] = i2;
@@ -29,7 +29,7 @@ public final class TvDialogAllowlistAddItemFragment$a$a {
                     }
                 case 2:
                     try {
-                        o1 = api.b2.l$a.NotValidError;
+                        o1 = api.b2.TvDialogAllowlistViewModel$a.NotValidError;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 2;
                         ((int[]) o0)[i1] = i2;
@@ -39,7 +39,7 @@ public final class TvDialogAllowlistAddItemFragment$a$a {
                     }
                 case 3:
                     try {
-                        o1 = api.b2.l$a.DuplicateError;
+                        o1 = api.b2.TvDialogAllowlistViewModel$a.DuplicateError;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 3;
                         ((int[]) o0)[i1] = i2;
@@ -49,7 +49,7 @@ public final class TvDialogAllowlistAddItemFragment$a$a {
                     }
                 case 4:
                     try {
-                        o1 = api.b2.l$a.EmptyFieldError;
+                        o1 = api.b2.TvDialogAllowlistViewModel$a.EmptyFieldError;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 4;
                         ((int[]) o0)[i1] = i2;

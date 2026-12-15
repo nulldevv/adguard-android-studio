@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.carousel;
 
-/** com.google.android.material.carousel.MaskableFrameLayout */
+/** MaskableFrameLayout.java (com.google.android.material.carousel.MaskableFrameLayout) */
 public final class MaskableFrameLayout {
     /** Landroid/graphics/RectF; */
     public Object maskRect;

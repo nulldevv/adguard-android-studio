@@ -1,6 +1,6 @@
 package lowered.androidx.loader.content;
 
-/** androidx.loader.content.ModernAsyncTask */
+/** ModernAsyncTask.java (androidx.loader.content.ModernAsyncTask) */
 public abstract class ModernAsyncTask {
     public static final int CORE_POOL_SIZE = 5;
     public static final int KEEP_ALIVE = 1;

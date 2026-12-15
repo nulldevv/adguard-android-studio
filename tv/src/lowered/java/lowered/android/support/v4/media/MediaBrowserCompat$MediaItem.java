@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media;
 
-/** android.support.v4.media.MediaBrowserCompat$MediaItem */
+/** MediaBrowserCompat.java (android.support.v4.media.MediaBrowserCompat$MediaItem) */
 public final class MediaBrowserCompat$MediaItem {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

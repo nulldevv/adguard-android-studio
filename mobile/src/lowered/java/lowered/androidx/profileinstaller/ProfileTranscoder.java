@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.ProfileTranscoder */
+/** ProfileTranscoder.java (androidx.profileinstaller.ProfileTranscoder) */
 public final class ProfileTranscoder {
     public static final int HOT = 1;
     public static final int INLINE_CACHE_MEGAMORPHIC_ENCODING = 7;

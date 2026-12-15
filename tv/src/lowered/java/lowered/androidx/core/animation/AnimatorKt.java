@@ -1,6 +1,6 @@
 package lowered.androidx.core.animation;
 
-/** androidx.core.animation.AnimatorKt */
+/** Animator.kt (androidx.core.animation.AnimatorKt) */
 public final class AnimatorKt {
 
     /** addListener(Landroid/animation/Animator;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Landroid/animation/Animator$AnimatorListener; */

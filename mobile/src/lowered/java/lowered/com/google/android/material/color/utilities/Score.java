@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.Score */
+/** Score.java (com.google.android.material.color.utilities.Score) */
 public final class Score {
     public static final double CUTOFF_CHROMA = 0x1.e000000000000p+3d;
     public static final double CUTOFF_EXCITED_PROPORTION = 0x1.47ae147ae147bp-7d;

@@ -1,8 +1,8 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.StatisticsFragment$c */
+/** StatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.StatisticsFragment$c) */
 public final class StatisticsFragment$c {
-    public double g;
+    public double batteryUsageMah;
     /** Lcom/adguard/android/ui/fragment/statistics/StatisticsFragment; */
     public Object h;
 
@@ -27,15 +27,15 @@ public final class StatisticsFragment$c {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.A) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$c) self).g = Double.longBitsToDouble(bits2);
+        ((api.N4.RecyclerEntities$A) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$c) self).batteryUsageMah = Double.longBitsToDouble(bits2);
         return;
     }
 
     /** i()D */
-    public static double i(Object self) throws Throwable {
+    public static double getBatteryUsageMah(Object self) throws Throwable {
         long l0 = 0L;
-        l0 = Double.doubleToRawLongBits(((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$c) self).g);
+        l0 = Double.doubleToRawLongBits(((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$c) self).batteryUsageMah);
         return Double.longBitsToDouble(l0);
     }
 }

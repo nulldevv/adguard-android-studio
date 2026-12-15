@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.Grouping */
+/** Grouping.java (androidx.constraintlayout.core.widgets.analyzer.Grouping) */
 public final class Grouping {
     public static boolean DEBUG;
     public static boolean DEBUG_GROUPING;

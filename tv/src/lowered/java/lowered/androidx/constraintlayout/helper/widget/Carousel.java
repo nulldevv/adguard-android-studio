@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.helper.widget;
 
-/** androidx.constraintlayout.helper.widget.Carousel */
+/** Carousel.java (androidx.constraintlayout.helper.widget.Carousel) */
 public final class Carousel {
     public static final boolean DEBUG = false;
     public static final String TAG = "Carousel";
@@ -607,7 +607,7 @@ public final class Carousel {
                 case 49:
                     o0 = "Carousel";
                     o1 = "No backward or forward transitions defined for Carousel!";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     return;
             }
         }

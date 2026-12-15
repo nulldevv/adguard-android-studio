@@ -1,19 +1,19 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.AdGuardSchemeSortingActivity */
+/** AdGuardSchemeSortingActivity.kt (com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) */
 public final class AdGuardSchemeSortingActivity {
     /** LF2/n; */
     public static Object A;
     /** Lcom/adguard/android/ui/activity/AdGuardSchemeSortingActivity$a; */
     public static Object z;
     /** Lm6/g; */
-    public Object v;
+    public Object settingsManager;
     /** Lm6/g; */
-    public Object w;
+    public Object experimentManager;
     /** Lm6/g; */
-    public Object x;
+    public Object deepLinkHandler;
     /** Lm6/g; */
-    public Object y;
+    public Object homeBasicLevelExperiment;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -24,10 +24,10 @@ public final class AdGuardSchemeSortingActivity {
         o1 = null;
         ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$a) o0).$init(o1);
         api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.z = o0;
-        o0 = api.F2.q.a;
+        o0 = api.F2.LoggerFactory.a;
         o1 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.class;
-        o1 = api.kotlin.jvm.internal.G.b(o1);
-        o0 = ((api.F2.q) o0).b(o1);
+        o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+        o0 = ((api.F2.LoggerFactory) o0).b(o1);
         api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A = o0;
         return;
     }
@@ -37,26 +37,26 @@ public final class AdGuardSchemeSortingActivity {
         Object o0 = null, o1 = null;
         int i1 = 0;
         o0 = "scheme-sorting-activity";
-        ((api.C1.g) self).$init(o0);
+        ((api.C1.RoutingActivity) self).$init(o0);
         o0 = api.y2.d.a;
         o0 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$b.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$b) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).v = o0;
+        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).settingsManager = o0;
         o0 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$c.$allocate();
         ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$c) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).w = o0;
+        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).experimentManager = o0;
         o0 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$d.$allocate();
         ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$d) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).x = o0;
+        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).deepLinkHandler = o0;
         o0 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$e.$allocate();
         ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity$e) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).y = o0;
+        ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).homeBasicLevelExperiment = o0;
         return;
     }
 
@@ -89,7 +89,7 @@ public final class AdGuardSchemeSortingActivity {
                 case 0:
                     o0 = ((api.android.net.Uri) arg1).$toString();
                     o1 = "toString(...)";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o2 = "adguard://";
                     i3 = 0;
                     o3 = null;
@@ -102,13 +102,13 @@ public final class AdGuardSchemeSortingActivity {
                     block = 3; continue;
                 case 2:
                     o0 = ((api.android.net.Uri) arg1).$toString();
-                    api.kotlin.jvm.internal.p.e(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
                     o2 = "adguard:";
                     i0 = api.V7.o.K(o0, o2, i3, i4, o5);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     arg1 = ((api.android.net.Uri) arg1).$toString();
-                    api.kotlin.jvm.internal.p.e(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o1);
                     arg1 = api.V7.o.Q0(arg1, o2, o5, i4, o5);
                     return arg1;
                 case 4:
@@ -126,12 +126,12 @@ public final class AdGuardSchemeSortingActivity {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = api.java.util.LinkedHashMap.$allocate();
                     ((api.java.util.LinkedHashMap) o0).$init();
                     arg1 = ((api.android.net.Uri) arg1).$toString();
                     o1 = "toString(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o1);
                     i5 = 6;
                     i6 = 0;
                     o6 = null;
@@ -150,7 +150,7 @@ public final class AdGuardSchemeSortingActivity {
                     i1 = i1 + i2;
                     o3 = ((api.java.lang.String) arg1).substring(i1);
                     arg1 = "substring(...)";
-                    api.kotlin.jvm.internal.p.e(o3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, arg1);
                     arg1 = "&";
                     o4 = new api.java.lang.String[] {(api.java.lang.String) arg1};
                     i7 = 6;
@@ -195,10 +195,10 @@ public final class AdGuardSchemeSortingActivity {
                 case 7:
                     block = 3; continue;
                 case 8:
-                    o3 = api.t4.x.a;
+                    o3 = api.t4.Urlizer.a;
                     o4 = ((api.java.util.List) o1).get(i2);
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
-                    o3 = ((api.t4.x) o3).e(o4);
+                    o3 = ((api.t4.Urlizer) o3).e(o4);
                     if (o3 == null) { block = 3; continue; }
                 case 9:
                     o1 = ((api.java.util.List) o1).get(i5);
@@ -211,38 +211,38 @@ public final class AdGuardSchemeSortingActivity {
     }
 
     /** I()LQ1/f; */
-    public static Object I(Object self) throws Throwable {
+    public static Object getDeepLinkHandler(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).x;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.Q1.f.class);
+        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).deepLinkHandler;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.Q1.DeepLinkHandler.class);
         return o0;
     }
 
     /** J()LN2/b; */
-    public static Object J(Object self) throws Throwable {
+    public static Object getExperimentManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).w;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.N2.b.class);
+        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).experimentManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.N2.ExperimentManager.class);
         return o0;
     }
 
     /** K()Lz/a; */
-    public static Object K(Object self) throws Throwable {
+    public static Object getHomeBasicLevelExperiment(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).y;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.z.a.class);
+        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).homeBasicLevelExperiment;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.z.HomeBasicLevelExperiment.class);
         return o0;
     }
 
     /** L()LU0/a; */
-    public static Object L(Object self) throws Throwable {
+    public static Object getSettingsManager(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).v;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.U0.a.class);
+        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).settingsManager;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.U0.SettingsManager.class);
         return o0;
     }
 
@@ -250,8 +250,8 @@ public final class AdGuardSchemeSortingActivity {
     public static void M(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i3 = 0, i4 = 0, i6 = 0, i7 = 0;
-        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-        o2 = api.Q1.c$i.a;
+        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+        o2 = api.Q1.DeepLinkAction$i.a;
         o5 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
         i6 = 12;
         i7 = 0;
@@ -261,7 +261,7 @@ public final class AdGuardSchemeSortingActivity {
         i4 = 0;
         o4 = null;
         o1 = self;
-        api.Q1.e.b(o0, o1, o2, o3, i4, o5, i6, o7);
+        api.Q1.DeepLinkDispatcher.b(o0, o1, o2, o3, i4, o5, i6, o7);
         return;
     }
 
@@ -269,8 +269,8 @@ public final class AdGuardSchemeSortingActivity {
     public static void N(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i3 = 0, i4 = 0, i6 = 0, i7 = 0;
-        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-        o2 = api.Q1.c$j.a;
+        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+        o2 = api.Q1.DeepLinkAction$j.a;
         o5 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
         i6 = 12;
         i7 = 0;
@@ -280,7 +280,7 @@ public final class AdGuardSchemeSortingActivity {
         i4 = 0;
         o4 = null;
         o1 = self;
-        api.Q1.e.b(o0, o1, o2, o3, i4, o5, i6, o7);
+        api.Q1.DeepLinkDispatcher.b(o0, o1, o2, o3, i4, o5, i6, o7);
         return;
     }
 
@@ -290,8 +290,8 @@ public final class AdGuardSchemeSortingActivity {
         int i5 = 0, i6 = 0, i8 = 0, i9 = 0, i10 = 0;
         o0 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
         o1 = "Onboarding don\'t shown, navigate to splash activity";
-        ((api.F2.n) o0).warn(o1);
-        o2 = api.c4.f.a;
+        ((api.F2.Logger) o0).warn(o1);
+        o2 = api.c4.Navigation.a;
         o0 = ((api.android.app.Activity) self).getIntent();
         o7 = ((api.android.content.Intent) o0).getData();
         i9 = 8;
@@ -304,7 +304,7 @@ public final class AdGuardSchemeSortingActivity {
         o6 = null;
         i8 = 0x4000000;
         o3 = self;
-        api.c4.f.i(o2, o3, o4, o5, o6, o7, i8, i9, o10);
+        api.c4.Navigation.i(o2, o3, o4, o5, o6, o7, i8, i9, o10);
         return;
     }
 
@@ -323,7 +323,7 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     ((api.java.lang.StringBuilder) o0).append$2(arg1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.F2.n) o5).info(o0);
+                    ((api.F2.Logger) o5).info(o0);
                     o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).G(arg1);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
@@ -337,8 +337,8 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).U(arg1);
                     return;
                 case 4:
-                    o1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).L();
-                    i1 = ((api.U0.a) o1).e1();
+                    o1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getSettingsManager();
+                    i1 = ((api.U0.SettingsManager) o1).e1();
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
                     ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).O();
@@ -348,7 +348,7 @@ public final class AdGuardSchemeSortingActivity {
                     i1 = api.V7.o.I(o0, o1, i2);
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
-                    o0 = api.P1.a.License;
+                    o0 = api.P1.ActivationStrategy.License;
                     ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).V(arg1, o0);
                     block = 30; continue;
                 case 8:
@@ -356,7 +356,7 @@ public final class AdGuardSchemeSortingActivity {
                     i1 = api.V7.o.I(o0, o1, i2);
                     if (i1 == 0) { block = 10; continue; }
                 case 9:
-                    o0 = api.P1.a.Trial;
+                    o0 = api.P1.ActivationStrategy.Trial;
                     ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).V(arg1, o0);
                     block = 30; continue;
                 case 10:
@@ -399,8 +399,8 @@ public final class AdGuardSchemeSortingActivity {
                     i1 = api.V7.o.I(o0, o1, i2);
                     if (i1 == 0) { block = 22; continue; }
                 case 21:
-                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o2 = api.Q1.c$l.a;
+                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o2 = api.Q1.DeepLinkAction$l.a;
                     i6 = 12;
                     i7 = 0;
                     o7 = null;
@@ -409,15 +409,15 @@ public final class AdGuardSchemeSortingActivity {
                     i4 = 0;
                     o4 = null;
                     o1 = self;
-                    api.Q1.e.b(o0, o1, o2, o3, i4, o5, i6, o7);
+                    api.Q1.DeepLinkDispatcher.b(o0, o1, o2, o3, i4, o5, i6, o7);
                     block = 30; continue;
                 case 22:
                     o1 = "firewall_quick_actions";
                     i1 = api.V7.o.I(o0, o1, i2);
                     if (i1 == 0) { block = 24; continue; }
                 case 23:
-                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o2 = api.Q1.c$k.a;
+                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o2 = api.Q1.DeepLinkAction$k.a;
                     i6 = 12;
                     i7 = 0;
                     o7 = null;
@@ -426,7 +426,7 @@ public final class AdGuardSchemeSortingActivity {
                     i4 = 0;
                     o4 = null;
                     o1 = self;
-                    api.Q1.e.b(o0, o1, o2, o3, i4, o5, i6, o7);
+                    api.Q1.DeepLinkDispatcher.b(o0, o1, o2, o3, i4, o5, i6, o7);
                     block = 30; continue;
                 case 24:
                     o1 = "userscript";
@@ -462,10 +462,10 @@ public final class AdGuardSchemeSortingActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.t4.x.a;
+                    o0 = api.t4.Urlizer.a;
                     o1 = ((api.android.net.Uri) arg1).$toString();
                     o2 = "location=";
-                    o0 = ((api.t4.x) o0).g(o2, o1);
+                    o0 = ((api.t4.Urlizer) o0).g(o2, o1);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 6; continue; }
@@ -490,7 +490,7 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.n) o0).error(arg1);
+                    ((api.F2.Logger) o0).error(arg1);
                     return;
                 case 8:
                     o6 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
@@ -500,10 +500,10 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     ((api.java.lang.StringBuilder) arg1).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.F2.n) o6).info(arg1);
-                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o3 = api.Q1.c$b.$allocate();
-                    ((api.Q1.c$b) o3).$init(o1);
+                    ((api.F2.Logger) o6).info(arg1);
+                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o3 = api.Q1.DeepLinkAction$b.$allocate();
+                    ((api.Q1.DeepLinkAction$b) o3).$init(o1);
                     i7 = 12;
                     i8 = 0;
                     o8 = null;
@@ -513,7 +513,7 @@ public final class AdGuardSchemeSortingActivity {
                     o5 = null;
                     o1 = arg1;
                     o2 = self;
-                    api.Q1.e.b(o1, o2, o3, o4, i5, o6, i7, o8);
+                    api.Q1.DeepLinkDispatcher.b(o1, o2, o3, o4, i5, o6, i7, o8);
                     return;
             }
         }
@@ -527,10 +527,10 @@ public final class AdGuardSchemeSortingActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.t4.x.a;
+                    o0 = api.t4.Urlizer.a;
                     o1 = ((api.android.net.Uri) arg1).$toString();
                     o2 = "address=";
-                    o1 = ((api.t4.x) o0).g(o2, o1);
+                    o1 = ((api.t4.Urlizer) o0).g(o2, o1);
                     i2 = 0;
                     o2 = null;
                     if (o1 == null) { block = 6; continue; }
@@ -558,12 +558,12 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.n) o0).error(arg1);
+                    ((api.F2.Logger) o0).error(arg1);
                     return;
                 case 9:
                     o3 = "name=";
                     arg1 = ((api.android.net.Uri) arg1).$toString();
-                    arg1 = ((api.t4.x) o0).g(o3, arg1);
+                    arg1 = ((api.t4.Urlizer) o0).g(o3, arg1);
                     if (arg1 == null) { block = 11; continue; }
                 case 10:
                     o2 = api.android.net.Uri.decode(arg1);
@@ -575,10 +575,10 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     ((api.java.lang.StringBuilder) arg1).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.F2.n) o8).info(arg1);
-                    o3 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o5 = api.Q1.c$c.$allocate();
-                    ((api.Q1.c$c) o5).$init(o1, o2);
+                    ((api.F2.Logger) o8).info(arg1);
+                    o3 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o5 = api.Q1.DeepLinkAction$c.$allocate();
+                    ((api.Q1.DeepLinkAction$c) o5).$init(o1, o2);
                     i9 = 12;
                     i10 = 0;
                     o10 = null;
@@ -587,7 +587,7 @@ public final class AdGuardSchemeSortingActivity {
                     i7 = 0;
                     o7 = null;
                     o4 = self;
-                    api.Q1.e.b(o3, o4, o5, o6, i7, o8, i9, o10);
+                    api.Q1.DeepLinkDispatcher.b(o3, o4, o5, o6, i7, o8, i9, o10);
                     return;
             }
         }
@@ -601,10 +601,10 @@ public final class AdGuardSchemeSortingActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.t4.x.a;
+                    o0 = api.t4.Urlizer.a;
                     o1 = ((api.android.net.Uri) arg1).$toString();
                     o2 = "location=";
-                    o0 = ((api.t4.x) o0).g(o2, o1);
+                    o0 = ((api.t4.Urlizer) o0).g(o2, o1);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 6; continue; }
@@ -629,7 +629,7 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.n) o0).error(arg1);
+                    ((api.F2.Logger) o0).error(arg1);
                     return;
                 case 8:
                     o6 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
@@ -639,10 +639,10 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     ((api.java.lang.StringBuilder) arg1).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.F2.n) o6).info(arg1);
-                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o3 = api.Q1.c$e.$allocate();
-                    ((api.Q1.c$e) o3).$init(o1);
+                    ((api.F2.Logger) o6).info(arg1);
+                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o3 = api.Q1.DeepLinkAction$e.$allocate();
+                    ((api.Q1.DeepLinkAction$e) o3).$init(o1);
                     i7 = 12;
                     i8 = 0;
                     o8 = null;
@@ -652,7 +652,7 @@ public final class AdGuardSchemeSortingActivity {
                     o5 = null;
                     o1 = arg1;
                     o2 = self;
-                    api.Q1.e.b(o1, o2, o3, o4, i5, o6, i7, o8);
+                    api.Q1.DeepLinkDispatcher.b(o1, o2, o3, o4, i5, o6, i7, o8);
                     return;
             }
         }
@@ -666,10 +666,10 @@ public final class AdGuardSchemeSortingActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.t4.x.a;
+                    o0 = api.t4.Urlizer.a;
                     o1 = ((api.android.net.Uri) arg1).$toString();
                     o2 = "license=";
-                    o0 = ((api.t4.x) o0).g(o2, o1);
+                    o0 = ((api.t4.Urlizer) o0).g(o2, o1);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 6; continue; }
@@ -694,7 +694,7 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.n) o0).error(arg1);
+                    ((api.F2.Logger) o0).error(arg1);
                     return;
                 case 8:
                     o6 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
@@ -704,10 +704,10 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     ((api.java.lang.StringBuilder) arg1).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.F2.n) o6).info(arg1);
-                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o3 = api.Q1.c$a.$allocate();
-                    ((api.Q1.c$a) o3).$init(o1);
+                    ((api.F2.Logger) o6).info(arg1);
+                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o3 = api.Q1.DeepLinkAction$a.$allocate();
+                    ((api.Q1.DeepLinkAction$a) o3).$init(o1);
                     i7 = 12;
                     i8 = 0;
                     o8 = null;
@@ -717,7 +717,7 @@ public final class AdGuardSchemeSortingActivity {
                     o5 = null;
                     o1 = arg1;
                     o2 = self;
-                    api.Q1.e.b(o1, o2, o3, o4, i5, o6, i7, o8);
+                    api.Q1.DeepLinkDispatcher.b(o1, o2, o3, o4, i5, o6, i7, o8);
                     return;
             }
         }
@@ -731,10 +731,10 @@ public final class AdGuardSchemeSortingActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.t4.x.a;
+                    o0 = api.t4.Urlizer.a;
                     o1 = ((api.android.net.Uri) arg1).$toString();
                     o2 = "json=";
-                    o0 = ((api.t4.x) o0).g(o2, o1);
+                    o0 = ((api.t4.Urlizer) o0).g(o2, o1);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 6; continue; }
@@ -759,7 +759,7 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.n) o0).error(arg1);
+                    ((api.F2.Logger) o0).error(arg1);
                     return;
                 case 8:
                     o6 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
@@ -769,10 +769,10 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     ((api.java.lang.StringBuilder) arg1).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.F2.n) o6).info(arg1);
-                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o3 = api.Q1.c$f.$allocate();
-                    ((api.Q1.c$f) o3).$init(o1);
+                    ((api.F2.Logger) o6).info(arg1);
+                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o3 = api.Q1.DeepLinkAction$f.$allocate();
+                    ((api.Q1.DeepLinkAction$f) o3).$init(o1);
                     i7 = 12;
                     i8 = 0;
                     o8 = null;
@@ -782,24 +782,24 @@ public final class AdGuardSchemeSortingActivity {
                     o5 = null;
                     o1 = arg1;
                     o2 = self;
-                    api.Q1.e.b(o1, o2, o3, o4, i5, o6, i7, o8);
+                    api.Q1.DeepLinkDispatcher.b(o1, o2, o3, o4, i5, o6, i7, o8);
                     return;
             }
         }
     }
 
     /** V(Landroid/net/Uri;LP1/a;)V */
-    public static void V(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void V(Object self, Object arg1, Object strategy) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i6 = 0, i7 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.t4.x.a;
+                    o0 = api.t4.Urlizer.a;
                     o1 = ((api.android.net.Uri) arg1).$toString();
                     o2 = "return_screen=";
-                    o0 = ((api.t4.x) o0).g(o2, o1);
+                    o0 = ((api.t4.Urlizer) o0).g(o2, o1);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 6; continue; }
@@ -817,14 +817,14 @@ public final class AdGuardSchemeSortingActivity {
                 case 6:
                     if (o1 != null) { block = 8; continue; }
                 case 7:
-                    arg2 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
+                    strategy = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "Address field is missing for uri: ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     ((api.java.lang.StringBuilder) o0).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.F2.n) arg2).error(arg1);
+                    ((api.F2.Logger) strategy).error(arg1);
                     return;
                 case 8:
                     o5 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
@@ -834,23 +834,23 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) arg1).append(o0);
                     ((api.java.lang.StringBuilder) arg1).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.F2.n) o5).info(arg1);
+                    ((api.F2.Logger) o5).info(arg1);
                     arg1 = "license";
-                    iA1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o1, arg1);
                     if (iA1 == 0) { block = 10; continue; }
                 case 9:
-                    arg1 = api.Q1.a.License;
+                    arg1 = api.Q1.ActivationReturnTarget.License;
                     block = 12; continue;
                 case 10:
                     arg1 = "promo";
-                    iA1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o1, arg1);
                     if (iA1 == 0) { block = 13; continue; }
                 case 11:
-                    arg1 = api.Q1.a.Promo;
+                    arg1 = api.Q1.ActivationReturnTarget.Promo;
                 case 12:
-                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-                    o2 = api.Q1.c$g.$allocate();
-                    ((api.Q1.c$g) o2).$init(arg2, arg1);
+                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+                    o2 = api.Q1.DeepLinkAction$g.$allocate();
+                    ((api.Q1.DeepLinkAction$g) o2).$init(strategy, arg1);
                     i6 = 12;
                     i7 = 0;
                     o7 = null;
@@ -859,16 +859,16 @@ public final class AdGuardSchemeSortingActivity {
                     i4 = 0;
                     o4 = null;
                     o1 = self;
-                    api.Q1.e.b(o0, o1, o2, o3, i4, o5, i6, o7);
+                    api.Q1.DeepLinkDispatcher.b(o0, o1, o2, o3, i4, o5, i6, o7);
                     return;
                 case 13:
                     arg1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) arg1).$init();
-                    arg2 = "Can\'t use return url, wrong return place: ";
-                    ((api.java.lang.StringBuilder) arg1).append(arg2);
+                    strategy = "Can\'t use return url, wrong return place: ";
+                    ((api.java.lang.StringBuilder) arg1).append(strategy);
                     ((api.java.lang.StringBuilder) arg1).append(o1);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
-                    ((api.F2.n) o5).error(arg1);
+                    ((api.F2.Logger) o5).error(arg1);
                     return;
             }
         }
@@ -882,10 +882,10 @@ public final class AdGuardSchemeSortingActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.t4.x.a;
+                    o0 = api.t4.Urlizer.a;
                     o1 = ((api.android.net.Uri) arg1).$toString();
                     o2 = "value=";
-                    o0 = ((api.t4.x) o0).g(o2, o1);
+                    o0 = ((api.t4.Urlizer) o0).g(o2, o1);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 6; continue; }
@@ -910,7 +910,7 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.n) o0).error(arg1);
+                    ((api.F2.Logger) o0).error(arg1);
                     return;
                 case 8:
                     arg1 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
@@ -920,32 +920,32 @@ public final class AdGuardSchemeSortingActivity {
                     ((api.java.lang.StringBuilder) o0).append(o2);
                     ((api.java.lang.StringBuilder) o0).append(o1);
                     o0 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.F2.n) arg1).info(o0);
-                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).J();
-                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).K();
-                    o0 = ((api.z.a) o0).d();
-                    ((api.N2.b) arg1).d(o0, o1);
+                    ((api.F2.Logger) arg1).info(o0);
+                    arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getExperimentManager();
+                    o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getHomeBasicLevelExperiment();
+                    o0 = ((api.z.HomeBasicLevelExperiment) o0).d();
+                    ((api.N2.ExperimentManager) arg1).d(o0, o1);
                     return;
             }
         }
     }
 
     /** X(Landroid/net/Uri;)V */
-    public static void X(Object self, Object arg1) throws Throwable {
+    public static void X(Object self, Object uri) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i3 = 0, i4 = 0, i6 = 0, i7 = 0;
-        arg1 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).H(arg1);
+        uri = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).H(uri);
         o5 = api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity.A;
         o0 = api.java.lang.StringBuilder.$allocate();
         ((api.java.lang.StringBuilder) o0).$init();
         o1 = "Receive settings configuration to import: ";
         ((api.java.lang.StringBuilder) o0).append(o1);
-        ((api.java.lang.StringBuilder) o0).append$2(arg1);
+        ((api.java.lang.StringBuilder) o0).append$2(uri);
         o0 = ((api.java.lang.StringBuilder) o0).$toString();
-        ((api.F2.n) o5).info(o0);
-        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).I();
-        o2 = api.Q1.c$h.$allocate();
-        ((api.Q1.c$h) o2).$init(arg1);
+        ((api.F2.Logger) o5).info(o0);
+        o0 = ((api.com.adguard.android.ui.activity.AdGuardSchemeSortingActivity) self).getDeepLinkHandler();
+        o2 = api.Q1.DeepLinkAction$h.$allocate();
+        ((api.Q1.DeepLinkAction$h) o2).$init(uri);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -954,7 +954,7 @@ public final class AdGuardSchemeSortingActivity {
         i4 = 0;
         o4 = null;
         o1 = self;
-        api.Q1.e.b(o0, o1, o2, o3, i4, o5, i6, o7);
+        api.Q1.DeepLinkDispatcher.b(o0, o1, o2, o3, i4, o5, i6, o7);
         return;
     }
 }

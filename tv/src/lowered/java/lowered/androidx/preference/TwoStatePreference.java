@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.TwoStatePreference */
+/** TwoStatePreference.java (androidx.preference.TwoStatePreference) */
 public final class TwoStatePreference {
     public boolean mChecked;
     public boolean mCheckedSet;

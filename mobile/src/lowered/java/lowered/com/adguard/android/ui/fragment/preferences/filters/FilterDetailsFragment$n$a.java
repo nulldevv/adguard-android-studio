@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a */
+/** FilterDetailsFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) */
 public final class FilterDetailsFragment$n$a {
     /** LC5/b; */
     public Object e;
@@ -16,7 +16,7 @@ public final class FilterDetailsFragment$n$a {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -24,7 +24,7 @@ public final class FilterDetailsFragment$n$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -37,36 +37,36 @@ public final class FilterDetailsFragment$n$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).e;
-                    o0 = ((api.C5.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.I2.x$a.class);
+                    o0 = ((api.C5.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.I2.FilterDetailsViewModel$a.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o1 = ((api.I2.x$a) o0).f();
+                    o1 = ((api.I2.FilterDetailsViewModel$a) o0).f();
                     if (o1 != null) { block = 4; continue; }
                 case 3:
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).i;
-                    api.com.adguard.mobile.multikit.common.ui.extension.i.h(arg1);
+                    api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.h(arg1);
                     return;
                 case 4:
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).i;
                     o2 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment.J(o2);
                     if (o2 == null) { block = 6; continue; }
                 case 5:
-                    ((api.A2.b) o2).c();
+                    ((api.A2.TransitiveWarningHandler) o2).c();
                 case 6:
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).i;
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).j;
                     o4 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).e;
                     api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment.N(o2, o3, o4);
-                    o2 = ((api.p1.d) o1).a();
-                    o4 = ((api.p1.a) o2).g();
+                    o2 = ((api.p1.FilterWithMeta) o1).a();
+                    o4 = ((api.p1.Filter) o2).getLastTimeDownloaded();
                     if (o4 == null) { block = 9; continue; }
                 case 7:
-                    o3 = api.a3.c.a;
+                    o3 = api.a3.DateFormatter.a;
                     o5 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment.D();
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).i;
                     o6 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment.F(o2);
@@ -75,63 +75,63 @@ public final class FilterDetailsFragment$n$a {
                     o9 = null;
                     i7 = 0;
                     o7 = null;
-                    o2 = api.a3.c.c(o3, o4, o5, o6, o7, i8, o9);
+                    o2 = api.a3.DateFormatter.c(o3, o4, o5, o6, o7, i8, o9);
                     if (o2 == null) { block = 9; continue; }
                 case 8:
                     o3 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$c.$allocate();
-                    o4 = ((api.I2.x$a) o0).c();
+                    o4 = ((api.I2.FilterDetailsViewModel$a) o0).c();
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$c) o3).$init(o2, o4);
                     ((api.java.util.List) arg1).add(o3);
                 case 9:
-                    o2 = ((api.I2.x$a) o0).e();
+                    o2 = ((api.I2.FilterDetailsViewModel$a) o0).e();
                     if (o2 == null) { block = 11; continue; }
                 case 10:
                     i2 = ((api.java.lang.Number) o2).intValue();
                     o3 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$d.$allocate();
-                    o4 = ((api.I2.x$a) o0).c();
+                    o4 = ((api.I2.FilterDetailsViewModel$a) o0).c();
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$d) o3).$init(i2, o4);
                     ((api.java.util.List) arg1).add(o3);
                 case 11:
-                    o2 = ((api.p1.d) o1).a();
-                    o2 = ((api.p1.a) o2).d();
-                    o2 = api.x3.v.e(o2);
+                    o2 = ((api.p1.FilterWithMeta) o1).a();
+                    o2 = ((api.p1.Filter) o2).getHomepage();
+                    o2 = api.x3.StringExtensions.e(o2);
                     o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
                     if (o2 == null) { block = 13; continue; }
                 case 12:
                     o3 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$b.$allocate();
-                    o4 = ((api.I2.x$a) o0).c();
+                    o4 = ((api.I2.FilterDetailsViewModel$a) o0).c();
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$b) o3).$init(o2, o4);
                     ((api.java.util.List) arg1).add(o3);
                 case 13:
-                    o2 = ((api.p1.d) o1).a();
-                    o2 = ((api.p1.a) o2).k();
+                    o2 = ((api.p1.FilterWithMeta) o1).a();
+                    o2 = ((api.p1.Filter) o2).getSubscriptionUrl();
                     if (o2 == null) { block = 16; continue; }
                 case 14:
-                    o2 = api.x3.v.e(o2);
+                    o2 = api.x3.StringExtensions.e(o2);
                     o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
                     if (o2 == null) { block = 16; continue; }
                 case 15:
                     o3 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$e.$allocate();
-                    o4 = ((api.I2.x$a) o0).c();
+                    o4 = ((api.I2.FilterDetailsViewModel$a) o0).c();
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$e) o3).$init(o2, o4);
                     ((api.java.util.List) arg1).add(o3);
                 case 16:
-                    o2 = ((api.p1.d) o1).a();
-                    o2 = ((api.p1.a) o2).c();
+                    o2 = ((api.p1.FilterWithMeta) o1).a();
+                    o2 = ((api.p1.Filter) o2).getGroup();
                     o3 = api.com.adguard.android.model.filter.FilterGroup.Custom;
                     if (o2 != o3) { block = 18; continue; }
                 case 17:
                     o2 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$h.$allocate();
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$n$a) self).i;
-                    i4 = ((api.p1.d) o1).b();
-                    o1 = ((api.p1.d) o1).c();
-                    i1 = ((api.p1.b) o1).c();
-                    o5 = ((api.I2.x$a) o0).c();
+                    i4 = ((api.p1.FilterWithMeta) o1).b();
+                    o1 = ((api.p1.FilterWithMeta) o1).c();
+                    i1 = ((api.p1.FilterMeta) o1).c();
+                    o5 = ((api.I2.FilterDetailsViewModel$a) o0).c();
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$h) o2).$init(o3, i4, i1, o5);
                     ((api.java.util.List) arg1).add(o2);
                 case 18:
-                    o1 = ((api.I2.x$a) o0).i();
-                    o1 = api.x3.o.b(o1);
+                    o1 = ((api.I2.FilterDetailsViewModel$a) o0).i();
+                    o1 = api.x3.MapExtensions.b(o1);
                     if (o1 != null) { block = 20; continue; }
                 case 19:
                     return;
@@ -152,10 +152,10 @@ public final class FilterDetailsFragment$n$a {
                     o3 = bridge.Runtime.cast(o3, api.java.util.Map$Entry.class);
                     o4 = api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$g.$allocate();
                     o5 = ((api.java.util.Map$Entry) o3).getKey();
-                    o5 = bridge.Runtime.cast(o5, api.p1.c.class);
+                    o5 = bridge.Runtime.cast(o5, api.p1.FilterTag.class);
                     o3 = ((api.java.util.Map$Entry) o3).getValue();
-                    o3 = bridge.Runtime.cast(o3, api.q1.a.class);
-                    o6 = ((api.I2.x$a) o0).c();
+                    o3 = bridge.Runtime.cast(o3, api.q1.LocalizationInfo.class);
+                    o6 = ((api.I2.FilterDetailsViewModel$a) o0).c();
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FilterDetailsFragment$g) o4).$init(o5, o3, o6);
                     ((api.java.util.Collection) o2).add(o4);
                     block = 21; continue;

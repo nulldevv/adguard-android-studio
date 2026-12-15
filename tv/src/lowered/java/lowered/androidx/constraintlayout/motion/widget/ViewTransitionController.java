@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.ViewTransitionController */
+/** ViewTransitionController.java (androidx.constraintlayout.motion.widget.ViewTransitionController) */
 public final class ViewTransitionController {
     public String TAG;
     /** Ljava/util/ArrayList; */
@@ -80,7 +80,7 @@ public final class ViewTransitionController {
                     o0 = ((api.androidx.constraintlayout.motion.widget.MotionLayout) o0).$toString();
                     ((api.java.lang.StringBuilder) arg2).append(o0);
                     arg2 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    api.io.sentry.android.core.w0.f(arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg1, arg2);
                     return;
                 case 3:
                     o0 = ((api.androidx.constraintlayout.motion.widget.ViewTransitionController) self).mMotionLayout;
@@ -522,7 +522,7 @@ public final class ViewTransitionController {
                 case 12:
                     oA1 = ((api.androidx.constraintlayout.motion.widget.ViewTransitionController) self).TAG;
                     arg2 = " Could not find ViewTransition";
-                    api.io.sentry.android.core.w0.d(oA1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, arg2);
                 case 13:
                     return;
             }

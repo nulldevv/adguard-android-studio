@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteCompat$Api16Impl */
+/** SupportSQLiteCompat.kt (androidx.sqlite.db.SupportSQLiteCompat$Api16Impl) */
 public final class SupportSQLiteCompat$Api16Impl {
     /** Landroidx/sqlite/db/SupportSQLiteCompat$Api16Impl; */
     public static Object INSTANCE;
@@ -21,11 +21,11 @@ public final class SupportSQLiteCompat$Api16Impl {
     }
 
     /** cancel(Landroid/os/CancellationSignal;)V */
-    public static void cancel(Object arg1) throws Throwable {
+    public static void cancel(Object cancellationSignal) throws Throwable {
         Object o0 = null;
         o0 = "cancellationSignal";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.os.CancellationSignal) arg1).cancel();
+        api.kotlin.jvm.internal.Intrinsics.g(cancellationSignal, o0);
+        ((api.android.os.CancellationSignal) cancellationSignal).cancel();
         return;
     }
 
@@ -38,74 +38,74 @@ public final class SupportSQLiteCompat$Api16Impl {
     }
 
     /** deleteDatabase(Ljava/io/File;)Z */
-    public static int deleteDatabase(Object arg1) throws Throwable {
+    public static int deleteDatabase(Object file) throws Throwable {
         Object o0 = null;
         int iA0 = 0;
         o0 = "file";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        iA0 = api.android.database.sqlite.SQLiteDatabase.deleteDatabase(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(file, o0);
+        iA0 = api.android.database.sqlite.SQLiteDatabase.deleteDatabase(file);
         return iA0;
     }
 
     /** disableWriteAheadLogging(Landroid/database/sqlite/SQLiteDatabase;)V */
-    public static void disableWriteAheadLogging(Object arg1) throws Throwable {
+    public static void disableWriteAheadLogging(Object sQLiteDatabase) throws Throwable {
         Object o0 = null;
         o0 = "sQLiteDatabase";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.database.sqlite.SQLiteDatabase) arg1).disableWriteAheadLogging();
+        api.kotlin.jvm.internal.Intrinsics.g(sQLiteDatabase, o0);
+        ((api.android.database.sqlite.SQLiteDatabase) sQLiteDatabase).disableWriteAheadLogging();
         return;
     }
 
     /** isWriteAheadLoggingEnabled(Landroid/database/sqlite/SQLiteDatabase;)Z */
-    public static int isWriteAheadLoggingEnabled(Object arg1) throws Throwable {
+    public static int isWriteAheadLoggingEnabled(Object sQLiteDatabase) throws Throwable {
         Object o0 = null;
         int iA0 = 0;
         o0 = "sQLiteDatabase";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        iA0 = ((api.android.database.sqlite.SQLiteDatabase) arg1).isWriteAheadLoggingEnabled();
+        api.kotlin.jvm.internal.Intrinsics.g(sQLiteDatabase, o0);
+        iA0 = ((api.android.database.sqlite.SQLiteDatabase) sQLiteDatabase).isWriteAheadLoggingEnabled();
         return iA0;
     }
 
     /** rawQueryWithFactory(Landroid/database/sqlite/SQLiteDatabase;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroid/os/CancellationSignal;Landroid/database/sqlite/SQLiteDatabase$CursorFactory;)Landroid/database/Cursor; */
-    public static Object rawQueryWithFactory(Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+    public static Object rawQueryWithFactory(Object arg1, Object sql, Object selectionArgs, Object editTable, Object cancellationSignal, Object cursorFactory) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         o0 = "sQLiteDatabase";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "sql";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(sql, o0);
         o0 = "selectionArgs";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(selectionArgs, o0);
         o0 = "cancellationSignal";
-        api.kotlin.jvm.internal.p.g(arg5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(cancellationSignal, o0);
         o0 = "cursorFactory";
-        api.kotlin.jvm.internal.p.g(arg6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(cursorFactory, o0);
         o0 = arg1;
-        o1 = arg6;
-        o2 = arg2;
-        o3 = arg3;
-        o4 = arg4;
-        o5 = arg5;
+        o1 = cursorFactory;
+        o2 = sql;
+        o3 = selectionArgs;
+        o4 = editTable;
+        o5 = cancellationSignal;
         arg1 = ((api.android.database.sqlite.SQLiteDatabase) o0).rawQueryWithFactory(o1, o2, o3, o4, o5);
-        arg2 = "sQLiteDatabase.rawQueryW\u2026ationSignal\n            )";
-        api.kotlin.jvm.internal.p.f(arg1, arg2);
+        sql = "sQLiteDatabase.rawQueryW\u2026ationSignal\n            )";
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, sql);
         return arg1;
     }
 
     /** setForeignKeyConstraintsEnabled(Landroid/database/sqlite/SQLiteDatabase;Z)V */
-    public static void setForeignKeyConstraintsEnabled(Object arg1, int arg2) throws Throwable {
+    public static void setForeignKeyConstraintsEnabled(Object sQLiteDatabase, int enable) throws Throwable {
         Object o0 = null;
         o0 = "sQLiteDatabase";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.database.sqlite.SQLiteDatabase) arg1).setForeignKeyConstraintsEnabled(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(sQLiteDatabase, o0);
+        ((api.android.database.sqlite.SQLiteDatabase) sQLiteDatabase).setForeignKeyConstraintsEnabled(enable);
         return;
     }
 
     /** setWriteAheadLoggingEnabled(Landroid/database/sqlite/SQLiteOpenHelper;Z)V */
-    public static void setWriteAheadLoggingEnabled(Object arg1, int arg2) throws Throwable {
+    public static void setWriteAheadLoggingEnabled(Object sQLiteOpenHelper, int enabled) throws Throwable {
         Object o0 = null;
         o0 = "sQLiteOpenHelper";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.android.database.sqlite.SQLiteOpenHelper) arg1).setWriteAheadLoggingEnabled(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(sQLiteOpenHelper, o0);
+        ((api.android.database.sqlite.SQLiteOpenHelper) sQLiteOpenHelper).setWriteAheadLoggingEnabled(enabled);
         return;
     }
 }

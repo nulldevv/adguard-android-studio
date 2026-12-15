@@ -1,6 +1,6 @@
 package lowered.androidx.collection;
 
-/** androidx.collection.ArraySet */
+/** ArraySet.java (androidx.collection.ArraySet) */
 public final class ArraySet {
     public static final int BASE_SIZE = 4;
     public static final int CACHE_SIZE = 10;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color;
 
-/** com.google.android.material.color.ColorResourcesTableCreator */
+/** ColorResourcesTableCreator.java (com.google.android.material.color.ColorResourcesTableCreator) */
 public final class ColorResourcesTableCreator {
     public static final byte ANDROID_PACKAGE_ID = 1;
     /** Lcom/google/android/material/color/ColorResourcesTableCreator$PackageInfo; */

@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat$ServiceHandler */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat$ServiceHandler) */
 public final class MediaBrowserServiceCompat$ServiceHandler {
     /** Landroidx/media/MediaBrowserServiceCompat$ServiceBinderImpl; */
     public Object mServiceBinderImpl;
@@ -62,7 +62,7 @@ public final class MediaBrowserServiceCompat$ServiceHandler {
                     ((api.java.lang.StringBuilder) o0).append(iA1);
                     arg1 = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = "MBServiceCompat";
-                    api.io.sentry.android.core.w0.f(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, arg1);
                     block = 11; continue;
                 case 2:
                     o1 = "data_custom_action_extras";

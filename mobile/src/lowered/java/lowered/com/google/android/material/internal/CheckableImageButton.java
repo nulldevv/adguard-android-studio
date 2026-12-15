@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.CheckableImageButton */
+/** CheckableImageButton.java (com.google.android.material.internal.CheckableImageButton) */
 public final class CheckableImageButton {
     /** [I */
     public static int[] DRAWABLE_STATE_CHECKED;

@@ -1,6 +1,6 @@
 package lowered.o8;
 
-/** o8.y */
+/** constantValues.kt (o8.y) */
 public final class y {
 
     /** <init>(I)V */
@@ -20,12 +20,12 @@ public final class y {
             switch (block) {
                 case 0:
                     o0 = "module";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = api.G7.k$a.C0;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    o0 = api.G7.StandardNames$a.C0;
                     arg1 = api.J7.x.a(arg1, o0);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.J7.e) arg1).r();
+                    arg1 = ((api.J7.ClassDescriptor) arg1).r();
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
@@ -33,10 +33,10 @@ public final class y {
                 case 3:
                     if (arg1 != null) { block = 5; continue; }
                 case 4:
-                    arg1 = api.C8.j.NOT_FOUND_UNSIGNED_TYPE;
+                    arg1 = api.C8.ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE;
                     o0 = "UInt";
                     o0 = new api.java.lang.String[] {(api.java.lang.String) o0};
-                    arg1 = api.C8.k.d(arg1, o0);
+                    arg1 = api.C8.ErrorUtils.d(arg1, o0);
                 case 5:
                     return arg1;
             }

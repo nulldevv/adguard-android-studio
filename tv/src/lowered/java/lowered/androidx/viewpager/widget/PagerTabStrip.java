@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager.widget;
 
-/** androidx.viewpager.widget.PagerTabStrip */
+/** PagerTabStrip.java (androidx.viewpager.widget.PagerTabStrip) */
 public final class PagerTabStrip {
     public static final int FULL_UNDERLINE_HEIGHT = 1;
     public static final int INDICATOR_HEIGHT = 3;

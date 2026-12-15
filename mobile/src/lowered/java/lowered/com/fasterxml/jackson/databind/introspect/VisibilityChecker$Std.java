@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.VisibilityChecker$Std */
+/** VisibilityChecker.java (com.fasterxml.jackson.databind.introspect.VisibilityChecker$Std) */
 public final class VisibilityChecker$Std {
     /** Lcom/fasterxml/jackson/databind/introspect/VisibilityChecker$Std; */
     public static Object DEFAULT;

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkDatabase */
+/** WorkDatabase.kt (androidx.work.impl.WorkDatabase) */
 public abstract class WorkDatabase {
     /** Landroidx/work/impl/WorkDatabase$Companion; */
     public static Object Companion;

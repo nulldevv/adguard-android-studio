@@ -123,7 +123,7 @@ public final class a {
                 case 4:
                     try {
                         o1 = "Failed to auto configure default logger context";
-                        api.q9.l.d(o1, o0);
+                        api.q9.Util.d(o1, o0);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 2; continue;
@@ -170,7 +170,7 @@ public final class a {
                     o2 = "]";
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.q9.l.d(o1, o0);
+                    api.q9.Util.d(o1, o0);
                 case 10:
                     return;
             }

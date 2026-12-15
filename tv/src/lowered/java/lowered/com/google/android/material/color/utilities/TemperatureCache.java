@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.TemperatureCache */
+/** TemperatureCache.java (com.google.android.material.color.utilities.TemperatureCache) */
 public final class TemperatureCache {
     /** Lcom/google/android/material/color/utilities/Hct; */
     public Object input;

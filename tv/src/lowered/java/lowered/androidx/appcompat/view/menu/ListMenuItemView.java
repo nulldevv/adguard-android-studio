@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.ListMenuItemView */
+/** ListMenuItemView.java (androidx.appcompat.view.menu.ListMenuItemView) */
 public final class ListMenuItemView {
     public static final String TAG = "ListMenuItemView";
     /** Landroid/graphics/drawable/Drawable; */

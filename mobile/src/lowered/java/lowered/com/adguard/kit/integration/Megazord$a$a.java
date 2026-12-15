@@ -1,6 +1,6 @@
 package lowered.com.adguard.kit.integration;
 
-/** com.adguard.kit.integration.Megazord$a$a */
+/** Megazord.java (com.adguard.kit.integration.Megazord$a$a) */
 public final class Megazord$a$a {
     /** Landroid/os/IBinder; */
     public Object c;

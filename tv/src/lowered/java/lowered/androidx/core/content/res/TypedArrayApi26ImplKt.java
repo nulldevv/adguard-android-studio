@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.res;
 
-/** androidx.core.content.res.TypedArrayApi26ImplKt */
+/** TypedArray.kt (androidx.core.content.res.TypedArrayApi26ImplKt) */
 public final class TypedArrayApi26ImplKt {
     /** Landroidx/core/content/res/TypedArrayApi26ImplKt; */
     public static Object INSTANCE;
@@ -21,9 +21,9 @@ public final class TypedArrayApi26ImplKt {
     }
 
     /** getFont(Landroid/content/res/TypedArray;I)Landroid/graphics/Typeface; */
-    public static Object getFont(Object arg1, int arg2) throws Throwable {
-        arg1 = ((api.android.content.res.TypedArray) arg1).getFont(arg2);
-        api.kotlin.jvm.internal.p.c(arg1);
-        return arg1;
+    public static Object getFont(Object typedArray, int index) throws Throwable {
+        typedArray = ((api.android.content.res.TypedArray) typedArray).getFont(index);
+        api.kotlin.jvm.internal.Intrinsics.c(typedArray);
+        return typedArray;
     }
 }

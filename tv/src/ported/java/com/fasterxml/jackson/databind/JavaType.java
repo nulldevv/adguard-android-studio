@@ -37,19 +37,14 @@ public abstract class JavaType extends com.fasterxml.jackson.core.type.ResolvedT
 
     public abstract com.fasterxml.jackson.databind.JavaType _narrow(Class type);
 
-    public com.fasterxml.jackson.core.type.ResolvedType containedType(int value) {
-        com.fasterxml.jackson.databind.JavaType javaType = this.containedTypeTyped(value);
-        return javaType;
-    }
-
-    public abstract com.fasterxml.jackson.databind.JavaType containedTypeTyped(int value);
+    public abstract com.fasterxml.jackson.databind.JavaType containedType(int value);
 
     public abstract int containedTypeCount();
 
     public abstract String containedTypeName(int value);
 
     public com.fasterxml.jackson.databind.JavaType containedTypeOrUnknown(int value) {
-        com.fasterxml.jackson.databind.JavaType javaType = this.containedTypeTyped(value);
+        com.fasterxml.jackson.databind.JavaType javaType = this.containedType(value);
         if (javaType != null) {
             return javaType;
         }
@@ -72,12 +67,7 @@ public abstract class JavaType extends com.fasterxml.jackson.core.type.ResolvedT
 
     public abstract com.fasterxml.jackson.databind.type.TypeBindings getBindings();
 
-    public com.fasterxml.jackson.core.type.ResolvedType getContentType() {
-        com.fasterxml.jackson.databind.JavaType javaType = this.getContentTypeTyped();
-        return javaType;
-    }
-
-    public com.fasterxml.jackson.databind.JavaType getContentTypeTyped() {
+    public com.fasterxml.jackson.databind.JavaType getContentType() {
         return null;
     }
 
@@ -107,12 +97,7 @@ public abstract class JavaType extends com.fasterxml.jackson.core.type.ResolvedT
 
     public abstract java.util.List getInterfaces();
 
-    public com.fasterxml.jackson.core.type.ResolvedType getKeyType() {
-        com.fasterxml.jackson.databind.JavaType javaType = this.getKeyTypeTyped();
-        return javaType;
-    }
-
-    public com.fasterxml.jackson.databind.JavaType getKeyTypeTyped() {
+    public com.fasterxml.jackson.databind.JavaType getKeyType() {
         return null;
     }
 
@@ -124,12 +109,7 @@ public abstract class JavaType extends com.fasterxml.jackson.core.type.ResolvedT
         return this._class;
     }
 
-    public com.fasterxml.jackson.core.type.ResolvedType getReferencedType() {
-        com.fasterxml.jackson.databind.JavaType javaType = this.getReferencedTypeTyped();
-        return javaType;
-    }
-
-    public com.fasterxml.jackson.databind.JavaType getReferencedTypeTyped() {
+    public com.fasterxml.jackson.databind.JavaType getReferencedType() {
         return null;
     }
 

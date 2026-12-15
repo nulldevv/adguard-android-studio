@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonAutoDetect$Visibility */
+/** JsonAutoDetect.java (com.fasterxml.jackson.annotation.JsonAutoDetect$Visibility) */
 public final class JsonAutoDetect$Visibility {
     /** [Lcom/fasterxml/jackson/annotation/JsonAutoDetect$Visibility; */
     public static Object[] $VALUES;

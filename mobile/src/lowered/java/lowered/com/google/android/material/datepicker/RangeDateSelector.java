@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.RangeDateSelector */
+/** RangeDateSelector.java (com.google.android.material.datepicker.RangeDateSelector) */
 public final class RangeDateSelector {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

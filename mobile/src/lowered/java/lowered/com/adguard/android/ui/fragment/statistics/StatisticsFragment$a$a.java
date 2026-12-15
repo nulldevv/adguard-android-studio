@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a */
+/** StatisticsFragment.kt (com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) */
 public final class StatisticsFragment$a$a {
     /** Lcom/adguard/android/ui/fragment/statistics/StatisticsFragment; */
     public Object e;
@@ -19,7 +19,7 @@ public final class StatisticsFragment$a$a {
         ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).j = arg3;
         ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).k = arg4;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -36,7 +36,7 @@ public final class StatisticsFragment$a$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = ((api.C5.a) arg1).a();
+                    arg1 = ((api.C5.Holder) arg1).a();
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     iA0 = ((api.java.lang.Boolean) arg1).booleanValue();
                     if (iA0 == 0) { block = 2; continue; }
@@ -60,38 +60,38 @@ public final class StatisticsFragment$a$a {
             switch (block) {
                 case 0:
                     arg6 = "$openedHolder";
-                    api.kotlin.jvm.internal.p.g(arg1, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, arg6);
                     arg6 = "$view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg6);
                     arg6 = "$assistant";
-                    api.kotlin.jvm.internal.p.g(arg3, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg6);
                     arg6 = "$this_null";
-                    api.kotlin.jvm.internal.p.g(arg4, arg6);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, arg6);
                     arg6 = "$appCompanies";
-                    api.kotlin.jvm.internal.p.g(arg5, arg6);
-                    arg6 = ((api.C5.a) arg1).a();
+                    api.kotlin.jvm.internal.Intrinsics.g(arg5, arg6);
+                    arg6 = ((api.C5.Holder) arg1).a();
                     arg6 = bridge.Runtime.cast(arg6, api.java.lang.Boolean.class);
                     iA5 = ((api.java.lang.Boolean) arg6).booleanValue();
                     iA5 = iA5 ^ 1;
                     arg6 = api.java.lang.Boolean.valueOf(iA5);
-                    ((api.C5.a) arg1).b(arg6);
+                    ((api.C5.Holder) arg1).b(arg6);
                     iA5 = api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a.c(arg1);
                     i0 = 2;
                     i1 = 0;
                     o1 = null;
                     i2 = 0;
                     o2 = null;
-                    api.p5.i$a.a(arg2, iA5, i2, i0, o1);
-                    arg1 = ((api.C5.a) arg1).a();
+                    api.p5.MiddleImage$a.a(arg2, iA5, i2, i0, o1);
+                    arg1 = ((api.C5.Holder) arg1).a();
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     iA0 = ((api.java.lang.Boolean) arg1).booleanValue();
                     if (iA0 == 0) { block = 2; continue; }
                 case 1:
-                    ((api.N4.P$b) arg3).d(arg4, arg5);
+                    ((api.N4.RecyclerAdapter$b) arg3).d(arg4, arg5);
                     block = 3; continue;
                 case 2:
                     iA0 = ((api.java.util.List) arg5).size();
-                    ((api.N4.P$b) arg3).m(arg4, iA0);
+                    ((api.N4.RecyclerAdapter$b) arg3).m(arg4, iA0);
                 case 3:
                     return;
             }
@@ -108,22 +108,22 @@ public final class StatisticsFragment$a$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "assistant";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).e;
                     o0 = api.com.adguard.android.ui.fragment.statistics.StatisticsFragment.D(o0);
                     o1 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).i;
-                    o1 = ((api.W2.b) o1).d();
-                    o0 = ((api.x5.n) o0).i(o1);
-                    o0 = bridge.Runtime.cast(o0, api.E5.b.class);
+                    o1 = ((api.W2.AppStatisticsToShow) o1).d();
+                    o0 = ((api.x5.MemCache) o0).i(o1);
+                    o0 = bridge.Runtime.cast(o0, api.E5.Icon.class);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.E5.b) o0).a();
+                    o0 = ((api.E5.Icon) o0).a();
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -131,30 +131,30 @@ public final class StatisticsFragment$a$a {
                     i2 = 0;
                     o2 = null;
                     i3 = 2;
-                    api.p5.l$a.b(arg2, o0, i2, i3, o1);
+                    api.p5.StartImage$a.b(arg2, o0, i2, i3, o1);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).j;
                     i0 = api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a.c(o0);
-                    api.p5.i$a.a(arg2, i0, i2, i3, o1);
+                    api.p5.MiddleImage$a.a(arg2, i0, i2, i3, o1);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).i;
-                    o0 = ((api.W2.b) o0).a();
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDI) arg2).setMiddleTitle$2(o0);
+                    o0 = ((api.W2.AppStatisticsToShow) o0).a();
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDI) arg2).setMiddleTitle2(o0);
                     i0 = 1;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDI) arg2).setMiddleTitleSingleLine(i0);
                     o4 = ((api.android.view.View) arg2).getContext();
                     o0 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).e;
                     o5 = api.com.adguard.android.ui.fragment.statistics.StatisticsFragment.E(o0);
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).i;
-                    l6 = ((api.W2.b) o0).b();
+                    l6 = ((api.W2.AppStatisticsToShow) o0).b();
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).i;
-                    l8 = ((api.W2.b) o0).c();
+                    l8 = ((api.W2.AppStatisticsToShow) o0).c();
                     o0 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).i;
-                    l10 = ((api.W2.b) o0).e();
-                    o0 = api.m2.c.a(o4, o5, l6, l8, l10);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDI) arg2).setMiddleSummary$2(o0);
+                    l10 = ((api.W2.AppStatisticsToShow) o0).e();
+                    o0 = api.m2.RequestsStatsSummaryExtensions.a(o4, o5, l6, l8, l10);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDI) arg2).setMiddleSummary2(o0);
                     i0 = api.e.e.j0;
-                    api.p5.d$a.a(arg2, i0, i2, i3, o1);
+                    api.p5.EndImage$a.a(arg2, i0, i2, i3, o1);
                     o0 = api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a$a.$allocate();
                     o1 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).e;
                     o2 = ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).i;
@@ -176,11 +176,11 @@ public final class StatisticsFragment$a$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITIDI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.statistics.StatisticsFragment$a$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

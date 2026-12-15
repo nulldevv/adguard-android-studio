@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.QuantizerWu$Direction */
+/** QuantizerWu.java (com.google.android.material.color.utilities.QuantizerWu$Direction) */
 public final class QuantizerWu$Direction {
     /** [Lcom/google/android/material/color/utilities/QuantizerWu$Direction; */
     public static Object[] $VALUES;

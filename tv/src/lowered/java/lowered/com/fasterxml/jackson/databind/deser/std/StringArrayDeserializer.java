@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.StringArrayDeserializer */
+/** StringArrayDeserializer.java (com.fasterxml.jackson.databind.deser.std.StringArrayDeserializer) */
 public final class StringArrayDeserializer {
     /** [Ljava/lang/String; */
     public static String[] NO_STRINGS;

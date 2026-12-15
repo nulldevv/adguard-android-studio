@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.BeanPropertyMap */
+/** BeanPropertyMap.java (com.fasterxml.jackson.databind.deser.impl.BeanPropertyMap) */
 public final class BeanPropertyMap {
     public static final long serialVersionUID = 2L;
     /** Ljava/util/Map; */

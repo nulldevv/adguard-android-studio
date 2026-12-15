@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.user_rules;
 
-/** com.adguard.android.ui.fragment.tv.user_rules.TvAddUserRuleFragment$b */
+/** TvAddUserRuleFragment.kt (com.adguard.android.ui.fragment.tv.user_rules.TvAddUserRuleFragment$b) */
 public final class TvAddUserRuleFragment$b {
     /** [I */
     public static int[] a;
@@ -14,12 +14,12 @@ public final class TvAddUserRuleFragment$b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.b2.d$a$a$a.values();
+                    o0 = api.b2.TvAddUserRuleViewModel$a$a$a.values();
                     i0 = java.lang.reflect.Array.getLength(o0);
                     o0 = new int[i0];
                 case 1:
                     try {
-                        o1 = api.b2.d$a$a$a.Duplicate;
+                        o1 = api.b2.TvAddUserRuleViewModel$a$a$a.Duplicate;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 1;
                         ((int[]) o0)[i1] = i2;
@@ -29,7 +29,7 @@ public final class TvAddUserRuleFragment$b {
                     }
                 case 2:
                     try {
-                        o1 = api.b2.d$a$a$a.Empty;
+                        o1 = api.b2.TvAddUserRuleViewModel$a$a$a.Empty;
                         i1 = ((api.java.lang.Enum) o1).ordinal();
                         i2 = 2;
                         ((int[]) o0)[i1] = i2;

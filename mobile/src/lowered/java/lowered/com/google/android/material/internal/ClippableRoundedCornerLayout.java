@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.ClippableRoundedCornerLayout */
+/** ClippableRoundedCornerLayout.java (com.google.android.material.internal.ClippableRoundedCornerLayout) */
 public final class ClippableRoundedCornerLayout {
     /** Landroid/graphics/Path; */
     public Object path;

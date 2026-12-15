@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavArgumentKt */
+/** NavArgument.kt (androidx.navigation.NavArgumentKt) */
 public final class NavArgumentKt {
 
     /** missingRequiredArguments(Ljava/util/Map;Lkotlin/jvm/functions/Function1;)Ljava/util/List; */
@@ -12,9 +12,9 @@ public final class NavArgumentKt {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "isArgumentMissing";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = api.java.util.LinkedHashMap.$allocate();
                     ((api.java.util.LinkedHashMap) o0).$init();
                     arg1 = ((api.java.util.Map) arg1).entrySet();

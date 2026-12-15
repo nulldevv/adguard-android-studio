@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.ProfileInstaller$2 */
+/** ProfileInstaller.java (androidx.profileinstaller.ProfileInstaller$2) */
 public final class ProfileInstaller$2 {
     public static final String TAG = "ProfileInstaller";
 
@@ -125,7 +125,7 @@ public final class ProfileInstaller$2 {
                     block = 17; continue;
                 case 16:
                     arg2 = bridge.Runtime.cast(arg2, api.java.lang.Throwable.class);
-                    api.io.sentry.android.core.w0.e(o2, o0, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg2);
                 case 17:
                     return;
             }

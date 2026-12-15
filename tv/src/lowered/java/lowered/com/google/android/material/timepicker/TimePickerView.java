@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.TimePickerView */
+/** TimePickerView.java (com.google.android.material.timepicker.TimePickerView) */
 public final class TimePickerView {
     public static final String GENERIC_VIEW_ACCESSIBILITY_CLASS_NAME = "android.view.View";
     /** Lcom/google/android/material/timepicker/ClockFaceView; */

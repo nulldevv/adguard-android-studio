@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaSessionCompat$d */
+/** MediaSessionCompat.java (android.support.v4.media.session.MediaSessionCompat$d) */
 public final class MediaSessionCompat$d {
     /** Landroid/media/session/MediaSession; */
     public Object a;
@@ -292,10 +292,10 @@ public final class MediaSessionCompat$d {
                 case 2:
                     o1 = ((api.android.support.v4.media.session.MediaSessionCompat$d) self).f;
                     o1 = ((api.android.os.RemoteCallbackList) o1).getBroadcastItem(i0);
-                    o1 = bridge.Runtime.cast(o1, api.android.support.v4.media.session.a.class);
+                    o1 = bridge.Runtime.cast(o1, api.android.support.v4.media.session.IMediaControllerCallback.class);
                 case 3:
                     try {
-                        ((api.android.support.v4.media.session.a) o1).j0(arg1);
+                        ((api.android.support.v4.media.session.IMediaControllerCallback) o1).j0(arg1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 4; continue;

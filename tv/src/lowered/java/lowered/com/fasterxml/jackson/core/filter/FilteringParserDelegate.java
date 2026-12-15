@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.filter;
 
-/** com.fasterxml.jackson.core.filter.FilteringParserDelegate */
+/** FilteringParserDelegate.java (com.fasterxml.jackson.core.filter.FilteringParserDelegate) */
 public final class FilteringParserDelegate {
     public boolean _allowMultipleMatches;
     /** Lcom/fasterxml/jackson/core/JsonToken; */

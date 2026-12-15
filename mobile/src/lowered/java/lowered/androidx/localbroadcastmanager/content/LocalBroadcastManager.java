@@ -1,6 +1,6 @@
 package lowered.androidx.localbroadcastmanager.content;
 
-/** androidx.localbroadcastmanager.content.LocalBroadcastManager */
+/** LocalBroadcastManager.java (androidx.localbroadcastmanager.content.LocalBroadcastManager) */
 public final class LocalBroadcastManager {
     public static final boolean DEBUG = false;
     public static final int MSG_EXEC_PENDING_BROADCASTS = 1;

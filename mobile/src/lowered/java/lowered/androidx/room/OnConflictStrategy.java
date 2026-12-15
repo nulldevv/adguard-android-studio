@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.OnConflictStrategy */
+/** OnConflictStrategy.kt (androidx.room.OnConflictStrategy) */
 public final class OnConflictStrategy {
     public static final int ABORT = 3;
     /** Landroidx/room/OnConflictStrategy$Companion; */

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets;
 
-/** androidx.constraintlayout.core.widgets.ConstraintAnchor$Type */
+/** ConstraintAnchor.java (androidx.constraintlayout.core.widgets.ConstraintAnchor$Type) */
 public final class ConstraintAnchor$Type {
     /** [Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.JsonWriteContext */
+/** JsonWriteContext.java (com.fasterxml.jackson.core.json.JsonWriteContext) */
 public final class JsonWriteContext {
     public static final int STATUS_EXPECT_NAME = 5;
     public static final int STATUS_EXPECT_VALUE = 4;

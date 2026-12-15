@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SafeWindowLayoutComponentProvider$windowLayoutComponent$2 */
+/** SafeWindowLayoutComponentProvider.kt (androidx.window.layout.SafeWindowLayoutComponentProvider$windowLayoutComponent$2) */
 public final class SafeWindowLayoutComponentProvider$windowLayoutComponent$2 {
     /** Landroidx/window/layout/SafeWindowLayoutComponentProvider$windowLayoutComponent$2; */
     public static Object INSTANCE;
@@ -20,7 +20,7 @@ public final class SafeWindowLayoutComponentProvider$windowLayoutComponent$2 {
         int i0 = 0;
         i0 = 0;
         o0 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 

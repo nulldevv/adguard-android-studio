@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.viewmodel.onboarding;
 
-/** com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy$Base */
+/** OnboardingDisplayStrategy.kt (com.adguard.android.ui.viewmodel.onboarding.OnboardingDisplayStrategy$Base) */
 public final class OnboardingDisplayStrategy$Base {
     public int code;
 

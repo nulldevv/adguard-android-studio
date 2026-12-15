@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.ExpandCollapseAnimationHelper */
+/** ExpandCollapseAnimationHelper.java (com.google.android.material.internal.ExpandCollapseAnimationHelper) */
 public final class ExpandCollapseAnimationHelper {
     /** Landroid/animation/ValueAnimator$AnimatorUpdateListener; */
     public Object additionalUpdateListener;

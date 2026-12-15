@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.SerializationFeature */
+/** SerializationFeature.java (com.fasterxml.jackson.databind.SerializationFeature) */
 public final class SerializationFeature {
     /** [Lcom/fasterxml/jackson/databind/SerializationFeature; */
     public static Object[] $VALUES;

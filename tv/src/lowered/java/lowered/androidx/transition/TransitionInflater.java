@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.TransitionInflater */
+/** TransitionInflater.java (androidx.transition.TransitionInflater) */
 public final class TransitionInflater {
     /** Landroidx/collection/ArrayMap; */
     public static Object CONSTRUCTORS;

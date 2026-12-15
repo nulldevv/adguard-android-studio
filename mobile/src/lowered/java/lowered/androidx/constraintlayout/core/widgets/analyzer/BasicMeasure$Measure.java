@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.BasicMeasure$Measure */
+/** BasicMeasure.java (androidx.constraintlayout.core.widgets.analyzer.BasicMeasure$Measure) */
 public final class BasicMeasure$Measure {
     public static int SELF_DIMENSIONS;
     public static int TRY_GIVEN_DIMENSIONS;

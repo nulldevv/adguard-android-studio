@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.HasDefaultViewModelProviderFactory */
+/** HasDefaultViewModelProviderFactory.kt (androidx.lifecycle.HasDefaultViewModelProviderFactory) */
 public abstract class HasDefaultViewModelProviderFactory {
 
     /** getDefaultViewModelProviderFactory()Landroidx/lifecycle/ViewModelProvider$Factory; */

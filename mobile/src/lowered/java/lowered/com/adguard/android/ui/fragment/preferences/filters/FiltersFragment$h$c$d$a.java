@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$h$c$d$a */
+/** FiltersFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$h$c$d$a) */
 public final class FiltersFragment$h$c$d$a {
     /** Lcom/adguard/android/ui/fragment/preferences/filters/FiltersFragment$h$c$d$a; */
     public static Object e;
@@ -18,7 +18,7 @@ public final class FiltersFragment$h$c$d$a {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -31,7 +31,7 @@ public final class FiltersFragment$h$c$d$a {
             switch (block) {
                 case 0:
                     o0 = "list";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
                     i1 = 1;
                     if (i0 == 0) { block = 3; continue; }
@@ -47,7 +47,7 @@ public final class FiltersFragment$h$c$d$a {
                     if (i0 == 0) { block = 7; continue; }
                 case 5:
                     o0 = ((api.java.util.Iterator) arg1).next();
-                    o0 = bridge.Runtime.cast(o0, api.N4.S.class);
+                    o0 = bridge.Runtime.cast(o0, api.N4.RecyclerEntities$S.class);
                     i0 = (o0 instanceof api.com.adguard.android.ui.fragment.preferences.filters.FiltersFragment$c ? 1 : 0);
                     i0 = i0 ^ i1;
                     if (i0 == 0) { block = 4; continue; }

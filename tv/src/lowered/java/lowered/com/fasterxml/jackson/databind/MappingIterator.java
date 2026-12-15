@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.MappingIterator */
+/** MappingIterator.java (com.fasterxml.jackson.databind.MappingIterator) */
 public final class MappingIterator {
     /** Lcom/fasterxml/jackson/databind/MappingIterator; */
     public static Object EMPTY_ITERATOR;

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.viewmodel.browser;
 
-/** com.adguard.android.ui.viewmodel.browser.BrowserViewModel$t */
+/** BrowserViewModel.kt (com.adguard.android.ui.viewmodel.browser.BrowserViewModel$t) */
 public final class BrowserViewModel$t {
     /** Lcom/adguard/android/ui/viewmodel/browser/BrowserViewModel; */
     public Object e;
@@ -11,7 +11,7 @@ public final class BrowserViewModel$t {
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$t) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class BrowserViewModel$t {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$t) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -33,7 +33,7 @@ public final class BrowserViewModel$t {
                 case 0:
                     o0 = api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.o();
                     o1 = "Request \'remove all sessions and close proxy filter in onCleared\' received";
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     o0 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$t) self).e;
                     o0 = api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.y(o0);
                     o1 = api.java.util.ArrayList.$allocate();
@@ -67,11 +67,11 @@ public final class BrowserViewModel$t {
                     o0 = api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.u(o0);
                     if (o0 == null) { block = 8; continue; }
                 case 7:
-                    api.x3.f.a(o0);
+                    api.x3.CloseableExtensions.a(o0);
                 case 8:
                     o0 = api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.o();
                     o1 = "Request \'remove all sessions and close proxy filter in onCleared\' processed";
-                    ((api.C3.a) o0).debug(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).debug(o1);
                     return;
             }
         }

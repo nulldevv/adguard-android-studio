@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.utils;
 
-/** androidx.constraintlayout.core.motion.utils.VelocityMatrix */
+/** VelocityMatrix.java (androidx.constraintlayout.core.motion.utils.VelocityMatrix) */
 public final class VelocityMatrix {
     public static String TAG;
     public float mDRotate;

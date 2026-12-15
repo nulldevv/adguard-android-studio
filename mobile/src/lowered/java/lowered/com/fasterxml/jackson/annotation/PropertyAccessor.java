@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.PropertyAccessor */
+/** PropertyAccessor.java (com.fasterxml.jackson.annotation.PropertyAccessor) */
 public final class PropertyAccessor {
     /** [Lcom/fasterxml/jackson/annotation/PropertyAccessor; */
     public static Object[] $VALUES;

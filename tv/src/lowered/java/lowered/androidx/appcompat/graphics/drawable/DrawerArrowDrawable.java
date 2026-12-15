@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.graphics.drawable;
 
-/** androidx.appcompat.graphics.drawable.DrawerArrowDrawable */
+/** DrawerArrowDrawable.java (androidx.appcompat.graphics.drawable.DrawerArrowDrawable) */
 public final class DrawerArrowDrawable {
     public static final int ARROW_DIRECTION_END = 3;
     public static final int ARROW_DIRECTION_LEFT = 0;

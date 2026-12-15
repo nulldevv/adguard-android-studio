@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.SystemBarStyle$Companion */
+/** EdgeToEdge.kt (androidx.activity.SystemBarStyle$Companion) */
 public final class SystemBarStyle$Companion {
 
     /** <init>()V */
@@ -49,26 +49,26 @@ public final class SystemBarStyle$Companion {
     }
 
     /** auto(IILkotlin/jvm/functions/Function1;)Landroidx/activity/SystemBarStyle; */
-    public static Object auto$2(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static Object auto2(Object self, int lightScrim, int darkScrim, Object detectDarkMode) throws Throwable {
         Object o0 = null, o1 = null, o4 = null, o5 = null, o6 = null;
         int i2 = 0, i3 = 0, i4 = 0, i6 = 0;
         o0 = "detectDarkMode";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(detectDarkMode, o0);
         o0 = api.androidx.activity.SystemBarStyle.$allocate();
         i4 = 0;
         o4 = null;
         i6 = 0;
         o6 = null;
         o1 = o0;
-        i2 = arg1;
-        i3 = arg2;
-        o5 = arg3;
+        i2 = lightScrim;
+        i3 = darkScrim;
+        o5 = detectDarkMode;
         ((api.androidx.activity.SystemBarStyle) o1).$init(i2, i3, i4, o5, o6);
         return o0;
     }
 
     /** dark(I)Landroidx/activity/SystemBarStyle; */
-    public static Object dark(Object self, int arg1) throws Throwable {
+    public static Object dark(Object self, int scrim) throws Throwable {
         Object o0 = null, o4 = null, o5 = null, o6 = null;
         int i1 = 0, i2 = 0, i3 = 0, i5 = 0;
         o6 = api.androidx.activity.SystemBarStyle.$allocate();
@@ -77,14 +77,14 @@ public final class SystemBarStyle$Companion {
         o5 = null;
         i3 = 2;
         o0 = o6;
-        i1 = arg1;
-        i2 = arg1;
+        i1 = scrim;
+        i2 = scrim;
         ((api.androidx.activity.SystemBarStyle) o0).$init(i1, i2, i3, o4, o5);
         return o6;
     }
 
     /** light(II)Landroidx/activity/SystemBarStyle; */
-    public static Object light(Object self, int arg1, int arg2) throws Throwable {
+    public static Object light(Object self, int scrim, int darkScrim) throws Throwable {
         Object o0 = null, o4 = null, o5 = null, o6 = null;
         int i1 = 0, i2 = 0, i3 = 0, i5 = 0;
         o6 = api.androidx.activity.SystemBarStyle.$allocate();
@@ -93,8 +93,8 @@ public final class SystemBarStyle$Companion {
         o5 = null;
         i3 = 1;
         o0 = o6;
-        i1 = arg1;
-        i2 = arg2;
+        i1 = scrim;
+        i2 = darkScrim;
         ((api.androidx.activity.SystemBarStyle) o0).$init(i1, i2, i3, o4, o5);
         return o6;
     }

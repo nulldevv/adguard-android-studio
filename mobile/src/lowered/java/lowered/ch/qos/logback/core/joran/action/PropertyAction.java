@@ -50,7 +50,7 @@ public final class PropertyAction {
                     try {
                         arg3 = api.java.io.FileInputStream.$allocate();
                         ((api.java.io.FileInputStream) arg3).$init$2(arg2);
-                        arg3 = api.io.sentry.instrumentation.file.h$b.c(arg3, arg2);
+                        arg3 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.c(arg3, arg2);
                         ((api.ch.qos.logback.core.joran.action.PropertyAction) self).loadAndSetProperties(arg1, arg3, o1);
                     } catch (caught.api.java.io.FileNotFoundException error) {
                         caughtError = error;

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.key;
 
-/** androidx.constraintlayout.core.motion.key.MotionKeyAttributes */
+/** MotionKeyAttributes.java (androidx.constraintlayout.core.motion.key.MotionKeyAttributes) */
 public final class MotionKeyAttributes {
     public static final boolean DEBUG = false;
     public static final int KEY_TYPE = 1;

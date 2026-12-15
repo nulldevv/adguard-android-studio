@@ -1,6 +1,6 @@
 package lowered.androidx.browser.browseractions;
 
-/** androidx.browser.browseractions.BrowserServiceFileProvider */
+/** BrowserServiceFileProvider.java (androidx.browser.browseractions.BrowserServiceFileProvider) */
 public final class BrowserServiceFileProvider {
     public static final String AUTHORITY_SUFFIX = ".image_provider";
     public static final String CLIP_DATA_LABEL = "image_provider_uris";

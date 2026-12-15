@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonParseException */
+/** JsonParseException.java (com.fasterxml.jackson.core.JsonParseException) */
 public final class JsonParseException {
     public static final long serialVersionUID = 2L;
 

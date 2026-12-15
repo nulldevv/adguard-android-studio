@@ -1,6 +1,6 @@
 package lowered.androidx.core.transition;
 
-/** androidx.core.transition.TransitionKt */
+/** Transition.kt (androidx.core.transition.TransitionKt) */
 public final class TransitionKt {
 
     /** addListener(Landroid/transition/Transition;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Landroid/transition/Transition$TransitionListener; */

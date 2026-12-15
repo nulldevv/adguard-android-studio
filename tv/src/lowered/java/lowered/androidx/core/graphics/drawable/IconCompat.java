@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics.drawable;
 
-/** androidx.core.graphics.drawable.IconCompat */
+/** IconCompat.java (androidx.core.graphics.drawable.IconCompat) */
 public final class IconCompat {
     public static final float ADAPTIVE_ICON_INSET_FACTOR = 0x1.0000000000000p-2f;
     public static final int AMBIENT_SHADOW_ALPHA = 30;
@@ -149,7 +149,7 @@ public final class IconCompat {
                     ((api.java.lang.StringBuilder) arg1).append(i0);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     o0 = "IconCompat";
-                    api.io.sentry.android.core.w0.f(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, arg1);
                     iA0 = 0;
                     arg1 = null;
                     return arg1;
@@ -464,7 +464,7 @@ public final class IconCompat {
                     arg2 = new api.java.lang.Object[] {(api.java.lang.Object) arg2};
                     arg2 = api.java.lang.String.format(o0, arg2);
                     o0 = "IconCompat";
-                    api.io.sentry.android.core.w0.e(o0, arg2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o0, arg2, arg1);
                     return o1;
             }
         }
@@ -559,7 +559,7 @@ public final class IconCompat {
                     o2 = "Unable to load resource 0x%08x from pkg=%s";
                     o0 = api.java.lang.String.format(o2, o0);
                     o2 = "IconCompat";
-                    api.io.sentry.android.core.w0.e(o2, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o0, arg1);
                 case 14:
                     return o1;
                 case 15:
@@ -1067,7 +1067,7 @@ public final class IconCompat {
                         o2 = bridge.Runtime.cast(o2, api.java.lang.String.class);
                         ((api.java.io.File) o1).$init(o2);
                         ((api.java.io.FileInputStream) arg1).$init(o1);
-                        arg1 = api.io.sentry.instrumentation.file.h$b.a(arg1, o1);
+                        arg1 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(arg1, o1);
                     } catch (caught.api.java.io.FileNotFoundException error) {
                         caughtError = error;
                         block = 5; continue;
@@ -1082,7 +1082,7 @@ public final class IconCompat {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(o0);
                     o0 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.g(o3, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o3, o0, arg1);
                     block = 9; continue;
                 case 6:
                     try {
@@ -1102,7 +1102,7 @@ public final class IconCompat {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     ((api.java.lang.StringBuilder) o1).append$2(o0);
                     o0 = ((api.java.lang.StringBuilder) o1).$toString();
-                    api.io.sentry.android.core.w0.g(o3, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.g(o3, o0, arg1);
                 case 9:
                     iA1 = 0;
                     arg1 = null;

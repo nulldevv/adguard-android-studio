@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonIgnoreProperties$Value */
+/** JsonIgnoreProperties.java (com.fasterxml.jackson.annotation.JsonIgnoreProperties$Value) */
 public final class JsonIgnoreProperties$Value {
     /** Lcom/fasterxml/jackson/annotation/JsonIgnoreProperties$Value; */
     public static Object EMPTY;

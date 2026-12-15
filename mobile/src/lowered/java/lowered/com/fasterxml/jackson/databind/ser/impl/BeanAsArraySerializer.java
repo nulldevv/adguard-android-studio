@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.BeanAsArraySerializer */
+/** BeanAsArraySerializer.java (com.fasterxml.jackson.databind.ser.impl.BeanAsArraySerializer) */
 public final class BeanAsArraySerializer {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/ser/std/BeanSerializerBase; */

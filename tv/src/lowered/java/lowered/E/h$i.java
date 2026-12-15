@@ -1,6 +1,6 @@
 package lowered.E;
 
-/** E.h$i */
+/** FilteringLogEvents.kt (E.h$i) */
 public final class h$i {
 
     /** <init>()V */
@@ -124,16 +124,16 @@ public final class h$i {
     }
 
     /** A(Lf3/a;Ljava/lang/String;)Ljava/util/Map; */
-    public static Object A(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object A(Object self, Object view, Object key) throws Throwable {
         Object o0 = null;
-        o0 = api.E.h$i$x.e;
-        arg1 = ((api.f3.a) arg1).k(arg2, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.java.util.Map.class);
-        return arg1;
+        o0 = api.E.FilteringLogEvents$i$x.e;
+        view = ((api.f3.DeserializedJsonView) view).k(key, o0);
+        view = bridge.Runtime.cast(view, api.java.util.Map.class);
+        return view;
     }
 
     /** B(Lf3/a;)Lcom/adguard/filter/NativeFilterRule$RuleType; */
-    public static Object B(Object self, Object arg1) throws Throwable {
+    public static Object B(Object self, Object ruleView) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         Throwable caughtError = null;
@@ -142,16 +142,16 @@ public final class h$i {
             switch (block) {
                 case 0:
                     o0 = "type";
-                    arg1 = ((api.f3.a) arg1).o(o0);
-                    if (arg1 != null) { block = 2; continue; }
+                    ruleView = ((api.f3.DeserializedJsonView) ruleView).o(o0);
+                    if (ruleView != null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.com.adguard.filter.NativeFilterRule$RuleType.INVALID_RULE;
-                    return arg1;
+                    ruleView = api.com.adguard.filter.NativeFilterRule$RuleType.INVALID_RULE;
+                    return ruleView;
                 case 2:
                     try {
-                        o0 = api.m6.o.e;
-                        arg1 = api.com.adguard.filter.NativeFilterRule$RuleType.valueOf(arg1);
-                        arg1 = api.m6.o.a(arg1);
+                        o0 = api.m6.Result$o.e;
+                        ruleView = api.com.adguard.filter.NativeFilterRule$RuleType.valueOf(ruleView);
+                        ruleView = api.m6.Result$o.a(ruleView);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 4; continue;
@@ -159,29 +159,29 @@ public final class h$i {
                 case 3:
                     block = 5; continue;
                 case 4:
-                    arg1 = caughtError;
-                    o0 = api.m6.o.e;
-                    arg1 = api.m6.p.a(arg1);
-                    arg1 = api.m6.o.a(arg1);
+                    ruleView = caughtError;
+                    o0 = api.m6.Result$o.e;
+                    ruleView = api.m6.Result$p.a(ruleView);
+                    ruleView = api.m6.Result$o.a(ruleView);
                 case 5:
-                    i0 = api.m6.o.c(arg1);
+                    i0 = api.m6.Result$o.c(ruleView);
                     if (i0 == 0) { block = 7; continue; }
                 case 6:
                     iA1 = 0;
-                    arg1 = null;
+                    ruleView = null;
                 case 7:
-                    arg1 = bridge.Runtime.cast(arg1, api.com.adguard.filter.NativeFilterRule$RuleType.class);
-                    if (arg1 != null) { block = 9; continue; }
+                    ruleView = bridge.Runtime.cast(ruleView, api.com.adguard.filter.NativeFilterRule$RuleType.class);
+                    if (ruleView != null) { block = 9; continue; }
                 case 8:
-                    arg1 = api.com.adguard.filter.NativeFilterRule$RuleType.INVALID_RULE;
+                    ruleView = api.com.adguard.filter.NativeFilterRule$RuleType.INVALID_RULE;
                 case 9:
-                    return arg1;
+                    return ruleView;
             }
         }
     }
 
     /** C(Lf3/a;)LE/n; */
-    public static Object C(Object self, Object arg1) throws Throwable {
+    public static Object C(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o20 = null, o21 = null, o22 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o34 = null, o35 = null, o36 = null;
         int i0 = 0, i3 = 0, i5 = 0, i6 = 0, i7 = 0, i14 = 0, i15 = 0, i17 = 0, i19 = 0, i20 = 0, i21 = 0, i28 = 0, i34 = 0, i36 = 0;
         long l6 = 0L, l8 = 0L, l17 = 0L, l19 = 0L, l21 = 0L, l22 = 0L, l23 = 0L, l24 = 0L, l26 = 0L, l32 = 0L;
@@ -191,24 +191,24 @@ public final class h$i {
             switch (block) {
                 case 0:
                     o1 = self;
-                    o2 = arg1;
+                    o2 = view;
                     o0 = "packageName";
-                    o0 = ((api.f3.a) o2).o(o0);
+                    o0 = ((api.f3.DeserializedJsonView) o2).o(o0);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "";
                 case 2:
                     o4 = o0;
                     o0 = "protocol";
-                    o0 = ((api.f3.a) o2).o(o0);
+                    o0 = ((api.f3.DeserializedJsonView) o2).o(o0);
                     if (o0 == null) { block = 12; continue; }
                 case 3:
                     o5 = api.E.h.e;
                 case 4:
                     try {
-                        o5 = api.m6.o.e;
+                        o5 = api.m6.Result$o.e;
                         o0 = api.com.adguard.corelibs.network.Protocol.valueOf(o0);
-                        o0 = api.m6.o.a(o0);
+                        o0 = api.m6.Result$o.a(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -217,11 +217,11 @@ public final class h$i {
                     block = 7; continue;
                 case 6:
                     o0 = caughtError;
-                    o5 = api.m6.o.e;
-                    o0 = api.m6.p.a(o0);
-                    o0 = api.m6.o.a(o0);
+                    o5 = api.m6.Result$o.e;
+                    o0 = api.m6.Result$p.a(o0);
+                    o0 = api.m6.Result$o.a(o0);
                 case 7:
-                    i5 = api.m6.o.c(o0);
+                    i5 = api.m6.Result$o.c(o0);
                     if (i5 == 0) { block = 9; continue; }
                 case 8:
                     i0 = 0;
@@ -236,18 +236,18 @@ public final class h$i {
                     block = 15; continue;
                 case 12:
                     o0 = "type";
-                    o0 = ((api.f3.a) o2).o(o0);
+                    o0 = ((api.f3.DeserializedJsonView) o2).o(o0);
                     if (o0 == null) { block = 14; continue; }
                 case 13:
-                    o0 = api.E.o.valueOf(o0);
-                    o0 = api.E.j.f(o0);
+                    o0 = api.E.ProxyRequestType.valueOf(o0);
+                    o0 = api.E.FilteringLogEventMapping.f(o0);
                     block = 11; continue;
                 case 14:
                     o0 = api.com.adguard.corelibs.network.Protocol.UDP;
                     block = 11; continue;
                 case 15:
                     o0 = "sessionId";
-                    o0 = ((api.f3.a) o2).a(o0);
+                    o0 = ((api.f3.DeserializedJsonView) o2).a(o0);
                     if (o0 == null) { block = 17; continue; }
                 case 16:
                     l8 = ((api.java.lang.Long) o0).longValue();
@@ -256,19 +256,19 @@ public final class h$i {
                     l8 = 0L;
                 case 18:
                     o0 = "httpMethod";
-                    o0 = ((api.f3.a) o2).o(o0);
+                    o0 = ((api.f3.DeserializedJsonView) o2).o(o0);
                     o10 = "requestUrl";
-                    o10 = ((api.f3.a) o2).o(o10);
+                    o10 = ((api.f3.DeserializedJsonView) o2).o(o10);
                     o11 = "destinationAddress";
                     o11 = ((api.E.h$i) o1).z(o2, o11);
                     o12 = "domain";
-                    o12 = ((api.f3.a) o2).o(o12);
+                    o12 = ((api.f3.DeserializedJsonView) o2).o(o12);
                     o13 = "referrerUrl";
-                    o13 = ((api.f3.a) o2).o(o13);
+                    o13 = ((api.f3.DeserializedJsonView) o2).o(o13);
                     o14 = "redirectUrl";
-                    o14 = ((api.f3.a) o2).o(o14);
+                    o14 = ((api.f3.DeserializedJsonView) o2).o(o14);
                     o15 = "thirdPartyRequest";
-                    o15 = ((api.f3.a) o2).g(o15);
+                    o15 = ((api.f3.DeserializedJsonView) o2).g(o15);
                     if (o15 == null) { block = 20; continue; }
                 case 19:
                     i15 = ((api.java.lang.Boolean) o15).booleanValue();
@@ -278,8 +278,8 @@ public final class h$i {
                     o15 = null;
                 case 21:
                     o3 = "modifiedMetaReason";
-                    o6 = api.E.i.e;
-                    o3 = ((api.f3.a) o2).m(o3, o6);
+                    o6 = api.E.FilteringLogEvents$i.e;
+                    o3 = ((api.f3.DeserializedJsonView) o2).m(o3, o6);
                     o6 = "noneOf(...)";
                     if (o3 == null) { block = 25; continue; }
                 case 22:
@@ -300,7 +300,7 @@ public final class h$i {
                     o7 = api.com.adguard.corelibs.proxy.ModifiedMetaReason.class;
                     i19 = i15;
                     o15 = api.java.util.EnumSet.noneOf(o7);
-                    api.kotlin.jvm.internal.p.e(o15, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o15, o6);
                     o3 = ((api.java.util.List) o3).iterator();
                 case 28:
                     i20 = ((api.java.util.Iterator) o3).hasNext();
@@ -321,8 +321,8 @@ public final class h$i {
                     block = 26; continue;
                 case 32:
                     o3 = "modifiedContentReasons";
-                    o7 = api.E.i.e;
-                    o3 = ((api.f3.a) o2).m(o3, o7);
+                    o7 = api.E.FilteringLogEvents$i.e;
+                    o3 = ((api.f3.DeserializedJsonView) o2).m(o3, o7);
                     if (o3 == null) { block = 36; continue; }
                 case 33:
                     o3 = api.n6.q.j0(o3);
@@ -342,7 +342,7 @@ public final class h$i {
                     o7 = api.com.adguard.corelibs.proxy.ModifiedContentReason.class;
                     o20 = o15;
                     o15 = api.java.util.EnumSet.noneOf(o7);
-                    api.kotlin.jvm.internal.p.e(o15, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o15, o6);
                     o3 = ((api.java.util.List) o3).iterator();
                 case 39:
                     i21 = ((api.java.util.Iterator) o3).hasNext();
@@ -365,7 +365,7 @@ public final class h$i {
                     o21 = o15;
                 case 44:
                     o3 = "creationTime";
-                    o3 = ((api.f3.a) o2).a(o3);
+                    o3 = ((api.f3.DeserializedJsonView) o2).a(o3);
                     if (o3 == null) { block = 46; continue; }
                 case 45:
                     l22 = ((api.java.lang.Long) o3).longValue();
@@ -374,7 +374,7 @@ public final class h$i {
                     l22 = 0L;
                 case 47:
                     o3 = "elapsedTime";
-                    o3 = ((api.f3.a) o2).a(o3);
+                    o3 = ((api.f3.DeserializedJsonView) o2).a(o3);
                     if (o3 == null) { block = 49; continue; }
                 case 48:
                     l24 = ((api.java.lang.Long) o3).longValue();
@@ -383,7 +383,7 @@ public final class h$i {
                     l24 = 0L;
                 case 50:
                     o3 = "sent";
-                    o3 = ((api.f3.a) o2).a(o3);
+                    o3 = ((api.f3.DeserializedJsonView) o2).a(o3);
                     if (o3 == null) { block = 52; continue; }
                 case 51:
                     l26 = ((api.java.lang.Long) o3).longValue();
@@ -392,7 +392,7 @@ public final class h$i {
                     l26 = 0L;
                 case 53:
                     o3 = "received";
-                    o3 = ((api.f3.a) o2).a(o3);
+                    o3 = ((api.f3.DeserializedJsonView) o2).a(o3);
                     if (o3 == null) { block = 55; continue; }
                 case 54:
                     l17 = ((api.java.lang.Long) o3).longValue();
@@ -402,8 +402,8 @@ public final class h$i {
                     l32 = 0L;
                 case 56:
                     o3 = "resourceTypes";
-                    o7 = api.E.i.e;
-                    o3 = ((api.f3.a) o2).m(o3, o7);
+                    o7 = api.E.FilteringLogEvents$i.e;
+                    o3 = ((api.f3.DeserializedJsonView) o2).m(o3, o7);
                     if (o3 == null) { block = 60; continue; }
                 case 57:
                     o3 = api.n6.q.j0(o3);
@@ -418,9 +418,9 @@ public final class h$i {
                     o28 = null;
                     block = 67; continue;
                 case 61:
-                    o7 = api.i2.a.class;
+                    o7 = api.i2.ResourceType.class;
                     o15 = api.java.util.EnumSet.noneOf(o7);
-                    api.kotlin.jvm.internal.p.e(o15, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o15, o6);
                     o3 = ((api.java.util.List) o3).iterator();
                 case 62:
                     i17 = ((api.java.util.Iterator) o3).hasNext();
@@ -443,8 +443,8 @@ public final class h$i {
                     o28 = o15;
                 case 67:
                     o3 = "requestStatuses";
-                    o7 = api.E.i.e;
-                    o3 = ((api.f3.a) o2).m(o3, o7);
+                    o7 = api.E.FilteringLogEvents$i.e;
+                    o3 = ((api.f3.DeserializedJsonView) o2).m(o3, o7);
                     if (o3 == null) { block = 71; continue; }
                 case 68:
                     o3 = api.n6.q.j0(o3);
@@ -461,7 +461,7 @@ public final class h$i {
                 case 72:
                     o7 = api.com.adguard.corelibs.proxy.RequestStatus.class;
                     o15 = api.java.util.EnumSet.noneOf(o7);
-                    api.kotlin.jvm.internal.p.e(o15, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o15, o6);
                     o3 = ((api.java.util.List) o3).iterator();
                 case 73:
                     i17 = ((api.java.util.Iterator) o3).hasNext();
@@ -486,8 +486,8 @@ public final class h$i {
                     o3 = "appliedRules";
                     o35 = ((api.E.h$i) o1).v(o2, o3);
                     o3 = "appliedStealthModeOptions";
-                    o7 = api.E.i.e;
-                    o3 = ((api.f3.a) o2).m(o3, o7);
+                    o7 = api.E.FilteringLogEvents$i.e;
+                    o3 = ((api.f3.DeserializedJsonView) o2).m(o3, o7);
                     if (o3 == null) { block = 82; continue; }
                 case 79:
                     o3 = api.n6.q.j0(o3);
@@ -504,7 +504,7 @@ public final class h$i {
                 case 83:
                     o7 = api.com.adguard.corelibs.proxy.AppliedStealthmodeOptions.class;
                     o15 = api.java.util.EnumSet.noneOf(o7);
-                    api.kotlin.jvm.internal.p.e(o15, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o15, o6);
                     o3 = ((api.java.util.List) o3).iterator();
                 case 84:
                     i6 = ((api.java.util.Iterator) o3).hasNext();
@@ -526,13 +526,13 @@ public final class h$i {
                     o3 = "remoteAddress";
                     o29 = ((api.E.h$i) o1).z(o2, o3);
                     o3 = "language";
-                    o30 = ((api.f3.a) o2).o(o3);
+                    o30 = ((api.f3.DeserializedJsonView) o2).o(o3);
                     o3 = "tlsInfo";
-                    o6 = api.E.p.m;
-                    o2 = ((api.f3.a) o2).p(o3, o6);
+                    o6 = api.E.TlsInfo$p.m;
+                    o2 = ((api.f3.DeserializedJsonView) o2).p(o3, o6);
                     o31 = o2;
-                    o31 = bridge.Runtime.cast(o31, api.E.p.class);
-                    o2 = api.E.n.$allocate();
+                    o31 = bridge.Runtime.cast(o31, api.E.TlsInfo$p.class);
+                    o2 = api.E.ProxyRequestInfo.$allocate();
                     o3 = o2;
                     l6 = l8;
                     o8 = o0;
@@ -552,33 +552,33 @@ public final class h$i {
                     o26 = o34;
                     o27 = o35;
                     o28 = o36;
-                    ((api.E.n) o3).$init(o4, o5, l6, o8, o9, o10, o11, o12, o13, i14, o15, o16, l17, l19, l21, l23, o25, o26, o27, o28, o29, o30, o31);
+                    ((api.E.ProxyRequestInfo) o3).$init(o4, o5, l6, o8, o9, o10, o11, o12, o13, i14, o15, o16, l17, l19, l21, l23, o25, o26, o27, o28, o29, o30, o31);
                     return o2;
             }
         }
     }
 
     /** D(Lf3/b;Ljava/lang/String;Lcom/adguard/corelibs/proxy/RequestProcessedEvent$AppliedRules;)V */
-    public static void D(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void D(Object self, Object view, Object key, Object value) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg3 != null) { block = 2; continue; }
+                    if (value != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = api.E.h$i$y.$allocate();
-                    ((api.E.h$i$y) o0).$init(arg3);
-                    ((api.f3.b) arg1).a(arg2, o0);
+                    o0 = api.E.FilteringLogEvents$i$y.$allocate();
+                    ((api.E.FilteringLogEvents$i$y) o0).$init(value);
+                    ((api.f3.SerializedJsonView) view).a(key, o0);
                     return;
             }
         }
     }
 
     /** E(Lf3/b;LE/a;)V */
-    public static void E(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void E(Object self, Object view, Object info) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         long l0 = 0L;
@@ -586,141 +586,141 @@ public final class h$i {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.E.a) arg2).e();
+                    o0 = ((api.E.DnsRequestInfo) info).getPackageName();
                     o1 = "packageName";
-                    ((api.f3.b) arg1).b(o1, o0);
-                    o0 = ((api.E.a) arg2).b();
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
+                    o0 = ((api.E.DnsRequestInfo) info).getDomain();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "domain";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 2:
-                    o0 = ((api.E.a) arg2).h();
+                    o0 = ((api.E.DnsRequestInfo) info).getRequestUrl();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     o1 = "requestUrl";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 4:
                     o0 = "requestType";
-                    o1 = ((api.E.a) arg2).g();
-                    ((api.f3.b) arg1).b(o0, o1);
-                    o0 = ((api.E.a) arg2).a();
+                    o1 = ((api.E.DnsRequestInfo) info).getRequestType();
+                    ((api.f3.SerializedJsonView) view).b(o0, o1);
+                    o0 = ((api.E.DnsRequestInfo) info).getAnswer();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     o1 = "answer";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 6:
-                    o0 = ((api.E.a) arg2).d();
+                    o0 = ((api.E.DnsRequestInfo) info).getOriginalAnswer();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     o1 = "originalAnswer";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 8:
-                    o0 = ((api.E.a) arg2).k();
+                    o0 = ((api.E.DnsRequestInfo) info).getUpstream();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     o1 = "upstream";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 10:
-                    i0 = ((api.E.a) arg2).c();
+                    i0 = ((api.E.DnsRequestInfo) info).getElapsedTime();
                     o0 = api.java.lang.Integer.valueOf(i0);
                     o1 = "elapsedTime";
-                    ((api.f3.b) arg1).g(o1, o0);
-                    l0 = ((api.E.a) arg2).j();
+                    ((api.f3.SerializedJsonView) view).g(o1, o0);
+                    l0 = ((api.E.DnsRequestInfo) info).getStartTime();
                     o0 = api.java.lang.Long.valueOf(l0);
                     o1 = "startTime";
-                    ((api.f3.b) arg1).c(o1, o0);
-                    l0 = ((api.E.a) arg2).i();
+                    ((api.f3.SerializedJsonView) view).c(o1, o0);
+                    l0 = ((api.E.DnsRequestInfo) info).getSent();
                     o0 = api.java.lang.Long.valueOf(l0);
                     o1 = "sent";
-                    ((api.f3.b) arg1).c(o1, o0);
-                    l0 = ((api.E.a) arg2).f();
-                    arg2 = api.java.lang.Long.valueOf(l0);
+                    ((api.f3.SerializedJsonView) view).c(o1, o0);
+                    l0 = ((api.E.DnsRequestInfo) info).getReceived();
+                    info = api.java.lang.Long.valueOf(l0);
                     o0 = "received";
-                    ((api.f3.b) arg1).c(o0, arg2);
+                    ((api.f3.SerializedJsonView) view).c(o0, info);
                     return;
             }
         }
     }
 
     /** F(Lf3/b;Ljava/lang/String;Lcom/adguard/filter/NativeFilterRule;)V */
-    public static void F(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void F(Object self, Object view, Object key, Object rule) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg3 != null) { block = 2; continue; }
+                    if (rule != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = api.E.h$i$z.$allocate();
-                    ((api.E.h$i$z) o0).$init(arg3);
-                    ((api.f3.b) arg1).a(arg2, o0);
+                    o0 = api.E.FilteringLogEvents$i$z.$allocate();
+                    ((api.E.FilteringLogEvents$i$z) o0).$init(rule);
+                    ((api.f3.SerializedJsonView) view).a(key, o0);
                     return;
             }
         }
     }
 
     /** G(Lf3/b;Ljava/lang/String;[Lcom/adguard/filter/NativeFilterRule;)V */
-    public static void G(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void G(Object self, Object view, Object key, Object rules) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg3 != null) { block = 2; continue; }
+                    if (rules != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    arg3 = api.n6.i.u0(arg3);
-                    o0 = api.E.h$i$A.e;
-                    ((api.f3.b) arg1).e(arg2, arg3, o0);
+                    rules = api.n6.i.u0(rules);
+                    o0 = api.E.FilteringLogEvents$i$A.e;
+                    ((api.f3.SerializedJsonView) view).e(key, rules, o0);
                     return;
             }
         }
     }
 
     /** H(Lf3/b;Ljava/lang/String;Ljava/net/InetSocketAddress;)V */
-    public static void H(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void H(Object self, Object view, Object key, Object value) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg3 != null) { block = 2; continue; }
+                    if (value != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = api.E.h$i$B.$allocate();
-                    ((api.E.h$i$B) o0).$init(arg3);
-                    ((api.f3.b) arg1).a(arg2, o0);
+                    o0 = api.E.FilteringLogEvents$i$B.$allocate();
+                    ((api.E.FilteringLogEvents$i$B) o0).$init(value);
+                    ((api.f3.SerializedJsonView) view).a(key, o0);
                     return;
             }
         }
     }
 
     /** I(Lf3/b;Ljava/lang/String;Ljava/util/Map;)V */
-    public static void I(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void I(Object self, Object view, Object stringKey, Object map) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg3 != null) { block = 2; continue; }
+                    if (map != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = api.E.h$i$C.$allocate();
-                    ((api.E.h$i$C) o0).$init(arg3);
-                    ((api.f3.b) arg1).a(arg2, o0);
+                    o0 = api.E.FilteringLogEvents$i$C.$allocate();
+                    ((api.E.FilteringLogEvents$i$C) o0).$init(map);
+                    ((api.f3.SerializedJsonView) view).a(stringKey, o0);
                     return;
             }
         }
     }
 
     /** J(Lf3/b;LE/n;)V */
-    public static void J(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void J(Object self, Object view, Object info) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0;
         long l0 = 0L;
@@ -728,141 +728,141 @@ public final class h$i {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.E.n) arg2).k();
+                    o0 = ((api.E.ProxyRequestInfo) info).getPackageName();
                     o1 = "packageName";
-                    ((api.f3.b) arg1).b(o1, o0);
-                    o0 = ((api.E.n) arg2).x();
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
+                    o0 = ((api.E.ProxyRequestInfo) info).getType();
                     o0 = ((api.java.lang.Enum) o0).name();
                     o1 = "type";
-                    ((api.f3.b) arg1).b(o1, o0);
-                    o0 = ((api.E.n) arg2).l();
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
+                    o0 = ((api.E.ProxyRequestInfo) info).getProtocol();
                     o0 = ((api.java.lang.Enum) o0).name();
                     o1 = "protocol";
-                    ((api.f3.b) arg1).b(o1, o0);
-                    l0 = ((api.E.n) arg2).t();
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
+                    l0 = ((api.E.ProxyRequestInfo) info).getSessionId();
                     o0 = api.java.lang.Long.valueOf(l0);
                     o1 = "sessionId";
-                    ((api.f3.b) arg1).c(o1, o0);
-                    o0 = ((api.E.n) arg2).g();
+                    ((api.f3.SerializedJsonView) view).c(o1, o0);
+                    o0 = ((api.E.ProxyRequestInfo) info).getHttpMethod();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "httpMethod";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 2:
-                    o0 = ((api.E.n) arg2).q();
+                    o0 = ((api.E.ProxyRequestInfo) info).getRequestUrl();
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     o1 = "requestUrl";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 4:
                     o0 = "destinationAddress";
-                    o1 = ((api.E.n) arg2).d();
-                    ((api.E.h$i) self).H(arg1, o0, o1);
-                    o0 = ((api.E.n) arg2).e();
+                    o1 = ((api.E.ProxyRequestInfo) info).getDestinationAddress();
+                    ((api.E.h$i) self).H(view, o0, o1);
+                    o0 = ((api.E.ProxyRequestInfo) info).getDomain();
                     if (o0 == null) { block = 6; continue; }
                 case 5:
                     o1 = "domain";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 6:
-                    o0 = ((api.E.n) arg2).o();
+                    o0 = ((api.E.ProxyRequestInfo) info).getReferrerUrl();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
                     o1 = "referrerUrl";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 8:
-                    o0 = ((api.E.n) arg2).n();
+                    o0 = ((api.E.ProxyRequestInfo) info).getRedirectUrl();
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     o1 = "redirectUrl";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 10:
-                    i0 = ((api.E.n) arg2).v();
+                    i0 = ((api.E.ProxyRequestInfo) info).getThirdPartyRequest();
                     o0 = api.java.lang.Boolean.valueOf(i0);
                     o1 = "thirdPartyRequest";
-                    ((api.f3.b) arg1).l(o1, o0);
-                    o0 = ((api.E.n) arg2).j();
+                    ((api.f3.SerializedJsonView) view).l(o1, o0);
+                    o0 = ((api.E.ProxyRequestInfo) info).getModifiedMetaReasons();
                     if (o0 != null) { block = 12; continue; }
                 case 11:
                     block = 13; continue;
                 case 12:
                     o0 = api.n6.q.Z0(o0);
-                    o1 = api.E.h$i$D.e;
+                    o1 = api.E.FilteringLogEvents$i$D.e;
                     o2 = "modifiedMetaReason";
-                    ((api.f3.b) arg1).e(o2, o0, o1);
+                    ((api.f3.SerializedJsonView) view).e(o2, o0, o1);
                 case 13:
-                    o0 = ((api.E.n) arg2).i();
+                    o0 = ((api.E.ProxyRequestInfo) info).getModifiedContentReasons();
                     if (o0 != null) { block = 15; continue; }
                 case 14:
                     block = 16; continue;
                 case 15:
                     o0 = api.n6.q.Z0(o0);
-                    o1 = api.E.h$i$E.e;
+                    o1 = api.E.FilteringLogEvents$i$E.e;
                     o2 = "modifiedContentReasons";
-                    ((api.f3.b) arg1).e(o2, o0, o1);
+                    ((api.f3.SerializedJsonView) view).e(o2, o0, o1);
                 case 16:
-                    l0 = ((api.E.n) arg2).c();
+                    l0 = ((api.E.ProxyRequestInfo) info).getCreationTime();
                     o0 = api.java.lang.Long.valueOf(l0);
                     o1 = "creationTime";
-                    ((api.f3.b) arg1).c(o1, o0);
-                    l0 = ((api.E.n) arg2).f();
+                    ((api.f3.SerializedJsonView) view).c(o1, o0);
+                    l0 = ((api.E.ProxyRequestInfo) info).getElapsedTime();
                     o0 = api.java.lang.Long.valueOf(l0);
                     o1 = "elapsedTime";
-                    ((api.f3.b) arg1).c(o1, o0);
-                    l0 = ((api.E.n) arg2).s();
+                    ((api.f3.SerializedJsonView) view).c(o1, o0);
+                    l0 = ((api.E.ProxyRequestInfo) info).getSent();
                     o0 = api.java.lang.Long.valueOf(l0);
                     o1 = "sent";
-                    ((api.f3.b) arg1).c(o1, o0);
-                    l0 = ((api.E.n) arg2).m();
+                    ((api.f3.SerializedJsonView) view).c(o1, o0);
+                    l0 = ((api.E.ProxyRequestInfo) info).getReceived();
                     o0 = api.java.lang.Long.valueOf(l0);
                     o1 = "received";
-                    ((api.f3.b) arg1).c(o1, o0);
-                    o0 = ((api.E.n) arg2).r();
+                    ((api.f3.SerializedJsonView) view).c(o1, o0);
+                    o0 = ((api.E.ProxyRequestInfo) info).getResourceTypes();
                     if (o0 != null) { block = 18; continue; }
                 case 17:
                     block = 19; continue;
                 case 18:
                     o0 = api.n6.q.Z0(o0);
-                    o1 = api.E.h$i$F.e;
+                    o1 = api.E.FilteringLogEvents$i$F.e;
                     o2 = "resourceTypes";
-                    ((api.f3.b) arg1).e(o2, o0, o1);
+                    ((api.f3.SerializedJsonView) view).e(o2, o0, o1);
                 case 19:
-                    o0 = ((api.E.n) arg2).u();
+                    o0 = ((api.E.ProxyRequestInfo) info).getStatuses();
                     if (o0 != null) { block = 21; continue; }
                 case 20:
                     block = 22; continue;
                 case 21:
                     o0 = api.n6.q.Z0(o0);
-                    o1 = api.E.h$i$G.e;
+                    o1 = api.E.FilteringLogEvents$i$G.e;
                     o2 = "requestStatuses";
-                    ((api.f3.b) arg1).e(o2, o0, o1);
+                    ((api.f3.SerializedJsonView) view).e(o2, o0, o1);
                 case 22:
                     o0 = "appliedRules";
-                    o1 = ((api.E.n) arg2).a();
-                    ((api.E.h$i) self).D(arg1, o0, o1);
-                    o0 = ((api.E.n) arg2).b();
+                    o1 = ((api.E.ProxyRequestInfo) info).getAppliedRules();
+                    ((api.E.h$i) self).D(view, o0, o1);
+                    o0 = ((api.E.ProxyRequestInfo) info).getAppliedStealthModeOptions();
                     if (o0 != null) { block = 24; continue; }
                 case 23:
                     block = 25; continue;
                 case 24:
                     o0 = api.n6.q.Z0(o0);
-                    o1 = api.E.h$i$H.e;
+                    o1 = api.E.FilteringLogEvents$i$H.e;
                     o2 = "appliedStealthModeOptions";
-                    ((api.f3.b) arg1).e(o2, o0, o1);
+                    ((api.f3.SerializedJsonView) view).e(o2, o0, o1);
                 case 25:
                     o0 = "remoteAddress";
-                    o1 = ((api.E.n) arg2).p();
-                    ((api.E.h$i) self).H(arg1, o0, o1);
-                    o0 = ((api.E.n) arg2).h();
+                    o1 = ((api.E.ProxyRequestInfo) info).getRemoteAddress();
+                    ((api.E.h$i) self).H(view, o0, o1);
+                    o0 = ((api.E.ProxyRequestInfo) info).getLanguage();
                     if (o0 == null) { block = 27; continue; }
                 case 26:
                     o1 = "language";
-                    ((api.f3.b) arg1).b(o1, o0);
+                    ((api.f3.SerializedJsonView) view).b(o1, o0);
                 case 27:
-                    arg2 = ((api.E.n) arg2).w();
-                    if (arg2 == null) { block = 29; continue; }
+                    info = ((api.E.ProxyRequestInfo) info).getTlsInfo();
+                    if (info == null) { block = 29; continue; }
                 case 28:
                     o0 = "tlsInfo";
-                    ((api.f3.b) arg1).n(o0, arg2);
+                    ((api.f3.SerializedJsonView) view).n(o0, info);
                 case 29:
                     return;
             }
@@ -870,54 +870,54 @@ public final class h$i {
     }
 
     /** K(Lf3/a;)LE/h$a; */
-    public static Object K(Object self, Object arg1) throws Throwable {
+    public static Object K(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
-        o0 = api.E.h$a.$allocate();
-        o1 = ((api.E.h$i) self).w(arg1);
+        o0 = api.E.FilteringLogEvents$a.$allocate();
+        o1 = ((api.E.h$i) self).w(view);
         o2 = "rules";
-        arg1 = ((api.E.h$i) self).A(arg1, o2);
-        ((api.E.h$a) o0).$init(o1, arg1);
+        view = ((api.E.h$i) self).A(view, o2);
+        ((api.E.FilteringLogEvents$a) o0).$init(o1, view);
         return o0;
     }
 
     /** L(Lf3/a;)LE/h$e; */
-    public static Object L(Object self, Object arg1) throws Throwable {
+    public static Object L(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.E.h$i) self).w(arg1);
+                    o0 = ((api.E.h$i) self).w(view);
                     o1 = "rules";
-                    o1 = ((api.E.h$i) self).A(arg1, o1);
+                    o1 = ((api.E.h$i) self).A(view, o1);
                     o2 = "blockingReason";
-                    arg1 = ((api.f3.a) arg1).o(o2);
-                    if (arg1 == null) { block = 2; continue; }
+                    view = ((api.f3.DeserializedJsonView) view).o(o2);
+                    if (view == null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.com.adguard.dnslibs.proxy.DnsBlockingReason.valueOf(arg1);
-                    if (arg1 != null) { block = 3; continue; }
+                    view = api.com.adguard.dnslibs.proxy.DnsBlockingReason.valueOf(view);
+                    if (view != null) { block = 3; continue; }
                 case 2:
-                    arg1 = api.com.adguard.dnslibs.proxy.DnsBlockingReason.NONE;
+                    view = api.com.adguard.dnslibs.proxy.DnsBlockingReason.NONE;
                 case 3:
-                    o2 = api.E.h$e.$allocate();
-                    ((api.E.h$e) o2).$init(o0, o1, arg1);
+                    o2 = api.E.FilteringLogEvents$e.$allocate();
+                    ((api.E.FilteringLogEvents$e) o2).$init(o0, o1, view);
                     return o2;
             }
         }
     }
 
     /** M(Lf3/a;)LE/h$g; */
-    public static Object M(Object self, Object arg1) throws Throwable {
+    public static Object M(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0, i2 = 0, i3 = 0, i5 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.E.h$i) self).C(arg1);
+                    o0 = ((api.E.h$i) self).C(view);
                     o1 = "requestBlockedReason";
-                    o2 = api.E.i.e;
-                    o1 = ((api.f3.a) arg1).m(o1, o2);
+                    o2 = api.E.FilteringLogEvents$i.e;
+                    o1 = ((api.f3.DeserializedJsonView) view).m(o1, o2);
                     i2 = 0;
                     o2 = null;
                     if (o1 == null) { block = 11; continue; }
@@ -935,7 +935,7 @@ public final class h$i {
                     o3 = api.com.adguard.corelibs.proxy.RequestBlockedReason.class;
                     o4 = api.java.util.EnumSet.noneOf(o3);
                     o5 = "noneOf(...)";
-                    api.kotlin.jvm.internal.p.e(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
                     o1 = ((api.java.util.List) o1).iterator();
                 case 6:
                     i5 = ((api.java.util.Iterator) o1).hasNext();
@@ -955,44 +955,44 @@ public final class h$i {
                     o2 = o4;
                 case 11:
                     o1 = "requestBlockedByBrowsingSecurityModule";
-                    arg1 = ((api.f3.a) arg1).g(o1);
-                    if (arg1 == null) { block = 13; continue; }
+                    view = ((api.f3.DeserializedJsonView) view).g(o1);
+                    if (view == null) { block = 13; continue; }
                 case 12:
-                    iA1 = ((api.java.lang.Boolean) arg1).booleanValue();
+                    iA1 = ((api.java.lang.Boolean) view).booleanValue();
                     block = 14; continue;
                 case 13:
                     iA1 = 0;
-                    arg1 = null;
+                    view = null;
                 case 14:
-                    o1 = api.E.h$g.$allocate();
-                    ((api.E.h$g) o1).$init(o0, o2, iA1);
+                    o1 = api.E.FilteringLogEvents$g.$allocate();
+                    ((api.E.FilteringLogEvents$g) o1).$init(o0, o2, iA1);
                     return o1;
             }
         }
     }
 
     /** N(Lf3/a;)LE/h$l; */
-    public static Object N(Object self, Object arg1) throws Throwable {
+    public static Object N(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, i2 = 0, i4 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.E.h$i) self).C(arg1);
+                    o0 = ((api.E.h$i) self).C(view);
                     o1 = "requestFailedReason";
-                    o2 = api.E.i.e;
-                    arg1 = ((api.f3.a) arg1).m(o1, o2);
+                    o2 = api.E.FilteringLogEvents$i.e;
+                    view = ((api.f3.DeserializedJsonView) view).m(o1, o2);
                     i1 = 0;
                     o1 = null;
-                    if (arg1 == null) { block = 11; continue; }
+                    if (view == null) { block = 11; continue; }
                 case 1:
-                    arg1 = api.n6.q.j0(arg1);
-                    if (arg1 != null) { block = 3; continue; }
+                    view = api.n6.q.j0(view);
+                    if (view != null) { block = 3; continue; }
                 case 2:
                     block = 11; continue;
                 case 3:
-                    i2 = ((api.java.util.List) arg1).isEmpty();
+                    i2 = ((api.java.util.List) view).isEmpty();
                     if (i2 == 0) { block = 5; continue; }
                 case 4:
                     block = 11; continue;
@@ -1000,13 +1000,13 @@ public final class h$i {
                     o2 = api.com.adguard.corelibs.proxy.RequestFailedReason.class;
                     o3 = api.java.util.EnumSet.noneOf(o2);
                     o4 = "noneOf(...)";
-                    api.kotlin.jvm.internal.p.e(o3, o4);
-                    arg1 = ((api.java.util.List) arg1).iterator();
+                    api.kotlin.jvm.internal.Intrinsics.e(o3, o4);
+                    view = ((api.java.util.List) view).iterator();
                 case 6:
-                    i4 = ((api.java.util.Iterator) arg1).hasNext();
+                    i4 = ((api.java.util.Iterator) view).hasNext();
                     if (i4 == 0) { block = 8; continue; }
                 case 7:
-                    o4 = ((api.java.util.Iterator) arg1).next();
+                    o4 = ((api.java.util.Iterator) view).next();
                     o4 = bridge.Runtime.cast(o4, api.java.lang.String.class);
                     o4 = api.java.lang.Enum.valueOf(o2, o4);
                     ((api.java.util.AbstractCollection) o3).add(o4);
@@ -1019,15 +1019,15 @@ public final class h$i {
                 case 10:
                     o1 = o3;
                 case 11:
-                    arg1 = api.E.h$l.$allocate();
-                    ((api.E.h$l) arg1).$init(o0, o1);
-                    return arg1;
+                    view = api.E.FilteringLogEvents$l.$allocate();
+                    ((api.E.FilteringLogEvents$l) view).$init(o0, o1);
+                    return view;
             }
         }
     }
 
     /** O(Lf3/a;)LE/h$k; */
-    public static Object O(Object self, Object arg1) throws Throwable {
+    public static Object O(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -1035,7 +1035,7 @@ public final class h$i {
             switch (block) {
                 case 0:
                     o0 = "requestStatus";
-                    o0 = ((api.f3.a) arg1).o(o0);
+                    o0 = ((api.f3.DeserializedJsonView) view).o(o0);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o0 = api.com.adguard.corelibs.proxy.RequestStatus.valueOf(o0);
@@ -1043,7 +1043,7 @@ public final class h$i {
                 case 2:
                     o0 = api.com.adguard.corelibs.proxy.RequestStatus.NONE;
                 case 3:
-                    o1 = api.E.h$i$a.a;
+                    o1 = api.E.FilteringLogEvents$i$a.a;
                     i0 = ((api.java.lang.Enum) o0).ordinal();
                     i0 = ((int[]) o1)[i0];
                     switch (i0) {
@@ -1055,19 +1055,19 @@ public final class h$i {
                         case 6: block = 5; continue;
                     }
                 case 4:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    view = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) view).$init();
+                    throw (Throwable) view;
                 case 5:
-                    o0 = api.E.h$p.$allocate();
-                    arg1 = ((api.E.h$i) self).w(arg1);
-                    ((api.E.h$p) o0).$init(arg1);
+                    o0 = api.E.FilteringLogEvents$p.$allocate();
+                    view = ((api.E.h$i) self).w(view);
+                    ((api.E.FilteringLogEvents$p) o0).$init(view);
                     block = 8; continue;
                 case 6:
-                    o0 = ((api.E.h$i) self).K(arg1);
+                    o0 = ((api.E.h$i) self).K(view);
                     block = 8; continue;
                 case 7:
-                    o0 = ((api.E.h$i) self).L(arg1);
+                    o0 = ((api.E.h$i) self).L(view);
                 case 8:
                     return o0;
             }
@@ -1075,7 +1075,7 @@ public final class h$i {
     }
 
     /** P(Lf3/a;)LE/h$o; */
-    public static Object P(Object self, Object arg1) throws Throwable {
+    public static Object P(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
@@ -1083,7 +1083,7 @@ public final class h$i {
             switch (block) {
                 case 0:
                     o0 = "mainRequestStatus";
-                    o0 = ((api.f3.a) arg1).o(o0);
+                    o0 = ((api.f3.DeserializedJsonView) view).o(o0);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o0 = api.com.adguard.corelibs.proxy.RequestStatus.valueOf(o0);
@@ -1091,7 +1091,7 @@ public final class h$i {
                 case 2:
                     o0 = api.com.adguard.corelibs.proxy.RequestStatus.NONE;
                 case 3:
-                    o1 = api.E.h$i$a.a;
+                    o1 = api.E.FilteringLogEvents$i$a.a;
                     i0 = ((api.java.lang.Enum) o0).ordinal();
                     i0 = ((int[]) o1)[i0];
                     switch (i0) {
@@ -1103,34 +1103,34 @@ public final class h$i {
                         case 6: block = 5; continue;
                     }
                 case 4:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    view = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) view).$init();
+                    throw (Throwable) view;
                 case 5:
-                    o0 = api.E.h$q.$allocate();
-                    arg1 = ((api.E.h$i) self).C(arg1);
-                    ((api.E.h$q) o0).$init(arg1);
+                    o0 = api.E.FilteringLogEvents$q.$allocate();
+                    view = ((api.E.h$i) self).C(view);
+                    ((api.E.FilteringLogEvents$q) o0).$init(view);
                     block = 11; continue;
                 case 6:
-                    o0 = ((api.E.h$i) self).N(arg1);
+                    o0 = ((api.E.h$i) self).N(view);
                     block = 11; continue;
                 case 7:
-                    o0 = api.E.h$j.$allocate();
-                    arg1 = ((api.E.h$i) self).C(arg1);
-                    ((api.E.h$j) o0).$init(arg1);
+                    o0 = api.E.FilteringLogEvents$j.$allocate();
+                    view = ((api.E.h$i) self).C(view);
+                    ((api.E.FilteringLogEvents$j) o0).$init(view);
                     block = 11; continue;
                 case 8:
-                    o0 = api.E.h$m.$allocate();
-                    arg1 = ((api.E.h$i) self).C(arg1);
-                    ((api.E.h$m) o0).$init(arg1);
+                    o0 = api.E.FilteringLogEvents$m.$allocate();
+                    view = ((api.E.h$i) self).C(view);
+                    ((api.E.FilteringLogEvents$m) o0).$init(view);
                     block = 11; continue;
                 case 9:
-                    o0 = api.E.h$b.$allocate();
-                    arg1 = ((api.E.h$i) self).C(arg1);
-                    ((api.E.h$b) o0).$init(arg1);
+                    o0 = api.E.FilteringLogEvents$b.$allocate();
+                    view = ((api.E.h$i) self).C(view);
+                    ((api.E.FilteringLogEvents$b) o0).$init(view);
                     block = 11; continue;
                 case 10:
-                    o0 = ((api.E.h$i) self).M(arg1);
+                    o0 = ((api.E.h$i) self).M(view);
                 case 11:
                     return o0;
             }
@@ -1144,7 +1144,7 @@ public final class h$i {
     }
 
     /** t(Lf3/a;)Lcom/adguard/filter/NativeFilterRule; */
-    public static Object t(Object self, Object arg1) throws Throwable {
+    public static Object t(Object self, Object ruleView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -1152,7 +1152,7 @@ public final class h$i {
             switch (block) {
                 case 0:
                     o0 = "ruleText";
-                    o0 = ((api.f3.a) arg1).o(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).o(o0);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 80; continue; }
@@ -1171,7 +1171,7 @@ public final class h$i {
                     ((api.com.adguard.filter.NativeFilterRule) o1).$init();
                     ((api.com.adguard.filter.NativeFilterRule) o1).ruleText = o0;
                     o0 = "filterListId";
-                    o0 = ((api.f3.a) arg1).b(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).b(o0);
                     i2 = 0;
                     o2 = null;
                     if (o0 == null) { block = 7; continue; }
@@ -1183,7 +1183,7 @@ public final class h$i {
                 case 8:
                     ((api.com.adguard.filter.NativeFilterRule) o1).filterListId = i0;
                     o0 = "isWhitelist";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 10; continue; }
                 case 9:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1193,10 +1193,10 @@ public final class h$i {
                 case 11:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isWhitelist = i0;
                     o0 = api.E.h.e;
-                    o0 = ((api.E.h$i) o0).B(arg1);
+                    o0 = ((api.E.h$i) o0).B(ruleView);
                     ((api.com.adguard.filter.NativeFilterRule) o1).type = o0;
                     o0 = "isPopup";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 13; continue; }
                 case 12:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1206,7 +1206,7 @@ public final class h$i {
                 case 14:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isPopup = i0;
                     o0 = "isReplace";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1216,7 +1216,7 @@ public final class h$i {
                 case 17:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isReplace = i0;
                     o0 = "isUrlTransform";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 19; continue; }
                 case 18:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1226,7 +1226,7 @@ public final class h$i {
                 case 20:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isUrlTransform = i0;
                     o0 = "isElemhide";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 22; continue; }
                 case 21:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1236,7 +1236,7 @@ public final class h$i {
                 case 23:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isElemhide = i0;
                     o0 = "isContent";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 25; continue; }
                 case 24:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1246,7 +1246,7 @@ public final class h$i {
                 case 26:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isContent = i0;
                     o0 = "isGenericHide";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 28; continue; }
                 case 27:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1256,7 +1256,7 @@ public final class h$i {
                 case 29:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isGenericHide = i0;
                     o0 = "isGenericBlock";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 31; continue; }
                 case 30:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1266,7 +1266,7 @@ public final class h$i {
                 case 32:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isGenericBlock = i0;
                     o0 = "isUrlBlock";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 34; continue; }
                 case 33:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1276,7 +1276,7 @@ public final class h$i {
                 case 35:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isUrlBlock = i0;
                     o0 = "isJsInject";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 37; continue; }
                 case 36:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1286,7 +1286,7 @@ public final class h$i {
                 case 38:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isJsInject = i0;
                     o0 = "isConnectionRule";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 40; continue; }
                 case 39:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1296,7 +1296,7 @@ public final class h$i {
                 case 41:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isConnectionRule = i0;
                     o0 = "isStealth";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 43; continue; }
                 case 42:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1306,7 +1306,7 @@ public final class h$i {
                 case 44:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isStealth = i0;
                     o0 = "isCookie";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 46; continue; }
                 case 45:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1316,7 +1316,7 @@ public final class h$i {
                 case 47:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isCookie = i0;
                     o0 = "isRedirect";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 49; continue; }
                 case 48:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1326,7 +1326,7 @@ public final class h$i {
                 case 50:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isRedirect = i0;
                     o0 = "isRemoveParam";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 52; continue; }
                 case 51:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1336,7 +1336,7 @@ public final class h$i {
                 case 53:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isRemoveParam = i0;
                     o0 = "isSpecificHide";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 55; continue; }
                 case 54:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1346,7 +1346,7 @@ public final class h$i {
                 case 56:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isSpecificHide = i0;
                     o0 = "isRemoveHeader";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 58; continue; }
                 case 57:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1356,7 +1356,7 @@ public final class h$i {
                 case 59:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isRemoveHeader = i0;
                     o0 = "isHls";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 61; continue; }
                 case 60:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1366,7 +1366,7 @@ public final class h$i {
                 case 62:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isHls = i0;
                     o0 = "isJsonprune";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 64; continue; }
                 case 63:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1376,7 +1376,7 @@ public final class h$i {
                 case 65:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isJsonprune = i0;
                     o0 = "isPermissions";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 67; continue; }
                 case 66:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1386,7 +1386,7 @@ public final class h$i {
                 case 68:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isPermissions = i0;
                     o0 = "isCsp";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 70; continue; }
                 case 69:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1396,7 +1396,7 @@ public final class h$i {
                 case 71:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isCsp = i0;
                     o0 = "isReferrerPolicy";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 73; continue; }
                 case 72:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1406,7 +1406,7 @@ public final class h$i {
                 case 74:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isReferrerPolicy = i0;
                     o0 = "isExtension";
-                    o0 = ((api.f3.a) arg1).g(o0);
+                    o0 = ((api.f3.DeserializedJsonView) ruleView).g(o0);
                     if (o0 == null) { block = 76; continue; }
                 case 75:
                     i0 = ((api.java.lang.Boolean) o0).booleanValue();
@@ -1416,10 +1416,10 @@ public final class h$i {
                 case 77:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isExtension = i0;
                     o0 = "isXmlprune";
-                    arg1 = ((api.f3.a) arg1).g(o0);
-                    if (arg1 == null) { block = 79; continue; }
+                    ruleView = ((api.f3.DeserializedJsonView) ruleView).g(o0);
+                    if (ruleView == null) { block = 79; continue; }
                 case 78:
-                    i2 = ((api.java.lang.Boolean) arg1).booleanValue();
+                    i2 = ((api.java.lang.Boolean) ruleView).booleanValue();
                 case 79:
                     ((api.com.adguard.filter.NativeFilterRule) o1).isXmlprune = i2;
                 case 80:
@@ -1429,7 +1429,7 @@ public final class h$i {
     }
 
     /** u(Lf3/a;)LE/h; */
-    public static Object u(Object self, Object arg1) throws Throwable {
+    public static Object u(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null;
         int i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i16 = 0;
         long l3 = 0L, l5 = 0L, l6 = 0L, l8 = 0L, l10 = 0L, l11 = 0L, l12 = 0L, l13 = 0L;
@@ -1437,10 +1437,10 @@ public final class h$i {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = arg1;
+                    o0 = view;
                     o1 = "view";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
-                    o1 = ((api.f3.a) arg1).i();
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
+                    o1 = ((api.f3.DeserializedJsonView) view).i();
                     if (o1 == null) { block = 60; continue; }
                 case 1:
                     o1 = api.n6.q.o0(o1);
@@ -1479,38 +1479,38 @@ public final class h$i {
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 5:
-                    o2 = api.E.h$i$c.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$l.class);
+                    o2 = api.E.FilteringLogEvents$i$c.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$l.class);
                     if (o0 != null) { block = 58; continue; }
                 case 6:
-                    o0 = api.E.h$l.$allocate();
-                    ((api.E.h$l) o0).$init(o5, o5, i3, o5);
+                    o0 = api.E.FilteringLogEvents$l.$allocate();
+                    ((api.E.FilteringLogEvents$l) o0).$init(o5, o5, i3, o5);
                     block = 58; continue;
                 case 7:
                     o2 = "dnsRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 8:
-                    o2 = api.E.h$i$j.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$k.class);
+                    o2 = api.E.FilteringLogEvents$i$j.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$k.class);
                     if (o0 != null) { block = 58; continue; }
                 case 9:
-                    o0 = api.E.h$p.$allocate();
-                    ((api.E.h$p) o0).$init(o5, i4, o5);
+                    o0 = api.E.FilteringLogEvents$p.$allocate();
+                    ((api.E.FilteringLogEvents$p) o0).$init(o5, i4, o5);
                     block = 58; continue;
                 case 10:
                     o2 = "blockedByFirewallRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 11:
-                    o2 = api.E.h$i$k.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$c.class);
+                    o2 = api.E.FilteringLogEvents$i$k.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$c.class);
                     if (o0 != null) { block = 58; continue; }
                 case 12:
-                    o0 = api.E.h$c.$allocate();
+                    o0 = api.E.FilteringLogEvents$c.$allocate();
                     i11 = 127;
                     i12 = 0;
                     o12 = null;
@@ -1527,45 +1527,45 @@ public final class h$i {
                     i10 = 0;
                     o10 = null;
                     o1 = o0;
-                    ((api.E.h$c) o1).$init(o2, o3, o4, o5, l6, l8, o10, i11, o12);
+                    ((api.E.FilteringLogEvents$c) o1).$init(o2, o3, o4, o5, l6, l8, o10, i11, o12);
                     block = 58; continue;
                 case 13:
                     o2 = "contentModifiedProxyRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 14:
-                    o2 = api.E.h$i$s.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$j.class);
+                    o2 = api.E.FilteringLogEvents$i$s.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$j.class);
                     if (o0 != null) { block = 58; continue; }
                 case 15:
-                    o0 = api.E.h$j.$allocate();
-                    ((api.E.h$j) o0).$init(o5, i4, o5);
+                    o0 = api.E.FilteringLogEvents$j.$allocate();
+                    ((api.E.FilteringLogEvents$j) o0).$init(o5, i4, o5);
                     block = 58; continue;
                 case 16:
                     o2 = "regularProxyRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 17:
-                    o2 = api.E.h$i$b.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$q.class);
+                    o2 = api.E.FilteringLogEvents$i$b.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$q.class);
                     if (o0 != null) { block = 58; continue; }
                 case 18:
-                    o0 = api.E.h$q.$allocate();
-                    ((api.E.h$q) o0).$init(o5, i4, o5);
+                    o0 = api.E.FilteringLogEvents$q.$allocate();
+                    ((api.E.FilteringLogEvents$q) o0).$init(o5, i4, o5);
                     block = 58; continue;
                 case 19:
                     o2 = "blockedGQuicRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 20:
-                    o2 = api.E.h$i$m.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$f.class);
+                    o2 = api.E.FilteringLogEvents$i$m.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$f.class);
                     if (o0 != null) { block = 58; continue; }
                 case 21:
-                    o0 = api.E.h$f.$allocate();
+                    o0 = api.E.FilteringLogEvents$f.$allocate();
                     i10 = 63;
                     i11 = 0;
                     o11 = null;
@@ -1580,19 +1580,19 @@ public final class h$i {
                     l6 = 0L;
                     l8 = 0L;
                     o1 = o0;
-                    ((api.E.h$f) o1).$init(o2, o3, o4, o5, l6, l8, i10, o11);
+                    ((api.E.FilteringLogEvents$f) o1).$init(o2, o3, o4, o5, l6, l8, i10, o11);
                     block = 58; continue;
                 case 22:
                     o2 = "blockedDnsRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 23:
-                    o2 = api.E.h$i$g.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$e.class);
+                    o2 = api.E.FilteringLogEvents$i$g.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$e.class);
                     if (o0 != null) { block = 58; continue; }
                 case 24:
-                    o0 = api.E.h$e.$allocate();
+                    o0 = api.E.FilteringLogEvents$e.$allocate();
                     i5 = 7;
                     i6 = 0;
                     o6 = null;
@@ -1603,19 +1603,19 @@ public final class h$i {
                     i4 = 0;
                     o4 = null;
                     o1 = o0;
-                    ((api.E.h$e) o1).$init(o2, o3, o4, i5, o6);
+                    ((api.E.FilteringLogEvents$e) o1).$init(o2, o3, o4, i5, o6);
                     block = 58; continue;
                 case 25:
                     o2 = "removedHtmlElement";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 26:
-                    o2 = api.E.h$i$e.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$r.class);
+                    o2 = api.E.FilteringLogEvents$i$e.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$r.class);
                     if (o0 != null) { block = 58; continue; }
                 case 27:
-                    o0 = api.E.h$r.$allocate();
+                    o0 = api.E.FilteringLogEvents$r.$allocate();
                     i13 = 1023;
                     i14 = 0;
                     o14 = null;
@@ -1639,32 +1639,32 @@ public final class h$i {
                     i12 = 0;
                     o12 = null;
                     o1 = o0;
-                    ((api.E.h$r) o1).$init(o2, o3, o4, o5, o6, o7, o8, o9, l10, o12, i13, o14);
+                    ((api.E.FilteringLogEvents$r) o1).$init(o2, o3, o4, o5, o6, o7, o8, o9, l10, o12, i13, o14);
                     block = 58; continue;
                 case 28:
                     o2 = "regularDnsRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 29:
-                    o2 = api.E.h$i$i.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$p.class);
+                    o2 = api.E.FilteringLogEvents$i$i.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$p.class);
                     if (o0 != null) { block = 58; continue; }
                 case 30:
-                    o0 = api.E.h$p.$allocate();
-                    ((api.E.h$p) o0).$init(o5, i4, o5);
+                    o0 = api.E.FilteringLogEvents$p.$allocate();
+                    ((api.E.FilteringLogEvents$p) o0).$init(o5, i4, o5);
                     block = 58; continue;
                 case 31:
                     o2 = "blockedByNetworkRuleRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 32:
-                    o2 = api.E.h$i$l.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$d.class);
+                    o2 = api.E.FilteringLogEvents$i$l.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$d.class);
                     if (o0 != null) { block = 58; continue; }
                 case 33:
-                    o0 = api.E.h$d.$allocate();
+                    o0 = api.E.FilteringLogEvents$d.$allocate();
                     i12 = 255;
                     i13 = 0;
                     o13 = null;
@@ -1683,19 +1683,19 @@ public final class h$i {
                     i11 = 0;
                     o11 = null;
                     o1 = o0;
-                    ((api.E.h$d) o1).$init(o2, o3, o4, o5, l6, l8, o10, o11, i12, o13);
+                    ((api.E.FilteringLogEvents$d) o1).$init(o2, o3, o4, o5, l6, l8, o10, o11, i12, o13);
                     block = 58; continue;
                 case 34:
                     o2 = "whitelistedByNetworkRuleRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 35:
-                    o2 = api.E.h$i$o.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$s.class);
+                    o2 = api.E.FilteringLogEvents$i$o.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$s.class);
                     if (o0 != null) { block = 58; continue; }
                 case 36:
-                    o0 = api.E.h$s.$allocate();
+                    o0 = api.E.FilteringLogEvents$s.$allocate();
                     i15 = 511;
                     i16 = 0;
                     o16 = null;
@@ -1714,19 +1714,19 @@ public final class h$i {
                     l11 = 0L;
                     l13 = 0L;
                     o1 = o0;
-                    ((api.E.h$s) o1).$init(o2, o3, o4, o5, l6, l8, o10, l11, l13, i15, o16);
+                    ((api.E.FilteringLogEvents$s) o1).$init(o2, o3, o4, o5, l6, l8, o10, l11, l13, i15, o16);
                     block = 58; continue;
                 case 37:
                     o2 = "modifiedCookie";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 38:
-                    o2 = api.E.h$i$f.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$n.class);
+                    o2 = api.E.FilteringLogEvents$i$f.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$n.class);
                     if (o0 != null) { block = 58; continue; }
                 case 39:
-                    o0 = api.E.h$n.$allocate();
+                    o0 = api.E.FilteringLogEvents$n.$allocate();
                     i14 = 2047;
                     i15 = 0;
                     o15 = null;
@@ -1752,32 +1752,32 @@ public final class h$i {
                     o11 = null;
                     l12 = 0L;
                     o1 = o0;
-                    ((api.E.h$n) o1).$init(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, l12, i14, o15);
+                    ((api.E.FilteringLogEvents$n) o1).$init(o2, o3, o4, o5, o6, o7, o8, o9, o10, o11, l12, i14, o15);
                     block = 58; continue;
                 case 40:
                     o2 = "metaModifiedProxyRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 41:
-                    o2 = api.E.h$i$r.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$m.class);
+                    o2 = api.E.FilteringLogEvents$i$r.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$m.class);
                     if (o0 != null) { block = 58; continue; }
                 case 42:
-                    o0 = api.E.h$m.$allocate();
-                    ((api.E.h$m) o0).$init(o5, i4, o5);
+                    o0 = api.E.FilteringLogEvents$m.$allocate();
+                    ((api.E.FilteringLogEvents$m) o0).$init(o5, i4, o5);
                     block = 58; continue;
                 case 43:
                     o2 = "bypassedRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 44:
-                    o2 = api.E.h$i$n.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$h.class);
+                    o2 = api.E.FilteringLogEvents$i$n.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$h.class);
                     if (o0 != null) { block = 58; continue; }
                 case 45:
-                    o0 = api.E.h$h.$allocate();
+                    o0 = api.E.FilteringLogEvents$h.$allocate();
                     i14 = 255;
                     i15 = 0;
                     o15 = null;
@@ -1794,32 +1794,32 @@ public final class h$i {
                     l10 = 0L;
                     l12 = 0L;
                     o1 = o0;
-                    ((api.E.h$h) o1).$init(o2, l3, l5, o7, o8, o9, l10, l12, i14, o15);
+                    ((api.E.FilteringLogEvents$h) o1).$init(o2, l3, l5, o7, o8, o9, l10, l12, i14, o15);
                     block = 58; continue;
                 case 46:
                     o2 = "allowedProxyRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 47:
-                    o2 = api.E.h$i$q.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$b.class);
+                    o2 = api.E.FilteringLogEvents$i$q.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$b.class);
                     if (o0 != null) { block = 58; continue; }
                 case 48:
-                    o0 = api.E.h$b.$allocate();
-                    ((api.E.h$b) o0).$init(o5, i4, o5);
+                    o0 = api.E.FilteringLogEvents$b.$allocate();
+                    ((api.E.FilteringLogEvents$b) o0).$init(o5, i4, o5);
                     block = 58; continue;
                 case 49:
                     o2 = "blockedProxyRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 50:
-                    o2 = api.E.h$i$p.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$g.class);
+                    o2 = api.E.FilteringLogEvents$i$p.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$g.class);
                     if (o0 != null) { block = 58; continue; }
                 case 51:
-                    o0 = api.E.h$g.$allocate();
+                    o0 = api.E.FilteringLogEvents$g.$allocate();
                     i5 = 7;
                     i6 = 0;
                     o6 = null;
@@ -1830,33 +1830,33 @@ public final class h$i {
                     i4 = 0;
                     o4 = null;
                     o1 = o0;
-                    ((api.E.h$g) o1).$init(o2, o3, i4, i5, o6);
+                    ((api.E.FilteringLogEvents$g) o1).$init(o2, o3, i4, i5, o6);
                     block = 58; continue;
                 case 52:
                     o2 = "allowedDnsRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 53:
-                    o2 = api.E.h$i$h.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$a.class);
+                    o2 = api.E.FilteringLogEvents$i$h.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$a.class);
                     if (o0 != null) { block = 58; continue; }
                 case 54:
-                    o0 = api.E.h$a.$allocate();
-                    ((api.E.h$a) o0).$init(o5, o5, i3, o5);
+                    o0 = api.E.FilteringLogEvents$a.$allocate();
+                    ((api.E.FilteringLogEvents$a) o0).$init(o5, o5, i3, o5);
                     block = 58; continue;
                 case 55:
                     o2 = "processedProxyRequest";
                     i2 = ((api.java.lang.String) o1).$equals(o2);
                     if (i2 == 0) { block = 59; continue; }
                 case 56:
-                    o2 = api.E.h$i$d.e;
-                    o0 = ((api.f3.a) o0).k(o1, o2);
-                    o0 = bridge.Runtime.cast(o0, api.E.h$o.class);
+                    o2 = api.E.FilteringLogEvents$i$d.e;
+                    o0 = ((api.f3.DeserializedJsonView) o0).k(o1, o2);
+                    o0 = bridge.Runtime.cast(o0, api.E.FilteringLogEvents$o.class);
                     if (o0 != null) { block = 58; continue; }
                 case 57:
-                    o0 = api.E.h$q.$allocate();
-                    ((api.E.h$q) o0).$init(o5, i4, o5);
+                    o0 = api.E.FilteringLogEvents$q.$allocate();
+                    ((api.E.FilteringLogEvents$q) o0).$init(o5, i4, o5);
                 case 58:
                     return o0;
                 case 59:
@@ -1879,16 +1879,16 @@ public final class h$i {
     }
 
     /** v(Lf3/a;Ljava/lang/String;)Lcom/adguard/corelibs/proxy/RequestProcessedEvent$AppliedRules; */
-    public static Object v(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object v(Object self, Object view, Object key) throws Throwable {
         Object o0 = null;
-        o0 = api.E.h$i$t.e;
-        arg1 = ((api.f3.a) arg1).k(arg2, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.com.adguard.corelibs.proxy.RequestProcessedEvent$AppliedRules.class);
-        return arg1;
+        o0 = api.E.FilteringLogEvents$i$t.e;
+        view = ((api.f3.DeserializedJsonView) view).k(key, o0);
+        view = bridge.Runtime.cast(view, api.com.adguard.corelibs.proxy.RequestProcessedEvent$AppliedRules.class);
+        return view;
     }
 
     /** w(Lf3/a;)LE/a; */
-    public static Object w(Object self, Object arg1) throws Throwable {
+    public static Object w(Object self, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o15 = null;
         int i2 = 0, i8 = 0, i9 = 0;
         long l9 = 0L, l10 = 0L, l11 = 0L, l12 = 0L, l13 = 0L, l16 = 0L, l18 = 0L;
@@ -1896,33 +1896,33 @@ public final class h$i {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = arg1;
-                    o15 = api.E.a.$allocate();
+                    o0 = view;
+                    o15 = api.E.DnsRequestInfo.$allocate();
                     o1 = "packageName";
-                    o1 = ((api.f3.a) o0).o(o1);
+                    o1 = ((api.f3.DeserializedJsonView) o0).o(o1);
                     o2 = "";
                     if (o1 != null) { block = 2; continue; }
                 case 1:
                     o1 = o2;
                 case 2:
                     o3 = "domain";
-                    o3 = ((api.f3.a) o0).o(o3);
+                    o3 = ((api.f3.DeserializedJsonView) o0).o(o3);
                     o4 = "requestUrl";
-                    o4 = ((api.f3.a) o0).o(o4);
+                    o4 = ((api.f3.DeserializedJsonView) o0).o(o4);
                     o5 = "requestType";
-                    o5 = ((api.f3.a) o0).o(o5);
+                    o5 = ((api.f3.DeserializedJsonView) o0).o(o5);
                     if (o5 != null) { block = 4; continue; }
                 case 3:
                     o5 = o2;
                 case 4:
                     o2 = "answer";
-                    o6 = ((api.f3.a) o0).o(o2);
+                    o6 = ((api.f3.DeserializedJsonView) o0).o(o2);
                     o2 = "originalAnswer";
-                    o7 = ((api.f3.a) o0).o(o2);
+                    o7 = ((api.f3.DeserializedJsonView) o0).o(o2);
                     o2 = "upstream";
-                    o8 = ((api.f3.a) o0).o(o2);
+                    o8 = ((api.f3.DeserializedJsonView) o0).o(o2);
                     o2 = "elapsedTime";
-                    o2 = ((api.f3.a) o0).b(o2);
+                    o2 = ((api.f3.DeserializedJsonView) o0).b(o2);
                     if (o2 == null) { block = 7; continue; }
                 case 5:
                     i2 = ((api.java.lang.Integer) o2).intValue();
@@ -1935,7 +1935,7 @@ public final class h$i {
                     block = 6; continue;
                 case 8:
                     o2 = "startTime";
-                    o2 = ((api.f3.a) o0).a(o2);
+                    o2 = ((api.f3.DeserializedJsonView) o0).a(o2);
                     l10 = 0L;
                     if (o2 == null) { block = 10; continue; }
                 case 9:
@@ -1945,7 +1945,7 @@ public final class h$i {
                     l12 = l10;
                 case 11:
                     o2 = "sent";
-                    o2 = ((api.f3.a) o0).a(o2);
+                    o2 = ((api.f3.DeserializedJsonView) o0).a(o2);
                     if (o2 == null) { block = 13; continue; }
                 case 12:
                     l16 = ((api.java.lang.Long) o2).longValue();
@@ -1954,7 +1954,7 @@ public final class h$i {
                     l16 = l10;
                 case 14:
                     o2 = "received";
-                    o0 = ((api.f3.a) o0).a(o2);
+                    o0 = ((api.f3.DeserializedJsonView) o0).a(o2);
                     if (o0 == null) { block = 16; continue; }
                 case 15:
                     l10 = ((api.java.lang.Long) o0).longValue();
@@ -1971,61 +1971,61 @@ public final class h$i {
                     l9 = l12;
                     l11 = l16;
                     l13 = l18;
-                    ((api.E.a) o0).$init(o1, o2, o3, o4, o5, o6, o7, i8, l9, l11, l13);
+                    ((api.E.DnsRequestInfo) o0).$init(o1, o2, o3, o4, o5, o6, o7, i8, l9, l11, l13);
                     return o15;
             }
         }
     }
 
     /** x(Lf3/a;Ljava/lang/String;)Lcom/adguard/filter/NativeFilterRule; */
-    public static Object x(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object x(Object self, Object view, Object key) throws Throwable {
         Object o0 = null;
-        o0 = api.E.h$i$u.e;
-        arg1 = ((api.f3.a) arg1).k(arg2, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.com.adguard.filter.NativeFilterRule.class);
-        return arg1;
+        o0 = api.E.FilteringLogEvents$i$u.e;
+        view = ((api.f3.DeserializedJsonView) view).k(key, o0);
+        view = bridge.Runtime.cast(view, api.com.adguard.filter.NativeFilterRule.class);
+        return view;
     }
 
     /** y(Lf3/a;Ljava/lang/String;)[Lcom/adguard/filter/NativeFilterRule; */
-    public static Object y(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object y(Object self, Object view, Object key) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.E.h$i$v.e;
-                    arg1 = ((api.f3.a) arg1).m(arg2, o0);
+                    o0 = api.E.FilteringLogEvents$i$v.e;
+                    view = ((api.f3.DeserializedJsonView) view).m(key, o0);
                     iA2 = 0;
-                    arg2 = null;
-                    if (arg1 == null) { block = 5; continue; }
+                    key = null;
+                    if (view == null) { block = 5; continue; }
                 case 1:
-                    arg1 = api.n6.q.j0(arg1);
-                    if (arg1 == null) { block = 5; continue; }
+                    view = api.n6.q.j0(view);
+                    if (view == null) { block = 5; continue; }
                 case 2:
-                    i0 = ((api.java.util.List) arg1).isEmpty();
+                    i0 = ((api.java.util.List) view).isEmpty();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA2 = 0;
-                    arg2 = null;
-                    arg2 = new api.com.adguard.filter.NativeFilterRule[iA2];
-                    arg1 = ((api.java.util.Collection) arg1).toArray(arg2);
-                    arg2 = arg1;
-                    arg2 = bridge.Runtime.cast(arg2, api.com.adguard.filter.NativeFilterRule[].class);
+                    key = null;
+                    key = new api.com.adguard.filter.NativeFilterRule[iA2];
+                    view = ((api.java.util.Collection) view).toArray(key);
+                    key = view;
+                    key = bridge.Runtime.cast(key, api.com.adguard.filter.NativeFilterRule[].class);
                 case 5:
-                    return arg2;
+                    return key;
             }
         }
     }
 
     /** z(Lf3/a;Ljava/lang/String;)Ljava/net/InetSocketAddress; */
-    public static Object z(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object z(Object self, Object view, Object key) throws Throwable {
         Object o0 = null;
-        o0 = api.E.h$i$w.e;
-        arg1 = ((api.f3.a) arg1).k(arg2, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.java.net.InetSocketAddress.class);
-        return arg1;
+        o0 = api.E.FilteringLogEvents$i$w.e;
+        view = ((api.f3.DeserializedJsonView) view).k(key, o0);
+        view = bridge.Runtime.cast(view, api.java.net.InetSocketAddress.class);
+        return view;
     }
 }

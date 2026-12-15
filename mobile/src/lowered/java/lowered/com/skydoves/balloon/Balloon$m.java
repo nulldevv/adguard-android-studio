@@ -1,6 +1,6 @@
 package lowered.com.skydoves.balloon;
 
-/** com.skydoves.balloon.Balloon$m */
+/** Balloon.kt (com.skydoves.balloon.Balloon$m) */
 public final class Balloon$m {
     /** Lcom/skydoves/balloon/Balloon; */
     public Object e;
@@ -37,7 +37,7 @@ public final class Balloon$m {
                 case 0:
                     try {
                         o0 = ((api.com.skydoves.balloon.Balloon$m) self).e;
-                        o0 = ((api.com.skydoves.balloon.Balloon) o0).L();
+                        o0 = ((api.com.skydoves.balloon.Balloon) o0).getBalloonState();
                         o1 = api.com.skydoves.balloon.Balloon$a.ReadyToShow;
                         if (o0 == o1) { block = 2; continue; }
                     } catch (Throwable error) {
@@ -68,7 +68,7 @@ public final class Balloon$m {
                         o2 = ((api.com.skydoves.balloon.Balloon$m) self).e;
                         o2 = api.com.skydoves.balloon.Balloon.l(o2);
                         i2 = ((api.com.skydoves.balloon.Balloon$b) o2).A0;
-                        i1 = ((api.z6.h) o1).g(o0, i2);
+                        i1 = ((api.z6.BalloonPersistence) o1).g(o0, i2);
                         if (i1 == 0) { block = 5; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -78,7 +78,7 @@ public final class Balloon$m {
                     try {
                         o1 = ((api.com.skydoves.balloon.Balloon$m) self).e;
                         o1 = api.com.skydoves.balloon.Balloon.i(o1);
-                        ((api.z6.h) o1).f(o0);
+                        ((api.z6.BalloonPersistence) o1).f(o0);
                         block = 8; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -96,8 +96,8 @@ public final class Balloon$m {
                     }
                 case 6:
                     try {
-                        o0 = ((api.t7.a) o0).invoke();
-                        o0 = bridge.Runtime.cast(o0, api.e7.E.class);
+                        o0 = ((api.t7.Functions$a) o0).invoke();
+                        o0 = bridge.Runtime.cast(o0, api.e7.Unit.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
@@ -138,7 +138,7 @@ public final class Balloon$m {
                         api.com.skydoves.balloon.Balloon.s(o0);
                         o0 = ((api.com.skydoves.balloon.Balloon$m) self).e;
                         o0 = api.com.skydoves.balloon.Balloon.j(o0);
-                        o0 = ((api.A6.a) o0).b();
+                        o0 = ((api.A6.LayoutBalloonLibrarySkydovesBinding) o0).b();
                         i1 = 0;
                         o1 = null;
                         ((api.android.view.View) o0).measure(i1, i1);
@@ -154,9 +154,9 @@ public final class Balloon$m {
                         ((api.android.widget.PopupWindow) o0).setHeight(i1);
                         o0 = ((api.com.skydoves.balloon.Balloon$m) self).e;
                         o0 = api.com.skydoves.balloon.Balloon.j(o0);
-                        o0 = ((api.A6.a) o0).f;
+                        o0 = ((api.A6.LayoutBalloonLibrarySkydovesBinding) o0).f;
                         o1 = "this.binding.balloonText";
-                        api.kotlin.jvm.internal.p.f(o0, o1);
+                        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                         o1 = api.android.widget.FrameLayout$LayoutParams.$allocate();
                         i2 = -1;
                         ((api.android.widget.FrameLayout$LayoutParams) o1).$init(i2, i2);

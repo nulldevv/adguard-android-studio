@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.ReaderBasedJsonParser */
+/** ReaderBasedJsonParser.java (com.fasterxml.jackson.core.json.ReaderBasedJsonParser) */
 public final class ReaderBasedJsonParser {
     public static int FEAT_MASK_ALLOW_JAVA_COMMENTS;
     public static int FEAT_MASK_ALLOW_MISSING;

@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.AdapterHelper */
+/** AdapterHelper.java (androidx.recyclerview.widget.AdapterHelper) */
 public final class AdapterHelper {
     public static final boolean DEBUG = false;
     public static final int POSITION_TYPE_INVISIBLE = 0;

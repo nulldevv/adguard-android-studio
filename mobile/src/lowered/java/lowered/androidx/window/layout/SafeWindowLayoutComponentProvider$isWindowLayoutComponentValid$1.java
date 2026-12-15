@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1 */
+/** SafeWindowLayoutComponentProvider.kt (androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1) */
 public final class SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1 {
     /** Ljava/lang/ClassLoader; */
     public Object $classLoader;
@@ -11,7 +11,7 @@ public final class SafeWindowLayoutComponentProvider$isWindowLayoutComponentVali
         ((api.androidx.window.layout.SafeWindowLayoutComponentProvider$isWindowLayoutComponentValid$1) self).$classLoader = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -35,12 +35,12 @@ public final class SafeWindowLayoutComponentProvider$isWindowLayoutComponentVali
                     o3 = new api.java.lang.Class[] {(api.java.lang.Class) o3};
                     o1 = ((api.java.lang.Class) o1).getMethod(o4, o3);
                     o3 = "addListenerMethod";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
                     i2 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$isPublic(o0, o2);
                     if (i2 == 0) { block = 3; continue; }
                 case 1:
                     o2 = "removeListenerMethod";
-                    api.kotlin.jvm.internal.p.f(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                     i0 = api.androidx.window.layout.SafeWindowLayoutComponentProvider.access$isPublic(o0, o1);
                     if (i0 == 0) { block = 3; continue; }
                 case 2:

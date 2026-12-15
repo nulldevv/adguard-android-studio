@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatImageButton */
+/** AppCompatImageButton.java (androidx.appcompat.widget.AppCompatImageButton) */
 public final class AppCompatImageButton {
     /** Landroidx/appcompat/widget/AppCompatBackgroundHelper; */
     public Object mBackgroundTintHelper;

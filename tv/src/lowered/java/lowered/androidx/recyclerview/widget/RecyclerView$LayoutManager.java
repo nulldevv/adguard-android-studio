@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.RecyclerView$LayoutManager */
+/** RecyclerView.java (androidx.recyclerview.widget.RecyclerView$LayoutManager) */
 public abstract class RecyclerView$LayoutManager {
     public boolean mAutoMeasure;
     /** Landroidx/recyclerview/widget/ChildHelper; */
@@ -2286,7 +2286,7 @@ public abstract class RecyclerView$LayoutManager {
     public static void onLayoutChildren(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = "RecyclerView";
         arg2 = "You must override onLayoutChildren(Recycler recycler, State state) ";
-        api.io.sentry.android.core.w0.d(arg1, arg2);
+        api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, arg2);
         return;
     }
 
@@ -3098,7 +3098,7 @@ public abstract class RecyclerView$LayoutManager {
     public static void smoothScrollToPosition(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
         arg1 = "RecyclerView";
         arg2 = "You must override smoothScrollToPosition to support smooth scrolling";
-        api.io.sentry.android.core.w0.d(arg1, arg2);
+        api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, arg2);
         return;
     }
 

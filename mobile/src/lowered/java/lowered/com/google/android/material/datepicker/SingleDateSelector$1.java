@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.SingleDateSelector$1 */
+/** SingleDateSelector.java (com.google.android.material.datepicker.SingleDateSelector$1) */
 public final class SingleDateSelector$1 {
     /** Lcom/google/android/material/datepicker/SingleDateSelector; */
     public Object this$0;

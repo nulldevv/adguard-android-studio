@@ -1,0 +1,8 @@
+package com.fasterxml.jackson.annotation;
+
+@com.fasterxml.jackson.annotation.JacksonAnnotation
+@java.lang.annotation.Retention(value = java.lang.annotation.RetentionPolicy.RUNTIME)
+@java.lang.annotation.Target(value = {java.lang.annotation.ElementType.ANNOTATION_TYPE, java.lang.annotation.ElementType.FIELD, java.lang.annotation.ElementType.METHOD})
+public @interface JsonBackReference {
+    public String value() default "defaultReference";
+}

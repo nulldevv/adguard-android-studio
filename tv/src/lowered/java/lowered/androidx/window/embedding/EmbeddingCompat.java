@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.EmbeddingCompat */
+/** EmbeddingCompat.kt (androidx.window.embedding.EmbeddingCompat) */
 public final class EmbeddingCompat {
     /** Landroidx/window/embedding/EmbeddingCompat$Companion; */
     public static Object Companion;
@@ -35,40 +35,40 @@ public final class EmbeddingCompat {
     }
 
     /** <init>(Landroidx/window/extensions/embedding/ActivityEmbeddingComponent;Landroidx/window/embedding/EmbeddingAdapter;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$2(Object self, Object embeddingExtension, Object adapter) throws Throwable {
         Object o0 = null;
         o0 = "embeddingExtension";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(embeddingExtension, o0);
         o0 = "adapter";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(adapter, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.window.embedding.EmbeddingCompat) self).embeddingExtension = arg1;
-        ((api.androidx.window.embedding.EmbeddingCompat) self).adapter = arg2;
+        ((api.androidx.window.embedding.EmbeddingCompat) self).embeddingExtension = embeddingExtension;
+        ((api.androidx.window.embedding.EmbeddingCompat) self).adapter = adapter;
         return;
     }
 
     /** setEmbeddingCallback(Landroidx/window/embedding/EmbeddingInterfaceCompat$EmbeddingCallbackInterface;)V */
-    public static void setEmbeddingCallback(Object self, Object arg1) throws Throwable {
+    public static void setEmbeddingCallback(Object self, Object embeddingCallback) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "embeddingCallback";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(embeddingCallback, o0);
         o0 = api.androidx.window.embedding.EmbeddingTranslatingCallback.$allocate();
         o1 = ((api.androidx.window.embedding.EmbeddingCompat) self).adapter;
-        ((api.androidx.window.embedding.EmbeddingTranslatingCallback) o0).$init(arg1, o1);
-        arg1 = ((api.androidx.window.embedding.EmbeddingCompat) self).embeddingExtension;
-        ((api.androidx.window.extensions.embedding.ActivityEmbeddingComponent) arg1).setSplitInfoCallback(o0);
+        ((api.androidx.window.embedding.EmbeddingTranslatingCallback) o0).$init(embeddingCallback, o1);
+        embeddingCallback = ((api.androidx.window.embedding.EmbeddingCompat) self).embeddingExtension;
+        ((api.androidx.window.extensions.embedding.ActivityEmbeddingComponent) embeddingCallback).setSplitInfoCallback(o0);
         return;
     }
 
     /** setSplitRules(Ljava/util/Set;)V */
-    public static void setSplitRules(Object self, Object arg1) throws Throwable {
+    public static void setSplitRules(Object self, Object rules) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "rules";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(rules, o0);
         o0 = ((api.androidx.window.embedding.EmbeddingCompat) self).embeddingExtension;
         o1 = ((api.androidx.window.embedding.EmbeddingCompat) self).adapter;
-        arg1 = ((api.androidx.window.embedding.EmbeddingAdapter) o1).translate$2(arg1);
-        ((api.androidx.window.extensions.embedding.ActivityEmbeddingComponent) o0).setEmbeddingRules(arg1);
+        rules = ((api.androidx.window.embedding.EmbeddingAdapter) o1).translate2(rules);
+        ((api.androidx.window.extensions.embedding.ActivityEmbeddingComponent) o0).setEmbeddingRules(rules);
         return;
     }
 }

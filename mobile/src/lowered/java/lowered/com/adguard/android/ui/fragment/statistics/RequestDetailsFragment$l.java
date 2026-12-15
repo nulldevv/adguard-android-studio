@@ -1,12 +1,12 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) */
 public final class RequestDetailsFragment$l {
     /** Landroid/graphics/drawable/Drawable; */
-    public Object g;
-    public String h;
-    public long i;
-    public String j;
+    public Object appIcon;
+    public String appName;
+    public long timestamp;
+    public String packageName;
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object k;
 
@@ -19,9 +19,9 @@ public final class RequestDetailsFragment$l {
         o10 = arg3;
         o11 = arg6;
         o0 = "appName";
-        api.kotlin.jvm.internal.p.g(o10, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o0);
         o0 = "packageName";
-        api.kotlin.jvm.internal.p.g(o11, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o11, o0);
         o6 = arg1;
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).k = o6;
         i8 = api.e.g.g4;
@@ -48,13 +48,13 @@ public final class RequestDetailsFragment$l {
         i1 = i8;
         o2 = o12;
         o8 = o13;
-        ((api.N4.C) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$C) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         o0 = arg2;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).g = o0;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).h = o10;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).appIcon = o0;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).appName = o10;
         l0 = arg4;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).i = l0;
-        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).j = o11;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).timestamp = l0;
+        ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$l) o9).packageName = o11;
         return;
     }
 }

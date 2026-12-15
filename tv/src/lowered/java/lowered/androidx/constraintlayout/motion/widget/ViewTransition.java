@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.motion.widget;
 
-/** androidx.constraintlayout.motion.widget.ViewTransition */
+/** ViewTransition.java (androidx.constraintlayout.motion.widget.ViewTransition) */
 public final class ViewTransition {
     public static final int ANTICIPATE = 6;
     public static final int BOUNCE = 4;
@@ -370,7 +370,7 @@ public final class ViewTransition {
                         ((api.java.lang.StringBuilder) o4).append(o5);
                         ((api.java.lang.StringBuilder) o4).append(o2);
                         o2 = ((api.java.lang.StringBuilder) o4).$toString();
-                        api.io.sentry.android.core.w0.d(o3, o2);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(o3, o2);
                         o2 = api.androidx.constraintlayout.motion.widget.ViewTransition.TAG;
                         o3 = api.java.lang.StringBuilder.$allocate();
                         ((api.java.lang.StringBuilder) o3).$init();
@@ -379,7 +379,7 @@ public final class ViewTransition {
                         i4 = ((api.org.xmlpull.v1.XmlPullParser) arg2).getLineNumber();
                         ((api.java.lang.StringBuilder) o3).append(i4);
                         o3 = ((api.java.lang.StringBuilder) o3).$toString();
-                        api.io.sentry.android.core.w0.d(o2, o3);
+                        api.io.sentry.android.core.SentryLogcatAdapter.d(o2, o3);
                         block = 33; continue;
                     } catch (caught.api.org.xmlpull.v1.XmlPullParserException error) {
                         caughtError = error;

@@ -1,6 +1,6 @@
 package lowered.t7;
 
-/** t7.c */
+/** DescriptorRenderer.kt (t7.c) */
 public abstract class c {
     /** Lt7/c$k; */
     public static Object a;
@@ -55,25 +55,25 @@ public abstract class c {
         o1 = null;
         ((api.t7.c$k) o0).$init(o1);
         api.t7.c.a = o0;
-        o1 = api.t7.c$c.e;
+        o1 = api.t7.DescriptorRenderer$c.e;
         o1 = ((api.t7.c$k) o0).b(o1);
         api.t7.c.b = o1;
-        o1 = api.t7.c$a.e;
+        o1 = api.t7.DescriptorRenderer$a$c$a.e;
         o1 = ((api.t7.c$k) o0).b(o1);
         api.t7.c.c = o1;
-        o1 = api.t7.c$b.e;
+        o1 = api.t7.DescriptorRenderer$b$c$b.e;
         o1 = ((api.t7.c$k) o0).b(o1);
         api.t7.c.d = o1;
-        o1 = api.t7.c$d.e;
+        o1 = api.t7.DescriptorRenderer$d.e;
         o1 = ((api.t7.c$k) o0).b(o1);
         api.t7.c.e = o1;
-        o1 = api.t7.c$i.e;
+        o1 = api.t7.DescriptorRenderer$i.e;
         o1 = ((api.t7.c$k) o0).b(o1);
         api.t7.c.f = o1;
         o1 = api.t7.c$f.e;
         o1 = ((api.t7.c$k) o0).b(o1);
         api.t7.c.g = o1;
-        o1 = api.t7.c$g.e;
+        o1 = api.t7.DescriptorRenderer$g.e;
         o1 = ((api.t7.c$k) o0).b(o1);
         api.t7.c.h = o1;
         o1 = api.t7.c$j.e;
@@ -124,17 +124,17 @@ public abstract class c {
     public static Object y(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "changeOptions";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "null cannot be cast to non-null type org.jetbrains.kotlin.renderer.DescriptorRendererImpl";
-        api.kotlin.jvm.internal.p.d(self, o0);
+        api.kotlin.jvm.internal.Intrinsics.d(self, o0);
         o0 = self;
-        o0 = bridge.Runtime.cast(o0, api.t7.d.class);
-        o0 = ((api.t7.d) o0).f0();
-        o0 = ((api.t7.g) o0).q();
+        o0 = bridge.Runtime.cast(o0, api.t7.DescriptorRendererImpl.class);
+        o0 = ((api.t7.DescriptorRendererImpl) o0).f0();
+        o0 = ((api.t7.DescriptorRendererOptionsImpl) o0).q();
         ((api.kotlin.jvm.functions.Function1) arg1).invoke(o0);
-        ((api.t7.g) o0).m0();
-        arg1 = api.t7.d.$allocate();
-        ((api.t7.d) arg1).$init(o0);
+        ((api.t7.DescriptorRendererOptionsImpl) o0).m0();
+        arg1 = api.t7.DescriptorRendererImpl.$allocate();
+        ((api.t7.DescriptorRendererImpl) arg1).$init(o0);
         return arg1;
     }
 }

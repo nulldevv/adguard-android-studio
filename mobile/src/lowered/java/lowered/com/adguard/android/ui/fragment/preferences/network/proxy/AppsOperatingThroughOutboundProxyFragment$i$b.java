@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.proxy;
 
-/** com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b */
+/** AppsOperatingThroughOutboundProxyFragment.kt (com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b) */
 public final class AppsOperatingThroughOutboundProxyFragment$i$b {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -36,15 +36,15 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b) o0).e;
-                    o2 = ((api.C5.b) o2).a();
-                    o2 = bridge.Runtime.cast(o2, api.I2.l$e.class);
+                    o2 = ((api.C5.OptionalHolder) o2).a();
+                    o2 = bridge.Runtime.cast(o2, api.I2.AppsOperatingThroughOutboundProxyViewModel$e.class);
                     if (o2 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o3 = ((api.I2.l$e) o2).a();
+                    o3 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).a();
                     o4 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o4).$init();
                     o3 = ((api.java.lang.Iterable) o3).iterator();
@@ -54,8 +54,8 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                 case 4:
                     o5 = ((api.java.util.Iterator) o3).next();
                     o6 = o5;
-                    o6 = bridge.Runtime.cast(o6, api.I2.l$c.class);
-                    i6 = ((api.I2.l$c) o6).b();
+                    o6 = bridge.Runtime.cast(o6, api.I2.AppsOperatingThroughOutboundProxyViewModel$c.class);
+                    i6 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$c) o6).b();
                     if (i6 == 0) { block = 3; continue; }
                 case 5:
                     ((api.java.util.Collection) o4).add(o5);
@@ -72,8 +72,8 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     if (i7 == 0) { block = 9; continue; }
                 case 8:
                     o7 = ((api.java.util.Iterator) o4).next();
-                    o7 = bridge.Runtime.cast(o7, api.I2.l$c.class);
-                    o8 = ((api.I2.l$e) o2).c();
+                    o7 = bridge.Runtime.cast(o7, api.I2.AppsOperatingThroughOutboundProxyViewModel$c.class);
+                    o8 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).c();
                     o7 = api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment.C(o3, o7, o8);
                     ((api.java.util.Collection) o5).add(o7);
                     block = 7; continue;
@@ -82,7 +82,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b$a) o3).$init();
                     o3 = api.f7.q.S0(o5, o3);
                     ((api.java.util.List) o1).addAll(o3);
-                    o3 = ((api.I2.l$e) o2).b();
+                    o3 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).b();
                     o4 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o4).$init();
                     o3 = ((api.java.lang.Iterable) o3).iterator();
@@ -92,8 +92,8 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                 case 11:
                     o5 = ((api.java.util.Iterator) o3).next();
                     o7 = o5;
-                    o7 = bridge.Runtime.cast(o7, api.I2.l$d.class);
-                    i7 = ((api.I2.l$d) o7).b();
+                    o7 = bridge.Runtime.cast(o7, api.I2.AppsOperatingThroughOutboundProxyViewModel$d.class);
+                    i7 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o7).b();
                     if (i7 == 0) { block = 10; continue; }
                 case 12:
                     ((api.java.util.Collection) o4).add(o5);
@@ -109,20 +109,20 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     if (i7 == 0) { block = 16; continue; }
                 case 15:
                     o7 = ((api.java.util.Iterator) o4).next();
-                    o7 = bridge.Runtime.cast(o7, api.I2.l$d.class);
+                    o7 = bridge.Runtime.cast(o7, api.I2.AppsOperatingThroughOutboundProxyViewModel$d.class);
                     o15 = api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$a.$allocate();
-                    o8 = ((api.I2.l$d) o7).a();
-                    o10 = ((api.h.d$d) o8).a();
-                    o8 = ((api.I2.l$d) o7).a();
-                    o11 = ((api.h.d$d) o8).b();
-                    o8 = ((api.I2.l$d) o7).a();
-                    i12 = ((api.h.d$d) o8).c();
-                    i13 = ((api.I2.l$d) o7).c();
-                    o14 = api.C5.a.$allocate();
-                    i7 = ((api.I2.l$d) o7).b();
+                    o8 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o7).a();
+                    o10 = ((api.h.AppsProvider$d) o8).a();
+                    o8 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o7).a();
+                    o11 = ((api.h.AppsProvider$d) o8).b();
+                    o8 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o7).a();
+                    i12 = ((api.h.AppsProvider$d) o8).c();
+                    i13 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o7).c();
+                    o14 = api.C5.Holder.$allocate();
+                    i7 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o7).b();
                     o7 = api.java.lang.Boolean.valueOf(i7);
-                    ((api.C5.a) o14).$init(o7);
-                    o7 = ((api.I2.l$e) o2).c();
+                    ((api.C5.Holder) o14).$init(o7);
+                    o7 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).c();
                     o8 = o15;
                     o9 = o3;
                     o6 = o15;
@@ -136,7 +136,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b$b) o3).$init();
                     o3 = api.f7.q.S0(o5, o3);
                     ((api.java.util.List) o1).addAll(o3);
-                    o3 = ((api.I2.l$e) o2).a();
+                    o3 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).a();
                     o4 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o4).$init();
                     o3 = ((api.java.lang.Iterable) o3).iterator();
@@ -146,8 +146,8 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                 case 18:
                     o5 = ((api.java.util.Iterator) o3).next();
                     o6 = o5;
-                    o6 = bridge.Runtime.cast(o6, api.I2.l$c.class);
-                    i6 = ((api.I2.l$c) o6).b();
+                    o6 = bridge.Runtime.cast(o6, api.I2.AppsOperatingThroughOutboundProxyViewModel$c.class);
+                    i6 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$c) o6).b();
                     i6 = i6 ^ 1;
                     if (i6 == 0) { block = 17; continue; }
                 case 19:
@@ -165,8 +165,8 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     if (i6 == 0) { block = 23; continue; }
                 case 22:
                     o6 = ((api.java.util.Iterator) o4).next();
-                    o6 = bridge.Runtime.cast(o6, api.I2.l$c.class);
-                    o7 = ((api.I2.l$e) o2).c();
+                    o6 = bridge.Runtime.cast(o6, api.I2.AppsOperatingThroughOutboundProxyViewModel$c.class);
+                    o7 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).c();
                     o6 = api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment.C(o3, o6, o7);
                     ((api.java.util.Collection) o5).add(o6);
                     block = 21; continue;
@@ -175,7 +175,7 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$i$b$c) o3).$init();
                     o3 = api.f7.q.S0(o5, o3);
                     ((api.java.util.List) o1).addAll(o3);
-                    o3 = ((api.I2.l$e) o2).b();
+                    o3 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).b();
                     o4 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o4).$init();
                     o3 = ((api.java.lang.Iterable) o3).iterator();
@@ -185,8 +185,8 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                 case 25:
                     o5 = ((api.java.util.Iterator) o3).next();
                     o6 = o5;
-                    o6 = bridge.Runtime.cast(o6, api.I2.l$d.class);
-                    i6 = ((api.I2.l$d) o6).b();
+                    o6 = bridge.Runtime.cast(o6, api.I2.AppsOperatingThroughOutboundProxyViewModel$d.class);
+                    i6 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o6).b();
                     i6 = i6 ^ 1;
                     if (i6 == 0) { block = 24; continue; }
                 case 26:
@@ -204,20 +204,20 @@ public final class AppsOperatingThroughOutboundProxyFragment$i$b {
                     if (i6 == 0) { block = 30; continue; }
                 case 29:
                     o6 = ((api.java.util.Iterator) o4).next();
-                    o6 = bridge.Runtime.cast(o6, api.I2.l$d.class);
+                    o6 = bridge.Runtime.cast(o6, api.I2.AppsOperatingThroughOutboundProxyViewModel$d.class);
                     o15 = api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$a.$allocate();
-                    o7 = ((api.I2.l$d) o6).a();
-                    o9 = ((api.h.d$d) o7).a();
-                    o7 = ((api.I2.l$d) o6).a();
-                    o10 = ((api.h.d$d) o7).b();
-                    o7 = ((api.I2.l$d) o6).a();
-                    i11 = ((api.h.d$d) o7).c();
-                    i12 = ((api.I2.l$d) o6).c();
-                    o13 = api.C5.a.$allocate();
-                    i6 = ((api.I2.l$d) o6).b();
+                    o7 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o6).a();
+                    o9 = ((api.h.AppsProvider$d) o7).a();
+                    o7 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o6).a();
+                    o10 = ((api.h.AppsProvider$d) o7).b();
+                    o7 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o6).a();
+                    i11 = ((api.h.AppsProvider$d) o7).c();
+                    i12 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o6).c();
+                    o13 = api.C5.Holder.$allocate();
+                    i6 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$d) o6).b();
                     o6 = api.java.lang.Boolean.valueOf(i6);
-                    ((api.C5.a) o13).$init(o6);
-                    o14 = ((api.I2.l$e) o2).c();
+                    ((api.C5.Holder) o13).$init(o6);
+                    o14 = ((api.I2.AppsOperatingThroughOutboundProxyViewModel$e) o2).c();
                     o7 = o15;
                     o8 = o3;
                     ((api.com.adguard.android.ui.fragment.preferences.network.proxy.AppsOperatingThroughOutboundProxyFragment$a) o7).$init(o8, o9, o10, i11, i12, o13, o14);

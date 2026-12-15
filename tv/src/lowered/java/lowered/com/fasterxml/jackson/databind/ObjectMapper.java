@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.ObjectMapper */
+/** ObjectMapper.java (com.fasterxml.jackson.databind.ObjectMapper) */
 public final class ObjectMapper {
     /** Lcom/fasterxml/jackson/databind/AnnotationIntrospector; */
     public static Object DEFAULT_ANNOTATION_INTROSPECTOR;

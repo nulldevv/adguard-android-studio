@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.SavedStateHandle */
+/** SavedStateHandle.kt (androidx.lifecycle.SavedStateHandle) */
 public final class SavedStateHandle {
     /** [Ljava/lang/Class; */
     public static Object[] ACCEPTABLE_CLASSES;
@@ -85,10 +85,10 @@ public final class SavedStateHandle {
     }
 
     /** <init>(Ljava/util/Map;)V */
-    public static void initialize$2(Object self, Object arg1) throws Throwable {
+    public static void initialize$2(Object self, Object initialState) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "initialState";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(initialState, o0);
         ((api.java.lang.Object) self).$init();
         o0 = api.java.util.LinkedHashMap.$allocate();
         ((api.java.util.LinkedHashMap) o0).$init();
@@ -105,7 +105,7 @@ public final class SavedStateHandle {
         o1 = api.androidx.lifecycle.h.$allocate();
         ((api.androidx.lifecycle.h) o1).$init(self);
         ((api.androidx.lifecycle.SavedStateHandle) self).savedStateProvider = o1;
-        ((api.java.util.Map) o0).putAll(arg1);
+        ((api.java.util.Map) o0).putAll(initialState);
         return;
     }
 
@@ -143,7 +143,7 @@ public final class SavedStateHandle {
     }
 
     /** getLiveDataInternal(Ljava/lang/String;ZLjava/lang/Object;)Landroidx/lifecycle/MutableLiveData; */
-    public static Object getLiveDataInternal(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static Object getLiveDataInternal(Object self, Object key, int hasInitialValue, Object initialValue) throws Throwable {
         Object o0 = null, oA2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -151,7 +151,7 @@ public final class SavedStateHandle {
             switch (block) {
                 case 0:
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) self).liveDatas;
-                    o0 = ((api.java.util.Map) o0).get(arg1);
+                    o0 = ((api.java.util.Map) o0).get(key);
                     i1 = (o0 instanceof api.androidx.lifecycle.MutableLiveData ? 1 : 0);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
@@ -166,28 +166,28 @@ public final class SavedStateHandle {
                     return o0;
                 case 5:
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    i0 = ((api.java.util.Map) o0).containsKey(arg1);
+                    i0 = ((api.java.util.Map) o0).containsKey(key);
                     if (i0 == 0) { block = 7; continue; }
                 case 6:
                     oA2 = api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData.$allocate();
-                    arg3 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    arg3 = ((api.java.util.Map) arg3).get(arg1);
-                    ((api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData) oA2).$init(self, arg1, arg3);
+                    initialValue = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
+                    initialValue = ((api.java.util.Map) initialValue).get(key);
+                    ((api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData) oA2).$init(self, key, initialValue);
                     block = 10; continue;
                 case 7:
-                    if (arg2 == 0) { block = 9; continue; }
+                    if (hasInitialValue == 0) { block = 9; continue; }
                 case 8:
                     oA2 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    ((api.java.util.Map) oA2).put(arg1, arg3);
+                    ((api.java.util.Map) oA2).put(key, initialValue);
                     oA2 = api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData.$allocate();
-                    ((api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData) oA2).$init(self, arg1, arg3);
+                    ((api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData) oA2).$init(self, key, initialValue);
                     block = 10; continue;
                 case 9:
                     oA2 = api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData.$allocate();
-                    ((api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData) oA2).$init(self, arg1);
+                    ((api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData) oA2).$init(self, key);
                 case 10:
-                    arg3 = ((api.androidx.lifecycle.SavedStateHandle) self).liveDatas;
-                    ((api.java.util.Map) arg3).put(arg1, oA2);
+                    initialValue = ((api.androidx.lifecycle.SavedStateHandle) self).liveDatas;
+                    ((api.java.util.Map) initialValue).put(key, oA2);
                     return oA2;
             }
         }
@@ -202,7 +202,7 @@ public final class SavedStateHandle {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) arg1).savedStateProviders;
                     o0 = api.n6.L.u(o0);
                     o0 = ((api.java.util.Map) o0).entrySet();
@@ -243,10 +243,10 @@ public final class SavedStateHandle {
                     block = 4; continue;
                 case 6:
                     arg1 = "keys";
-                    arg1 = api.m6.t.a(arg1, o1);
+                    arg1 = api.m6.Tuples$t.a(arg1, o1);
                     o0 = "values";
-                    o0 = api.m6.t.a(o0, o2);
-                    arg1 = new api.m6.n[] {(api.m6.n) arg1, (api.m6.n) o0};
+                    o0 = api.m6.Tuples$t.a(o0, o2);
+                    arg1 = new api.m6.Tuples$n[] {(api.m6.Tuples$n) arg1, (api.m6.Tuples$n) o0};
                     arg1 = api.androidx.core.os.BundleKt.bundleOf(arg1);
                     return arg1;
             }
@@ -254,28 +254,28 @@ public final class SavedStateHandle {
     }
 
     /** clearSavedStateProvider(Ljava/lang/String;)V */
-    public static void clearSavedStateProvider(Object self, Object arg1) throws Throwable {
+    public static void clearSavedStateProvider(Object self, Object key) throws Throwable {
         Object o0 = null;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         o0 = ((api.androidx.lifecycle.SavedStateHandle) self).savedStateProviders;
-        ((api.java.util.Map) o0).remove(arg1);
+        ((api.java.util.Map) o0).remove(key);
         return;
     }
 
     /** contains(Ljava/lang/String;)Z */
-    public static int contains(Object self, Object arg1) throws Throwable {
+    public static int contains(Object self, Object key) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         o0 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-        iA1 = ((api.java.util.Map) o0).containsKey(arg1);
+        iA1 = ((api.java.util.Map) o0).containsKey(key);
         return iA1;
     }
 
     /** get(Ljava/lang/String;)Ljava/lang/Object; */
-    public static Object get(Object self, Object arg1) throws Throwable {
+    public static Object get(Object self, Object key) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         Throwable caughtError = null;
@@ -284,11 +284,11 @@ public final class SavedStateHandle {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
                 case 1:
                     try {
                         o0 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                        arg1 = ((api.java.util.Map) o0).get(arg1);
+                        key = ((api.java.util.Map) o0).get(key);
                     } catch (caught.api.java.lang.ClassCastException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -296,44 +296,44 @@ public final class SavedStateHandle {
                 case 2:
                     block = 4; continue;
                 case 3:
-                    ((api.androidx.lifecycle.SavedStateHandle) self).remove(arg1);
+                    ((api.androidx.lifecycle.SavedStateHandle) self).remove(key);
                     iA1 = 0;
-                    arg1 = null;
+                    key = null;
                 case 4:
-                    return arg1;
+                    return key;
             }
         }
     }
 
     /** getLiveData(Ljava/lang/String;)Landroidx/lifecycle/MutableLiveData; */
-    public static Object getLiveData(Object self, Object arg1) throws Throwable {
+    public static Object getLiveData(Object self, Object key) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         i0 = 0;
         o0 = null;
         i1 = 0;
         o1 = null;
-        arg1 = ((api.androidx.lifecycle.SavedStateHandle) self).getLiveDataInternal(arg1, i0, o1);
+        key = ((api.androidx.lifecycle.SavedStateHandle) self).getLiveDataInternal(key, i0, o1);
         o0 = "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<T of androidx.lifecycle.SavedStateHandle.getLiveData>";
-        api.kotlin.jvm.internal.p.d(arg1, o0);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.d(key, o0);
+        return key;
     }
 
     /** getLiveData(Ljava/lang/String;Ljava/lang/Object;)Landroidx/lifecycle/MutableLiveData; */
-    public static Object getLiveData$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object getLiveData2(Object self, Object key, Object initialValue) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         i0 = 1;
-        arg1 = ((api.androidx.lifecycle.SavedStateHandle) self).getLiveDataInternal(arg1, i0, arg2);
-        return arg1;
+        key = ((api.androidx.lifecycle.SavedStateHandle) self).getLiveDataInternal(key, i0, initialValue);
+        return key;
     }
 
     /** getStateFlow(Ljava/lang/String;Ljava/lang/Object;)La8/w; */
-    public static Object getStateFlow(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object getStateFlow(Object self, Object key, Object initialValue) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         int block = 0;
@@ -341,30 +341,30 @@ public final class SavedStateHandle {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) self).flows;
-                    o1 = ((api.java.util.Map) o0).get(arg1);
+                    o1 = ((api.java.util.Map) o0).get(key);
                     if (o1 != null) { block = 4; continue; }
                 case 1:
                     o1 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    i1 = ((api.java.util.Map) o1).containsKey(arg1);
+                    i1 = ((api.java.util.Map) o1).containsKey(key);
                     if (i1 != 0) { block = 3; continue; }
                 case 2:
                     o1 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    ((api.java.util.Map) o1).put(arg1, arg2);
+                    ((api.java.util.Map) o1).put(key, initialValue);
                 case 3:
-                    arg2 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    arg2 = ((api.java.util.Map) arg2).get(arg1);
-                    o1 = api.a8.y.a(arg2);
-                    arg2 = ((api.androidx.lifecycle.SavedStateHandle) self).flows;
-                    ((api.java.util.Map) arg2).put(arg1, o1);
-                    ((api.java.util.Map) o0).put(arg1, o1);
+                    initialValue = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
+                    initialValue = ((api.java.util.Map) initialValue).get(key);
+                    o1 = api.a8.StateFlow$y.a(initialValue);
+                    initialValue = ((api.androidx.lifecycle.SavedStateHandle) self).flows;
+                    ((api.java.util.Map) initialValue).put(key, o1);
+                    ((api.java.util.Map) o0).put(key, o1);
                 case 4:
-                    o1 = bridge.Runtime.cast(o1, api.a8.o.class);
-                    arg1 = api.a8.g.b(o1);
-                    arg2 = "null cannot be cast to non-null type kotlinx.coroutines.flow.StateFlow<T of androidx.lifecycle.SavedStateHandle.getStateFlow>";
-                    api.kotlin.jvm.internal.p.d(arg1, arg2);
-                    return arg1;
+                    o1 = bridge.Runtime.cast(o1, api.a8.StateFlow$o.class);
+                    key = api.a8.g.b(o1);
+                    initialValue = "null cannot be cast to non-null type kotlinx.coroutines.flow.StateFlow<T of androidx.lifecycle.SavedStateHandle.getStateFlow>";
+                    api.kotlin.jvm.internal.Intrinsics.d(key, initialValue);
+                    return key;
             }
         }
     }
@@ -384,25 +384,25 @@ public final class SavedStateHandle {
     }
 
     /** remove(Ljava/lang/String;)Ljava/lang/Object; */
-    public static Object remove(Object self, Object arg1) throws Throwable {
+    public static Object remove(Object self, Object key) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    o0 = ((api.java.util.Map) o0).remove(arg1);
+                    o0 = ((api.java.util.Map) o0).remove(key);
                     o1 = ((api.androidx.lifecycle.SavedStateHandle) self).liveDatas;
-                    o1 = ((api.java.util.Map) o1).remove(arg1);
+                    o1 = ((api.java.util.Map) o1).remove(key);
                     o1 = bridge.Runtime.cast(o1, api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData.class);
                     if (o1 == null) { block = 2; continue; }
                 case 1:
                     ((api.androidx.lifecycle.SavedStateHandle$SavingStateLiveData) o1).detach();
                 case 2:
                     o1 = ((api.androidx.lifecycle.SavedStateHandle) self).flows;
-                    ((api.java.util.Map) o1).remove(arg1);
+                    ((api.java.util.Map) o1).remove(key);
                     return o0;
             }
         }
@@ -416,7 +416,7 @@ public final class SavedStateHandle {
     }
 
     /** set(Ljava/lang/String;Ljava/lang/Object;)V */
-    public static void set(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void set(Object self, Object key, Object arg2) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -424,13 +424,13 @@ public final class SavedStateHandle {
             switch (block) {
                 case 0:
                     o0 = "key";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(key, o0);
                     o0 = api.androidx.lifecycle.SavedStateHandle.Companion;
                     i0 = ((api.androidx.lifecycle.SavedStateHandle$Companion) o0).validateValue(arg2);
                     if (i0 == 0) { block = 11; continue; }
                 case 1:
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) self).liveDatas;
-                    o0 = ((api.java.util.Map) o0).get(arg1);
+                    o0 = ((api.java.util.Map) o0).get(key);
                     i1 = (o0 instanceof api.androidx.lifecycle.MutableLiveData ? 1 : 0);
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
@@ -446,45 +446,45 @@ public final class SavedStateHandle {
                     block = 7; continue;
                 case 6:
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) self).regular;
-                    ((api.java.util.Map) o0).put(arg1, arg2);
+                    ((api.java.util.Map) o0).put(key, arg2);
                 case 7:
                     o0 = ((api.androidx.lifecycle.SavedStateHandle) self).flows;
-                    arg1 = ((api.java.util.Map) o0).get(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.a8.o.class);
-                    if (arg1 != null) { block = 9; continue; }
+                    key = ((api.java.util.Map) o0).get(key);
+                    key = bridge.Runtime.cast(key, api.a8.StateFlow$o.class);
+                    if (key != null) { block = 9; continue; }
                 case 8:
                     block = 10; continue;
                 case 9:
-                    ((api.a8.o) arg1).setValue(arg2);
+                    ((api.a8.StateFlow$o) key).setValue(arg2);
                 case 10:
                     return;
                 case 11:
-                    arg1 = api.java.lang.IllegalArgumentException.$allocate();
+                    key = api.java.lang.IllegalArgumentException.$allocate();
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "Can\'t put value with type ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    api.kotlin.jvm.internal.p.c(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.c(arg2);
                     arg2 = ((api.java.lang.Object) arg2).$getClass();
                     ((api.java.lang.StringBuilder) o0).append$2(arg2);
                     arg2 = " into saved state";
                     ((api.java.lang.StringBuilder) o0).append(arg2);
                     arg2 = ((api.java.lang.StringBuilder) o0).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalArgumentException) key).$init(arg2);
+                    throw (Throwable) key;
             }
         }
     }
 
     /** setSavedStateProvider(Ljava/lang/String;Landroidx/savedstate/SavedStateRegistry$SavedStateProvider;)V */
-    public static void setSavedStateProvider(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void setSavedStateProvider(Object self, Object key, Object provider) throws Throwable {
         Object o0 = null;
         o0 = "key";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(key, o0);
         o0 = "provider";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(provider, o0);
         o0 = ((api.androidx.lifecycle.SavedStateHandle) self).savedStateProviders;
-        ((api.java.util.Map) o0).put(arg1, arg2);
+        ((api.java.util.Map) o0).put(key, provider);
         return;
     }
 }

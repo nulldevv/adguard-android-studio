@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ComponentActivity */
+/** ComponentActivity.kt (androidx.core.app.ComponentActivity) */
 public final class ComponentActivity {
     /** Landroidx/collection/SimpleArrayMap; */
     public Object extraDataMap;
@@ -31,7 +31,7 @@ public final class ComponentActivity {
     }
 
     /** shouldSkipDump([Ljava/lang/String;)Z */
-    public static int shouldSkipDump(Object self, Object arg1) throws Throwable {
+    public static int shouldSkipDump(Object self, Object args) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -40,15 +40,15 @@ public final class ComponentActivity {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 == null) { block = 24; continue; }
+                    if (args == null) { block = 24; continue; }
                 case 1:
-                    i1 = java.lang.reflect.Array.getLength(arg1);
+                    i1 = java.lang.reflect.Array.getLength(args);
                     if (i1 != 0) { block = 3; continue; }
                 case 2:
                     block = 24; continue;
                 case 3:
-                    arg1 = ((Object[]) arg1)[i0];
-                    i1 = ((api.java.lang.String) arg1).$hashCode();
+                    args = ((Object[]) args)[i0];
+                    i1 = ((api.java.lang.String) args).$hashCode();
                     i2 = 1;
                     switch (i1) {
                         case -645125871: block = 20; continue;
@@ -61,7 +61,7 @@ public final class ComponentActivity {
                     block = 24; continue;
                 case 5:
                     o1 = "--autofill";
-                    iA1 = ((api.java.lang.String) arg1).$equals(o1);
+                    iA1 = ((api.java.lang.String) args).$equals(o1);
                     if (iA1 != 0) { block = 7; continue; }
                 case 6:
                     block = 24; continue;
@@ -69,7 +69,7 @@ public final class ComponentActivity {
                     return i2;
                 case 8:
                     o1 = "--contentcapture";
-                    iA1 = ((api.java.lang.String) arg1).$equals(o1);
+                    iA1 = ((api.java.lang.String) args).$equals(o1);
                     if (iA1 != 0) { block = 10; continue; }
                 case 9:
                     block = 24; continue;
@@ -83,13 +83,13 @@ public final class ComponentActivity {
                     return i0;
                 case 13:
                     o1 = "--list-dumpables";
-                    iA1 = ((api.java.lang.String) arg1).$equals(o1);
+                    iA1 = ((api.java.lang.String) args).$equals(o1);
                     if (iA1 != 0) { block = 17; continue; }
                 case 14:
                     block = 24; continue;
                 case 15:
                     o1 = "--dump-dumpable";
-                    iA1 = ((api.java.lang.String) arg1).$equals(o1);
+                    iA1 = ((api.java.lang.String) args).$equals(o1);
                     if (iA1 != 0) { block = 17; continue; }
                 case 16:
                     block = 24; continue;
@@ -103,7 +103,7 @@ public final class ComponentActivity {
                     return i0;
                 case 20:
                     o1 = "--translation";
-                    iA1 = ((api.java.lang.String) arg1).$equals(o1);
+                    iA1 = ((api.java.lang.String) args).$equals(o1);
                     if (iA1 != 0) { block = 22; continue; }
                 case 21:
                     block = 24; continue;
@@ -120,7 +120,7 @@ public final class ComponentActivity {
     }
 
     /** dispatchKeyEvent(Landroid/view/KeyEvent;)Z */
-    public static int dispatchKeyEvent(Object self, Object arg1) throws Throwable {
+    public static int dispatchKeyEvent(Object self, Object event) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         int block = 0;
@@ -128,18 +128,18 @@ public final class ComponentActivity {
             switch (block) {
                 case 0:
                     o0 = "event";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(event, o0);
                     o0 = ((api.android.app.Activity) self).getWindow();
                     o0 = ((api.android.view.Window) o0).getDecorView();
                     o1 = "window.decorView";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    i1 = api.androidx.core.view.KeyEventDispatcher.dispatchBeforeHierarchy(o0, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    i1 = api.androidx.core.view.KeyEventDispatcher.dispatchBeforeHierarchy(o0, event);
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     block = 3; continue;
                 case 2:
-                    iA1 = api.androidx.core.view.KeyEventDispatcher.dispatchKeyEvent(self, o0, self, arg1);
+                    iA1 = api.androidx.core.view.KeyEventDispatcher.dispatchKeyEvent(self, o0, self, event);
                 case 3:
                     return iA1;
             }
@@ -147,7 +147,7 @@ public final class ComponentActivity {
     }
 
     /** dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z */
-    public static int dispatchKeyShortcutEvent(Object self, Object arg1) throws Throwable {
+    public static int dispatchKeyShortcutEvent(Object self, Object event) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -155,18 +155,18 @@ public final class ComponentActivity {
             switch (block) {
                 case 0:
                     o0 = "event";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(event, o0);
                     o0 = ((api.android.app.Activity) self).getWindow();
                     o0 = ((api.android.view.Window) o0).getDecorView();
                     o1 = "window.decorView";
-                    api.kotlin.jvm.internal.p.e(o0, o1);
-                    i0 = api.androidx.core.view.KeyEventDispatcher.dispatchBeforeHierarchy(o0, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+                    i0 = api.androidx.core.view.KeyEventDispatcher.dispatchBeforeHierarchy(o0, event);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     block = 3; continue;
                 case 2:
-                    iA1 = ((api.android.app.Activity) self).$parent$dispatchKeyShortcutEvent(arg1);
+                    iA1 = ((api.android.app.Activity) self).$parent$dispatchKeyShortcutEvent(event);
                 case 3:
                     return iA1;
             }
@@ -174,14 +174,14 @@ public final class ComponentActivity {
     }
 
     /** getExtraData(Ljava/lang/Class;)Landroidx/core/app/ComponentActivity$ExtraData; */
-    public static Object getExtraData(Object self, Object arg1) throws Throwable {
+    public static Object getExtraData(Object self, Object extraDataClass) throws Throwable {
         Object o0 = null;
         o0 = "extraDataClass";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(extraDataClass, o0);
         o0 = ((api.androidx.core.app.ComponentActivity) self).extraDataMap;
-        arg1 = ((api.androidx.collection.SimpleArrayMap) o0).get(arg1);
-        arg1 = bridge.Runtime.cast(arg1, api.androidx.core.app.ComponentActivity$ExtraData.class);
-        return arg1;
+        extraDataClass = ((api.androidx.collection.SimpleArrayMap) o0).get(extraDataClass);
+        extraDataClass = bridge.Runtime.cast(extraDataClass, api.androidx.core.app.ComponentActivity$ExtraData.class);
+        return extraDataClass;
     }
 
     /** getLifecycle()Landroidx/lifecycle/Lifecycle; */
@@ -192,51 +192,51 @@ public final class ComponentActivity {
     }
 
     /** onCreate(Landroid/os/Bundle;)V */
-    public static void onCreate(Object self, Object arg1) throws Throwable {
-        ((api.android.app.Activity) self).$parent$onCreate(arg1);
-        arg1 = api.androidx.lifecycle.ReportFragment.Companion;
-        ((api.androidx.lifecycle.ReportFragment$Companion) arg1).injectIfNeededIn(self);
+    public static void onCreate(Object self, Object savedInstanceState) throws Throwable {
+        ((api.android.app.Activity) self).$parent$onCreate(savedInstanceState);
+        savedInstanceState = api.androidx.lifecycle.ReportFragment.Companion;
+        ((api.androidx.lifecycle.ReportFragment$Companion) savedInstanceState).injectIfNeededIn(self);
         return;
     }
 
     /** onSaveInstanceState(Landroid/os/Bundle;)V */
-    public static void onSaveInstanceState(Object self, Object arg1) throws Throwable {
+    public static void onSaveInstanceState(Object self, Object outState) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "outState";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(outState, o0);
         o0 = ((api.androidx.core.app.ComponentActivity) self).lifecycleRegistry;
         o1 = api.androidx.lifecycle.Lifecycle$State.CREATED;
         ((api.androidx.lifecycle.LifecycleRegistry) o0).setCurrentState(o1);
-        ((api.android.app.Activity) self).$parent$onSaveInstanceState(arg1);
+        ((api.android.app.Activity) self).$parent$onSaveInstanceState(outState);
         return;
     }
 
     /** putExtraData(Landroidx/core/app/ComponentActivity$ExtraData;)V */
-    public static void putExtraData(Object self, Object arg1) throws Throwable {
+    public static void putExtraData(Object self, Object extraData) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "extraData";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(extraData, o0);
         o0 = ((api.androidx.core.app.ComponentActivity) self).extraDataMap;
-        o1 = ((api.java.lang.Object) arg1).$getClass();
-        ((api.androidx.collection.SimpleArrayMap) o0).put(o1, arg1);
+        o1 = ((api.java.lang.Object) extraData).$getClass();
+        ((api.androidx.collection.SimpleArrayMap) o0).put(o1, extraData);
         return;
     }
 
     /** shouldDumpInternalState([Ljava/lang/String;)Z */
-    public static int shouldDumpInternalState(Object self, Object arg1) throws Throwable {
+    public static int shouldDumpInternalState(Object self, Object args) throws Throwable {
         int iA1 = 0;
-        iA1 = ((api.androidx.core.app.ComponentActivity) self).shouldSkipDump(arg1);
+        iA1 = ((api.androidx.core.app.ComponentActivity) self).shouldSkipDump(args);
         iA1 = iA1 ^ 1;
         return iA1;
     }
 
     /** superDispatchKeyEvent(Landroid/view/KeyEvent;)Z */
-    public static int superDispatchKeyEvent(Object self, Object arg1) throws Throwable {
+    public static int superDispatchKeyEvent(Object self, Object event) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "event";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        iA1 = ((api.android.app.Activity) self).$parent$dispatchKeyEvent(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(event, o0);
+        iA1 = ((api.android.app.Activity) self).$parent$dispatchKeyEvent(event);
         return iA1;
     }
 }

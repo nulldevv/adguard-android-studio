@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory$Companion */
+/** ViewModelProvider.kt (androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory$Companion) */
 public final class ViewModelProvider$AndroidViewModelFactory$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class ViewModelProvider$AndroidViewModelFactory$Companion {
     }
 
     /** defaultFactory$lifecycle_viewmodel_release(Landroidx/lifecycle/ViewModelStoreOwner;)Landroidx/lifecycle/ViewModelProvider$Factory; */
-    public static Object defaultFactory$lifecycle_viewmodel_release(Object self, Object arg1) throws Throwable {
+    public static Object defaultFactory(Object self, Object owner) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -24,41 +24,41 @@ public final class ViewModelProvider$AndroidViewModelFactory$Companion {
             switch (block) {
                 case 0:
                     o0 = "owner";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.androidx.lifecycle.HasDefaultViewModelProviderFactory ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(owner, o0);
+                    i0 = (owner instanceof api.androidx.lifecycle.HasDefaultViewModelProviderFactory ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.lifecycle.HasDefaultViewModelProviderFactory.class);
-                    arg1 = ((api.androidx.lifecycle.HasDefaultViewModelProviderFactory) arg1).getDefaultViewModelProviderFactory();
+                    owner = bridge.Runtime.cast(owner, api.androidx.lifecycle.HasDefaultViewModelProviderFactory.class);
+                    owner = ((api.androidx.lifecycle.HasDefaultViewModelProviderFactory) owner).getDefaultViewModelProviderFactory();
                     block = 3; continue;
                 case 2:
-                    arg1 = api.androidx.lifecycle.ViewModelProvider$NewInstanceFactory.Companion;
-                    arg1 = ((api.androidx.lifecycle.ViewModelProvider$NewInstanceFactory$Companion) arg1).getInstance();
+                    owner = api.androidx.lifecycle.ViewModelProvider$NewInstanceFactory.Companion;
+                    owner = ((api.androidx.lifecycle.ViewModelProvider$NewInstanceFactory$Companion) owner).getInstance();
                 case 3:
-                    return arg1;
+                    return owner;
             }
         }
     }
 
     /** getInstance(Landroid/app/Application;)Landroidx/lifecycle/ViewModelProvider$AndroidViewModelFactory; */
-    public static Object getInstance(Object self, Object arg1) throws Throwable {
+    public static Object getInstance(Object self, Object application) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "application";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(application, o0);
                     o0 = api.androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory.access$getSInstance$cp();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory.$allocate();
-                    ((api.androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory) o0).$init(arg1);
+                    ((api.androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory) o0).$init(application);
                     api.androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory.access$setSInstance$cp(o0);
                 case 2:
-                    arg1 = api.androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory.access$getSInstance$cp();
-                    api.kotlin.jvm.internal.p.c(arg1);
-                    return arg1;
+                    application = api.androidx.lifecycle.ViewModelProvider$AndroidViewModelFactory.access$getSInstance$cp();
+                    api.kotlin.jvm.internal.Intrinsics.c(application);
+                    return application;
             }
         }
     }

@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentManagerViewModel */
+/** FragmentManagerViewModel.java (androidx.fragment.app.FragmentManagerViewModel) */
 public final class FragmentManagerViewModel {
     /** Landroidx/lifecycle/ViewModelProvider$Factory; */
     public static Object FACTORY;

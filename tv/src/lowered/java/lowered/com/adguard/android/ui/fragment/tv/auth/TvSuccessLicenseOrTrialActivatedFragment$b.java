@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.auth;
 
-/** com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b */
+/** TvSuccessLicenseOrTrialActivatedFragment.kt (com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) */
 public final class TvSuccessLicenseOrTrialActivatedFragment$b {
     /** Landroid/widget/TextView; */
     public Object e;
@@ -25,7 +25,7 @@ public final class TvSuccessLicenseOrTrialActivatedFragment$b {
         ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).l = arg5;
         ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).m = arg6;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -38,8 +38,8 @@ public final class TvSuccessLicenseOrTrialActivatedFragment$b {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.b2.E$b$a ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    i0 = (arg1 instanceof api.b2.TvSuccessLicenseOrTrialActivatedViewModel$b$a ? 1 : 0);
                     i1 = 1;
                     o2 = "$buyLicenseButton";
                     i3 = 0;
@@ -57,20 +57,20 @@ public final class TvSuccessLicenseOrTrialActivatedFragment$b {
                     o10 = null;
                     i8 = 0;
                     o8 = null;
-                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.f.f(o5, i6, o7, o8, i9, o10);
+                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.f(o5, i6, o7, o8, i9, o10);
                     ((api.android.widget.TextView) arg1).setText(o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).j;
                     o5 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).i;
                     i6 = api.e.j.j4;
                     o7 = new api.java.lang.Object[i4];
-                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.f.f(o5, i6, o7, o8, i9, o10);
+                    o0 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.f(o5, i6, o7, o8, i9, o10);
                     ((api.android.widget.TextView) arg1).setText(o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).k;
-                    api.kotlin.jvm.internal.p.e(arg1, o2);
-                    api.T3.p.b(arg1, i4, i1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o2);
+                    api.T3.VisibilityExtensions.b(arg1, i4, i1, o3);
                     block = 11; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.b2.E$b$b ? 1 : 0);
+                    i0 = (arg1 instanceof api.b2.TvSuccessLicenseOrTrialActivatedViewModel$b$b ? 1 : 0);
                     if (i0 == 0) { block = 9; continue; }
                 case 3:
                     o0 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).e;
@@ -82,19 +82,19 @@ public final class TvSuccessLicenseOrTrialActivatedFragment$b {
                     o10 = null;
                     i8 = 0;
                     o8 = null;
-                    o5 = api.com.adguard.mobile.multikit.common.ui.extension.f.f(o5, i6, o7, o8, i9, o10);
+                    o5 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.f(o5, i6, o7, o8, i9, o10);
                     ((api.android.widget.TextView) o0).setText(o5);
                     o0 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).j;
-                    arg1 = bridge.Runtime.cast(arg1, api.b2.E$b$b.class);
-                    o5 = ((api.b2.E$b$b) arg1).a();
+                    arg1 = bridge.Runtime.cast(arg1, api.b2.TvSuccessLicenseOrTrialActivatedViewModel$b$b.class);
+                    o5 = ((api.b2.TvSuccessLicenseOrTrialActivatedViewModel$b$b) arg1).a();
                     if (o5 == null) { block = 7; continue; }
                 case 4:
                     o5 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).j;
                     o5 = ((api.android.view.View) o5).getContext();
                     o6 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.e(o5, o6);
+                    api.kotlin.jvm.internal.Intrinsics.e(o5, o6);
                     i6 = api.e.j.k4;
-                    arg1 = ((api.b2.E$b$b) arg1).a();
+                    arg1 = ((api.b2.TvSuccessLicenseOrTrialActivatedViewModel$b$b) arg1).a();
                     arg1 = new api.java.lang.Object[] {(api.java.lang.Object) arg1};
                     if (i6 != 0) { block = 6; continue; }
                 case 5:
@@ -114,23 +114,23 @@ public final class TvSuccessLicenseOrTrialActivatedFragment$b {
                     o10 = null;
                     i8 = 0;
                     o8 = null;
-                    o3 = api.com.adguard.mobile.multikit.common.ui.extension.f.f(o5, i6, o7, o8, i9, o10);
+                    o3 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.f(o5, i6, o7, o8, i9, o10);
                 case 8:
                     ((api.android.widget.TextView) o0).setText(o3);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).k;
-                    api.kotlin.jvm.internal.p.e(arg1, o2);
-                    api.T3.p.c(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o2);
+                    api.T3.VisibilityExtensions.c(arg1);
                     block = 11; continue;
                 case 9:
-                    iA1 = (arg1 instanceof api.b2.E$b$c ? 1 : 0);
+                    iA1 = (arg1 instanceof api.b2.TvSuccessLicenseOrTrialActivatedViewModel$b$c ? 1 : 0);
                     if (iA1 == 0) { block = 11; continue; }
                 case 10:
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).i;
                     i0 = 3;
-                    api.com.adguard.mobile.multikit.common.ui.extension.f.c(arg1, i4, o3, i0, o3);
+                    api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.c(arg1, i4, o3, i0, o3);
                     return;
                 case 11:
-                    o5 = api.d4.a.a;
+                    o5 = api.d4.Animation.a;
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).l;
                     o6 = new api.android.view.View[] {(api.android.view.View) arg1};
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).m;
@@ -146,7 +146,7 @@ public final class TvSuccessLicenseOrTrialActivatedFragment$b {
                     o7 = null;
                     i9 = 0;
                     o9 = null;
-                    api.d4.a.p(o5, o6, i7, o8, i9, o10, i11, o12);
+                    api.d4.Animation.p(o5, o6, i7, o8, i9, o10, i11, o12);
                     return;
             }
         }
@@ -154,9 +154,9 @@ public final class TvSuccessLicenseOrTrialActivatedFragment$b {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.b2.E$b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.b2.TvSuccessLicenseOrTrialActivatedViewModel$b.class);
         ((api.com.adguard.android.ui.fragment.tv.auth.TvSuccessLicenseOrTrialActivatedFragment$b) self).a(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.browser.browseractions;
 
-/** androidx.browser.browseractions.BrowserServiceFileProvider$1 */
+/** BrowserServiceFileProvider.java (androidx.browser.browseractions.BrowserServiceFileProvider$1) */
 public final class BrowserServiceFileProvider$1 {
     /** Landroid/content/ContentResolver; */
     public Object val$resolver;

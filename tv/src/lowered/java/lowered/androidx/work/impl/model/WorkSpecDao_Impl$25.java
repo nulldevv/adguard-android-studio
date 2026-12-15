@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.WorkSpecDao_Impl$25 */
+/** WorkSpecDao_Impl.java (androidx.work.impl.model.WorkSpecDao_Impl$25) */
 public final class WorkSpecDao_Impl$25 {
     /** Landroidx/work/impl/model/WorkSpecDao_Impl; */
     public Object this$0;
@@ -25,14 +25,14 @@ public final class WorkSpecDao_Impl$25 {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o2 = "db";
                     o3 = "androidx.work.impl.model.WorkSpecDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o2, o3);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o2, o3);
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -111,17 +111,17 @@ public final class WorkSpecDao_Impl$25 {
                     ((api.android.database.Cursor) o1).close();
                     if (o0 == null) { block = 12; continue; }
                 case 11:
-                    o1 = api.io.sentry.P2.OK;
-                    ((api.io.sentry.a0) o0).h(o1);
+                    o1 = api.io.sentry.SpanStatus.OK;
+                    ((api.io.sentry.ISpan) o0).h(o1);
                 case 12:
                     return o2;
                 case 13:
                     if (o0 == null) { block = 15; continue; }
                 case 14:
                     try {
-                        o3 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o3);
-                        ((api.io.sentry.a0) o0).g(o2);
+                        o3 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o3);
+                        ((api.io.sentry.ISpan) o0).g(o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -137,7 +137,7 @@ public final class WorkSpecDao_Impl$25 {
                     ((api.android.database.Cursor) o1).close();
                     if (o0 == null) { block = 18; continue; }
                 case 17:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 18:
                     throw (Throwable) o2;
             }

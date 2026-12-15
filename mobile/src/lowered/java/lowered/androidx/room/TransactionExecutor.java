@@ -1,6 +1,6 @@
 package lowered.androidx.room;
 
-/** androidx.room.TransactionExecutor */
+/** TransactionExecutor.kt (androidx.room.TransactionExecutor) */
 public final class TransactionExecutor {
     /** Ljava/lang/Runnable; */
     public Object active;
@@ -12,18 +12,18 @@ public final class TransactionExecutor {
     public Object tasks;
 
     /** <init>(Ljava/util/concurrent/Executor;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object executor) throws Throwable {
         Object o0 = null;
         o0 = "executor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(executor, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.TransactionExecutor) self).executor = arg1;
-        arg1 = api.java.util.ArrayDeque.$allocate();
-        ((api.java.util.ArrayDeque) arg1).$init();
-        ((api.androidx.room.TransactionExecutor) self).tasks = arg1;
-        arg1 = api.java.lang.Object.$allocate();
-        ((api.java.lang.Object) arg1).$init();
-        ((api.androidx.room.TransactionExecutor) self).syncLock = arg1;
+        ((api.androidx.room.TransactionExecutor) self).executor = executor;
+        executor = api.java.util.ArrayDeque.$allocate();
+        ((api.java.util.ArrayDeque) executor).$init();
+        ((api.androidx.room.TransactionExecutor) self).tasks = executor;
+        executor = api.java.lang.Object.$allocate();
+        ((api.java.lang.Object) executor).$init();
+        ((api.androidx.room.TransactionExecutor) self).syncLock = executor;
         return;
     }
 
@@ -42,9 +42,9 @@ public final class TransactionExecutor {
             switch (block) {
                 case 0:
                     o0 = "$command";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                 case 1:
                     try {
                         ((api.java.lang.Runnable) arg1).run();
@@ -64,7 +64,7 @@ public final class TransactionExecutor {
     }
 
     /** execute(Ljava/lang/Runnable;)V */
-    public static void execute(Object self, Object arg1) throws Throwable {
+    public static void execute(Object self, Object command) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -72,17 +72,17 @@ public final class TransactionExecutor {
             switch (block) {
                 case 0:
                     o0 = "command";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(command, o0);
                     o0 = ((api.androidx.room.TransactionExecutor) self).syncLock;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = ((api.androidx.room.TransactionExecutor) self).tasks;
                         o2 = api.androidx.room.z.$allocate();
-                        ((api.androidx.room.z) o2).$init(arg1, self);
+                        ((api.androidx.room.z) o2).$init(command, self);
                         ((api.java.util.ArrayDeque) o1).offer(o2);
-                        arg1 = ((api.androidx.room.TransactionExecutor) self).active;
-                        if (arg1 != null) { block = 4; continue; }
+                        command = ((api.androidx.room.TransactionExecutor) self).active;
+                        if (command != null) { block = 4; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -97,7 +97,7 @@ public final class TransactionExecutor {
                     }
                 case 3:
                     try {
-                        arg1 = caughtError;
+                        command = caughtError;
                         block = 6; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -105,7 +105,7 @@ public final class TransactionExecutor {
                     }
                 case 4:
                     try {
-                        arg1 = api.e7.E.a;
+                        command = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -115,7 +115,7 @@ public final class TransactionExecutor {
                     return;
                 case 6:
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) command;
             }
         }
     }
@@ -161,7 +161,7 @@ public final class TransactionExecutor {
                     }
                 case 4:
                     try {
-                        o1 = api.e7.E.a;
+                        o1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;

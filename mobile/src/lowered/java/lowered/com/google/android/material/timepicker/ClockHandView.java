@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.ClockHandView */
+/** ClockHandView.java (com.google.android.material.timepicker.ClockHandView) */
 public final class ClockHandView {
     public static final int DEFAULT_ANIMATION_DURATION = 200;
     public boolean animatingOnTouchUp;

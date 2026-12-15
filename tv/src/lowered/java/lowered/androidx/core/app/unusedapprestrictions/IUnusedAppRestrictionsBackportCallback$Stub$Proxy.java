@@ -1,6 +1,6 @@
 package lowered.androidx.core.app.unusedapprestrictions;
 
-/** androidx.core.app.unusedapprestrictions.IUnusedAppRestrictionsBackportCallback$Stub$Proxy */
+/** IUnusedAppRestrictionsBackportCallback.java (androidx.core.app.unusedapprestrictions.IUnusedAppRestrictionsBackportCallback$Stub$Proxy) */
 public final class IUnusedAppRestrictionsBackportCallback$Stub$Proxy {
     /** Landroid/os/IBinder; */
     public Object mRemote;

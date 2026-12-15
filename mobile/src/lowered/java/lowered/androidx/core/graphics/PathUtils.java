@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.PathUtils */
+/** PathUtils.java (androidx.core.graphics.PathUtils) */
 public final class PathUtils {
 
     /** <init>()V */

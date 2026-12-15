@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavController$handleDeepLink$2 */
+/** NavController.kt (androidx.navigation.NavController$handleDeepLink$2) */
 public final class NavController$handleDeepLink$2 {
     /** Landroidx/navigation/NavDestination; */
     public Object $node;
@@ -13,7 +13,7 @@ public final class NavController$handleDeepLink$2 {
         ((api.androidx.navigation.NavController$handleDeepLink$2) self).$node = arg1;
         ((api.androidx.navigation.NavController$handleDeepLink$2) self).this$0 = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class NavController$handleDeepLink$2 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.androidx.navigation.NavOptionsBuilder.class);
         ((api.androidx.navigation.NavController$handleDeepLink$2) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -34,7 +34,7 @@ public final class NavController$handleDeepLink$2 {
             switch (block) {
                 case 0:
                     o0 = "$this$navOptions";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = api.androidx.navigation.NavController$handleDeepLink$2$1.INSTANCE;
                     ((api.androidx.navigation.NavOptionsBuilder) arg1).anim(o0);
                     o0 = ((api.androidx.navigation.NavController$handleDeepLink$2) self).$node;
@@ -44,7 +44,7 @@ public final class NavController$handleDeepLink$2 {
                     o1 = api.androidx.navigation.NavDestination.Companion;
                     o0 = ((api.androidx.navigation.NavDestination$Companion) o1).getHierarchy(o0);
                     o1 = ((api.androidx.navigation.NavController$handleDeepLink$2) self).this$0;
-                    o0 = ((api.U7.h) o0).iterator();
+                    o0 = ((api.U7.Sequence) o0).iterator();
                 case 2:
                     i2 = ((api.java.util.Iterator) o0).hasNext();
                     if (i2 == 0) { block = 8; continue; }
@@ -60,7 +60,7 @@ public final class NavController$handleDeepLink$2 {
                     i3 = 0;
                     o3 = null;
                 case 6:
-                    i2 = api.kotlin.jvm.internal.p.a(o2, o3);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.a(o2, o3);
                     if (i2 == 0) { block = 2; continue; }
                 case 7:
                     block = 10; continue;

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.PrimitiveArrayDeserializers$DoubleDeser */
+/** PrimitiveArrayDeserializers.java (com.fasterxml.jackson.databind.deser.std.PrimitiveArrayDeserializers$DoubleDeser) */
 public final class PrimitiveArrayDeserializers$DoubleDeser {
     public static final long serialVersionUID = 1L;
 

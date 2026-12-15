@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentTransitionCompat21 */
+/** FragmentTransitionCompat21.java (androidx.fragment.app.FragmentTransitionCompat21) */
 public final class FragmentTransitionCompat21 {
 
     /** <init>()V */

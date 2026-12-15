@@ -1,25 +1,25 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.construct;
 
-/** com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT */
+/** ConstructLEIT.kt (com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) */
 public final class ConstructLEIT {
-    public int k;
-    public int l;
-    public int m;
+    public int leitContainerLayoutId;
+    public int labelTextViewId;
+    public int editTextViewId;
     /** Lq4/d; */
-    public Object n;
+    public Object editWrapper;
     /** Lq4/e; */
-    public Object o;
+    public Object labelWrapper;
     /** Lp4/m; */
-    public Object p;
+    public Object endImageViewWrapper;
     /** Lq4/b; */
-    public Object q;
+    public Object bottomTextWrapper;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -35,27 +35,27 @@ public final class ConstructLEIT {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i5 = 0, i6 = 0, iA1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         i2 = api.l2.f.F;
         i0 = api.l2.b.F;
-        o0 = api.B2.l.a(arg1, i0);
+        o0 = api.B2.StyleExtensions.a(context, i0);
         i1 = api.l2.b.L;
-        o3 = api.com.adguard.mobile.multikit.common.ui.extension.c.e(o0, arg1, i1);
+        o3 = api.com.adguard.mobile.multikit.common.ui.extension.ContextExtensions.e(o0, context, i1);
         o1 = self;
-        o4 = arg2;
-        i5 = arg3;
-        i6 = arg4;
+        o4 = attrs;
+        i5 = defStyleAttr;
+        i6 = defStyleRes;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) o1).$init(i2, o3, o4, i5, i6);
         iA1 = api.l2.e.D;
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).k = iA1;
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).leitContainerLayoutId = iA1;
         iA1 = api.l2.e.C;
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).l = iA1;
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelTextViewId = iA1;
         iA1 = api.l2.e.j;
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).m = iA1;
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editTextViewId = iA1;
         return;
     }
 
@@ -92,27 +92,27 @@ public final class ConstructLEIT {
 
     /** k(Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructLEIT;)Lq4/d; */
     public static Object k(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).n;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).editWrapper;
         return arg1;
     }
 
     /** l(Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructLEIT;)Lp4/m; */
     public static Object l(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).p;
+        arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).endImageViewWrapper;
         return arg1;
     }
 
     /** d(Landroid/graphics/drawable/Drawable;Z)V */
-    public static void d(Object self, Object arg1, int arg2) throws Throwable {
+    public static void d(Object self, Object icon, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).d(arg1, arg2);
+                    ((api.p4.EndAnimationImageWrapper) o0).d(icon, startAnimation);
                 case 2:
                     return;
             }
@@ -120,16 +120,16 @@ public final class ConstructLEIT {
     }
 
     /** e(IZ)V */
-    public static void e(Object self, int arg1, int arg2) throws Throwable {
+    public static void e(Object self, int drawableId, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).e(arg1, arg2);
+                    ((api.p4.EndAnimationImageWrapper) o0).e(drawableId, startAnimation);
                 case 2:
                     return;
             }
@@ -144,10 +144,10 @@ public final class ConstructLEIT {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.q4.d) o0).c();
+                    o0 = ((api.q4.EditWrapper) o0).getEditTextView();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -161,28 +161,28 @@ public final class ConstructLEIT {
     /** getEditTextViewId()I */
     public static int getEditTextViewId(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).m;
+        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editTextViewId;
         return i0;
     }
 
     /** getHasInput()Z */
     public static int getHasInput(Object self) throws Throwable {
         int i0 = 0;
-        i0 = api.j4.a$a.a(self);
+        i0 = api.j4.Edit$a.a(self);
         return i0;
     }
 
     /** getLabelTextViewId()I */
     public static int getLabelTextViewId(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).l;
+        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelTextViewId;
         return i0;
     }
 
     /** getLeitContainerLayoutId()I */
     public static int getLeitContainerLayoutId(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).k;
+        i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).leitContainerLayoutId;
         return i0;
     }
 
@@ -194,10 +194,10 @@ public final class ConstructLEIT {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.q4.d) o0).getText();
+                    o0 = ((api.q4.EditWrapper) o0).getText();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -216,10 +216,10 @@ public final class ConstructLEIT {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.q4.d) o0).d();
+                    o0 = ((api.q4.EditWrapper) o0).d();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -238,10 +238,10 @@ public final class ConstructLEIT {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.q4.d) o0).e();
+                    o0 = ((api.q4.EditWrapper) o0).e();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -260,10 +260,10 @@ public final class ConstructLEIT {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.q4.d) o0).f();
+                    o0 = ((api.q4.EditWrapper) o0).f();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -275,78 +275,78 @@ public final class ConstructLEIT {
     }
 
     /** i(Landroid/util/AttributeSet;II)V */
-    public static void i(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void i(Object self, Object set, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o8 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$h.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$h) o8).$init(self);
         o1 = ((api.android.view.View) self).getContext();
         o9 = "getContext(...)";
-        api.kotlin.jvm.internal.p.e(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o9);
         o3 = api.l2.i.Y;
         o0 = "ConstructLEIT";
-        api.kotlin.jvm.internal.p.e(o3, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(o3, o0);
         i6 = api.l2.i.Z;
         i7 = api.l2.b.E;
         o0 = self;
-        o2 = arg1;
-        i4 = arg2;
-        i5 = arg3;
-        arg2 = api.i4.e.a(o0, o1, o2, o3, i4, i5, i6, i7);
-        o0 = api.p4.m.z;
+        o2 = set;
+        i4 = defStyleAttr;
+        i5 = defStyleRes;
+        defStyleAttr = api.i4.ConstructExtensions.a(o0, o1, o2, o3, i4, i5, i6, i7);
+        o0 = api.p4.HideableEndAnimationImageWrapper.z;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.e(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o9);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$a.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$a) o5).$init(self);
-        i3 = arg2;
-        i4 = arg3;
+        i3 = defStyleAttr;
+        i4 = defStyleRes;
         o6 = o8;
-        o0 = ((api.p4.m$a) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p = o0;
-        o0 = api.q4.d.J;
+        o0 = ((api.p4.HideableEndAnimationImageWrapper$a) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper = o0;
+        o0 = api.q4.EditWrapper.J;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.e(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o9);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$b.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$b) o5).$init(self);
         o6 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$c.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$c) o6).$init(self);
         o7 = o8;
-        o0 = ((api.q4.d$a) o0).a(o1, o2, i3, i4, o5, o6, o7);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n = o0;
-        o0 = api.q4.e.m;
+        o0 = ((api.q4.EditWrapper$a) o0).a(o1, o2, i3, i4, o5, o6, o7);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper = o0;
+        o0 = api.q4.LabelWrapper.m;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.e(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o9);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$d.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$d) o5).$init(self);
         o6 = o8;
-        o0 = ((api.q4.e$a) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).o = o0;
-        o0 = api.q4.b.q;
+        o0 = ((api.q4.LabelWrapper$a) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelWrapper = o0;
+        o0 = api.q4.BottomTextWrapper.q;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.e(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o9);
         o5 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$e.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$e) o5).$init(self);
         o6 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$f.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$f) o6).$init(self);
         o7 = api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$g.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT$g) o7).$init(self);
-        arg1 = ((api.q4.b$b) o0).a(o1, o2, i3, i4, o5, o6, o7, o8);
-        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).q = arg1;
+        set = ((api.q4.BottomTextWrapper$b) o0).a(o1, o2, i3, i4, o5, o6, o7, o8);
+        ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).bottomTextWrapper = set;
         return;
     }
 
     /** j(Landroid/view/View$OnClickListener;Landroid/view/View;)V */
-    public static void j(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void j(Object self, Object onClickListener, Object arg2) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "v";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    if (arg1 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    if (onClickListener == null) { block = 2; continue; }
                 case 1:
-                    ((api.android.view.View$OnClickListener) arg1).onClick(arg2);
+                    ((api.android.view.View$OnClickListener) onClickListener).onClick(arg2);
                 case 2:
                     return;
             }
@@ -360,10 +360,10 @@ public final class ConstructLEIT {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).q;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).bottomTextWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.b) o0).f();
+                    ((api.q4.BottomTextWrapper) o0).f();
                 case 2:
                     return;
             }
@@ -379,11 +379,11 @@ public final class ConstructLEIT {
             switch (block) {
                 case 0:
                     o0 = "block";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.q4.d) o0).o(arg1);
+                    arg1 = ((api.q4.EditWrapper) o0).o(arg1);
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
@@ -395,16 +395,16 @@ public final class ConstructLEIT {
     }
 
     /** o(II)V */
-    public static void o(Object self, int arg1, int arg2) throws Throwable {
+    public static void o(Object self, int textId, int type) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).q;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).bottomTextWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.b) o0).k(arg1, arg2);
+                    ((api.q4.BottomTextWrapper) o0).k(textId, type);
                 case 2:
                     return;
             }
@@ -412,16 +412,16 @@ public final class ConstructLEIT {
     }
 
     /** setBottomTextCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setBottomTextCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setBottomTextCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).q;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).bottomTextWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.b) o0).h(arg1);
+                    ((api.q4.BottomTextWrapper) o0).h(enabled);
                 case 2:
                     return;
             }
@@ -429,16 +429,16 @@ public final class ConstructLEIT {
     }
 
     /** setEditCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setEditCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setEditCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).j(arg1);
+                    ((api.q4.EditWrapper) o0).j(enabled);
                 case 2:
                     return;
             }
@@ -446,32 +446,32 @@ public final class ConstructLEIT {
     }
 
     /** setEnabled(Z)V */
-    public static void setEnabled(Object self, int arg1) throws Throwable {
+    public static void setEnabled(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).$parent$setEnabled(arg1);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).setEnabled(enabled);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).k(arg1);
+                    ((api.q4.EditWrapper) o0).k(enabled);
                 case 2:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelWrapper;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    ((api.q4.e) o0).b(arg1);
+                    ((api.q4.LabelWrapper) o0).b(enabled);
                 case 4:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 6; continue; }
                 case 5:
-                    ((api.p4.d) o0).q(arg1);
+                    ((api.p4.AnimationImageWrapper) o0).q(enabled);
                 case 6:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).q;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).bottomTextWrapper;
                     if (o0 == null) { block = 8; continue; }
                 case 7:
-                    ((api.q4.b) o0).i(arg1);
+                    ((api.q4.BottomTextWrapper) o0).i(enabled);
                 case 8:
                     return;
             }
@@ -479,16 +479,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconBackground(I)V */
-    public static void setEndIconBackground(Object self, int arg1) throws Throwable {
+    public static void setEndIconBackground(Object self, int drawableId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).F(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).F(drawableId);
                 case 2:
                     return;
             }
@@ -496,16 +496,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconBackground(Landroid/graphics/drawable/Drawable;)V */
-    public static void setEndIconBackground$2(Object self, Object arg1) throws Throwable {
+    public static void setEndIconBackground2(Object self, Object iconBackground) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).G(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).G(iconBackground);
                 case 2:
                     return;
             }
@@ -513,18 +513,18 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconClickListener(LB6/a;)V */
-    public static void setEndIconClickListener(Object self, Object arg1) throws Throwable {
+    public static void setEndIconClickListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    api.kotlin.jvm.internal.Intrinsics.f(listener, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).H(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).H(listener);
                 case 2:
                     return;
             }
@@ -532,16 +532,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setEndIconCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setEndIconCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).J(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).J(enabled);
                 case 2:
                     return;
             }
@@ -549,16 +549,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconFocusable(Z)V */
-    public static void setEndIconFocusable(Object self, int arg1) throws Throwable {
+    public static void setEndIconFocusable(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).K(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).K(enabled);
                 case 2:
                     return;
             }
@@ -566,16 +566,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconFocusableInTouchMode(Z)V */
-    public static void setEndIconFocusableInTouchMode(Object self, int arg1) throws Throwable {
+    public static void setEndIconFocusableInTouchMode(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).L(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).L(enabled);
                 case 2:
                     return;
             }
@@ -583,18 +583,18 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconTintByColorStrategy(LU3/a;)V */
-    public static void setEndIconTintByColorStrategy(Object self, Object arg1) throws Throwable {
+    public static void setEndIconTintByColorStrategy(Object self, Object colorStrategy) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "colorStrategy";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    api.kotlin.jvm.internal.Intrinsics.f(colorStrategy, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).M(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).M(colorStrategy);
                 case 2:
                     return;
             }
@@ -602,16 +602,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndIconVisibility(I)V */
-    public static void setEndIconVisibility(Object self, int arg1) throws Throwable {
+    public static void setEndIconVisibility(Object self, int visibility) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).N(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).N(visibility);
                 case 2:
                     return;
             }
@@ -619,16 +619,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndImageTalkback(I)V */
-    public static void setEndImageTalkback(Object self, int arg1) throws Throwable {
+    public static void setEndImageTalkback(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).O(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).O(resId);
                 case 2:
                     return;
             }
@@ -636,16 +636,16 @@ public final class ConstructLEIT {
     }
 
     /** setEndImageTalkback(Ljava/lang/String;)V */
-    public static void setEndImageTalkback$2(Object self, Object arg1) throws Throwable {
+    public static void setEndImageTalkback2(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).p;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).endImageViewWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.p4.g) o0).P(arg1);
+                    ((api.p4.EndAnimationImageWrapper) o0).P(text);
                 case 2:
                     return;
             }
@@ -653,16 +653,16 @@ public final class ConstructLEIT {
     }
 
     /** setHideStrategy(I)V */
-    public static void setHideStrategy(Object self, int arg1) throws Throwable {
+    public static void setHideStrategy(Object self, int strategy) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).q;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).bottomTextWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.b) o0).j(arg1);
+                    ((api.q4.BottomTextWrapper) o0).j(strategy);
                 case 2:
                     return;
             }
@@ -670,16 +670,16 @@ public final class ConstructLEIT {
     }
 
     /** setHint(I)V */
-    public static void setHint(Object self, int arg1) throws Throwable {
+    public static void setHint(Object self, int hint) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).l(arg1);
+                    ((api.q4.EditWrapper) o0).l(hint);
                 case 2:
                     return;
             }
@@ -687,18 +687,18 @@ public final class ConstructLEIT {
     }
 
     /** setHint(Ljava/lang/CharSequence;)V */
-    public static void setHint$2(Object self, Object arg1) throws Throwable {
+    public static void setHint2(Object self, Object hint) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "hint";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    api.kotlin.jvm.internal.Intrinsics.f(hint, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).m(arg1);
+                    ((api.q4.EditWrapper) o0).m(hint);
                 case 2:
                     return;
             }
@@ -706,16 +706,16 @@ public final class ConstructLEIT {
     }
 
     /** setInputType(I)V */
-    public static void setInputType(Object self, int arg1) throws Throwable {
+    public static void setInputType(Object self, int type) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).n(arg1);
+                    ((api.q4.EditWrapper) o0).n(type);
                 case 2:
                     return;
             }
@@ -723,16 +723,16 @@ public final class ConstructLEIT {
     }
 
     /** setLabelCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setLabelCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setLabelCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.e) o0).c(arg1);
+                    ((api.q4.LabelWrapper) o0).c(enabled);
                 case 2:
                     return;
             }
@@ -740,16 +740,16 @@ public final class ConstructLEIT {
     }
 
     /** setLabelText(I)V */
-    public static void setLabelText(Object self, int arg1) throws Throwable {
+    public static void setLabelText(Object self, int labelTextId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.e) o0).d(arg1);
+                    ((api.q4.LabelWrapper) o0).d(labelTextId);
                 case 2:
                     return;
             }
@@ -757,18 +757,18 @@ public final class ConstructLEIT {
     }
 
     /** setLabelText(Ljava/lang/CharSequence;)V */
-    public static void setLabelText$2(Object self, Object arg1) throws Throwable {
+    public static void setLabelText2(Object self, Object labelText) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "labelText";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).o;
+                    api.kotlin.jvm.internal.Intrinsics.f(labelText, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.e) o0).e(arg1);
+                    ((api.q4.LabelWrapper) o0).e(labelText);
                 case 2:
                     return;
             }
@@ -776,16 +776,16 @@ public final class ConstructLEIT {
     }
 
     /** setLabelTextColorByAttr(I)V */
-    public static void setLabelTextColorByAttr(Object self, int arg1) throws Throwable {
+    public static void setLabelTextColorByAttr(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.e) o0).f(arg1);
+                    ((api.q4.LabelWrapper) o0).f(color);
                 case 2:
                     return;
             }
@@ -793,16 +793,16 @@ public final class ConstructLEIT {
     }
 
     /** setLabelTextColorByRes(I)V */
-    public static void setLabelTextColorByRes(Object self, int arg1) throws Throwable {
+    public static void setLabelTextColorByRes(Object self, int color) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).o;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).labelWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.e) o0).g(arg1);
+                    ((api.q4.LabelWrapper) o0).g(color);
                 case 2:
                     return;
             }
@@ -810,16 +810,16 @@ public final class ConstructLEIT {
     }
 
     /** setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V */
-    public static void setOnEditorActionListener(Object self, Object arg1) throws Throwable {
+    public static void setOnEditorActionListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).p(arg1);
+                    ((api.q4.EditWrapper) o0).p(listener);
                 case 2:
                     return;
             }
@@ -827,16 +827,16 @@ public final class ConstructLEIT {
     }
 
     /** setSingleLine(Z)V */
-    public static void setSingleLine(Object self, int arg1) throws Throwable {
+    public static void setSingleLine(Object self, int singleLine) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).r(arg1);
+                    ((api.q4.EditWrapper) o0).r(singleLine);
                 case 2:
                     return;
             }
@@ -844,18 +844,18 @@ public final class ConstructLEIT {
     }
 
     /** setText(Ljava/lang/CharSequence;)V */
-    public static void setText(Object self, Object arg1) throws Throwable {
+    public static void setText(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "text";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    api.kotlin.jvm.internal.Intrinsics.f(text, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).s(arg1);
+                    ((api.q4.EditWrapper) o0).s(text);
                 case 2:
                     return;
             }
@@ -863,18 +863,18 @@ public final class ConstructLEIT {
     }
 
     /** setTransformationMethod(Landroid/text/method/TransformationMethod;)V */
-    public static void setTransformationMethod(Object self, Object arg1) throws Throwable {
+    public static void setTransformationMethod(Object self, Object method) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "method";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).n;
+                    api.kotlin.jvm.internal.Intrinsics.f(method, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.q4.d) o0).t(arg1);
+                    ((api.q4.EditWrapper) o0).t(method);
                 case 2:
                     return;
             }

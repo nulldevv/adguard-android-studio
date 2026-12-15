@@ -1,6 +1,6 @@
 package lowered.n7;
 
-/** n7.f */
+/** protoTypeTableUtil.kt (n7.f) */
 public final class f {
 
     /** a(Ll7/q;Ln7/g;)Ll7/q; */
@@ -12,20 +12,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.q) arg1).k0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$q) arg1).k0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.q) arg1).R();
+                    arg1 = ((api.l7.ProtoBuf$q) arg1).R();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.q) arg1).l0();
+                    i0 = ((api.l7.ProtoBuf$q) arg1).l0();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.q) arg1).S();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$q) arg1).S();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;
@@ -45,10 +45,10 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = ((api.l7.c) arg1).y0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o0 = ((api.l7.ProtoBuf$c) arg1).y0();
                     i1 = ((api.java.util.Collection) o0).isEmpty();
                     i1 = i1 ^ 1;
                     if (i1 == 0) { block = 2; continue; }
@@ -60,9 +60,9 @@ public final class f {
                 case 3:
                     if (o0 != null) { block = 7; continue; }
                 case 4:
-                    arg1 = ((api.l7.c) arg1).x0();
+                    arg1 = ((api.l7.ProtoBuf$c) arg1).x0();
                     o0 = "getContextReceiverTypeIdList(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(arg1, i1);
@@ -74,9 +74,9 @@ public final class f {
                 case 6:
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Integer.class);
-                    api.kotlin.jvm.internal.p.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
                     i1 = ((api.java.lang.Integer) o1).intValue();
-                    o1 = ((api.n7.g) arg2).a(i1);
+                    o1 = ((api.n7.TypeTable) arg2).a(i1);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 5; continue;
                 case 7:
@@ -94,10 +94,10 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = ((api.l7.i) arg1).Z();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o0 = ((api.l7.ProtoBuf$i) arg1).Z();
                     i1 = ((api.java.util.Collection) o0).isEmpty();
                     i1 = i1 ^ 1;
                     if (i1 == 0) { block = 2; continue; }
@@ -109,9 +109,9 @@ public final class f {
                 case 3:
                     if (o0 != null) { block = 7; continue; }
                 case 4:
-                    arg1 = ((api.l7.i) arg1).Y();
+                    arg1 = ((api.l7.ProtoBuf$i) arg1).Y();
                     o0 = "getContextReceiverTypeIdList(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(arg1, i1);
@@ -123,9 +123,9 @@ public final class f {
                 case 6:
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Integer.class);
-                    api.kotlin.jvm.internal.p.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
                     i1 = ((api.java.lang.Integer) o1).intValue();
-                    o1 = ((api.n7.g) arg2).a(i1);
+                    o1 = ((api.n7.TypeTable) arg2).a(i1);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 5; continue;
                 case 7:
@@ -143,10 +143,10 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = ((api.l7.n) arg1).Y();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o0 = ((api.l7.ProtoBuf$n) arg1).Y();
                     i1 = ((api.java.util.Collection) o0).isEmpty();
                     i1 = i1 ^ 1;
                     if (i1 == 0) { block = 2; continue; }
@@ -158,9 +158,9 @@ public final class f {
                 case 3:
                     if (o0 != null) { block = 7; continue; }
                 case 4:
-                    arg1 = ((api.l7.n) arg1).X();
+                    arg1 = ((api.l7.ProtoBuf$n) arg1).X();
                     o0 = "getContextReceiverTypeIdList(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(arg1, i1);
@@ -172,9 +172,9 @@ public final class f {
                 case 6:
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Integer.class);
-                    api.kotlin.jvm.internal.p.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
                     i1 = ((api.java.lang.Integer) o1).intValue();
-                    o1 = ((api.n7.g) arg2).a(i1);
+                    o1 = ((api.n7.TypeTable) arg2).a(i1);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 5; continue;
                 case 7:
@@ -192,22 +192,22 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.r) arg1).e0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$r) arg1).e0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.r) arg1).T();
+                    arg1 = ((api.l7.ProtoBuf$r) arg1).T();
                     arg2 = "getExpandedType(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
                     block = 4; continue;
                 case 2:
-                    i0 = ((api.l7.r) arg1).f0();
+                    i0 = ((api.l7.ProtoBuf$r) arg1).f0();
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    iA0 = ((api.l7.r) arg1).U();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$r) arg1).U();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                 case 4:
                     return arg1;
                 case 5:
@@ -229,20 +229,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.q) arg1).p0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$q) arg1).p0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.q) arg1).c0();
+                    arg1 = ((api.l7.ProtoBuf$q) arg1).c0();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.q) arg1).q0();
+                    i0 = ((api.l7.ProtoBuf$q) arg1).q0();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.q) arg1).d0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$q) arg1).d0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;
@@ -262,11 +262,11 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = ((api.l7.i) arg1).w0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    i0 = ((api.l7.ProtoBuf$i) arg1).w0();
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
-                    iA0 = ((api.l7.i) arg1).x0();
+                    iA0 = ((api.l7.ProtoBuf$i) arg1).x0();
                     if (iA0 == 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
@@ -291,11 +291,11 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = ((api.l7.n) arg1).t0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    i0 = ((api.l7.ProtoBuf$n) arg1).t0();
                     if (i0 != 0) { block = 4; continue; }
                 case 1:
-                    iA0 = ((api.l7.n) arg1).u0();
+                    iA0 = ((api.l7.ProtoBuf$n) arg1).u0();
                     if (iA0 == 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
@@ -320,20 +320,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.c) arg1).p1();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$c) arg1).p1();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.c) arg1).K0();
+                    arg1 = ((api.l7.ProtoBuf$c) arg1).K0();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.c) arg1).q1();
+                    i0 = ((api.l7.ProtoBuf$c) arg1).q1();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.c) arg1).L0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$c) arg1).L0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;
@@ -353,20 +353,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.q) arg1).s0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$q) arg1).s0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.q) arg1).f0();
+                    arg1 = ((api.l7.ProtoBuf$q) arg1).f0();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.q) arg1).t0();
+                    i0 = ((api.l7.ProtoBuf$q) arg1).t0();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.q) arg1).g0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$q) arg1).g0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;
@@ -386,20 +386,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.i) arg1).w0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$i) arg1).w0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.i) arg1).g0();
+                    arg1 = ((api.l7.ProtoBuf$i) arg1).g0();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.i) arg1).x0();
+                    i0 = ((api.l7.ProtoBuf$i) arg1).x0();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.i) arg1).h0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$i) arg1).h0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;
@@ -419,20 +419,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.n) arg1).t0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$n) arg1).t0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.n) arg1).f0();
+                    arg1 = ((api.l7.ProtoBuf$n) arg1).f0();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.n) arg1).u0();
+                    i0 = ((api.l7.ProtoBuf$n) arg1).u0();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.n) arg1).g0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$n) arg1).g0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;
@@ -452,22 +452,22 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.i) arg1).y0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$i) arg1).y0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.i) arg1).i0();
+                    arg1 = ((api.l7.ProtoBuf$i) arg1).i0();
                     arg2 = "getReturnType(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
                     block = 4; continue;
                 case 2:
-                    i0 = ((api.l7.i) arg1).z0();
+                    i0 = ((api.l7.ProtoBuf$i) arg1).z0();
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    iA0 = ((api.l7.i) arg1).j0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$i) arg1).j0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                 case 4:
                     return arg1;
                 case 5:
@@ -489,22 +489,22 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.n) arg1).v0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$n) arg1).v0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.n) arg1).h0();
+                    arg1 = ((api.l7.ProtoBuf$n) arg1).h0();
                     arg2 = "getReturnType(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
                     block = 4; continue;
                 case 2:
-                    i0 = ((api.l7.n) arg1).w0();
+                    i0 = ((api.l7.ProtoBuf$n) arg1).w0();
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    iA0 = ((api.l7.n) arg1).i0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$n) arg1).i0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                 case 4:
                     return arg1;
                 case 5:
@@ -526,10 +526,10 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = ((api.l7.c) arg1).b1();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o0 = ((api.l7.ProtoBuf$c) arg1).b1();
                     i1 = ((api.java.util.Collection) o0).isEmpty();
                     i1 = i1 ^ 1;
                     if (i1 == 0) { block = 2; continue; }
@@ -541,9 +541,9 @@ public final class f {
                 case 3:
                     if (o0 != null) { block = 7; continue; }
                 case 4:
-                    arg1 = ((api.l7.c) arg1).a1();
+                    arg1 = ((api.l7.ProtoBuf$c) arg1).a1();
                     o0 = "getSupertypeIdList(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(arg1, i1);
@@ -555,9 +555,9 @@ public final class f {
                 case 6:
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Integer.class);
-                    api.kotlin.jvm.internal.p.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
                     i1 = ((api.java.lang.Integer) o1).intValue();
-                    o1 = ((api.n7.g) arg2).a(i1);
+                    o1 = ((api.n7.TypeTable) arg2).a(i1);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 5; continue;
                 case 7:
@@ -575,20 +575,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.q$b) arg1).B();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$b$q$b) arg1).B();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.q$b) arg1).y();
+                    arg1 = ((api.l7.ProtoBuf$b$q$b) arg1).y();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.q$b) arg1).C();
+                    i0 = ((api.l7.ProtoBuf$b$q$b) arg1).C();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.q$b) arg1).z();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$b$q$b) arg1).z();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;
@@ -608,22 +608,22 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.u) arg1).S();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$u) arg1).S();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.u) arg1).M();
+                    arg1 = ((api.l7.ProtoBuf$u) arg1).M();
                     arg2 = "getType(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
                     block = 4; continue;
                 case 2:
-                    i0 = ((api.l7.u) arg1).T();
+                    i0 = ((api.l7.ProtoBuf$u) arg1).T();
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    iA0 = ((api.l7.u) arg1).N();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$u) arg1).N();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                 case 4:
                     return arg1;
                 case 5:
@@ -645,22 +645,22 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.r) arg1).i0();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$r) arg1).i0();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.r) arg1).b0();
+                    arg1 = ((api.l7.ProtoBuf$r) arg1).b0();
                     arg2 = "getUnderlyingType(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, arg2);
                     block = 4; continue;
                 case 2:
-                    i0 = ((api.l7.r) arg1).j0();
+                    i0 = ((api.l7.ProtoBuf$r) arg1).j0();
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    iA0 = ((api.l7.r) arg1).c0();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$r) arg1).c0();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                 case 4:
                     return arg1;
                 case 5:
@@ -682,10 +682,10 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = ((api.l7.s) arg1).S();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o0 = ((api.l7.ProtoBuf$s) arg1).S();
                     i1 = ((api.java.util.Collection) o0).isEmpty();
                     i1 = i1 ^ 1;
                     if (i1 == 0) { block = 2; continue; }
@@ -697,9 +697,9 @@ public final class f {
                 case 3:
                     if (o0 != null) { block = 7; continue; }
                 case 4:
-                    arg1 = ((api.l7.s) arg1).R();
+                    arg1 = ((api.l7.ProtoBuf$s) arg1).R();
                     o0 = "getUpperBoundIdList(...)";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(arg1, i1);
@@ -711,9 +711,9 @@ public final class f {
                 case 6:
                     o1 = ((api.java.util.Iterator) arg1).next();
                     o1 = bridge.Runtime.cast(o1, api.java.lang.Integer.class);
-                    api.kotlin.jvm.internal.p.c(o1);
+                    api.kotlin.jvm.internal.Intrinsics.c(o1);
                     i1 = ((api.java.lang.Integer) o1).intValue();
-                    o1 = ((api.n7.g) arg2).a(i1);
+                    o1 = ((api.n7.TypeTable) arg2).a(i1);
                     ((api.java.util.Collection) o0).add(o1);
                     block = 5; continue;
                 case 7:
@@ -731,20 +731,20 @@ public final class f {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    i0 = ((api.l7.u) arg1).U();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    i0 = ((api.l7.ProtoBuf$u) arg1).U();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.l7.u) arg1).O();
+                    arg1 = ((api.l7.ProtoBuf$u) arg1).O();
                     block = 5; continue;
                 case 2:
-                    i0 = ((api.l7.u) arg1).V();
+                    i0 = ((api.l7.ProtoBuf$u) arg1).V();
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    iA0 = ((api.l7.u) arg1).P();
-                    arg1 = ((api.n7.g) arg2).a(iA0);
+                    iA0 = ((api.l7.ProtoBuf$u) arg1).P();
+                    arg1 = ((api.n7.TypeTable) arg2).a(iA0);
                     block = 5; continue;
                 case 4:
                     iA0 = 0;

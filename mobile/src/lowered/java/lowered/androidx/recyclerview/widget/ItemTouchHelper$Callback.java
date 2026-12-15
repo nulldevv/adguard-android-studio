@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.ItemTouchHelper$Callback */
+/** ItemTouchHelper.java (androidx.recyclerview.widget.ItemTouchHelper$Callback) */
 public abstract class ItemTouchHelper$Callback {
     public static final int ABS_HORIZONTAL_DIR_FLAGS = 789516;
     public static final int DEFAULT_DRAG_ANIMATION_DURATION = 200;

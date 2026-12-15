@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState */
+/** StaggeredGridLayoutManager.java (androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState) */
 public final class StaggeredGridLayoutManager$SavedState {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

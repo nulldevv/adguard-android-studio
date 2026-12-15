@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.EnumSerializer */
+/** EnumSerializer.java (com.fasterxml.jackson.databind.ser.std.EnumSerializer) */
 public final class EnumSerializer {
     public static final long serialVersionUID = 1L;
     /** Ljava/lang/Boolean; */

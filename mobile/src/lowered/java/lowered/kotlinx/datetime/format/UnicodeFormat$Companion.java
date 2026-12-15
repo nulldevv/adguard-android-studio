@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.UnicodeFormat$Companion */
+/** Unicode.kt (kotlinx.datetime.format.UnicodeFormat$Companion) */
 public final class UnicodeFormat$Companion {
     /** Lkotlinx/datetime/format/UnicodeFormat$Companion; */
     public static Object $$INSTANCE;
@@ -21,16 +21,16 @@ public final class UnicodeFormat$Companion {
     }
 
     /** parse(Ljava/lang/String;)Lkotlinx/datetime/format/UnicodeFormat; */
-    public static Object parse(Object self, Object arg1) throws Throwable {
+    public static Object parse(Object self, Object pattern) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null;
         int i0 = 0, i2 = 0, i3 = 0, i4 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i11 = 0, i12 = 0, i13 = 0, i14 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = arg1;
+                    o0 = pattern;
                     o1 = "pattern";
-                    api.kotlin.jvm.internal.p.g(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.g(o0, o1);
                     o1 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o1).$init();
                     i2 = 1;
@@ -39,7 +39,7 @@ public final class UnicodeFormat$Companion {
                     o4 = null;
                     ((Object[]) o3)[i4] = o1;
                     o1 = api.f7.q.s(o3);
-                    i3 = ((api.java.lang.String) arg1).length();
+                    i3 = ((api.java.lang.String) pattern).length();
                     o5 = "";
                     i6 = 0;
                     o6 = null;
@@ -98,7 +98,7 @@ public final class UnicodeFormat$Companion {
                     o14 = bridge.Runtime.cast(o14, api.java.util.List.class);
                     if (o14 == null) { block = 18; continue; }
                 case 17:
-                    api.kotlin.jvm.internal.p.d(o9);
+                    api.kotlin.jvm.internal.Intrinsics.d(o9);
                     i9 = ((api.java.lang.Character) o9).charValue();
                     o8 = api.kotlinx.datetime.format.UnicodeKt.access$unicodeDirective(i9, i8);
                     ((api.java.util.List) o14).add(o8);
@@ -118,7 +118,7 @@ public final class UnicodeFormat$Companion {
                     o10 = ((api.java.lang.StringBuilder) o13).$toString();
                     block = 35; continue;
                 case 21:
-                    i14 = api.kotlin.jvm.internal.p.b(o10, o5);
+                    i14 = api.kotlin.jvm.internal.Intrinsics.b(o10, o5);
                     if (i14 != 0) { block = 25; continue; }
                 case 22:
                     o14 = api.f7.q.w0(o1);
@@ -179,12 +179,12 @@ public final class UnicodeFormat$Companion {
                     o0 = bridge.Runtime.cast(o0, api.java.util.List.class);
                     if (o0 == null) { block = 39; continue; }
                 case 38:
-                    api.kotlin.jvm.internal.p.d(o9);
+                    api.kotlin.jvm.internal.Intrinsics.d(o9);
                     i2 = ((api.java.lang.Character) o9).charValue();
                     o2 = api.kotlinx.datetime.format.UnicodeKt.access$unicodeDirective(i2, i8);
                     ((api.java.util.List) o0).add(o2);
                 case 39:
-                    i0 = api.kotlin.jvm.internal.p.b(o10, o5);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o10, o5);
                     if (i0 != 0) { block = 42; continue; }
                 case 40:
                     o0 = api.f7.q.w0(o1);

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatDrawableManager */
+/** AppCompatDrawableManager.java (androidx.appcompat.widget.AppCompatDrawableManager) */
 public final class AppCompatDrawableManager {
     public static final boolean DEBUG = false;
     /** Landroid/graphics/PorterDuff$Mode; */

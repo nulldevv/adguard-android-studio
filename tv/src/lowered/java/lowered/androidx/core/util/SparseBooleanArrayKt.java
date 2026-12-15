@@ -1,6 +1,6 @@
 package lowered.androidx.core.util;
 
-/** androidx.core.util.SparseBooleanArrayKt */
+/** SparseBooleanArray.kt (androidx.core.util.SparseBooleanArrayKt) */
 public final class SparseBooleanArrayKt {
 
     /** contains(Landroid/util/SparseBooleanArray;I)Z */
@@ -113,7 +113,7 @@ public final class SparseBooleanArrayKt {
                     iA0 = ((api.android.util.SparseBooleanArray) arg1).valueAt(arg2);
                     block = 3; continue;
                 case 2:
-                    arg1 = ((api.B6.a) arg3).invoke();
+                    arg1 = ((api.B6.Functions$a) arg3).invoke();
                     arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
                     iA0 = ((api.java.lang.Boolean) arg1).booleanValue();
                 case 3:

@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.WindowInsetsControllerCompat$Impl30 */
+/** WindowInsetsControllerCompat.java (androidx.core.view.WindowInsetsControllerCompat$Impl30) */
 public final class WindowInsetsControllerCompat$Impl30 {
     /** Landroidx/core/view/WindowInsetsControllerCompat; */
     public Object mCompatController;

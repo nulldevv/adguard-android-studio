@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.IgnorePropertiesUtil */
+/** IgnorePropertiesUtil.java (com.fasterxml.jackson.databind.util.IgnorePropertiesUtil) */
 public final class IgnorePropertiesUtil {
 
     /** <init>()V */

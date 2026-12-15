@@ -1,6 +1,6 @@
 package lowered.androidx.versionedparcelable;
 
-/** androidx.versionedparcelable.VersionedParcelStream */
+/** VersionedParcelStream.java (androidx.versionedparcelable.VersionedParcelStream) */
 public final class VersionedParcelStream {
     public static final int TYPE_BOOLEAN = 5;
     public static final int TYPE_BOOLEAN_ARRAY = 6;

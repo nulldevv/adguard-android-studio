@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.JsonReadContext */
+/** JsonReadContext.java (com.fasterxml.jackson.core.json.JsonReadContext) */
 public final class JsonReadContext {
     /** Lcom/fasterxml/jackson/core/json/JsonReadContext; */
     public Object _child;

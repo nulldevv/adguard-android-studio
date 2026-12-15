@@ -1,6 +1,6 @@
 package lowered.com.squareup.wire;
 
-/** com.squareup.wire.q */
+/** ProtoAdapter.kt (com.squareup.wire.q) */
 public abstract class q {
     /** Lcom/squareup/wire/q; */
     public static Object BOOL;
@@ -106,16 +106,16 @@ public abstract class q {
     public String typeUrl;
 
     /** decode(Lcom/squareup/wire/t;)Ljava/lang/Object; */
-    public abstract Object decode$(Object arg1);
+    public abstract Object decode5(Object reader);
 
     /** encode(Lcom/squareup/wire/u;Ljava/lang/Object;)V */
-    public abstract void encode$(Object arg1, Object arg2);
+    public abstract void encode5(Object writer, Object value);
 
     /** encodedSize(Ljava/lang/Object;)I */
-    public abstract int encodedSize(Object arg1);
+    public abstract int encodedSize(Object value);
 
     /** redact(Ljava/lang/Object;)Ljava/lang/Object; */
-    public abstract Object redact(Object arg1);
+    public abstract Object redact(Object value);
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -126,10 +126,10 @@ public abstract class q {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.com.squareup.wire.q$a.$allocate();
+                    o0 = api.com.squareup.wire.ProtoAdapter$a$q$a.$allocate();
                     i1 = 0;
                     o1 = null;
-                    ((api.com.squareup.wire.q$a) o0).$init(o1);
+                    ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).$init(o1);
                     api.com.squareup.wire.q.Companion = o0;
                     o0 = api.com.squareup.wire.r.a();
                     api.com.squareup.wire.q.BOOL = o0;
@@ -190,8 +190,8 @@ public abstract class q {
                     api.com.squareup.wire.q.FLOAT_ARRAY = o6;
                     o6 = api.com.squareup.wire.r.c();
                     api.com.squareup.wire.q.DOUBLE = o6;
-                    o7 = api.com.squareup.wire.a.$allocate();
-                    ((api.com.squareup.wire.a) o7).$init(o6);
+                    o7 = api.com.squareup.wire.ProtoAdapter$a.$allocate();
+                    ((api.com.squareup.wire.ProtoAdapter$a) o7).$init(o6);
                     api.com.squareup.wire.q.DOUBLE_ARRAY = o7;
                     o7 = api.com.squareup.wire.r.b();
                     api.com.squareup.wire.q.BYTES = o7;
@@ -244,8 +244,8 @@ public abstract class q {
                 case 2:
                     block = 4; continue;
                 case 3:
-                    o0 = api.com.squareup.wire.q$a$a.$allocate();
-                    ((api.com.squareup.wire.q$a$a) o0).$init();
+                    o0 = api.com.squareup.wire.ProtoAdapter$a$a.$allocate();
+                    ((api.com.squareup.wire.ProtoAdapter$a$a) o0).$init();
                 case 4:
                     api.com.squareup.wire.q.DURATION = o0;
                 case 5:
@@ -258,8 +258,8 @@ public abstract class q {
                 case 6:
                     block = 8; continue;
                 case 7:
-                    o0 = api.com.squareup.wire.q$a$a.$allocate();
-                    ((api.com.squareup.wire.q$a$a) o0).$init();
+                    o0 = api.com.squareup.wire.ProtoAdapter$a$a.$allocate();
+                    ((api.com.squareup.wire.ProtoAdapter$a$a) o0).$init();
                 case 8:
                     api.com.squareup.wire.q.INSTANT = o0;
                     return;
@@ -268,150 +268,150 @@ public abstract class q {
     }
 
     /** <init>(Lcom/squareup/wire/d;Ljava/lang/Class;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object fieldEncoding, Object type) throws Throwable {
         Object o0 = null;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg2 = api.s7.a.e(arg2);
-        ((api.com.squareup.wire.q) self).$init(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
+        type = api.s7.JvmClassMapping.e(type);
+        ((api.com.squareup.wire.q) self).$init(fieldEncoding, type);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Ljava/lang/Class;Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$2(Object self, Object fieldEncoding, Object type, Object typeUrl) throws Throwable {
         Object o0 = null;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg2 = api.s7.a.e(arg2);
-        o0 = api.com.squareup.wire.y.PROTO_2;
-        ((api.com.squareup.wire.q) self).$init(arg1, arg2, arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
+        type = api.s7.JvmClassMapping.e(type);
+        o0 = api.com.squareup.wire.Syntax.PROTO_2;
+        ((api.com.squareup.wire.q) self).$init(fieldEncoding, type, typeUrl, o0);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Ljava/lang/Class;Ljava/lang/String;Lcom/squareup/wire/y;)V */
-    public static void initialize$3(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize$3(Object self, Object fieldEncoding, Object type, Object typeUrl, Object syntax) throws Throwable {
         Object o0 = null;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
         o0 = "syntax";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
-        arg2 = api.s7.a.e(arg2);
-        ((api.com.squareup.wire.q) self).$init(arg1, arg2, arg3, arg4);
+        api.kotlin.jvm.internal.Intrinsics.g(syntax, o0);
+        type = api.s7.JvmClassMapping.e(type);
+        ((api.com.squareup.wire.q) self).$init(fieldEncoding, type, typeUrl, syntax);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Ljava/lang/Class;Ljava/lang/String;Lcom/squareup/wire/y;Ljava/lang/Object;)V */
-    public static void initialize$4(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+    public static void initialize$4(Object self, Object fieldEncoding, Object type, Object typeUrl, Object syntax, Object identity) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i7 = 0;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
         o0 = "syntax";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
-        o3 = api.s7.a.e(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(syntax, o0);
+        o3 = api.s7.JvmClassMapping.e(type);
         i7 = 0;
         o7 = null;
         o1 = self;
-        o2 = arg1;
-        o4 = arg3;
-        o5 = arg4;
-        o6 = arg5;
+        o2 = fieldEncoding;
+        o4 = typeUrl;
+        o5 = syntax;
+        o6 = identity;
         ((api.com.squareup.wire.q) o1).$init(o2, o3, o4, o5, o6, o7);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Ljava/lang/Class;Ljava/lang/String;Lcom/squareup/wire/y;Ljava/lang/Object;Ljava/lang/String;)V */
-    public static void initialize$5(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+    public static void initialize$5(Object self, Object fieldEncoding, Object type, Object typeUrl, Object syntax, Object identity, Object sourceFile) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         o0 = "type";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(type, o0);
         o0 = "syntax";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
-        o3 = api.s7.a.e(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(syntax, o0);
+        o3 = api.s7.JvmClassMapping.e(type);
         o1 = self;
-        o2 = arg1;
-        o4 = arg3;
-        o5 = arg4;
-        o6 = arg5;
-        o7 = arg6;
+        o2 = fieldEncoding;
+        o4 = typeUrl;
+        o5 = syntax;
+        o6 = identity;
+        o7 = sourceFile;
         ((api.com.squareup.wire.q) o1).$init(o2, o3, o4, o5, o6, o7);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;)V */
-    public static void initialize$6(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$6(Object self, Object fieldEncoding, Object type) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         i0 = 0;
         o0 = null;
-        o1 = api.com.squareup.wire.y.PROTO_2;
-        ((api.com.squareup.wire.q) self).$init(arg1, arg2, o0, o1);
+        o1 = api.com.squareup.wire.Syntax.PROTO_2;
+        ((api.com.squareup.wire.q) self).$init(fieldEncoding, type, o0, o1);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;Ljava/lang/String;)V */
-    public static void initialize$7(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$7(Object self, Object fieldEncoding, Object type, Object typeUrl) throws Throwable {
         Object o0 = null;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.com.squareup.wire.y.PROTO_2;
-        ((api.com.squareup.wire.q) self).$init(arg1, arg2, arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
+        o0 = api.com.squareup.wire.Syntax.PROTO_2;
+        ((api.com.squareup.wire.q) self).$init(fieldEncoding, type, typeUrl, o0);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;Ljava/lang/String;Lcom/squareup/wire/y;)V */
-    public static void initialize$8(Object self, Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void initialize$8(Object self, Object fieldEncoding, Object type, Object typeUrl, Object syntax) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         int i6 = 0;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         o0 = "syntax";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(syntax, o0);
         i6 = 0;
         o6 = null;
         o1 = self;
-        o2 = arg1;
-        o3 = arg2;
-        o4 = arg3;
-        o5 = arg4;
+        o2 = fieldEncoding;
+        o3 = type;
+        o4 = typeUrl;
+        o5 = syntax;
         ((api.com.squareup.wire.q) o1).$init(o2, o3, o4, o5, o6);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;Ljava/lang/String;Lcom/squareup/wire/y;Ljava/lang/Object;)V */
-    public static void initialize$9(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+    public static void initialize$9(Object self, Object fieldEncoding, Object type, Object typeUrl, Object syntax, Object identity) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i7 = 0;
         o0 = "fieldEncoding";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
         o0 = "syntax";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(syntax, o0);
         i7 = 0;
         o7 = null;
         o1 = self;
-        o2 = arg1;
-        o3 = arg2;
-        o4 = arg3;
-        o5 = arg4;
-        o6 = arg5;
+        o2 = fieldEncoding;
+        o3 = type;
+        o4 = typeUrl;
+        o5 = syntax;
+        o6 = identity;
         ((api.com.squareup.wire.q) o1).$init(o2, o3, o4, o5, o6, o7);
         return;
     }
 
     /** <init>(Lcom/squareup/wire/d;Lkotlin/reflect/KClass;Ljava/lang/String;Lcom/squareup/wire/y;Ljava/lang/Object;Ljava/lang/String;)V */
-    public static void initialize$10(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5, Object arg6) throws Throwable {
+    public static void initialize$10(Object self, Object fieldEncoding, Object arg2, Object typeUrl, Object syntax, Object identity, Object sourceFile) throws Throwable {
         Object o0 = null;
         int iA1 = 0, iA2 = 0, iA3 = 0, iA4 = 0;
         int block = 0;
@@ -419,57 +419,57 @@ public abstract class q {
             switch (block) {
                 case 0:
                     o0 = "fieldEncoding";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(fieldEncoding, o0);
                     o0 = "syntax";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(syntax, o0);
                     ((api.java.lang.Object) self).$init();
-                    ((api.com.squareup.wire.q) self).fieldEncoding = arg1;
+                    ((api.com.squareup.wire.q) self).fieldEncoding = fieldEncoding;
                     ((api.com.squareup.wire.q) self).type = arg2;
-                    ((api.com.squareup.wire.q) self).typeUrl = arg3;
-                    ((api.com.squareup.wire.q) self).syntax = arg4;
-                    ((api.com.squareup.wire.q) self).identity = arg5;
-                    ((api.com.squareup.wire.q) self).sourceFile = arg6;
+                    ((api.com.squareup.wire.q) self).typeUrl = typeUrl;
+                    ((api.com.squareup.wire.q) self).syntax = syntax;
+                    ((api.com.squareup.wire.q) self).identity = identity;
+                    ((api.com.squareup.wire.q) self).sourceFile = sourceFile;
                     iA2 = (self instanceof api.com.squareup.wire.p ? 1 : 0);
                     iA3 = 0;
-                    arg3 = null;
+                    typeUrl = null;
                     if (iA2 != 0) { block = 4; continue; }
                 case 1:
-                    iA4 = (self instanceof api.com.squareup.wire.v ? 1 : 0);
+                    iA4 = (self instanceof api.com.squareup.wire.ProtoAdapter$v ? 1 : 0);
                     if (iA4 == 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg4 = api.com.squareup.wire.d.LENGTH_DELIMITED;
-                    if (arg1 != arg4) { block = 5; continue; }
+                    syntax = api.com.squareup.wire.FieldEncoding.LENGTH_DELIMITED;
+                    if (fieldEncoding != syntax) { block = 5; continue; }
                 case 4:
-                    arg1 = arg3;
+                    fieldEncoding = typeUrl;
                     block = 8; continue;
                 case 5:
-                    arg1 = ((api.com.squareup.wire.q) self).getFieldEncoding$wire_runtime();
-                    if (arg1 == arg4) { block = 7; continue; }
+                    fieldEncoding = ((api.com.squareup.wire.q) self).getFieldEncoding();
+                    if (fieldEncoding == syntax) { block = 7; continue; }
                 case 6:
-                    arg1 = api.com.squareup.wire.p.$allocate();
-                    ((api.com.squareup.wire.p) arg1).$init(self);
+                    fieldEncoding = api.com.squareup.wire.p.$allocate();
+                    ((api.com.squareup.wire.p) fieldEncoding).$init(self);
                     block = 8; continue;
                 case 7:
-                    arg1 = api.java.lang.IllegalArgumentException.$allocate();
+                    fieldEncoding = api.java.lang.IllegalArgumentException.$allocate();
                     arg2 = "Unable to pack a length-delimited type.";
                     arg2 = ((api.java.lang.Object) arg2).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalArgumentException) fieldEncoding).$init(arg2);
+                    throw (Throwable) fieldEncoding;
                 case 8:
-                    ((api.com.squareup.wire.q) self).packedAdapter = arg1;
-                    iA1 = (self instanceof api.com.squareup.wire.v ? 1 : 0);
+                    ((api.com.squareup.wire.q) self).packedAdapter = fieldEncoding;
+                    iA1 = (self instanceof api.com.squareup.wire.ProtoAdapter$v ? 1 : 0);
                     if (iA1 != 0) { block = 12; continue; }
                 case 9:
                     if (iA2 == 0) { block = 11; continue; }
                 case 10:
                     block = 12; continue;
                 case 11:
-                    arg3 = api.com.squareup.wire.v.$allocate();
-                    ((api.com.squareup.wire.v) arg3).$init(self);
+                    typeUrl = api.com.squareup.wire.ProtoAdapter$v.$allocate();
+                    ((api.com.squareup.wire.ProtoAdapter$v) typeUrl).$init(self);
                 case 12:
-                    ((api.com.squareup.wire.q) self).repeatedAdapter = arg3;
+                    ((api.com.squareup.wire.q) self).repeatedAdapter = typeUrl;
                     return;
             }
         }
@@ -516,7 +516,7 @@ public abstract class q {
     public static Object get(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).a(arg1);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).a(arg1);
         return arg1;
     }
 
@@ -524,7 +524,7 @@ public abstract class q {
     public static Object get$2(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).b(arg1);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).b(arg1);
         return arg1;
     }
 
@@ -532,7 +532,7 @@ public abstract class q {
     public static Object get$3(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).c(arg1);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).c(arg1);
         return arg1;
     }
 
@@ -540,7 +540,7 @@ public abstract class q {
     public static Object get$4(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).d(arg1, arg2);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).d(arg1, arg2);
         return arg1;
     }
 
@@ -548,7 +548,7 @@ public abstract class q {
     public static Object newEnumAdapter(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).e(arg1);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).e(arg1);
         return arg1;
     }
 
@@ -556,7 +556,7 @@ public abstract class q {
     public static Object newMapAdapter(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).f(arg1, arg2);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).f(arg1, arg2);
         return arg1;
     }
 
@@ -564,7 +564,7 @@ public abstract class q {
     public static Object newMessageAdapter(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).g(arg1);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).g(arg1);
         return arg1;
     }
 
@@ -572,7 +572,7 @@ public abstract class q {
     public static Object newMessageAdapter$2(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).h(arg1, arg2);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).h(arg1, arg2);
         return arg1;
     }
 
@@ -580,7 +580,7 @@ public abstract class q {
     public static Object newMessageAdapter$3(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).i(arg1, arg2, arg3);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).i(arg1, arg2, arg3);
         return arg1;
     }
 
@@ -588,7 +588,7 @@ public abstract class q {
     public static Object newMessageAdapter$4(Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
         Object o0 = null;
         o0 = api.com.squareup.wire.q.Companion;
-        arg1 = ((api.com.squareup.wire.q$a) o0).j(arg1, arg2, arg3, arg4);
+        arg1 = ((api.com.squareup.wire.ProtoAdapter$a$q$a) o0).j(arg1, arg2, arg3, arg4);
         return arg1;
     }
 
@@ -600,7 +600,7 @@ public abstract class q {
             switch (block) {
                 case 0:
                     o0 = ((api.com.squareup.wire.q) self).fieldEncoding;
-                    o1 = api.com.squareup.wire.d.LENGTH_DELIMITED;
+                    o1 = api.com.squareup.wire.FieldEncoding.LENGTH_DELIMITED;
                     if (o0 == o1) { block = 4; continue; }
                 case 1:
                     o0 = ((api.com.squareup.wire.q) self).packedAdapter;
@@ -643,127 +643,127 @@ public abstract class q {
     }
 
     /** decode(LZ8/d;)Ljava/lang/Object; */
-    public static Object decode(Object self, Object arg1) throws Throwable {
+    public static Object decode(Object self, Object source) throws Throwable {
         Object o0 = null;
         o0 = "source";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.com.squareup.wire.t.$allocate();
-        ((api.com.squareup.wire.t) o0).$init(arg1);
-        arg1 = ((api.com.squareup.wire.q) self).decode(o0);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(source, o0);
+        o0 = api.com.squareup.wire.ProtoReader.$allocate();
+        ((api.com.squareup.wire.ProtoReader) o0).$init(source);
+        source = ((api.com.squareup.wire.q) self).decode(o0);
+        return source;
     }
 
     /** decode(LZ8/e;)Ljava/lang/Object; */
-    public static Object decode$2(Object self, Object arg1) throws Throwable {
+    public static Object decode2(Object self, Object bytes) throws Throwable {
         Object o0 = null;
         o0 = "bytes";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.Z8.b.$allocate();
-        ((api.Z8.b) o0).$init();
-        arg1 = ((api.Z8.b) o0).Z0(arg1);
-        arg1 = ((api.com.squareup.wire.q) self).decode$2(arg1);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(bytes, o0);
+        o0 = api.Z8.Buffer.$allocate();
+        ((api.Z8.Buffer) o0).$init();
+        bytes = ((api.Z8.Buffer) o0).Z0(bytes);
+        bytes = ((api.com.squareup.wire.q) self).decode2(bytes);
+        return bytes;
     }
 
     /** decode(Ljava/io/InputStream;)Ljava/lang/Object; */
-    public static Object decode$3(Object self, Object arg1) throws Throwable {
+    public static Object decode3(Object self, Object stream) throws Throwable {
         Object o0 = null;
         o0 = "stream";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = api.Z8.g.e(arg1);
-        arg1 = api.Z8.g.b(arg1);
-        arg1 = ((api.com.squareup.wire.q) self).decode$2(arg1);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(stream, o0);
+        stream = api.Z8.g.e(stream);
+        stream = api.Z8.g.b(stream);
+        stream = ((api.com.squareup.wire.q) self).decode2(stream);
+        return stream;
     }
 
     /** decode([B)Ljava/lang/Object; */
-    public static Object decode$4(Object self, Object arg1) throws Throwable {
+    public static Object decode4(Object self, Object bytes) throws Throwable {
         Object o0 = null;
         o0 = "bytes";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.Z8.b.$allocate();
-        ((api.Z8.b) o0).$init();
-        arg1 = ((api.Z8.b) o0).a1(arg1);
-        arg1 = ((api.com.squareup.wire.q) self).decode$2(arg1);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(bytes, o0);
+        o0 = api.Z8.Buffer.$allocate();
+        ((api.Z8.Buffer) o0).$init();
+        bytes = ((api.Z8.Buffer) o0).a1(bytes);
+        bytes = ((api.com.squareup.wire.q) self).decode2(bytes);
+        return bytes;
     }
 
     /** encode(LZ8/c;Ljava/lang/Object;)V */
-    public static void encode(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void encode(Object self, Object sink, Object value) throws Throwable {
         Object o0 = null;
         o0 = "sink";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.com.squareup.wire.w.$allocate();
-        ((api.com.squareup.wire.w) o0).$init();
-        ((api.com.squareup.wire.q) self).encode$2(o0, arg2);
-        ((api.com.squareup.wire.w) o0).n(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(sink, o0);
+        o0 = api.com.squareup.wire.ReverseProtoWriter.$allocate();
+        ((api.com.squareup.wire.ReverseProtoWriter) o0).$init();
+        ((api.com.squareup.wire.q) self).encode2(o0, value);
+        ((api.com.squareup.wire.ReverseProtoWriter) o0).n(sink);
         return;
     }
 
     /** encode(Lcom/squareup/wire/w;Ljava/lang/Object;)V */
-    public static void encode$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void encode2(Object self, Object writer, Object value) throws Throwable {
         Object o0 = null;
         o0 = "writer";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        o0 = api.com.squareup.wire.s.$allocate();
-        ((api.com.squareup.wire.s) o0).$init(self, arg2);
-        ((api.com.squareup.wire.w) arg1).j(o0);
+        api.kotlin.jvm.internal.Intrinsics.g(writer, o0);
+        o0 = api.com.squareup.wire.ProtoAdapter$s.$allocate();
+        ((api.com.squareup.wire.ProtoAdapter$s) o0).$init(self, value);
+        ((api.com.squareup.wire.ReverseProtoWriter) writer).j(o0);
         return;
     }
 
     /** encode(Ljava/io/OutputStream;Ljava/lang/Object;)V */
-    public static void encode$3(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void encode3(Object self, Object stream, Object value) throws Throwable {
         Object o0 = null;
         o0 = "stream";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        arg1 = api.Z8.g.d(arg1);
-        arg1 = api.Z8.g.a(arg1);
-        ((api.com.squareup.wire.q) self).encode$3(arg1, arg2);
-        ((api.Z8.c) arg1).w();
+        api.kotlin.jvm.internal.Intrinsics.g(stream, o0);
+        stream = api.Z8.g.d(stream);
+        stream = api.Z8.g.a(stream);
+        ((api.com.squareup.wire.q) self).encode3(stream, value);
+        ((api.Z8.BufferedSink) stream).w();
         return;
     }
 
     /** encode(Ljava/lang/Object;)[B */
-    public static Object encode$4(Object self, Object arg1) throws Throwable {
+    public static Object encode4(Object self, Object value) throws Throwable {
         Object o0 = null;
-        o0 = api.Z8.b.$allocate();
-        ((api.Z8.b) o0).$init();
-        ((api.com.squareup.wire.q) self).encode$3(o0, arg1);
-        arg1 = ((api.Z8.b) o0).x0();
-        return arg1;
+        o0 = api.Z8.Buffer.$allocate();
+        ((api.Z8.Buffer) o0).$init();
+        ((api.com.squareup.wire.q) self).encode3(o0, value);
+        value = ((api.Z8.Buffer) o0).x0();
+        return value;
     }
 
     /** encodeByteString(Ljava/lang/Object;)LZ8/e; */
-    public static Object encodeByteString(Object self, Object arg1) throws Throwable {
+    public static Object encodeByteString(Object self, Object value) throws Throwable {
         Object o0 = null;
-        o0 = api.Z8.b.$allocate();
-        ((api.Z8.b) o0).$init();
-        ((api.com.squareup.wire.q) self).encode$3(o0, arg1);
-        arg1 = ((api.Z8.b) o0).I0();
-        return arg1;
+        o0 = api.Z8.Buffer.$allocate();
+        ((api.Z8.Buffer) o0).$init();
+        ((api.com.squareup.wire.q) self).encode3(o0, value);
+        value = ((api.Z8.Buffer) o0).I0();
+        return value;
     }
 
     /** encodeWithTag(Lcom/squareup/wire/u;ILjava/lang/Object;)V */
-    public static void encodeWithTag(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void encodeWithTag(Object self, Object writer, int tag, Object value) throws Throwable {
         Object o0 = null, oA2 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    if (arg3 == null) { block = 4; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.g(writer, o0);
+                    if (value == null) { block = 4; continue; }
                 case 1:
-                    o0 = ((api.com.squareup.wire.q) self).getFieldEncoding$wire_runtime();
-                    ((api.com.squareup.wire.u) arg1).f(arg2, o0);
-                    oA2 = ((api.com.squareup.wire.q) self).getFieldEncoding$wire_runtime();
-                    o0 = api.com.squareup.wire.d.LENGTH_DELIMITED;
+                    o0 = ((api.com.squareup.wire.q) self).getFieldEncoding();
+                    ((api.com.squareup.wire.ProtoWriter) writer).f(tag, o0);
+                    oA2 = ((api.com.squareup.wire.q) self).getFieldEncoding();
+                    o0 = api.com.squareup.wire.FieldEncoding.LENGTH_DELIMITED;
                     if (oA2 != o0) { block = 3; continue; }
                 case 2:
-                    arg2 = ((api.com.squareup.wire.q) self).encodedSize(arg3);
-                    ((api.com.squareup.wire.u) arg1).g(arg2);
+                    tag = ((api.com.squareup.wire.q) self).encodedSize(value);
+                    ((api.com.squareup.wire.ProtoWriter) writer).g(tag);
                 case 3:
-                    ((api.com.squareup.wire.q) self).encode(arg1, arg3);
+                    ((api.com.squareup.wire.q) self).encode(writer, value);
                 case 4:
                     return;
             }
@@ -771,7 +771,7 @@ public abstract class q {
     }
 
     /** encodeWithTag(Lcom/squareup/wire/w;ILjava/lang/Object;)V */
-    public static void encodeWithTag$2(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void encodeWithTag2(Object self, Object writer, int tag, Object value) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA3 = 0;
         int block = 0;
@@ -779,24 +779,24 @@ public abstract class q {
             switch (block) {
                 case 0:
                     o0 = "writer";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    if (arg3 == null) { block = 5; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.g(writer, o0);
+                    if (value == null) { block = 5; continue; }
                 case 1:
-                    o0 = ((api.com.squareup.wire.q) self).getFieldEncoding$wire_runtime();
-                    o1 = api.com.squareup.wire.d.LENGTH_DELIMITED;
+                    o0 = ((api.com.squareup.wire.q) self).getFieldEncoding();
+                    o1 = api.com.squareup.wire.FieldEncoding.LENGTH_DELIMITED;
                     if (o0 != o1) { block = 3; continue; }
                 case 2:
-                    i0 = ((api.com.squareup.wire.w) arg1).c();
-                    ((api.com.squareup.wire.q) self).encode$2(arg1, arg3);
-                    iA3 = ((api.com.squareup.wire.w) arg1).c();
+                    i0 = ((api.com.squareup.wire.ReverseProtoWriter) writer).getByteCount();
+                    ((api.com.squareup.wire.q) self).encode2(writer, value);
+                    iA3 = ((api.com.squareup.wire.ReverseProtoWriter) writer).getByteCount();
                     iA3 = iA3 - i0;
-                    ((api.com.squareup.wire.w) arg1).o(iA3);
+                    ((api.com.squareup.wire.ReverseProtoWriter) writer).o(iA3);
                     block = 4; continue;
                 case 3:
-                    ((api.com.squareup.wire.q) self).encode$2(arg1, arg3);
+                    ((api.com.squareup.wire.q) self).encode2(writer, value);
                 case 4:
-                    arg3 = ((api.com.squareup.wire.q) self).getFieldEncoding$wire_runtime();
-                    ((api.com.squareup.wire.w) arg1).m(arg2, arg3);
+                    value = ((api.com.squareup.wire.q) self).getFieldEncoding();
+                    ((api.com.squareup.wire.ReverseProtoWriter) writer).m(tag, value);
                 case 5:
                     return;
             }
@@ -804,39 +804,39 @@ public abstract class q {
     }
 
     /** encodedSizeWithTag(ILjava/lang/Object;)I */
-    public static int encodedSizeWithTag(Object self, int arg1, Object arg2) throws Throwable {
+    public static int encodedSizeWithTag(Object self, int tag, Object value) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int i0 = 0, iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg2 != null) { block = 2; continue; }
+                    if (value != null) { block = 2; continue; }
                 case 1:
-                    arg1 = 0;
+                    tag = 0;
                     oA1 = null;
                     block = 5; continue;
                 case 2:
-                    iA2 = ((api.com.squareup.wire.q) self).encodedSize(arg2);
-                    o0 = ((api.com.squareup.wire.q) self).getFieldEncoding$wire_runtime();
-                    o1 = api.com.squareup.wire.d.LENGTH_DELIMITED;
+                    iA2 = ((api.com.squareup.wire.q) self).encodedSize(value);
+                    o0 = ((api.com.squareup.wire.q) self).getFieldEncoding();
+                    o1 = api.com.squareup.wire.FieldEncoding.LENGTH_DELIMITED;
                     if (o0 != o1) { block = 4; continue; }
                 case 3:
-                    o0 = api.com.squareup.wire.u.b;
-                    i0 = ((api.com.squareup.wire.u$a) o0).h(iA2);
+                    o0 = api.com.squareup.wire.ProtoWriter.b;
+                    i0 = ((api.com.squareup.wire.ProtoWriter$a) o0).h(iA2);
                     iA2 = iA2 + i0;
                 case 4:
-                    o0 = api.com.squareup.wire.u.b;
-                    arg1 = ((api.com.squareup.wire.u$a) o0).g(arg1);
-                    arg1 = arg1 + iA2;
+                    o0 = api.com.squareup.wire.ProtoWriter.b;
+                    tag = ((api.com.squareup.wire.ProtoWriter$a) o0).g(tag);
+                    tag = tag + iA2;
                 case 5:
-                    return arg1;
+                    return tag;
             }
         }
     }
 
     /** getFieldEncoding$wire_runtime()Lcom/squareup/wire/d; */
-    public static Object getFieldEncoding$wire_runtime(Object self) throws Throwable {
+    public static Object getFieldEncoding(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.squareup.wire.q) self).fieldEncoding;
         return o0;
@@ -850,14 +850,14 @@ public abstract class q {
     }
 
     /** getPackedAdapter$wire_runtime()Lcom/squareup/wire/q; */
-    public static Object getPackedAdapter$wire_runtime(Object self) throws Throwable {
+    public static Object getPackedAdapter(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.squareup.wire.q) self).packedAdapter;
         return o0;
     }
 
     /** getRepeatedAdapter$wire_runtime()Lcom/squareup/wire/q; */
-    public static Object getRepeatedAdapter$wire_runtime(Object self) throws Throwable {
+    public static Object getRepeatedAdapter(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.squareup.wire.q) self).repeatedAdapter;
         return o0;
@@ -892,7 +892,7 @@ public abstract class q {
     }
 
     /** isStruct$wire_runtime()Z */
-    public static int isStruct$wire_runtime(Object self) throws Throwable {
+    public static int isStruct(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -900,19 +900,19 @@ public abstract class q {
             switch (block) {
                 case 0:
                     o0 = api.com.squareup.wire.q.STRUCT_MAP;
-                    i0 = api.kotlin.jvm.internal.p.b(self, o0);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(self, o0);
                     if (i0 != 0) { block = 6; continue; }
                 case 1:
                     o0 = api.com.squareup.wire.q.STRUCT_LIST;
-                    i0 = api.kotlin.jvm.internal.p.b(self, o0);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(self, o0);
                     if (i0 != 0) { block = 6; continue; }
                 case 2:
                     o0 = api.com.squareup.wire.q.STRUCT_VALUE;
-                    i0 = api.kotlin.jvm.internal.p.b(self, o0);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(self, o0);
                     if (i0 != 0) { block = 6; continue; }
                 case 3:
                     o0 = api.com.squareup.wire.q.STRUCT_NULL;
-                    i0 = api.kotlin.jvm.internal.p.b(self, o0);
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(self, o0);
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
                     block = 6; continue;
@@ -929,13 +929,13 @@ public abstract class q {
     }
 
     /** toString(Ljava/lang/Object;)Ljava/lang/String; */
-    public static Object $toString(Object self, Object arg1) throws Throwable {
-        arg1 = api.java.lang.String.valueOf(arg1);
-        return arg1;
+    public static Object $toString(Object self, Object value) throws Throwable {
+        value = api.java.lang.String.valueOf(value);
+        return value;
     }
 
     /** tryDecode(Lcom/squareup/wire/t;Ljava/util/List;)V */
-    public static void tryDecode(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void tryDecode(Object self, Object reader, Object destination) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -943,14 +943,14 @@ public abstract class q {
             switch (block) {
                 case 0:
                     o0 = "reader";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(reader, o0);
                     o0 = "destination";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    i0 = ((api.com.squareup.wire.t) arg1).d();
+                    api.kotlin.jvm.internal.Intrinsics.g(destination, o0);
+                    i0 = ((api.com.squareup.wire.ProtoReader) reader).d();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.com.squareup.wire.q) self).decode(arg1);
-                    ((api.java.util.List) arg2).add(arg1);
+                    reader = ((api.com.squareup.wire.q) self).decode(reader);
+                    ((api.java.util.List) destination).add(reader);
                 case 2:
                     return;
             }
@@ -958,7 +958,7 @@ public abstract class q {
     }
 
     /** withLabel$wire_runtime(Lcom/squareup/wire/A$a;)Lcom/squareup/wire/q; */
-    public static Object withLabel$wire_runtime(Object self, Object arg1) throws Throwable {
+    public static Object withLabel(Object self, Object label) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -966,22 +966,22 @@ public abstract class q {
             switch (block) {
                 case 0:
                     o0 = "label";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.com.squareup.wire.A$a) arg1).isRepeated();
+                    api.kotlin.jvm.internal.Intrinsics.g(label, o0);
+                    i0 = ((api.com.squareup.wire.WireField$a) label).isRepeated();
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
-                    iA1 = ((api.com.squareup.wire.A$a) arg1).isPacked();
+                    iA1 = ((api.com.squareup.wire.WireField$a) label).isPacked();
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
-                    arg1 = ((api.com.squareup.wire.q) self).asPacked();
+                    label = ((api.com.squareup.wire.q) self).asPacked();
                     block = 5; continue;
                 case 3:
-                    arg1 = ((api.com.squareup.wire.q) self).asRepeated();
+                    label = ((api.com.squareup.wire.q) self).asRepeated();
                     block = 5; continue;
                 case 4:
-                    arg1 = self;
+                    label = self;
                 case 5:
-                    return arg1;
+                    return label;
             }
         }
     }

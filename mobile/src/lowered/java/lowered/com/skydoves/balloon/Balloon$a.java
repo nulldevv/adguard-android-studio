@@ -1,6 +1,6 @@
 package lowered.com.skydoves.balloon;
 
-/** com.skydoves.balloon.Balloon$a */
+/** Balloon.kt (com.skydoves.balloon.Balloon$a) */
 public final class Balloon$a {
     /** [Lcom/skydoves/balloon/Balloon$a; */
     public static Object[] $VALUES;

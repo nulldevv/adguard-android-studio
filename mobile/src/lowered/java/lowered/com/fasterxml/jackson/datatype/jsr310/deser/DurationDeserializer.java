@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.datatype.jsr310.deser;
 
-/** com.fasterxml.jackson.datatype.jsr310.deser.DurationDeserializer */
+/** DurationDeserializer.java (com.fasterxml.jackson.datatype.jsr310.deser.DurationDeserializer) */
 public final class DurationDeserializer {
     /** Lcom/fasterxml/jackson/datatype/jsr310/deser/DurationDeserializer; */
     public static Object INSTANCE;

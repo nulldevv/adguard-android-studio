@@ -1,6 +1,6 @@
 package lowered.androidx.savedstate;
 
-/** androidx.savedstate.SavedStateRegistryController$Companion */
+/** SavedStateRegistryController.kt (androidx.savedstate.SavedStateRegistryController$Companion) */
 public final class SavedStateRegistryController$Companion {
 
     /** <init>()V */
@@ -16,15 +16,15 @@ public final class SavedStateRegistryController$Companion {
     }
 
     /** create(Landroidx/savedstate/SavedStateRegistryOwner;)Landroidx/savedstate/SavedStateRegistryController; */
-    public static Object create(Object self, Object arg1) throws Throwable {
+    public static Object create(Object self, Object owner) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
         o0 = "owner";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(owner, o0);
         o0 = api.androidx.savedstate.SavedStateRegistryController.$allocate();
         i1 = 0;
         o1 = null;
-        ((api.androidx.savedstate.SavedStateRegistryController) o0).$init(arg1, o1);
+        ((api.androidx.savedstate.SavedStateRegistryController) o0).$init(owner, o1);
         return o0;
     }
 }

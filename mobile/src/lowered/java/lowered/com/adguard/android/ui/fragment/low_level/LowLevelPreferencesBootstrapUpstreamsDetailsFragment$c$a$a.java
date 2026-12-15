@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.low_level;
 
-/** com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$c$a$a */
+/** InputExtensions.kt (com.adguard.android.ui.fragment.low_level.LowLevelPreferencesBootstrapUpstreamsDetailsFragment$c$a$a) */
 public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$c$a$a {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/ConstructLEIT; */
     public Object e;
@@ -33,7 +33,7 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$c$a$a {
                     i2 = 2;
                     i3 = 0;
                     o3 = null;
-                    arg1 = api.x3.e.e(arg1, o0, i1, i2, o3);
+                    arg1 = api.x3.CharSequenceExtensions.e(arg1, o0, i1, i2, o3);
                     if (arg1 == null) { block = 12; continue; }
                 case 2:
                     i0 = ((api.java.util.Collection) arg1).isEmpty();
@@ -50,8 +50,8 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$c$a$a {
                 case 6:
                     o0 = ((api.java.util.Iterator) arg1).next();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.String.class);
-                    o5 = api.G5.e.n;
-                    i5 = api.G5.f.d(o5, o0, i1, i2, o3);
+                    o5 = api.G5.Networker.n;
+                    i5 = api.G5.NetworkerCommonPart.d(o5, o0, i1, i2, o3);
                     if (i5 != 0) { block = 5; continue; }
                 case 7:
                     i0 = ((api.java.lang.CharSequence) o0).length();
@@ -74,7 +74,7 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$c$a$a {
                     i1 = api.e.l.Pm;
                     o0 = ((api.android.content.Context) o0).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) arg1).z(o0, i4);
                 case 12:
                     return;
@@ -83,12 +83,12 @@ public final class LowLevelPreferencesBootstrapUpstreamsDetailsFragment$c$a$a {
     }
 
     /** beforeTextChanged(Ljava/lang/CharSequence;III)V */
-    public static void beforeTextChanged(Object self, Object arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void beforeTextChanged(Object self, Object text, int start, int count, int after) throws Throwable {
         return;
     }
 
     /** onTextChanged(Ljava/lang/CharSequence;III)V */
-    public static void onTextChanged(Object self, Object arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void onTextChanged(Object self, Object text, int start, int before, int count) throws Throwable {
         return;
     }
 }

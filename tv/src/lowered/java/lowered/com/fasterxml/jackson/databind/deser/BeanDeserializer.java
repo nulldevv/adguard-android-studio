@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.BeanDeserializer */
+/** BeanDeserializer.java (com.fasterxml.jackson.databind.deser.BeanDeserializer) */
 public final class BeanDeserializer {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/util/NameTransformer; */

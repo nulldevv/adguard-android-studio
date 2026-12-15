@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.CollapsingTextHelper */
+/** CollapsingTextHelper.java (com.google.android.material.internal.CollapsingTextHelper) */
 public final class CollapsingTextHelper {
     public static final boolean DEBUG_DRAW = false;
     /** Landroid/graphics/Paint; */
@@ -896,7 +896,7 @@ public final class CollapsingTextHelper {
                     oA2 = ((api.java.lang.Throwable) oA1).getCause();
                     oA2 = ((api.java.lang.Throwable) oA2).getMessage();
                     oA3 = "CollapsingTextHelper";
-                    api.io.sentry.android.core.w0.e(oA3, oA2, oA1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA3, oA2, oA1);
                     arg1 = 0;
                     oA1 = null;
                 case 7:

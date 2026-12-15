@@ -1,6 +1,6 @@
 package lowered.androidx.core.view.accessibility;
 
-/** androidx.core.view.accessibility.AccessibilityNodeProviderCompat$AccessibilityNodeProviderApi19 */
+/** AccessibilityNodeProviderCompat.java (androidx.core.view.accessibility.AccessibilityNodeProviderCompat$AccessibilityNodeProviderApi19) */
 public final class AccessibilityNodeProviderCompat$AccessibilityNodeProviderApi19 {
     /** Landroidx/core/view/accessibility/AccessibilityNodeProviderCompat; */
     public Object mCompat;

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment */
+/** SecurityCertificateFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) */
 public final class SecurityCertificateFragment {
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment$b; */
     public static Object u;
@@ -11,19 +11,19 @@ public final class SecurityCertificateFragment {
     /** Le7/g; */
     public Object m;
     /** Le7/g; */
-    public Object n;
+    public Object links;
     /** Le7/g; */
-    public Object o;
+    public Object magiskHelper;
     /** Le7/g; */
-    public Object p;
+    public Object threading;
     /** LN4/Q; */
-    public Object q;
+    public Object recyclerAssistant;
     /** Lb5/a; */
-    public Object r;
+    public Object httpsFilteringDisabledSnack;
     /** Landroidx/recyclerview/widget/RecyclerView; */
-    public Object s;
+    public Object recyclerView;
     /** Lcom/adguard/mobile/multikit/common/ui/view/AnimationView; */
-    public Object t;
+    public Object preloader;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -34,12 +34,12 @@ public final class SecurityCertificateFragment {
         o1 = null;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$b) o0).$init(o1);
         api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment.u = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment.v = o0;
         o0 = "me.weishu.kernelsu";
         o1 = "com.rifsxd.ksunext";
@@ -53,19 +53,19 @@ public final class SecurityCertificateFragment {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.P1.j) self).$init();
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$c0.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$c0) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d0.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d0) o2).$init(self);
-        o3 = api.e7.k.NONE;
+        o3 = api.e7.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e0.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e0) o4).$init(o2);
         o2 = api.e7.h.a(o3, o4);
-        o3 = api.S2.i.class;
-        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o3 = api.S2.SecurityCertificateViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f0.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f0) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g0.$allocate();
@@ -76,15 +76,15 @@ public final class SecurityCertificateFragment {
         o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Z.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Z) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).n = o0;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).links = o0;
         o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a0.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a0) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).o = o0;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).magiskHelper = o0;
         o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$b0.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$b0) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).p = o0;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).threading = o0;
         return;
     }
 
@@ -125,11 +125,11 @@ public final class SecurityCertificateFragment {
     }
 
     /** G0()LD1/h; */
-    public static Object G0(Object self) throws Throwable {
+    public static Object getLinks(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).n;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.D1.h.class);
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).links;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.D1.Links.class);
         return o0;
     }
 
@@ -146,11 +146,11 @@ public final class SecurityCertificateFragment {
     }
 
     /** I0()Lm3/N; */
-    public static Object I0(Object self) throws Throwable {
+    public static Object getThreading(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).p;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.m3.N.class);
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).threading;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.m3.Threading.class);
         return o0;
     }
 
@@ -217,70 +217,70 @@ public final class SecurityCertificateFragment {
 
     /** T(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;)LD1/h; */
     public static Object T(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).G0();
+        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).getLinks();
         return arg1;
     }
 
     /** U(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;)Lcom/adguard/mobile/multikit/common/ui/view/AnimationView; */
     public static Object U(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).t;
+        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).preloader;
         return arg1;
     }
 
     /** V(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;)LN4/Q; */
     public static Object V(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).q;
+        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).recyclerAssistant;
         return arg1;
     }
 
     /** W(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;)Landroidx/recyclerview/widget/RecyclerView; */
     public static Object W(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).s;
+        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).recyclerView;
         return arg1;
     }
 
     /** X(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;)Lm3/N; */
     public static Object X(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).I0();
+        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).getThreading();
         return arg1;
     }
 
     /** X0(LL4/b;Landroid/view/View;)V */
     public static void X0(Object arg1, Object arg2) throws Throwable {
         arg2 = "$popup";
-        api.kotlin.jvm.internal.p.g(arg1, arg2);
-        ((api.L4.b) arg1).show();
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg2);
+        ((api.L4.PopupInterface$b) arg1).show();
         return;
     }
 
     /** Y(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;)LS2/i; */
     public static Object Y(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).J0();
+        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).getVm();
         return arg1;
     }
 
     /** Y0(LC5/b;)LN4/Q; */
-    public static Object Y0(Object self, Object arg1) throws Throwable {
+    public static Object Y0(Object self, Object configurationHolder) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).s;
+                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).recyclerView;
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "recyclerView";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     o0 = o1;
                 case 2:
                     o2 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$S.$allocate();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$S) o2).$init(arg1, self);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$S) o2).$init(configurationHolder, self);
                     iA1 = 2;
-                    arg1 = api.N4.K.d(o0, o1, o2, iA1, o1);
-                    return arg1;
+                    configurationHolder = api.N4.LinearRecyclerPackager$K.d(o0, o1, o2, iA1, o1);
+                    return configurationHolder;
             }
         }
     }
@@ -299,7 +299,7 @@ public final class SecurityCertificateFragment {
 
     /** b0(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;)V */
     public static void b0(Object arg1) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.a) arg1).y();
+        ((api.com.adguard.android.ui.fragment.BackButtonFragment) arg1).y();
         return;
     }
 
@@ -343,7 +343,7 @@ public final class SecurityCertificateFragment {
 
     /** i0(Lcom/adguard/android/ui/fragment/preferences/network/https/SecurityCertificateFragment;LN4/Q;)V */
     public static void i0(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).q = arg2;
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) arg1).recyclerAssistant = arg2;
         return;
     }
 
@@ -400,7 +400,7 @@ public final class SecurityCertificateFragment {
                     i1 = api.e.l.ll;
                     o0 = ((api.android.content.Context) o0).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i4 = api.e.l.ul;
                     i5 = api.e.l.nl;
@@ -412,7 +412,7 @@ public final class SecurityCertificateFragment {
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o2).$init(o3, i4, i5, o6, i7);
                     i2 = api.e.l.cl;
                     i3 = api.e.l.Vk;
-                    arg1 = ((api.S2.i$d$b) arg1).g();
+                    arg1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).E0(i2, i3, arg1);
                     o8 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i4 = api.e.l.tl;
@@ -421,7 +421,7 @@ public final class SecurityCertificateFragment {
                     o3 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o2).$init(o3, i4, i5, o6, i7);
                     i0 = 3;
-                    o0 = new api.N4.S[i0];
+                    o0 = new api.N4.RecyclerEntities$S[i0];
                     i2 = 0;
                     o2 = null;
                     ((Object[]) o0)[i2] = o1;
@@ -452,10 +452,10 @@ public final class SecurityCertificateFragment {
                     i1 = api.e.l.ll;
                     o6 = ((api.android.content.Context) o0).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o6, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o1);
                     i2 = api.e.l.jl;
                     o11 = ((api.android.content.Context) o0).getString(i2);
-                    api.kotlin.jvm.internal.p.f(o11, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o11, o1);
                     o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i4 = api.e.l.ul;
                     i5 = api.e.l.nl;
@@ -466,7 +466,7 @@ public final class SecurityCertificateFragment {
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o2).$init(o3, i4, i5, o6, i7);
                     i1 = api.e.l.cl;
                     i2 = api.e.l.Vk;
-                    arg1 = ((api.S2.i$d$b) arg1).g();
+                    arg1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).E0(i1, i2, arg1);
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i9 = api.e.l.tl;
@@ -477,7 +477,7 @@ public final class SecurityCertificateFragment {
                     o8 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o7).$init(o8, i9, i10, o11, i12);
                     i2 = 3;
-                    o2 = new api.N4.S[i2];
+                    o2 = new api.N4.RecyclerEntities$S[i2];
                     i3 = 0;
                     o3 = null;
                     ((Object[]) o2)[i3] = o0;
@@ -511,21 +511,21 @@ public final class SecurityCertificateFragment {
                     o0 = api.f7.q.m();
                     return o0;
                 case 2:
-                    o0 = api.b2.p.a;
+                    o0 = api.b2.DateUtils.a;
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$l) arg1).j();
-                    o12 = ((api.b2.p) o0).b(o7, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).j();
+                    o12 = ((api.b2.DateUtils) o0).b(o7, i1, o2);
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$l) arg1).l();
-                    o0 = ((api.b2.p) o0).b(o7, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).l();
+                    o0 = ((api.b2.DateUtils) o0).b(o7, i1, o2);
                     i1 = api.e.l.Hk;
                     o13 = ((api.android.content.Context) o6).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o13, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o13, o1);
                     o14 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.ul;
                     i3 = api.e.l.nl;
-                    i1 = ((api.S2.i$d$b$l) arg1).k();
+                    i1 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).k();
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     o4 = o0;
@@ -533,7 +533,7 @@ public final class SecurityCertificateFragment {
                 case 4:
                     o4 = o13;
                 case 5:
-                    i0 = ((api.S2.i$d$b$l) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).k();
                     i5 = i0 ^ 1;
                     o0 = o14;
                     o1 = self;
@@ -541,7 +541,7 @@ public final class SecurityCertificateFragment {
                     o15 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.tl;
                     i3 = api.e.l.ol;
-                    i0 = ((api.S2.i$d$b$l) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).i();
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     o4 = o12;
@@ -549,13 +549,13 @@ public final class SecurityCertificateFragment {
                 case 7:
                     o4 = o13;
                 case 8:
-                    i0 = ((api.S2.i$d$b$l) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).i();
                     i5 = i0 ^ 1;
                     o0 = o15;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
                     i0 = api.e.l.Tk;
-                    o1 = ((api.S2.i$d$b) arg1).g();
+                    o1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     if (o1 == null) { block = 10; continue; }
                 case 9:
                     i1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) o7).T0(o1);
@@ -563,7 +563,7 @@ public final class SecurityCertificateFragment {
                 case 10:
                     i1 = api.e.l.Qk;
                 case 11:
-                    o2 = ((api.S2.i$d$b) arg1).g();
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     o12 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) o7).E0(i0, i1, o2);
                     o13 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d.$allocate();
                     i2 = api.e.l.Pk;
@@ -571,12 +571,12 @@ public final class SecurityCertificateFragment {
                     i4 = api.e.l.Ok;
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$v.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$v) o5).$init(o6);
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$w.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$w) o1).$init(o7);
                     o6 = "reinstall-intermediate-ca";
-                    ((api.e7.n) o0).$init(o6, o1);
-                    o6 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o6, o1);
+                    o6 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     o0 = o13;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o0).$init(o1, i2, i3, i4, o5, o6);
@@ -590,39 +590,39 @@ public final class SecurityCertificateFragment {
                     o0 = o6;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e) o0).$init(o1, i2, i3, i4, o5);
-                    i0 = ((api.S2.i$d$b$l) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).k();
                     if (i0 == 0) { block = 14; continue; }
                 case 12:
-                    i0 = ((api.S2.i$d$b$l) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).i();
                     if (i0 == 0) { block = 14; continue; }
                 case 13:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o14;
                     ((Object[]) o0)[i11] = o12;
                     ((Object[]) o0)[i8] = o15;
                     o0 = api.f7.q.p(o0);
                     block = 21; continue;
                 case 14:
-                    i0 = ((api.S2.i$d$b$l) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).k();
                     if (i0 == 0) { block = 17; continue; }
                 case 15:
-                    i0 = ((api.S2.i$d$b$l) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).i();
                     if (i0 != 0) { block = 17; continue; }
                 case 16:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o14;
                     ((Object[]) o0)[i11] = o6;
                     ((Object[]) o0)[i8] = o15;
                     o0 = api.f7.q.p(o0);
                     block = 21; continue;
                 case 17:
-                    i0 = ((api.S2.i$d$b$l) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).k();
                     if (i0 != 0) { block = 20; continue; }
                 case 18:
-                    i0 = ((api.S2.i$d$b$l) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$l) arg1).i();
                     if (i0 == 0) { block = 20; continue; }
                 case 19:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o14;
                     ((Object[]) o0)[i11] = o13;
                     ((Object[]) o0)[i8] = o15;
@@ -654,11 +654,11 @@ public final class SecurityCertificateFragment {
                     i1 = api.e.l.ll;
                     o6 = ((api.android.content.Context) o0).getString(i1);
                     o0 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o6, o0);
-                    o0 = api.b2.p.a;
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o0);
+                    o0 = api.b2.DateUtils.a;
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$m) arg1).i();
-                    o11 = ((api.b2.p) o0).b(self, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$m) arg1).i();
+                    o11 = ((api.b2.DateUtils) o0).b(self, i1, o2);
                     o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i9 = api.e.l.ul;
                     i10 = api.e.l.pl;
@@ -668,7 +668,7 @@ public final class SecurityCertificateFragment {
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o7).$init(o8, i9, i10, o11, i12);
                     i1 = api.e.l.cl;
                     i2 = api.e.l.Vk;
-                    arg1 = ((api.S2.i$d$b) arg1).g();
+                    arg1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).E0(i1, i2, arg1);
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i4 = api.e.l.tl;
@@ -679,7 +679,7 @@ public final class SecurityCertificateFragment {
                     o3 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o2).$init(o3, i4, i5, o6, i7);
                     i2 = 3;
-                    o2 = new api.N4.S[i2];
+                    o2 = new api.N4.RecyclerEntities$S[i2];
                     i3 = 0;
                     o3 = null;
                     ((Object[]) o2)[i3] = o0;
@@ -694,28 +694,28 @@ public final class SecurityCertificateFragment {
     }
 
     /** E0(IILI5/b$b$a;)LN4/S; */
-    public static Object E0(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static Object E0(Object self, int title, int summary, Object rootManager) throws Throwable {
         Object o0 = null, o1 = null, o5 = null, o6 = null;
         int i2 = 0, i3 = 0, i4 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg3 == null) { block = 2; continue; }
+                    if (rootManager == null) { block = 2; continue; }
                 case 1:
                     o6 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e.$allocate();
-                    i4 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).Q0(arg3);
+                    i4 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).Q0(rootManager);
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$I.$allocate();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$I) o5).$init(self, arg3);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$I) o5).$init(self, rootManager);
                     o0 = o6;
                     o1 = self;
-                    i2 = arg1;
-                    i3 = arg2;
+                    i2 = title;
+                    i3 = summary;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e) o0).$init(o1, i2, i3, i4, o5);
                     block = 3; continue;
                 case 2:
                     o6 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g.$allocate();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) o6).$init(self, arg1, arg2);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g) o6).$init(self, title, summary);
                 case 3:
                     return o6;
             }
@@ -726,31 +726,31 @@ public final class SecurityCertificateFragment {
     public static void F0(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i3 = 0;
-        o0 = api.g5.b.a;
+        o0 = api.g5.FileManagerWrapper.a;
         o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$J.$allocate();
-        o2 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
+        o2 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$J) o1).$init(o2);
         o2 = "application/x-x509-ca-cert";
         i3 = 69;
-        ((api.g5.b) o0).j(self, i3, o1, o2);
+        ((api.g5.FileManagerWrapper) o0).j(self, i3, o1, o2);
         return;
     }
 
     /** H0()LJ/n; */
-    public static Object H0(Object self) throws Throwable {
+    public static Object getMagiskHelper(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).o;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.J.n.class);
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).magiskHelper;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.J.MagiskHelper.class);
         return o0;
     }
 
     /** J0()LS2/i; */
-    public static Object J0(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).m;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.S2.i.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.S2.SecurityCertificateViewModel.class);
         return o0;
     }
 
@@ -762,24 +762,24 @@ public final class SecurityCertificateFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.k3.a.a;
-                    i0 = ((api.k3.a) o0).g();
+                    o0 = api.k3.AndroidVersion.a;
+                    i0 = ((api.k3.AndroidVersion) o0).isAndroidROrNewer();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = api.com.adguard.android.ui.activity.HttpsCaActivationActivity.x;
                     i1 = 1;
-                    o2 = api.J.q.Intermediate;
+                    o2 = api.J.SecurityCertificateType.Intermediate;
                     ((api.com.adguard.android.ui.activity.HttpsCaActivationActivity$a) o0).b(self, i1, o2);
                     block = 3; continue;
                 case 2:
-                    o3 = api.g5.k.a;
+                    o3 = api.g5.Navigation.a;
                     o4 = ((api.androidx.fragment.app.Fragment) self).getContext();
                     o6 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o6).$init();
                     o0 = "cert_type";
-                    o1 = api.J.q.Intermediate;
+                    o1 = api.J.SecurityCertificateType.Intermediate;
                     ((api.android.os.Bundle) o6).putSerializable(o0, o1);
-                    o0 = api.e7.E.a;
+                    o0 = api.e7.Unit.a;
                     i10 = 56;
                     i11 = 0;
                     o11 = null;
@@ -790,7 +790,7 @@ public final class SecurityCertificateFragment {
                     o8 = null;
                     i9 = 0;
                     o9 = null;
-                    api.g5.k.x(o3, o4, o5, o6, o7, o8, i9, i10, o11);
+                    api.g5.Navigation.x(o3, o4, o5, o6, o7, o8, i9, i10, o11);
                 case 3:
                     return;
             }
@@ -805,8 +805,8 @@ public final class SecurityCertificateFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.k3.a.a;
-                    i0 = ((api.k3.a) o0).g();
+                    o0 = api.k3.AndroidVersion.a;
+                    i0 = ((api.k3.AndroidVersion) o0).isAndroidROrNewer();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o1 = api.com.adguard.android.ui.activity.HttpsCaActivationActivity.x;
@@ -821,7 +821,7 @@ public final class SecurityCertificateFragment {
                     api.com.adguard.android.ui.activity.HttpsCaActivationActivity$a.d(o1, o2, i3, o4, i5, o6);
                     block = 3; continue;
                 case 2:
-                    o7 = api.g5.k.a;
+                    o7 = api.g5.Navigation.a;
                     o8 = ((api.androidx.fragment.app.Fragment) self).getContext();
                     i14 = 60;
                     i15 = 0;
@@ -835,7 +835,7 @@ public final class SecurityCertificateFragment {
                     o12 = null;
                     i13 = 0;
                     o13 = null;
-                    api.g5.k.x(o7, o8, o9, o10, o11, o12, i13, i14, o15);
+                    api.g5.Navigation.x(o7, o8, o9, o10, o11, o12, i13, i14, o15);
                 case 3:
                     return;
             }
@@ -850,30 +850,30 @@ public final class SecurityCertificateFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.I5.b$b$a$a.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$a.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = api.e.l.al;
                     block = 4; continue;
                 case 2:
-                    o0 = api.I5.b$b$a$b.a;
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$b.a;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (iA1 == 0) { block = 5; continue; }
                 case 3:
                     iA1 = api.e.l.bl;
                 case 4:
                     return iA1;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** N0(Landroid/view/View;)V */
-    public static void N0(Object self, Object arg1) throws Throwable {
+    public static void N0(Object self, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         int i0 = 0, i2 = 0;
         Throwable caughtError = null;
@@ -892,7 +892,7 @@ public final class SecurityCertificateFragment {
                 case 3:
                     if (o0 != null) { block = 5; continue; }
                 case 4:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).b1(arg1);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).b1(sourceView);
                     return;
                 case 5:
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment.w;
@@ -938,28 +938,28 @@ public final class SecurityCertificateFragment {
                     o2 = ":";
                     ((api.java.lang.StringBuilder) o5).append(o2);
                     o2 = ((api.java.lang.StringBuilder) o5).$toString();
-                    ((api.C3.a) o4).error(o2, o3);
+                    ((api.C3.AsyncLoggerDecorator) o4).error(o2, o3);
                     block = 6; continue;
                 case 13:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).b1(arg1);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).b1(sourceView);
                     return;
             }
         }
     }
 
     /** O0(Landroid/view/View;)V */
-    public static void O0(Object self, Object arg1) throws Throwable {
+    public static void O0(Object self, Object sourceView) throws Throwable {
         Object o0 = null;
         Throwable caughtError = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).H0();
-                    o0 = ((api.J.n) o0).a();
+                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getMagiskHelper();
+                    o0 = ((api.J.MagiskHelper) o0).a();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).c1(arg1);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).c1(sourceView);
                     return;
                 case 2:
                     try {
@@ -971,7 +971,7 @@ public final class SecurityCertificateFragment {
                 case 3:
                     block = 5; continue;
                 case 4:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).c1(arg1);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).c1(sourceView);
                 case 5:
                     return;
             }
@@ -979,25 +979,25 @@ public final class SecurityCertificateFragment {
     }
 
     /** P0(LI5/b$b$a;Landroid/view/View;)V */
-    public static void P0(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void P0(Object self, Object rootManager, Object sourceView) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.I5.b$b$a$a.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$a.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(rootManager, o0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).N0(arg2);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).N0(sourceView);
                     block = 4; continue;
                 case 2:
-                    o0 = api.I5.b$b$a$b.a;
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$b.a;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(rootManager, o0);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).O0(arg2);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).O0(sourceView);
                 case 4:
                     return;
             }
@@ -1012,23 +1012,23 @@ public final class SecurityCertificateFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.I5.b$b$a$a.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$a.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = api.e.l.Mk;
                     block = 4; continue;
                 case 2:
-                    o0 = api.I5.b$b$a$b.a;
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$b.a;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (iA1 == 0) { block = 5; continue; }
                 case 3:
                     iA1 = api.e.l.Nk;
                 case 4:
                     return iA1;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
@@ -1037,20 +1037,20 @@ public final class SecurityCertificateFragment {
     /** R0()V */
     public static void R0(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
         o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$N.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$N) o1).$init(self);
-        ((api.S2.i) o0).i(o1);
+        ((api.S2.SecurityCertificateViewModel) o0).i(o1);
         return;
     }
 
     /** S0()V */
     public static void S0(Object self) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
         o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$O.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$O) o1).$init(self);
-        ((api.S2.i) o0).j(o1);
+        ((api.S2.SecurityCertificateViewModel) o0).j(o1);
         return;
     }
 
@@ -1062,35 +1062,35 @@ public final class SecurityCertificateFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.I5.b$b$a$a.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$a.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = api.e.l.Rk;
                     block = 4; continue;
                 case 2:
-                    o0 = api.I5.b$b$a$b.a;
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$b.a;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (iA1 == 0) { block = 5; continue; }
                 case 3:
                     iA1 = api.e.l.Sk;
                 case 4:
                     return iA1;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** U0(LJ/q;Ly4/p;ILt7/a;Lt7/a;)V */
-    public static void U0(Object self, Object arg1, Object arg2, int arg3, Object arg4, Object arg5) throws Throwable {
+    public static void U0(Object self, Object certificateType, Object dialog, int failureActId, Object onCertificateMissing, Object onRemoved) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
+        o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
         o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$P.$allocate();
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$P) o1).$init(arg2, arg3, arg4, arg5);
-        ((api.S2.i) o0).t(arg1, o1);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$P) o1).$init(dialog, failureActId, onCertificateMissing, onRemoved);
+        ((api.S2.SecurityCertificateViewModel) o0).t(certificateType, o1);
         return;
     }
 
@@ -1102,37 +1102,37 @@ public final class SecurityCertificateFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.I5.b$b$a$a.a;
-                    i0 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$a.a;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = api.e.l.Gr;
                     block = 4; continue;
                 case 2:
-                    o0 = api.I5.b$b$a$b.a;
-                    iA1 = api.kotlin.jvm.internal.p.b(arg1, o0);
+                    o0 = api.I5.RootState$b$a$b.a;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(arg1, o0);
                     if (iA1 == 0) { block = 5; continue; }
                 case 3:
                     iA1 = api.e.l.Hr;
                 case 4:
                     return iA1;
                 case 5:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** W0(Landroid/view/View;LS2/i$d;)V */
-    public static void W0(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void W0(Object self, Object option, Object configuration) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.S2.i$d) arg2).d();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d) configuration).d();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     i0 = api.e.h.s;
@@ -1141,28 +1141,28 @@ public final class SecurityCertificateFragment {
                     i0 = api.e.h.t;
                 case 3:
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$R.$allocate();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$R) o1).$init(arg1, self, arg2);
-                    arg2 = api.L4.f.a(arg1, i0, o1);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$R) o1).$init(option, self, configuration);
+                    configuration = api.L4.PopupPackager$f.a(option, i0, o1);
                     o0 = api.Z1.v.$allocate();
-                    ((api.Z1.v) o0).$init(arg2);
-                    ((api.android.view.View) arg1).setOnClickListener(o0);
+                    ((api.Z1.v) o0).$init(configuration);
+                    ((api.android.view.View) option).setOnClickListener(o0);
                     return;
             }
         }
     }
 
     /** Z0(IIZLy4/p;)V */
-    public static void Z0(Object self, int arg1, int arg2, int arg3, Object arg4) throws Throwable {
+    public static void Z0(Object self, int removeFromUserId, int nextSceneId, int certificateInUser, Object dialog) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg3 == 0) { block = 2; continue; }
+                    if (certificateInUser == 0) { block = 2; continue; }
                 case 1:
-                    ((api.y4.p) arg4).e(arg1);
+                    ((api.y4.SceneDialog$p) dialog).e(removeFromUserId);
                     block = 3; continue;
                 case 2:
-                    ((api.y4.p) arg4).e(arg2);
+                    ((api.y4.SceneDialog$p) dialog).e(nextSceneId);
                 case 3:
                     return;
             }
@@ -1170,19 +1170,19 @@ public final class SecurityCertificateFragment {
     }
 
     /** a1(Landroid/view/View;LS2/i$d;)V */
-    public static void a1(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void a1(Object self, Object view, Object configuration) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.S2.i$d) arg2).c();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d) configuration).c();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).r;
+                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).httpsFilteringDisabledSnack;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
                     return;
@@ -1192,8 +1192,8 @@ public final class SecurityCertificateFragment {
                 case 5:
                     return;
                 case 6:
-                    o1 = api.a5.h.$allocate();
-                    ((api.a5.h) o1).$init(arg1);
+                    o1 = api.a5.Snack$h.$allocate();
+                    ((api.a5.Snack$h) o1).$init(view);
                     iA1 = api.e.l.Vd;
                     i2 = 0;
                     o2 = null;
@@ -1201,35 +1201,35 @@ public final class SecurityCertificateFragment {
                     if (iA1 != 0) { block = 8; continue; }
                 case 7:
                     iA1 = 0;
-                    arg1 = null;
+                    view = null;
                     block = 9; continue;
                 case 8:
                     o2 = api.java.util.Arrays.copyOf(o3, i2);
-                    arg1 = ((api.android.content.Context) o0).getString(iA1, o2);
+                    view = ((api.android.content.Context) o0).getString(iA1, o2);
                     i2 = 63;
-                    arg1 = api.androidx.core.text.HtmlCompat.fromHtml(arg1, i2);
+                    view = api.androidx.core.text.HtmlCompat.fromHtml(view, i2);
                 case 9:
-                    if (arg1 != null) { block = 11; continue; }
+                    if (view != null) { block = 11; continue; }
                 case 10:
                     return;
                 case 11:
-                    arg1 = ((api.a5.b) o1).t(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.a5.h.class);
+                    view = ((api.a5.AbstractSnackBuilder) o1).t(view);
+                    view = bridge.Runtime.cast(view, api.a5.Snack$h.class);
                     i1 = -2;
-                    arg1 = ((api.a5.b) arg1).k(i1);
-                    arg1 = bridge.Runtime.cast(arg1, api.a5.h.class);
+                    view = ((api.a5.AbstractSnackBuilder) view).k(i1);
+                    view = bridge.Runtime.cast(view, api.a5.Snack$h.class);
                     i1 = api.e.l.Ud;
                     o0 = ((api.android.content.Context) o0).getText(i1);
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$T.$allocate();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$T) o1).$init(self, arg2);
-                    arg1 = ((api.a5.e) arg1).E(o0, o1);
-                    arg1 = bridge.Runtime.cast(arg1, api.a5.h.class);
-                    arg1 = ((api.a5.b) arg1).j();
-                    arg1 = bridge.Runtime.cast(arg1, api.b5.a.class);
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).r = arg1;
-                    if (arg1 == null) { block = 13; continue; }
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$T) o1).$init(self, configuration);
+                    view = ((api.a5.DefaultSnackBuilder) view).E(o0, o1);
+                    view = bridge.Runtime.cast(view, api.a5.Snack$h.class);
+                    view = ((api.a5.AbstractSnackBuilder) view).j();
+                    view = bridge.Runtime.cast(view, api.b5.DefaultSnackbarWrapper.class);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).httpsFilteringDisabledSnack = view;
+                    if (view == null) { block = 13; continue; }
                 case 12:
-                    ((api.b5.c) arg1).d();
+                    ((api.b5.SnackbarWrapper) view).d();
                 case 13:
                     return;
             }
@@ -1237,7 +1237,7 @@ public final class SecurityCertificateFragment {
     }
 
     /** b1(Landroid/view/View;)V */
-    public static void b1(Object self, Object arg1) throws Throwable {
+    public static void b1(Object self, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i2 = 0, i5 = 0, i6 = 0;
         int block = 0;
@@ -1256,15 +1256,15 @@ public final class SecurityCertificateFragment {
                     o1 = "Cannot open KernelSU";
                     i2 = 0;
                     o2 = null;
-                    o3 = arg1;
-                    api.C4.c.b(o0, o1, o2, o3, o4, i5, o6);
+                    o3 = sourceView;
+                    api.C4.DefaultDialogPackager$c.b(o0, o1, o2, o3, o4, i5, o6);
                     return;
             }
         }
     }
 
     /** c1(Landroid/view/View;)V */
-    public static void c1(Object self, Object arg1) throws Throwable {
+    public static void c1(Object self, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i2 = 0, i5 = 0, i6 = 0;
         int block = 0;
@@ -1283,28 +1283,28 @@ public final class SecurityCertificateFragment {
                     o1 = "Cannot open Magisk";
                     i2 = 0;
                     o2 = null;
-                    o3 = arg1;
-                    api.C4.c.b(o0, o1, o2, o3, o4, i5, o6);
+                    o3 = sourceView;
+                    api.C4.DefaultDialogPackager$c.b(o0, o1, o2, o3, o4, i5, o6);
                     return;
             }
         }
     }
 
     /** d1(LS2/i$d;Landroid/view/View;)V */
-    public static void d1(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void d1(Object self, Object configuration, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.S2.i$d) arg1).d();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d) configuration).d();
                     if (i0 == 0) { block = 9; continue; }
                 case 1:
                     o0 = "null cannot be cast to non-null type com.adguard.android.ui.viewmodel.preferences.network.SecurityCertificateViewModel.Configuration.Rooted";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.S2.i$d$b.class);
-                    o0 = ((api.S2.i$d$b) arg1).h();
+                    api.kotlin.jvm.internal.Intrinsics.e(configuration, o0);
+                    configuration = bridge.Runtime.cast(configuration, api.S2.SecurityCertificateViewModel$d$b.class);
+                    o0 = ((api.S2.SecurityCertificateViewModel$d$b) configuration).h();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$h.a;
                     i0 = ((api.java.lang.Enum) o0).ordinal();
                     i0 = ((int[]) o1)[i0];
@@ -1319,21 +1319,21 @@ public final class SecurityCertificateFragment {
                 case 4:
                     block = 10; continue;
                 case 5:
-                    iA1 = ((api.S2.i$d$b) arg1).f();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).f1(iA1, arg2);
+                    iA1 = ((api.S2.SecurityCertificateViewModel$d$b) configuration).f();
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).f1(iA1, sourceView);
                     block = 10; continue;
                 case 6:
-                    o0 = ((api.S2.i$d$b) arg1).g();
+                    o0 = ((api.S2.SecurityCertificateViewModel$d$b) configuration).g();
                     if (o0 == null) { block = 8; continue; }
                 case 7:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).g1(o0, arg2);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).g1(o0, sourceView);
                     block = 10; continue;
                 case 8:
-                    iA1 = ((api.S2.i$d$b) arg1).f();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).f1(iA1, arg2);
+                    iA1 = ((api.S2.SecurityCertificateViewModel$d$b) configuration).f();
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).f1(iA1, sourceView);
                     block = 10; continue;
                 case 9:
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).e1(arg2);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).e1(sourceView);
                 case 10:
                     return;
             }
@@ -1341,7 +1341,7 @@ public final class SecurityCertificateFragment {
     }
 
     /** e1(Landroid/view/View;)V */
-    public static void e1(Object self, Object arg1) throws Throwable {
+    public static void e1(Object self, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i2 = 0, i5 = 0, i6 = 0;
         int block = 0;
@@ -1361,15 +1361,15 @@ public final class SecurityCertificateFragment {
                     o1 = "Remove HTTPS CA from user storage";
                     i2 = 0;
                     o2 = null;
-                    o3 = arg1;
-                    api.C4.c.b(o0, o1, o2, o3, o4, i5, o6);
+                    o3 = sourceView;
+                    api.C4.DefaultDialogPackager$c.b(o0, o1, o2, o3, o4, i5, o6);
                     return;
             }
         }
     }
 
     /** f1(ZLandroid/view/View;)V */
-    public static void f1(Object self, int arg1, Object arg2) throws Throwable {
+    public static void f1(Object self, int certificateInUser, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, oA1 = null;
         int i2 = 0, i5 = 0;
         int block = 0;
@@ -1381,34 +1381,34 @@ public final class SecurityCertificateFragment {
                 case 1:
                     return;
                 case 2:
-                    o3 = api.kotlin.jvm.internal.D.$allocate();
-                    ((api.kotlin.jvm.internal.D) o3).$init();
-                    o4 = api.kotlin.jvm.internal.D.$allocate();
-                    ((api.kotlin.jvm.internal.D) o4).$init();
+                    o3 = api.kotlin.jvm.internal.Ref$D.$allocate();
+                    ((api.kotlin.jvm.internal.Ref$D) o3).$init();
+                    o4 = api.kotlin.jvm.internal.Ref$D.$allocate();
+                    ((api.kotlin.jvm.internal.Ref$D) o4).$init();
                     o7 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X.$allocate();
                     o0 = o7;
                     o1 = self;
-                    i2 = arg1;
+                    i2 = certificateInUser;
                     o5 = o6;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$X) o0).$init(o1, i2, o3, o4, o5);
                     i5 = 4;
-                    arg1 = 0;
+                    certificateInUser = 0;
                     oA1 = null;
                     o1 = "Remove CA from legacy rooted devices";
                     i2 = 0;
                     o2 = null;
                     o0 = o6;
-                    o3 = arg2;
+                    o3 = sourceView;
                     o4 = o7;
                     o6 = oA1;
-                    api.C4.i.b(o0, o1, o2, o3, o4, i5, o6);
+                    api.C4.SceneDialogPackager$i.b(o0, o1, o2, o3, o4, i5, o6);
                     return;
             }
         }
     }
 
     /** g1(LI5/b$b$a;Landroid/view/View;)V */
-    public static void g1(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void g1(Object self, Object rootManager, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i2 = 0, i5 = 0, i6 = 0;
         int block = 0;
@@ -1421,22 +1421,22 @@ public final class SecurityCertificateFragment {
                     return;
                 case 2:
                     o4 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Y.$allocate();
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Y) o4).$init(self, arg1, arg2);
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Y) o4).$init(self, rootManager, sourceView);
                     i5 = 4;
                     i6 = 0;
                     o6 = null;
                     o1 = "Remove HTTPS CA for Modern Rooted devices";
                     i2 = 0;
                     o2 = null;
-                    o3 = arg2;
-                    api.C4.c.b(o0, o1, o2, o3, o4, i5, o6);
+                    o3 = sourceView;
+                    api.C4.DefaultDialogPackager$c.b(o0, o1, o2, o3, o4, i5, o6);
                     return;
             }
         }
     }
 
     /** h1(I)V */
-    public static void h1(Object self, int arg1) throws Throwable {
+    public static void h1(Object self, int warningId) throws Throwable {
         Object o0 = null, o1 = null, oA1 = null;
         int block = 0;
         for (;;) {
@@ -1445,11 +1445,11 @@ public final class SecurityCertificateFragment {
                     o0 = ((api.androidx.fragment.app.Fragment) self).getView();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o1 = api.a5.h.$allocate();
-                    ((api.a5.h) o1).$init(o0);
-                    oA1 = ((api.a5.b) o1).r(arg1);
-                    oA1 = bridge.Runtime.cast(oA1, api.a5.h.class);
-                    ((api.a5.b) oA1).y();
+                    o1 = api.a5.Snack$h.$allocate();
+                    ((api.a5.Snack$h) o1).$init(o0);
+                    oA1 = ((api.a5.AbstractSnackBuilder) o1).r(warningId);
+                    oA1 = bridge.Runtime.cast(oA1, api.a5.Snack$h.class);
+                    ((api.a5.AbstractSnackBuilder) oA1).y();
                 case 2:
                     return;
             }
@@ -1457,19 +1457,19 @@ public final class SecurityCertificateFragment {
     }
 
     /** onActivityResult(IILandroid/content/Intent;)V */
-    public static void onActivityResult(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static void onActivityResult(Object self, int requestCode, int resultCode, Object data) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null, oA1 = null, oA2 = null;
         int i0 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.androidx.fragment.app.Fragment) self).$parent$onActivityResult(arg1, arg2, arg3);
+                    ((api.androidx.fragment.app.Fragment) self).$parent$onActivityResult(requestCode, resultCode, data);
                     i0 = 69;
-                    if (arg1 != i0) { block = 8; continue; }
+                    if (requestCode != i0) { block = 8; continue; }
                 case 1:
-                    arg1 = -1;
-                    if (arg2 == arg1) { block = 3; continue; }
+                    requestCode = -1;
+                    if (resultCode == requestCode) { block = 3; continue; }
                 case 2:
                     block = 8; continue;
                 case 3:
@@ -1486,15 +1486,15 @@ public final class SecurityCertificateFragment {
                     i4 = 0;
                     o4 = null;
                     o0 = self;
-                    api.b2.v.c(o0, o1, o2, o3, o4, i5, o6);
+                    api.b2.RelatedToHttpsFilteringExtension.c(o0, o1, o2, o3, o4, i5, o6);
                 case 5:
-                    if (arg3 == null) { block = 8; continue; }
+                    if (data == null) { block = 8; continue; }
                 case 6:
-                    oA1 = ((api.android.content.Intent) arg3).getData();
+                    oA1 = ((api.android.content.Intent) data).getData();
                     if (oA1 == null) { block = 8; continue; }
                 case 7:
-                    oA2 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
-                    ((api.S2.i) oA2).l(oA1);
+                    oA2 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
+                    ((api.S2.SecurityCertificateViewModel) oA2).l(oA1);
                 case 8:
                     return;
             }
@@ -1502,16 +1502,16 @@ public final class SecurityCertificateFragment {
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.d2;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onDestroyView()V */
@@ -1523,36 +1523,36 @@ public final class SecurityCertificateFragment {
             switch (block) {
                 case 0:
                     ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
-                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).r;
+                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).httpsFilteringDisabledSnack;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.b5.c) o0).a();
+                    ((api.b5.SnackbarWrapper) o0).a();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).r = o0;
-                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).q = o0;
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).httpsFilteringDisabledSnack = o0;
+                    ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).recyclerAssistant = o0;
                     return;
             }
         }
     }
 
     /** onRequestPermissionsResult(I[Ljava/lang/String;[I)V */
-    public static void onRequestPermissionsResult(Object self, int arg1, Object arg2, Object arg3) throws Throwable {
+    public static void onRequestPermissionsResult(Object self, int requestCode, Object permissions, Object grantResults) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o5 = null;
         int i3 = 0, i4 = 0;
         o0 = "permissions";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        arg2 = "grantResults";
-        api.kotlin.jvm.internal.p.g(arg3, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(permissions, o0);
+        permissions = "grantResults";
+        api.kotlin.jvm.internal.Intrinsics.g(grantResults, permissions);
         o2 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$K.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$K) o2).$init(self);
         i3 = api.e.l.tr;
-        o5 = api.g5.b$a.WRITE;
+        o5 = api.g5.FileManagerWrapper$a.WRITE;
         o0 = self;
-        o1 = arg3;
-        i4 = arg1;
-        api.com.adguard.mobile.multikit.common.ui.extension.i.g(o0, o1, o2, i3, i4, o5);
+        o1 = grantResults;
+        i4 = requestCode;
+        api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.g(o0, o1, o2, i3, i4, o5);
         return;
     }
 
@@ -1565,73 +1565,73 @@ public final class SecurityCertificateFragment {
             switch (block) {
                 case 0:
                     ((api.androidx.fragment.app.Fragment) self).$parent$onResume();
-                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).s;
+                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).recyclerView;
                     i1 = 0;
                     o1 = null;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "recyclerView";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     o0 = o1;
                 case 2:
                     i2 = 0;
                     o2 = null;
                     ((api.android.view.View) o0).setAlpha(Float.intBitsToFloat(i2));
-                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).t;
+                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).preloader;
                     if (o0 != null) { block = 4; continue; }
                 case 3:
                     o0 = "preloader";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     block = 5; continue;
                 case 4:
                     o1 = o0;
                 case 5:
                     i0 = 0x3f800000;
                     ((api.android.view.View) o1).setAlpha(Float.intBitsToFloat(i0));
-                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
-                    ((api.S2.i) o0).s();
+                    o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
+                    ((api.S2.SecurityCertificateViewModel) o0).s();
                     return;
             }
         }
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int iA2 = 0;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.P1.j) self).$parent$onViewCreated(arg1, arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.P1.BackButtonTelemetryTrackingFragment) self).$parent$onViewCreated(view, savedInstanceState);
         iA2 = api.e.f.u7;
-        arg2 = ((api.android.view.View) arg1).findViewById(iA2);
+        savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
         o0 = "findViewById(...)";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.AnimationView.class);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).t = arg2;
+        api.kotlin.jvm.internal.Intrinsics.f(savedInstanceState, o0);
+        savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.com.adguard.mobile.multikit.common.ui.view.AnimationView.class);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).preloader = savedInstanceState;
         iA2 = api.e.f.U7;
-        arg2 = ((api.android.view.View) arg1).findViewById(iA2);
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        arg2 = bridge.Runtime.cast(arg2, api.androidx.recyclerview.widget.RecyclerView.class);
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).s = arg2;
-        arg2 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
-        arg2 = ((api.S2.i) arg2).p();
+        savedInstanceState = ((api.android.view.View) view).findViewById(iA2);
+        api.kotlin.jvm.internal.Intrinsics.f(savedInstanceState, o0);
+        savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.androidx.recyclerview.widget.RecyclerView.class);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).recyclerView = savedInstanceState;
+        savedInstanceState = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
+        savedInstanceState = ((api.S2.SecurityCertificateViewModel) savedInstanceState).getLiveData();
         o0 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o1 = "getViewLifecycleOwner(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o2 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$L.$allocate();
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$L) o2).$init(self, arg1);
-        arg1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Q.$allocate();
-        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Q) arg1).$init(o2);
-        ((api.g5.l) arg2).observe(o0, arg1);
-        arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).J0();
-        arg1 = ((api.S2.i) arg1).o();
-        arg2 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
-        api.kotlin.jvm.internal.p.f(arg2, o1);
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$L) o2).$init(self, view);
+        view = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Q.$allocate();
+        ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Q) view).$init(o2);
+        ((api.g5.RealTimeLiveData) savedInstanceState).observe(o0, view);
+        view = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).getVm();
+        view = ((api.S2.SecurityCertificateViewModel) view).getExportCertificateStateLiveData();
+        savedInstanceState = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
+        api.kotlin.jvm.internal.Intrinsics.f(savedInstanceState, o1);
         o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$M.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$M) o0).$init(self);
         o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Q.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$Q) o1).$init(o0);
-        ((api.g5.l) arg1).observe(arg2, o1);
+        ((api.g5.RealTimeLiveData) view).observe(savedInstanceState, o1);
         return;
     }
 
@@ -1650,14 +1650,14 @@ public final class SecurityCertificateFragment {
                     o0 = api.f7.q.m();
                     return o0;
                 case 2:
-                    o1 = api.b2.p.a;
+                    o1 = api.b2.DateUtils.a;
                     i2 = api.e.l.Ik;
-                    o3 = ((api.S2.i$d$a$a) arg1).f();
-                    o7 = ((api.b2.p) o1).b(self, i2, o3);
+                    o3 = ((api.S2.SecurityCertificateViewModel$d$a$a) arg1).f();
+                    o7 = ((api.b2.DateUtils) o1).b(self, i2, o3);
                     i1 = api.e.l.Hk;
                     o8 = ((api.android.content.Context) o0).getString(i1);
                     o0 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o8, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o8, o0);
                     o9 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$g.$allocate();
                     i0 = api.e.l.il;
                     i1 = api.e.l.hl;
@@ -1674,7 +1674,7 @@ public final class SecurityCertificateFragment {
                     o11 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.ul;
                     i3 = api.e.l.pl;
-                    i0 = ((api.S2.i$d$a$a) arg1).e();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$a$a) arg1).e();
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     o4 = o7;
@@ -1682,12 +1682,12 @@ public final class SecurityCertificateFragment {
                 case 4:
                     o4 = o8;
                 case 5:
-                    i0 = ((api.S2.i$d$a$a) arg1).e();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$a$a) arg1).e();
                     i5 = i0 ^ 1;
                     o0 = o11;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
-                    i0 = ((api.S2.i$d$a$a) arg1).e();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$a$a) arg1).e();
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     block = 8; continue;
@@ -1695,7 +1695,7 @@ public final class SecurityCertificateFragment {
                     o9 = o10;
                 case 8:
                     i0 = 2;
-                    o0 = new api.N4.S[i0];
+                    o0 = new api.N4.RecyclerEntities$S[i0];
                     i1 = 0;
                     o1 = null;
                     ((Object[]) o0)[i1] = o11;
@@ -1723,7 +1723,7 @@ public final class SecurityCertificateFragment {
                     i0 = api.e.l.jl;
                     o5 = ((api.android.content.Context) arg1).getString(i0);
                     arg1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o5, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, arg1);
                     arg1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i3 = api.e.l.ul;
                     i4 = api.e.l.rl;
@@ -1742,7 +1742,7 @@ public final class SecurityCertificateFragment {
                     o8 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e) o7).$init(o8, i9, i10, i11, o12);
                     i1 = 2;
-                    o1 = new api.N4.S[i1];
+                    o1 = new api.N4.RecyclerEntities$S[i1];
                     i2 = 0;
                     o2 = null;
                     ((Object[]) o1)[i2] = arg1;
@@ -1771,10 +1771,10 @@ public final class SecurityCertificateFragment {
                     i1 = api.e.l.jl;
                     o6 = ((api.android.content.Context) o0).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o6, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o1);
                     i2 = api.e.l.ll;
                     o11 = ((api.android.content.Context) o0).getString(i2);
-                    api.kotlin.jvm.internal.p.f(o11, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o11, o1);
                     o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i4 = api.e.l.ul;
                     i5 = api.e.l.rl;
@@ -1785,7 +1785,7 @@ public final class SecurityCertificateFragment {
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o2).$init(o3, i4, i5, o6, i7);
                     i1 = api.e.l.cl;
                     i2 = api.e.l.Vk;
-                    arg1 = ((api.S2.i$d$b) arg1).g();
+                    arg1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).E0(i1, i2, arg1);
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i9 = api.e.l.tl;
@@ -1796,7 +1796,7 @@ public final class SecurityCertificateFragment {
                     o8 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o7).$init(o8, i9, i10, o11, i12);
                     i2 = 3;
-                    o2 = new api.N4.S[i2];
+                    o2 = new api.N4.RecyclerEntities$S[i2];
                     i3 = 0;
                     o3 = null;
                     ((Object[]) o2)[i3] = o0;
@@ -1825,17 +1825,17 @@ public final class SecurityCertificateFragment {
                     o0 = api.f7.q.m();
                     return o0;
                 case 2:
-                    o0 = api.b2.p.a;
+                    o0 = api.b2.DateUtils.a;
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$b) arg1).j();
-                    o8 = ((api.b2.p) o0).b(self, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$b) arg1).j();
+                    o8 = ((api.b2.DateUtils) o0).b(self, i1, o2);
                     i0 = api.e.l.jl;
                     o9 = ((api.android.content.Context) o6).getString(i0);
                     o0 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o9, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o0);
                     i1 = api.e.l.Hk;
                     o10 = ((api.android.content.Context) o6).getString(i1);
-                    api.kotlin.jvm.internal.p.f(o10, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o10, o0);
                     o11 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e.$allocate();
                     i2 = api.e.l.el;
                     i3 = api.e.l.Yk;
@@ -1851,12 +1851,12 @@ public final class SecurityCertificateFragment {
                     i4 = api.e.l.Ok;
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$G.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$G) o5).$init(o6);
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$H.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$H) o1).$init(self);
                     o6 = "reinstall-intermediate-ca";
-                    ((api.e7.n) o0).$init(o6, o1);
-                    o6 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o6, o1);
+                    o6 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     o0 = o12;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o0).$init(o1, i2, i3, i4, o5, o6);
@@ -1868,7 +1868,7 @@ public final class SecurityCertificateFragment {
                     o0 = o6;
                     o4 = o9;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
-                    i0 = ((api.S2.i$d$b$b) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$b) arg1).i();
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
@@ -1878,7 +1878,7 @@ public final class SecurityCertificateFragment {
                     o9 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.tl;
                     i3 = api.e.l.ol;
-                    i0 = ((api.S2.i$d$b$b) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$b) arg1).i();
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     o4 = o8;
@@ -1886,13 +1886,13 @@ public final class SecurityCertificateFragment {
                 case 7:
                     o4 = o10;
                 case 8:
-                    i0 = ((api.S2.i$d$b$b) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$b) arg1).i();
                     i5 = i0 ^ 1;
                     o0 = o9;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
                     i0 = 3;
-                    o0 = new api.N4.S[i0];
+                    o0 = new api.N4.RecyclerEntities$S[i0];
                     i1 = 0;
                     o1 = null;
                     ((Object[]) o0)[i1] = o6;
@@ -1925,21 +1925,21 @@ public final class SecurityCertificateFragment {
                     o0 = api.f7.q.m();
                     return o0;
                 case 2:
-                    o0 = api.b2.p.a;
+                    o0 = api.b2.DateUtils.a;
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$c) arg1).j();
-                    o12 = ((api.b2.p) o0).b(o7, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).j();
+                    o12 = ((api.b2.DateUtils) o0).b(o7, i1, o2);
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$c) arg1).l();
-                    o0 = ((api.b2.p) o0).b(o7, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).l();
+                    o0 = ((api.b2.DateUtils) o0).b(o7, i1, o2);
                     i1 = api.e.l.Hk;
                     o13 = ((api.android.content.Context) o6).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o13, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o13, o1);
                     o14 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.ul;
                     i3 = api.e.l.nl;
-                    i1 = ((api.S2.i$d$b$c) arg1).k();
+                    i1 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).k();
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     o4 = o0;
@@ -1947,7 +1947,7 @@ public final class SecurityCertificateFragment {
                 case 4:
                     o4 = o13;
                 case 5:
-                    i0 = ((api.S2.i$d$b$c) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).k();
                     i5 = i0 ^ 1;
                     o0 = o14;
                     o1 = self;
@@ -1955,7 +1955,7 @@ public final class SecurityCertificateFragment {
                     o15 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.tl;
                     i3 = api.e.l.ol;
-                    i0 = ((api.S2.i$d$b$c) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).i();
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     o4 = o12;
@@ -1963,13 +1963,13 @@ public final class SecurityCertificateFragment {
                 case 7:
                     o4 = o13;
                 case 8:
-                    i0 = ((api.S2.i$d$b$c) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).i();
                     i5 = i0 ^ 1;
                     o0 = o15;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
                     i0 = api.e.l.Tk;
-                    o1 = ((api.S2.i$d$b) arg1).g();
+                    o1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     if (o1 == null) { block = 10; continue; }
                 case 9:
                     i1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) o7).T0(o1);
@@ -1977,7 +1977,7 @@ public final class SecurityCertificateFragment {
                 case 10:
                     i1 = api.e.l.Qk;
                 case 11:
-                    o2 = ((api.S2.i$d$b) arg1).g();
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     o12 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) o7).E0(i0, i1, o2);
                     o13 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d.$allocate();
                     i2 = api.e.l.Pk;
@@ -1985,12 +1985,12 @@ public final class SecurityCertificateFragment {
                     i4 = api.e.l.Ok;
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$x.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$x) o5).$init(o6);
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$y.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$y) o1).$init(o7);
                     o6 = "reinstall-intermediate-ca";
-                    ((api.e7.n) o0).$init(o6, o1);
-                    o6 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o6, o1);
+                    o6 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     o0 = o13;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o0).$init(o1, i2, i3, i4, o5, o6);
@@ -2004,39 +2004,39 @@ public final class SecurityCertificateFragment {
                     o0 = o6;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e) o0).$init(o1, i2, i3, i4, o5);
-                    i0 = ((api.S2.i$d$b$c) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).k();
                     if (i0 == 0) { block = 14; continue; }
                 case 12:
-                    i0 = ((api.S2.i$d$b$c) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).i();
                     if (i0 == 0) { block = 14; continue; }
                 case 13:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o14;
                     ((Object[]) o0)[i11] = o12;
                     ((Object[]) o0)[i8] = o15;
                     o0 = api.f7.q.p(o0);
                     block = 21; continue;
                 case 14:
-                    i0 = ((api.S2.i$d$b$c) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).k();
                     if (i0 == 0) { block = 17; continue; }
                 case 15:
-                    i0 = ((api.S2.i$d$b$c) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).i();
                     if (i0 != 0) { block = 17; continue; }
                 case 16:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o14;
                     ((Object[]) o0)[i11] = o6;
                     ((Object[]) o0)[i8] = o15;
                     o0 = api.f7.q.p(o0);
                     block = 21; continue;
                 case 17:
-                    i0 = ((api.S2.i$d$b$c) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).k();
                     if (i0 != 0) { block = 20; continue; }
                 case 18:
-                    i0 = ((api.S2.i$d$b$c) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$c) arg1).i();
                     if (i0 == 0) { block = 20; continue; }
                 case 19:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o14;
                     ((Object[]) o0)[i11] = o13;
                     ((Object[]) o0)[i8] = o15;
@@ -2069,14 +2069,14 @@ public final class SecurityCertificateFragment {
                     i1 = api.e.l.jl;
                     o7 = ((api.android.content.Context) o0).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o7, o1);
-                    o2 = api.b2.p.a;
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o1);
+                    o2 = api.b2.DateUtils.a;
                     i3 = api.e.l.Ik;
-                    o4 = ((api.S2.i$d$b$d) arg1).j();
-                    o8 = ((api.b2.p) o2).b(self, i3, o4);
+                    o4 = ((api.S2.SecurityCertificateViewModel$d$b$d) arg1).j();
+                    o8 = ((api.b2.DateUtils) o2).b(self, i3, o4);
                     i2 = api.e.l.Hk;
                     o9 = ((api.android.content.Context) o0).getString(i2);
-                    api.kotlin.jvm.internal.p.f(o9, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o1);
                     o10 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e.$allocate();
                     i2 = api.e.l.el;
                     i3 = api.e.l.Yk;
@@ -2097,7 +2097,7 @@ public final class SecurityCertificateFragment {
                     o12 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.ul;
                     i3 = api.e.l.pl;
-                    i0 = ((api.S2.i$d$b$d) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$d) arg1).i();
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     o4 = o8;
@@ -2105,7 +2105,7 @@ public final class SecurityCertificateFragment {
                 case 4:
                     o4 = o9;
                 case 5:
-                    i0 = ((api.S2.i$d$b$d) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$d) arg1).i();
                     i5 = i0 ^ 1;
                     o0 = o12;
                     o1 = self;
@@ -2118,13 +2118,13 @@ public final class SecurityCertificateFragment {
                     o0 = o8;
                     o4 = o7;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
-                    i0 = ((api.S2.i$d$b$d) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$d) arg1).i();
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     o10 = o11;
                 case 7:
                     i0 = 3;
-                    o0 = new api.N4.S[i0];
+                    o0 = new api.N4.RecyclerEntities$S[i0];
                     i1 = 0;
                     o1 = null;
                     ((Object[]) o0)[i1] = o12;
@@ -2157,14 +2157,14 @@ public final class SecurityCertificateFragment {
                     o0 = api.f7.q.m();
                     return o0;
                 case 2:
-                    o0 = api.b2.p.a;
+                    o0 = api.b2.DateUtils.a;
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$e) arg1).j();
-                    o6 = ((api.b2.p) o0).b(o7, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$e) arg1).j();
+                    o6 = ((api.b2.DateUtils) o0).b(o7, i1, o2);
                     i0 = api.e.l.kl;
                     o4 = ((api.android.content.Context) o12).getString(i0);
                     o0 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o0);
                     o13 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.ul;
                     i3 = api.e.l.pl;
@@ -2194,12 +2194,12 @@ public final class SecurityCertificateFragment {
                     i4 = api.e.l.Ok;
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$z.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$z) o5).$init(o12);
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$A.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$A) o1).$init(o7);
                     o6 = "reinstall-personal-ca";
-                    ((api.e7.n) o0).$init(o6, o1);
-                    o6 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o6, o1);
+                    o6 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     o0 = o16;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o0).$init(o1, i2, i3, i4, o5, o6);
@@ -2209,55 +2209,55 @@ public final class SecurityCertificateFragment {
                     i4 = api.e.l.Ok;
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$r.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$r) o5).$init(o12);
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$s.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$s) o1).$init(o7);
                     o6 = "reinstall-intermediate-ca";
-                    ((api.e7.n) o0).$init(o6, o1);
-                    o6 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o6, o1);
+                    o6 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     o0 = o17;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o0).$init(o1, i2, i3, i4, o5, o6);
-                    i0 = ((api.S2.i$d$b$e) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$e) arg1).k();
                     if (i0 == 0) { block = 5; continue; }
                 case 3:
-                    i0 = ((api.S2.i$d$b$e) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$e) arg1).i();
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
-                    o0 = new api.N4.S[i11];
+                    o0 = new api.N4.RecyclerEntities$S[i11];
                     ((Object[]) o0)[i10] = o13;
                     ((Object[]) o0)[i9] = o16;
                     ((Object[]) o0)[i8] = o14;
                     o0 = api.f7.q.p(o0);
                     block = 12; continue;
                 case 5:
-                    i0 = ((api.S2.i$d$b$e) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$e) arg1).k();
                     if (i0 == 0) { block = 8; continue; }
                 case 6:
-                    i0 = ((api.S2.i$d$b$e) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$e) arg1).i();
                     if (i0 != 0) { block = 8; continue; }
                 case 7:
-                    o0 = new api.N4.S[i11];
+                    o0 = new api.N4.RecyclerEntities$S[i11];
                     ((Object[]) o0)[i10] = o13;
                     ((Object[]) o0)[i9] = o16;
                     ((Object[]) o0)[i8] = o14;
                     o0 = api.f7.q.p(o0);
                     block = 12; continue;
                 case 8:
-                    i0 = ((api.S2.i$d$b$e) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$e) arg1).k();
                     if (i0 != 0) { block = 11; continue; }
                 case 9:
-                    i0 = ((api.S2.i$d$b$e) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$e) arg1).i();
                     if (i0 == 0) { block = 11; continue; }
                 case 10:
-                    o0 = new api.N4.S[i11];
+                    o0 = new api.N4.RecyclerEntities$S[i11];
                     ((Object[]) o0)[i10] = o13;
                     ((Object[]) o0)[i9] = o17;
                     ((Object[]) o0)[i8] = o14;
                     o0 = api.f7.q.p(o0);
                     block = 12; continue;
                 case 11:
-                    o0 = new api.N4.S[i11];
+                    o0 = new api.N4.RecyclerEntities$S[i11];
                     ((Object[]) o0)[i10] = o13;
                     ((Object[]) o0)[i9] = o15;
                     ((Object[]) o0)[i8] = o14;
@@ -2282,14 +2282,14 @@ public final class SecurityCertificateFragment {
                     arg1 = api.f7.q.m();
                     return arg1;
                 case 2:
-                    o1 = api.b2.p.a;
+                    o1 = api.b2.DateUtils.a;
                     i2 = api.e.l.Ik;
-                    o3 = ((api.S2.i$d$b$f) arg1).i();
-                    o8 = ((api.b2.p) o1).b(self, i2, o3);
+                    o3 = ((api.S2.SecurityCertificateViewModel$d$b$f) arg1).i();
+                    o8 = ((api.b2.DateUtils) o1).b(self, i2, o3);
                     i1 = api.e.l.ll;
                     o6 = ((api.android.content.Context) o0).getString(i1);
                     o0 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o6, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o0);
                     o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i4 = api.e.l.ul;
                     i5 = api.e.l.nl;
@@ -2300,7 +2300,7 @@ public final class SecurityCertificateFragment {
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o2).$init(o3, i4, i5, o6, i7);
                     i1 = api.e.l.cl;
                     i2 = api.e.l.Vk;
-                    arg1 = ((api.S2.i$d$b) arg1).g();
+                    arg1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) self).E0(i1, i2, arg1);
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i6 = api.e.l.tl;
@@ -2310,7 +2310,7 @@ public final class SecurityCertificateFragment {
                     o5 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o4).$init(o5, i6, i7, o8, i9);
                     i2 = 3;
-                    o2 = new api.N4.S[i2];
+                    o2 = new api.N4.RecyclerEntities$S[i2];
                     i3 = 0;
                     o3 = null;
                     ((Object[]) o2)[i3] = o0;
@@ -2342,14 +2342,14 @@ public final class SecurityCertificateFragment {
                     i1 = api.e.l.jl;
                     o7 = ((api.android.content.Context) o0).getString(i1);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o7, o1);
-                    o2 = api.b2.p.a;
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o1);
+                    o2 = api.b2.DateUtils.a;
                     i3 = api.e.l.Ik;
-                    o4 = ((api.S2.i$d$b$g) arg1).j();
-                    o8 = ((api.b2.p) o2).b(self, i3, o4);
+                    o4 = ((api.S2.SecurityCertificateViewModel$d$b$g) arg1).j();
+                    o8 = ((api.b2.DateUtils) o2).b(self, i3, o4);
                     i2 = api.e.l.Hk;
                     o9 = ((api.android.content.Context) o0).getString(i2);
-                    api.kotlin.jvm.internal.p.f(o9, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o1);
                     o10 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$e.$allocate();
                     i2 = api.e.l.el;
                     i3 = api.e.l.Yk;
@@ -2370,7 +2370,7 @@ public final class SecurityCertificateFragment {
                     o12 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.ul;
                     i3 = api.e.l.pl;
-                    i0 = ((api.S2.i$d$b$g) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$g) arg1).i();
                     if (i0 != 0) { block = 4; continue; }
                 case 3:
                     o4 = o8;
@@ -2378,7 +2378,7 @@ public final class SecurityCertificateFragment {
                 case 4:
                     o4 = o9;
                 case 5:
-                    i0 = ((api.S2.i$d$b$g) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$g) arg1).i();
                     i5 = i0 ^ 1;
                     o0 = o12;
                     o1 = self;
@@ -2391,13 +2391,13 @@ public final class SecurityCertificateFragment {
                     o0 = o8;
                     o4 = o7;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
-                    i0 = ((api.S2.i$d$b$g) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$g) arg1).i();
                     if (i0 != 0) { block = 7; continue; }
                 case 6:
                     o10 = o11;
                 case 7:
                     i0 = 3;
-                    o0 = new api.N4.S[i0];
+                    o0 = new api.N4.RecyclerEntities$S[i0];
                     i1 = 0;
                     o1 = null;
                     ((Object[]) o0)[i1] = o12;
@@ -2430,21 +2430,21 @@ public final class SecurityCertificateFragment {
                     o0 = api.f7.q.m();
                     return o0;
                 case 2:
-                    o0 = api.b2.p.a;
+                    o0 = api.b2.DateUtils.a;
                     i1 = api.e.l.Ik;
-                    o2 = ((api.S2.i$d$b$h) arg1).j();
-                    o6 = ((api.b2.p) o0).b(o7, i1, o2);
+                    o2 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).j();
+                    o6 = ((api.b2.DateUtils) o0).b(o7, i1, o2);
                     i0 = api.e.l.kl;
                     o0 = ((api.android.content.Context) o12).getString(i0);
                     o1 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(o0, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
                     i2 = api.e.l.Hk;
                     o13 = ((api.android.content.Context) o12).getString(i2);
-                    api.kotlin.jvm.internal.p.f(o13, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o13, o1);
                     i2 = api.e.l.gl;
                     o14 = ((api.android.content.Context) o12).getString(i2);
-                    api.kotlin.jvm.internal.p.f(o14, o1);
-                    o1 = ((api.S2.i$d$b) arg1).g();
+                    api.kotlin.jvm.internal.Intrinsics.f(o14, o1);
+                    o1 = ((api.S2.SecurityCertificateViewModel$d$b) arg1).g();
                     if (o1 == null) { block = 5; continue; }
                 case 3:
                     i1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment) o7).M0(o1);
@@ -2458,7 +2458,7 @@ public final class SecurityCertificateFragment {
                     o16 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.ul;
                     i3 = api.e.l.pl;
-                    i1 = ((api.S2.i$d$b$h) arg1).k();
+                    i1 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).k();
                     if (i1 != 0) { block = 8; continue; }
                 case 7:
                     o4 = o0;
@@ -2474,7 +2474,7 @@ public final class SecurityCertificateFragment {
                     o17 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i2 = api.e.l.tl;
                     i3 = api.e.l.ol;
-                    i0 = ((api.S2.i$d$b$h) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).i();
                     if (i0 != 0) { block = 11; continue; }
                 case 10:
                     o4 = o6;
@@ -2482,18 +2482,18 @@ public final class SecurityCertificateFragment {
                 case 11:
                     o4 = o13;
                 case 12:
-                    i0 = ((api.S2.i$d$b$h) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).i();
                     i5 = i0 ^ 1;
                     o0 = o17;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o0).$init(o1, i2, i3, o4, i5);
                     o13 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f.$allocate();
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$m.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$m) o1).$init(o12, o7);
                     o2 = "adguardcert-download";
-                    ((api.e7.n) o0).$init(o2, o1);
-                    o0 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o2, o1);
+                    o0 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$f) o13).$init(o7, o14, i15, o0);
                     o14 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d.$allocate();
                     i2 = api.e.l.Tk;
@@ -2501,12 +2501,12 @@ public final class SecurityCertificateFragment {
                     i4 = api.e.l.Ok;
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$k.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$k) o5).$init(o12);
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$l.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$l) o1).$init(o7);
                     o6 = "reinstall-personal-ca";
-                    ((api.e7.n) o0).$init(o6, o1);
-                    o6 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o6, o1);
+                    o6 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     o0 = o14;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o0).$init(o1, i2, i3, i4, o5, o6);
@@ -2516,55 +2516,55 @@ public final class SecurityCertificateFragment {
                     i4 = api.e.l.Ok;
                     o5 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$t.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$t) o5).$init(o12);
-                    o0 = api.e7.n.$allocate();
+                    o0 = api.e7.Tuples$n.$allocate();
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$u.$allocate();
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$u) o1).$init(o7);
                     o6 = "reinstall-intermediate-ca";
-                    ((api.e7.n) o0).$init(o6, o1);
-                    o6 = new api.e7.n[] {(api.e7.n) o0};
+                    ((api.e7.Tuples$n) o0).$init(o6, o1);
+                    o6 = new api.e7.Tuples$n[] {(api.e7.Tuples$n) o0};
                     o0 = o15;
                     o1 = self;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$d) o0).$init(o1, i2, i3, i4, o5, o6);
-                    i0 = ((api.S2.i$d$b$h) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).k();
                     if (i0 == 0) { block = 15; continue; }
                 case 13:
-                    i0 = ((api.S2.i$d$b$h) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).i();
                     if (i0 == 0) { block = 15; continue; }
                 case 14:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o16;
                     ((Object[]) o0)[i11] = o14;
                     ((Object[]) o0)[i8] = o17;
                     o0 = api.f7.q.p(o0);
                     block = 22; continue;
                 case 15:
-                    i0 = ((api.S2.i$d$b$h) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).k();
                     if (i0 == 0) { block = 18; continue; }
                 case 16:
-                    i0 = ((api.S2.i$d$b$h) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).i();
                     if (i0 != 0) { block = 18; continue; }
                 case 17:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o16;
                     ((Object[]) o0)[i11] = o14;
                     ((Object[]) o0)[i8] = o17;
                     o0 = api.f7.q.p(o0);
                     block = 22; continue;
                 case 18:
-                    i0 = ((api.S2.i$d$b$h) arg1).k();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).k();
                     if (i0 != 0) { block = 21; continue; }
                 case 19:
-                    i0 = ((api.S2.i$d$b$h) arg1).i();
+                    i0 = ((api.S2.SecurityCertificateViewModel$d$b$h) arg1).i();
                     if (i0 == 0) { block = 21; continue; }
                 case 20:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o16;
                     ((Object[]) o0)[i11] = o17;
                     ((Object[]) o0)[i8] = o15;
                     o0 = api.f7.q.p(o0);
                     block = 22; continue;
                 case 21:
-                    o0 = new api.N4.S[i10];
+                    o0 = new api.N4.RecyclerEntities$S[i10];
                     ((Object[]) o0)[i9] = o16;
                     ((Object[]) o0)[i11] = o13;
                     ((Object[]) o0)[i8] = o17;
@@ -2592,7 +2592,7 @@ public final class SecurityCertificateFragment {
                     i0 = api.e.l.jl;
                     arg1 = ((api.android.content.Context) arg1).getString(i0);
                     o0 = "getString(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a.$allocate();
                     i3 = api.e.l.ul;
                     i4 = api.e.l.rl;
@@ -2617,7 +2617,7 @@ public final class SecurityCertificateFragment {
                     o1 = o7;
                     ((api.com.adguard.android.ui.fragment.preferences.network.https.SecurityCertificateFragment$a) o1).$init(o2, i3, i4, o5, i6);
                     iA1 = 3;
-                    arg1 = new api.N4.S[iA1];
+                    arg1 = new api.N4.RecyclerEntities$S[iA1];
                     i1 = 0;
                     o1 = null;
                     ((Object[]) arg1)[i1] = o0;

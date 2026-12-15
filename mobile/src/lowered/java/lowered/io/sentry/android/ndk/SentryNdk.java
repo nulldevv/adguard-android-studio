@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.ndk;
 
-/** io.sentry.android.ndk.SentryNdk */
+/** SentryNdk.java (io.sentry.android.ndk.SentryNdk) */
 public final class SentryNdk {
     /** Ljava/util/concurrent/CountDownLatch; */
     public static Object loadLibraryLatch;
@@ -105,8 +105,8 @@ public final class SentryNdk {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.io.sentry.q2) arg1).getSdkVersion();
-                    api.io.sentry.android.ndk.h.a(o0);
+                    o0 = ((api.io.sentry.SentryOptions) arg1).getSdkVersion();
+                    api.io.sentry.android.ndk.SentryNdkUtil.a(o0);
                 case 1:
                     try {
                         o0 = api.io.sentry.android.ndk.SentryNdk.loadLibraryLatch;
@@ -129,9 +129,9 @@ public final class SentryNdk {
                     }
                 case 3:
                     try {
-                        o0 = api.io.sentry.android.ndk.f.$allocate();
-                        ((api.io.sentry.android.ndk.f) o0).$init(arg1);
-                        ((api.io.sentry.q2) arg1).addScopeObserver(o0);
+                        o0 = api.io.sentry.android.ndk.NdkScopeObserver.$allocate();
+                        ((api.io.sentry.android.ndk.NdkScopeObserver) o0).$init(arg1);
+                        ((api.io.sentry.SentryOptions) arg1).addScopeObserver(o0);
                         block = 5; continue;
                     } catch (caught.api.java.lang.InterruptedException error) {
                         caughtError = error;
@@ -147,10 +147,10 @@ public final class SentryNdk {
                     }
                 case 5:
                     try {
-                        o0 = api.io.sentry.android.ndk.a.$allocate();
+                        o0 = api.io.sentry.android.ndk.DebugImagesLoader.$allocate();
                         o1 = api.io.sentry.android.ndk.NativeModuleListLoader.$allocate();
                         ((api.io.sentry.android.ndk.NativeModuleListLoader) o1).$init();
-                        ((api.io.sentry.android.ndk.a) o0).$init(arg1, o1);
+                        ((api.io.sentry.android.ndk.DebugImagesLoader) o0).$init(arg1, o1);
                         ((api.io.sentry.android.core.SentryAndroidOptions) arg1).setDebugImagesLoader(o0);
                         return;
                     } catch (caught.api.java.lang.InterruptedException error) {

@@ -1,19 +1,19 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.MissingKotlinParameterException */
+/** Exceptions.kt (com.fasterxml.jackson.module.kotlin.MissingKotlinParameterException) */
 public final class MissingKotlinParameterException {
     /** LA7/j; */
     public Object parameter;
 
     /** <init>(LA7/j;Lcom/fasterxml/jackson/core/JsonParser;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object parameter, Object processor, Object msg) throws Throwable {
         Object o0 = null;
         o0 = "parameter";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(parameter, o0);
         o0 = "msg";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
-        ((api.com.fasterxml.jackson.databind.exc.MismatchedInputException) self).$init(arg2, arg3);
-        ((api.com.fasterxml.jackson.$module.kotlin.MissingKotlinParameterException) self).parameter = arg1;
+        api.kotlin.jvm.internal.Intrinsics.g(msg, o0);
+        ((api.com.fasterxml.jackson.databind.exc.MismatchedInputException) self).$init(processor, msg);
+        ((api.com.fasterxml.jackson.$module.kotlin.MissingKotlinParameterException) self).parameter = parameter;
         return;
     }
 
@@ -37,26 +37,26 @@ public final class MissingKotlinParameterException {
     }
 
     /** <init>(LA7/j;Ljava/io/Closeable;Ljava/lang/String;)V */
-    public static void initialize$3(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$3(Object self, Object parameter, Object processor, Object msg) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "parameter";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(parameter, o0);
                     o0 = "msg";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
-                    if (arg2 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.g(msg, o0);
+                    if (processor == null) { block = 2; continue; }
                 case 1:
-                    arg2 = bridge.Runtime.cast(arg2, api.com.fasterxml.jackson.core.JsonParser.class);
-                    ((api.com.fasterxml.jackson.$module.kotlin.MissingKotlinParameterException) self).$init(arg1, arg2, arg3);
+                    processor = bridge.Runtime.cast(processor, api.com.fasterxml.jackson.core.JsonParser.class);
+                    ((api.com.fasterxml.jackson.$module.kotlin.MissingKotlinParameterException) self).$init(parameter, processor, msg);
                     return;
                 case 2:
-                    arg1 = api.java.lang.NullPointerException.$allocate();
-                    arg2 = "null cannot be cast to non-null type com.fasterxml.jackson.core.JsonParser";
-                    ((api.java.lang.NullPointerException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    parameter = api.java.lang.NullPointerException.$allocate();
+                    processor = "null cannot be cast to non-null type com.fasterxml.jackson.core.JsonParser";
+                    ((api.java.lang.NullPointerException) parameter).$init(processor);
+                    throw (Throwable) parameter;
             }
         }
     }

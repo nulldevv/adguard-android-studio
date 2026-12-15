@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteCompat$Api23Impl */
+/** SupportSQLiteCompat.kt (androidx.sqlite.db.SupportSQLiteCompat$Api23Impl) */
 public final class SupportSQLiteCompat$Api23Impl {
     /** Landroidx/sqlite/db/SupportSQLiteCompat$Api23Impl; */
     public static Object INSTANCE;
@@ -21,13 +21,13 @@ public final class SupportSQLiteCompat$Api23Impl {
     }
 
     /** setExtras(Landroid/database/Cursor;Landroid/os/Bundle;)V */
-    public static void setExtras(Object arg1, Object arg2) throws Throwable {
+    public static void setExtras(Object cursor, Object extras) throws Throwable {
         Object o0 = null;
         o0 = "cursor";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(cursor, o0);
         o0 = "extras";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
-        ((api.android.database.Cursor) arg1).setExtras(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(extras, o0);
+        ((api.android.database.Cursor) cursor).setExtras(extras);
         return;
     }
 }

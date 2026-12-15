@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompatBuilder */
+/** NotificationCompatBuilder.java (androidx.core.app.NotificationCompatBuilder) */
 public final class NotificationCompatBuilder {
     /** Ljava/util/List; */
     public Object mActionExtrasList;

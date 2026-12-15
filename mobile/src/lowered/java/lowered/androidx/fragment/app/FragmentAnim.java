@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentAnim */
+/** FragmentAnim.java (androidx.fragment.app.FragmentAnim) */
 public final class FragmentAnim {
 
     /** <init>()V */

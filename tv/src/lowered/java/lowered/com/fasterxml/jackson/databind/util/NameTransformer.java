@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.NameTransformer */
+/** NameTransformer.java (com.fasterxml.jackson.databind.util.NameTransformer) */
 public abstract class NameTransformer {
     /** Lcom/fasterxml/jackson/databind/util/NameTransformer; */
     public static Object NOP;

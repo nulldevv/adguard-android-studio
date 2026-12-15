@@ -1,6 +1,6 @@
 package lowered.androidx.navigation.ui;
 
-/** androidx.navigation.ui.NavigationUI */
+/** NavigationUI.kt (androidx.navigation.ui.NavigationUI) */
 public final class NavigationUI {
     /** Landroidx/navigation/ui/NavigationUI; */
     public static Object INSTANCE;
@@ -62,7 +62,7 @@ public final class NavigationUI {
     }
 
     /** findBottomSheetBehavior(Landroid/view/View;)Lcom/google/android/material/bottomsheet/BottomSheetBehavior; */
-    public static Object findBottomSheetBehavior(Object arg1) throws Throwable {
+    public static Object findBottomSheetBehavior(Object view) throws Throwable {
         Object o0 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -70,30 +70,30 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "view";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.android.view.View) arg1).getLayoutParams();
+                    api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+                    o0 = ((api.android.view.View) view).getLayoutParams();
                     i1 = (o0 instanceof api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 1:
-                    arg1 = ((api.android.view.View) arg1).getParent();
-                    i0 = (arg1 instanceof api.android.view.View ? 1 : 0);
+                    view = ((api.android.view.View) view).getParent();
+                    i0 = (view instanceof api.android.view.View ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
-                    arg1 = bridge.Runtime.cast(arg1, api.android.view.View.class);
-                    o2 = api.androidx.navigation.ui.NavigationUI.findBottomSheetBehavior(arg1);
+                    view = bridge.Runtime.cast(view, api.android.view.View.class);
+                    o2 = api.androidx.navigation.ui.NavigationUI.findBottomSheetBehavior(view);
                 case 3:
                     return o2;
                 case 4:
                     o0 = bridge.Runtime.cast(o0, api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams.class);
-                    arg1 = ((api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams) o0).getBehavior();
-                    i0 = (arg1 instanceof api.com.google.android.material.bottomsheet.BottomSheetBehavior ? 1 : 0);
+                    view = ((api.androidx.coordinatorlayout.widget.CoordinatorLayout$LayoutParams) o0).getBehavior();
+                    i0 = (view instanceof api.com.google.android.material.bottomsheet.BottomSheetBehavior ? 1 : 0);
                     if (i0 != 0) { block = 6; continue; }
                 case 5:
                     block = 7; continue;
                 case 6:
-                    o2 = arg1;
+                    o2 = view;
                     o2 = bridge.Runtime.cast(o2, api.com.google.android.material.bottomsheet.BottomSheetBehavior.class);
                 case 7:
                     return o2;
@@ -102,7 +102,7 @@ public final class NavigationUI {
     }
 
     /** matchDestination$navigation_ui_release(Landroidx/navigation/NavDestination;I)Z */
-    public static int matchDestination$navigation_ui_release(Object arg1, int arg2) throws Throwable {
+    public static int matchDestination(Object arg1, int arg2) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA0 = 0;
         int block = 0;
@@ -110,10 +110,10 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.androidx.navigation.NavDestination.Companion;
                     arg1 = ((api.androidx.navigation.NavDestination$Companion) o0).getHierarchy(arg1);
-                    arg1 = ((api.M8.h) arg1).iterator();
+                    arg1 = ((api.M8.Sequence) arg1).iterator();
                 case 1:
                     i0 = ((api.java.util.Iterator) arg1).hasNext();
                     if (i0 == 0) { block = 4; continue; }
@@ -135,22 +135,22 @@ public final class NavigationUI {
     }
 
     /** navigateUp(Landroidx/navigation/NavController;Landroidx/customview/widget/Openable;)Z */
-    public static int navigateUp(Object arg1, Object arg2) throws Throwable {
+    public static int navigateUp(Object navController, Object openableLayout) throws Throwable {
         Object o0 = null, o1 = null;
         int iA0 = 0;
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = api.androidx.navigation.ui.AppBarConfiguration$Builder.$allocate();
-        o1 = ((api.androidx.navigation.NavController) arg1).getGraph();
+        o1 = ((api.androidx.navigation.NavController) navController).getGraph();
         ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).$init(o1);
-        arg2 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(arg2);
-        arg2 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) arg2).build();
-        iA0 = api.androidx.navigation.ui.NavigationUI.navigateUp(arg1, arg2);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(openableLayout);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) openableLayout).build();
+        iA0 = api.androidx.navigation.ui.NavigationUI.navigateUp(navController, openableLayout);
         return iA0;
     }
 
     /** navigateUp(Landroidx/navigation/NavController;Landroidx/navigation/ui/AppBarConfiguration;)Z */
-    public static int navigateUp$2(Object arg1, Object arg2) throws Throwable {
+    public static int navigateUp2(Object navController, Object configuration) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i2 = 0, iA0 = 0;
         int block = 0;
@@ -158,31 +158,31 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "navController";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
                     o0 = "configuration";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    o0 = ((api.androidx.navigation.ui.AppBarConfiguration) arg2).getOpenableLayout();
-                    o1 = ((api.androidx.navigation.NavController) arg1).getCurrentDestination();
+                    api.kotlin.jvm.internal.Intrinsics.g(configuration, o0);
+                    o0 = ((api.androidx.navigation.ui.AppBarConfiguration) configuration).getOpenableLayout();
+                    o1 = ((api.androidx.navigation.NavController) navController).getCurrentDestination();
                     i2 = 1;
                     if (o0 == null) { block = 4; continue; }
                 case 1:
                     if (o1 == null) { block = 4; continue; }
                 case 2:
-                    i1 = ((api.androidx.navigation.ui.AppBarConfiguration) arg2).isTopLevelDestination(o1);
+                    i1 = ((api.androidx.navigation.ui.AppBarConfiguration) configuration).isTopLevelDestination(o1);
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     ((api.androidx.customview.widget.Openable) o0).open();
                     return i2;
                 case 4:
-                    iA0 = ((api.androidx.navigation.NavController) arg1).navigateUp();
+                    iA0 = ((api.androidx.navigation.NavController) navController).navigateUp();
                     if (iA0 == 0) { block = 6; continue; }
                 case 5:
                     block = 9; continue;
                 case 6:
-                    arg1 = ((api.androidx.navigation.ui.AppBarConfiguration) arg2).getFallbackOnNavigateUpListener();
-                    if (arg1 == null) { block = 8; continue; }
+                    navController = ((api.androidx.navigation.ui.AppBarConfiguration) configuration).getFallbackOnNavigateUpListener();
+                    if (navController == null) { block = 8; continue; }
                 case 7:
-                    i2 = ((api.androidx.navigation.ui.AppBarConfiguration$OnNavigateUpListener) arg1).onNavigateUp();
+                    i2 = ((api.androidx.navigation.ui.AppBarConfiguration$OnNavigateUpListener) navController).onNavigateUp();
                     block = 9; continue;
                 case 8:
                     i2 = 0;
@@ -194,7 +194,7 @@ public final class NavigationUI {
     }
 
     /** onNavDestinationSelected(Landroid/view/MenuItem;Landroidx/navigation/NavController;)Z */
-    public static int onNavDestinationSelected(Object arg1, Object arg2) throws Throwable {
+    public static int onNavDestinationSelected(Object item, Object navController) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA0 = 0;
         Throwable caughtError = null;
@@ -203,19 +203,19 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "item";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(item, o0);
                     o0 = "navController";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
                     o0 = api.androidx.navigation.NavOptions$Builder.$allocate();
                     ((api.androidx.navigation.NavOptions$Builder) o0).$init();
                     i1 = 1;
                     o0 = ((api.androidx.navigation.NavOptions$Builder) o0).setLaunchSingleTop(i1);
                     o0 = ((api.androidx.navigation.NavOptions$Builder) o0).setRestoreState(i1);
-                    o2 = ((api.androidx.navigation.NavController) arg2).getCurrentDestination();
-                    api.kotlin.jvm.internal.p.d(o2);
+                    o2 = ((api.androidx.navigation.NavController) navController).getCurrentDestination();
+                    api.kotlin.jvm.internal.Intrinsics.d(o2);
                     o2 = ((api.androidx.navigation.NavDestination) o2).getParent();
-                    api.kotlin.jvm.internal.p.d(o2);
-                    i3 = ((api.android.view.MenuItem) arg1).getItemId();
+                    api.kotlin.jvm.internal.Intrinsics.d(o2);
+                    i3 = ((api.android.view.MenuItem) item).getItemId();
                     o2 = ((api.androidx.navigation.NavGraph) o2).findNode(i3);
                     i2 = (o2 instanceof api.androidx.navigation.ActivityNavigator$Destination ? 1 : 0);
                     if (i2 == 0) { block = 2; continue; }
@@ -239,7 +239,7 @@ public final class NavigationUI {
                     i3 = api.androidx.navigation.ui.R$animator.nav_default_pop_exit_anim;
                     ((api.androidx.navigation.NavOptions$Builder) o2).setPopExitAnim(i3);
                 case 3:
-                    i2 = ((api.android.view.MenuItem) arg1).getOrder();
+                    i2 = ((api.android.view.MenuItem) item).getOrder();
                     i3 = 0x30000;
                     i2 = i2 & i3;
                     i3 = 0;
@@ -247,7 +247,7 @@ public final class NavigationUI {
                     if (i2 != 0) { block = 5; continue; }
                 case 4:
                     o2 = api.androidx.navigation.NavGraph.Companion;
-                    o4 = ((api.androidx.navigation.NavController) arg2).getGraph();
+                    o4 = ((api.androidx.navigation.NavController) navController).getGraph();
                     o2 = ((api.androidx.navigation.NavGraph$Companion) o2).findStartDestination(o4);
                     i2 = ((api.androidx.navigation.NavDestination) o2).getId();
                     ((api.androidx.navigation.NavOptions$Builder) o0).setPopUpTo(i2, i3, i1);
@@ -255,11 +255,11 @@ public final class NavigationUI {
                     o0 = ((api.androidx.navigation.NavOptions$Builder) o0).build();
                 case 6:
                     try {
-                        i2 = ((api.android.view.MenuItem) arg1).getItemId();
+                        i2 = ((api.android.view.MenuItem) item).getItemId();
                         i4 = 0;
                         o4 = null;
-                        ((api.androidx.navigation.NavController) arg2).navigate(i2, o4, o0);
-                        o0 = ((api.androidx.navigation.NavController) arg2).getCurrentDestination();
+                        ((api.androidx.navigation.NavController) navController).navigate(i2, o4, o0);
+                        o0 = ((api.androidx.navigation.NavController) navController).getCurrentDestination();
                         if (o0 == null) { block = 10; continue; }
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
@@ -267,8 +267,8 @@ public final class NavigationUI {
                     }
                 case 7:
                     try {
-                        i2 = ((api.android.view.MenuItem) arg1).getItemId();
-                        iA0 = api.androidx.navigation.ui.NavigationUI.matchDestination$navigation_ui_release(o0, i2);
+                        i2 = ((api.android.view.MenuItem) item).getItemId();
+                        iA0 = api.androidx.navigation.ui.NavigationUI.matchDestination(o0, i2);
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
                         block = 11; continue;
@@ -288,21 +288,21 @@ public final class NavigationUI {
                     block = 14; continue;
                 case 13:
                     o1 = api.androidx.navigation.NavDestination.Companion;
-                    o2 = ((api.androidx.navigation.NavController) arg2).getContext();
-                    iA0 = ((api.android.view.MenuItem) arg1).getItemId();
-                    arg1 = ((api.androidx.navigation.NavDestination$Companion) o1).getDisplayName(o2, iA0);
+                    o2 = ((api.androidx.navigation.NavController) navController).getContext();
+                    iA0 = ((api.android.view.MenuItem) item).getItemId();
+                    item = ((api.androidx.navigation.NavDestination$Companion) o1).getDisplayName(o2, iA0);
                     o1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Ignoring onNavDestinationSelected for MenuItem ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = " as it cannot be found from the current destination ";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = ((api.androidx.navigation.NavController) arg2).getCurrentDestination();
-                    ((api.java.lang.StringBuilder) o1).append$2(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    arg2 = "NavigationUI";
-                    api.android.util.Log.i(arg2, arg1, o0);
+                    ((api.java.lang.StringBuilder) o1).append(item);
+                    item = " as it cannot be found from the current destination ";
+                    ((api.java.lang.StringBuilder) o1).append(item);
+                    item = ((api.androidx.navigation.NavController) navController).getCurrentDestination();
+                    ((api.java.lang.StringBuilder) o1).append$2(item);
+                    item = ((api.java.lang.StringBuilder) o1).$toString();
+                    navController = "NavigationUI";
+                    api.android.util.Log.i(navController, item, o0);
                 case 14:
                     return i3;
             }
@@ -310,7 +310,7 @@ public final class NavigationUI {
     }
 
     /** onNavDestinationSelected(Landroid/view/MenuItem;Landroidx/navigation/NavController;Z)Z */
-    public static int onNavDestinationSelected$2(Object arg1, Object arg2, int arg3) throws Throwable {
+    public static int onNavDestinationSelected2(Object item, Object navController, int arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, iA0 = 0;
         Throwable caughtError = null;
@@ -319,9 +319,9 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "item";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(item, o0);
                     o0 = "navController";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
                     i0 = 1;
                     arg3 = arg3 ^ i0;
                     if (arg3 == 0) { block = 16; continue; }
@@ -329,11 +329,11 @@ public final class NavigationUI {
                     oA2 = api.androidx.navigation.NavOptions$Builder.$allocate();
                     ((api.androidx.navigation.NavOptions$Builder) oA2).$init();
                     oA2 = ((api.androidx.navigation.NavOptions$Builder) oA2).setLaunchSingleTop(i0);
-                    o1 = ((api.androidx.navigation.NavController) arg2).getCurrentDestination();
-                    api.kotlin.jvm.internal.p.d(o1);
+                    o1 = ((api.androidx.navigation.NavController) navController).getCurrentDestination();
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
                     o1 = ((api.androidx.navigation.NavDestination) o1).getParent();
-                    api.kotlin.jvm.internal.p.d(o1);
-                    i2 = ((api.android.view.MenuItem) arg1).getItemId();
+                    api.kotlin.jvm.internal.Intrinsics.d(o1);
+                    i2 = ((api.android.view.MenuItem) item).getItemId();
                     o1 = ((api.androidx.navigation.NavGraph) o1).findNode(i2);
                     i1 = (o1 instanceof api.androidx.navigation.ActivityNavigator$Destination ? 1 : 0);
                     if (i1 == 0) { block = 3; continue; }
@@ -357,13 +357,13 @@ public final class NavigationUI {
                     i2 = api.androidx.navigation.ui.R$animator.nav_default_pop_exit_anim;
                     ((api.androidx.navigation.NavOptions$Builder) o1).setPopExitAnim(i2);
                 case 4:
-                    i1 = ((api.android.view.MenuItem) arg1).getOrder();
+                    i1 = ((api.android.view.MenuItem) item).getOrder();
                     i2 = 0x30000;
                     i1 = i1 & i2;
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
                     o1 = api.androidx.navigation.NavGraph.Companion;
-                    o2 = ((api.androidx.navigation.NavController) arg2).getGraph();
+                    o2 = ((api.androidx.navigation.NavController) navController).getGraph();
                     o1 = ((api.androidx.navigation.NavGraph$Companion) o1).findStartDestination(o2);
                     i2 = ((api.androidx.navigation.NavDestination) o1).getId();
                     i5 = 4;
@@ -381,11 +381,11 @@ public final class NavigationUI {
                     o1 = null;
                 case 7:
                     try {
-                        i2 = ((api.android.view.MenuItem) arg1).getItemId();
+                        i2 = ((api.android.view.MenuItem) item).getItemId();
                         i3 = 0;
                         o3 = null;
-                        ((api.androidx.navigation.NavController) arg2).navigate(i2, o3, oA2);
-                        oA2 = ((api.androidx.navigation.NavController) arg2).getCurrentDestination();
+                        ((api.androidx.navigation.NavController) navController).navigate(i2, o3, oA2);
+                        oA2 = ((api.androidx.navigation.NavController) navController).getCurrentDestination();
                         if (oA2 == null) { block = 11; continue; }
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
@@ -393,8 +393,8 @@ public final class NavigationUI {
                     }
                 case 8:
                     try {
-                        i2 = ((api.android.view.MenuItem) arg1).getItemId();
-                        iA0 = api.androidx.navigation.ui.NavigationUI.matchDestination$navigation_ui_release(oA2, i2);
+                        i2 = ((api.android.view.MenuItem) item).getItemId();
+                        iA0 = api.androidx.navigation.ui.NavigationUI.matchDestination(oA2, i2);
                     } catch (caught.api.java.lang.IllegalArgumentException error) {
                         caughtError = error;
                         block = 12; continue;
@@ -414,29 +414,29 @@ public final class NavigationUI {
                     block = 15; continue;
                 case 14:
                     o0 = api.androidx.navigation.NavDestination.Companion;
-                    o2 = ((api.androidx.navigation.NavController) arg2).getContext();
-                    iA0 = ((api.android.view.MenuItem) arg1).getItemId();
-                    arg1 = ((api.androidx.navigation.NavDestination$Companion) o0).getDisplayName(o2, iA0);
+                    o2 = ((api.androidx.navigation.NavController) navController).getContext();
+                    iA0 = ((api.android.view.MenuItem) item).getItemId();
+                    item = ((api.androidx.navigation.NavDestination$Companion) o0).getDisplayName(o2, iA0);
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o2 = "Ignoring onNavDestinationSelected for MenuItem ";
                     ((api.java.lang.StringBuilder) o0).append(o2);
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = " as it cannot be found from the current destination ";
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = ((api.androidx.navigation.NavController) arg2).getCurrentDestination();
-                    ((api.java.lang.StringBuilder) o0).append$2(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o0).$toString();
-                    arg2 = "NavigationUI";
-                    api.android.util.Log.i(arg2, arg1, oA2);
+                    ((api.java.lang.StringBuilder) o0).append(item);
+                    item = " as it cannot be found from the current destination ";
+                    ((api.java.lang.StringBuilder) o0).append(item);
+                    item = ((api.androidx.navigation.NavController) navController).getCurrentDestination();
+                    ((api.java.lang.StringBuilder) o0).append$2(item);
+                    item = ((api.java.lang.StringBuilder) o0).$toString();
+                    navController = "NavigationUI";
+                    api.android.util.Log.i(navController, item, oA2);
                 case 15:
                     return i1;
                 case 16:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
-                    arg2 = "Leave the saveState parameter out entirely to use the non-experimental version of this API, which saves the state by default";
-                    arg2 = ((api.java.lang.Object) arg2).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    item = api.java.lang.IllegalStateException.$allocate();
+                    navController = "Leave the saveState parameter out entirely to use the non-experimental version of this API, which saves the state by default";
+                    navController = ((api.java.lang.Object) navController).$toString();
+                    ((api.java.lang.IllegalStateException) item).$init(navController);
+                    throw (Throwable) item;
             }
         }
     }
@@ -446,9 +446,9 @@ public final class NavigationUI {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "activity";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         i0 = 0;
         o0 = null;
         i1 = 4;
@@ -457,33 +457,33 @@ public final class NavigationUI {
     }
 
     /** setupActionBarWithNavController(Landroidx/appcompat/app/AppCompatActivity;Landroidx/navigation/NavController;Landroidx/customview/widget/Openable;)V */
-    public static void setupActionBarWithNavController$2(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void setupActionBarWithNavController2(Object activity, Object navController, Object openableLayout) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "activity";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = api.androidx.navigation.ui.AppBarConfiguration$Builder.$allocate();
-        o1 = ((api.androidx.navigation.NavController) arg2).getGraph();
+        o1 = ((api.androidx.navigation.NavController) navController).getGraph();
         ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).$init(o1);
-        arg3 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(arg3);
-        arg3 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) arg3).build();
-        api.androidx.navigation.ui.NavigationUI.setupActionBarWithNavController(arg1, arg2, arg3);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(openableLayout);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) openableLayout).build();
+        api.androidx.navigation.ui.NavigationUI.setupActionBarWithNavController(activity, navController, openableLayout);
         return;
     }
 
     /** setupActionBarWithNavController(Landroidx/appcompat/app/AppCompatActivity;Landroidx/navigation/NavController;Landroidx/navigation/ui/AppBarConfiguration;)V */
-    public static void setupActionBarWithNavController$3(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void setupActionBarWithNavController3(Object activity, Object navController, Object configuration) throws Throwable {
         Object o0 = null;
         o0 = "activity";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(activity, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(configuration, o0);
         o0 = api.androidx.navigation.ui.ActionBarOnDestinationChangedListener.$allocate();
-        ((api.androidx.navigation.ui.ActionBarOnDestinationChangedListener) o0).$init(arg1, arg3);
-        ((api.androidx.navigation.NavController) arg2).addOnDestinationChangedListener(o0);
+        ((api.androidx.navigation.ui.ActionBarOnDestinationChangedListener) o0).$init(activity, configuration);
+        ((api.androidx.navigation.NavController) navController).addOnDestinationChangedListener(o0);
         return;
     }
 
@@ -513,9 +513,9 @@ public final class NavigationUI {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "toolbar";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         i0 = 0;
         o0 = null;
         i1 = 4;
@@ -524,36 +524,36 @@ public final class NavigationUI {
     }
 
     /** setupWithNavController(Landroidx/appcompat/widget/Toolbar;Landroidx/navigation/NavController;Landroidx/customview/widget/Openable;)V */
-    public static void setupWithNavController$2(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void setupWithNavController2(Object toolbar, Object navController, Object openableLayout) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "toolbar";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(toolbar, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = api.androidx.navigation.ui.AppBarConfiguration$Builder.$allocate();
-        o1 = ((api.androidx.navigation.NavController) arg2).getGraph();
+        o1 = ((api.androidx.navigation.NavController) navController).getGraph();
         ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).$init(o1);
-        arg3 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(arg3);
-        arg3 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) arg3).build();
-        api.androidx.navigation.ui.NavigationUI.setupWithNavController(arg1, arg2, arg3);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(openableLayout);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) openableLayout).build();
+        api.androidx.navigation.ui.NavigationUI.setupWithNavController(toolbar, navController, openableLayout);
         return;
     }
 
     /** setupWithNavController(Landroidx/appcompat/widget/Toolbar;Landroidx/navigation/NavController;Landroidx/navigation/ui/AppBarConfiguration;)V */
-    public static void setupWithNavController$3(Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void setupWithNavController3(Object toolbar, Object navController, Object configuration) throws Throwable {
         Object o0 = null;
         o0 = "toolbar";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(toolbar, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(configuration, o0);
         o0 = api.androidx.navigation.ui.ToolbarOnDestinationChangedListener.$allocate();
-        ((api.androidx.navigation.ui.ToolbarOnDestinationChangedListener) o0).$init(arg1, arg3);
-        ((api.androidx.navigation.NavController) arg2).addOnDestinationChangedListener(o0);
+        ((api.androidx.navigation.ui.ToolbarOnDestinationChangedListener) o0).$init(toolbar, configuration);
+        ((api.androidx.navigation.NavController) navController).addOnDestinationChangedListener(o0);
         o0 = api.androidx.navigation.ui.b.$allocate();
-        ((api.androidx.navigation.ui.b) o0).$init(arg2, arg3);
-        ((api.androidx.appcompat.widget.Toolbar) arg1).setNavigationOnClickListener(o0);
+        ((api.androidx.navigation.ui.b) o0).$init(navController, configuration);
+        ((api.androidx.appcompat.widget.Toolbar) toolbar).setNavigationOnClickListener(o0);
         return;
     }
 
@@ -562,11 +562,11 @@ public final class NavigationUI {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "collapsingToolbarLayout";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "toolbar";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         i5 = 8;
         i6 = 0;
         o6 = null;
@@ -580,63 +580,63 @@ public final class NavigationUI {
     }
 
     /** setupWithNavController(Lcom/google/android/material/appbar/CollapsingToolbarLayout;Landroidx/appcompat/widget/Toolbar;Landroidx/navigation/NavController;Landroidx/customview/widget/Openable;)V */
-    public static void setupWithNavController$5(Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void setupWithNavController4(Object collapsingToolbarLayout, Object toolbar, Object navController, Object openableLayout) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "collapsingToolbarLayout";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(collapsingToolbarLayout, o0);
         o0 = "toolbar";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(toolbar, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = api.androidx.navigation.ui.AppBarConfiguration$Builder.$allocate();
-        o1 = ((api.androidx.navigation.NavController) arg3).getGraph();
+        o1 = ((api.androidx.navigation.NavController) navController).getGraph();
         ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).$init(o1);
-        arg4 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(arg4);
-        arg4 = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) arg4).build();
-        api.androidx.navigation.ui.NavigationUI.setupWithNavController(arg1, arg2, arg3, arg4);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) o0).setOpenableLayout(openableLayout);
+        openableLayout = ((api.androidx.navigation.ui.AppBarConfiguration$Builder) openableLayout).build();
+        api.androidx.navigation.ui.NavigationUI.setupWithNavController(collapsingToolbarLayout, toolbar, navController, openableLayout);
         return;
     }
 
     /** setupWithNavController(Lcom/google/android/material/appbar/CollapsingToolbarLayout;Landroidx/appcompat/widget/Toolbar;Landroidx/navigation/NavController;Landroidx/navigation/ui/AppBarConfiguration;)V */
-    public static void setupWithNavController$6(Object arg1, Object arg2, Object arg3, Object arg4) throws Throwable {
+    public static void setupWithNavController5(Object collapsingToolbarLayout, Object toolbar, Object navController, Object configuration) throws Throwable {
         Object o0 = null;
         o0 = "collapsingToolbarLayout";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(collapsingToolbarLayout, o0);
         o0 = "toolbar";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(toolbar, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(configuration, o0);
         o0 = api.androidx.navigation.ui.CollapsingToolbarOnDestinationChangedListener.$allocate();
-        ((api.androidx.navigation.ui.CollapsingToolbarOnDestinationChangedListener) o0).$init(arg1, arg2, arg4);
-        ((api.androidx.navigation.NavController) arg3).addOnDestinationChangedListener(o0);
-        arg1 = api.androidx.navigation.ui.d.$allocate();
-        ((api.androidx.navigation.ui.d) arg1).$init(arg3, arg4);
-        ((api.androidx.appcompat.widget.Toolbar) arg2).setNavigationOnClickListener(arg1);
+        ((api.androidx.navigation.ui.CollapsingToolbarOnDestinationChangedListener) o0).$init(collapsingToolbarLayout, toolbar, configuration);
+        ((api.androidx.navigation.NavController) navController).addOnDestinationChangedListener(o0);
+        collapsingToolbarLayout = api.androidx.navigation.ui.d.$allocate();
+        ((api.androidx.navigation.ui.d) collapsingToolbarLayout).$init(navController, configuration);
+        ((api.androidx.appcompat.widget.Toolbar) toolbar).setNavigationOnClickListener(collapsingToolbarLayout);
         return;
     }
 
     /** setupWithNavController(Lcom/google/android/material/navigation/NavigationBarView;Landroidx/navigation/NavController;)V */
-    public static void setupWithNavController$7(Object arg1, Object arg2) throws Throwable {
+    public static void setupWithNavController6(Object navigationBarView, Object navController) throws Throwable {
         Object o0 = null;
         o0 = "navigationBarView";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigationBarView, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = api.androidx.navigation.ui.e.$allocate();
-        ((api.androidx.navigation.ui.e) o0).$init(arg2);
-        ((api.com.google.android.material.navigation.NavigationBarView) arg1).setOnItemSelectedListener(o0);
+        ((api.androidx.navigation.ui.e) o0).$init(navController);
+        ((api.com.google.android.material.navigation.NavigationBarView) navigationBarView).setOnItemSelectedListener(o0);
         o0 = api.java.lang.ref.WeakReference.$allocate();
-        ((api.java.lang.ref.WeakReference) o0).$init(arg1);
-        arg1 = api.androidx.navigation.ui.NavigationUI$setupWithNavController$9.$allocate();
-        ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$9) arg1).$init(o0, arg2);
-        ((api.androidx.navigation.NavController) arg2).addOnDestinationChangedListener(arg1);
+        ((api.java.lang.ref.WeakReference) o0).$init(navigationBarView);
+        navigationBarView = api.androidx.navigation.ui.NavigationUI$setupWithNavController$9.$allocate();
+        ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$9) navigationBarView).$init(o0, navController);
+        ((api.androidx.navigation.NavController) navController).addOnDestinationChangedListener(navigationBarView);
         return;
     }
 
     /** setupWithNavController(Lcom/google/android/material/navigation/NavigationBarView;Landroidx/navigation/NavController;Z)V */
-    public static void setupWithNavController$8(Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void setupWithNavController7(Object navigationBarView, Object navController, int arg3) throws Throwable {
         Object o0 = null, oA2 = null;
         int i0 = 0;
         int block = 0;
@@ -644,51 +644,51 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "navigationBarView";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navigationBarView, o0);
                     o0 = "navController";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
                     i0 = arg3 ^ 1;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.navigation.ui.a.$allocate();
-                    ((api.androidx.navigation.ui.a) o0).$init(arg2, arg3);
-                    ((api.com.google.android.material.navigation.NavigationBarView) arg1).setOnItemSelectedListener(o0);
+                    ((api.androidx.navigation.ui.a) o0).$init(navController, arg3);
+                    ((api.com.google.android.material.navigation.NavigationBarView) navigationBarView).setOnItemSelectedListener(o0);
                     oA2 = api.java.lang.ref.WeakReference.$allocate();
-                    ((api.java.lang.ref.WeakReference) oA2).$init(arg1);
-                    arg1 = api.androidx.navigation.ui.NavigationUI$setupWithNavController$12.$allocate();
-                    ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$12) arg1).$init(oA2, arg2);
-                    ((api.androidx.navigation.NavController) arg2).addOnDestinationChangedListener(arg1);
+                    ((api.java.lang.ref.WeakReference) oA2).$init(navigationBarView);
+                    navigationBarView = api.androidx.navigation.ui.NavigationUI$setupWithNavController$12.$allocate();
+                    ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$12) navigationBarView).$init(oA2, navController);
+                    ((api.androidx.navigation.NavController) navController).addOnDestinationChangedListener(navigationBarView);
                     return;
                 case 2:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
-                    arg2 = "Leave the saveState parameter out entirely to use the non-experimental version of this API, which saves the state by default";
-                    arg2 = ((api.java.lang.Object) arg2).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    navigationBarView = api.java.lang.IllegalStateException.$allocate();
+                    navController = "Leave the saveState parameter out entirely to use the non-experimental version of this API, which saves the state by default";
+                    navController = ((api.java.lang.Object) navController).$toString();
+                    ((api.java.lang.IllegalStateException) navigationBarView).$init(navController);
+                    throw (Throwable) navigationBarView;
             }
         }
     }
 
     /** setupWithNavController(Lcom/google/android/material/navigation/NavigationView;Landroidx/navigation/NavController;)V */
-    public static void setupWithNavController$9(Object arg1, Object arg2) throws Throwable {
+    public static void setupWithNavController8(Object navigationView, Object navController) throws Throwable {
         Object o0 = null;
         o0 = "navigationView";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigationView, o0);
         o0 = "navController";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
         o0 = api.androidx.navigation.ui.f.$allocate();
-        ((api.androidx.navigation.ui.f) o0).$init(arg2, arg1);
-        ((api.com.google.android.material.navigation.NavigationView) arg1).setNavigationItemSelectedListener(o0);
+        ((api.androidx.navigation.ui.f) o0).$init(navController, navigationView);
+        ((api.com.google.android.material.navigation.NavigationView) navigationView).setNavigationItemSelectedListener(o0);
         o0 = api.java.lang.ref.WeakReference.$allocate();
-        ((api.java.lang.ref.WeakReference) o0).$init(arg1);
-        arg1 = api.androidx.navigation.ui.NavigationUI$setupWithNavController$4.$allocate();
-        ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$4) arg1).$init(o0, arg2);
-        ((api.androidx.navigation.NavController) arg2).addOnDestinationChangedListener(arg1);
+        ((api.java.lang.ref.WeakReference) o0).$init(navigationView);
+        navigationView = api.androidx.navigation.ui.NavigationUI$setupWithNavController$4.$allocate();
+        ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$4) navigationView).$init(o0, navController);
+        ((api.androidx.navigation.NavController) navController).addOnDestinationChangedListener(navigationView);
         return;
     }
 
     /** setupWithNavController(Lcom/google/android/material/navigation/NavigationView;Landroidx/navigation/NavController;Z)V */
-    public static void setupWithNavController$10(Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void setupWithNavController9(Object navigationView, Object navController, int arg3) throws Throwable {
         Object o0 = null, oA2 = null;
         int i0 = 0;
         int block = 0;
@@ -696,27 +696,27 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "navigationView";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navigationView, o0);
                     o0 = "navController";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(navController, o0);
                     i0 = arg3 ^ 1;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     o0 = api.androidx.navigation.ui.c.$allocate();
-                    ((api.androidx.navigation.ui.c) o0).$init(arg2, arg3, arg1);
-                    ((api.com.google.android.material.navigation.NavigationView) arg1).setNavigationItemSelectedListener(o0);
+                    ((api.androidx.navigation.ui.c) o0).$init(navController, arg3, navigationView);
+                    ((api.com.google.android.material.navigation.NavigationView) navigationView).setNavigationItemSelectedListener(o0);
                     oA2 = api.java.lang.ref.WeakReference.$allocate();
-                    ((api.java.lang.ref.WeakReference) oA2).$init(arg1);
-                    arg1 = api.androidx.navigation.ui.NavigationUI$setupWithNavController$7.$allocate();
-                    ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$7) arg1).$init(oA2, arg2);
-                    ((api.androidx.navigation.NavController) arg2).addOnDestinationChangedListener(arg1);
+                    ((api.java.lang.ref.WeakReference) oA2).$init(navigationView);
+                    navigationView = api.androidx.navigation.ui.NavigationUI$setupWithNavController$7.$allocate();
+                    ((api.androidx.navigation.ui.NavigationUI$setupWithNavController$7) navigationView).$init(oA2, navController);
+                    ((api.androidx.navigation.NavController) navController).addOnDestinationChangedListener(navigationView);
                     return;
                 case 2:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
-                    arg2 = "Leave the saveState parameter out entirely to use the non-experimental version of this API, which saves the state by default";
-                    arg2 = ((api.java.lang.Object) arg2).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(arg2);
-                    throw (Throwable) arg1;
+                    navigationView = api.java.lang.IllegalStateException.$allocate();
+                    navController = "Leave the saveState parameter out entirely to use the non-experimental version of this API, which saves the state by default";
+                    navController = ((api.java.lang.Object) navController).$toString();
+                    ((api.java.lang.IllegalStateException) navigationView).$init(navController);
+                    throw (Throwable) navigationView;
             }
         }
     }
@@ -766,9 +766,9 @@ public final class NavigationUI {
     /** setupWithNavController$lambda$1(Landroidx/navigation/NavController;Landroidx/navigation/ui/AppBarConfiguration;Landroid/view/View;)V */
     public static void setupWithNavController$lambda$1(Object arg1, Object arg2, Object arg3) throws Throwable {
         arg3 = "$navController";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
         arg3 = "$configuration";
-        api.kotlin.jvm.internal.p.g(arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
         api.androidx.navigation.ui.NavigationUI.navigateUp(arg1, arg2);
         return;
     }
@@ -776,9 +776,9 @@ public final class NavigationUI {
     /** setupWithNavController$lambda$2(Landroidx/navigation/NavController;Landroidx/navigation/ui/AppBarConfiguration;Landroid/view/View;)V */
     public static void setupWithNavController$lambda$2(Object arg1, Object arg2, Object arg3) throws Throwable {
         arg3 = "$navController";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
         arg3 = "$configuration";
-        api.kotlin.jvm.internal.p.g(arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
         api.androidx.navigation.ui.NavigationUI.navigateUp(arg1, arg2);
         return;
     }
@@ -792,11 +792,11 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "$navController";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$navigationView";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "item";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     iA0 = api.androidx.navigation.ui.NavigationUI.onNavDestinationSelected(arg3, arg1);
                     if (iA0 == 0) { block = 5; continue; }
                 case 1:
@@ -828,11 +828,11 @@ public final class NavigationUI {
             switch (block) {
                 case 0:
                     o0 = "$navController";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$navigationView";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "item";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
                     iA0 = api.androidx.navigation.ui.NavigationUI.onNavDestinationSelected(arg4, arg1, arg2);
                     if (iA0 == 0) { block = 5; continue; }
                 case 1:
@@ -860,9 +860,9 @@ public final class NavigationUI {
         Object o0 = null;
         int iA0 = 0;
         o0 = "$navController";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "item";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         iA0 = api.androidx.navigation.ui.NavigationUI.onNavDestinationSelected(arg2, arg1);
         return iA0;
     }
@@ -872,9 +872,9 @@ public final class NavigationUI {
         Object o0 = null;
         int iA0 = 0;
         o0 = "$navController";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "item";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         iA0 = api.androidx.navigation.ui.NavigationUI.onNavDestinationSelected(arg3, arg1, arg2);
         return iA0;
     }

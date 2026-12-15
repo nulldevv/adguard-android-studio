@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.viewmodel.browser;
 
-/** com.adguard.android.ui.viewmodel.browser.BrowserViewModel$h */
+/** BrowserViewModel.kt (com.adguard.android.ui.viewmodel.browser.BrowserViewModel$h) */
 public final class BrowserViewModel$h {
     public String e;
     /** Lcom/adguard/android/ui/viewmodel/browser/BrowserViewModel; */
@@ -13,7 +13,7 @@ public final class BrowserViewModel$h {
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$h) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class BrowserViewModel$h {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$h) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -56,8 +56,8 @@ public final class BrowserViewModel$h {
                     if (i2 == 0) { block = 9; continue; }
                 case 6:
                     o2 = ((api.java.util.Iterator) o1).next();
-                    o2 = bridge.Runtime.cast(o2, api.s1.d.class);
-                    i2 = ((api.s1.d) o2).f();
+                    o2 = bridge.Runtime.cast(o2, api.s1.Tab.class);
+                    i2 = ((api.s1.Tab) o2).getPendingDelete();
                     i2 = i2 ^ 1;
                     if (i2 == 0) { block = 5; continue; }
                 case 7:
@@ -67,18 +67,18 @@ public final class BrowserViewModel$h {
                     api.f7.q.v();
                     block = 5; continue;
                 case 9:
-                    ((api.K2.c) o0).v(i3);
+                    ((api.K2.HomeTabAssistant) o0).v(i3);
                     block = 15; continue;
                 case 10:
                     o0 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$h) self).i;
                     o0 = api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel.y(o0);
                     o1 = ((api.com.adguard.android.ui.viewmodel.browser.BrowserViewModel$h) self).e;
                     o0 = ((api.java.util.HashMap) o0).get(o1);
-                    o0 = bridge.Runtime.cast(o0, api.K2.g.class);
+                    o0 = bridge.Runtime.cast(o0, api.K2.TabAssistant.class);
                     if (o0 == null) { block = 12; continue; }
                 case 11:
-                    ((api.K2.g) o0).D();
-                    o0 = api.e7.E.a;
+                    ((api.K2.TabAssistant) o0).D();
+                    o0 = api.e7.Unit.a;
                     block = 13; continue;
                 case 12:
                     i0 = 0;
@@ -96,7 +96,7 @@ public final class BrowserViewModel$h {
                     o1 = " to cancel search for";
                     ((api.java.lang.StringBuilder) o2).append(o1);
                     o1 = ((api.java.lang.StringBuilder) o2).$toString();
-                    ((api.C3.a) o0).warn(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).warn(o1);
                 case 15:
                     return;
             }

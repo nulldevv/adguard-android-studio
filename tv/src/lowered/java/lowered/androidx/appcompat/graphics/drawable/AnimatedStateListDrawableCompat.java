@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.graphics.drawable;
 
-/** androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat */
+/** AnimatedStateListDrawableCompat.java (androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat) */
 public final class AnimatedStateListDrawableCompat {
     public static final String ELEMENT_ITEM = "item";
     public static final String ELEMENT_TRANSITION = "transition";
@@ -163,11 +163,11 @@ public final class AnimatedStateListDrawableCompat {
                     }
                 case 10:
                     oA1 = api.androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat.LOGTAG;
-                    api.io.sentry.android.core.w0.e(oA1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA1, o0, arg1);
                     block = 12; continue;
                 case 11:
                     oA1 = api.androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat.LOGTAG;
-                    api.io.sentry.android.core.w0.e(oA1, o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(oA1, o0, arg1);
                 case 12:
                     iA0 = 0;
                     arg1 = null;

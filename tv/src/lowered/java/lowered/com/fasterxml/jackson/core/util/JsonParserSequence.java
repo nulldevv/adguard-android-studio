@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.JsonParserSequence */
+/** JsonParserSequence.java (com.fasterxml.jackson.core.util.JsonParserSequence) */
 public final class JsonParserSequence {
     public boolean _checkForExistingToken;
     public boolean _hasToken;

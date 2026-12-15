@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json.async;
 
-/** com.fasterxml.jackson.core.json.async.NonBlockingJsonParserBase */
+/** NonBlockingJsonParserBase.java (com.fasterxml.jackson.core.json.async.NonBlockingJsonParserBase) */
 public abstract class NonBlockingJsonParserBase {
     public static final int MAJOR_ARRAY_ELEMENT_FIRST = 5;
     public static final int MAJOR_ARRAY_ELEMENT_NEXT = 6;

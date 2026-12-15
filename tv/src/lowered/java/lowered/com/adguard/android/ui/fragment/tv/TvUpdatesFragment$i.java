@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i */
+/** TvUpdatesFragment.kt (com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) */
 public final class TvUpdatesFragment$i {
     /** Lcom/adguard/android/ui/fragment/tv/TvUpdatesFragment; */
     public Object e;
@@ -34,7 +34,7 @@ public final class TvUpdatesFragment$i {
         ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).o = arg8;
         ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).p = arg9;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -58,15 +58,15 @@ public final class TvUpdatesFragment$i {
             switch (block) {
                 case 0:
                     arg2 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
                     arg2 = api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment.v(arg1);
                     if (arg2 == null) { block = 2; continue; }
                 case 1:
                     o0 = api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b.Updating;
-                    ((api.F4.a) arg2).a(o0);
+                    ((api.F4.StateBox) arg2).a(o0);
                 case 2:
                     arg1 = api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment.w(arg1);
-                    ((api.b2.t) arg1).j();
+                    ((api.b2.TvDialogUpdatesViewModel) arg1).j();
                     return;
             }
         }
@@ -79,12 +79,12 @@ public final class TvUpdatesFragment$i {
             switch (block) {
                 case 0:
                     arg2 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
                     arg1 = api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment.v(arg1);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
                     arg2 = api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$b.SomeUpdatesNotInstalled;
-                    ((api.F4.a) arg1).a(arg2);
+                    ((api.F4.StateBox) arg1).a(arg2);
                 case 2:
                     return;
             }
@@ -94,7 +94,7 @@ public final class TvUpdatesFragment$i {
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
         ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -103,7 +103,7 @@ public final class TvUpdatesFragment$i {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         o0 = "it";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         arg1 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).e;
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).i;
         o1 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).j;
@@ -116,7 +116,7 @@ public final class TvUpdatesFragment$i {
         ((Object[]) o2)[i0] = o1;
         o0 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).k;
         o1 = "$intermediateContainer";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         o1 = api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i$a.$allocate();
         o3 = ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i) self).o;
         ((api.com.adguard.android.ui.fragment.tv.TvUpdatesFragment$i$a) o1).$init(o3);

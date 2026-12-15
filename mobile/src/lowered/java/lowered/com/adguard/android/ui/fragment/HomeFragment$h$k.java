@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment;
 
-/** com.adguard.android.ui.fragment.HomeFragment$h$k */
+/** HomeFragment.kt (com.adguard.android.ui.fragment.HomeFragment$h$k) */
 public final class HomeFragment$h$k {
     /** Lcom/adguard/android/ui/fragment/HomeFragment; */
     public Object e;
@@ -16,7 +16,7 @@ public final class HomeFragment$h$k {
         ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -32,21 +32,21 @@ public final class HomeFragment$h$k {
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment.K(o0);
                     if (arg1 == 0) { block = 2; continue; }
                 case 1:
-                    o1 = api.z.d.EnableFirewallClick;
+                    o1 = api.z.EventName.EnableFirewallClick;
                     block = 3; continue;
                 case 2:
-                    o1 = api.z.d.DisableFirewallClick;
+                    o1 = api.z.EventName.DisableFirewallClick;
                 case 3:
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).e;
                     o2 = ((api.com.adguard.android.ui.fragment.HomeFragment) o2).f0();
-                    ((api.M5.a) o0).a(o1, o2);
+                    ((api.M5.TelemetryViewModel) o0).a(o1, o2);
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).i;
-                    i0 = ((api.I2.G$n) o0).p();
+                    i0 = ((api.I2.HomeViewModel$n) o0).p();
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).e;
                     o0 = api.com.adguard.android.ui.fragment.HomeFragment.K(o0);
-                    ((api.I2.G) o0).B0(arg1);
+                    ((api.I2.HomeViewModel) o0).B0(arg1);
                     block = 7; continue;
                 case 5:
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).j;
@@ -58,7 +58,7 @@ public final class HomeFragment$h$k {
                 case 6:
                     oA1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).j;
                     o0 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).i;
-                    o0 = ((api.I2.G$n) o0).l();
+                    o0 = ((api.I2.HomeViewModel$n) o0).l();
                     o1 = ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).j;
                     o1 = api.com.adguard.android.ui.fragment.HomeFragment$h.h(o1);
                     api.com.adguard.android.ui.fragment.HomeFragment$h.m(oA1, o0, o1);
@@ -74,7 +74,7 @@ public final class HomeFragment$h$k {
         arg1 = bridge.Runtime.cast(arg1, api.java.lang.Boolean.class);
         iA1 = ((api.java.lang.Boolean) arg1).booleanValue();
         ((api.com.adguard.android.ui.fragment.HomeFragment$h$k) self).a(iA1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

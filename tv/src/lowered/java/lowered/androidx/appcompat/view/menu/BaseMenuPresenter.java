@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.BaseMenuPresenter */
+/** BaseMenuPresenter.java (androidx.appcompat.view.menu.BaseMenuPresenter) */
 public abstract class BaseMenuPresenter {
     /** Landroidx/appcompat/view/menu/MenuPresenter$Callback; */
     public Object mCallback;

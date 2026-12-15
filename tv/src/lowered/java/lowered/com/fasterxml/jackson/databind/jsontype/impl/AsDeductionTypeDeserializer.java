@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.jsontype.impl;
 
-/** com.fasterxml.jackson.databind.jsontype.impl.AsDeductionTypeDeserializer */
+/** AsDeductionTypeDeserializer.java (com.fasterxml.jackson.databind.jsontype.impl.AsDeductionTypeDeserializer) */
 public final class AsDeductionTypeDeserializer {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/Map; */

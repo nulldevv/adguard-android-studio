@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.WindowInfoTracker$Companion */
+/** WindowInfoTracker.kt (androidx.window.layout.WindowInfoTracker$Companion) */
 public final class WindowInfoTracker$Companion {
     /** Landroidx/window/layout/WindowInfoTracker$Companion; */
     public static Object $$INSTANCE;
@@ -16,8 +16,8 @@ public final class WindowInfoTracker$Companion {
         ((api.androidx.window.layout.WindowInfoTracker$Companion) o0).$init();
         api.androidx.window.layout.WindowInfoTracker$Companion.$$INSTANCE = o0;
         o0 = api.androidx.window.layout.WindowInfoTracker.class;
-        o0 = api.kotlin.jvm.internal.G.b(o0);
-        o0 = ((api.kotlin.reflect.KClass) o0).o();
+        o0 = api.kotlin.jvm.internal.Reflection.b(o0);
+        o0 = ((api.kotlin.reflect.KClass) o0).getSimpleName();
         api.androidx.window.layout.WindowInfoTracker$Companion.TAG = o0;
         o0 = api.androidx.window.layout.EmptyDecorator.INSTANCE;
         api.androidx.window.layout.WindowInfoTracker$Companion.decorator = o0;
@@ -31,25 +31,25 @@ public final class WindowInfoTracker$Companion {
     }
 
     /** getOrCreate(Landroid/content/Context;)Landroidx/window/layout/WindowInfoTracker; */
-    public static Object getOrCreate(Object self, Object arg1) throws Throwable {
+    public static Object getOrCreate(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = api.androidx.window.layout.WindowInfoTrackerImpl.$allocate();
         o1 = api.androidx.window.layout.WindowMetricsCalculatorCompat.INSTANCE;
-        arg1 = ((api.androidx.window.layout.WindowInfoTracker$Companion) self).windowBackend$window_release(arg1);
-        ((api.androidx.window.layout.WindowInfoTrackerImpl) o0).$init(o1, arg1);
-        arg1 = api.androidx.window.layout.WindowInfoTracker$Companion.decorator;
-        arg1 = ((api.androidx.window.layout.WindowInfoTrackerDecorator) arg1).decorate(o0);
-        return arg1;
+        context = ((api.androidx.window.layout.WindowInfoTracker$Companion) self).windowBackend(context);
+        ((api.androidx.window.layout.WindowInfoTrackerImpl) o0).$init(o1, context);
+        context = api.androidx.window.layout.WindowInfoTracker$Companion.decorator;
+        context = ((api.androidx.window.layout.WindowInfoTrackerDecorator) context).decorate(o0);
+        return context;
     }
 
     /** overrideDecorator(Landroidx/window/layout/WindowInfoTrackerDecorator;)V */
-    public static void overrideDecorator(Object self, Object arg1) throws Throwable {
+    public static void overrideDecorator(Object self, Object overridingDecorator) throws Throwable {
         Object o0 = null;
         o0 = "overridingDecorator";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        api.androidx.window.layout.WindowInfoTracker$Companion.decorator = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(overridingDecorator, o0);
+        api.androidx.window.layout.WindowInfoTracker$Companion.decorator = overridingDecorator;
         return;
     }
 
@@ -62,7 +62,7 @@ public final class WindowInfoTracker$Companion {
     }
 
     /** windowBackend$window_release(Landroid/content/Context;)Landroidx/window/layout/WindowBackend; */
-    public static Object windowBackend$window_release(Object self, Object arg1) throws Throwable {
+    public static Object windowBackend(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         Throwable caughtError = null;
@@ -71,7 +71,7 @@ public final class WindowInfoTracker$Companion {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     i0 = 0;
                     o0 = null;
                 case 1:
@@ -112,7 +112,7 @@ public final class WindowInfoTracker$Companion {
                     if (o0 != null) { block = 9; continue; }
                 case 8:
                     o0 = api.androidx.window.layout.SidecarWindowBackend.Companion;
-                    o0 = ((api.androidx.window.layout.SidecarWindowBackend$Companion) o0).getInstance(arg1);
+                    o0 = ((api.androidx.window.layout.SidecarWindowBackend$Companion) o0).getInstance(context);
                 case 9:
                     return o0;
             }

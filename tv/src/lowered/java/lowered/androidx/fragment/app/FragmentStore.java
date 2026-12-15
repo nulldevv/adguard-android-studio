@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentStore */
+/** FragmentStore.java (androidx.fragment.app.FragmentStore) */
 public final class FragmentStore {
     public static final String TAG = "FragmentManager";
     /** Ljava/util/HashMap; */

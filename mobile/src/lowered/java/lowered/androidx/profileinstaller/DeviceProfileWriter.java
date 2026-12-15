@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.DeviceProfileWriter */
+/** DeviceProfileWriter.java (androidx.profileinstaller.DeviceProfileWriter) */
 public final class DeviceProfileWriter {
     public String mApkName;
     /** Landroid/content/res/AssetManager; */
@@ -767,7 +767,7 @@ public final class DeviceProfileWriter {
                         o0 = api.java.io.FileOutputStream.$allocate();
                         o4 = ((api.androidx.profileinstaller.DeviceProfileWriter) self).mCurProfile;
                         ((api.java.io.FileOutputStream) o0).$init(o4);
-                        o0 = api.io.sentry.instrumentation.file.l$b.a(o0, o4);
+                        o0 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.a(o0, o4);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;

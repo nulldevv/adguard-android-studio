@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.EmbeddingCompat$Companion */
+/** EmbeddingCompat.kt (androidx.window.embedding.EmbeddingCompat$Companion) */
 public final class EmbeddingCompat$Companion {
 
     /** <init>()V */

@@ -44,7 +44,7 @@ public final class SMTPAppender {
                     return iA1;
                 case 2:
                     o0 = api.ch.qos.logback.classic.ClassicConstants.FINALIZE_SESSION_MARKER;
-                    iA1 = ((api.r8.f) arg1).n(o0);
+                    iA1 = ((api.r8.Marker) arg1).n(o0);
                     return iA1;
             }
         }

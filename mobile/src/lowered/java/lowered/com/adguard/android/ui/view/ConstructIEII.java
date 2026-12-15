@@ -1,22 +1,22 @@
 package lowered.com.adguard.android.ui.view;
 
-/** com.adguard.android.ui.view.ConstructIEII */
+/** ConstructIEII.kt (com.adguard.android.ui.view.ConstructIEII) */
 public final class ConstructIEII {
     /** Lu5/p; */
-    public Object k;
+    public Object startImageWrapper;
     /** Lv5/d; */
-    public Object l;
+    public Object editWrapper;
     /** Lu5/n; */
-    public Object m;
+    public Object middleImageWrapper;
     /** Lu5/g; */
-    public Object n;
+    public Object endImageWrapper;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -32,20 +32,20 @@ public final class ConstructIEII {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(context, o0);
         i2 = api.e.g.v5;
         i0 = api.e.b.d;
-        o0 = api.y3.l.a(arg1, i0);
+        o0 = api.y3.StyleExtensions.a(context, i0);
         i1 = api.e.b.p;
-        o3 = api.com.adguard.mobile.multikit.common.ui.extension.e.e(o0, arg1, i1);
+        o3 = api.com.adguard.mobile.multikit.common.ui.extension.ContextExtensions.e(o0, context, i1);
         o1 = self;
-        o4 = arg2;
-        i5 = arg3;
-        i6 = arg4;
+        o4 = attrs;
+        i5 = defStyleAttr;
+        i6 = defStyleRes;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) o1).$init(i2, o3, o4, i5, i6);
         return;
     }
@@ -82,16 +82,16 @@ public final class ConstructIEII {
     }
 
     /** b(IZ)V */
-    public static void b(Object self, int arg1, int arg2) throws Throwable {
+    public static void b(Object self, int drawableId, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).b(arg1, arg2);
+                    ((api.u5.StartAnimationImageWrapper) o0).b(drawableId, startAnimation);
                 case 2:
                     return;
             }
@@ -99,16 +99,16 @@ public final class ConstructIEII {
     }
 
     /** f(IZ)V */
-    public static void f(Object self, int arg1, int arg2) throws Throwable {
+    public static void f(Object self, int drawableId, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).f(arg1, arg2);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).f(drawableId, startAnimation);
                 case 2:
                     return;
             }
@@ -116,16 +116,16 @@ public final class ConstructIEII {
     }
 
     /** g(Landroid/graphics/drawable/Drawable;Z)V */
-    public static void g(Object self, Object arg1, int arg2) throws Throwable {
+    public static void g(Object self, Object icon, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).g(arg1, arg2);
+                    ((api.u5.StartAnimationImageWrapper) o0).g(icon, startAnimation);
                 case 2:
                     return;
             }
@@ -140,10 +140,10 @@ public final class ConstructIEII {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.v5.d) o0).c();
+                    o0 = ((api.v5.EditWrapper) o0).getEditTextView();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -157,7 +157,7 @@ public final class ConstructIEII {
     /** getHasInput()Z */
     public static int getHasInput(Object self) throws Throwable {
         int i0 = 0;
-        i0 = api.p5.c$a.a(self);
+        i0 = api.p5.Edit$a.a(self);
         return i0;
     }
 
@@ -169,10 +169,10 @@ public final class ConstructIEII {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.v5.d) o0).getText();
+                    o0 = ((api.v5.EditWrapper) o0).getText();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -191,10 +191,10 @@ public final class ConstructIEII {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.v5.d) o0).d();
+                    o0 = ((api.v5.EditWrapper) o0).d();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -213,10 +213,10 @@ public final class ConstructIEII {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.v5.d) o0).e();
+                    o0 = ((api.v5.EditWrapper) o0).e();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -235,10 +235,10 @@ public final class ConstructIEII {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.v5.d) o0).f();
+                    o0 = ((api.v5.EditWrapper) o0).f();
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -250,16 +250,16 @@ public final class ConstructIEII {
     }
 
     /** h(Landroid/graphics/drawable/Drawable;Z)V */
-    public static void h(Object self, Object arg1, int arg2) throws Throwable {
+    public static void h(Object self, Object icon, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).h(arg1, arg2);
+                    ((api.u5.EndAnimationImageWrapper) o0).h(icon, startAnimation);
                 case 2:
                     return;
             }
@@ -267,16 +267,16 @@ public final class ConstructIEII {
     }
 
     /** j(IZ)V */
-    public static void j(Object self, int arg1, int arg2) throws Throwable {
+    public static void j(Object self, int drawableId, int startAnimation) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).j(arg1, arg2);
+                    ((api.u5.EndAnimationImageWrapper) o0).j(drawableId, startAnimation);
                 case 2:
                     return;
             }
@@ -284,18 +284,18 @@ public final class ConstructIEII {
     }
 
     /** k(Landroid/text/TextWatcher;)V */
-    public static void k(Object self, Object arg1) throws Throwable {
+    public static void k(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).k(arg1);
+                    ((api.v5.EditWrapper) o0).k(listener);
                 case 2:
                     return;
             }
@@ -303,62 +303,62 @@ public final class ConstructIEII {
     }
 
     /** p(Landroid/util/AttributeSet;II)V */
-    public static void p(Object self, Object arg1, int arg2, int arg3) throws Throwable {
+    public static void p(Object self, Object set, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null;
         int i3 = 0, i4 = 0;
         o8 = api.com.adguard.android.ui.view.ConstructIEII$f.$allocate();
         ((api.com.adguard.android.ui.view.ConstructIEII$f) o8).$init(self);
-        o0 = api.u5.p.x;
+        o0 = api.u5.StartAnimationImageWrapper.x;
         o1 = ((api.android.view.View) self).getContext();
         o9 = "getContext(...)";
-        api.kotlin.jvm.internal.p.f(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o9);
         o5 = api.com.adguard.android.ui.view.ConstructIEII$a.$allocate();
         ((api.com.adguard.android.ui.view.ConstructIEII$a) o5).$init(self);
-        o2 = arg1;
-        i3 = arg2;
-        i4 = arg3;
+        o2 = set;
+        i3 = defStyleAttr;
+        i4 = defStyleRes;
         o6 = o8;
-        o0 = ((api.u5.p$a) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.android.ui.view.ConstructIEII) self).k = o0;
-        o0 = api.v5.d.J;
+        o0 = ((api.u5.StartAnimationImageWrapper$a) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper = o0;
+        o0 = api.v5.EditWrapper.J;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.f(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o9);
         o5 = api.com.adguard.android.ui.view.ConstructIEII$b.e;
         o6 = api.com.adguard.android.ui.view.ConstructIEII$c.$allocate();
         ((api.com.adguard.android.ui.view.ConstructIEII$c) o6).$init(self);
         o7 = o8;
-        o0 = ((api.v5.d$a) o0).a(o1, o2, i3, i4, o5, o6, o7);
-        ((api.com.adguard.android.ui.view.ConstructIEII) self).l = o0;
-        o0 = api.u5.n.x;
+        o0 = ((api.v5.EditWrapper$a) o0).a(o1, o2, i3, i4, o5, o6, o7);
+        ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper = o0;
+        o0 = api.u5.MiddleAnimationImageWrapper.x;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.f(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o9);
         o5 = api.com.adguard.android.ui.view.ConstructIEII$d.$allocate();
         ((api.com.adguard.android.ui.view.ConstructIEII$d) o5).$init(self);
         o6 = o8;
-        o0 = ((api.u5.n$a) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.android.ui.view.ConstructIEII) self).m = o0;
-        o0 = api.u5.g.x;
+        o0 = ((api.u5.MiddleAnimationImageWrapper$a) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper = o0;
+        o0 = api.u5.EndAnimationImageWrapper.x;
         o1 = ((api.android.view.View) self).getContext();
-        api.kotlin.jvm.internal.p.f(o1, o9);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o9);
         o5 = api.com.adguard.android.ui.view.ConstructIEII$e.$allocate();
         ((api.com.adguard.android.ui.view.ConstructIEII$e) o5).$init(self);
-        arg1 = ((api.u5.g$a) o0).a(o1, o2, i3, i4, o5, o6);
-        ((api.com.adguard.android.ui.view.ConstructIEII) self).n = arg1;
+        set = ((api.u5.EndAnimationImageWrapper$a) o0).a(o1, o2, i3, i4, o5, o6);
+        ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper = set;
         return;
     }
 
     /** q(Landroid/view/View$OnClickListener;Landroid/view/View;)V */
-    public static void q(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void q(Object self, Object onClickListener, Object arg2) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "v";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
-                    if (arg1 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
+                    if (onClickListener == null) { block = 2; continue; }
                 case 1:
-                    ((api.android.view.View$OnClickListener) arg1).onClick(arg2);
+                    ((api.android.view.View$OnClickListener) onClickListener).onClick(arg2);
                 case 2:
                     return;
             }
@@ -366,18 +366,18 @@ public final class ConstructIEII {
     }
 
     /** r(Landroid/text/TextWatcher;)V */
-    public static void r(Object self, Object arg1) throws Throwable {
+    public static void r(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).m(arg1);
+                    ((api.v5.EditWrapper) o0).m(listener);
                 case 2:
                     return;
             }
@@ -391,10 +391,10 @@ public final class ConstructIEII {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).n();
+                    ((api.v5.EditWrapper) o0).n();
                 case 2:
                     return;
             }
@@ -402,16 +402,16 @@ public final class ConstructIEII {
     }
 
     /** setEditCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setEditCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setEditCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).o(arg1);
+                    ((api.v5.EditWrapper) o0).o(enabled);
                 case 2:
                     return;
             }
@@ -419,32 +419,32 @@ public final class ConstructIEII {
     }
 
     /** setEnabled(Z)V */
-    public static void setEnabled(Object self, int arg1) throws Throwable {
+    public static void setEnabled(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).$parent$setEnabled(arg1);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) self).setEnabled(enabled);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.d) o0).w(arg1);
+                    ((api.u5.AnimationImageWrapper) o0).w(enabled);
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 4; continue; }
                 case 3:
-                    ((api.v5.d) o0).p(arg1);
+                    ((api.v5.EditWrapper) o0).p(enabled);
                 case 4:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 6; continue; }
                 case 5:
-                    ((api.u5.d) o0).w(arg1);
+                    ((api.u5.AnimationImageWrapper) o0).w(enabled);
                 case 6:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 8; continue; }
                 case 7:
-                    ((api.u5.d) o0).w(arg1);
+                    ((api.u5.AnimationImageWrapper) o0).w(enabled);
                 case 8:
                     return;
             }
@@ -452,16 +452,16 @@ public final class ConstructIEII {
     }
 
     /** setEndIconBackground(I)V */
-    public static void setEndIconBackground(Object self, int arg1) throws Throwable {
+    public static void setEndIconBackground(Object self, int drawableId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).L(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).L(drawableId);
                 case 2:
                     return;
             }
@@ -469,16 +469,16 @@ public final class ConstructIEII {
     }
 
     /** setEndIconBackground(Landroid/graphics/drawable/Drawable;)V */
-    public static void setEndIconBackground$2(Object self, Object arg1) throws Throwable {
+    public static void setEndIconBackground2(Object self, Object iconBackground) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).M(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).M(iconBackground);
                 case 2:
                     return;
             }
@@ -486,18 +486,18 @@ public final class ConstructIEII {
     }
 
     /** setEndIconClickListener(Lt7/a;)V */
-    public static void setEndIconClickListener(Object self, Object arg1) throws Throwable {
+    public static void setEndIconClickListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).N(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).N(listener);
                 case 2:
                     return;
             }
@@ -505,16 +505,16 @@ public final class ConstructIEII {
     }
 
     /** setEndIconCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setEndIconCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setEndIconCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).P(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).P(enabled);
                 case 2:
                     return;
             }
@@ -522,16 +522,16 @@ public final class ConstructIEII {
     }
 
     /** setEndIconFocusable(Z)V */
-    public static void setEndIconFocusable(Object self, int arg1) throws Throwable {
+    public static void setEndIconFocusable(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).Q(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).Q(enabled);
                 case 2:
                     return;
             }
@@ -539,16 +539,16 @@ public final class ConstructIEII {
     }
 
     /** setEndIconFocusableInTouchMode(Z)V */
-    public static void setEndIconFocusableInTouchMode(Object self, int arg1) throws Throwable {
+    public static void setEndIconFocusableInTouchMode(Object self, int enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).R(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).R(enabled);
                 case 2:
                     return;
             }
@@ -556,18 +556,18 @@ public final class ConstructIEII {
     }
 
     /** setEndIconTintByColorStrategy(LX4/a;)V */
-    public static void setEndIconTintByColorStrategy(Object self, Object arg1) throws Throwable {
+    public static void setEndIconTintByColorStrategy(Object self, Object colorStrategy) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "colorStrategy";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    api.kotlin.jvm.internal.Intrinsics.g(colorStrategy, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).S(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).S(colorStrategy);
                 case 2:
                     return;
             }
@@ -575,16 +575,16 @@ public final class ConstructIEII {
     }
 
     /** setEndIconVisibility(I)V */
-    public static void setEndIconVisibility(Object self, int arg1) throws Throwable {
+    public static void setEndIconVisibility(Object self, int visibility) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).setEndIconVisibility(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).setEndIconVisibility(visibility);
                 case 2:
                     return;
             }
@@ -592,16 +592,16 @@ public final class ConstructIEII {
     }
 
     /** setEndImageTalkback(I)V */
-    public static void setEndImageTalkback(Object self, int arg1) throws Throwable {
+    public static void setEndImageTalkback(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).T(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).T(resId);
                 case 2:
                     return;
             }
@@ -609,16 +609,16 @@ public final class ConstructIEII {
     }
 
     /** setEndImageTalkback(Ljava/lang/String;)V */
-    public static void setEndImageTalkback$2(Object self, Object arg1) throws Throwable {
+    public static void setEndImageTalkback2(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).n;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).endImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.g) o0).U(arg1);
+                    ((api.u5.EndAnimationImageWrapper) o0).U(text);
                 case 2:
                     return;
             }
@@ -626,16 +626,16 @@ public final class ConstructIEII {
     }
 
     /** setHint(I)V */
-    public static void setHint(Object self, int arg1) throws Throwable {
+    public static void setHint(Object self, int hint) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).q(arg1);
+                    ((api.v5.EditWrapper) o0).q(hint);
                 case 2:
                     return;
             }
@@ -643,18 +643,18 @@ public final class ConstructIEII {
     }
 
     /** setHint(Ljava/lang/CharSequence;)V */
-    public static void setHint$2(Object self, Object arg1) throws Throwable {
+    public static void setHint2(Object self, Object hint) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "hint";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.g(hint, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).r(arg1);
+                    ((api.v5.EditWrapper) o0).r(hint);
                 case 2:
                     return;
             }
@@ -662,16 +662,16 @@ public final class ConstructIEII {
     }
 
     /** setInputType(I)V */
-    public static void setInputType(Object self, int arg1) throws Throwable {
+    public static void setInputType(Object self, int type) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).s(arg1);
+                    ((api.v5.EditWrapper) o0).s(type);
                 case 2:
                     return;
             }
@@ -679,16 +679,16 @@ public final class ConstructIEII {
     }
 
     /** setMiddleIconBackground(I)V */
-    public static void setMiddleIconBackground(Object self, int arg1) throws Throwable {
+    public static void setMiddleIconBackground(Object self, int drawableId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).K(arg1);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).K(drawableId);
                 case 2:
                     return;
             }
@@ -696,16 +696,16 @@ public final class ConstructIEII {
     }
 
     /** setMiddleIconBackground(Landroid/graphics/drawable/Drawable;)V */
-    public static void setMiddleIconBackground$2(Object self, Object arg1) throws Throwable {
+    public static void setMiddleIconBackground2(Object self, Object iconBackground) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).L(arg1);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).L(iconBackground);
                 case 2:
                     return;
             }
@@ -713,18 +713,18 @@ public final class ConstructIEII {
     }
 
     /** setMiddleIconClickListener(Lt7/a;)V */
-    public static void setMiddleIconClickListener(Object self, Object arg1) throws Throwable {
+    public static void setMiddleIconClickListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).M(arg1);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).M(listener);
                 case 2:
                     return;
             }
@@ -732,16 +732,16 @@ public final class ConstructIEII {
     }
 
     /** setMiddleIconCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setMiddleIconCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setMiddleIconCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).N(arg1);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).N(enabled);
                 case 2:
                     return;
             }
@@ -749,16 +749,16 @@ public final class ConstructIEII {
     }
 
     /** setMiddleIconTalkback(I)V */
-    public static void setMiddleIconTalkback(Object self, int arg1) throws Throwable {
+    public static void setMiddleIconTalkback(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).O(arg1);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).O(resId);
                 case 2:
                     return;
             }
@@ -766,16 +766,16 @@ public final class ConstructIEII {
     }
 
     /** setMiddleIconTalkback(Ljava/lang/String;)V */
-    public static void setMiddleIconTalkback$2(Object self, Object arg1) throws Throwable {
+    public static void setMiddleIconTalkback2(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).P(arg1);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).P(text);
                 case 2:
                     return;
             }
@@ -783,16 +783,16 @@ public final class ConstructIEII {
     }
 
     /** setMiddleIconVisibility(I)V */
-    public static void setMiddleIconVisibility(Object self, int arg1) throws Throwable {
+    public static void setMiddleIconVisibility(Object self, int visibility) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).m;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).middleImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.n) o0).Q(arg1);
+                    ((api.u5.MiddleAnimationImageWrapper) o0).Q(visibility);
                 case 2:
                     return;
             }
@@ -800,16 +800,16 @@ public final class ConstructIEII {
     }
 
     /** setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V */
-    public static void setOnEditorActionListener(Object self, Object arg1) throws Throwable {
+    public static void setOnEditorActionListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).u(arg1);
+                    ((api.v5.EditWrapper) o0).u(listener);
                 case 2:
                     return;
             }
@@ -817,16 +817,16 @@ public final class ConstructIEII {
     }
 
     /** setSingleLine(Z)V */
-    public static void setSingleLine(Object self, int arg1) throws Throwable {
+    public static void setSingleLine(Object self, int singleLine) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).w(arg1);
+                    ((api.v5.EditWrapper) o0).w(singleLine);
                 case 2:
                     return;
             }
@@ -834,16 +834,16 @@ public final class ConstructIEII {
     }
 
     /** setStartIconBackground(I)V */
-    public static void setStartIconBackground(Object self, int arg1) throws Throwable {
+    public static void setStartIconBackground(Object self, int drawableId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).K(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).K(drawableId);
                 case 2:
                     return;
             }
@@ -851,16 +851,16 @@ public final class ConstructIEII {
     }
 
     /** setStartIconBackground(Landroid/graphics/drawable/Drawable;)V */
-    public static void setStartIconBackground$2(Object self, Object arg1) throws Throwable {
+    public static void setStartIconBackground2(Object self, Object iconBackground) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).L(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).L(iconBackground);
                 case 2:
                     return;
             }
@@ -868,18 +868,18 @@ public final class ConstructIEII {
     }
 
     /** setStartIconClickListener(Lt7/a;)V */
-    public static void setStartIconClickListener(Object self, Object arg1) throws Throwable {
+    public static void setStartIconClickListener(Object self, Object listener) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "listener";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    api.kotlin.jvm.internal.Intrinsics.g(listener, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).M(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).M(listener);
                 case 2:
                     return;
             }
@@ -887,16 +887,16 @@ public final class ConstructIEII {
     }
 
     /** setStartIconCustomEnabled(Ljava/lang/Boolean;)V */
-    public static void setStartIconCustomEnabled(Object self, Object arg1) throws Throwable {
+    public static void setStartIconCustomEnabled(Object self, Object enabled) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).N(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).N(enabled);
                 case 2:
                     return;
             }
@@ -904,16 +904,16 @@ public final class ConstructIEII {
     }
 
     /** setStartIconSize(I)V */
-    public static void setStartIconSize(Object self, int arg1) throws Throwable {
+    public static void setStartIconSize(Object self, int size) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).O(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).O(size);
                 case 2:
                     return;
             }
@@ -921,16 +921,16 @@ public final class ConstructIEII {
     }
 
     /** setStartIconTalkback(I)V */
-    public static void setStartIconTalkback(Object self, int arg1) throws Throwable {
+    public static void setStartIconTalkback(Object self, int resId) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).P(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).P(resId);
                 case 2:
                     return;
             }
@@ -938,16 +938,16 @@ public final class ConstructIEII {
     }
 
     /** setStartIconTalkback(Ljava/lang/String;)V */
-    public static void setStartIconTalkback$2(Object self, Object arg1) throws Throwable {
+    public static void setStartIconTalkback2(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).Q(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).Q(text);
                 case 2:
                     return;
             }
@@ -955,18 +955,18 @@ public final class ConstructIEII {
     }
 
     /** setStartIconTintByColorStrategy(LX4/a;)V */
-    public static void setStartIconTintByColorStrategy(Object self, Object arg1) throws Throwable {
+    public static void setStartIconTintByColorStrategy(Object self, Object colorStrategy) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "colorStrategy";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    api.kotlin.jvm.internal.Intrinsics.g(colorStrategy, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).setStartIconTintByColorStrategy(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).setStartIconTintByColorStrategy(colorStrategy);
                 case 2:
                     return;
             }
@@ -974,16 +974,16 @@ public final class ConstructIEII {
     }
 
     /** setStartIconVisibility(I)V */
-    public static void setStartIconVisibility(Object self, int arg1) throws Throwable {
+    public static void setStartIconVisibility(Object self, int visibility) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).k;
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).startImageWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.u5.p) o0).setStartIconVisibility(arg1);
+                    ((api.u5.StartAnimationImageWrapper) o0).setStartIconVisibility(visibility);
                 case 2:
                     return;
             }
@@ -991,18 +991,18 @@ public final class ConstructIEII {
     }
 
     /** setText(Ljava/lang/CharSequence;)V */
-    public static void setText(Object self, Object arg1) throws Throwable {
+    public static void setText(Object self, Object text) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "text";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.g(text, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).x(arg1);
+                    ((api.v5.EditWrapper) o0).x(text);
                 case 2:
                     return;
             }
@@ -1010,18 +1010,18 @@ public final class ConstructIEII {
     }
 
     /** setTransformationMethod(Landroid/text/method/TransformationMethod;)V */
-    public static void setTransformationMethod(Object self, Object arg1) throws Throwable {
+    public static void setTransformationMethod(Object self, Object method) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "method";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.g(method, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.v5.d) o0).y(arg1);
+                    ((api.v5.EditWrapper) o0).y(method);
                 case 2:
                     return;
             }
@@ -1037,11 +1037,11 @@ public final class ConstructIEII {
             switch (block) {
                 case 0:
                     o0 = "block";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).l;
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+                    o0 = ((api.com.adguard.android.ui.view.ConstructIEII) self).editWrapper;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.v5.d) o0).t(arg1);
+                    arg1 = ((api.v5.EditWrapper) o0).t(arg1);
                     block = 3; continue;
                 case 2:
                     iA1 = 0;

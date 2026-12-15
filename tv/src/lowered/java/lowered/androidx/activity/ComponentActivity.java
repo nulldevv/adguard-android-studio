@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.ComponentActivity */
+/** ComponentActivity.java (androidx.activity.ComponentActivity) */
 public final class ComponentActivity {
     public static final String ACTIVITY_RESULT_TAG = "android:support:activity-result";
     /** Landroidx/activity/result/ActivityResultRegistry; */
@@ -589,7 +589,7 @@ public final class ComponentActivity {
                     ((api.androidx.savedstate.SavedStateRegistryController) o0).performRestore(arg1);
                     o0 = ((api.androidx.activity.ComponentActivity) self).mContextAwareHelper;
                     ((api.androidx.activity.contextaware.ContextAwareHelper) o0).dispatchOnContextAvailable(self);
-                    ((api.androidx.core.app.ComponentActivity) self).$parent$onCreate(arg1);
+                    ((api.androidx.core.app.ComponentActivity) self).onCreate(arg1);
                     api.androidx.lifecycle.ReportFragment.injectIfNeededIn(self);
                     iA1 = ((api.androidx.activity.ComponentActivity) self).mContentLayoutId;
                     if (iA1 == 0) { block = 2; continue; }
@@ -937,7 +937,7 @@ public final class ComponentActivity {
                     o1 = api.androidx.lifecycle.Lifecycle$State.CREATED;
                     ((api.androidx.lifecycle.LifecycleRegistry) o0).setCurrentState(o1);
                 case 2:
-                    ((api.androidx.core.app.ComponentActivity) self).$parent$onSaveInstanceState(arg1);
+                    ((api.androidx.core.app.ComponentActivity) self).onSaveInstanceState(arg1);
                     o0 = ((api.androidx.activity.ComponentActivity) self).mSavedStateRegistryController;
                     ((api.androidx.savedstate.SavedStateRegistryController) o0).performSave(arg1);
                     return;

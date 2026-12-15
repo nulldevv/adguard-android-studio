@@ -1,6 +1,6 @@
 package lowered.P7;
 
-/** P7.b */
+/** modifierChecks.kt (P7.b) */
 public abstract class b {
 
     /** b()Ljava/util/List; */
@@ -21,7 +21,7 @@ public abstract class b {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.P7.b) self).b();
                     o0 = ((api.java.util.List) o0).iterator();
                 case 1:

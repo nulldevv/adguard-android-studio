@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.search;
 
-/** com.google.android.material.search.SearchView */
+/** SearchView.java (com.google.android.material.search.SearchView) */
 public final class SearchView {
     public static final int DEF_STYLE_RES = 0;
     public static final long TALKBACK_FOCUS_CHANGE_DELAY_MS = 100L;

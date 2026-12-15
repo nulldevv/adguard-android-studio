@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.PreferenceManager */
+/** PreferenceManager.java (androidx.preference.PreferenceManager) */
 public final class PreferenceManager {
     public static final String KEY_HAS_SET_DEFAULT_VALUES = "_has_set_default_values";
     public static final int STORAGE_DEFAULT = 0;

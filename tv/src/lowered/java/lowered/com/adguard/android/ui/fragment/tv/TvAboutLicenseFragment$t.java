@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$t */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$t) */
 public final class TvAboutLicenseFragment$t {
     /** Lm6/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class TvAboutLicenseFragment$t {
         ((api.com.adguard.android.ui.fragment.tv.TvAboutLicenseFragment$t) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.EnumResolver */
+/** EnumResolver.java (com.fasterxml.jackson.databind.util.EnumResolver) */
 public final class EnumResolver {
     public static final long serialVersionUID = 1L;
     /** Ljava/lang/Enum; */

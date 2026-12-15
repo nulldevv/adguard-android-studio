@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.DateTimeUnit$DateBased */
+/** DateTimeUnit.kt (kotlinx.datetime.DateTimeUnit$DateBased) */
 public final class DateTimeUnit$DateBased {
     /** Lkotlinx/datetime/DateTimeUnit$DateBased$Companion; */
     public static Object Companion;

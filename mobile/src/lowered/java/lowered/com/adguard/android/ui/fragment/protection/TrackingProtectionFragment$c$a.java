@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a */
+/** TrackingProtectionFragment.kt (com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a) */
 public final class TrackingProtectionFragment$c$a {
     public int e;
     public int i;
@@ -29,7 +29,7 @@ public final class TrackingProtectionFragment$c$a {
         ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a) self).o = arg8;
         ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a) self).p = arg9;
         arg1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -48,12 +48,12 @@ public final class TrackingProtectionFragment$c$a {
             switch (block) {
                 case 0:
                     arg3 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
                     iA2 = 2;
                     i0 = 0;
                     o0 = null;
-                    api.Z4.k.p(arg1, arg2, o0, iA2, o0);
-                    oA1 = api.com.adguard.mobile.multikit.common.ui.extension.i.c(arg1);
+                    api.Z4.NavigationFragment.p(arg1, arg2, o0, iA2, o0);
+                    oA1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.c(arg1);
                     if (oA1 == null) { block = 7; continue; }
                 case 1:
                     oA1 = ((api.androidx.navigation.NavController) oA1).getPreviousBackStackEntry();
@@ -87,11 +87,11 @@ public final class TrackingProtectionFragment$c$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     iA1 = ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a) self).e;
                     iA3 = ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a) self).i;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITDS) arg2).s(iA1, iA3);
@@ -122,7 +122,7 @@ public final class TrackingProtectionFragment$c$a {
                     ((api.d2.g) o0).$init(arg1, iA3);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a) self).m;
-                    api.X4.b.h(arg2, arg1);
+                    api.X4.ViewColorStrategyExtensions.h(arg2, arg1);
                     return;
             }
         }
@@ -130,11 +130,11 @@ public final class TrackingProtectionFragment$c$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITDS.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.protection.TrackingProtectionFragment$c$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.core.location;
 
-/** androidx.core.location.LocationManagerCompat$Api30Impl */
+/** LocationManagerCompat.java (androidx.core.location.LocationManagerCompat$Api30Impl) */
 public final class LocationManagerCompat$Api30Impl {
     /** Ljava/lang/Class; */
     public static Object sLocationRequestClass;

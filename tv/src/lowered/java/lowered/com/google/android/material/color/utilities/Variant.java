@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.Variant */
+/** Variant.java (com.google.android.material.color.utilities.Variant) */
 public final class Variant {
     /** [Lcom/google/android/material/color/utilities/Variant; */
     public static Object[] $VALUES;

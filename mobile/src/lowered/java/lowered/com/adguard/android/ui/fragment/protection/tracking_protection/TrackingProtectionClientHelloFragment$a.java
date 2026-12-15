@@ -1,10 +1,10 @@
 package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
 
-/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a */
+/** TrackingProtectionClientHelloFragment.kt (com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) */
 public final class TrackingProtectionClientHelloFragment$a {
-    public boolean g;
+    public boolean switchState;
     /** LX4/a; */
-    public Object h;
+    public Object colorStrategy;
     /** Lcom/adguard/android/ui/fragment/protection/tracking_protection/TrackingProtectionClientHelloFragment; */
     public Object i;
 
@@ -17,9 +17,9 @@ public final class TrackingProtectionClientHelloFragment$a {
         o11 = arg7;
         o0 = "onCheckChanged";
         o5 = arg6;
-        api.kotlin.jvm.internal.p.g(o5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o0);
         o0 = "colorStrategy";
-        api.kotlin.jvm.internal.p.g(o11, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o11, o0);
         o7 = arg1;
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) o9).i = o7;
         i8 = api.e.g.J4;
@@ -45,23 +45,23 @@ public final class TrackingProtectionClientHelloFragment$a {
         i1 = i8;
         o2 = o12;
         o8 = o13;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) o9).g = i10;
-        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) o9).h = o11;
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) o9).switchState = i10;
+        ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) o9).colorStrategy = o11;
         return;
     }
 
     /** i()LX4/a; */
-    public static Object i(Object self) throws Throwable {
+    public static Object getColorStrategy(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) self).h;
+        o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) self).colorStrategy;
         return o0;
     }
 
     /** j()Z */
-    public static int j(Object self) throws Throwable {
+    public static int getSwitchState(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) self).g;
+        i0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionClientHelloFragment$a) self).switchState;
         return i0;
     }
 }

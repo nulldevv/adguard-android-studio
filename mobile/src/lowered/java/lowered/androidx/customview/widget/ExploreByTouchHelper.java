@@ -1,6 +1,6 @@
 package lowered.androidx.customview.widget;
 
-/** androidx.customview.widget.ExploreByTouchHelper */
+/** ExploreByTouchHelper.java (androidx.customview.widget.ExploreByTouchHelper) */
 public abstract class ExploreByTouchHelper {
     public static final String DEFAULT_CLASS_NAME = "android.view.View";
     public static final int HOST_ID = -1;

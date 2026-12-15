@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.io;
 
-/** com.fasterxml.jackson.core.io.UTF8Writer */
+/** UTF8Writer.java (com.fasterxml.jackson.core.io.UTF8Writer) */
 public final class UTF8Writer {
     public static final int SURR1_FIRST = 55296;
     public static final int SURR1_LAST = 56319;

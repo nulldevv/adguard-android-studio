@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ShareCompat$IntentBuilder */
+/** ShareCompat.java (androidx.core.app.ShareCompat$IntentBuilder) */
 public final class ShareCompat$IntentBuilder {
     /** Ljava/util/ArrayList; */
     public Object mBccAddresses;

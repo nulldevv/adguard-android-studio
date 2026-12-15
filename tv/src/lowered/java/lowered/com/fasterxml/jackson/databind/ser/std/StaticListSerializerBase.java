@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.StaticListSerializerBase */
+/** StaticListSerializerBase.java (com.fasterxml.jackson.databind.ser.std.StaticListSerializerBase) */
 public abstract class StaticListSerializerBase {
     /** Ljava/lang/Boolean; */
     public Object _unwrapSingle;

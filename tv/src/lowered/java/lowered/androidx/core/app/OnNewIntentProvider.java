@@ -1,11 +1,11 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.OnNewIntentProvider */
+/** OnNewIntentProvider.kt (androidx.core.app.OnNewIntentProvider) */
 public abstract class OnNewIntentProvider {
 
     /** addOnNewIntentListener(Landroidx/core/util/Consumer;)V */
-    public abstract void addOnNewIntentListener(Object arg1);
+    public abstract void addOnNewIntentListener(Object listener);
 
     /** removeOnNewIntentListener(Landroidx/core/util/Consumer;)V */
-    public abstract void removeOnNewIntentListener(Object arg1);
+    public abstract void removeOnNewIntentListener(Object listener);
 }

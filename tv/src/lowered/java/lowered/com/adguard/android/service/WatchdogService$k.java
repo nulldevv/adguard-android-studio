@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service;
 
-/** com.adguard.android.service.WatchdogService$k */
+/** WatchdogService.kt (com.adguard.android.service.WatchdogService$k) */
 public final class WatchdogService$k {
     /** Lcom/adguard/android/service/WatchdogService; */
     public Object e;
@@ -14,7 +14,7 @@ public final class WatchdogService$k {
         ((api.com.adguard.android.service.WatchdogService$k) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class WatchdogService$k {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.service.WatchdogService$k) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 
@@ -61,14 +61,14 @@ public final class WatchdogService$k {
                 case 5:
                     try {
                         o2 = "Error occurred while method running safe with sync";
-                        ((api.F2.n) o3).error(o2, o1);
+                        ((api.F2.Logger) o3).error(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
                     }
                 case 6:
                     try {
-                        o1 = api.m6.E.a;
+                        o1 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;

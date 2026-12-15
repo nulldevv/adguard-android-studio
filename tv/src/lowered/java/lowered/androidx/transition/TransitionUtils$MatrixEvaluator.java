@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.TransitionUtils$MatrixEvaluator */
+/** TransitionUtils.java (androidx.transition.TransitionUtils$MatrixEvaluator) */
 public final class TransitionUtils$MatrixEvaluator {
     /** [F */
     public float[] mTempEndValues;

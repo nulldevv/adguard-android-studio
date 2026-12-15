@@ -1,15 +1,15 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.collapsing;
 
-/** com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a */
+/** CollapsingView.kt (com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) */
 public final class CollapsingView$a {
     /** Ljava/util/List; */
-    public Object e;
+    public Object expandedViews;
     /** Ljava/util/List; */
-    public Object i;
-    public boolean j;
+    public Object collapsedViews;
+    public boolean touchable;
 
     /** <init>(Ljava/util/List;Ljava/util/List;Z)V */
-    public static void initialize(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize(Object self, Object expandedViews, Object collapsedViews, int touchable) throws Throwable {
         Object o0 = null;
         int iA2 = 0;
         int block = 0;
@@ -17,21 +17,21 @@ public final class CollapsingView$a {
             switch (block) {
                 case 0:
                     o0 = "expandedViews";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(expandedViews, o0);
                     o0 = "collapsedViews";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(collapsedViews, o0);
                     ((api.java.lang.Object) self).$init();
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).e = arg1;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).i = arg2;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).j = arg3;
-                    arg1 = ((api.java.lang.Iterable) arg2).iterator();
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).expandedViews = expandedViews;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).collapsedViews = collapsedViews;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).touchable = touchable;
+                    expandedViews = ((api.java.lang.Iterable) collapsedViews).iterator();
                 case 1:
-                    iA2 = ((api.java.util.Iterator) arg1).hasNext();
+                    iA2 = ((api.java.util.Iterator) expandedViews).hasNext();
                     if (iA2 == 0) { block = 3; continue; }
                 case 2:
-                    arg2 = ((api.java.util.Iterator) arg1).next();
-                    arg2 = bridge.Runtime.cast(arg2, api.android.view.View.class);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).a(arg2);
+                    collapsedViews = ((api.java.util.Iterator) expandedViews).next();
+                    collapsedViews = bridge.Runtime.cast(collapsedViews, api.android.view.View.class);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).a(collapsedViews);
                     block = 1; continue;
                 case 3:
                     return;
@@ -47,7 +47,7 @@ public final class CollapsingView$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).j;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).touchable;
                     if (i0 != 0) { block = 6; continue; }
                 case 1:
                     if (arg1 == null) { block = 4; continue; }
@@ -65,7 +65,7 @@ public final class CollapsingView$a {
                     o1 = null;
                     i2 = 0;
                     o2 = null;
-                    api.W4.r.b(arg1, i2, i0, o1);
+                    api.W4.VisibilityExtensions.b(arg1, i2, i0, o1);
                 case 6:
                     return;
             }
@@ -73,8 +73,8 @@ public final class CollapsingView$a {
     }
 
     /** b(DI)V */
-    public static void b(Object self, double arg1, int arg2) throws Throwable {
-        long bits1 = Double.doubleToRawLongBits(arg1);
+    public static void b(Object self, double percentage, int absoluteOffset) throws Throwable {
+        long bits1 = Double.doubleToRawLongBits(percentage);
         ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).d(Double.longBitsToDouble(bits1));
         return;
     }
@@ -86,7 +86,7 @@ public final class CollapsingView$a {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).j;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).touchable;
                     if (i0 != 0) { block = 6; continue; }
                 case 1:
                     if (arg1 == null) { block = 4; continue; }
@@ -98,7 +98,7 @@ public final class CollapsingView$a {
                 case 4:
                     if (arg1 == null) { block = 6; continue; }
                 case 5:
-                    api.W4.r.c(arg1);
+                    api.W4.VisibilityExtensions.c(arg1);
                 case 6:
                     return;
             }
@@ -106,8 +106,8 @@ public final class CollapsingView$a {
     }
 
     /** d(D)V */
-    public static void d(Object self, double arg1) throws Throwable {
-        long bits1 = Double.doubleToRawLongBits(arg1);
+    public static void d(Object self, double offsetPercentage) throws Throwable {
+        long bits1 = Double.doubleToRawLongBits(offsetPercentage);
         Object o0 = null, o1 = null, o2 = null, oA1 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0, iA2 = 0;
         long l0 = 0L, l4 = 0L;
@@ -132,7 +132,7 @@ public final class CollapsingView$a {
                     iA1 = Float.floatToRawIntBits(-Float.intBitsToFloat(iA1));
                     iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) + Float.intBitsToFloat(i3));
                     iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) / Float.intBitsToFloat(i3));
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).e;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).expandedViews;
                     oA2 = ((api.java.lang.Iterable) oA2).iterator();
                 case 3:
                     i0 = ((api.java.util.Iterator) oA2).hasNext();
@@ -149,7 +149,7 @@ public final class CollapsingView$a {
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).c(o0);
                     block = 3; continue;
                 case 8:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).i;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).collapsedViews;
                     oA1 = ((api.java.lang.Iterable) oA1).iterator();
                 case 9:
                     iA2 = ((api.java.util.Iterator) oA1).hasNext();
@@ -165,7 +165,7 @@ public final class CollapsingView$a {
                 case 12:
                     o0 = o1;
                 case 13:
-                    i0 = api.kotlin.jvm.internal.p.a(o0, Float.intBitsToFloat(i2));
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, Float.intBitsToFloat(i2));
                     if (i0 != 0) { block = 9; continue; }
                 case 14:
                     if (oA2 != null) { block = 16; continue; }
@@ -180,7 +180,7 @@ public final class CollapsingView$a {
                     iA1 = Float.floatToRawIntBits((float) Double.longBitsToDouble(bits1));
                     iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) - Float.intBitsToFloat(i3));
                     iA1 = Float.floatToRawIntBits(Float.intBitsToFloat(iA1) / Float.intBitsToFloat(i3));
-                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).i;
+                    oA2 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).collapsedViews;
                     oA2 = ((api.java.lang.Iterable) oA2).iterator();
                 case 19:
                     i0 = ((api.java.util.Iterator) oA2).hasNext();
@@ -197,7 +197,7 @@ public final class CollapsingView$a {
                     ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).c(o0);
                     block = 19; continue;
                 case 24:
-                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).e;
+                    oA1 = ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).expandedViews;
                     oA1 = ((api.java.lang.Iterable) oA1).iterator();
                 case 25:
                     iA2 = ((api.java.util.Iterator) oA1).hasNext();
@@ -213,7 +213,7 @@ public final class CollapsingView$a {
                 case 28:
                     o0 = o1;
                 case 29:
-                    i0 = api.kotlin.jvm.internal.p.a(o0, Float.intBitsToFloat(i2));
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, Float.intBitsToFloat(i2));
                     if (i0 != 0) { block = 25; continue; }
                 case 30:
                     if (oA2 != null) { block = 32; continue; }
@@ -239,7 +239,7 @@ public final class CollapsingView$a {
         arg2 = bridge.Runtime.cast(arg2, api.java.lang.Number.class);
         iA1 = ((api.java.lang.Number) arg2).intValue();
         ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingView$a) self).b(Double.longBitsToDouble(l0), iA1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

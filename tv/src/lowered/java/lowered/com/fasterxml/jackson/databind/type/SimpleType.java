@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.SimpleType */
+/** SimpleType.java (com.fasterxml.jackson.databind.type.SimpleType) */
 public final class SimpleType {
     public static final long serialVersionUID = 1L;
 

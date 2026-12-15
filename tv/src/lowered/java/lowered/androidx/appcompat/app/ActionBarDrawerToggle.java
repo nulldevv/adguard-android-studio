@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.ActionBarDrawerToggle */
+/** ActionBarDrawerToggle.java (androidx.appcompat.app.ActionBarDrawerToggle) */
 public final class ActionBarDrawerToggle {
     /** Landroidx/appcompat/app/ActionBarDrawerToggle$Delegate; */
     public Object mActivityImpl;
@@ -325,7 +325,7 @@ public final class ActionBarDrawerToggle {
                 case 2:
                     o0 = "ActionBarDrawerToggle";
                     o1 = "DrawerToggle may not show up because NavigationIcon is not visible. You may need to call actionbar.setDisplayHomeAsUpEnabled(true);";
-                    api.io.sentry.android.core.w0.f(o0, o1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(o0, o1);
                     i0 = 1;
                     ((api.androidx.appcompat.app.ActionBarDrawerToggle) self).mWarnedForDisplayHomeAsUp = i0;
                 case 3:

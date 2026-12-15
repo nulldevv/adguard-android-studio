@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core;
 
-/** com.fasterxml.jackson.core.JsonParser$NumberType */
+/** JsonParser.java (com.fasterxml.jackson.core.JsonParser$NumberType) */
 public final class JsonParser$NumberType {
     /** [Lcom/fasterxml/jackson/core/JsonParser$NumberType; */
     public static Object[] $VALUES;

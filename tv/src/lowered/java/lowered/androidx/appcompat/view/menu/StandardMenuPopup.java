@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view.menu;
 
-/** androidx.appcompat.view.menu.StandardMenuPopup */
+/** StandardMenuPopup.java (androidx.appcompat.view.menu.StandardMenuPopup) */
 public final class StandardMenuPopup {
     public static int ITEM_LAYOUT;
     /** Landroidx/appcompat/view/menu/MenuAdapter; */

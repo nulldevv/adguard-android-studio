@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv;
 
-/** com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity */
+/** TvDialogBackgroundActivity.kt (com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) */
 public final class TvDialogBackgroundActivity {
     /** Lcom/adguard/mobile/multikit/common/ui/dsl/dialog/tv/TvDialogBackgroundActivity$a; */
     public static Object u;
@@ -8,12 +8,12 @@ public final class TvDialogBackgroundActivity {
     public static Object v;
     public static int w;
     /** Lm6/g; */
-    public Object q;
+    public Object bus;
     /** Landroid/view/ViewGroup; */
-    public Object r;
-    public long s;
+    public Object dialogContainer;
+    public long code;
     /** Ljava/util/ArrayList; */
-    public Object t;
+    public Object subscriptions;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -24,12 +24,12 @@ public final class TvDialogBackgroundActivity {
         o1 = null;
         ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity$a) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity.u = o0;
-        o0 = api.F2.a.$allocate();
-        o1 = api.F2.q.a;
+        o0 = api.F2.AsyncLoggerDecorator.$allocate();
+        o1 = api.F2.LoggerFactory.a;
         o2 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity.class;
-        o2 = api.kotlin.jvm.internal.G.b(o2);
-        o1 = ((api.F2.q) o1).b(o2);
-        ((api.F2.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.F2.LoggerFactory) o1).b(o2);
+        ((api.F2.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity.v = o0;
         i0 = api.l2.b.Z;
         api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity.w = i0;
@@ -40,17 +40,17 @@ public final class TvDialogBackgroundActivity {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0;
-        ((api.Q3.d) self).$init();
+        ((api.Q3.SymbioticActivity) self).$init();
         o0 = api.y2.d.a;
         o0 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity$d.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity$d) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).q = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).bus = o0;
         o0 = api.java.util.ArrayList.$allocate();
         ((api.java.util.ArrayList) o0).$init();
-        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).t = o0;
+        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).subscriptions = o0;
         return;
     }
 
@@ -96,7 +96,7 @@ public final class TvDialogBackgroundActivity {
                     o2 = " attribute, finish and return";
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.F2.a) o0).warn(o1);
+                    ((api.F2.AsyncLoggerDecorator) o0).warn(o1);
                     i0 = 0;
                     o0 = null;
                     return i0;
@@ -105,36 +105,36 @@ public final class TvDialogBackgroundActivity {
     }
 
     /** u()Lp2/e; */
-    public static Object u(Object self) throws Throwable {
+    public static Object getBus(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).q;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.p2.e.class);
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).bus;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.p2.Bus.class);
         return o0;
     }
 
     /** C(LH3/a;)V */
-    public static void C(Object self, Object arg1) throws Throwable {
+    public static void C(Object self, Object event) throws Throwable {
         int i0 = 0, iA1 = 0;
         long l0 = 0L, l2 = 0L;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    l0 = ((api.H3.a) arg1).a();
-                    l2 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).s;
+                    l0 = ((api.H3.TvDialogCloseEvent) event).a();
+                    l2 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).code;
                     iA1 = Long.compare(l0, l2);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).r;
-                    if (arg1 != null) { block = 4; continue; }
+                    event = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).dialogContainer;
+                    if (event != null) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     i0 = 8;
-                    ((api.android.view.View) arg1).setVisibility(i0);
+                    ((api.android.view.View) event).setVisibility(i0);
                 case 5:
                     ((api.android.app.Activity) self).finish();
                     return;
@@ -143,7 +143,7 @@ public final class TvDialogBackgroundActivity {
     }
 
     /** D(LH3/c;)V */
-    public static void D(Object self, Object arg1) throws Throwable {
+    public static void D(Object self, Object event) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         long l0 = 0L, l2 = 0L;
@@ -151,21 +151,21 @@ public final class TvDialogBackgroundActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    l0 = ((api.H3.c) arg1).a();
-                    l2 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).s;
+                    l0 = ((api.H3.TvDialogOpenAnimationFinishedEvent) event).a();
+                    l2 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).code;
                     iA1 = Long.compare(l0, l2);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).r;
-                    if (arg1 != null) { block = 4; continue; }
+                    event = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).dialogContainer;
+                    if (event != null) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     i0 = 0;
                     o0 = null;
-                    ((api.android.view.View) arg1).setVisibility(i0);
+                    ((api.android.view.View) event).setVisibility(i0);
                 case 5:
                     return;
             }
@@ -173,7 +173,7 @@ public final class TvDialogBackgroundActivity {
     }
 
     /** k(Landroid/os/Bundle;)V */
-    public static void k(Object self, Object arg1) throws Throwable {
+    public static void k(Object self, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o5 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA1 = 0;
         long l0 = 0L, l1 = 0L;
@@ -181,57 +181,57 @@ public final class TvDialogBackgroundActivity {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.Q3.d) self).$parent$k(arg1);
+                    ((api.Q3.SymbioticActivity) self).$parent$k(savedInstanceState);
                     iA1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).E();
                     if (iA1 != 0) { block = 2; continue; }
                 case 1:
                     ((api.android.app.Activity) self).finish();
                     return;
                 case 2:
-                    arg1 = ((api.android.app.Activity) self).getIntent();
+                    savedInstanceState = ((api.android.app.Activity) self).getIntent();
                     o0 = "timestamp";
                     l1 = 0L;
-                    l0 = ((api.android.content.Intent) arg1).getLongExtra(o0, l1);
-                    ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).s = l0;
-                    arg1 = ((api.android.app.Activity) self).getWindow();
+                    l0 = ((api.android.content.Intent) savedInstanceState).getLongExtra(o0, l1);
+                    ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).code = l0;
+                    savedInstanceState = ((api.android.app.Activity) self).getWindow();
                     o0 = api.android.graphics.drawable.ColorDrawable.$allocate();
                     i1 = api.l2.b.Y;
-                    i1 = api.B2.c.a(self, i1);
+                    i1 = api.B2.ColorExtensions.a(self, i1);
                     ((api.android.graphics.drawable.ColorDrawable) o0).$init(i1);
-                    ((api.android.view.Window) arg1).setBackgroundDrawable(o0);
+                    ((api.android.view.Window) savedInstanceState).setBackgroundDrawable(o0);
                     iA1 = api.l2.f.j;
-                    ((api.Q3.d) self).setContentView(iA1);
+                    ((api.Q3.SymbioticActivity) self).setContentView(iA1);
                     iA1 = api.l2.e.i;
-                    arg1 = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
-                    arg1 = bridge.Runtime.cast(arg1, api.android.view.ViewGroup.class);
-                    ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).r = arg1;
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).t;
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).u();
+                    savedInstanceState = ((api.androidx.appcompat.app.AppCompatActivity) self).findViewById(iA1);
+                    savedInstanceState = bridge.Runtime.cast(savedInstanceState, api.android.view.ViewGroup.class);
+                    ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).dialogContainer = savedInstanceState;
+                    savedInstanceState = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).subscriptions;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).getBus();
                     o5 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity$b.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity$b) o5).$init(self);
-                    o1 = api.H3.c.class;
-                    o1 = api.kotlin.jvm.internal.G.b(o1);
+                    o1 = api.H3.TvDialogOpenAnimationFinishedEvent.class;
+                    o1 = api.kotlin.jvm.internal.Reflection.b(o1);
                     i2 = 1;
                     i3 = 0;
                     o3 = null;
                     i4 = 1;
-                    o0 = ((api.p2.e) o0).c(o1, i2, i3, i4, o5);
-                    ((api.java.util.ArrayList) arg1).add(o0);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).t;
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).u();
+                    o0 = ((api.p2.Bus) o0).c(o1, i2, i3, i4, o5);
+                    ((api.java.util.ArrayList) savedInstanceState).add(o0);
+                    savedInstanceState = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).subscriptions;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).getBus();
                     o5 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity$c.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity$c) o5).$init(self);
-                    o1 = api.H3.a.class;
-                    o1 = api.kotlin.jvm.internal.G.b(o1);
-                    o0 = ((api.p2.e) o0).c(o1, i2, i3, i4, o5);
-                    ((api.java.util.ArrayList) arg1).add(o0);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).r;
-                    if (arg1 != null) { block = 4; continue; }
+                    o1 = api.H3.TvDialogCloseEvent.class;
+                    o1 = api.kotlin.jvm.internal.Reflection.b(o1);
+                    o0 = ((api.p2.Bus) o0).c(o1, i2, i3, i4, o5);
+                    ((api.java.util.ArrayList) savedInstanceState).add(o0);
+                    savedInstanceState = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).dialogContainer;
+                    if (savedInstanceState != null) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     i0 = 8;
-                    ((api.android.view.View) arg1).setVisibility(i0);
+                    ((api.android.view.View) savedInstanceState).setVisibility(i0);
                 case 5:
                     return;
             }
@@ -243,14 +243,14 @@ public final class TvDialogBackgroundActivity {
         Object o0 = null, o1 = null, o3 = null, o4 = null;
         int i2 = 0, i3 = 0, i4 = 0;
         ((api.androidx.appcompat.app.AppCompatActivity) self).$parent$onDestroy();
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).u();
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).t;
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).getBus();
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.tv.TvDialogBackgroundActivity) self).subscriptions;
         i2 = 2;
         i3 = 0;
         o3 = null;
         i4 = 0;
         o4 = null;
-        api.p2.e$a.b(o0, o1, i4, i2, o3);
+        api.p2.Bus$a.b(o0, o1, i4, i2, o3);
         return;
     }
 }

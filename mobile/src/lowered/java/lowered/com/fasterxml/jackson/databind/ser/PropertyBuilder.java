@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.PropertyBuilder */
+/** PropertyBuilder.java (com.fasterxml.jackson.databind.ser.PropertyBuilder) */
 public final class PropertyBuilder {
     /** Ljava/lang/Object; */
     public static Object NO_DEFAULT_MARKER;

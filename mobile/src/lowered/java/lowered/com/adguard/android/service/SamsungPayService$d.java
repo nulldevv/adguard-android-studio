@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service;
 
-/** com.adguard.android.service.SamsungPayService$d */
+/** SamsungPayService.kt (com.adguard.android.service.SamsungPayService$d) */
 public final class SamsungPayService$d {
     /** Lcom/adguard/android/service/SamsungPayService; */
     public Object e;
@@ -14,7 +14,7 @@ public final class SamsungPayService$d {
         ((api.com.adguard.android.service.SamsungPayService$d) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class SamsungPayService$d {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.service.SamsungPayService$d) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -61,7 +61,7 @@ public final class SamsungPayService$d {
                     try {
                         o1 = api.com.adguard.android.service.SamsungPayService$b.n(o3);
                         o2 = "SamsungPayService is already started, do nothing";
-                        ((api.C3.a) o1).info(o2);
+                        ((api.C3.AsyncLoggerDecorator) o1).info(o2);
                         block = 12; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -87,7 +87,7 @@ public final class SamsungPayService$d {
                     try {
                         o2 = api.com.adguard.android.service.SamsungPayService$b.n(o3);
                         o3 = "Samsung Pay is not foreground, do nothing";
-                        ((api.C3.a) o2).info(o3);
+                        ((api.C3.AsyncLoggerDecorator) o2).info(o3);
                         ((api.android.app.Service) o1).stopSelf();
                         block = 12; continue;
                     } catch (Throwable error) {
@@ -97,11 +97,11 @@ public final class SamsungPayService$d {
                 case 7:
                     try {
                         o5 = api.com.adguard.android.service.SamsungPayService.a(o1);
-                        o6 = api.T0.i$c$d.a;
-                        ((api.T0.g) o5).I0(o6);
+                        o6 = api.T0.StateInfo$c$d.a;
+                        ((api.T0.ProtectionManager) o5).I0(o6);
                         o5 = api.com.adguard.android.service.SamsungPayService$b.n(o3);
                         o6 = "Starting SamsungPayService";
-                        ((api.C3.a) o5).info(o6);
+                        ((api.C3.AsyncLoggerDecorator) o5).info(o6);
                         o5 = "Check Samsung Pay foreground state";
                         l6 = 10000L;
                         i2 = api.com.adguard.android.service.SamsungPayService$b.o(o3, o2, o5, l6);
@@ -131,14 +131,14 @@ public final class SamsungPayService$d {
                 case 11:
                     try {
                         o2 = "Error occurred while method running safe with sync";
-                        ((api.C3.n) o4).error(o2, o1);
+                        ((api.C3.Logger) o4).error(o2, o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 14; continue;
                     }
                 case 12:
                     try {
-                        o1 = api.e7.E.a;
+                        o1 = api.e7.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 14; continue;

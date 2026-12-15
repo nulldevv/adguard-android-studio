@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.ObjectIdReferenceProperty */
+/** ObjectIdReferenceProperty.java (com.fasterxml.jackson.databind.deser.impl.ObjectIdReferenceProperty) */
 public final class ObjectIdReferenceProperty {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/deser/SettableBeanProperty; */

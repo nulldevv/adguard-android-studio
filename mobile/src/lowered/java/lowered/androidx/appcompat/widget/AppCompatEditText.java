@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatEditText */
+/** AppCompatEditText.java (androidx.appcompat.widget.AppCompatEditText) */
 public final class AppCompatEditText {
     /** Landroidx/appcompat/widget/AppCompatEmojiEditTextHelper; */
     public Object mAppCompatEmojiEditTextHelper;

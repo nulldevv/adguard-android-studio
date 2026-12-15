@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.WorkTypeConverters */
+/** WorkTypeConverters.kt (androidx.work.impl.model.WorkTypeConverters) */
 public final class WorkTypeConverters {
     /** Landroidx/work/impl/model/WorkTypeConverters; */
     public static Object INSTANCE;
@@ -21,7 +21,7 @@ public final class WorkTypeConverters {
     }
 
     /** backoffPolicyToInt(Landroidx/work/BackoffPolicy;)I */
-    public static int backoffPolicyToInt(Object arg1) throws Throwable {
+    public static int backoffPolicyToInt(Object backoffPolicy) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA0 = 0;
         int block = 0;
@@ -29,9 +29,9 @@ public final class WorkTypeConverters {
             switch (block) {
                 case 0:
                     o0 = "backoffPolicy";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(backoffPolicy, o0);
                     o0 = api.androidx.work.impl.model.WorkTypeConverters$WhenMappings.$EnumSwitchMapping$1;
-                    iA0 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA0 = ((api.java.lang.Enum) backoffPolicy).ordinal();
                     iA0 = ((int[]) o0)[iA0];
                     i0 = 1;
                     if (iA0 == i0) { block = 4; continue; }
@@ -41,9 +41,9 @@ public final class WorkTypeConverters {
                 case 2:
                     block = 5; continue;
                 case 3:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    backoffPolicy = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) backoffPolicy).$init();
+                    throw (Throwable) backoffPolicy;
                 case 4:
                     i0 = 0;
                     o0 = null;
@@ -54,7 +54,7 @@ public final class WorkTypeConverters {
     }
 
     /** byteArrayToSetOfTriggers([B)Ljava/util/Set; */
-    public static Object byteArrayToSetOfTriggers(Object arg1) throws Throwable {
+    public static Object byteArrayToSetOfTriggers(Object bytes) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null, o8 = null;
         int i1 = 0, i3 = 0, i4 = 0, i6 = 0, iA0 = 0;
         Throwable caughtError = null;
@@ -63,18 +63,18 @@ public final class WorkTypeConverters {
             switch (block) {
                 case 0:
                     o0 = "bytes";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(bytes, o0);
                     o0 = api.java.util.LinkedHashSet.$allocate();
                     ((api.java.util.LinkedHashSet) o0).$init();
-                    i1 = java.lang.reflect.Array.getLength(arg1);
+                    i1 = java.lang.reflect.Array.getLength(bytes);
                     if (i1 != 0) { block = 2; continue; }
                 case 1:
                     return o0;
                 case 2:
                     o1 = api.java.io.ByteArrayInputStream.$allocate();
-                    ((api.java.io.ByteArrayInputStream) o1).$init(arg1);
+                    ((api.java.io.ByteArrayInputStream) o1).$init(bytes);
                     iA0 = 0;
-                    arg1 = null;
+                    bytes = null;
                 case 3:
                     try {
                         o2 = api.java.io.ObjectInputStream.$allocate();
@@ -109,7 +109,7 @@ public final class WorkTypeConverters {
                         i6 = ((api.java.io.ObjectInputStream) o2).readBoolean();
                         o7 = api.androidx.work.Constraints$ContentUriTrigger.$allocate();
                         o8 = "uri";
-                        api.kotlin.jvm.internal.p.e(o5, o8);
+                        api.kotlin.jvm.internal.Intrinsics.e(o5, o8);
                         ((api.androidx.work.Constraints$ContentUriTrigger) o7).$init(o5, i6);
                         ((api.java.util.Set) o0).add(o7);
                         i4 = i4 + 1;
@@ -128,14 +128,14 @@ public final class WorkTypeConverters {
                     }
                 case 8:
                     try {
-                        o3 = api.m6.E.a;
+                        o3 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
                     }
                 case 9:
                     try {
-                        api.y6.c.a(o2, arg1);
+                        api.y6.Closeable.a(o2, bytes);
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;
                         block = 12; continue;
@@ -146,7 +146,7 @@ public final class WorkTypeConverters {
                 case 10:
                     block = 17; continue;
                 case 11:
-                    arg1 = caughtError;
+                    bytes = caughtError;
                     block = 19; continue;
                 case 12:
                     o2 = caughtError;
@@ -162,7 +162,7 @@ public final class WorkTypeConverters {
                     o4 = caughtError;
                 case 15:
                     try {
-                        api.y6.c.a(o2, o3);
+                        api.y6.Closeable.a(o2, o3);
                         throw (Throwable) o4;
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;
@@ -180,41 +180,41 @@ public final class WorkTypeConverters {
                     }
                 case 17:
                     try {
-                        o2 = api.m6.E.a;
+                        o2 = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
                     }
                 case 18:
-                    api.y6.c.a(o1, arg1);
+                    api.y6.Closeable.a(o1, bytes);
                     return o0;
                 case 19:
                     try {
-                        throw (Throwable) arg1;
+                        throw (Throwable) bytes;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 20; continue;
                     }
                 case 20:
                     o0 = caughtError;
-                    api.y6.c.a(o1, arg1);
+                    api.y6.Closeable.a(o1, bytes);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** intToBackoffPolicy(I)Landroidx/work/BackoffPolicy; */
-    public static Object intToBackoffPolicy(int arg1) throws Throwable {
+    public static Object intToBackoffPolicy(int value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA0 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == 0) { block = 4; continue; }
+                    if (value == 0) { block = 4; continue; }
                 case 1:
                     i0 = 1;
-                    if (arg1 != i0) { block = 3; continue; }
+                    if (value != i0) { block = 3; continue; }
                 case 2:
                     oA0 = api.androidx.work.BackoffPolicy.LINEAR;
                     block = 5; continue;
@@ -224,7 +224,7 @@ public final class WorkTypeConverters {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Could not convert ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    ((api.java.lang.StringBuilder) o1).append(value);
                     oA0 = " to BackoffPolicy";
                     ((api.java.lang.StringBuilder) o1).append(oA0);
                     oA0 = ((api.java.lang.StringBuilder) o1).$toString();
@@ -239,33 +239,33 @@ public final class WorkTypeConverters {
     }
 
     /** intToNetworkType(I)Landroidx/work/NetworkType; */
-    public static Object intToNetworkType(int arg1) throws Throwable {
+    public static Object intToNetworkType(int value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == 0) { block = 13; continue; }
+                    if (value == 0) { block = 13; continue; }
                 case 1:
                     i0 = 1;
-                    if (arg1 == i0) { block = 12; continue; }
+                    if (value == i0) { block = 12; continue; }
                 case 2:
                     i0 = 2;
-                    if (arg1 == i0) { block = 11; continue; }
+                    if (value == i0) { block = 11; continue; }
                 case 3:
                     i0 = 3;
-                    if (arg1 == i0) { block = 10; continue; }
+                    if (value == i0) { block = 10; continue; }
                 case 4:
                     i0 = 4;
-                    if (arg1 == i0) { block = 9; continue; }
+                    if (value == i0) { block = 9; continue; }
                 case 5:
                     i0 = api.android.os.Build$VERSION.SDK_INT;
                     i1 = 30;
                     if (i0 < i1) { block = 8; continue; }
                 case 6:
                     i0 = 5;
-                    if (arg1 != i0) { block = 8; continue; }
+                    if (value != i0) { block = 8; continue; }
                 case 7:
                     oA0 = api.androidx.work.NetworkType.TEMPORARILY_UNMETERED;
                     return oA0;
@@ -275,7 +275,7 @@ public final class WorkTypeConverters {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Could not convert ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    ((api.java.lang.StringBuilder) o1).append(value);
                     oA0 = " to NetworkType";
                     ((api.java.lang.StringBuilder) o1).append(oA0);
                     oA0 = ((api.java.lang.StringBuilder) o1).$toString();
@@ -302,17 +302,17 @@ public final class WorkTypeConverters {
     }
 
     /** intToOutOfQuotaPolicy(I)Landroidx/work/OutOfQuotaPolicy; */
-    public static Object intToOutOfQuotaPolicy(int arg1) throws Throwable {
+    public static Object intToOutOfQuotaPolicy(int value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA0 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == 0) { block = 4; continue; }
+                    if (value == 0) { block = 4; continue; }
                 case 1:
                     i0 = 1;
-                    if (arg1 != i0) { block = 3; continue; }
+                    if (value != i0) { block = 3; continue; }
                 case 2:
                     oA0 = api.androidx.work.OutOfQuotaPolicy.DROP_WORK_REQUEST;
                     block = 5; continue;
@@ -322,7 +322,7 @@ public final class WorkTypeConverters {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Could not convert ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    ((api.java.lang.StringBuilder) o1).append(value);
                     oA0 = " to OutOfQuotaPolicy";
                     ((api.java.lang.StringBuilder) o1).append(oA0);
                     oA0 = ((api.java.lang.StringBuilder) o1).$toString();
@@ -337,29 +337,29 @@ public final class WorkTypeConverters {
     }
 
     /** intToState(I)Landroidx/work/WorkInfo$State; */
-    public static Object intToState(int arg1) throws Throwable {
+    public static Object intToState(int value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA0 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == 0) { block = 12; continue; }
+                    if (value == 0) { block = 12; continue; }
                 case 1:
                     i0 = 1;
-                    if (arg1 == i0) { block = 11; continue; }
+                    if (value == i0) { block = 11; continue; }
                 case 2:
                     i0 = 2;
-                    if (arg1 == i0) { block = 10; continue; }
+                    if (value == i0) { block = 10; continue; }
                 case 3:
                     i0 = 3;
-                    if (arg1 == i0) { block = 9; continue; }
+                    if (value == i0) { block = 9; continue; }
                 case 4:
                     i0 = 4;
-                    if (arg1 == i0) { block = 8; continue; }
+                    if (value == i0) { block = 8; continue; }
                 case 5:
                     i0 = 5;
-                    if (arg1 != i0) { block = 7; continue; }
+                    if (value != i0) { block = 7; continue; }
                 case 6:
                     oA0 = api.androidx.work.WorkInfo$State.CANCELLED;
                     block = 13; continue;
@@ -369,7 +369,7 @@ public final class WorkTypeConverters {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Could not convert ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
+                    ((api.java.lang.StringBuilder) o1).append(value);
                     oA0 = " to State";
                     ((api.java.lang.StringBuilder) o1).append(oA0);
                     oA0 = ((api.java.lang.StringBuilder) o1).$toString();
@@ -396,7 +396,7 @@ public final class WorkTypeConverters {
     }
 
     /** networkTypeToInt(Landroidx/work/NetworkType;)I */
-    public static int networkTypeToInt(Object arg1) throws Throwable {
+    public static int networkTypeToInt(Object networkType) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -404,9 +404,9 @@ public final class WorkTypeConverters {
             switch (block) {
                 case 0:
                     o0 = "networkType";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(networkType, o0);
                     o0 = api.androidx.work.impl.model.WorkTypeConverters$WhenMappings.$EnumSwitchMapping$2;
-                    i1 = ((api.java.lang.Enum) arg1).ordinal();
+                    i1 = ((api.java.lang.Enum) networkType).ordinal();
                     i0 = ((int[]) o0)[i1];
                     i1 = 1;
                     if (i0 == i1) { block = 10; continue; }
@@ -428,7 +428,7 @@ public final class WorkTypeConverters {
                     if (i0 < i2) { block = 8; continue; }
                 case 6:
                     o0 = api.androidx.work.NetworkType.TEMPORARILY_UNMETERED;
-                    if (arg1 != o0) { block = 8; continue; }
+                    if (networkType != o0) { block = 8; continue; }
                 case 7:
                     block = 11; continue;
                 case 8:
@@ -437,11 +437,11 @@ public final class WorkTypeConverters {
                     ((api.java.lang.StringBuilder) o1).$init();
                     o2 = "Could not convert ";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    ((api.java.lang.StringBuilder) o1).append$2(arg1);
-                    arg1 = " to int";
-                    ((api.java.lang.StringBuilder) o1).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
+                    ((api.java.lang.StringBuilder) o1).append$2(networkType);
+                    networkType = " to int";
+                    ((api.java.lang.StringBuilder) o1).append(networkType);
+                    networkType = ((api.java.lang.StringBuilder) o1).$toString();
+                    ((api.java.lang.IllegalArgumentException) o0).$init(networkType);
                     throw (Throwable) o0;
                 case 9:
                     i1 = i2;
@@ -456,7 +456,7 @@ public final class WorkTypeConverters {
     }
 
     /** outOfQuotaPolicyToInt(Landroidx/work/OutOfQuotaPolicy;)I */
-    public static int outOfQuotaPolicyToInt(Object arg1) throws Throwable {
+    public static int outOfQuotaPolicyToInt(Object policy) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA0 = 0;
         int block = 0;
@@ -464,9 +464,9 @@ public final class WorkTypeConverters {
             switch (block) {
                 case 0:
                     o0 = "policy";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(policy, o0);
                     o0 = api.androidx.work.impl.model.WorkTypeConverters$WhenMappings.$EnumSwitchMapping$3;
-                    iA0 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA0 = ((api.java.lang.Enum) policy).ordinal();
                     iA0 = ((int[]) o0)[iA0];
                     i0 = 1;
                     if (iA0 == i0) { block = 4; continue; }
@@ -476,9 +476,9 @@ public final class WorkTypeConverters {
                 case 2:
                     block = 5; continue;
                 case 3:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    policy = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) policy).$init();
+                    throw (Throwable) policy;
                 case 4:
                     i0 = 0;
                     o0 = null;
@@ -489,7 +489,7 @@ public final class WorkTypeConverters {
     }
 
     /** setOfTriggersToByteArray(Ljava/util/Set;)[B */
-    public static Object setOfTriggersToByteArray(Object arg1) throws Throwable {
+    public static Object setOfTriggersToByteArray(Object triggers) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i2 = 0, iA0 = 0;
         Throwable caughtError = null;
@@ -498,14 +498,14 @@ public final class WorkTypeConverters {
             switch (block) {
                 case 0:
                     o0 = "triggers";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = ((api.java.util.Set) arg1).isEmpty();
+                    api.kotlin.jvm.internal.Intrinsics.f(triggers, o0);
+                    i0 = ((api.java.util.Set) triggers).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA0 = 0;
-                    arg1 = null;
-                    arg1 = new byte[iA0];
-                    return arg1;
+                    triggers = null;
+                    triggers = new byte[iA0];
+                    return triggers;
                 case 2:
                     o0 = api.java.io.ByteArrayOutputStream.$allocate();
                     ((api.java.io.ByteArrayOutputStream) o0).$init();
@@ -519,16 +519,16 @@ public final class WorkTypeConverters {
                     }
                 case 4:
                     try {
-                        i2 = ((api.java.util.Set) arg1).size();
+                        i2 = ((api.java.util.Set) triggers).size();
                         ((api.java.io.ObjectOutputStream) o1).writeInt(i2);
-                        arg1 = ((api.java.util.Set) arg1).iterator();
+                        triggers = ((api.java.util.Set) triggers).iterator();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
                     }
                 case 5:
                     try {
-                        i2 = ((api.java.util.Iterator) arg1).hasNext();
+                        i2 = ((api.java.util.Iterator) triggers).hasNext();
                         if (i2 == 0) { block = 8; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -536,7 +536,7 @@ public final class WorkTypeConverters {
                     }
                 case 6:
                     try {
-                        o2 = ((api.java.util.Iterator) arg1).next();
+                        o2 = ((api.java.util.Iterator) triggers).next();
                         o2 = bridge.Runtime.cast(o2, api.androidx.work.Constraints$ContentUriTrigger.class);
                         o3 = ((api.androidx.work.Constraints$ContentUriTrigger) o2).getUri();
                         o3 = ((api.android.net.Uri) o3).$toString();
@@ -550,7 +550,7 @@ public final class WorkTypeConverters {
                     }
                 case 7:
                     try {
-                        arg1 = caughtError;
+                        triggers = caughtError;
                         block = 13; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -558,33 +558,33 @@ public final class WorkTypeConverters {
                     }
                 case 8:
                     try {
-                        arg1 = api.m6.E.a;
+                        triggers = api.m6.Unit.a;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
                     }
                 case 9:
                     iA0 = 0;
-                    arg1 = null;
+                    triggers = null;
                 case 10:
                     try {
-                        api.y6.c.a(o1, arg1);
+                        api.y6.Closeable.a(o1, triggers);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
                     }
                 case 11:
-                    api.y6.c.a(o0, arg1);
-                    arg1 = ((api.java.io.ByteArrayOutputStream) o0).toByteArray();
+                    api.y6.Closeable.a(o0, triggers);
+                    triggers = ((api.java.io.ByteArrayOutputStream) o0).toByteArray();
                     o0 = "outputStream.toByteArray()";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
-                    return arg1;
+                    api.kotlin.jvm.internal.Intrinsics.e(triggers, o0);
+                    return triggers;
                 case 12:
-                    arg1 = caughtError;
+                    triggers = caughtError;
                     block = 16; continue;
                 case 13:
                     try {
-                        throw (Throwable) arg1;
+                        throw (Throwable) triggers;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 14; continue;
@@ -593,7 +593,7 @@ public final class WorkTypeConverters {
                     o2 = caughtError;
                 case 15:
                     try {
-                        api.y6.c.a(o1, arg1);
+                        api.y6.Closeable.a(o1, triggers);
                         throw (Throwable) o2;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -601,21 +601,21 @@ public final class WorkTypeConverters {
                     }
                 case 16:
                     try {
-                        throw (Throwable) arg1;
+                        throw (Throwable) triggers;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 17; continue;
                     }
                 case 17:
                     o1 = caughtError;
-                    api.y6.c.a(o0, arg1);
+                    api.y6.Closeable.a(o0, triggers);
                     throw (Throwable) o1;
             }
         }
     }
 
     /** stateToInt(Landroidx/work/WorkInfo$State;)I */
-    public static int stateToInt(Object arg1) throws Throwable {
+    public static int stateToInt(Object state) throws Throwable {
         Object o0 = null;
         int iA0 = 0;
         int block = 0;
@@ -623,9 +623,9 @@ public final class WorkTypeConverters {
             switch (block) {
                 case 0:
                     o0 = "state";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(state, o0);
                     o0 = api.androidx.work.impl.model.WorkTypeConverters$WhenMappings.$EnumSwitchMapping$0;
-                    iA0 = ((api.java.lang.Enum) arg1).ordinal();
+                    iA0 = ((api.java.lang.Enum) state).ordinal();
                     iA0 = ((int[]) o0)[iA0];
                     switch (iA0) {
                         case 1: block = 7; continue;
@@ -636,9 +636,9 @@ public final class WorkTypeConverters {
                         case 6: block = 2; continue;
                     }
                 case 1:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
-                    throw (Throwable) arg1;
+                    state = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) state).$init();
+                    throw (Throwable) state;
                 case 2:
                     iA0 = 5;
                     block = 8; continue;
@@ -656,7 +656,7 @@ public final class WorkTypeConverters {
                     block = 8; continue;
                 case 7:
                     iA0 = 0;
-                    arg1 = null;
+                    state = null;
                 case 8:
                     return iA0;
             }

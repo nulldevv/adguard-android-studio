@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.Toolbar */
+/** Toolbar.java (androidx.appcompat.widget.Toolbar) */
 public final class Toolbar {
     public static final String TAG = "Toolbar";
     /** Landroidx/appcompat/view/menu/MenuPresenter$Callback; */

@@ -1,6 +1,6 @@
 package lowered.androidx.core.hardware.fingerprint;
 
-/** androidx.core.hardware.fingerprint.FingerprintManagerCompat */
+/** FingerprintManagerCompat.java (androidx.core.hardware.fingerprint.FingerprintManagerCompat) */
 public final class FingerprintManagerCompat {
     /** Landroid/content/Context; */
     public Object mContext;

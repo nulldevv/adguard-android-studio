@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.sidesheet;
 
-/** com.google.android.material.sidesheet.SheetDialog */
+/** SheetDialog.java (com.google.android.material.sidesheet.SheetDialog) */
 public abstract class SheetDialog {
     public static int COORDINATOR_LAYOUT_ID;
     public static int TOUCH_OUTSIDE_ID;
@@ -336,7 +336,7 @@ public abstract class SheetDialog {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.androidx.activity.ComponentDialog) self).$parent$onStart();
+                    ((api.androidx.activity.ComponentDialog) self).onStart();
                     o0 = ((api.com.google.android.material.sidesheet.SheetDialog) self).behavior;
                     if (o0 == null) { block = 3; continue; }
                 case 1:

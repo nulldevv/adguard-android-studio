@@ -1,14 +1,14 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b */
+/** DnsServersListFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) */
 public final class DnsServersListFragment$b {
-    public boolean g;
+    public boolean selected;
     /** LC5/a; */
-    public Object h;
-    public boolean i;
-    public boolean j;
+    public Object selectedHolder;
+    public boolean integrationOrOutboundProxyEnabled;
+    public boolean warningIsShown;
     /** LX4/a; */
-    public Object k;
+    public Object colorStrategy;
     /** Lcom/adguard/android/ui/fragment/protection/dns/DnsServersListFragment; */
     public Object l;
 
@@ -21,9 +21,9 @@ public final class DnsServersListFragment$b {
         i11 = arg4;
         o12 = arg6;
         o0 = "selectedHolder";
-        api.kotlin.jvm.internal.p.g(o10, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o0);
         o0 = "colorStrategy";
-        api.kotlin.jvm.internal.p.g(o12, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o0);
         o5 = arg1;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).l = o5;
         i7 = api.e.g.e3;
@@ -50,34 +50,34 @@ public final class DnsServersListFragment$b {
         o2 = o8;
         i7 = i13;
         o8 = o14;
-        ((api.N4.E) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$E) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         i0 = arg2;
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).g = i0;
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).h = o10;
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).i = i11;
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).selected = i0;
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).selectedHolder = o10;
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).integrationOrOutboundProxyEnabled = i11;
         i0 = arg5;
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).j = i0;
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).k = o12;
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).warningIsShown = i0;
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) o9).colorStrategy = o12;
         return;
     }
 
     /** i(Lcom/adguard/android/ui/fragment/protection/dns/DnsServersListFragment$b;)LC5/a; */
     public static Object i(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) arg1).h;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) arg1).selectedHolder;
         return arg1;
     }
 
     /** j()LX4/a; */
-    public static Object j(Object self) throws Throwable {
+    public static Object getColorStrategy(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) self).k;
+        o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) self).colorStrategy;
         return o0;
     }
 
     /** k()Z */
-    public static int k(Object self) throws Throwable {
+    public static int getIntegrationOrOutboundProxyEnabled(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) self).i;
+        i0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsServersListFragment$b) self).integrationOrOutboundProxyEnabled;
         return i0;
     }
 }

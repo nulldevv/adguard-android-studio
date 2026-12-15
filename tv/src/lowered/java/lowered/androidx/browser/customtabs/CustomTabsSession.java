@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.CustomTabsSession */
+/** CustomTabsSession.java (androidx.browser.customtabs.CustomTabsSession) */
 public final class CustomTabsSession {
     public static final String TAG = "CustomTabsSession";
     /** Landroid/support/customtabs/a; */
@@ -116,7 +116,7 @@ public final class CustomTabsSession {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         o1 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        iA1 = ((api.android.support.customtabs.b) o0).mayLaunchUrl(o1, arg1, arg2, arg3);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) o0).mayLaunchUrl(o1, arg1, arg2, arg3);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -147,7 +147,7 @@ public final class CustomTabsSession {
                     try {
                         o1 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         o2 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        iA1 = ((api.android.support.customtabs.b) o1).postMessage(o2, arg1, arg2);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) o1).postMessage(o2, arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 4; continue;
@@ -207,7 +207,7 @@ public final class CustomTabsSession {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         o1 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        iA1 = ((api.android.support.customtabs.b) o0).receiveFile(o1, arg1, arg2, arg3);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) o0).receiveFile(o1, arg1, arg2, arg3);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -245,7 +245,7 @@ public final class CustomTabsSession {
                         i2 = 0;
                         o2 = null;
                         o2 = ((api.androidx.browser.customtabs.CustomTabsSession) self).createBundleWithId(o2);
-                        iA1 = ((api.android.support.customtabs.b) o0).requestPostMessageChannelWithExtras(o1, arg1, o2);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) o0).requestPostMessageChannelWithExtras(o1, arg1, o2);
                         return iA1;
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
@@ -255,7 +255,7 @@ public final class CustomTabsSession {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         o1 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        iA1 = ((api.android.support.customtabs.b) o0).requestPostMessageChannel(o1, arg1);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) o0).requestPostMessageChannel(o1, arg1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 4; continue;
@@ -294,7 +294,7 @@ public final class CustomTabsSession {
                     try {
                         arg2 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        iA1 = ((api.android.support.customtabs.b) arg2).updateVisuals(o0, arg1);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) arg2).updateVisuals(o0, arg1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -331,7 +331,7 @@ public final class CustomTabsSession {
                     try {
                         arg1 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         arg2 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        iA1 = ((api.android.support.customtabs.b) arg1).updateVisuals(arg2, o0);
+                        iA1 = ((api.android.support.customtabs.ICustomTabsService) arg1).updateVisuals(arg2, o0);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -371,7 +371,7 @@ public final class CustomTabsSession {
                     try {
                         arg2 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         arg3 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        arg1 = ((api.android.support.customtabs.b) arg2).updateVisuals(arg3, oA1);
+                        arg1 = ((api.android.support.customtabs.ICustomTabsService) arg2).updateVisuals(arg3, oA1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 3; continue;
@@ -410,7 +410,7 @@ public final class CustomTabsSession {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mService;
                         o2 = ((api.androidx.browser.customtabs.CustomTabsSession) self).mCallback;
-                        arg1 = ((api.android.support.customtabs.b) o0).validateRelationship(o2, arg1, arg2, arg3);
+                        arg1 = ((api.android.support.customtabs.ICustomTabsService) o0).validateRelationship(o2, arg1, arg2, arg3);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 6; continue;

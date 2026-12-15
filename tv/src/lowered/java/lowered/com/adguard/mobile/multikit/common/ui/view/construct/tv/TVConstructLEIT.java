@@ -1,16 +1,16 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view.construct.tv;
 
-/** com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT */
+/** TVConstructLEIT.kt (com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) */
 public final class TVConstructLEIT {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/tv/TVConstructLEIT$a; */
     public static Object u;
     /** LF2/a; */
     public static Object v;
     /** Ljava/lang/Integer; */
-    public Object r;
+    public Object savedLength;
     /** Ljava/lang/Integer; */
-    public Object s;
-    public boolean t;
+    public Object savedPos;
+    public boolean endCursorByUser;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -21,12 +21,12 @@ public final class TVConstructLEIT {
         o1 = null;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT$a) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT.u = o0;
-        o0 = api.F2.a.$allocate();
-        o1 = api.F2.q.a;
+        o0 = api.F2.AsyncLoggerDecorator.$allocate();
+        o1 = api.F2.LoggerFactory.a;
         o2 = api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT.class;
-        o2 = api.kotlin.jvm.internal.G.b(o2);
-        o1 = ((api.F2.q) o1).b(o2);
-        ((api.F2.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.F2.LoggerFactory) o1).b(o2);
+        ((api.F2.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT.v = o0;
         return;
     }
@@ -36,7 +36,7 @@ public final class TVConstructLEIT {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i6 = 12;
         i7 = 0;
         o7 = null;
@@ -52,21 +52,21 @@ public final class TVConstructLEIT {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr, int defStyleRes) throws Throwable {
         Object o0 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).$init(arg1, arg2, arg3, arg4);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).getEditTextView();
-                    if (arg1 == null) { block = 2; continue; }
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).$init(context, attrs, defStyleAttr, defStyleRes);
+                    context = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).getEditTextView();
+                    if (context == null) { block = 2; continue; }
                 case 1:
-                    arg2 = api.l4.a.$allocate();
-                    ((api.l4.a) arg2).$init(self);
-                    ((api.android.view.View) arg1).setOnKeyListener(arg2);
+                    attrs = api.l4.a.$allocate();
+                    ((api.l4.a) attrs).$init(self);
+                    ((api.android.view.View) context).setOnKeyListener(attrs);
                 case 2:
                     return;
             }
@@ -120,7 +120,7 @@ public final class TVConstructLEIT {
             switch (block) {
                 case 0:
                     arg2 = "this$0";
-                    api.kotlin.jvm.internal.p.f(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, arg2);
                     if (arg4 == null) { block = 2; continue; }
                 case 1:
                     iA1 = ((api.android.view.KeyEvent) arg4).getKeyCode();
@@ -155,14 +155,14 @@ public final class TVConstructLEIT {
                 case 11:
                     iA3 = arg3;
                 case 12:
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) arg1).t = iA3;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) arg1).endCursorByUser = iA3;
                     return arg3;
             }
         }
     }
 
     /** c(II)V */
-    public static void c(Object self, int arg1, int arg2) throws Throwable {
+    public static void c(Object self, int selStart, int selEnd) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA1 = null, oA2 = null;
         int i0 = 0;
         Throwable caughtError = null;
@@ -176,22 +176,22 @@ public final class TVConstructLEIT {
                     oA2 = ((api.androidx.appcompat.widget.AppCompatEditText) oA2).getText();
                     if (oA2 == null) { block = 13; continue; }
                 case 2:
-                    arg2 = ((api.java.lang.CharSequence) oA2).length();
-                    if (arg1 != arg2) { block = 12; continue; }
+                    selEnd = ((api.java.lang.CharSequence) oA2).length();
+                    if (selStart != selEnd) { block = 12; continue; }
                 case 3:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).r;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).savedLength;
                     if (o0 != null) { block = 5; continue; }
                 case 4:
                     block = 12; continue;
                 case 5:
                     i0 = ((api.java.lang.Integer) o0).intValue();
-                    if (i0 != arg2) { block = 12; continue; }
+                    if (i0 != selEnd) { block = 12; continue; }
                 case 6:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).t;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).endCursorByUser;
                     if (i0 != 0) { block = 12; continue; }
                 case 7:
                     try {
-                        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).s;
+                        o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).savedPos;
                         if (o0 == null) { block = 12; continue; }
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
@@ -219,15 +219,15 @@ public final class TVConstructLEIT {
                     o0 = caughtError;
                     o1 = api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT.v;
                     o2 = "The error occurred while trying to make text selection";
-                    ((api.F2.a) o1).error(o2, o0);
+                    ((api.F2.AsyncLoggerDecorator) o1).error(o2, o0);
                 case 12:
-                    oA2 = api.java.lang.Integer.valueOf(arg2);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).r = oA2;
-                    arg2 = 0;
+                    oA2 = api.java.lang.Integer.valueOf(selEnd);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).savedLength = oA2;
+                    selEnd = 0;
                     oA2 = null;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).t = arg2;
-                    oA1 = api.java.lang.Integer.valueOf(arg1);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).s = oA1;
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).endCursorByUser = selEnd;
+                    oA1 = api.java.lang.Integer.valueOf(selStart);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TVConstructLEIT) self).savedPos = oA1;
                 case 13:
                     return;
             }
@@ -271,7 +271,7 @@ public final class TVConstructLEIT {
     }
 
     /** onFocusChanged(ZILandroid/graphics/Rect;)V */
-    public static void onFocusChanged(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static void onFocusChanged(Object self, int gainFocus, int direction, Object previouslyFocusedRect) throws Throwable {
         Object o0 = null, o3 = null, o5 = null;
         int i3 = 0, i4 = 0, i5 = 0;
         long l1 = 0L;
@@ -279,8 +279,8 @@ public final class TVConstructLEIT {
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.view.View) self).$parent$onFocusChanged(arg1, arg2, arg3);
-                    if (arg1 == 0) { block = 3; continue; }
+                    ((api.android.view.View) self).$parent$onFocusChanged(gainFocus, direction, previouslyFocusedRect);
+                    if (gainFocus == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructLEIT) self).getEditTextView();
                     if (o0 == null) { block = 3; continue; }
@@ -291,7 +291,7 @@ public final class TVConstructLEIT {
                     l1 = 0L;
                     i3 = 0;
                     o3 = null;
-                    api.T3.j.e(o0, l1, i3, i4, o5);
+                    api.T3.RequestFocusExtensions.e(o0, l1, i3, i4, o5);
                 case 3:
                     return;
             }

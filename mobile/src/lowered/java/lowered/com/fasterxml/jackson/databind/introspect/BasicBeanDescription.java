@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.BasicBeanDescription */
+/** BasicBeanDescription.java (com.fasterxml.jackson.databind.introspect.BasicBeanDescription) */
 public final class BasicBeanDescription {
     /** [Ljava/lang/Class; */
     public static Object[] NO_VIEWS;

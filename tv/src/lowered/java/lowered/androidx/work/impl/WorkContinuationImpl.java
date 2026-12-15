@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkContinuationImpl */
+/** WorkContinuationImpl.java (androidx.work.impl.WorkContinuationImpl) */
 public final class WorkContinuationImpl {
     public static String TAG;
     /** Ljava/util/List; */

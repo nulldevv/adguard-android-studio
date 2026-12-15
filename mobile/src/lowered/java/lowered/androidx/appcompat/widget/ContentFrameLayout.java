@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ContentFrameLayout */
+/** ContentFrameLayout.java (androidx.appcompat.widget.ContentFrameLayout) */
 public final class ContentFrameLayout {
     /** Landroidx/appcompat/widget/ContentFrameLayout$OnAttachListener; */
     public Object mAttachListener;

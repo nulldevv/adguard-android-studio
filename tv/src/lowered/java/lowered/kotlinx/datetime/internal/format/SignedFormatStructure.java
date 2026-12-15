@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.SignedFormatStructure */
+/** FormatStructure.kt (kotlinx.datetime.internal.format.SignedFormatStructure) */
 public final class SignedFormatStructure {
     /** Ljava/util/Set; */
     public Object fieldSigns;
@@ -9,7 +9,7 @@ public final class SignedFormatStructure {
     public boolean withPlusSign;
 
     /** <init>(Lkotlinx/datetime/internal/format/FormatStructure;Z)V */
-    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+    public static void initialize(Object self, Object arg1, int withPlusSign) throws Throwable {
         Object o0 = null, oA2 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -17,10 +17,10 @@ public final class SignedFormatStructure {
             switch (block) {
                 case 0:
                     o0 = "format";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     ((api.java.lang.Object) self).$init();
                     ((api.kotlinx.datetime.internal.format.SignedFormatStructure) self).format = arg1;
-                    ((api.kotlinx.datetime.internal.format.SignedFormatStructure) self).withPlusSign = arg2;
+                    ((api.kotlinx.datetime.internal.format.SignedFormatStructure) self).withPlusSign = withPlusSign;
                     arg1 = api.kotlinx.datetime.internal.format.FormatStructureKt.access$basicFormats(arg1);
                     oA2 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) oA2).$init();
@@ -90,7 +90,7 @@ public final class SignedFormatStructure {
                     o3 = ((api.kotlinx.datetime.internal.format.FieldSign) o2).isNegative();
                     o3 = ((api.kotlinx.datetime.internal.format.Accessor) o3).getter(arg2);
                     o4 = api.java.lang.Boolean.TRUE;
-                    i3 = api.kotlin.jvm.internal.p.a(o3, o4);
+                    i3 = api.kotlin.jvm.internal.Intrinsics.a(o3, o4);
                     if (i3 == 0) { block = 4; continue; }
                 case 3:
                     i1 = 1;
@@ -107,31 +107,31 @@ public final class SignedFormatStructure {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.internal.format.SignedFormatStructure ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.internal.format.SignedFormatStructure ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.internal.format.SignedFormatStructure) self).format;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.internal.format.SignedFormatStructure.class);
-                    o1 = ((api.kotlinx.datetime.internal.format.SignedFormatStructure) arg1).format;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.internal.format.SignedFormatStructure.class);
+                    o1 = ((api.kotlinx.datetime.internal.format.SignedFormatStructure) other).format;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     i0 = ((api.kotlinx.datetime.internal.format.SignedFormatStructure) self).withPlusSign;
-                    iA1 = ((api.kotlinx.datetime.internal.format.SignedFormatStructure) arg1).withPlusSign;
+                    iA1 = ((api.kotlinx.datetime.internal.format.SignedFormatStructure) other).withPlusSign;
                     if (i0 != iA1) { block = 4; continue; }
                 case 3:
                     iA1 = 1;
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 5:
                     return iA1;
             }

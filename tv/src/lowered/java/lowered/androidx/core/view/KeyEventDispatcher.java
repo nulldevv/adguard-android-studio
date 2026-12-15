@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.KeyEventDispatcher */
+/** KeyEventDispatcher.java (androidx.core.view.KeyEventDispatcher) */
 public final class KeyEventDispatcher {
     public static boolean sActionBarFieldsFetched;
     /** Ljava/lang/reflect/Method; */

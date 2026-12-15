@@ -1,33 +1,33 @@
 package lowered.androidx.navigation.fragment;
 
-/** androidx.navigation.fragment.FragmentNavigatorDestinationBuilder */
+/** FragmentNavigatorDestinationBuilder.kt (androidx.navigation.fragment.FragmentNavigatorDestinationBuilder) */
 public final class FragmentNavigatorDestinationBuilder {
     /** Lkotlin/reflect/KClass; */
     public Object fragmentClass;
 
     /** <init>(Landroidx/navigation/fragment/FragmentNavigator;ILkotlin/reflect/KClass;)V */
-    public static void initialize(Object self, Object arg1, int arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object navigator, int id, Object fragmentClass) throws Throwable {
         Object o0 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigator, o0);
         o0 = "fragmentClass";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(arg1, arg2);
-        ((api.androidx.navigation.fragment.FragmentNavigatorDestinationBuilder) self).fragmentClass = arg3;
+        api.kotlin.jvm.internal.Intrinsics.g(fragmentClass, o0);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(navigator, id);
+        ((api.androidx.navigation.fragment.FragmentNavigatorDestinationBuilder) self).fragmentClass = fragmentClass;
         return;
     }
 
     /** <init>(Landroidx/navigation/fragment/FragmentNavigator;Ljava/lang/String;Lkotlin/reflect/KClass;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$2(Object self, Object navigator, Object route, Object fragmentClass) throws Throwable {
         Object o0 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigator, o0);
         o0 = "route";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(route, o0);
         o0 = "fragmentClass";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(arg1, arg2);
-        ((api.androidx.navigation.fragment.FragmentNavigatorDestinationBuilder) self).fragmentClass = arg3;
+        api.kotlin.jvm.internal.Intrinsics.g(fragmentClass, o0);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(navigator, route);
+        ((api.androidx.navigation.fragment.FragmentNavigatorDestinationBuilder) self).fragmentClass = fragmentClass;
         return;
     }
 
@@ -39,15 +39,15 @@ public final class FragmentNavigatorDestinationBuilder {
     }
 
     /** build()Landroidx/navigation/fragment/FragmentNavigator$Destination; */
-    public static Object build$2(Object self) throws Throwable {
+    public static Object build2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
-        o0 = ((api.androidx.navigation.NavDestinationBuilder) self).$parent$build();
+        o0 = ((api.androidx.navigation.NavDestinationBuilder) self).build2();
         o0 = bridge.Runtime.cast(o0, api.androidx.navigation.fragment.FragmentNavigator$Destination.class);
         o1 = ((api.androidx.navigation.fragment.FragmentNavigatorDestinationBuilder) self).fragmentClass;
-        o1 = api.s7.a.b(o1);
+        o1 = api.s7.JvmClassMapping.b(o1);
         o1 = ((api.java.lang.Class) o1).getName();
         o2 = "fragmentClass.java.name";
-        api.kotlin.jvm.internal.p.f(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
         ((api.androidx.navigation.fragment.FragmentNavigator$Destination) o0).setClassName(o1);
         return o0;
     }

@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.CustomTabsService$1 */
+/** CustomTabsService.java (androidx.browser.customtabs.CustomTabsService$1) */
 public final class CustomTabsService$1 {
     /** Landroidx/browser/customtabs/CustomTabsService; */
     public Object this$0;
@@ -8,7 +8,7 @@ public final class CustomTabsService$1 {
     /** <init>(Landroidx/browser/customtabs/CustomTabsService;)V */
     public static void initialize(Object self, Object arg1) throws Throwable {
         ((api.androidx.browser.customtabs.CustomTabsService$1) self).this$0 = arg1;
-        ((api.android.support.customtabs.b$a) self).$init();
+        ((api.android.support.customtabs.ICustomTabsService$a) self).$init();
         return;
     }
 

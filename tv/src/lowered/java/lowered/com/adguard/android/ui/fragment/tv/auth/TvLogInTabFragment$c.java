@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.auth;
 
-/** com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c */
+/** TvLogInTabFragment.kt (com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) */
 public final class TvLogInTabFragment$c {
     /** Landroidx/navigation/NavController; */
     public Object e;
@@ -22,7 +22,7 @@ public final class TvLogInTabFragment$c {
         ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).k = arg4;
         ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).l = arg5;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -40,7 +40,7 @@ public final class TvLogInTabFragment$c {
                     o1 = null;
                     i2 = 2;
                     o3 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o3);
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).e;
                     o3 = ((api.androidx.navigation.NavController) o3).getCurrentBackStackEntry();
                     i4 = 0;
@@ -65,30 +65,30 @@ public final class TvLogInTabFragment$c {
                     i7 = ((api.java.lang.Integer) o3).intValue();
                     if (i7 != i5) { block = 8; continue; }
                 case 7:
-                    o8 = api.c4.g.a;
+                    o8 = api.c4.QRCodeGenerator.a;
                     o9 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).i;
-                    api.kotlin.jvm.internal.p.e(o9, o6);
-                    o3 = ((api.b2.y$c) arg1).a();
-                    o10 = ((api.b2.y$d) o3).a();
+                    api.kotlin.jvm.internal.Intrinsics.e(o9, o6);
+                    o3 = ((api.b2.TvLogInViewModel$c) arg1).a();
+                    o10 = ((api.b2.TvLogInViewModel$d) o3).a();
                     i12 = 4;
                     i13 = 0;
                     o13 = null;
                     i11 = 0;
                     o11 = null;
-                    api.c4.g.d(o8, o9, o10, i11, i12, o13);
+                    api.c4.QRCodeGenerator.d(o8, o9, o10, i11, i12, o13);
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).j;
                     o4 = ((api.android.view.View) o3).getContext();
                     o5 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.e(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.e(o4, o5);
                     i5 = api.e.h.c;
-                    i6 = ((api.b2.y$c) arg1).b();
+                    i6 = ((api.b2.TvLogInViewModel$c) arg1).b();
                     i7 = api.e.j.i4;
-                    i8 = ((api.b2.y$c) arg1).b();
+                    i8 = ((api.b2.TvLogInViewModel$c) arg1).b();
                     o8 = api.java.lang.Integer.valueOf(i8);
                     o8 = new api.java.lang.Object[] {(api.java.lang.Object) o8};
-                    o4 = api.B2.k.b(o4, i5, i6, i7, o8);
+                    o4 = api.B2.StringExtensions.b(o4, i5, i6, i7, o8);
                     ((api.android.widget.TextView) o3).setText(o4);
-                    o5 = api.d4.a.a;
+                    o5 = api.d4.Animation.a;
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).k;
                     o6 = new api.android.view.View[] {(api.android.view.View) o3};
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).i;
@@ -105,7 +105,7 @@ public final class TvLogInTabFragment$c {
                     o9 = null;
                     i10 = 0;
                     o10 = null;
-                    api.d4.a.p(o5, o6, i7, o8, i9, o10, i11, o12);
+                    api.d4.Animation.p(o5, o6, i7, o8, i9, o10, i11, o12);
                     block = 21; continue;
                 case 8:
                     i5 = api.e.e.P1;
@@ -116,21 +116,21 @@ public final class TvLogInTabFragment$c {
                     i7 = ((api.java.lang.Integer) o3).intValue();
                     if (i7 != i5) { block = 12; continue; }
                 case 11:
-                    o8 = api.c4.g.a;
+                    o8 = api.c4.QRCodeGenerator.a;
                     o9 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).i;
-                    api.kotlin.jvm.internal.p.e(o9, o6);
-                    o3 = ((api.b2.y$c) arg1).a();
-                    o10 = ((api.b2.y$d) o3).b();
+                    api.kotlin.jvm.internal.Intrinsics.e(o9, o6);
+                    o3 = ((api.b2.TvLogInViewModel$c) arg1).a();
+                    o10 = ((api.b2.TvLogInViewModel$d) o3).b();
                     i12 = 4;
                     i13 = 0;
                     o13 = null;
                     i11 = 0;
                     o11 = null;
-                    api.c4.g.d(o8, o9, o10, i11, i12, o13);
+                    api.c4.QRCodeGenerator.d(o8, o9, o10, i11, i12, o13);
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).j;
                     i4 = api.e.j.h4;
                     ((api.android.widget.TextView) o3).setText(i4);
-                    o5 = api.d4.a.a;
+                    o5 = api.d4.Animation.a;
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).k;
                     o6 = new api.android.view.View[] {(api.android.view.View) o3};
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).i;
@@ -147,7 +147,7 @@ public final class TvLogInTabFragment$c {
                     o9 = null;
                     i10 = 0;
                     o10 = null;
-                    api.d4.a.p(o5, o6, i7, o8, i9, o10, i11, o12);
+                    api.d4.Animation.p(o5, o6, i7, o8, i9, o10, i11, o12);
                     block = 21; continue;
                 case 12:
                     i5 = api.e.e.R1;
@@ -171,7 +171,7 @@ public final class TvLogInTabFragment$c {
                     i3 = api.e.e.Q0;
                     ((api.android.view.View) o4).setNextFocusDownId(i3);
                 case 20:
-                    o5 = api.d4.a.a;
+                    o5 = api.d4.Animation.a;
                     o3 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).k;
                     o4 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).i;
                     o6 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).j;
@@ -190,21 +190,21 @@ public final class TvLogInTabFragment$c {
                     o10 = null;
                     o6 = o7;
                     i7 = i0;
-                    api.d4.a.l(o5, o6, i7, l8, o10, i11, o12);
+                    api.d4.Animation.l(o5, o6, i7, l8, o10, i11, o12);
                 case 21:
-                    i0 = (arg1 instanceof api.b2.y$c$a ? 1 : 0);
+                    i0 = (arg1 instanceof api.b2.TvLogInViewModel$c$a ? 1 : 0);
                     if (i0 == 0) { block = 24; continue; }
                 case 22:
-                    o1 = api.c4.f.a;
+                    o1 = api.c4.Navigation.a;
                     o0 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).l;
                     o2 = ((api.androidx.fragment.app.Fragment) o0).getActivity();
                     o4 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o4).$init();
-                    arg1 = bridge.Runtime.cast(arg1, api.b2.y$c$a.class);
-                    arg1 = ((api.b2.y$c$a) arg1).c();
+                    arg1 = bridge.Runtime.cast(arg1, api.b2.TvLogInViewModel$c$a.class);
+                    arg1 = ((api.b2.TvLogInViewModel$c$a) arg1).c();
                     o0 = "activation_type_key";
                     ((api.android.os.Bundle) o4).putSerializable(o0, arg1);
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     i8 = 56;
                     i9 = 0;
                     o9 = null;
@@ -215,7 +215,7 @@ public final class TvLogInTabFragment$c {
                     o6 = null;
                     i7 = 0;
                     o7 = null;
-                    api.c4.f.i(o1, o2, o3, o4, o5, o6, i7, i8, o9);
+                    api.c4.Navigation.i(o1, o2, o3, o4, o5, o6, i7, i8, o9);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).l;
                     arg1 = ((api.androidx.fragment.app.Fragment) arg1).getActivity();
                     if (arg1 == null) { block = 25; continue; }
@@ -223,7 +223,7 @@ public final class TvLogInTabFragment$c {
                     ((api.android.app.Activity) arg1).finish();
                     block = 25; continue;
                 case 24:
-                    iA1 = (arg1 instanceof api.b2.y$c$b ? 1 : 0);
+                    iA1 = (arg1 instanceof api.b2.TvLogInViewModel$c$b ? 1 : 0);
                 case 25:
                     return;
             }
@@ -232,9 +232,9 @@ public final class TvLogInTabFragment$c {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.b2.y$c.class);
+        arg1 = bridge.Runtime.cast(arg1, api.b2.TvLogInViewModel$c.class);
         ((api.com.adguard.android.ui.fragment.tv.auth.TvLogInTabFragment$c) self).a(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 }

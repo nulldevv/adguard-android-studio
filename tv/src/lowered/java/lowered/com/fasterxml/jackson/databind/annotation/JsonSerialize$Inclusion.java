@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.annotation;
 
-/** com.fasterxml.jackson.databind.annotation.JsonSerialize$Inclusion */
+/** JsonSerialize.java (com.fasterxml.jackson.databind.annotation.JsonSerialize$Inclusion) */
 public final class JsonSerialize$Inclusion {
     /** [Lcom/fasterxml/jackson/databind/annotation/JsonSerialize$Inclusion; */
     public static Object[] $VALUES;

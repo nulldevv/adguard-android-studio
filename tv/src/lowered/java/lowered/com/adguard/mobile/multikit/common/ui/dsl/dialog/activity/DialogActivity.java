@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity;
 
-/** com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity */
+/** DialogActivity.kt (com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity) */
 public final class DialogActivity {
     /** LF2/a; */
     public static Object A;
@@ -16,12 +16,12 @@ public final class DialogActivity {
         o1 = null;
         ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$b) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity.z = o0;
-        o0 = api.F2.a.$allocate();
-        o1 = api.F2.q.a;
+        o0 = api.F2.AsyncLoggerDecorator.$allocate();
+        o1 = api.F2.LoggerFactory.a;
         o2 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity.class;
-        o2 = api.kotlin.jvm.internal.G.b(o2);
-        o1 = ((api.F2.q) o1).b(o2);
-        ((api.F2.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.F2.LoggerFactory) o1).b(o2);
+        ((api.F2.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity.A = o0;
         return;
     }
@@ -30,7 +30,7 @@ public final class DialogActivity {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null;
         o0 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$a.e;
-        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).$init(o0);
+        ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).$init(o0);
         return;
     }
 
@@ -38,10 +38,10 @@ public final class DialogActivity {
     public static int N(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).O();
-        o0 = bridge.Runtime.cast(o0, api.I3.g.class);
-        o0 = ((api.I3.g) o0).n();
-        i0 = ((api.B3.n) o0).f();
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+        o0 = bridge.Runtime.cast(o0, api.I3.DialogViewModel$g.class);
+        o0 = ((api.I3.DialogViewModel$g) o0).getInflater();
+        i0 = ((api.B3.DialogInflater) o0).getLayoutId();
         return i0;
     }
 
@@ -54,20 +54,20 @@ public final class DialogActivity {
     /** S()V */
     public static void S(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
-        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).O();
-        o0 = bridge.Runtime.cast(o0, api.I3.g.class);
-        o0 = ((api.I3.g) o0).n();
-        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).M();
+        o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+        o0 = bridge.Runtime.cast(o0, api.I3.DialogViewModel$g.class);
+        o0 = ((api.I3.DialogViewModel$g) o0).getInflater();
+        o1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getDialogLayout();
         o2 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$d.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$d) o2).$init(self);
         o3 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$e.$allocate();
         ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$e) o3).$init(self);
-        ((api.B3.n) o0).o(o1, self, o2, o3);
+        ((api.B3.DialogInflater) o0).o(o1, self, o2, o3);
         return;
     }
 
     /** Z(Landroid/content/Intent;)Z */
-    public static int Z(Object self, Object arg1) throws Throwable {
+    public static int Z(Object self, Object intent) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o6 = null, o7 = null, o8 = null;
         int i0 = 0, i1 = 0, i7 = 0, i8 = 0, iA1 = 0;
         long l2 = 0L, l4 = 0L;
@@ -76,15 +76,15 @@ public final class DialogActivity {
             switch (block) {
                 case 0:
                     o0 = "intent";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).O();
-                    o0 = bridge.Runtime.cast(o0, api.I3.g.class);
+                    api.kotlin.jvm.internal.Intrinsics.f(intent, o0);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    o0 = bridge.Runtime.cast(o0, api.I3.DialogViewModel$g.class);
                     o1 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$f.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity$f) o1).$init(self);
-                    ((api.I3.g) o0).r(o1);
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).O();
-                    o0 = bridge.Runtime.cast(o0, api.I3.g.class);
-                    i0 = ((api.I3.g) o0).i();
+                    ((api.I3.DialogViewModel$g) o0).r(o1);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    o0 = bridge.Runtime.cast(o0, api.I3.DialogViewModel$g.class);
+                    i0 = ((api.I3.DialogViewModel$g) o0).i();
                     i1 = 1;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -92,7 +92,7 @@ public final class DialogActivity {
                 case 2:
                     o0 = "timestamp";
                     l2 = -1L;
-                    l4 = ((api.android.content.Intent) arg1).getLongExtra(o0, l2);
+                    l4 = ((api.android.content.Intent) intent).getLongExtra(o0, l2);
                     o0 = api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.DialogActivity.A;
                     o6 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o6).$init();
@@ -100,15 +100,15 @@ public final class DialogActivity {
                     ((api.java.lang.StringBuilder) o6).append(o7);
                     ((api.java.lang.StringBuilder) o6).append(l4);
                     o6 = ((api.java.lang.StringBuilder) o6).$toString();
-                    ((api.F2.a) o0).debug(o6);
+                    ((api.F2.AsyncLoggerDecorator) o0).debug(o6);
                     o6 = "dialog_type";
-                    o6 = ((api.android.content.Intent) arg1).getSerializableExtra(o6);
-                    i7 = (o6 instanceof api.z3.e ? 1 : 0);
+                    o6 = ((api.android.content.Intent) intent).getSerializableExtra(o6);
+                    i7 = (o6 instanceof api.z3.DialogType ? 1 : 0);
                     i8 = 0;
                     o8 = null;
                     if (i7 == 0) { block = 4; continue; }
                 case 3:
-                    o6 = bridge.Runtime.cast(o6, api.z3.e.class);
+                    o6 = bridge.Runtime.cast(o6, api.z3.DialogType.class);
                     block = 5; continue;
                 case 4:
                     o6 = o8;
@@ -121,7 +121,7 @@ public final class DialogActivity {
                     ((api.java.lang.StringBuilder) o7).append(o8);
                     ((api.java.lang.StringBuilder) o7).append$2(o6);
                     o7 = ((api.java.lang.StringBuilder) o7).$toString();
-                    ((api.F2.a) o0).debug(o7);
+                    ((api.F2.AsyncLoggerDecorator) o0).debug(o7);
                     o8 = o6;
                 case 7:
                     i0 = Long.compare(l4, l2);
@@ -129,19 +129,19 @@ public final class DialogActivity {
                 case 8:
                     if (o8 == null) { block = 10; continue; }
                 case 9:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).O();
-                    o0 = bridge.Runtime.cast(o0, api.I3.g.class);
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    o0 = bridge.Runtime.cast(o0, api.I3.DialogViewModel$g.class);
                     o2 = "dialog_name";
-                    arg1 = ((api.android.content.Intent) arg1).getStringExtra(o2);
-                    ((api.I3.a) o0).j(arg1);
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).O();
-                    arg1 = bridge.Runtime.cast(arg1, api.I3.g.class);
-                    ((api.I3.g) arg1).q(l4, o8, self);
+                    intent = ((api.android.content.Intent) intent).getStringExtra(o2);
+                    ((api.I3.AbstractDialogViewModel) o0).j(intent);
+                    intent = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    intent = bridge.Runtime.cast(intent, api.I3.DialogViewModel$g.class);
+                    ((api.I3.DialogViewModel$g) intent).q(l4, o8, self);
                     return i1;
                 case 10:
-                    arg1 = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a) self).O();
-                    arg1 = bridge.Runtime.cast(arg1, api.I3.g.class);
-                    iA1 = ((api.I3.g) arg1).i();
+                    intent = ((api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity) self).getViewModel();
+                    intent = bridge.Runtime.cast(intent, api.I3.DialogViewModel$g.class);
+                    iA1 = ((api.I3.DialogViewModel$g) intent).i();
                     return iA1;
             }
         }
@@ -159,7 +159,7 @@ public final class DialogActivity {
         o5 = null;
         l1 = 0L;
         o0 = self;
-        api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.a.H(o0, l1, o3, i4, o5);
+        api.com.adguard.mobile.multikit.common.ui.dsl.dialog.activity.AbstractDialogActivity.H(o0, l1, o3, i4, o5);
         return;
     }
 }

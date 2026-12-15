@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.PlaybackStateCompat$CustomAction */
+/** PlaybackStateCompat.java (android.support.v4.media.session.PlaybackStateCompat$CustomAction) */
 public final class PlaybackStateCompat$CustomAction {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

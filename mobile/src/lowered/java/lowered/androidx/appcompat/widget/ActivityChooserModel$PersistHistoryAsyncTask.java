@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActivityChooserModel$PersistHistoryAsyncTask */
+/** ActivityChooserModel.java (androidx.appcompat.widget.ActivityChooserModel$PersistHistoryAsyncTask) */
 public final class ActivityChooserModel$PersistHistoryAsyncTask {
     /** Landroidx/appcompat/widget/ActivityChooserModel; */
     public Object this$0;
@@ -230,7 +230,7 @@ public final class ActivityChooserModel$PersistHistoryAsyncTask {
                         o2 = ((api.androidx.appcompat.widget.ActivityChooserModel) o2).mHistoryFileName;
                         ((api.java.lang.StringBuilder) o3).append(o2);
                         o2 = ((api.java.lang.StringBuilder) o3).$toString();
-                        api.io.sentry.android.core.w0.e(o1, o2, o0);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -251,7 +251,7 @@ public final class ActivityChooserModel$PersistHistoryAsyncTask {
                         o2 = ((api.androidx.appcompat.widget.ActivityChooserModel) o2).mHistoryFileName;
                         ((api.java.lang.StringBuilder) o3).append(o2);
                         o2 = ((api.java.lang.StringBuilder) o3).$toString();
-                        api.io.sentry.android.core.w0.e(o1, o2, o0);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -272,7 +272,7 @@ public final class ActivityChooserModel$PersistHistoryAsyncTask {
                         o2 = ((api.androidx.appcompat.widget.ActivityChooserModel) o2).mHistoryFileName;
                         ((api.java.lang.StringBuilder) o3).append(o2);
                         o2 = ((api.java.lang.StringBuilder) o3).$toString();
-                        api.io.sentry.android.core.w0.e(o1, o2, o0);
+                        api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 6; continue;
@@ -306,7 +306,7 @@ public final class ActivityChooserModel$PersistHistoryAsyncTask {
                     ((api.java.lang.StringBuilder) o3).append(o2);
                     ((api.java.lang.StringBuilder) o3).append(arg1);
                     arg1 = ((api.java.lang.StringBuilder) o3).$toString();
-                    api.io.sentry.android.core.w0.e(o1, arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, arg1, o0);
                     return o6;
             }
         }

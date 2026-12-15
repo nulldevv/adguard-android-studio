@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment */
+/** DnsFilterDetailsFragment.kt (com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) */
 public final class DnsFilterDetailsFragment {
     /** Lcom/adguard/android/ui/fragment/protection/dns/DnsFilterDetailsFragment$a; */
     public static Object n;
@@ -9,11 +9,11 @@ public final class DnsFilterDetailsFragment {
     /** Le7/g; */
     public Object j;
     /** Le7/g; */
-    public Object k;
+    public Object localization;
     /** LA2/b; */
-    public Object l;
+    public Object transitiveWarningHandler;
     /** LN4/Q; */
-    public Object m;
+    public Object recyclerAssistant;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -24,12 +24,12 @@ public final class DnsFilterDetailsFragment {
         o1 = null;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$a) o0).$init(o1);
         api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment.n = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment.o = o0;
         return;
     }
@@ -38,19 +38,19 @@ public final class DnsFilterDetailsFragment {
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.Z4.k) self).$init();
+        ((api.Z4.NavigationFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$A.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$A) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$B.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$B) o2).$init(self);
-        o3 = api.e7.k.NONE;
+        o3 = api.e7.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$C.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$C) o4).$init(o2);
         o2 = api.e7.h.a(o3, o4);
-        o3 = api.I2.t.class;
-        o3 = api.kotlin.jvm.internal.H.b(o3);
+        o3 = api.I2.DnsFilterDetailsViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$D.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$D) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$E.$allocate();
@@ -61,13 +61,13 @@ public final class DnsFilterDetailsFragment {
         o0 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$z.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$z) o0).$init(o1);
         o0 = api.e7.h.b(o0);
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).k = o0;
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).localization = o0;
         return;
     }
 
     /** A(Lcom/adguard/android/ui/fragment/protection/dns/DnsFilterDetailsFragment;)LI2/t; */
     public static Object A(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).I();
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).getVm();
         return arg1;
     }
 
@@ -79,13 +79,13 @@ public final class DnsFilterDetailsFragment {
 
     /** C(Lcom/adguard/android/ui/fragment/protection/dns/DnsFilterDetailsFragment;[IILandroid/os/Bundle;)V */
     public static void C(Object arg1, Object arg2, int arg3, Object arg4) throws Throwable {
-        ((api.Z4.k) arg1).s(arg2, arg3, arg4);
+        ((api.Z4.NavigationFragment) arg1).s(arg2, arg3, arg4);
         return;
     }
 
     /** D(Lcom/adguard/android/ui/fragment/protection/dns/DnsFilterDetailsFragment;LN4/Q;)V */
     public static void D(Object arg1, Object arg2) throws Throwable {
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).m = arg2;
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).recyclerAssistant = arg2;
         return;
     }
 
@@ -108,17 +108,17 @@ public final class DnsFilterDetailsFragment {
     }
 
     /** H()LF5/f; */
-    public static Object H(Object self) throws Throwable {
+    public static Object getLocalization(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).k;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.F5.f.class);
+        o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).localization;
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.F5.Localization.class);
         return o0;
     }
 
     /** J()V */
     public static void J(Object self) throws Throwable {
-        api.com.adguard.mobile.multikit.common.ui.extension.i.h(self);
+        api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.h(self);
         return;
     }
 
@@ -130,19 +130,19 @@ public final class DnsFilterDetailsFragment {
         arg1 = ((api.android.view.View) arg1).findViewById(i0);
         o0 = arg1;
         o0 = bridge.Runtime.cast(o0, api.androidx.recyclerview.widget.RecyclerView.class);
-        api.kotlin.jvm.internal.p.d(o0);
+        api.kotlin.jvm.internal.Intrinsics.d(o0);
         i1 = 0;
         o1 = null;
         o1 = new api.android.view.View[i1];
         i2 = 0;
         o2 = null;
         i3 = 2;
-        api.W4.o.f(o0, o1, o2, i3, o2);
+        api.W4.ShadowExtensions$o.f(o0, o1, o2, i3, o2);
         o1 = "also(...)";
-        api.kotlin.jvm.internal.p.f(arg1, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
         arg1 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$k.$allocate();
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$k) arg1).$init(arg2, self);
-        arg1 = api.N4.K.d(o0, o2, arg1, i3, o2);
+        arg1 = api.N4.LinearRecyclerPackager$K.d(o0, o2, arg1, i3, o2);
         return arg1;
     }
 
@@ -157,7 +157,7 @@ public final class DnsFilterDetailsFragment {
                     o0 = self;
                     o1 = arg1;
                     o2 = arg2;
-                    o3 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) o0).l;
+                    o3 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) o0).transitiveWarningHandler;
                     if (o3 == null) { block = 2; continue; }
                 case 1:
                     return;
@@ -168,10 +168,10 @@ public final class DnsFilterDetailsFragment {
                     ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$n) o3).$init(o1);
                     o15 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$l.$allocate();
                     ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$l) o15).$init(o0, o2);
-                    o14 = api.A2.a.$allocate();
+                    o14 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.android.view.View) arg1).getContext();
                     o13 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o4, o13);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o13);
                     i5 = api.e.l.Nt;
                     i12 = 0;
                     o12 = null;
@@ -215,10 +215,10 @@ public final class DnsFilterDetailsFragment {
                     o19 = o4;
                     o20 = o5;
                     o21 = o6;
-                    ((api.A2.a) o16).$init(o17, o18, o19, o20, o21, o22, o23, i24, i25, i26, i27, o28);
-                    o10 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o16).$init(o17, o18, o19, o20, o21, o22, o23, i24, i25, i26, i27, o28);
+                    o10 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.android.view.View) arg1).getContext();
-                    api.kotlin.jvm.internal.p.f(o4, o13);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o13);
                     i5 = api.e.l.Ot;
                     o6 = new api.java.lang.Object[i12];
                     if (i5 != 0) { block = 7; continue; }
@@ -257,10 +257,10 @@ public final class DnsFilterDetailsFragment {
                     o33 = o4;
                     o34 = o5;
                     o35 = o6;
-                    ((api.A2.a) o30).$init(o31, o32, o33, o34, o35, o36, o37, i38, i39, i40, i41, o42);
-                    o9 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o30).$init(o31, o32, o33, o34, o35, o36, o37, i38, i39, i40, i41, o42);
+                    o9 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.android.view.View) arg1).getContext();
-                    api.kotlin.jvm.internal.p.f(o4, o13);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o13);
                     i5 = api.e.l.Pt;
                     o6 = new api.java.lang.Object[i12];
                     if (i5 != 0) { block = 10; continue; }
@@ -307,11 +307,11 @@ public final class DnsFilterDetailsFragment {
                     o22 = o15;
                     i15 = i16;
                     o16 = o17;
-                    ((api.A2.a) o4).$init(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
-                    o4 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o4).$init(o5, o6, o7, o8, o9, o10, o11, i12, i13, i14, i15, o16);
+                    o4 = api.A2.TransitiveWarningBundle.$allocate();
                     o5 = ((api.android.view.View) arg1).getContext();
                     o6 = o45;
-                    api.kotlin.jvm.internal.p.f(o5, o6);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o6);
                     i7 = api.e.l.Qt;
                     i8 = 0;
                     o8 = null;
@@ -349,10 +349,10 @@ public final class DnsFilterDetailsFragment {
                     o9 = o4;
                     o12 = o3;
                     o13 = o3;
-                    ((api.A2.a) o9).$init(o10, o11, o12, o13, o14, o15, o16, i17, i18, i19, i20, o21);
-                    o3 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o9).$init(o10, o11, o12, o13, o14, o15, o16, i17, i18, i19, i20, o21);
+                    o3 = api.A2.TransitiveWarningBundle.$allocate();
                     o5 = ((api.android.view.View) arg1).getContext();
-                    api.kotlin.jvm.internal.p.f(o5, o6);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o6);
                     i6 = api.e.l.dv;
                     o9 = new api.java.lang.Object[i8];
                     if (i6 != 0) { block = 16; continue; }
@@ -387,15 +387,15 @@ public final class DnsFilterDetailsFragment {
                     o19 = null;
                     o9 = o3;
                     o13 = o22;
-                    ((api.A2.a) o9).$init(o10, o11, o12, o13, o14, o15, o16, i17, i18, i19, i20, o21);
+                    ((api.A2.TransitiveWarningBundle) o9).$init(o10, o11, o12, o13, o14, o15, o16, i17, i18, i19, i20, o21);
                     o6 = o43;
                     o5 = o44;
                     o2 = o46;
-                    o2 = new api.A2.a[] {(api.A2.a) o2, (api.A2.a) o5, (api.A2.a) o6, (api.A2.a) o4, (api.A2.a) o3};
+                    o2 = new api.A2.TransitiveWarningBundle[] {(api.A2.TransitiveWarningBundle) o2, (api.A2.TransitiveWarningBundle) o5, (api.A2.TransitiveWarningBundle) o6, (api.A2.TransitiveWarningBundle) o4, (api.A2.TransitiveWarningBundle) o3};
                     o2 = api.f7.q.p(o2);
-                    o3 = api.A2.b.$allocate();
-                    ((api.A2.b) o3).$init(o1, o2);
-                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) o0).l = o3;
+                    o3 = api.A2.TransitiveWarningHandler.$allocate();
+                    ((api.A2.TransitiveWarningHandler) o3).$init(o1, o2);
+                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) o0).transitiveWarningHandler = o3;
                     return;
             }
         }
@@ -410,33 +410,33 @@ public final class DnsFilterDetailsFragment {
 
     /** x(Lcom/adguard/android/ui/fragment/protection/dns/DnsFilterDetailsFragment;)LF5/f; */
     public static Object x(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).H();
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).getLocalization();
         return arg1;
     }
 
     /** y(Lcom/adguard/android/ui/fragment/protection/dns/DnsFilterDetailsFragment;)LN4/Q; */
     public static Object y(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).m;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).recyclerAssistant;
         return arg1;
     }
 
     /** z(Lcom/adguard/android/ui/fragment/protection/dns/DnsFilterDetailsFragment;)LA2/b; */
     public static Object z(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).l;
+        arg1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) arg1).transitiveWarningHandler;
         return arg1;
     }
 
     /** I()LI2/t; */
-    public static Object I(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).j;
-        o0 = ((api.e7.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.I2.t.class);
+        o0 = ((api.e7.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.I2.DnsFilterDetailsViewModel.class);
         return o0;
     }
 
     /** M(Lo1/b;Landroid/view/View;)V */
-    public static void M(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void M(Object self, Object filterWithMeta, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i2 = 0, i5 = 0, i6 = 0;
         int block = 0;
@@ -449,31 +449,31 @@ public final class DnsFilterDetailsFragment {
                     return;
                 case 2:
                     o4 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$y.$allocate();
-                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$y) o4).$init(arg1, self);
+                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$y) o4).$init(filterWithMeta, self);
                     i5 = 4;
                     i6 = 0;
                     o6 = null;
                     o1 = "Remove DNS filter";
                     i2 = 0;
                     o2 = null;
-                    o3 = arg2;
-                    api.C4.c.b(o0, o1, o2, o3, o4, i5, o6);
+                    o3 = sourceView;
+                    api.C4.DefaultDialogPackager$c.b(o0, o1, o2, o3, o4, i5, o6);
                     return;
             }
         }
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.g(inflater, savedInstanceState);
         iA3 = api.e.g.Q4;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onDestroyView()V */
@@ -485,15 +485,15 @@ public final class DnsFilterDetailsFragment {
             switch (block) {
                 case 0:
                     ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
-                    o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).l;
+                    o0 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).transitiveWarningHandler;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.A2.b) o0).b();
+                    ((api.A2.TransitiveWarningHandler) o0).b();
                 case 2:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).l = o0;
-                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).m = o0;
+                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).transitiveWarningHandler = o0;
+                    ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).recyclerAssistant = o0;
                     return;
             }
         }
@@ -513,8 +513,8 @@ public final class DnsFilterDetailsFragment {
                 case 1:
                     o1 = "dns_filter_key";
                     i0 = ((api.android.os.BaseBundle) o0).getInt(o1);
-                    o1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).I();
-                    ((api.I2.t) o1).m(i0);
+                    o1 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).getVm();
+                    ((api.I2.DnsFilterDetailsViewModel) o1).m(i0);
                     return;
                 case 2:
                     ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).J();
@@ -524,21 +524,21 @@ public final class DnsFilterDetailsFragment {
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(arg1, arg2);
-        arg2 = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).I();
-        arg2 = ((api.I2.t) arg2).h();
+        api.kotlin.jvm.internal.Intrinsics.g(view, o0);
+        ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(view, savedInstanceState);
+        savedInstanceState = ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment) self).getVm();
+        savedInstanceState = ((api.I2.DnsFilterDetailsViewModel) savedInstanceState).getConfigurationLiveData();
         o0 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o1 = "getViewLifecycleOwner(...)";
-        api.kotlin.jvm.internal.p.f(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
         o1 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$i.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$i) o1).$init(self, arg1);
-        arg1 = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$j.$allocate();
-        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$j) arg1).$init(o1);
-        ((api.g5.l) arg2).observe(o0, arg1);
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$i) o1).$init(self, view);
+        view = api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$j.$allocate();
+        ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$j) view).$init(o1);
+        ((api.g5.RealTimeLiveData) savedInstanceState).observe(o0, view);
         return;
     }
 }

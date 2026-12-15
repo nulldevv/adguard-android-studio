@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser;
 
-/** com.fasterxml.jackson.databind.deser.BeanDeserializerBase */
+/** BeanDeserializerBase.java (com.fasterxml.jackson.databind.deser.BeanDeserializerBase) */
 public abstract class BeanDeserializerBase {
     /** Lcom/fasterxml/jackson/databind/PropertyName; */
     public static Object TEMP_PROPERTY_NAME;

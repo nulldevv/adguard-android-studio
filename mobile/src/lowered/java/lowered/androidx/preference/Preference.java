@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.Preference */
+/** Preference.java (androidx.preference.Preference) */
 public final class Preference {
     public static final String CLIPBOARD_ID = "Preference";
     public static final int DEFAULT_ORDER = 2147483647;

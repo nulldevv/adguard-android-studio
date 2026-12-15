@@ -1,6 +1,6 @@
 package lowered.androidx.loader.content;
 
-/** androidx.loader.content.ModernAsyncTask$3 */
+/** ModernAsyncTask.java (androidx.loader.content.ModernAsyncTask$3) */
 public final class ModernAsyncTask$3 {
     /** Landroidx/loader/content/ModernAsyncTask; */
     public Object this$0;
@@ -68,7 +68,7 @@ public final class ModernAsyncTask$3 {
                     throw (Throwable) o2;
                 case 9:
                     o1 = "AsyncTask";
-                    api.io.sentry.android.core.w0.h(o1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.h(o1, o0);
                 case 10:
                     return;
             }

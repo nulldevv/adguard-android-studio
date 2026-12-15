@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomnavigation;
 
-/** com.google.android.material.bottomnavigation.BottomNavigationMenuView */
+/** BottomNavigationMenuView.java (com.google.android.material.bottomnavigation.BottomNavigationMenuView) */
 public final class BottomNavigationMenuView {
     public int activeItemMaxWidth;
     public int activeItemMinWidth;

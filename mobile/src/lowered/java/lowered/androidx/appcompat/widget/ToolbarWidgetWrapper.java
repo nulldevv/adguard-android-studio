@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ToolbarWidgetWrapper */
+/** ToolbarWidgetWrapper.java (androidx.appcompat.widget.ToolbarWidgetWrapper) */
 public final class ToolbarWidgetWrapper {
     public static final int AFFECTS_LOGO_MASK = 3;
     public static final long DEFAULT_FADE_DURATION_MS = 200L;

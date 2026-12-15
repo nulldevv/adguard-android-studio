@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.helper.widget;
 
-/** androidx.constraintlayout.helper.widget.CircularFlow */
+/** CircularFlow.java (androidx.constraintlayout.helper.widget.CircularFlow) */
 public final class CircularFlow {
     public static float DEFAULT_ANGLE;
     public static int DEFAULT_RADIUS;
@@ -220,7 +220,7 @@ public final class CircularFlow {
                     o7 = bridge.Runtime.cast(o7, api.java.lang.String.class);
                     ((api.java.lang.StringBuilder) o4).append(o7);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.d(o5, o4);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o5, o4);
                 case 13:
                     o4 = ((api.androidx.constraintlayout.helper.widget.CircularFlow) self).mAngles;
                     if (o4 == null) { block = 16; continue; }
@@ -266,7 +266,7 @@ public final class CircularFlow {
                     o6 = bridge.Runtime.cast(o6, api.java.lang.String.class);
                     ((api.java.lang.StringBuilder) o4).append(o6);
                     o4 = ((api.java.lang.StringBuilder) o4).$toString();
-                    api.io.sentry.android.core.w0.d(o5, o4);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(o5, o4);
                 case 22:
                     o4 = ((api.android.view.View) o1).getLayoutParams();
                     o4 = bridge.Runtime.cast(o4, api.androidx.constraintlayout.widget.ConstraintLayout$LayoutParams.class);
@@ -764,7 +764,7 @@ public final class CircularFlow {
                     ((api.java.lang.StringBuilder) oA2).append(iA1);
                     arg1 = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = "CircularFlow";
-                    api.io.sentry.android.core.w0.d(oA2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA2, arg1);
                     return;
                 case 2:
                     iA1 = ((api.android.view.View) arg1).getId();
@@ -803,7 +803,7 @@ public final class CircularFlow {
                     ((api.java.lang.StringBuilder) oA2).append(iA1);
                     arg1 = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = "CircularFlow";
-                    api.io.sentry.android.core.w0.d(oA2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA2, arg1);
                     return;
                 case 2:
                     iA1 = ((api.android.view.View) arg1).getId();
@@ -850,7 +850,7 @@ public final class CircularFlow {
                     ((api.java.lang.StringBuilder) oA2).append(iA1);
                     arg1 = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = "CircularFlow";
-                    api.io.sentry.android.core.w0.d(oA2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA2, arg1);
                     return;
                 case 2:
                     iA1 = ((api.android.view.View) arg1).getId();

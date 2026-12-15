@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.ProfileVerifier */
+/** ProfileVerifier.java (androidx.profileinstaller.ProfileVerifier) */
 public final class ProfileVerifier {
     public static final String CUR_PROFILES_BASE_DIR = "/data/misc/profiles/cur/0/";
     public static final String PROFILE_FILE_NAME = "primary.prof";

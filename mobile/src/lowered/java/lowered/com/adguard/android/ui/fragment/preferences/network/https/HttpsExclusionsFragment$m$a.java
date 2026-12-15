@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$m$a */
+/** HttpsExclusionsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$m$a) */
 public final class HttpsExclusionsFragment$m$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class HttpsExclusionsFragment$m$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$m$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$m$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -26,15 +26,15 @@ public final class HttpsExclusionsFragment$m$a {
             switch (block) {
                 case 0:
                     o0 = "$this$set";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$m$a) self).e;
-                    arg1 = ((api.C5.b) arg1).a();
-                    arg1 = bridge.Runtime.cast(arg1, api.S2.a$a.class);
+                    arg1 = ((api.C5.OptionalHolder) arg1).a();
+                    arg1 = bridge.Runtime.cast(arg1, api.S2.HttpsExclusionsViewModel$a.class);
                     i0 = 0;
                     o0 = null;
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.S2.a$a) arg1).c();
+                    arg1 = ((api.S2.HttpsExclusionsViewModel$a) arg1).getExclusionsMode();
                     block = 3; continue;
                 case 2:
                     arg1 = o0;
@@ -75,7 +75,7 @@ public final class HttpsExclusionsFragment$m$a {
                     o6 = null;
                     i4 = 0;
                     o4 = null;
-                    arg1 = api.com.adguard.mobile.multikit.common.ui.extension.i.e(o1, i2, o3, o4, i5, o6);
+                    arg1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.e(o1, i2, o3, o4, i5, o6);
                     if (arg1 == null) { block = 14; continue; }
                 case 13:
                     block = 15; continue;

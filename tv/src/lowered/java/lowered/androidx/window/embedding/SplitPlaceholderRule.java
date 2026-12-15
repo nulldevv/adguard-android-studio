@@ -1,6 +1,6 @@
 package lowered.androidx.window.embedding;
 
-/** androidx.window.embedding.SplitPlaceholderRule */
+/** SplitPlaceholderRule.kt (androidx.window.embedding.SplitPlaceholderRule) */
 public final class SplitPlaceholderRule {
     /** Ljava/util/Set; */
     public Object filters;
@@ -8,17 +8,17 @@ public final class SplitPlaceholderRule {
     public Object placeholderIntent;
 
     /** <init>(Ljava/util/Set;Landroid/content/Intent;IIFI)V */
-    public static void initialize(Object self, Object arg1, Object arg2, int arg3, int arg4, float arg5, int arg6) throws Throwable {
-        int bits5 = Float.floatToRawIntBits(arg5);
+    public static void initialize(Object self, Object filters, Object placeholderIntent, int minWidth, int minSmallestWidth, float splitRatio, int layoutDirection) throws Throwable {
+        int bits5 = Float.floatToRawIntBits(splitRatio);
         Object o0 = null;
         o0 = "filters";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(filters, o0);
         o0 = "placeholderIntent";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.androidx.window.embedding.SplitRule) self).$init(arg3, arg4, Float.intBitsToFloat(bits5), arg6);
-        ((api.androidx.window.embedding.SplitPlaceholderRule) self).placeholderIntent = arg2;
-        arg1 = api.n6.q.d1(arg1);
-        ((api.androidx.window.embedding.SplitPlaceholderRule) self).filters = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(placeholderIntent, o0);
+        ((api.androidx.window.embedding.SplitRule) self).$init(minWidth, minSmallestWidth, Float.intBitsToFloat(bits5), layoutDirection);
+        ((api.androidx.window.embedding.SplitPlaceholderRule) self).placeholderIntent = placeholderIntent;
+        filters = api.n6.q.d1(filters);
+        ((api.androidx.window.embedding.SplitPlaceholderRule) self).filters = filters;
         return;
     }
 
@@ -77,7 +77,7 @@ public final class SplitPlaceholderRule {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -85,38 +85,38 @@ public final class SplitPlaceholderRule {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.window.embedding.SplitPlaceholderRule ? 1 : 0);
+                    i1 = (other instanceof api.androidx.window.embedding.SplitPlaceholderRule ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
                 case 3:
                     return i2;
                 case 4:
-                    i1 = ((api.androidx.window.embedding.SplitRule) self).$parent$$equals(arg1);
+                    i1 = ((api.androidx.window.embedding.SplitRule) self).$parent$$equals(other);
                     if (i1 != 0) { block = 6; continue; }
                 case 5:
                     return i2;
                 case 6:
-                    i1 = ((api.androidx.window.embedding.SplitRule) self).$parent$$equals(arg1);
+                    i1 = ((api.androidx.window.embedding.SplitRule) self).$parent$$equals(other);
                     if (i1 != 0) { block = 8; continue; }
                 case 7:
                     return i2;
                 case 8:
                     o1 = ((api.androidx.window.embedding.SplitPlaceholderRule) self).filters;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.window.embedding.SplitPlaceholderRule.class);
-                    o3 = ((api.androidx.window.embedding.SplitPlaceholderRule) arg1).filters;
-                    i1 = api.kotlin.jvm.internal.p.a(o1, o3);
+                    other = bridge.Runtime.cast(other, api.androidx.window.embedding.SplitPlaceholderRule.class);
+                    o3 = ((api.androidx.window.embedding.SplitPlaceholderRule) other).filters;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.a(o1, o3);
                     if (i1 != 0) { block = 10; continue; }
                 case 9:
                     return i2;
                 case 10:
                     o1 = ((api.androidx.window.embedding.SplitPlaceholderRule) self).placeholderIntent;
-                    arg1 = ((api.androidx.window.embedding.SplitPlaceholderRule) arg1).placeholderIntent;
-                    iA1 = api.kotlin.jvm.internal.p.a(o1, arg1);
+                    other = ((api.androidx.window.embedding.SplitPlaceholderRule) other).placeholderIntent;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o1, other);
                     if (iA1 != 0) { block = 12; continue; }
                 case 11:
                     return i2;
@@ -157,25 +157,25 @@ public final class SplitPlaceholderRule {
     }
 
     /** plus$window_release(Landroidx/window/embedding/ActivityFilter;)Landroidx/window/embedding/SplitPlaceholderRule; */
-    public static Object plus$window_release(Object self, Object arg1) throws Throwable {
+    public static Object plus(Object self, Object filter) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i5 = 0, i6 = 0, i7 = 0, i8 = 0;
         o0 = "filter";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(filter, o0);
         o0 = api.java.util.LinkedHashSet.$allocate();
         ((api.java.util.LinkedHashSet) o0).$init();
         o1 = ((api.androidx.window.embedding.SplitPlaceholderRule) self).filters;
         ((api.java.util.Set) o0).addAll(o1);
-        ((api.java.util.Set) o0).add(arg1);
-        arg1 = api.androidx.window.embedding.SplitPlaceholderRule.$allocate();
+        ((api.java.util.Set) o0).add(filter);
+        filter = api.androidx.window.embedding.SplitPlaceholderRule.$allocate();
         o3 = api.n6.q.d1(o0);
         o4 = ((api.androidx.window.embedding.SplitPlaceholderRule) self).placeholderIntent;
         i5 = ((api.androidx.window.embedding.SplitRule) self).getMinWidth();
         i6 = ((api.androidx.window.embedding.SplitRule) self).getMinSmallestWidth();
         i7 = Float.floatToRawIntBits(((api.androidx.window.embedding.SplitRule) self).getSplitRatio());
         i8 = ((api.androidx.window.embedding.SplitRule) self).getLayoutDirection();
-        o2 = arg1;
+        o2 = filter;
         ((api.androidx.window.embedding.SplitPlaceholderRule) o2).$init(o3, o4, i5, i6, Float.intBitsToFloat(i7), i8);
-        return arg1;
+        return filter;
     }
 }

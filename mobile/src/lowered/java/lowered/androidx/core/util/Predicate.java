@@ -1,6 +1,6 @@
 package lowered.androidx.core.util;
 
-/** androidx.core.util.Predicate */
+/** Predicate.java (androidx.core.util.Predicate) */
 public abstract class Predicate {
 
     /** test(Ljava/lang/Object;)Z */

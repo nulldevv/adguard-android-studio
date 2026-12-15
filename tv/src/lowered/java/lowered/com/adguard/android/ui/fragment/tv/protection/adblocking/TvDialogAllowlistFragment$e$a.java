@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.protection.adblocking;
 
-/** com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistFragment$e$a */
+/** TvDialogAllowlistFragment.kt (com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistFragment$e$a) */
 public final class TvDialogAllowlistFragment$e$a {
     /** Ly4/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class TvDialogAllowlistFragment$e$a {
         ((api.com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistFragment$e$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistFragment$e$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class TvDialogAllowlistFragment$e$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistFragment$e$a) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -34,16 +34,16 @@ public final class TvDialogAllowlistFragment$e$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistFragment$e$a) self).e;
-                    o0 = ((api.y4.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.b2.l$b.class);
+                    o0 = ((api.y4.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.b2.TvDialogAllowlistViewModel$b.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o1 = ((api.b2.l$b) o0).b();
-                    o0 = ((api.b2.l$b) o0).a();
+                    o1 = ((api.b2.TvDialogAllowlistViewModel$b) o0).b();
+                    o0 = ((api.b2.TvDialogAllowlistViewModel$b) o0).a();
                     o2 = ((api.com.adguard.android.ui.fragment.tv.protection.adblocking.TvDialogAllowlistFragment$e$a) self).i;
                     o3 = api.java.util.ArrayList.$allocate();
                     i4 = 10;

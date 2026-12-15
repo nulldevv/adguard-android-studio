@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.divider;
 
-/** com.google.android.material.divider.MaterialDivider */
+/** MaterialDivider.java (com.google.android.material.divider.MaterialDivider) */
 public final class MaterialDivider {
     public static int DEF_STYLE_RES;
     public int color;

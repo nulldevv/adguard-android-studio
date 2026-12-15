@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.WriterBasedJsonGenerator */
+/** WriterBasedJsonGenerator.java (com.fasterxml.jackson.core.json.WriterBasedJsonGenerator) */
 public final class WriterBasedJsonGenerator {
     /** [C */
     public static char[] HEX_CHARS;

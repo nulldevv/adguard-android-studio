@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.ViewUtils */
+/** ViewUtils.java (com.google.android.material.internal.ViewUtils) */
 public final class ViewUtils {
     public static final int EDGE_TO_EDGE_FLAGS = 768;
 

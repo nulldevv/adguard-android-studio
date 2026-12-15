@@ -1,6 +1,6 @@
 package lowered.Z7;
 
-/** Z7.b */
+/** BufferedChannel.kt (Z7.b) */
 public final class b {
     /** Ljava/util/concurrent/atomic/AtomicLongFieldUpdater; */
     public static Object k;
@@ -28,11 +28,11 @@ public final class b {
     /** Ljava/lang/Object; */
     public volatile Object closeHandler;
     public volatile long completedExpandBuffersAndPauseFlag;
-    public int e;
+    public int capacity;
     /** Lkotlin/jvm/functions/Function1; */
-    public Object i;
+    public Object onUndeliveredElement;
     /** LB6/o; */
-    public Object j;
+    public Object onUndeliveredElementReceiveCancellationConstructor;
     /** Ljava/lang/Object; */
     public volatile Object receiveSegment;
     public volatile long receivers;
@@ -76,7 +76,7 @@ public final class b {
     }
 
     /** <init>(ILkotlin/jvm/functions/Function1;)V */
-    public static void initialize(Object self, int arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, int arg1, Object onUndeliveredElement) throws Throwable {
         Object o0 = null, o2 = null, o5 = null, o6 = null, oA1 = null;
         int i0 = 0, i5 = 0, i7 = 0;
         long l0 = 0L, l3 = 0L;
@@ -85,33 +85,33 @@ public final class b {
             switch (block) {
                 case 0:
                     ((api.java.lang.Object) self).$init();
-                    ((api.Z7.b) self).e = arg1;
-                    ((api.Z7.b) self).i = arg2;
+                    ((api.Z7.b) self).capacity = arg1;
+                    ((api.Z7.b) self).onUndeliveredElement = onUndeliveredElement;
                     if (arg1 < 0) { block = 7; continue; }
                 case 1:
-                    l0 = api.Z7.c.t(arg1);
+                    l0 = api.Z7.BufferedChannel$c.t(arg1);
                     ((api.Z7.b) self).bufferEnd = l0;
-                    l0 = ((api.Z7.b) self).K();
+                    l0 = ((api.Z7.b) self).getBufferEndCounter();
                     ((api.Z7.b) self).completedExpandBuffersAndPauseFlag = l0;
-                    oA1 = api.Z7.j.$allocate();
+                    oA1 = api.Z7.BufferedChannel$j.$allocate();
                     i5 = 0;
                     o5 = null;
                     i7 = 3;
                     l3 = 0L;
                     o2 = oA1;
                     o6 = self;
-                    ((api.Z7.j) o2).$init(l3, o5, o6, i7);
+                    ((api.Z7.BufferedChannel$j) o2).$init(l3, o5, o6, i7);
                     ((api.Z7.b) self).sendSegment = oA1;
                     ((api.Z7.b) self).receiveSegment = oA1;
-                    i0 = ((api.Z7.b) self).b0();
+                    i0 = ((api.Z7.b) self).isRendezvousOrUnlimited();
                     if (i0 == 0) { block = 3; continue; }
                 case 2:
-                    oA1 = api.Z7.c.n();
+                    oA1 = api.Z7.BufferedChannel$c.n();
                     o0 = "null cannot be cast to non-null type kotlinx.coroutines.channels.ChannelSegment<E of kotlinx.coroutines.channels.BufferedChannel>";
-                    api.kotlin.jvm.internal.p.d(oA1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.d(oA1, o0);
                 case 3:
                     ((api.Z7.b) self).bufferEndSegment = oA1;
-                    if (arg2 == null) { block = 5; continue; }
+                    if (onUndeliveredElement == null) { block = 5; continue; }
                 case 4:
                     oA1 = api.Z7.b$c.$allocate();
                     ((api.Z7.b$c) oA1).$init(self);
@@ -120,23 +120,23 @@ public final class b {
                     arg1 = 0;
                     oA1 = null;
                 case 6:
-                    ((api.Z7.b) self).j = oA1;
-                    oA1 = api.Z7.c.l();
+                    ((api.Z7.b) self).onUndeliveredElementReceiveCancellationConstructor = oA1;
+                    oA1 = api.Z7.BufferedChannel$c.l();
                     ((api.Z7.b) self)._closeCause = oA1;
                     return;
                 case 7:
-                    arg2 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg2).$init();
+                    onUndeliveredElement = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) onUndeliveredElement).$init();
                     o0 = "Invalid channel capacity: ";
-                    ((api.java.lang.StringBuilder) arg2).append(o0);
-                    ((api.java.lang.StringBuilder) arg2).append(arg1);
+                    ((api.java.lang.StringBuilder) onUndeliveredElement).append(o0);
+                    ((api.java.lang.StringBuilder) onUndeliveredElement).append(arg1);
                     oA1 = ", should be >=0";
-                    ((api.java.lang.StringBuilder) arg2).append(oA1);
-                    oA1 = ((api.java.lang.StringBuilder) arg2).$toString();
-                    arg2 = api.java.lang.IllegalArgumentException.$allocate();
+                    ((api.java.lang.StringBuilder) onUndeliveredElement).append(oA1);
+                    oA1 = ((api.java.lang.StringBuilder) onUndeliveredElement).$toString();
+                    onUndeliveredElement = api.java.lang.IllegalArgumentException.$allocate();
                     oA1 = ((api.java.lang.Object) oA1).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg2).$init(oA1);
-                    throw (Throwable) arg2;
+                    ((api.java.lang.IllegalArgumentException) onUndeliveredElement).$init(oA1);
+                    throw (Throwable) onUndeliveredElement;
             }
         }
     }
@@ -180,7 +180,7 @@ public final class b {
 
     /** f(LZ7/b;)Ljava/lang/Throwable; */
     public static Object f(Object arg1) throws Throwable {
-        arg1 = ((api.Z7.b) arg1).M();
+        arg1 = ((api.Z7.b) arg1).getReceiveException();
         return arg1;
     }
 
@@ -215,7 +215,7 @@ public final class b {
     /** p(LZ7/b;J)Z */
     public static int p(Object arg1, long arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = ((api.Z7.b) arg1).Z(arg2);
+        iA0 = ((api.Z7.b) arg1).isClosedForSend0(arg2);
         return iA0;
     }
 
@@ -228,37 +228,37 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg2 instanceof api.Z7.b$d ? 1 : 0);
+                    i0 = (arg2 instanceof api.Z7.BufferedChannel$d ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = arg2;
-                    o0 = bridge.Runtime.cast(o0, api.Z7.b$d.class);
-                    i1 = ((api.Z7.b$d) o0).j;
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$d.class);
+                    i1 = ((api.Z7.BufferedChannel$d) o0).j;
                     i2 = -2147483648;
                     i3 = i1 & i2;
                     if (i3 == 0) { block = 4; continue; }
                 case 2:
                     i1 = i1 - i2;
-                    ((api.Z7.b$d) o0).j = i1;
+                    ((api.Z7.BufferedChannel$d) o0).j = i1;
                 case 3:
                     o6 = o0;
                     block = 5; continue;
                 case 4:
-                    o0 = api.Z7.b$d.$allocate();
-                    ((api.Z7.b$d) o0).$init(arg1, arg2);
+                    o0 = api.Z7.BufferedChannel$d.$allocate();
+                    ((api.Z7.BufferedChannel$d) o0).$init(arg1, arg2);
                     block = 3; continue;
                 case 5:
-                    arg2 = ((api.Z7.b$d) o6).e;
+                    arg2 = ((api.Z7.BufferedChannel$d) o6).e;
                     o0 = api.s6.b.d();
-                    i1 = ((api.Z7.b$d) o6).j;
+                    i1 = ((api.Z7.BufferedChannel$d) o6).j;
                     i2 = 1;
                     if (i1 == 0) { block = 9; continue; }
                 case 6:
                     if (i1 != i2) { block = 8; continue; }
                 case 7:
-                    api.m6.p.b(arg2);
-                    arg2 = bridge.Runtime.cast(arg2, api.Z7.h.class);
-                    arg1 = ((api.Z7.h) arg2).k();
+                    api.m6.Result$p.b(arg2);
+                    arg2 = bridge.Runtime.cast(arg2, api.Z7.Channel$h.class);
+                    arg1 = ((api.Z7.Channel$h) arg2).k();
                     block = 24; continue;
                 case 8:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -266,28 +266,28 @@ public final class b {
                     ((api.java.lang.IllegalStateException) arg1).$init(arg2);
                     throw (Throwable) arg1;
                 case 9:
-                    api.m6.p.b(arg2);
+                    api.m6.Result$p.b(arg2);
                     arg2 = api.Z7.b.h();
                     arg2 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) arg2).get(arg1);
-                    arg2 = bridge.Runtime.cast(arg2, api.Z7.j.class);
+                    arg2 = bridge.Runtime.cast(arg2, api.Z7.BufferedChannel$j.class);
                 case 10:
-                    i1 = ((api.Z7.b) arg1).X();
+                    i1 = ((api.Z7.b) arg1).isClosedForReceive();
                     if (i1 == 0) { block = 12; continue; }
                 case 11:
-                    arg2 = api.Z7.h.b;
-                    arg1 = ((api.Z7.b) arg1).L();
-                    arg1 = ((api.Z7.h$b) arg2).a(arg1);
+                    arg2 = api.Z7.Channel$h.b;
+                    arg1 = ((api.Z7.b) arg1).getCloseCause();
+                    arg1 = ((api.Z7.Channel$b) arg2).a(arg1);
                     block = 24; continue;
                 case 12:
                     o1 = api.Z7.b.j();
                     l4 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).getAndIncrement(arg1);
-                    i1 = api.Z7.c.b;
+                    i1 = api.Z7.BufferedChannel$c.b;
                     l7 = (long) i1;
                     l7 = l4 / l7;
                     l9 = (long) i1;
                     l9 = l4 % l9;
                     i3 = (int) l9;
-                    l9 = ((api.c8.C) arg2).j;
+                    l9 = ((api.c8.ConcurrentLinkedList$C) arg2).j;
                     i1 = Long.compare(l9, l7);
                     if (i1 == 0) { block = 16; continue; }
                 case 13:
@@ -305,23 +305,23 @@ public final class b {
                     i9 = i3;
                     l10 = l4;
                     o1 = api.Z7.b.v(o7, o8, i9, l10, o12);
-                    o7 = api.Z7.c.r();
+                    o7 = api.Z7.BufferedChannel$c.r();
                     if (o1 == o7) { block = 25; continue; }
                 case 17:
-                    o7 = api.Z7.c.h();
+                    o7 = api.Z7.BufferedChannel$c.h();
                     if (o1 != o7) { block = 20; continue; }
                 case 18:
-                    l7 = ((api.Z7.b) arg1).Q();
+                    l7 = ((api.Z7.b) arg1).getSendersCounter();
                     i1 = Long.compare(l4, l7);
                     if (i1 >= 0) { block = 10; continue; }
                 case 19:
-                    ((api.c8.e) arg2).b();
+                    ((api.c8.ConcurrentLinkedList$e) arg2).b();
                     block = 10; continue;
                 case 20:
-                    o7 = api.Z7.c.s();
+                    o7 = api.Z7.BufferedChannel$c.s();
                     if (o1 != o7) { block = 23; continue; }
                 case 21:
-                    ((api.Z7.b$d) o6).j = i2;
+                    ((api.Z7.BufferedChannel$d) o6).j = i2;
                     o1 = arg1;
                     o2 = arg2;
                     arg1 = ((api.Z7.b) o1).q0(o2, i3, l4, o6);
@@ -329,9 +329,9 @@ public final class b {
                 case 22:
                     return o0;
                 case 23:
-                    ((api.c8.e) arg2).b();
-                    arg1 = api.Z7.h.b;
-                    arg1 = ((api.Z7.h$b) arg1).c(o1);
+                    ((api.c8.ConcurrentLinkedList$e) arg2).b();
+                    arg1 = api.Z7.Channel$h.b;
+                    arg1 = ((api.Z7.Channel$b) arg1).c(o1);
                 case 24:
                     return arg1;
                 case 25:
@@ -391,20 +391,20 @@ public final class b {
                 case 0:
                     o0 = api.Z7.b.m();
                     o0 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(arg1);
-                    o0 = bridge.Runtime.cast(o0, api.Z7.j.class);
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$j.class);
                 case 1:
                     o1 = api.Z7.b.o();
                     l1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).getAndIncrement(arg1);
                     l3 = 1152921504606846975L;
                     l3 = l3 & l1;
                     i1 = api.Z7.b.p(arg1, l1);
-                    i2 = api.Z7.c.b;
+                    i2 = api.Z7.BufferedChannel$c.b;
                     l5 = (long) i2;
                     l5 = l3 / l5;
                     l7 = (long) i2;
                     l7 = l3 % l7;
                     i2 = (int) l7;
-                    l7 = ((api.c8.C) o0).j;
+                    l7 = ((api.c8.ConcurrentLinkedList$C) o0).j;
                     i7 = Long.compare(l7, l5);
                     if (i7 == 0) { block = 7; continue; }
                 case 2:
@@ -449,14 +449,14 @@ public final class b {
                 case 13:
                     block = 1; continue;
                 case 14:
-                    ((api.c8.e) o0).b();
+                    ((api.c8.ConcurrentLinkedList$e) o0).b();
                     block = 1; continue;
                 case 15:
-                    l1 = ((api.Z7.b) arg1).O();
+                    l1 = ((api.Z7.b) arg1).getReceiversCounter();
                     i1 = Long.compare(l3, l1);
                     if (i1 >= 0) { block = 17; continue; }
                 case 16:
-                    ((api.c8.e) o0).b();
+                    ((api.c8.ConcurrentLinkedList$e) o0).b();
                 case 17:
                     arg1 = ((api.Z7.b) arg1).j0(arg2, arg3);
                     arg2 = api.s6.b.d();
@@ -478,16 +478,16 @@ public final class b {
                 case 21:
                     if (i1 == 0) { block = 25; continue; }
                 case 22:
-                    ((api.c8.C) o0).p();
+                    ((api.c8.ConcurrentLinkedList$C) o0).p();
                     arg1 = ((api.Z7.b) arg1).j0(arg2, arg3);
                     arg2 = api.s6.b.d();
                     if (arg1 != arg2) { block = 25; continue; }
                 case 23:
                     return arg1;
                 case 24:
-                    ((api.c8.e) o0).b();
+                    ((api.c8.ConcurrentLinkedList$e) o0).b();
                 case 25:
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     return arg1;
             }
         }
@@ -513,11 +513,11 @@ public final class b {
                     o0 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
                     o1 = api.Z7.b.o;
                     o1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o1).get(self);
-                    o1 = bridge.Runtime.cast(o1, api.Z7.j.class);
-                    l2 = ((api.c8.C) o1).j;
+                    o1 = bridge.Runtime.cast(o1, api.Z7.BufferedChannel$j.class);
+                    l2 = ((api.c8.ConcurrentLinkedList$C) o1).j;
                     o4 = o0;
-                    o4 = bridge.Runtime.cast(o4, api.Z7.j.class);
-                    l4 = ((api.c8.C) o4).j;
+                    o4 = bridge.Runtime.cast(o4, api.Z7.BufferedChannel$j.class);
+                    l4 = ((api.c8.ConcurrentLinkedList$C) o4).j;
                     i2 = Long.compare(l2, l4);
                     if (i2 <= 0) { block = 2; continue; }
                 case 1:
@@ -525,26 +525,26 @@ public final class b {
                 case 2:
                     o1 = api.Z7.b.p;
                     o1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o1).get(self);
-                    o1 = bridge.Runtime.cast(o1, api.Z7.j.class);
-                    l2 = ((api.c8.C) o1).j;
+                    o1 = bridge.Runtime.cast(o1, api.Z7.BufferedChannel$j.class);
+                    l2 = ((api.c8.ConcurrentLinkedList$C) o1).j;
                     o4 = o0;
-                    o4 = bridge.Runtime.cast(o4, api.Z7.j.class);
-                    l4 = ((api.c8.C) o4).j;
+                    o4 = bridge.Runtime.cast(o4, api.Z7.BufferedChannel$j.class);
+                    l4 = ((api.c8.ConcurrentLinkedList$C) o4).j;
                     i2 = Long.compare(l2, l4);
                     if (i2 <= 0) { block = 4; continue; }
                 case 3:
                     o0 = o1;
                 case 4:
-                    o0 = bridge.Runtime.cast(o0, api.c8.e.class);
-                    o0 = api.c8.d.b(o0);
-                    o0 = bridge.Runtime.cast(o0, api.Z7.j.class);
+                    o0 = bridge.Runtime.cast(o0, api.c8.ConcurrentLinkedList$e.class);
+                    o0 = api.c8.ConcurrentLinkedList$d.b(o0);
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$j.class);
                     return o0;
             }
         }
     }
 
     /** A0(LZ7/j;IJ)Z */
-    public static int A0(Object self, Object arg1, int arg2, long arg3) throws Throwable {
+    public static int A0(Object self, Object segment, int index, long arg3) throws Throwable {
         Object o0 = null, o1 = null, oA3 = null;
         int i1 = 0, iA1 = 0, iA3 = 0;
         long l1 = 0L;
@@ -552,8 +552,8 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.j) arg1).w(arg2);
-                    i1 = (o0 instanceof api.X7.M0 ? 1 : 0);
+                    o0 = ((api.Z7.BufferedChannel$j) segment).w(index);
+                    i1 = (o0 instanceof api.X7.Waiter ? 1 : 0);
                     if (i1 == 0) { block = 7; continue; }
                 case 1:
                     o1 = api.Z7.b.l;
@@ -561,49 +561,49 @@ public final class b {
                     i1 = Long.compare(arg3, l1);
                     if (i1 < 0) { block = 7; continue; }
                 case 2:
-                    o1 = api.Z7.c.p();
-                    i1 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.p();
+                    i1 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i1 == 0) { block = 7; continue; }
                 case 3:
-                    iA3 = ((api.Z7.b) self).z0(o0, arg1, arg2);
+                    iA3 = ((api.Z7.b) self).z0(o0, segment, index);
                     if (iA3 == 0) { block = 5; continue; }
                 case 4:
-                    oA3 = api.Z7.c.d;
-                    ((api.Z7.j) arg1).A(arg2, oA3);
+                    oA3 = api.Z7.BufferedChannel$c.d;
+                    ((api.Z7.BufferedChannel$j) segment).A(index, oA3);
                     iA1 = 1;
                     block = 6; continue;
                 case 5:
-                    oA3 = api.Z7.c.j();
-                    ((api.Z7.j) arg1).A(arg2, oA3);
+                    oA3 = api.Z7.BufferedChannel$c.j();
+                    ((api.Z7.BufferedChannel$j) segment).A(index, oA3);
                     iA3 = 0;
                     oA3 = null;
-                    ((api.Z7.j) arg1).x(arg2, iA3);
+                    ((api.Z7.BufferedChannel$j) segment).x(index, iA3);
                     iA1 = iA3;
                 case 6:
                     return iA1;
                 case 7:
-                    iA1 = ((api.Z7.b) self).B0(arg1, arg2, arg3);
+                    iA1 = ((api.Z7.b) self).B0(segment, index, arg3);
                     return iA1;
             }
         }
     }
 
     /** B(Ljava/lang/Throwable;Z)Z */
-    public static int B(Object self, Object arg1, int arg2) throws Throwable {
+    public static int B(Object self, Object cause, int cancel) throws Throwable {
         Object o0 = null, o1 = null;
         int iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg2 == 0) { block = 2; continue; }
+                    if (cancel == 0) { block = 2; continue; }
                 case 1:
                     ((api.Z7.b) self).d0();
                 case 2:
                     o0 = api.Z7.b.r;
-                    o1 = api.Z7.c.l();
-                    iA1 = api.androidx.concurrent.futures.a.a(o0, self, o1, arg1);
-                    if (arg2 == 0) { block = 4; continue; }
+                    o1 = api.Z7.BufferedChannel$c.l();
+                    iA1 = api.androidx.concurrent.futures.a.a(o0, self, o1, cause);
+                    if (cancel == 0) { block = 4; continue; }
                 case 3:
                     ((api.Z7.b) self).e0();
                     block = 5; continue;
@@ -622,7 +622,7 @@ public final class b {
     }
 
     /** B0(LZ7/j;IJ)Z */
-    public static int B0(Object self, Object arg1, int arg2, long arg3) throws Throwable {
+    public static int B0(Object self, Object segment, int index, long arg3) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, oA2 = null, oA3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA3 = 0;
         long l4 = 0L;
@@ -630,8 +630,8 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.j) arg1).w(arg2);
-                    i1 = (o0 instanceof api.X7.M0 ? 1 : 0);
+                    o0 = ((api.Z7.BufferedChannel$j) segment).w(index);
+                    i1 = (o0 instanceof api.X7.Waiter ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     i3 = 1;
@@ -642,73 +642,73 @@ public final class b {
                     i1 = Long.compare(arg3, l4);
                     if (i1 >= 0) { block = 4; continue; }
                 case 2:
-                    o1 = api.Z7.v.$allocate();
+                    o1 = api.Z7.BufferedChannel$v.$allocate();
                     o2 = o0;
-                    o2 = bridge.Runtime.cast(o2, api.X7.M0.class);
-                    ((api.Z7.v) o1).$init(o2);
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o2 = bridge.Runtime.cast(o2, api.X7.Waiter.class);
+                    ((api.Z7.BufferedChannel$v) o1).$init(o2);
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i0 == 0) { block = 0; continue; }
                 case 3:
                     return i3;
                 case 4:
-                    o1 = api.Z7.c.p();
-                    i1 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.p();
+                    i1 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i1 == 0) { block = 0; continue; }
                 case 5:
-                    iA3 = ((api.Z7.b) self).z0(o0, arg1, arg2);
+                    iA3 = ((api.Z7.b) self).z0(o0, segment, index);
                     if (iA3 == 0) { block = 7; continue; }
                 case 6:
-                    oA3 = api.Z7.c.d;
-                    ((api.Z7.j) arg1).A(arg2, oA3);
+                    oA3 = api.Z7.BufferedChannel$c.d;
+                    ((api.Z7.BufferedChannel$j) segment).A(index, oA3);
                     i2 = i3;
                     block = 8; continue;
                 case 7:
-                    oA3 = api.Z7.c.j();
-                    ((api.Z7.j) arg1).A(arg2, oA3);
-                    ((api.Z7.j) arg1).x(arg2, i2);
+                    oA3 = api.Z7.BufferedChannel$c.j();
+                    ((api.Z7.BufferedChannel$j) segment).A(index, oA3);
+                    ((api.Z7.BufferedChannel$j) segment).x(index, i2);
                 case 8:
                     return i2;
                 case 9:
-                    o1 = api.Z7.c.j();
+                    o1 = api.Z7.BufferedChannel$c.j();
                     if (o0 != o1) { block = 11; continue; }
                 case 10:
                     return i2;
                 case 11:
                     if (o0 != null) { block = 14; continue; }
                 case 12:
-                    o1 = api.Z7.c.k();
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.k();
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i0 == 0) { block = 0; continue; }
                 case 13:
                     return i3;
                 case 14:
-                    o1 = api.Z7.c.d;
+                    o1 = api.Z7.BufferedChannel$c.d;
                     if (o0 != o1) { block = 16; continue; }
                 case 15:
                     return i3;
                 case 16:
-                    o1 = api.Z7.c.o();
+                    o1 = api.Z7.BufferedChannel$c.o();
                     if (o0 == o1) { block = 25; continue; }
                 case 17:
-                    o1 = api.Z7.c.f();
+                    o1 = api.Z7.BufferedChannel$c.f();
                     if (o0 == o1) { block = 25; continue; }
                 case 18:
-                    o1 = api.Z7.c.i();
+                    o1 = api.Z7.BufferedChannel$c.i();
                     if (o0 != o1) { block = 20; continue; }
                 case 19:
                     block = 25; continue;
                 case 20:
-                    o1 = api.Z7.c.z();
+                    o1 = api.Z7.BufferedChannel$c.z();
                     if (o0 != o1) { block = 22; continue; }
                 case 21:
                     return i3;
                 case 22:
-                    o1 = api.Z7.c.q();
+                    o1 = api.Z7.BufferedChannel$c.q();
                     if (o0 != o1) { block = 24; continue; }
                 case 23:
                     block = 0; continue;
                 case 24:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    segment = api.java.lang.IllegalStateException.$allocate();
                     oA2 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) oA2).$init();
                     oA3 = "Unexpected cell state: ";
@@ -716,8 +716,8 @@ public final class b {
                     ((api.java.lang.StringBuilder) oA2).append$2(o0);
                     oA2 = ((api.java.lang.StringBuilder) oA2).$toString();
                     oA2 = ((api.java.lang.Object) oA2).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(oA2);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) segment).$init(oA2);
+                    throw (Throwable) segment;
                 case 25:
                     return i3;
             }
@@ -725,15 +725,15 @@ public final class b {
     }
 
     /** C(J)V */
-    public static void C(Object self, long arg1) throws Throwable {
+    public static void C(Object self, long sendersCur) throws Throwable {
         Object oA1 = null;
-        oA1 = ((api.Z7.b) self).D(arg1);
+        oA1 = ((api.Z7.b) self).D(sendersCur);
         ((api.Z7.b) self).r0(oA1);
         return;
     }
 
     /** C0(LZ7/j;IJLjava/lang/Object;)Ljava/lang/Object; */
-    public static Object C0(Object self, Object arg1, int arg2, long arg3, Object arg4) throws Throwable {
+    public static Object C0(Object self, Object segment, int index, long arg3, Object waiter) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         long l1 = 0L, l3 = 0L;
@@ -741,7 +741,7 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.j) arg1).w(arg2);
+                    o0 = ((api.Z7.BufferedChannel$j) segment).w(index);
                     if (o0 != null) { block = 6; continue; }
                 case 1:
                     o1 = api.Z7.b.k;
@@ -751,37 +751,37 @@ public final class b {
                     i1 = Long.compare(arg3, l1);
                     if (i1 < 0) { block = 9; continue; }
                 case 2:
-                    if (arg4 != null) { block = 4; continue; }
+                    if (waiter != null) { block = 4; continue; }
                 case 3:
-                    arg1 = api.Z7.c.s();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.s();
+                    return segment;
                 case 4:
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, arg4);
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, waiter);
                     if (i0 == 0) { block = 9; continue; }
                 case 5:
                     ((api.Z7.b) self).G();
-                    arg1 = api.Z7.c.r();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.r();
+                    return segment;
                 case 6:
-                    o1 = api.Z7.c.d;
+                    o1 = api.Z7.BufferedChannel$c.d;
                     if (o0 != o1) { block = 9; continue; }
                 case 7:
-                    o1 = api.Z7.c.f();
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.f();
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i0 == 0) { block = 9; continue; }
                 case 8:
                     ((api.Z7.b) self).G();
-                    arg1 = ((api.Z7.j) arg1).y(arg2);
-                    return arg1;
+                    segment = ((api.Z7.BufferedChannel$j) segment).y(index);
+                    return segment;
                 case 9:
-                    arg1 = ((api.Z7.b) self).D0(arg1, arg2, arg3, arg4);
-                    return arg1;
+                    segment = ((api.Z7.b) self).D0(segment, index, arg3, waiter);
+                    return segment;
             }
         }
     }
 
     /** D(J)LZ7/j; */
-    public static Object D(Object self, long arg1) throws Throwable {
+    public static Object D(Object self, long sendersCur) throws Throwable {
         Object o0 = null;
         int i1 = 0, i3 = 0;
         long l1 = 0L, l3 = 0L;
@@ -790,7 +790,7 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = ((api.Z7.b) self).A();
-                    i1 = ((api.Z7.b) self).a0();
+                    i1 = ((api.Z7.b) self).isConflatedDropOldest();
                     if (i1 == 0) { block = 3; continue; }
                 case 1:
                     l1 = ((api.Z7.b) self).c0(o0);
@@ -800,14 +800,14 @@ public final class b {
                 case 2:
                     ((api.Z7.b) self).F(l1);
                 case 3:
-                    ((api.Z7.b) self).z(o0, arg1);
+                    ((api.Z7.b) self).z(o0, sendersCur);
                     return o0;
             }
         }
     }
 
     /** D0(LZ7/j;IJLjava/lang/Object;)Ljava/lang/Object; */
-    public static Object D0(Object self, Object arg1, int arg2, long arg3, Object arg4) throws Throwable {
+    public static Object D0(Object self, Object segment, int index, long arg3, Object waiter) throws Throwable {
         Object o0 = null, o1 = null, oA3 = null, oA4 = null;
         int i0 = 0, i1 = 0, iA3 = 0, iA4 = 0;
         long l1 = 0L, l3 = 0L;
@@ -815,78 +815,78 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.j) arg1).w(arg2);
+                    o0 = ((api.Z7.BufferedChannel$j) segment).w(index);
                     if (o0 == null) { block = 22; continue; }
                 case 1:
-                    o1 = api.Z7.c.k();
+                    o1 = api.Z7.BufferedChannel$c.k();
                     if (o0 != o1) { block = 3; continue; }
                 case 2:
                     block = 22; continue;
                 case 3:
-                    o1 = api.Z7.c.d;
+                    o1 = api.Z7.BufferedChannel$c.d;
                     if (o0 != o1) { block = 6; continue; }
                 case 4:
-                    o1 = api.Z7.c.f();
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.f();
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i0 == 0) { block = 0; continue; }
                 case 5:
                     ((api.Z7.b) self).G();
-                    arg1 = ((api.Z7.j) arg1).y(arg2);
-                    return arg1;
+                    segment = ((api.Z7.BufferedChannel$j) segment).y(index);
+                    return segment;
                 case 6:
-                    o1 = api.Z7.c.j();
+                    o1 = api.Z7.BufferedChannel$c.j();
                     if (o0 != o1) { block = 8; continue; }
                 case 7:
-                    arg1 = api.Z7.c.h();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.h();
+                    return segment;
                 case 8:
-                    o1 = api.Z7.c.o();
+                    o1 = api.Z7.BufferedChannel$c.o();
                     if (o0 != o1) { block = 10; continue; }
                 case 9:
-                    arg1 = api.Z7.c.h();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.h();
+                    return segment;
                 case 10:
-                    o1 = api.Z7.c.z();
+                    o1 = api.Z7.BufferedChannel$c.z();
                     if (o0 != o1) { block = 12; continue; }
                 case 11:
                     ((api.Z7.b) self).G();
-                    arg1 = api.Z7.c.h();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.h();
+                    return segment;
                 case 12:
-                    o1 = api.Z7.c.p();
+                    o1 = api.Z7.BufferedChannel$c.p();
                     if (o0 == o1) { block = 0; continue; }
                 case 13:
-                    o1 = api.Z7.c.q();
-                    i1 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.q();
+                    i1 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i1 == 0) { block = 0; continue; }
                 case 14:
-                    iA3 = (o0 instanceof api.Z7.v ? 1 : 0);
+                    iA3 = (o0 instanceof api.Z7.BufferedChannel$v ? 1 : 0);
                     if (iA3 == 0) { block = 16; continue; }
                 case 15:
-                    o0 = bridge.Runtime.cast(o0, api.Z7.v.class);
-                    o0 = ((api.Z7.v) o0).a;
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$v.class);
+                    o0 = ((api.Z7.BufferedChannel$v) o0).a;
                 case 16:
-                    iA4 = ((api.Z7.b) self).z0(o0, arg1, arg2);
+                    iA4 = ((api.Z7.b) self).z0(o0, segment, index);
                     if (iA4 == 0) { block = 18; continue; }
                 case 17:
-                    oA3 = api.Z7.c.f();
-                    ((api.Z7.j) arg1).A(arg2, oA3);
+                    oA3 = api.Z7.BufferedChannel$c.f();
+                    ((api.Z7.BufferedChannel$j) segment).A(index, oA3);
                     ((api.Z7.b) self).G();
-                    arg1 = ((api.Z7.j) arg1).y(arg2);
+                    segment = ((api.Z7.BufferedChannel$j) segment).y(index);
                     block = 21; continue;
                 case 18:
-                    oA4 = api.Z7.c.j();
-                    ((api.Z7.j) arg1).A(arg2, oA4);
+                    oA4 = api.Z7.BufferedChannel$c.j();
+                    ((api.Z7.BufferedChannel$j) segment).A(index, oA4);
                     iA4 = 0;
                     oA4 = null;
-                    ((api.Z7.j) arg1).x(arg2, iA4);
+                    ((api.Z7.BufferedChannel$j) segment).x(index, iA4);
                     if (iA3 == 0) { block = 20; continue; }
                 case 19:
                     ((api.Z7.b) self).G();
                 case 20:
-                    arg1 = api.Z7.c.h();
+                    segment = api.Z7.BufferedChannel$c.h();
                 case 21:
-                    return arg1;
+                    return segment;
                 case 22:
                     o1 = api.Z7.b.k;
                     l1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).get(self);
@@ -895,50 +895,50 @@ public final class b {
                     i1 = Long.compare(arg3, l1);
                     if (i1 >= 0) { block = 25; continue; }
                 case 23:
-                    o1 = api.Z7.c.o();
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.o();
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i0 == 0) { block = 0; continue; }
                 case 24:
                     ((api.Z7.b) self).G();
-                    arg1 = api.Z7.c.h();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.h();
+                    return segment;
                 case 25:
-                    if (arg4 != null) { block = 27; continue; }
+                    if (waiter != null) { block = 27; continue; }
                 case 26:
-                    arg1 = api.Z7.c.s();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.s();
+                    return segment;
                 case 27:
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, arg4);
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, waiter);
                     if (i0 == 0) { block = 0; continue; }
                 case 28:
                     ((api.Z7.b) self).G();
-                    arg1 = api.Z7.c.r();
-                    return arg1;
+                    segment = api.Z7.BufferedChannel$c.r();
+                    return segment;
             }
         }
     }
 
     /** E()V */
     public static void E(Object self) throws Throwable {
-        ((api.Z7.b) self).n();
+        ((api.Z7.b) self).isClosedForSend();
         return;
     }
 
     /** E0(LZ7/j;ILjava/lang/Object;JLjava/lang/Object;Z)I */
-    public static int E0(Object self, Object arg1, int arg2, Object arg3, long arg4, Object arg5, int arg6) throws Throwable {
+    public static int E0(Object self, Object segment, int index, Object element, long arg4, Object waiter, int closed) throws Throwable {
         Object o0 = null, o2 = null, oA4 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0, iA3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.Z7.j) arg1).B(arg2, arg3);
-                    if (arg6 == 0) { block = 2; continue; }
+                    ((api.Z7.BufferedChannel$j) segment).B(index, element);
+                    if (closed == 0) { block = 2; continue; }
                 case 1:
-                    iA1 = ((api.Z7.b) self).F0(arg1, arg2, arg3, arg4, arg5, arg6);
+                    iA1 = ((api.Z7.b) self).F0(segment, index, element, arg4, waiter, closed);
                     return iA1;
                 case 2:
-                    o0 = ((api.Z7.j) arg1).w(arg2);
+                    o0 = ((api.Z7.BufferedChannel$j) segment).w(index);
                     i1 = 1;
                     if (o0 != null) { block = 10; continue; }
                 case 3:
@@ -947,56 +947,56 @@ public final class b {
                     o2 = null;
                     if (i0 == 0) { block = 6; continue; }
                 case 4:
-                    o0 = api.Z7.c.d;
-                    i0 = ((api.Z7.j) arg1).r(arg2, o2, o0);
+                    o0 = api.Z7.BufferedChannel$c.d;
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o2, o0);
                     if (i0 == 0) { block = 17; continue; }
                 case 5:
                     return i1;
                 case 6:
-                    if (arg5 != null) { block = 8; continue; }
+                    if (waiter != null) { block = 8; continue; }
                 case 7:
                     iA1 = 3;
                     return iA1;
                 case 8:
-                    i0 = ((api.Z7.j) arg1).r(arg2, o2, arg5);
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o2, waiter);
                     if (i0 == 0) { block = 17; continue; }
                 case 9:
                     iA1 = 2;
                     return iA1;
                 case 10:
-                    i2 = (o0 instanceof api.X7.M0 ? 1 : 0);
+                    i2 = (o0 instanceof api.X7.Waiter ? 1 : 0);
                     if (i2 == 0) { block = 17; continue; }
                 case 11:
-                    ((api.Z7.j) arg1).s(arg2);
-                    iA3 = ((api.Z7.b) self).y0(o0, arg3);
+                    ((api.Z7.BufferedChannel$j) segment).s(index);
+                    iA3 = ((api.Z7.b) self).y0(o0, element);
                     if (iA3 == 0) { block = 13; continue; }
                 case 12:
-                    arg3 = api.Z7.c.f();
-                    ((api.Z7.j) arg1).A(arg2, arg3);
+                    element = api.Z7.BufferedChannel$c.f();
+                    ((api.Z7.BufferedChannel$j) segment).A(index, element);
                     ((api.Z7.b) self).l0();
                     iA1 = 0;
-                    arg1 = null;
+                    segment = null;
                     block = 16; continue;
                 case 13:
-                    arg3 = api.Z7.c.i();
-                    arg3 = ((api.Z7.j) arg1).t(arg2, arg3);
-                    oA4 = api.Z7.c.i();
-                    if (arg3 == oA4) { block = 15; continue; }
+                    element = api.Z7.BufferedChannel$c.i();
+                    element = ((api.Z7.BufferedChannel$j) segment).t(index, element);
+                    oA4 = api.Z7.BufferedChannel$c.i();
+                    if (element == oA4) { block = 15; continue; }
                 case 14:
-                    ((api.Z7.j) arg1).x(arg2, i1);
+                    ((api.Z7.BufferedChannel$j) segment).x(index, i1);
                 case 15:
                     iA1 = 5;
                 case 16:
                     return iA1;
                 case 17:
-                    iA1 = ((api.Z7.b) self).F0(arg1, arg2, arg3, arg4, arg5, arg6);
+                    iA1 = ((api.Z7.b) self).F0(segment, index, element, arg4, waiter, closed);
                     return iA1;
             }
         }
     }
 
     /** F(J)V */
-    public static void F(Object self, long arg1) throws Throwable {
+    public static void F(Object self, long globalCellIndex) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o7 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i7 = 0;
         long l1 = 0L, l2 = 0L, l3 = 0L, l4 = 0L, l5 = 0L, l8 = 0L;
@@ -1006,16 +1006,16 @@ public final class b {
                 case 0:
                     o0 = api.Z7.b.p;
                     o0 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o0 = bridge.Runtime.cast(o0, api.Z7.j.class);
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$j.class);
                 case 1:
                     o1 = api.Z7.b.l;
                     l8 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).get(self);
-                    i2 = ((api.Z7.b) self).e;
+                    i2 = ((api.Z7.b) self).capacity;
                     l2 = (long) i2;
                     l2 = l2 + l8;
-                    l4 = ((api.Z7.b) self).K();
+                    l4 = ((api.Z7.b) self).getBufferEndCounter();
                     l2 = api.java.lang.Math.max(l2, l4);
-                    i2 = Long.compare(arg1, l2);
+                    i2 = Long.compare(globalCellIndex, l2);
                     if (i2 >= 0) { block = 3; continue; }
                 case 2:
                     return;
@@ -1027,13 +1027,13 @@ public final class b {
                     i1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).compareAndSet(o2, l3, l5);
                     if (i1 == 0) { block = 1; continue; }
                 case 4:
-                    i1 = api.Z7.c.b;
+                    i1 = api.Z7.BufferedChannel$c.b;
                     l2 = (long) i1;
                     l2 = l8 / l2;
                     l4 = (long) i1;
                     l4 = l8 % l4;
                     i4 = (int) l4;
-                    l5 = ((api.c8.C) o0).j;
+                    l5 = ((api.c8.ConcurrentLinkedList$C) o0).j;
                     i1 = Long.compare(l5, l2);
                     if (i1 == 0) { block = 8; continue; }
                 case 5:
@@ -1050,24 +1050,24 @@ public final class b {
                     o3 = o0;
                     l5 = l8;
                     o1 = ((api.Z7.b) o2).C0(o3, i4, l5, o7);
-                    o2 = api.Z7.c.h();
+                    o2 = api.Z7.BufferedChannel$c.h();
                     if (o1 != o2) { block = 11; continue; }
                 case 9:
-                    l1 = ((api.Z7.b) self).Q();
+                    l1 = ((api.Z7.b) self).getSendersCounter();
                     i1 = Long.compare(l8, l1);
                     if (i1 >= 0) { block = 1; continue; }
                 case 10:
-                    ((api.c8.e) o0).b();
+                    ((api.c8.ConcurrentLinkedList$e) o0).b();
                     block = 1; continue;
                 case 11:
-                    ((api.c8.e) o0).b();
-                    o2 = ((api.Z7.b) self).i;
+                    ((api.c8.ConcurrentLinkedList$e) o0).b();
+                    o2 = ((api.Z7.b) self).onUndeliveredElement;
                     if (o2 == null) { block = 1; continue; }
                 case 12:
                     i3 = 2;
                     i4 = 0;
                     o4 = null;
-                    o1 = api.c8.x.d(o2, o1, o4, i3, o4);
+                    o1 = api.c8.OnUndeliveredElement$x.d(o2, o1, o4, i3, o4);
                     if (o1 != null) { block = 14; continue; }
                 case 13:
                     block = 1; continue;
@@ -1078,14 +1078,14 @@ public final class b {
     }
 
     /** F0(LZ7/j;ILjava/lang/Object;JLjava/lang/Object;Z)I */
-    public static int F0(Object self, Object arg1, int arg2, Object arg3, long arg4, Object arg5, int arg6) throws Throwable {
+    public static int F0(Object self, Object segment, int index, Object element, long arg4, Object waiter, int closed) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null, oA4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA1 = 0, iA3 = 0, iA4 = 0, iA5 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.j) arg1).w(arg2);
+                    o0 = ((api.Z7.BufferedChannel$j) segment).w(index);
                     i1 = 4;
                     i2 = 0;
                     o2 = null;
@@ -1097,84 +1097,84 @@ public final class b {
                     o4 = null;
                     if (i0 == 0) { block = 5; continue; }
                 case 2:
-                    if (arg6 != 0) { block = 5; continue; }
+                    if (closed != 0) { block = 5; continue; }
                 case 3:
-                    o0 = api.Z7.c.d;
-                    i0 = ((api.Z7.j) arg1).r(arg2, o4, o0);
+                    o0 = api.Z7.BufferedChannel$c.d;
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o4, o0);
                     if (i0 == 0) { block = 0; continue; }
                 case 4:
                     return i3;
                 case 5:
-                    if (arg6 == 0) { block = 8; continue; }
+                    if (closed == 0) { block = 8; continue; }
                 case 6:
-                    o0 = api.Z7.c.j();
-                    i0 = ((api.Z7.j) arg1).r(arg2, o4, o0);
+                    o0 = api.Z7.BufferedChannel$c.j();
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o4, o0);
                     if (i0 == 0) { block = 0; continue; }
                 case 7:
-                    ((api.Z7.j) arg1).x(arg2, i2);
+                    ((api.Z7.BufferedChannel$j) segment).x(index, i2);
                     return i1;
                 case 8:
-                    if (arg5 != null) { block = 10; continue; }
+                    if (waiter != null) { block = 10; continue; }
                 case 9:
                     iA1 = 3;
                     return iA1;
                 case 10:
-                    i0 = ((api.Z7.j) arg1).r(arg2, o4, arg5);
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o4, waiter);
                     if (i0 == 0) { block = 0; continue; }
                 case 11:
                     iA1 = 2;
                     return iA1;
                 case 12:
-                    o4 = api.Z7.c.k();
+                    o4 = api.Z7.BufferedChannel$c.k();
                     if (o0 != o4) { block = 15; continue; }
                 case 13:
-                    o1 = api.Z7.c.d;
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, o1);
+                    o1 = api.Z7.BufferedChannel$c.d;
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o1);
                     if (i0 == 0) { block = 0; continue; }
                 case 14:
                     return i3;
                 case 15:
-                    oA4 = api.Z7.c.i();
+                    oA4 = api.Z7.BufferedChannel$c.i();
                     iA5 = 5;
                     if (o0 != oA4) { block = 17; continue; }
                 case 16:
-                    ((api.Z7.j) arg1).s(arg2);
+                    ((api.Z7.BufferedChannel$j) segment).s(index);
                     return iA5;
                 case 17:
-                    oA4 = api.Z7.c.o();
+                    oA4 = api.Z7.BufferedChannel$c.o();
                     if (o0 != oA4) { block = 19; continue; }
                 case 18:
-                    ((api.Z7.j) arg1).s(arg2);
+                    ((api.Z7.BufferedChannel$j) segment).s(index);
                     return iA5;
                 case 19:
-                    oA4 = api.Z7.c.z();
+                    oA4 = api.Z7.BufferedChannel$c.z();
                     if (o0 != oA4) { block = 21; continue; }
                 case 20:
-                    ((api.Z7.j) arg1).s(arg2);
+                    ((api.Z7.BufferedChannel$j) segment).s(index);
                     ((api.Z7.b) self).E();
                     return i1;
                 case 21:
-                    ((api.Z7.j) arg1).s(arg2);
-                    iA4 = (o0 instanceof api.Z7.v ? 1 : 0);
+                    ((api.Z7.BufferedChannel$j) segment).s(index);
+                    iA4 = (o0 instanceof api.Z7.BufferedChannel$v ? 1 : 0);
                     if (iA4 == 0) { block = 23; continue; }
                 case 22:
-                    o0 = bridge.Runtime.cast(o0, api.Z7.v.class);
-                    o0 = ((api.Z7.v) o0).a;
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$v.class);
+                    o0 = ((api.Z7.BufferedChannel$v) o0).a;
                 case 23:
-                    iA3 = ((api.Z7.b) self).y0(o0, arg3);
+                    iA3 = ((api.Z7.b) self).y0(o0, element);
                     if (iA3 == 0) { block = 25; continue; }
                 case 24:
-                    arg3 = api.Z7.c.f();
-                    ((api.Z7.j) arg1).A(arg2, arg3);
+                    element = api.Z7.BufferedChannel$c.f();
+                    ((api.Z7.BufferedChannel$j) segment).A(index, element);
                     ((api.Z7.b) self).l0();
                     block = 28; continue;
                 case 25:
-                    arg3 = api.Z7.c.i();
-                    arg3 = ((api.Z7.j) arg1).t(arg2, arg3);
-                    oA4 = api.Z7.c.i();
-                    if (arg3 == oA4) { block = 27; continue; }
+                    element = api.Z7.BufferedChannel$c.i();
+                    element = ((api.Z7.BufferedChannel$j) segment).t(index, element);
+                    oA4 = api.Z7.BufferedChannel$c.i();
+                    if (element == oA4) { block = 27; continue; }
                 case 26:
-                    ((api.Z7.j) arg1).x(arg2, i3);
+                    ((api.Z7.BufferedChannel$j) segment).x(index, i3);
                 case 27:
                     i2 = iA5;
                 case 28:
@@ -1192,21 +1192,21 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.Z7.b) self).b0();
+                    i0 = ((api.Z7.b) self).isRendezvousOrUnlimited();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
                     o0 = api.Z7.b.q;
                     o0 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o0 = bridge.Runtime.cast(o0, api.Z7.j.class);
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$j.class);
                 case 3:
                     o1 = api.Z7.b.m;
                     l7 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).getAndIncrement(self);
-                    i9 = api.Z7.c.b;
+                    i9 = api.Z7.BufferedChannel$c.b;
                     l1 = (long) i9;
                     l2 = l7 / l1;
-                    l4 = ((api.Z7.b) self).Q();
+                    l4 = ((api.Z7.b) self).getSendersCounter();
                     i1 = Long.compare(l4, l7);
                     i10 = 0;
                     o10 = null;
@@ -1214,11 +1214,11 @@ public final class b {
                     l12 = 0L;
                     if (i1 > 0) { block = 8; continue; }
                 case 4:
-                    l4 = ((api.c8.C) o0).j;
+                    l4 = ((api.c8.ConcurrentLinkedList$C) o0).j;
                     i1 = Long.compare(l4, l2);
                     if (i1 >= 0) { block = 7; continue; }
                 case 5:
-                    o1 = ((api.c8.e) o0).e();
+                    o1 = ((api.c8.ConcurrentLinkedList$e) o0).getNext();
                     if (o1 == null) { block = 7; continue; }
                 case 6:
                     ((api.Z7.b) self).g0(l2, o0);
@@ -1226,7 +1226,7 @@ public final class b {
                     api.Z7.b.T(self, l12, i11, o10);
                     return;
                 case 8:
-                    l4 = ((api.c8.C) o0).j;
+                    l4 = ((api.c8.ConcurrentLinkedList$C) o0).j;
                     i1 = Long.compare(l4, l2);
                     if (i1 == 0) { block = 12; continue; }
                 case 9:
@@ -1256,7 +1256,7 @@ public final class b {
     }
 
     /** G0(J)V */
-    public static void G0(Object self, long arg1) throws Throwable {
+    public static void G0(Object self, long value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0;
         long l3 = 0L, l5 = 0L;
@@ -1267,14 +1267,14 @@ public final class b {
                     o0 = api.Z7.b.l;
                 case 1:
                     l3 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).get(self);
-                    i1 = Long.compare(l3, arg1);
+                    i1 = Long.compare(l3, value);
                     if (i1 < 0) { block = 3; continue; }
                 case 2:
                     return;
                 case 3:
                     o1 = api.Z7.b.l;
                     o2 = self;
-                    l5 = arg1;
+                    l5 = value;
                     i1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).compareAndSet(o2, l3, l5);
                     if (i1 == 0) { block = 1; continue; }
                 case 4:
@@ -1284,7 +1284,7 @@ public final class b {
     }
 
     /** H(JLZ7/j;J)LZ7/j; */
-    public static Object H(Object self, long arg1, Object arg2, long arg3) throws Throwable {
+    public static Object H(Object self, long id, Object startFrom, long currentBufferEndCounter) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o10 = null, o11 = null;
         int i0 = 0, i2 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i12 = 0;
         long l0 = 0L, l2 = 0L, l4 = 0L, l8 = 0L, l9 = 0L, l11 = 0L, l13 = 0L;
@@ -1293,28 +1293,28 @@ public final class b {
             switch (block) {
                 case 0:
                     o6 = self;
-                    l0 = arg1;
+                    l0 = id;
                     o2 = api.Z7.b.q;
-                    o3 = api.Z7.c.y();
+                    o3 = api.Z7.BufferedChannel$c.y();
                     o3 = bridge.Runtime.cast(o3, api.kotlin.jvm.functions.Function2.class);
-                    o4 = arg2;
+                    o4 = startFrom;
                 case 1:
-                    o5 = api.c8.d.c(o4, l0, o3);
-                    i7 = api.c8.D.c(o5);
+                    o5 = api.c8.ConcurrentLinkedList$d.c(o4, l0, o3);
+                    i7 = api.c8.ConcurrentLinkedList$D.c(o5);
                     if (i7 != 0) { block = 12; continue; }
                 case 2:
-                    o7 = api.c8.D.b(o5);
+                    o7 = api.c8.ConcurrentLinkedList$D.b(o5);
                 case 3:
                     o8 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o2).get(self);
-                    o8 = bridge.Runtime.cast(o8, api.c8.C.class);
-                    l9 = ((api.c8.C) o8).j;
-                    l11 = ((api.c8.C) o7).j;
+                    o8 = bridge.Runtime.cast(o8, api.c8.ConcurrentLinkedList$C.class);
+                    l9 = ((api.c8.ConcurrentLinkedList$C) o8).j;
+                    l11 = ((api.c8.ConcurrentLinkedList$C) o7).j;
                     i9 = Long.compare(l9, l11);
                     if (i9 < 0) { block = 5; continue; }
                 case 4:
                     block = 12; continue;
                 case 5:
-                    i9 = ((api.c8.C) o7).q();
+                    i9 = ((api.c8.ConcurrentLinkedList$C) o7).q();
                     if (i9 != 0) { block = 7; continue; }
                 case 6:
                     block = 1; continue;
@@ -1322,19 +1322,19 @@ public final class b {
                     i9 = api.androidx.concurrent.futures.a.a(o2, self, o8, o7);
                     if (i9 == 0) { block = 10; continue; }
                 case 8:
-                    i2 = ((api.c8.C) o8).m();
+                    i2 = ((api.c8.ConcurrentLinkedList$C) o8).m();
                     if (i2 == 0) { block = 12; continue; }
                 case 9:
-                    ((api.c8.e) o8).k();
+                    ((api.c8.ConcurrentLinkedList$e) o8).k();
                     block = 12; continue;
                 case 10:
-                    i8 = ((api.c8.C) o7).m();
+                    i8 = ((api.c8.ConcurrentLinkedList$C) o7).m();
                     if (i8 == 0) { block = 3; continue; }
                 case 11:
-                    ((api.c8.e) o7).k();
+                    ((api.c8.ConcurrentLinkedList$e) o7).k();
                     block = 3; continue;
                 case 12:
-                    i2 = api.c8.D.c(o5);
+                    i2 = api.c8.ConcurrentLinkedList$D.c(o5);
                     i7 = 1;
                     l8 = 0L;
                     i10 = 0;
@@ -1342,21 +1342,21 @@ public final class b {
                     if (i2 == 0) { block = 14; continue; }
                 case 13:
                     ((api.Z7.b) self).E();
-                    ((api.Z7.b) self).g0(arg1, arg2);
+                    ((api.Z7.b) self).g0(id, startFrom);
                     api.Z7.b.T(self, l8, i7, o10);
                     block = 19; continue;
                 case 14:
-                    o2 = api.c8.D.b(o5);
+                    o2 = api.c8.ConcurrentLinkedList$D.b(o5);
                     o11 = o2;
-                    o11 = bridge.Runtime.cast(o11, api.Z7.j.class);
-                    l2 = ((api.c8.C) o11).j;
+                    o11 = bridge.Runtime.cast(o11, api.Z7.BufferedChannel$j.class);
+                    l2 = ((api.c8.ConcurrentLinkedList$C) o11).j;
                     i0 = Long.compare(l2, l0);
                     if (i0 <= 0) { block = 18; continue; }
                 case 15:
                     o0 = api.Z7.b.m;
                     l4 = 1L;
-                    l4 = arg3 + l4;
-                    i12 = api.Z7.c.b;
+                    l4 = currentBufferEndCounter + l4;
+                    i12 = api.Z7.BufferedChannel$c.b;
                     l13 = (long) i12;
                     l13 = l13 * l2;
                     o1 = self;
@@ -1365,10 +1365,10 @@ public final class b {
                     i0 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).compareAndSet(o1, l2, l4);
                     if (i0 == 0) { block = 17; continue; }
                 case 16:
-                    l0 = ((api.c8.C) o11).j;
+                    l0 = ((api.c8.ConcurrentLinkedList$C) o11).j;
                     l2 = (long) i12;
                     l0 = l0 * l2;
-                    l0 = l0 - arg3;
+                    l0 = l0 - currentBufferEndCounter;
                     ((api.Z7.b) self).S(l0);
                     block = 19; continue;
                 case 17:
@@ -1383,7 +1383,7 @@ public final class b {
     }
 
     /** H0(J)V */
-    public static void H0(Object self, long arg1) throws Throwable {
+    public static void H0(Object self, long value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i1 = 0, i5 = 0;
         long l1 = 0L, l3 = 0L, l5 = 0L;
@@ -1396,7 +1396,7 @@ public final class b {
                     l3 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).get(self);
                     l1 = 1152921504606846975L;
                     l1 = l1 & l3;
-                    i5 = Long.compare(l1, arg1);
+                    i5 = Long.compare(l1, value);
                     if (i5 < 0) { block = 3; continue; }
                 case 2:
                     return;
@@ -1404,7 +1404,7 @@ public final class b {
                     i5 = 60;
                     l5 = l3 >> i5;
                     i5 = (int) l5;
-                    l5 = api.Z7.c.b(l1, i5);
+                    l5 = api.Z7.BufferedChannel$c.b(l1, i5);
                     o1 = api.Z7.b.k;
                     o2 = self;
                     i1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).compareAndSet(o2, l3, l5);
@@ -1416,7 +1416,7 @@ public final class b {
     }
 
     /** I(JLZ7/j;)LZ7/j; */
-    public static Object I(Object self, long arg1, Object arg2) throws Throwable {
+    public static Object I(Object self, long id, Object startFrom) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
         long l2 = 0L, l3 = 0L, l4 = 0L, l5 = 0L, l7 = 0L;
@@ -1425,25 +1425,25 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = api.Z7.b.p;
-                    o1 = api.Z7.c.y();
+                    o1 = api.Z7.BufferedChannel$c.y();
                     o1 = bridge.Runtime.cast(o1, api.kotlin.jvm.functions.Function2.class);
                 case 1:
-                    o2 = api.c8.d.c(arg2, arg1, o1);
-                    i3 = api.c8.D.c(o2);
+                    o2 = api.c8.ConcurrentLinkedList$d.c(startFrom, id, o1);
+                    i3 = api.c8.ConcurrentLinkedList$D.c(o2);
                     if (i3 != 0) { block = 12; continue; }
                 case 2:
-                    o3 = api.c8.D.b(o2);
+                    o3 = api.c8.ConcurrentLinkedList$D.b(o2);
                 case 3:
                     o4 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o4 = bridge.Runtime.cast(o4, api.c8.C.class);
-                    l5 = ((api.c8.C) o4).j;
-                    l7 = ((api.c8.C) o3).j;
+                    o4 = bridge.Runtime.cast(o4, api.c8.ConcurrentLinkedList$C.class);
+                    l5 = ((api.c8.ConcurrentLinkedList$C) o4).j;
+                    l7 = ((api.c8.ConcurrentLinkedList$C) o3).j;
                     i5 = Long.compare(l5, l7);
                     if (i5 < 0) { block = 5; continue; }
                 case 4:
                     block = 12; continue;
                 case 5:
-                    i5 = ((api.c8.C) o3).q();
+                    i5 = ((api.c8.ConcurrentLinkedList$C) o3).q();
                     if (i5 != 0) { block = 7; continue; }
                 case 6:
                     block = 1; continue;
@@ -1451,93 +1451,93 @@ public final class b {
                     i5 = api.androidx.concurrent.futures.a.a(o0, self, o4, o3);
                     if (i5 == 0) { block = 10; continue; }
                 case 8:
-                    i0 = ((api.c8.C) o4).m();
+                    i0 = ((api.c8.ConcurrentLinkedList$C) o4).m();
                     if (i0 == 0) { block = 12; continue; }
                 case 9:
-                    ((api.c8.e) o4).k();
+                    ((api.c8.ConcurrentLinkedList$e) o4).k();
                     block = 12; continue;
                 case 10:
-                    i4 = ((api.c8.C) o3).m();
+                    i4 = ((api.c8.ConcurrentLinkedList$C) o3).m();
                     if (i4 == 0) { block = 3; continue; }
                 case 11:
-                    ((api.c8.e) o3).k();
+                    ((api.c8.ConcurrentLinkedList$e) o3).k();
                     block = 3; continue;
                 case 12:
-                    i0 = api.c8.D.c(o2);
+                    i0 = api.c8.ConcurrentLinkedList$D.c(o2);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 15; continue; }
                 case 13:
                     ((api.Z7.b) self).E();
-                    arg1 = ((api.c8.C) arg2).j;
-                    i0 = api.Z7.c.b;
+                    id = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
+                    i0 = api.Z7.BufferedChannel$c.b;
                     l2 = (long) i0;
-                    arg1 = arg1 * l2;
-                    l2 = ((api.Z7.b) self).Q();
-                    iA1 = Long.compare(arg1, l2);
+                    id = id * l2;
+                    l2 = ((api.Z7.b) self).getSendersCounter();
+                    iA1 = Long.compare(id, l2);
                     if (iA1 >= 0) { block = 29; continue; }
                 case 14:
-                    ((api.c8.e) arg2).b();
+                    ((api.c8.ConcurrentLinkedList$e) startFrom).b();
                     block = 29; continue;
                 case 15:
-                    arg2 = api.c8.D.b(o2);
-                    arg2 = bridge.Runtime.cast(arg2, api.Z7.j.class);
-                    i0 = ((api.Z7.b) self).b0();
+                    startFrom = api.c8.ConcurrentLinkedList$D.b(o2);
+                    startFrom = bridge.Runtime.cast(startFrom, api.Z7.BufferedChannel$j.class);
+                    i0 = ((api.Z7.b) self).isRendezvousOrUnlimited();
                     if (i0 != 0) { block = 25; continue; }
                 case 16:
-                    l2 = ((api.Z7.b) self).K();
-                    i0 = api.Z7.c.b;
+                    l2 = ((api.Z7.b) self).getBufferEndCounter();
+                    i0 = api.Z7.BufferedChannel$c.b;
                     l4 = (long) i0;
                     l2 = l2 / l4;
-                    i0 = Long.compare(arg1, l2);
+                    i0 = Long.compare(id, l2);
                     if (i0 > 0) { block = 25; continue; }
                 case 17:
                     o0 = api.Z7.b.q;
                 case 18:
                     o2 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o2 = bridge.Runtime.cast(o2, api.c8.C.class);
-                    l3 = ((api.c8.C) o2).j;
-                    l5 = ((api.c8.C) arg2).j;
+                    o2 = bridge.Runtime.cast(o2, api.c8.ConcurrentLinkedList$C.class);
+                    l3 = ((api.c8.ConcurrentLinkedList$C) o2).j;
+                    l5 = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
                     i3 = Long.compare(l3, l5);
                     if (i3 >= 0) { block = 25; continue; }
                 case 19:
-                    i3 = ((api.c8.C) arg2).q();
+                    i3 = ((api.c8.ConcurrentLinkedList$C) startFrom).q();
                     if (i3 == 0) { block = 25; continue; }
                 case 20:
-                    i3 = api.androidx.concurrent.futures.a.a(o0, self, o2, arg2);
+                    i3 = api.androidx.concurrent.futures.a.a(o0, self, o2, startFrom);
                     if (i3 == 0) { block = 23; continue; }
                 case 21:
-                    i0 = ((api.c8.C) o2).m();
+                    i0 = ((api.c8.ConcurrentLinkedList$C) o2).m();
                     if (i0 == 0) { block = 25; continue; }
                 case 22:
-                    ((api.c8.e) o2).k();
+                    ((api.c8.ConcurrentLinkedList$e) o2).k();
                     block = 25; continue;
                 case 23:
-                    i2 = ((api.c8.C) arg2).m();
+                    i2 = ((api.c8.ConcurrentLinkedList$C) startFrom).m();
                     if (i2 == 0) { block = 18; continue; }
                 case 24:
-                    ((api.c8.e) arg2).k();
+                    ((api.c8.ConcurrentLinkedList$e) startFrom).k();
                     block = 18; continue;
                 case 25:
-                    l2 = ((api.c8.C) arg2).j;
-                    iA1 = Long.compare(l2, arg1);
+                    l2 = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
+                    iA1 = Long.compare(l2, id);
                     if (iA1 <= 0) { block = 28; continue; }
                 case 26:
-                    iA1 = api.Z7.c.b;
+                    iA1 = api.Z7.BufferedChannel$c.b;
                     l4 = (long) iA1;
                     l2 = l2 * l4;
                     ((api.Z7.b) self).G0(l2);
-                    l2 = ((api.c8.C) arg2).j;
-                    arg1 = (long) iA1;
-                    l2 = l2 * arg1;
-                    arg1 = ((api.Z7.b) self).Q();
-                    iA1 = Long.compare(l2, arg1);
+                    l2 = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
+                    id = (long) iA1;
+                    l2 = l2 * id;
+                    id = ((api.Z7.b) self).getSendersCounter();
+                    iA1 = Long.compare(l2, id);
                     if (iA1 >= 0) { block = 29; continue; }
                 case 27:
-                    ((api.c8.e) arg2).b();
+                    ((api.c8.ConcurrentLinkedList$e) startFrom).b();
                     block = 29; continue;
                 case 28:
-                    o1 = arg2;
+                    o1 = startFrom;
                 case 29:
                     return o1;
             }
@@ -1545,7 +1545,7 @@ public final class b {
     }
 
     /** I0(J)V */
-    public static void I0(Object self, long arg1) throws Throwable {
+    public static void I0(Object self, long globalIndex) throws Throwable {
         Object o0 = null, o3 = null, o4 = null, o5 = null, o9 = null;
         int i0 = 0, i1 = 0, i7 = 0, i8 = 0, i10 = 0, iA1 = 0, iA2 = 0;
         long l0 = 0L, l1 = 0L, l3 = 0L, l5 = 0L, l7 = 0L, l11 = 0L;
@@ -1553,16 +1553,16 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.Z7.b) self).b0();
+                    i0 = ((api.Z7.b) self).isRendezvousOrUnlimited();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    l0 = ((api.Z7.b) self).K();
-                    i0 = Long.compare(l0, arg1);
+                    l0 = ((api.Z7.b) self).getBufferEndCounter();
+                    i0 = Long.compare(l0, globalIndex);
                     if (i0 <= 0) { block = 2; continue; }
                 case 3:
-                    iA1 = api.Z7.c.g();
+                    iA1 = api.Z7.BufferedChannel$c.g();
                     i0 = 0;
                     o0 = null;
                     iA2 = i0;
@@ -1570,14 +1570,14 @@ public final class b {
                     l1 = 4611686018427387903L;
                     if (iA2 >= iA1) { block = 9; continue; }
                 case 5:
-                    l3 = ((api.Z7.b) self).K();
+                    l3 = ((api.Z7.b) self).getBufferEndCounter();
                     o5 = api.Z7.b.n;
                     l5 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o5).get(self);
                     l1 = l1 & l5;
                     i1 = Long.compare(l3, l1);
                     if (i1 != 0) { block = 8; continue; }
                 case 6:
-                    l1 = ((api.Z7.b) self).K();
+                    l1 = ((api.Z7.b) self).getBufferEndCounter();
                     i1 = Long.compare(l3, l1);
                     if (i1 != 0) { block = 8; continue; }
                 case 7:
@@ -1589,15 +1589,15 @@ public final class b {
                     o9 = api.Z7.b.n;
                 case 10:
                     l5 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o9).get(self);
-                    arg1 = l5 & l1;
+                    globalIndex = l5 & l1;
                     i10 = 1;
-                    l7 = api.Z7.c.a(arg1, i10);
+                    l7 = api.Z7.BufferedChannel$c.a(globalIndex, i10);
                     o3 = o9;
                     o4 = self;
                     iA1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o3).compareAndSet(o4, l5, l7);
                     if (iA1 == 0) { block = 10; continue; }
                 case 11:
-                    arg1 = ((api.Z7.b) self).K();
+                    globalIndex = ((api.Z7.b) self).getBufferEndCounter();
                     o9 = api.Z7.b.n;
                     l5 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o9).get(self);
                     l3 = l5 & l1;
@@ -1612,16 +1612,16 @@ public final class b {
                 case 13:
                     i7 = i0;
                 case 14:
-                    i8 = Long.compare(arg1, l3);
+                    i8 = Long.compare(globalIndex, l3);
                     if (i8 != 0) { block = 18; continue; }
                 case 15:
-                    l11 = ((api.Z7.b) self).K();
-                    iA1 = Long.compare(arg1, l11);
+                    l11 = ((api.Z7.b) self).getBufferEndCounter();
+                    iA1 = Long.compare(globalIndex, l11);
                     if (iA1 != 0) { block = 18; continue; }
                 case 16:
                     l5 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o9).get(self);
-                    arg1 = l5 & l1;
-                    l7 = api.Z7.c.a(arg1, i0);
+                    globalIndex = l5 & l1;
+                    l7 = api.Z7.BufferedChannel$c.a(globalIndex, i0);
                     o3 = o9;
                     o4 = self;
                     iA1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o3).compareAndSet(o4, l5, l7);
@@ -1631,7 +1631,7 @@ public final class b {
                 case 18:
                     if (i7 != 0) { block = 11; continue; }
                 case 19:
-                    l7 = api.Z7.c.a(l3, i10);
+                    l7 = api.Z7.BufferedChannel$c.a(l3, i10);
                     o3 = o9;
                     o4 = self;
                     ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o3).compareAndSet(o4, l5, l7);
@@ -1641,7 +1641,7 @@ public final class b {
     }
 
     /** J(JLZ7/j;)LZ7/j; */
-    public static Object J(Object self, long arg1, Object arg2) throws Throwable {
+    public static Object J(Object self, long id, Object startFrom) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i3 = 0, i4 = 0, i5 = 0, iA1 = 0;
         long l2 = 0L, l4 = 0L, l5 = 0L, l7 = 0L;
@@ -1650,25 +1650,25 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = api.Z7.b.o;
-                    o1 = api.Z7.c.y();
+                    o1 = api.Z7.BufferedChannel$c.y();
                     o1 = bridge.Runtime.cast(o1, api.kotlin.jvm.functions.Function2.class);
                 case 1:
-                    o2 = api.c8.d.c(arg2, arg1, o1);
-                    i3 = api.c8.D.c(o2);
+                    o2 = api.c8.ConcurrentLinkedList$d.c(startFrom, id, o1);
+                    i3 = api.c8.ConcurrentLinkedList$D.c(o2);
                     if (i3 != 0) { block = 12; continue; }
                 case 2:
-                    o3 = api.c8.D.b(o2);
+                    o3 = api.c8.ConcurrentLinkedList$D.b(o2);
                 case 3:
                     o4 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o4 = bridge.Runtime.cast(o4, api.c8.C.class);
-                    l5 = ((api.c8.C) o4).j;
-                    l7 = ((api.c8.C) o3).j;
+                    o4 = bridge.Runtime.cast(o4, api.c8.ConcurrentLinkedList$C.class);
+                    l5 = ((api.c8.ConcurrentLinkedList$C) o4).j;
+                    l7 = ((api.c8.ConcurrentLinkedList$C) o3).j;
                     i5 = Long.compare(l5, l7);
                     if (i5 < 0) { block = 5; continue; }
                 case 4:
                     block = 12; continue;
                 case 5:
-                    i5 = ((api.c8.C) o3).q();
+                    i5 = ((api.c8.ConcurrentLinkedList$C) o3).q();
                     if (i5 != 0) { block = 7; continue; }
                 case 6:
                     block = 1; continue;
@@ -1676,56 +1676,56 @@ public final class b {
                     i5 = api.androidx.concurrent.futures.a.a(o0, self, o4, o3);
                     if (i5 == 0) { block = 10; continue; }
                 case 8:
-                    i0 = ((api.c8.C) o4).m();
+                    i0 = ((api.c8.ConcurrentLinkedList$C) o4).m();
                     if (i0 == 0) { block = 12; continue; }
                 case 9:
-                    ((api.c8.e) o4).k();
+                    ((api.c8.ConcurrentLinkedList$e) o4).k();
                     block = 12; continue;
                 case 10:
-                    i4 = ((api.c8.C) o3).m();
+                    i4 = ((api.c8.ConcurrentLinkedList$C) o3).m();
                     if (i4 == 0) { block = 3; continue; }
                 case 11:
-                    ((api.c8.e) o3).k();
+                    ((api.c8.ConcurrentLinkedList$e) o3).k();
                     block = 3; continue;
                 case 12:
-                    i0 = api.c8.D.c(o2);
+                    i0 = api.c8.ConcurrentLinkedList$D.c(o2);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 15; continue; }
                 case 13:
                     ((api.Z7.b) self).E();
-                    arg1 = ((api.c8.C) arg2).j;
-                    i0 = api.Z7.c.b;
+                    id = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
+                    i0 = api.Z7.BufferedChannel$c.b;
                     l2 = (long) i0;
-                    arg1 = arg1 * l2;
-                    l2 = ((api.Z7.b) self).O();
-                    iA1 = Long.compare(arg1, l2);
+                    id = id * l2;
+                    l2 = ((api.Z7.b) self).getReceiversCounter();
+                    iA1 = Long.compare(id, l2);
                     if (iA1 >= 0) { block = 19; continue; }
                 case 14:
-                    ((api.c8.e) arg2).b();
+                    ((api.c8.ConcurrentLinkedList$e) startFrom).b();
                     block = 19; continue;
                 case 15:
-                    arg2 = api.c8.D.b(o2);
-                    arg2 = bridge.Runtime.cast(arg2, api.Z7.j.class);
-                    l2 = ((api.c8.C) arg2).j;
-                    iA1 = Long.compare(l2, arg1);
+                    startFrom = api.c8.ConcurrentLinkedList$D.b(o2);
+                    startFrom = bridge.Runtime.cast(startFrom, api.Z7.BufferedChannel$j.class);
+                    l2 = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
+                    iA1 = Long.compare(l2, id);
                     if (iA1 <= 0) { block = 18; continue; }
                 case 16:
-                    iA1 = api.Z7.c.b;
+                    iA1 = api.Z7.BufferedChannel$c.b;
                     l4 = (long) iA1;
                     l2 = l2 * l4;
                     ((api.Z7.b) self).H0(l2);
-                    l2 = ((api.c8.C) arg2).j;
-                    arg1 = (long) iA1;
-                    l2 = l2 * arg1;
-                    arg1 = ((api.Z7.b) self).O();
-                    iA1 = Long.compare(l2, arg1);
+                    l2 = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
+                    id = (long) iA1;
+                    l2 = l2 * id;
+                    id = ((api.Z7.b) self).getReceiversCounter();
+                    iA1 = Long.compare(l2, id);
                     if (iA1 >= 0) { block = 19; continue; }
                 case 17:
-                    ((api.c8.e) arg2).b();
+                    ((api.c8.ConcurrentLinkedList$e) startFrom).b();
                     block = 19; continue;
                 case 18:
-                    o1 = arg2;
+                    o1 = startFrom;
                 case 19:
                     return o1;
             }
@@ -1733,7 +1733,7 @@ public final class b {
     }
 
     /** K()J */
-    public static long K(Object self) throws Throwable {
+    public static long getBufferEndCounter(Object self) throws Throwable {
         Object o0 = null;
         long l0 = 0L;
         o0 = api.Z7.b.m;
@@ -1742,7 +1742,7 @@ public final class b {
     }
 
     /** L()Ljava/lang/Throwable; */
-    public static Object L(Object self) throws Throwable {
+    public static Object getCloseCause(Object self) throws Throwable {
         Object o0 = null;
         o0 = api.Z7.b.r;
         o0 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
@@ -1751,18 +1751,18 @@ public final class b {
     }
 
     /** M()Ljava/lang/Throwable; */
-    public static Object M(Object self) throws Throwable {
+    public static Object getReceiveException(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.b) self).L();
+                    o0 = ((api.Z7.b) self).getCloseCause();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
-                    o0 = api.Z7.m.$allocate();
+                    o0 = api.Z7.Channel$m.$allocate();
                     o1 = "Channel was closed";
-                    ((api.Z7.m) o0).$init(o1);
+                    ((api.Z7.Channel$m) o0).$init(o1);
                 case 2:
                     return o0;
             }
@@ -1770,7 +1770,7 @@ public final class b {
     }
 
     /** O()J */
-    public static long O(Object self) throws Throwable {
+    public static long getReceiversCounter(Object self) throws Throwable {
         Object o0 = null;
         long l0 = 0L;
         o0 = api.Z7.b.l;
@@ -1779,18 +1779,18 @@ public final class b {
     }
 
     /** P()Ljava/lang/Throwable; */
-    public static Object P(Object self) throws Throwable {
+    public static Object getSendException(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.b) self).L();
+                    o0 = ((api.Z7.b) self).getCloseCause();
                     if (o0 != null) { block = 2; continue; }
                 case 1:
-                    o0 = api.Z7.n.$allocate();
+                    o0 = api.Z7.Channel$n.$allocate();
                     o1 = "Channel was closed";
-                    ((api.Z7.n) o0).$init(o1);
+                    ((api.Z7.Channel$n) o0).$init(o1);
                 case 2:
                     return o0;
             }
@@ -1798,7 +1798,7 @@ public final class b {
     }
 
     /** Q()J */
-    public static long Q(Object self) throws Throwable {
+    public static long getSendersCounter(Object self) throws Throwable {
         Object o0 = null;
         long l0 = 0L, l2 = 0L;
         o0 = api.Z7.b.k;
@@ -1819,9 +1819,9 @@ public final class b {
                 case 0:
                     o0 = api.Z7.b.p;
                     o1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o1 = bridge.Runtime.cast(o1, api.Z7.j.class);
-                    l4 = ((api.Z7.b) self).O();
-                    l2 = ((api.Z7.b) self).Q();
+                    o1 = bridge.Runtime.cast(o1, api.Z7.BufferedChannel$j.class);
+                    l4 = ((api.Z7.b) self).getReceiversCounter();
+                    l2 = ((api.Z7.b) self).getSendersCounter();
                     i2 = Long.compare(l2, l4);
                     i3 = 0;
                     o3 = null;
@@ -1829,10 +1829,10 @@ public final class b {
                 case 1:
                     return i3;
                 case 2:
-                    i2 = api.Z7.c.b;
+                    i2 = api.Z7.BufferedChannel$c.b;
                     l6 = (long) i2;
                     l6 = l4 / l6;
-                    l8 = ((api.c8.C) o1).j;
+                    l8 = ((api.c8.ConcurrentLinkedList$C) o1).j;
                     i8 = Long.compare(l8, l6);
                     if (i8 == 0) { block = 6; continue; }
                 case 3:
@@ -1840,14 +1840,14 @@ public final class b {
                     if (o1 != null) { block = 6; continue; }
                 case 4:
                     o0 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o0 = bridge.Runtime.cast(o0, api.Z7.j.class);
-                    l0 = ((api.c8.C) o0).j;
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$j.class);
+                    l0 = ((api.c8.ConcurrentLinkedList$C) o0).j;
                     i0 = Long.compare(l0, l6);
                     if (i0 >= 0) { block = 0; continue; }
                 case 5:
                     return i3;
                 case 6:
-                    ((api.c8.e) o1).b();
+                    ((api.c8.ConcurrentLinkedList$e) o1).b();
                     l2 = (long) i2;
                     l2 = l4 % l2;
                     i0 = (int) l2;
@@ -1868,7 +1868,7 @@ public final class b {
     }
 
     /** S(J)V */
-    public static void S(Object self, long arg1) throws Throwable {
+    public static void S(Object self, long nAttempts) throws Throwable {
         Object o0 = null, oA1 = null;
         int iA1 = 0;
         long l0 = 0L, l2 = 0L;
@@ -1877,17 +1877,17 @@ public final class b {
             switch (block) {
                 case 0:
                     o0 = api.Z7.b.n;
-                    arg1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).addAndGet(self, arg1);
+                    nAttempts = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).addAndGet(self, nAttempts);
                     l0 = 4611686018427387904L;
-                    arg1 = arg1 & l0;
+                    nAttempts = nAttempts & l0;
                     l2 = 0L;
-                    iA1 = Long.compare(arg1, l2);
+                    iA1 = Long.compare(nAttempts, l2);
                     if (iA1 == 0) { block = 3; continue; }
                 case 1:
                     oA1 = api.Z7.b.n;
-                    arg1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) oA1).get(self);
-                    arg1 = arg1 & l0;
-                    iA1 = Long.compare(arg1, l2);
+                    nAttempts = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) oA1).get(self);
+                    nAttempts = nAttempts & l0;
+                    iA1 = Long.compare(nAttempts, l2);
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     block = 1; continue;
@@ -1910,10 +1910,10 @@ public final class b {
                     o1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
                     if (o1 != null) { block = 3; continue; }
                 case 2:
-                    o2 = api.Z7.c.d();
+                    o2 = api.Z7.BufferedChannel$c.d();
                     block = 4; continue;
                 case 3:
-                    o2 = api.Z7.c.e();
+                    o2 = api.Z7.BufferedChannel$c.e();
                 case 4:
                     i2 = api.androidx.concurrent.futures.a.a(o0, self, o1, o2);
                     if (i2 == 0) { block = 1; continue; }
@@ -1923,10 +1923,10 @@ public final class b {
                     return;
                 case 7:
                     i0 = 1;
-                    o0 = api.kotlin.jvm.internal.L.f(o1, i0);
+                    o0 = api.kotlin.jvm.internal.TypeIntrinsics.f(o1, i0);
                     o0 = bridge.Runtime.cast(o0, api.kotlin.jvm.functions.Function1.class);
                     o1 = bridge.Runtime.cast(o1, api.kotlin.jvm.functions.Function1.class);
-                    o0 = ((api.Z7.b) self).L();
+                    o0 = ((api.Z7.b) self).getCloseCause();
                     ((api.kotlin.jvm.functions.Function1) o1).invoke(o0);
                     return;
             }
@@ -1934,7 +1934,7 @@ public final class b {
     }
 
     /** V(LZ7/j;IJ)Z */
-    public static int V(Object self, Object arg1, int arg2, long arg3) throws Throwable {
+    public static int V(Object self, Object segment, int index, long globalIndex) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         long l2 = 0L;
@@ -1942,62 +1942,62 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.j) arg1).w(arg2);
+                    o0 = ((api.Z7.BufferedChannel$j) segment).w(index);
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 20; continue; }
                 case 1:
-                    o2 = api.Z7.c.k();
+                    o2 = api.Z7.BufferedChannel$c.k();
                     if (o0 != o2) { block = 3; continue; }
                 case 2:
                     block = 20; continue;
                 case 3:
-                    arg1 = api.Z7.c.d;
-                    arg2 = 1;
-                    if (o0 != arg1) { block = 5; continue; }
+                    segment = api.Z7.BufferedChannel$c.d;
+                    index = 1;
+                    if (o0 != segment) { block = 5; continue; }
                 case 4:
-                    return arg2;
+                    return index;
                 case 5:
-                    arg1 = api.Z7.c.j();
-                    if (o0 != arg1) { block = 7; continue; }
+                    segment = api.Z7.BufferedChannel$c.j();
+                    if (o0 != segment) { block = 7; continue; }
                 case 6:
                     return i1;
                 case 7:
-                    arg1 = api.Z7.c.z();
-                    if (o0 != arg1) { block = 9; continue; }
+                    segment = api.Z7.BufferedChannel$c.z();
+                    if (o0 != segment) { block = 9; continue; }
                 case 8:
                     return i1;
                 case 9:
-                    arg1 = api.Z7.c.f();
-                    if (o0 != arg1) { block = 11; continue; }
+                    segment = api.Z7.BufferedChannel$c.f();
+                    if (o0 != segment) { block = 11; continue; }
                 case 10:
                     return i1;
                 case 11:
-                    arg1 = api.Z7.c.o();
-                    if (o0 != arg1) { block = 13; continue; }
+                    segment = api.Z7.BufferedChannel$c.o();
+                    if (o0 != segment) { block = 13; continue; }
                 case 12:
                     return i1;
                 case 13:
-                    arg1 = api.Z7.c.p();
-                    if (o0 != arg1) { block = 15; continue; }
+                    segment = api.Z7.BufferedChannel$c.p();
+                    if (o0 != segment) { block = 15; continue; }
                 case 14:
-                    return arg2;
+                    return index;
                 case 15:
-                    arg1 = api.Z7.c.q();
-                    if (o0 != arg1) { block = 17; continue; }
+                    segment = api.Z7.BufferedChannel$c.q();
+                    if (o0 != segment) { block = 17; continue; }
                 case 16:
                     return i1;
                 case 17:
-                    l2 = ((api.Z7.b) self).O();
-                    iA1 = Long.compare(arg3, l2);
+                    l2 = ((api.Z7.b) self).getReceiversCounter();
+                    iA1 = Long.compare(globalIndex, l2);
                     if (iA1 != 0) { block = 19; continue; }
                 case 18:
-                    i1 = arg2;
+                    i1 = index;
                 case 19:
                     return i1;
                 case 20:
-                    o2 = api.Z7.c.o();
-                    i0 = ((api.Z7.j) arg1).r(arg2, o0, o2);
+                    o2 = api.Z7.BufferedChannel$c.o();
+                    i0 = ((api.Z7.BufferedChannel$j) segment).r(index, o0, o2);
                     if (i0 == 0) { block = 0; continue; }
                 case 21:
                     ((api.Z7.b) self).G();
@@ -2007,7 +2007,7 @@ public final class b {
     }
 
     /** W(JZ)Z */
-    public static int W(Object self, long arg1, int arg2) throws Throwable {
+    public static int W(Object self, long sendersAndCloseStatusCur, int isClosedForReceive) throws Throwable {
         Object o1 = null, oA1 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         long l0 = 0L, l4 = 0L;
@@ -2016,7 +2016,7 @@ public final class b {
             switch (block) {
                 case 0:
                     i0 = 60;
-                    l0 = arg1 >> i0;
+                    l0 = sendersAndCloseStatusCur >> i0;
                     i0 = (int) l0;
                     i1 = 0;
                     o1 = null;
@@ -2029,11 +2029,11 @@ public final class b {
                     l4 = 1152921504606846975L;
                     if (i0 == i3) { block = 7; continue; }
                 case 3:
-                    arg2 = 3;
-                    if (i0 != arg2) { block = 6; continue; }
+                    isClosedForReceive = 3;
+                    if (i0 != isClosedForReceive) { block = 6; continue; }
                 case 4:
-                    arg1 = arg1 & l4;
-                    ((api.Z7.b) self).C(arg1);
+                    sendersAndCloseStatusCur = sendersAndCloseStatusCur & l4;
+                    ((api.Z7.b) self).C(sendersAndCloseStatusCur);
                 case 5:
                     i1 = i2;
                     block = 10; continue;
@@ -2049,9 +2049,9 @@ public final class b {
                     ((api.java.lang.IllegalStateException) oA2).$init(oA1);
                     throw (Throwable) oA2;
                 case 7:
-                    arg1 = arg1 & l4;
-                    ((api.Z7.b) self).D(arg1);
-                    if (arg2 == 0) { block = 5; continue; }
+                    sendersAndCloseStatusCur = sendersAndCloseStatusCur & l4;
+                    ((api.Z7.b) self).D(sendersAndCloseStatusCur);
+                    if (isClosedForReceive == 0) { block = 5; continue; }
                 case 8:
                     iA1 = ((api.Z7.b) self).R();
                     if (iA1 != 0) { block = 10; continue; }
@@ -2064,18 +2064,18 @@ public final class b {
     }
 
     /** X()Z */
-    public static int X(Object self) throws Throwable {
+    public static int isClosedForReceive(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         long l0 = 0L;
         o0 = api.Z7.b.k;
         l0 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).get(self);
-        i0 = ((api.Z7.b) self).Y(l0);
+        i0 = ((api.Z7.b) self).isClosedForReceive0(l0);
         return i0;
     }
 
     /** Y(J)Z */
-    public static int Y(Object self, long arg1) throws Throwable {
+    public static int isClosedForReceive0(Object self, long arg1) throws Throwable {
         int i0 = 0, iA1 = 0;
         i0 = 1;
         iA1 = ((api.Z7.b) self).W(arg1, i0);
@@ -2083,7 +2083,7 @@ public final class b {
     }
 
     /** Z(J)Z */
-    public static int Z(Object self, long arg1) throws Throwable {
+    public static int isClosedForSend0(Object self, long arg1) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         i0 = 0;
@@ -2105,12 +2105,12 @@ public final class b {
                     l0 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).get(self);
                     o2 = api.Z7.b.k;
                     l2 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o2).get(self);
-                    i4 = ((api.Z7.b) self).Y(l2);
+                    i4 = ((api.Z7.b) self).isClosedForReceive0(l2);
                     if (i4 == 0) { block = 2; continue; }
                 case 1:
-                    o0 = api.Z7.h.b;
-                    o1 = ((api.Z7.b) self).L();
-                    o0 = ((api.Z7.h$b) o0).a(o1);
+                    o0 = api.Z7.Channel$h.b;
+                    o1 = ((api.Z7.b) self).getCloseCause();
+                    o0 = ((api.Z7.Channel$b) o0).a(o1);
                     return o0;
                 case 2:
                     l4 = 1152921504606846975L;
@@ -2118,32 +2118,32 @@ public final class b {
                     i0 = Long.compare(l0, l2);
                     if (i0 < 0) { block = 4; continue; }
                 case 3:
-                    o0 = api.Z7.h.b;
-                    o0 = ((api.Z7.h$b) o0).b();
+                    o0 = api.Z7.Channel$h.b;
+                    o0 = ((api.Z7.Channel$b) o0).b();
                     return o0;
                 case 4:
-                    o0 = api.Z7.c.i();
+                    o0 = api.Z7.BufferedChannel$c.i();
                     o1 = api.Z7.b.h();
                     o1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o1).get(self);
-                    o1 = bridge.Runtime.cast(o1, api.Z7.j.class);
+                    o1 = bridge.Runtime.cast(o1, api.Z7.BufferedChannel$j.class);
                 case 5:
-                    i2 = ((api.Z7.b) self).X();
+                    i2 = ((api.Z7.b) self).isClosedForReceive();
                     if (i2 == 0) { block = 7; continue; }
                 case 6:
-                    o0 = api.Z7.h.b;
-                    o1 = ((api.Z7.b) self).L();
-                    o0 = ((api.Z7.h$b) o0).a(o1);
+                    o0 = api.Z7.Channel$h.b;
+                    o1 = ((api.Z7.b) self).getCloseCause();
+                    o0 = ((api.Z7.Channel$b) o0).a(o1);
                     block = 25; continue;
                 case 7:
                     o2 = api.Z7.b.j();
                     l7 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o2).getAndIncrement(self);
-                    i2 = api.Z7.c.b;
+                    i2 = api.Z7.BufferedChannel$c.b;
                     l3 = (long) i2;
                     l3 = l7 / l3;
                     l5 = (long) i2;
                     l5 = l7 % l5;
                     i9 = (int) l5;
-                    l5 = ((api.c8.C) o1).j;
+                    l5 = ((api.c8.ConcurrentLinkedList$C) o1).j;
                     i2 = Long.compare(l5, l3);
                     if (i2 == 0) { block = 11; continue; }
                 case 8:
@@ -2163,13 +2163,13 @@ public final class b {
                     l4 = l7;
                     o6 = o0;
                     o1 = api.Z7.b.v(o1, o2, i3, l4, o6);
-                    o2 = api.Z7.c.r();
+                    o2 = api.Z7.BufferedChannel$c.r();
                     if (o1 != o2) { block = 19; continue; }
                 case 13:
-                    i1 = (o0 instanceof api.X7.M0 ? 1 : 0);
+                    i1 = (o0 instanceof api.X7.Waiter ? 1 : 0);
                     if (i1 == 0) { block = 15; continue; }
                 case 14:
-                    o0 = bridge.Runtime.cast(o0, api.X7.M0.class);
+                    o0 = bridge.Runtime.cast(o0, api.X7.Waiter.class);
                     block = 16; continue;
                 case 15:
                     i0 = 0;
@@ -2180,29 +2180,29 @@ public final class b {
                     api.Z7.b.s(self, o0, o10, i9);
                 case 18:
                     ((api.Z7.b) self).I0(l7);
-                    ((api.c8.C) o10).p();
-                    o0 = api.Z7.h.b;
-                    o0 = ((api.Z7.h$b) o0).b();
+                    ((api.c8.ConcurrentLinkedList$C) o10).p();
+                    o0 = api.Z7.Channel$h.b;
+                    o0 = ((api.Z7.Channel$b) o0).b();
                     block = 25; continue;
                 case 19:
-                    o2 = api.Z7.c.h();
+                    o2 = api.Z7.BufferedChannel$c.h();
                     if (o1 != o2) { block = 23; continue; }
                 case 20:
-                    l1 = ((api.Z7.b) self).Q();
+                    l1 = ((api.Z7.b) self).getSendersCounter();
                     i1 = Long.compare(l7, l1);
                     if (i1 >= 0) { block = 22; continue; }
                 case 21:
-                    ((api.c8.e) o10).b();
+                    ((api.c8.ConcurrentLinkedList$e) o10).b();
                 case 22:
                     o1 = o10;
                     block = 5; continue;
                 case 23:
-                    o0 = api.Z7.c.s();
+                    o0 = api.Z7.BufferedChannel$c.s();
                     if (o1 == o0) { block = 26; continue; }
                 case 24:
-                    ((api.c8.e) o10).b();
-                    o0 = api.Z7.h.b;
-                    o0 = ((api.Z7.h$b) o0).c(o1);
+                    ((api.c8.ConcurrentLinkedList$e) o10).b();
+                    o0 = api.Z7.Channel$h.b;
+                    o0 = ((api.Z7.Channel$b) o0).c(o1);
                 case 25:
                     return o0;
                 case 26:
@@ -2216,7 +2216,7 @@ public final class b {
     }
 
     /** a0()Z */
-    public static int a0(Object self) throws Throwable {
+    public static int isConflatedDropOldest(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         i0 = 0;
@@ -2225,7 +2225,7 @@ public final class b {
     }
 
     /** b0()Z */
-    public static int b0(Object self) throws Throwable {
+    public static int isRendezvousOrUnlimited(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0, i2 = 0;
         long l0 = 0L, l2 = 0L;
@@ -2233,7 +2233,7 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    l0 = ((api.Z7.b) self).K();
+                    l0 = ((api.Z7.b) self).getBufferEndCounter();
                     l2 = 0L;
                     i2 = Long.compare(l0, l2);
                     if (i2 == 0) { block = 4; continue; }
@@ -2256,7 +2256,7 @@ public final class b {
     }
 
     /** c0(LZ7/j;)J */
-    public static long c0(Object self, Object arg1) throws Throwable {
+    public static long c0(Object self, Object lastSegment) throws Throwable {
         Object o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i3 = 0, i5 = 0;
         long l1 = 0L, l3 = 0L, l5 = 0L;
@@ -2264,50 +2264,50 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = api.Z7.c.b;
+                    i0 = api.Z7.BufferedChannel$c.b;
                     i0 = i0 + -1;
                 case 1:
                     l1 = -1L;
                     i3 = -1;
                     if (i3 >= i0) { block = 12; continue; }
                 case 2:
-                    l3 = ((api.c8.C) arg1).j;
-                    i5 = api.Z7.c.b;
+                    l3 = ((api.c8.ConcurrentLinkedList$C) lastSegment).j;
+                    i5 = api.Z7.BufferedChannel$c.b;
                     l5 = (long) i5;
                     l3 = l3 * l5;
                     l5 = (long) i0;
                     l3 = l3 + l5;
-                    l5 = ((api.Z7.b) self).O();
+                    l5 = ((api.Z7.b) self).getReceiversCounter();
                     i5 = Long.compare(l3, l5);
                     if (i5 >= 0) { block = 4; continue; }
                 case 3:
                     return l1;
                 case 4:
-                    o1 = ((api.Z7.j) arg1).w(i0);
+                    o1 = ((api.Z7.BufferedChannel$j) lastSegment).w(i0);
                     if (o1 == null) { block = 9; continue; }
                 case 5:
-                    o2 = api.Z7.c.k();
+                    o2 = api.Z7.BufferedChannel$c.k();
                     if (o1 != o2) { block = 7; continue; }
                 case 6:
                     block = 9; continue;
                 case 7:
-                    o2 = api.Z7.c.d;
+                    o2 = api.Z7.BufferedChannel$c.d;
                     if (o1 != o2) { block = 11; continue; }
                 case 8:
                     return l3;
                 case 9:
-                    o2 = api.Z7.c.z();
-                    i1 = ((api.Z7.j) arg1).r(i0, o1, o2);
+                    o2 = api.Z7.BufferedChannel$c.z();
+                    i1 = ((api.Z7.BufferedChannel$j) lastSegment).r(i0, o1, o2);
                     if (i1 == 0) { block = 4; continue; }
                 case 10:
-                    ((api.c8.C) arg1).p();
+                    ((api.c8.ConcurrentLinkedList$C) lastSegment).p();
                 case 11:
                     i0 = i0 + -1;
                     block = 1; continue;
                 case 12:
-                    arg1 = ((api.c8.e) arg1).g();
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.j.class);
-                    if (arg1 != null) { block = 0; continue; }
+                    lastSegment = ((api.c8.ConcurrentLinkedList$e) lastSegment).getPrev();
+                    lastSegment = bridge.Runtime.cast(lastSegment, api.Z7.BufferedChannel$j.class);
+                    if (lastSegment != null) { block = 0; continue; }
                 case 13:
                     return l1;
             }
@@ -2340,7 +2340,7 @@ public final class b {
                     l0 = 1152921504606846975L;
                     l0 = l0 & l2;
                     i4 = 1;
-                    l4 = api.Z7.c.b(l0, i4);
+                    l4 = api.Z7.BufferedChannel$c.b(l0, i4);
                     o0 = o6;
                     o1 = self;
                     i0 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).compareAndSet(o1, l2, l4);
@@ -2352,12 +2352,12 @@ public final class b {
     }
 
     /** e(Ljava/lang/Throwable;)Z */
-    public static int e(Object self, Object arg1) throws Throwable {
+    public static int e(Object self, Object cause) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         i0 = 0;
         o0 = null;
-        iA1 = ((api.Z7.b) self).B(arg1, i0);
+        iA1 = ((api.Z7.b) self).B(cause, i0);
         return iA1;
     }
 
@@ -2376,7 +2376,7 @@ public final class b {
                     l0 = 1152921504606846975L;
                     l0 = l0 & l2;
                     i4 = 3;
-                    l4 = api.Z7.c.b(l0, i4);
+                    l4 = api.Z7.BufferedChannel$c.b(l0, i4);
                     o0 = o6;
                     o1 = self;
                     i0 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).compareAndSet(o1, l2, l4);
@@ -2412,14 +2412,14 @@ public final class b {
                 case 4:
                     l0 = l2 & l4;
                     i4 = 3;
-                    l0 = api.Z7.c.b(l0, i4);
+                    l0 = api.Z7.BufferedChannel$c.b(l0, i4);
                 case 5:
                     l4 = l0;
                     block = 7; continue;
                 case 6:
                     l0 = l2 & l4;
                     i4 = 2;
-                    l0 = api.Z7.c.b(l0, i4);
+                    l0 = api.Z7.BufferedChannel$c.b(l0, i4);
                     block = 5; continue;
                 case 7:
                     o0 = o6;
@@ -2439,7 +2439,7 @@ public final class b {
     }
 
     /** g0(JLZ7/j;)V */
-    public static void g0(Object self, long arg1, Object arg2) throws Throwable {
+    public static void g0(Object self, long id, Object startFrom) throws Throwable {
         Object o0 = null, oA1 = null, oA2 = null;
         int i0 = 0, iA1 = 0, iA2 = 0;
         long l0 = 0L, l2 = 0L;
@@ -2447,61 +2447,61 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    l0 = ((api.c8.C) arg2).j;
-                    i0 = Long.compare(l0, arg1);
+                    l0 = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
+                    i0 = Long.compare(l0, id);
                     if (i0 >= 0) { block = 4; continue; }
                 case 1:
-                    o0 = ((api.c8.e) arg2).e();
-                    o0 = bridge.Runtime.cast(o0, api.Z7.j.class);
+                    o0 = ((api.c8.ConcurrentLinkedList$e) startFrom).getNext();
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$j.class);
                     if (o0 != null) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg2 = o0;
+                    startFrom = o0;
                     block = 0; continue;
                 case 4:
-                    iA1 = ((api.c8.C) arg2).h();
+                    iA1 = ((api.c8.ConcurrentLinkedList$C) startFrom).isRemoved();
                     if (iA1 == 0) { block = 8; continue; }
                 case 5:
-                    oA1 = ((api.c8.e) arg2).e();
-                    oA1 = bridge.Runtime.cast(oA1, api.Z7.j.class);
+                    oA1 = ((api.c8.ConcurrentLinkedList$e) startFrom).getNext();
+                    oA1 = bridge.Runtime.cast(oA1, api.Z7.BufferedChannel$j.class);
                     if (oA1 != null) { block = 7; continue; }
                 case 6:
                     block = 8; continue;
                 case 7:
-                    arg2 = oA1;
+                    startFrom = oA1;
                     block = 4; continue;
                 case 8:
                     oA1 = api.Z7.b.q;
                 case 9:
                     oA2 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) oA1).get(self);
-                    oA2 = bridge.Runtime.cast(oA2, api.c8.C.class);
-                    l0 = ((api.c8.C) oA2).j;
-                    l2 = ((api.c8.C) arg2).j;
+                    oA2 = bridge.Runtime.cast(oA2, api.c8.ConcurrentLinkedList$C.class);
+                    l0 = ((api.c8.ConcurrentLinkedList$C) oA2).j;
+                    l2 = ((api.c8.ConcurrentLinkedList$C) startFrom).j;
                     i0 = Long.compare(l0, l2);
                     if (i0 < 0) { block = 11; continue; }
                 case 10:
                     block = 16; continue;
                 case 11:
-                    i0 = ((api.c8.C) arg2).q();
+                    i0 = ((api.c8.ConcurrentLinkedList$C) startFrom).q();
                     if (i0 != 0) { block = 13; continue; }
                 case 12:
                     block = 4; continue;
                 case 13:
-                    i0 = api.androidx.concurrent.futures.a.a(oA1, self, oA2, arg2);
+                    i0 = api.androidx.concurrent.futures.a.a(oA1, self, oA2, startFrom);
                     if (i0 == 0) { block = 17; continue; }
                 case 14:
-                    iA1 = ((api.c8.C) oA2).m();
+                    iA1 = ((api.c8.ConcurrentLinkedList$C) oA2).m();
                     if (iA1 == 0) { block = 16; continue; }
                 case 15:
-                    ((api.c8.e) oA2).k();
+                    ((api.c8.ConcurrentLinkedList$e) oA2).k();
                 case 16:
                     return;
                 case 17:
-                    iA2 = ((api.c8.C) arg2).m();
+                    iA2 = ((api.c8.ConcurrentLinkedList$C) startFrom).m();
                     if (iA2 == 0) { block = 9; continue; }
                 case 18:
-                    ((api.c8.e) arg2).k();
+                    ((api.c8.ConcurrentLinkedList$e) startFrom).k();
                     block = 9; continue;
             }
         }
@@ -2513,29 +2513,29 @@ public final class b {
     }
 
     /** i(Ljava/util/concurrent/CancellationException;)V */
-    public static void i(Object self, Object arg1) throws Throwable {
-        ((api.Z7.b) self).y(arg1);
+    public static void i(Object self, Object cause) throws Throwable {
+        ((api.Z7.b) self).y(cause);
         return;
     }
 
     /** i0(LX7/l;)V */
-    public static void i0(Object self, Object arg1) throws Throwable {
+    public static void i0(Object self, Object cont) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = api.m6.o.e;
-        o0 = api.Z7.h.b;
-        o1 = ((api.Z7.b) self).L();
-        o0 = ((api.Z7.h$b) o0).a(o1);
-        o0 = api.Z7.h.b(o0);
-        o0 = api.m6.o.a(o0);
-        ((api.r6.d) arg1).resumeWith(o0);
+        o0 = api.m6.Result$o.e;
+        o0 = api.Z7.Channel$h.b;
+        o1 = ((api.Z7.b) self).getCloseCause();
+        o0 = ((api.Z7.Channel$b) o0).a(o1);
+        o0 = api.Z7.Channel$h.b(o0);
+        o0 = api.m6.Result$o.a(o0);
+        ((api.r6.Continuation$d) cont).resumeWith(o0);
         return;
     }
 
     /** iterator()LZ7/f; */
     public static Object iterator(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.Z7.b$a.$allocate();
-        ((api.Z7.b$a) o0).$init(self);
+        o0 = api.Z7.BufferedChannel$a$b$a.$allocate();
+        ((api.Z7.BufferedChannel$a$b$a) o0).$init(self);
         return o0;
     }
 
@@ -2547,46 +2547,46 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.X7.m.$allocate();
+                    o0 = api.X7.CancellableContinuationImpl$m.$allocate();
                     o1 = api.s6.b.c(arg2);
                     i2 = 1;
-                    ((api.X7.m) o0).$init(o1, i2);
-                    ((api.X7.m) o0).z();
-                    o1 = ((api.Z7.b) self).i;
+                    ((api.X7.CancellableContinuationImpl$m) o0).$init(o1, i2);
+                    ((api.X7.CancellableContinuationImpl$m) o0).z();
+                    o1 = ((api.Z7.b) self).onUndeliveredElement;
                     if (o1 == null) { block = 3; continue; }
                 case 1:
                     i2 = 2;
                     i3 = 0;
                     o3 = null;
-                    arg1 = api.c8.x.d(o1, arg1, o3, i2, o3);
+                    arg1 = api.c8.OnUndeliveredElement$x.d(o1, arg1, o3, i2, o3);
                     if (arg1 == null) { block = 3; continue; }
                 case 2:
-                    o1 = ((api.Z7.b) self).P();
-                    api.m6.a.a(arg1, o1);
-                    o1 = api.m6.o.e;
-                    arg1 = api.m6.p.a(arg1);
-                    arg1 = api.m6.o.a(arg1);
-                    ((api.r6.d) o0).resumeWith(arg1);
+                    o1 = ((api.Z7.b) self).getSendException();
+                    api.m6.Exceptions$a.a(arg1, o1);
+                    o1 = api.m6.Result$o.e;
+                    arg1 = api.m6.Result$p.a(arg1);
+                    arg1 = api.m6.Result$o.a(arg1);
+                    ((api.r6.Continuation$d) o0).resumeWith(arg1);
                     block = 4; continue;
                 case 3:
-                    arg1 = ((api.Z7.b) self).P();
-                    o1 = api.m6.o.e;
-                    arg1 = api.m6.p.a(arg1);
-                    arg1 = api.m6.o.a(arg1);
-                    ((api.r6.d) o0).resumeWith(arg1);
+                    arg1 = ((api.Z7.b) self).getSendException();
+                    o1 = api.m6.Result$o.e;
+                    arg1 = api.m6.Result$p.a(arg1);
+                    arg1 = api.m6.Result$o.a(arg1);
+                    ((api.r6.Continuation$d) o0).resumeWith(arg1);
                 case 4:
-                    arg1 = ((api.X7.m) o0).w();
+                    arg1 = ((api.X7.CancellableContinuationImpl$m) o0).w();
                     o0 = api.s6.b.d();
                     if (arg1 != o0) { block = 6; continue; }
                 case 5:
-                    api.t6.h.c(arg2);
+                    api.t6.DebugProbes.c(arg2);
                 case 6:
                     arg2 = api.s6.b.d();
                     if (arg1 != arg2) { block = 8; continue; }
                 case 7:
                     return arg1;
                 case 8:
-                    arg1 = api.m6.E.a;
+                    arg1 = api.m6.Unit.a;
                     return arg1;
             }
         }
@@ -2609,20 +2609,20 @@ public final class b {
                     return;
                 case 2:
                     o1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o2 = api.Z7.c.d();
+                    o2 = api.Z7.BufferedChannel$c.d();
                     if (o1 != o2) { block = 5; continue; }
                 case 3:
                     o1 = api.Z7.b.s;
-                    o2 = api.Z7.c.d();
-                    o3 = api.Z7.c.e();
+                    o2 = api.Z7.BufferedChannel$c.d();
+                    o3 = api.Z7.BufferedChannel$c.e();
                     i1 = api.androidx.concurrent.futures.a.a(o1, self, o2, o3);
                     if (i1 == 0) { block = 2; continue; }
                 case 4:
-                    o0 = ((api.Z7.b) self).L();
+                    o0 = ((api.Z7.b) self).getCloseCause();
                     ((api.kotlin.jvm.functions.Function1) arg1).invoke(o0);
                     return;
                 case 5:
-                    arg1 = api.Z7.c.e();
+                    arg1 = api.Z7.BufferedChannel$c.e();
                     if (o1 != arg1) { block = 7; continue; }
                 case 6:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -2646,30 +2646,30 @@ public final class b {
     }
 
     /** k0(Ljava/lang/Object;LX7/l;)V */
-    public static void k0(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void k0(Object self, Object element, Object cont) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.b) self).i;
+                    o0 = ((api.Z7.b) self).onUndeliveredElement;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o1 = ((api.r6.d) arg2).getContext();
-                    api.c8.x.b(o0, arg1, o1);
+                    o1 = ((api.r6.Continuation$d) cont).getContext();
+                    api.c8.OnUndeliveredElement$x.b(o0, element, o1);
                 case 2:
-                    arg1 = ((api.Z7.b) self).P();
-                    o0 = api.m6.o.e;
-                    arg1 = api.m6.p.a(arg1);
-                    arg1 = api.m6.o.a(arg1);
-                    ((api.r6.d) arg2).resumeWith(arg1);
+                    element = ((api.Z7.b) self).getSendException();
+                    o0 = api.m6.Result$o.e;
+                    element = api.m6.Result$p.a(element);
+                    element = api.m6.Result$o.a(element);
+                    ((api.r6.Continuation$d) cont).resumeWith(element);
                     return;
             }
         }
     }
 
     /** l(Ljava/lang/Object;)Ljava/lang/Object; */
-    public static Object l(Object self, Object arg1) throws Throwable {
+    public static Object l(Object self, Object element) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o6 = null, o8 = null, o13 = null;
         int i0 = 0, i1 = 0, i2 = 0, i7 = 0, i8 = 0, i11 = 0, i12 = 0, iA1 = 0;
         long l0 = 0L, l1 = 0L, l2 = 0L, l3 = 0L, l4 = 0L, l9 = 0L;
@@ -2682,27 +2682,27 @@ public final class b {
                     i0 = ((api.Z7.b) self).x0(l0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = api.Z7.h.b;
-                    arg1 = ((api.Z7.h$b) arg1).b();
-                    return arg1;
+                    element = api.Z7.Channel$h.b;
+                    element = ((api.Z7.Channel$b) element).b();
+                    return element;
                 case 2:
-                    o8 = api.Z7.c.j();
+                    o8 = api.Z7.BufferedChannel$c.j();
                     o0 = api.Z7.b.m();
                     o0 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o0).get(self);
-                    o0 = bridge.Runtime.cast(o0, api.Z7.j.class);
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$j.class);
                 case 3:
                     o1 = api.Z7.b.o();
                     l1 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o1).getAndIncrement(self);
                     l3 = 1152921504606846975L;
                     l9 = l1 & l3;
                     i11 = api.Z7.b.p(self, l1);
-                    i1 = api.Z7.c.b;
+                    i1 = api.Z7.BufferedChannel$c.b;
                     l2 = (long) i1;
                     l2 = l9 / l2;
                     l4 = (long) i1;
                     l4 = l9 % l4;
                     i12 = (int) l4;
-                    l4 = ((api.c8.C) o0).j;
+                    l4 = ((api.c8.ConcurrentLinkedList$C) o0).j;
                     i1 = Long.compare(l4, l2);
                     if (i1 == 0) { block = 8; continue; }
                 case 4:
@@ -2711,9 +2711,9 @@ public final class b {
                 case 5:
                     if (i11 == 0) { block = 3; continue; }
                 case 6:
-                    arg1 = api.Z7.h.b;
-                    o0 = ((api.Z7.b) self).P();
-                    arg1 = ((api.Z7.h$b) arg1).a(o0);
+                    element = api.Z7.Channel$h.b;
+                    o0 = ((api.Z7.b) self).getSendException();
+                    element = ((api.Z7.Channel$b) element).a(o0);
                     block = 31; continue;
                 case 7:
                     o13 = o1;
@@ -2724,7 +2724,7 @@ public final class b {
                     o0 = self;
                     o1 = o13;
                     i2 = i12;
-                    o3 = arg1;
+                    o3 = element;
                     l4 = l9;
                     o6 = o8;
                     i7 = i11;
@@ -2748,33 +2748,33 @@ public final class b {
                 case 15:
                     block = 17; continue;
                 case 16:
-                    ((api.c8.e) o13).b();
+                    ((api.c8.ConcurrentLinkedList$e) o13).b();
                 case 17:
                     o0 = o13;
                     block = 3; continue;
                 case 18:
-                    l0 = ((api.Z7.b) self).O();
+                    l0 = ((api.Z7.b) self).getReceiversCounter();
                     iA1 = Long.compare(l9, l0);
                     if (iA1 >= 0) { block = 6; continue; }
                 case 19:
-                    ((api.c8.e) o13).b();
+                    ((api.c8.ConcurrentLinkedList$e) o13).b();
                     block = 6; continue;
                 case 20:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    element = api.java.lang.IllegalStateException.$allocate();
                     o0 = "unexpected";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) element).$init(o0);
+                    throw (Throwable) element;
                 case 21:
                     if (i11 == 0) { block = 23; continue; }
                 case 22:
-                    ((api.c8.C) o13).p();
+                    ((api.c8.ConcurrentLinkedList$C) o13).p();
                     block = 6; continue;
                 case 23:
-                    iA1 = (o8 instanceof api.X7.M0 ? 1 : 0);
+                    iA1 = (o8 instanceof api.X7.Waiter ? 1 : 0);
                     if (iA1 == 0) { block = 25; continue; }
                 case 24:
-                    o8 = bridge.Runtime.cast(o8, api.X7.M0.class);
+                    o8 = bridge.Runtime.cast(o8, api.X7.Waiter.class);
                     block = 26; continue;
                 case 25:
                     i8 = 0;
@@ -2784,20 +2784,20 @@ public final class b {
                 case 27:
                     api.Z7.b.t(self, o8, o13, i12);
                 case 28:
-                    ((api.c8.C) o13).p();
-                    arg1 = api.Z7.h.b;
-                    arg1 = ((api.Z7.h$b) arg1).b();
+                    ((api.c8.ConcurrentLinkedList$C) o13).p();
+                    element = api.Z7.Channel$h.b;
+                    element = ((api.Z7.Channel$b) element).b();
                     block = 31; continue;
                 case 29:
-                    arg1 = api.Z7.h.b;
-                    o0 = api.m6.E.a;
-                    arg1 = ((api.Z7.h$b) arg1).c(o0);
+                    element = api.Z7.Channel$h.b;
+                    o0 = api.m6.Unit.a;
+                    element = ((api.Z7.Channel$b) element).c(o0);
                     block = 31; continue;
                 case 30:
-                    ((api.c8.e) o13).b();
+                    ((api.c8.ConcurrentLinkedList$e) o13).b();
                     block = 29; continue;
                 case 31:
-                    return arg1;
+                    return element;
             }
         }
     }
@@ -2813,29 +2813,29 @@ public final class b {
     }
 
     /** n()Z */
-    public static int n(Object self) throws Throwable {
+    public static int isClosedForSend(Object self) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         long l0 = 0L;
         o0 = api.Z7.b.k;
         l0 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) o0).get(self);
-        i0 = ((api.Z7.b) self).Z(l0);
+        i0 = ((api.Z7.b) self).isClosedForSend0(l0);
         return i0;
     }
 
     /** n0(LX7/M0;LZ7/j;I)V */
     public static void n0(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
         ((api.Z7.b) self).m0();
-        ((api.X7.M0) arg1).d(arg2, arg3);
+        ((api.X7.Waiter) arg1).d(arg2, arg3);
         return;
     }
 
     /** o0(LX7/M0;LZ7/j;I)V */
     public static void o0(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
         int i0 = 0;
-        i0 = api.Z7.c.b;
+        i0 = api.Z7.BufferedChannel$c.b;
         arg3 = arg3 + i0;
-        ((api.X7.M0) arg1).d(arg2, arg3);
+        ((api.X7.Waiter) arg1).d(arg2, arg3);
         return;
     }
 
@@ -2849,36 +2849,36 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg4 instanceof api.Z7.b$e ? 1 : 0);
+                    i0 = (arg4 instanceof api.Z7.BufferedChannel$e ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = arg4;
-                    o0 = bridge.Runtime.cast(o0, api.Z7.b$e.class);
-                    i1 = ((api.Z7.b$e) o0).n;
+                    o0 = bridge.Runtime.cast(o0, api.Z7.BufferedChannel$e.class);
+                    i1 = ((api.Z7.BufferedChannel$e) o0).n;
                     i2 = -2147483648;
                     i3 = i1 & i2;
                     if (i3 == 0) { block = 3; continue; }
                 case 2:
                     i1 = i1 - i2;
-                    ((api.Z7.b$e) o0).n = i1;
+                    ((api.Z7.BufferedChannel$e) o0).n = i1;
                     block = 4; continue;
                 case 3:
-                    o0 = api.Z7.b$e.$allocate();
-                    ((api.Z7.b$e) o0).$init(self, arg4);
+                    o0 = api.Z7.BufferedChannel$e.$allocate();
+                    ((api.Z7.BufferedChannel$e) o0).$init(self, arg4);
                 case 4:
-                    arg4 = ((api.Z7.b$e) o0).l;
+                    arg4 = ((api.Z7.BufferedChannel$e) o0).l;
                     o1 = api.s6.b.d();
-                    i2 = ((api.Z7.b$e) o0).n;
+                    i2 = ((api.Z7.BufferedChannel$e) o0).n;
                     i3 = 1;
                     if (i2 == 0) { block = 8; continue; }
                 case 5:
                     if (i2 != i3) { block = 7; continue; }
                 case 6:
-                    arg1 = ((api.Z7.b$e) o0).i;
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.j.class);
-                    arg1 = ((api.Z7.b$e) o0).e;
+                    arg1 = ((api.Z7.BufferedChannel$e) o0).i;
+                    arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$j.class);
+                    arg1 = ((api.Z7.BufferedChannel$e) o0).e;
                     arg1 = bridge.Runtime.cast(arg1, api.Z7.b.class);
-                    api.m6.p.b(arg4);
+                    api.m6.Result$p.b(arg4);
                     block = 39; continue;
                 case 7:
                     arg1 = api.java.lang.IllegalStateException.$allocate();
@@ -2886,27 +2886,27 @@ public final class b {
                     ((api.java.lang.IllegalStateException) arg1).$init(oA2);
                     throw (Throwable) arg1;
                 case 8:
-                    api.m6.p.b(arg4);
-                    ((api.Z7.b$e) o0).e = self;
-                    ((api.Z7.b$e) o0).i = arg1;
-                    ((api.Z7.b$e) o0).j = arg2;
-                    ((api.Z7.b$e) o0).k = arg3;
-                    ((api.Z7.b$e) o0).n = i3;
+                    api.m6.Result$p.b(arg4);
+                    ((api.Z7.BufferedChannel$e) o0).e = self;
+                    ((api.Z7.BufferedChannel$e) o0).i = arg1;
+                    ((api.Z7.BufferedChannel$e) o0).j = arg2;
+                    ((api.Z7.BufferedChannel$e) o0).k = arg3;
+                    ((api.Z7.BufferedChannel$e) o0).n = i3;
                     arg4 = api.s6.b.c(o0);
-                    arg4 = api.X7.o.b(arg4);
+                    arg4 = api.X7.CancellableContinuation$o.b(arg4);
                 case 9:
                     try {
-                        o8 = api.Z7.s.$allocate();
+                        o8 = api.Z7.BufferedChannel$s.$allocate();
                         o2 = "null cannot be cast to non-null type kotlinx.coroutines.CancellableContinuationImpl<kotlinx.coroutines.channels.ChannelResult<E of kotlinx.coroutines.channels.BufferedChannel.receiveCatchingOnNoWaiterSuspend_GKJJFZk$lambda$35>>";
-                        api.kotlin.jvm.internal.p.d(arg4, o2);
-                        ((api.Z7.s) o8).$init(arg4);
+                        api.kotlin.jvm.internal.Intrinsics.d(arg4, o2);
+                        ((api.Z7.BufferedChannel$s) o8).$init(arg4);
                         o2 = self;
                         o3 = arg1;
                         i4 = arg2;
                         l5 = arg3;
                         o7 = o8;
                         o2 = api.Z7.b.v(o2, o3, i4, l5, o7);
-                        o3 = api.Z7.c.r();
+                        o3 = api.Z7.BufferedChannel$c.r();
                         if (o2 != o3) { block = 12; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -2930,7 +2930,7 @@ public final class b {
                     }
                 case 12:
                     try {
-                        oA2 = api.Z7.c.h();
+                        oA2 = api.Z7.BufferedChannel$c.h();
                         i9 = 0;
                         o9 = null;
                         if (o2 != oA2) { block = 32; continue; }
@@ -2940,7 +2940,7 @@ public final class b {
                     }
                 case 13:
                     try {
-                        l2 = ((api.Z7.b) self).Q();
+                        l2 = ((api.Z7.b) self).getSendersCounter();
                         arg2 = Long.compare(arg3, l2);
                         if (arg2 >= 0) { block = 15; continue; }
                     } catch (Throwable error) {
@@ -2949,7 +2949,7 @@ public final class b {
                     }
                 case 14:
                     try {
-                        ((api.c8.e) arg1).b();
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
@@ -2958,14 +2958,14 @@ public final class b {
                     try {
                         arg1 = api.Z7.b.h();
                         arg1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) arg1).get(self);
-                        arg1 = bridge.Runtime.cast(arg1, api.Z7.j.class);
+                        arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$j.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
                     }
                 case 16:
                     try {
-                        arg2 = ((api.Z7.b) self).X();
+                        arg2 = ((api.Z7.b) self).isClosedForReceive();
                         if (arg2 == 0) { block = 18; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -2983,13 +2983,13 @@ public final class b {
                     try {
                         oA2 = api.Z7.b.j();
                         lA2 = ((api.java.util.concurrent.atomic.AtomicLongFieldUpdater) oA2).getAndIncrement(self);
-                        iA4 = api.Z7.c.b;
+                        iA4 = api.Z7.BufferedChannel$c.b;
                         l2 = (long) iA4;
                         l2 = lA2 / l2;
                         l4 = (long) iA4;
                         l4 = lA2 % l4;
                         iA4 = (int) l4;
-                        l4 = ((api.c8.C) arg1).j;
+                        l4 = ((api.c8.ConcurrentLinkedList$C) arg1).j;
                         i4 = Long.compare(l4, l2);
                         if (i4 == 0) { block = 22; continue; }
                     } catch (Throwable error) {
@@ -3026,7 +3026,7 @@ public final class b {
                         l5 = lA2;
                         o7 = o8;
                         o2 = api.Z7.b.v(o2, o3, i4, l5, o7);
-                        o3 = api.Z7.c.r();
+                        o3 = api.Z7.BufferedChannel$c.r();
                         if (o2 != o3) { block = 24; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3042,7 +3042,7 @@ public final class b {
                     }
                 case 24:
                     try {
-                        oA4 = api.Z7.c.h();
+                        oA4 = api.Z7.BufferedChannel$c.h();
                         if (o2 != oA4) { block = 27; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3050,7 +3050,7 @@ public final class b {
                     }
                 case 25:
                     try {
-                        l2 = ((api.Z7.b) self).Q();
+                        l2 = ((api.Z7.b) self).getSendersCounter();
                         arg2 = Long.compare(lA2, l2);
                         if (arg2 >= 0) { block = 16; continue; }
                     } catch (Throwable error) {
@@ -3059,7 +3059,7 @@ public final class b {
                     }
                 case 26:
                     try {
-                        ((api.c8.e) arg1).b();
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
                         block = 16; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3067,7 +3067,7 @@ public final class b {
                     }
                 case 27:
                     try {
-                        oA2 = api.Z7.c.s();
+                        oA2 = api.Z7.BufferedChannel$c.s();
                         if (o2 == oA2) { block = 31; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3075,11 +3075,11 @@ public final class b {
                     }
                 case 28:
                     try {
-                        ((api.c8.e) arg1).b();
-                        arg1 = api.Z7.h.b;
-                        arg1 = ((api.Z7.h$b) arg1).c(o2);
-                        arg1 = api.Z7.h.b(arg1);
-                        oA2 = ((api.Z7.b) self).i;
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
+                        arg1 = api.Z7.Channel$h.b;
+                        arg1 = ((api.Z7.Channel$b) arg1).c(o2);
+                        arg1 = api.Z7.Channel$h.b(arg1);
+                        oA2 = ((api.Z7.b) self).onUndeliveredElement;
                         if (oA2 == null) { block = 30; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3087,15 +3087,15 @@ public final class b {
                     }
                 case 29:
                     try {
-                        oA3 = ((api.X7.m) arg4).getContext();
-                        o9 = api.c8.x.a(oA2, o2, oA3);
+                        oA3 = ((api.X7.CancellableContinuationImpl$m) arg4).getContext();
+                        o9 = api.c8.OnUndeliveredElement$x.a(oA2, o2, oA3);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
                     }
                 case 30:
                     try {
-                        ((api.X7.m) arg4).h(arg1, o9);
+                        ((api.X7.CancellableContinuationImpl$m) arg4).h(arg1, o9);
                         block = 35; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3114,11 +3114,11 @@ public final class b {
                     }
                 case 32:
                     try {
-                        ((api.c8.e) arg1).b();
-                        arg1 = api.Z7.h.b;
-                        arg1 = ((api.Z7.h$b) arg1).c(o2);
-                        arg1 = api.Z7.h.b(arg1);
-                        oA2 = ((api.Z7.b) self).i;
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
+                        arg1 = api.Z7.Channel$h.b;
+                        arg1 = ((api.Z7.Channel$b) arg1).c(o2);
+                        arg1 = api.Z7.Channel$h.b(arg1);
+                        oA2 = ((api.Z7.b) self).onUndeliveredElement;
                         if (oA2 == null) { block = 30; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3126,8 +3126,8 @@ public final class b {
                     }
                 case 33:
                     try {
-                        oA3 = ((api.X7.m) arg4).getContext();
-                        o9 = api.c8.x.a(oA2, o2, oA3);
+                        oA3 = ((api.X7.CancellableContinuationImpl$m) arg4).getContext();
+                        o9 = api.c8.OnUndeliveredElement$x.a(oA2, o2, oA3);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
@@ -3135,28 +3135,28 @@ public final class b {
                 case 34:
                     block = 30; continue;
                 case 35:
-                    arg4 = ((api.X7.m) arg4).w();
+                    arg4 = ((api.X7.CancellableContinuationImpl$m) arg4).w();
                     arg1 = api.s6.b.d();
                     if (arg4 != arg1) { block = 37; continue; }
                 case 36:
-                    api.t6.h.c(o0);
+                    api.t6.DebugProbes.c(o0);
                 case 37:
                     if (arg4 != o1) { block = 39; continue; }
                 case 38:
                     return o1;
                 case 39:
-                    arg4 = bridge.Runtime.cast(arg4, api.Z7.h.class);
-                    arg1 = ((api.Z7.h) arg4).k();
+                    arg4 = bridge.Runtime.cast(arg4, api.Z7.Channel$h.class);
+                    arg1 = ((api.Z7.Channel$h) arg4).k();
                     return arg1;
                 case 40:
-                    ((api.X7.m) arg4).I();
+                    ((api.X7.CancellableContinuationImpl$m) arg4).I();
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** r0(LZ7/j;)V */
-    public static void r0(Object self, Object arg1) throws Throwable {
+    public static void r0(Object self, Object lastSegment) throws Throwable {
         Object o0 = null, o1 = null, o3 = null, o5 = null, o8 = null, o9 = null, o10 = null;
         int i1 = 0, i2 = 0, i4 = 0, i5 = 0, i8 = 0, i9 = 0, iA1 = 0;
         long l6 = 0L, l8 = 0L, l9 = 0L;
@@ -3164,130 +3164,130 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.Z7.b) self).i;
+                    o0 = ((api.Z7.b) self).onUndeliveredElement;
                     i1 = 0;
                     o1 = null;
                     i2 = 1;
-                    o3 = api.c8.l.b(o1, i2, o1);
+                    o3 = api.c8.InlineList.b(o1, i2, o1);
                 case 1:
-                    i4 = api.Z7.c.b;
+                    i4 = api.Z7.BufferedChannel$c.b;
                     i4 = i4 - i2;
                 case 2:
                     i5 = -1;
                     if (i5 >= i4) { block = 33; continue; }
                 case 3:
-                    l6 = ((api.c8.C) arg1).j;
-                    i8 = api.Z7.c.b;
+                    l6 = ((api.c8.ConcurrentLinkedList$C) lastSegment).j;
+                    i8 = api.Z7.BufferedChannel$c.b;
                     l8 = (long) i8;
                     l6 = l6 * l8;
                     l8 = (long) i4;
                     l6 = l6 + l8;
                 case 4:
-                    o8 = ((api.Z7.j) arg1).w(i4);
-                    o9 = api.Z7.c.f();
+                    o8 = ((api.Z7.BufferedChannel$j) lastSegment).w(i4);
+                    o9 = api.Z7.BufferedChannel$c.f();
                     if (o8 == o9) { block = 34; continue; }
                 case 5:
-                    o9 = api.Z7.c.d;
+                    o9 = api.Z7.BufferedChannel$c.d;
                     if (o8 != o9) { block = 11; continue; }
                 case 6:
-                    l9 = ((api.Z7.b) self).O();
+                    l9 = ((api.Z7.b) self).getReceiversCounter();
                     i9 = Long.compare(l6, l9);
                     if (i9 < 0) { block = 34; continue; }
                 case 7:
-                    o9 = api.Z7.c.z();
-                    i8 = ((api.Z7.j) arg1).r(i4, o8, o9);
+                    o9 = api.Z7.BufferedChannel$c.z();
+                    i8 = ((api.Z7.BufferedChannel$j) lastSegment).r(i4, o8, o9);
                     if (i8 == 0) { block = 4; continue; }
                 case 8:
                     if (o0 == null) { block = 10; continue; }
                 case 9:
-                    o5 = ((api.Z7.j) arg1).v(i4);
-                    o1 = api.c8.x.c(o0, o5, o1);
+                    o5 = ((api.Z7.BufferedChannel$j) lastSegment).v(i4);
+                    o1 = api.c8.OnUndeliveredElement$x.c(o0, o5, o1);
                 case 10:
-                    ((api.Z7.j) arg1).s(i4);
-                    ((api.c8.C) arg1).p();
+                    ((api.Z7.BufferedChannel$j) lastSegment).s(i4);
+                    ((api.c8.ConcurrentLinkedList$C) lastSegment).p();
                     block = 32; continue;
                 case 11:
-                    o9 = api.Z7.c.k();
+                    o9 = api.Z7.BufferedChannel$c.k();
                     if (o8 == o9) { block = 30; continue; }
                 case 12:
                     if (o8 != null) { block = 14; continue; }
                 case 13:
                     block = 30; continue;
                 case 14:
-                    i9 = (o8 instanceof api.X7.M0 ? 1 : 0);
+                    i9 = (o8 instanceof api.X7.Waiter ? 1 : 0);
                     if (i9 != 0) { block = 22; continue; }
                 case 15:
-                    i9 = (o8 instanceof api.Z7.v ? 1 : 0);
+                    i9 = (o8 instanceof api.Z7.BufferedChannel$v ? 1 : 0);
                     if (i9 == 0) { block = 17; continue; }
                 case 16:
                     block = 22; continue;
                 case 17:
-                    o9 = api.Z7.c.p();
+                    o9 = api.Z7.BufferedChannel$c.p();
                     if (o8 == o9) { block = 34; continue; }
                 case 18:
-                    o9 = api.Z7.c.q();
+                    o9 = api.Z7.BufferedChannel$c.q();
                     if (o8 != o9) { block = 20; continue; }
                 case 19:
                     block = 34; continue;
                 case 20:
-                    o9 = api.Z7.c.p();
+                    o9 = api.Z7.BufferedChannel$c.p();
                     if (o8 == o9) { block = 4; continue; }
                 case 21:
                     block = 32; continue;
                 case 22:
-                    l9 = ((api.Z7.b) self).O();
+                    l9 = ((api.Z7.b) self).getReceiversCounter();
                     i9 = Long.compare(l6, l9);
                     if (i9 < 0) { block = 34; continue; }
                 case 23:
-                    i9 = (o8 instanceof api.Z7.v ? 1 : 0);
+                    i9 = (o8 instanceof api.Z7.BufferedChannel$v ? 1 : 0);
                     if (i9 == 0) { block = 25; continue; }
                 case 24:
                     o9 = o8;
-                    o9 = bridge.Runtime.cast(o9, api.Z7.v.class);
-                    o9 = ((api.Z7.v) o9).a;
+                    o9 = bridge.Runtime.cast(o9, api.Z7.BufferedChannel$v.class);
+                    o9 = ((api.Z7.BufferedChannel$v) o9).a;
                     block = 26; continue;
                 case 25:
                     o9 = o8;
-                    o9 = bridge.Runtime.cast(o9, api.X7.M0.class);
+                    o9 = bridge.Runtime.cast(o9, api.X7.Waiter.class);
                 case 26:
-                    o10 = api.Z7.c.z();
-                    i8 = ((api.Z7.j) arg1).r(i4, o8, o10);
+                    o10 = api.Z7.BufferedChannel$c.z();
+                    i8 = ((api.Z7.BufferedChannel$j) lastSegment).r(i4, o8, o10);
                     if (i8 == 0) { block = 4; continue; }
                 case 27:
                     if (o0 == null) { block = 29; continue; }
                 case 28:
-                    o5 = ((api.Z7.j) arg1).v(i4);
-                    o1 = api.c8.x.c(o0, o5, o1);
+                    o5 = ((api.Z7.BufferedChannel$j) lastSegment).v(i4);
+                    o1 = api.c8.OnUndeliveredElement$x.c(o0, o5, o1);
                 case 29:
-                    o3 = api.c8.l.c(o3, o9);
-                    ((api.Z7.j) arg1).s(i4);
-                    ((api.c8.C) arg1).p();
+                    o3 = api.c8.InlineList.c(o3, o9);
+                    ((api.Z7.BufferedChannel$j) lastSegment).s(i4);
+                    ((api.c8.ConcurrentLinkedList$C) lastSegment).p();
                     block = 32; continue;
                 case 30:
-                    o9 = api.Z7.c.z();
-                    i8 = ((api.Z7.j) arg1).r(i4, o8, o9);
+                    o9 = api.Z7.BufferedChannel$c.z();
+                    i8 = ((api.Z7.BufferedChannel$j) lastSegment).r(i4, o8, o9);
                     if (i8 == 0) { block = 4; continue; }
                 case 31:
-                    ((api.c8.C) arg1).p();
+                    ((api.c8.ConcurrentLinkedList$C) lastSegment).p();
                 case 32:
                     i4 = i4 + -1;
                     block = 2; continue;
                 case 33:
-                    arg1 = ((api.c8.e) arg1).g();
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.j.class);
-                    if (arg1 != null) { block = 1; continue; }
+                    lastSegment = ((api.c8.ConcurrentLinkedList$e) lastSegment).getPrev();
+                    lastSegment = bridge.Runtime.cast(lastSegment, api.Z7.BufferedChannel$j.class);
+                    if (lastSegment != null) { block = 1; continue; }
                 case 34:
                     if (o3 == null) { block = 40; continue; }
                 case 35:
                     iA1 = (o3 instanceof api.java.util.ArrayList ? 1 : 0);
                     if (iA1 != 0) { block = 37; continue; }
                 case 36:
-                    o3 = bridge.Runtime.cast(o3, api.X7.M0.class);
+                    o3 = bridge.Runtime.cast(o3, api.X7.Waiter.class);
                     ((api.Z7.b) self).t0(o3);
                     block = 40; continue;
                 case 37:
-                    arg1 = "null cannot be cast to non-null type java.util.ArrayList<E of kotlinx.coroutines.internal.InlineList>{ kotlin.collections.TypeAliasesKt.ArrayList<E of kotlinx.coroutines.internal.InlineList> }";
-                    api.kotlin.jvm.internal.p.d(o3, arg1);
+                    lastSegment = "null cannot be cast to non-null type java.util.ArrayList<E of kotlinx.coroutines.internal.InlineList>{ kotlin.collections.TypeAliasesKt.ArrayList<E of kotlinx.coroutines.internal.InlineList> }";
+                    api.kotlin.jvm.internal.Intrinsics.d(o3, lastSegment);
                     o3 = bridge.Runtime.cast(o3, api.java.util.ArrayList.class);
                     iA1 = ((api.java.util.ArrayList) o3).size();
                     iA1 = iA1 - i2;
@@ -3295,7 +3295,7 @@ public final class b {
                     if (i5 >= iA1) { block = 40; continue; }
                 case 39:
                     o0 = ((api.java.util.ArrayList) o3).get(iA1);
-                    o0 = bridge.Runtime.cast(o0, api.X7.M0.class);
+                    o0 = bridge.Runtime.cast(o0, api.X7.Waiter.class);
                     ((api.Z7.b) self).t0(o0);
                     iA1 = iA1 + -1;
                     block = 38; continue;
@@ -3363,7 +3363,7 @@ public final class b {
                     ((api.java.lang.StringBuilder) o2).$init();
                     o5 = "capacity=";
                     ((api.java.lang.StringBuilder) o2).append(o5);
-                    i5 = ((api.Z7.b) o0).e;
+                    i5 = ((api.Z7.b) o0).capacity;
                     ((api.java.lang.StringBuilder) o2).append(i5);
                     i5 = 44;
                     ((api.java.lang.StringBuilder) o2).append$2(i5);
@@ -3371,7 +3371,7 @@ public final class b {
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o2 = "data=[";
                     ((api.java.lang.StringBuilder) o1).append(o2);
-                    o2 = new api.Z7.j[i3];
+                    o2 = new api.Z7.BufferedChannel$j[i3];
                     o3 = api.Z7.b.p;
                     o3 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o3).get(o0);
                     i6 = 0;
@@ -3394,8 +3394,8 @@ public final class b {
                 case 7:
                     o4 = ((api.java.util.Iterator) o2).next();
                     o8 = o4;
-                    o8 = bridge.Runtime.cast(o8, api.Z7.j.class);
-                    o9 = api.Z7.c.n();
+                    o8 = bridge.Runtime.cast(o8, api.Z7.BufferedChannel$j.class);
+                    o9 = api.Z7.BufferedChannel$c.n();
                     if (o8 == o9) { block = 6; continue; }
                 case 8:
                     ((api.java.util.Collection) o3).add(o4);
@@ -3412,13 +3412,13 @@ public final class b {
                     block = 16; continue;
                 case 12:
                     o4 = o3;
-                    o4 = bridge.Runtime.cast(o4, api.Z7.j.class);
-                    l8 = ((api.c8.C) o4).j;
+                    o4 = bridge.Runtime.cast(o4, api.Z7.BufferedChannel$j.class);
+                    l8 = ((api.c8.ConcurrentLinkedList$C) o4).j;
                 case 13:
                     o4 = ((api.java.util.Iterator) o2).next();
                     o10 = o4;
-                    o10 = bridge.Runtime.cast(o10, api.Z7.j.class);
-                    l10 = ((api.c8.C) o10).j;
+                    o10 = bridge.Runtime.cast(o10, api.Z7.BufferedChannel$j.class);
+                    l10 = ((api.c8.ConcurrentLinkedList$C) o10).j;
                     i12 = Long.compare(l8, l10);
                     if (i12 <= 0) { block = 15; continue; }
                 case 14:
@@ -3428,17 +3428,17 @@ public final class b {
                     i4 = ((api.java.util.Iterator) o2).hasNext();
                     if (i4 != 0) { block = 13; continue; }
                 case 16:
-                    o3 = bridge.Runtime.cast(o3, api.Z7.j.class);
-                    l10 = ((api.Z7.b) self).O();
-                    l12 = ((api.Z7.b) self).Q();
+                    o3 = bridge.Runtime.cast(o3, api.Z7.BufferedChannel$j.class);
+                    l10 = ((api.Z7.b) self).getReceiversCounter();
+                    l12 = ((api.Z7.b) self).getSendersCounter();
                 case 17:
-                    i2 = api.Z7.c.b;
+                    i2 = api.Z7.BufferedChannel$c.b;
                     i4 = i6;
                 case 18:
                     if (i4 >= i2) { block = 65; continue; }
                 case 19:
-                    l8 = ((api.c8.C) o3).j;
-                    i14 = api.Z7.c.b;
+                    l8 = ((api.c8.ConcurrentLinkedList$C) o3).j;
+                    i14 = api.Z7.BufferedChannel$c.b;
                     l14 = (long) i14;
                     l8 = l8 * l14;
                     l14 = (long) i4;
@@ -3449,9 +3449,9 @@ public final class b {
                     i15 = Long.compare(l8, l10);
                     if (i15 >= 0) { block = 66; continue; }
                 case 21:
-                    o15 = ((api.Z7.j) o3).w(i4);
-                    o6 = ((api.Z7.j) o3).v(i4);
-                    i7 = (o15 instanceof api.X7.l ? 1 : 0);
+                    o15 = ((api.Z7.BufferedChannel$j) o3).w(i4);
+                    o6 = ((api.Z7.BufferedChannel$j) o3).v(i4);
+                    i7 = (o15 instanceof api.X7.CancellableContinuation$l ? 1 : 0);
                     if (i7 == 0) { block = 29; continue; }
                 case 22:
                     i7 = Long.compare(l8, l10);
@@ -3472,7 +3472,7 @@ public final class b {
                     o7 = "cont";
                     block = 61; continue;
                 case 29:
-                    i7 = (o15 instanceof api.f8.b ? 1 : 0);
+                    i7 = (o15 instanceof api.f8.Select$b ? 1 : 0);
                     if (i7 == 0) { block = 37; continue; }
                 case 30:
                     i7 = Long.compare(l8, l10);
@@ -3493,19 +3493,19 @@ public final class b {
                     o7 = "select";
                     block = 61; continue;
                 case 37:
-                    i7 = (o15 instanceof api.Z7.s ? 1 : 0);
+                    i7 = (o15 instanceof api.Z7.BufferedChannel$s ? 1 : 0);
                     if (i7 == 0) { block = 39; continue; }
                 case 38:
                     o7 = "receiveCatching";
                     block = 61; continue;
                 case 39:
-                    i7 = (o15 instanceof api.Z7.b$b ? 1 : 0);
+                    i7 = (o15 instanceof api.Z7.BufferedChannel$b ? 1 : 0);
                     if (i7 == 0) { block = 41; continue; }
                 case 40:
                     o7 = "sendBroadcast";
                     block = 61; continue;
                 case 41:
-                    i7 = (o15 instanceof api.Z7.v ? 1 : 0);
+                    i7 = (o15 instanceof api.Z7.BufferedChannel$v ? 1 : 0);
                     if (i7 == 0) { block = 43; continue; }
                 case 42:
                     o7 = api.java.lang.StringBuilder.$allocate();
@@ -3518,14 +3518,14 @@ public final class b {
                     o7 = ((api.java.lang.StringBuilder) o7).$toString();
                     block = 61; continue;
                 case 43:
-                    o7 = api.Z7.c.q();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.q();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 == 0) { block = 45; continue; }
                 case 44:
                     block = 46; continue;
                 case 45:
-                    o7 = api.Z7.c.p();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.p();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 == 0) { block = 47; continue; }
                 case 46:
                     o7 = "resuming_sender";
@@ -3535,38 +3535,38 @@ public final class b {
                 case 48:
                     block = 64; continue;
                 case 49:
-                    o7 = api.Z7.c.k();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.k();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 == 0) { block = 51; continue; }
                 case 50:
                     block = 64; continue;
                 case 51:
-                    o7 = api.Z7.c.f();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.f();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 == 0) { block = 53; continue; }
                 case 52:
                     block = 64; continue;
                 case 53:
-                    o7 = api.Z7.c.o();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.o();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 == 0) { block = 55; continue; }
                 case 54:
                     block = 64; continue;
                 case 55:
-                    o7 = api.Z7.c.i();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.i();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 == 0) { block = 57; continue; }
                 case 56:
                     block = 64; continue;
                 case 57:
-                    o7 = api.Z7.c.j();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.j();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 == 0) { block = 59; continue; }
                 case 58:
                     block = 64; continue;
                 case 59:
-                    o7 = api.Z7.c.z();
-                    i7 = api.kotlin.jvm.internal.p.a(o15, o7);
+                    o7 = api.Z7.BufferedChannel$c.z();
+                    i7 = api.kotlin.jvm.internal.Intrinsics.a(o15, o7);
                     if (i7 != 0) { block = 64; continue; }
                 case 60:
                     o7 = ((api.java.lang.Object) o15).$toString();
@@ -3599,9 +3599,9 @@ public final class b {
                     i7 = 1;
                     block = 18; continue;
                 case 65:
-                    o2 = ((api.c8.e) o3).e();
+                    o2 = ((api.c8.ConcurrentLinkedList$e) o3).getNext();
                     o3 = o2;
-                    o3 = bridge.Runtime.cast(o3, api.Z7.j.class);
+                    o3 = bridge.Runtime.cast(o3, api.Z7.BufferedChannel$j.class);
                     if (o3 != null) { block = 69; continue; }
                 case 66:
                     i2 = api.V7.o.j1(o1);
@@ -3612,7 +3612,7 @@ public final class b {
                     i2 = i2 - i4;
                     o2 = ((api.java.lang.StringBuilder) o1).deleteCharAt(i2);
                     o3 = "this.deleteCharAt(index)";
-                    api.kotlin.jvm.internal.p.e(o2, o3);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o3);
                 case 68:
                     o2 = "]";
                     ((api.java.lang.StringBuilder) o1).append(o2);
@@ -3639,61 +3639,61 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.Z7.b$b ? 1 : 0);
+                    i0 = (arg1 instanceof api.Z7.BufferedChannel$b ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.b$b.class);
-                    arg1 = ((api.Z7.b$b) arg1).a();
-                    oA2 = api.m6.o.e;
+                    arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$b.class);
+                    arg1 = ((api.Z7.BufferedChannel$b) arg1).getCont();
+                    oA2 = api.m6.Result$o.e;
                     oA2 = api.java.lang.Boolean.FALSE;
-                    oA2 = api.m6.o.a(oA2);
-                    ((api.r6.d) arg1).resumeWith(oA2);
+                    oA2 = api.m6.Result$o.a(oA2);
+                    ((api.r6.Continuation$d) arg1).resumeWith(oA2);
                     block = 13; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.X7.l ? 1 : 0);
+                    i0 = (arg1 instanceof api.X7.CancellableContinuation$l ? 1 : 0);
                     if (i0 == 0) { block = 7; continue; }
                 case 3:
-                    arg1 = bridge.Runtime.cast(arg1, api.r6.d.class);
-                    o0 = api.m6.o.e;
+                    arg1 = bridge.Runtime.cast(arg1, api.r6.Continuation$d.class);
+                    o0 = api.m6.Result$o.e;
                     if (arg2 == 0) { block = 5; continue; }
                 case 4:
-                    oA2 = ((api.Z7.b) self).M();
+                    oA2 = ((api.Z7.b) self).getReceiveException();
                     block = 6; continue;
                 case 5:
-                    oA2 = ((api.Z7.b) self).P();
+                    oA2 = ((api.Z7.b) self).getSendException();
                 case 6:
-                    oA2 = api.m6.p.a(oA2);
-                    oA2 = api.m6.o.a(oA2);
-                    ((api.r6.d) arg1).resumeWith(oA2);
+                    oA2 = api.m6.Result$p.a(oA2);
+                    oA2 = api.m6.Result$o.a(oA2);
+                    ((api.r6.Continuation$d) arg1).resumeWith(oA2);
                     block = 13; continue;
                 case 7:
-                    arg2 = (arg1 instanceof api.Z7.s ? 1 : 0);
+                    arg2 = (arg1 instanceof api.Z7.BufferedChannel$s ? 1 : 0);
                     if (arg2 == 0) { block = 9; continue; }
                 case 8:
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.s.class);
-                    arg1 = ((api.Z7.s) arg1).e;
-                    oA2 = api.m6.o.e;
-                    oA2 = api.Z7.h.b;
-                    o0 = ((api.Z7.b) self).L();
-                    oA2 = ((api.Z7.h$b) oA2).a(o0);
-                    oA2 = api.Z7.h.b(oA2);
-                    oA2 = api.m6.o.a(oA2);
-                    ((api.r6.d) arg1).resumeWith(oA2);
+                    arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$s.class);
+                    arg1 = ((api.Z7.BufferedChannel$s) arg1).e;
+                    oA2 = api.m6.Result$o.e;
+                    oA2 = api.Z7.Channel$h.b;
+                    o0 = ((api.Z7.b) self).getCloseCause();
+                    oA2 = ((api.Z7.Channel$b) oA2).a(o0);
+                    oA2 = api.Z7.Channel$h.b(oA2);
+                    oA2 = api.m6.Result$o.a(oA2);
+                    ((api.r6.Continuation$d) arg1).resumeWith(oA2);
                     block = 13; continue;
                 case 9:
-                    arg2 = (arg1 instanceof api.Z7.b$a ? 1 : 0);
+                    arg2 = (arg1 instanceof api.Z7.BufferedChannel$a$b$a ? 1 : 0);
                     if (arg2 == 0) { block = 11; continue; }
                 case 10:
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.b$a.class);
-                    ((api.Z7.b$a) arg1).j();
+                    arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$a$b$a.class);
+                    ((api.Z7.BufferedChannel$a$b$a) arg1).j();
                     block = 13; continue;
                 case 11:
-                    arg2 = (arg1 instanceof api.f8.b ? 1 : 0);
+                    arg2 = (arg1 instanceof api.f8.Select$b ? 1 : 0);
                     if (arg2 == 0) { block = 14; continue; }
                 case 12:
-                    arg1 = bridge.Runtime.cast(arg1, api.f8.b.class);
-                    oA2 = api.Z7.c.z();
-                    ((api.f8.b) arg1).a(self, oA2);
+                    arg1 = bridge.Runtime.cast(arg1, api.f8.Select$b.class);
+                    oA2 = api.Z7.BufferedChannel$c.z();
+                    ((api.f8.Select$b) arg1).a(self, oA2);
                 case 13:
                     return;
                 case 14:
@@ -3724,7 +3724,7 @@ public final class b {
                     o9 = self;
                     o0 = arg3;
                     o1 = api.s6.b.c(arg5);
-                    o10 = api.X7.o.b(o1);
+                    o10 = api.X7.CancellableContinuation$o.b(o1);
                     i8 = 0;
                     o8 = null;
                     o1 = self;
@@ -3757,10 +3757,10 @@ public final class b {
                     if (i1 != i15) { block = 37; continue; }
                 case 7:
                     try {
-                        ((api.c8.e) arg1).b();
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
                         o1 = api.Z7.b.m();
                         o1 = ((api.java.util.concurrent.atomic.AtomicReferenceFieldUpdater) o1).get(o9);
-                        o1 = bridge.Runtime.cast(o1, api.Z7.j.class);
+                        o1 = bridge.Runtime.cast(o1, api.Z7.BufferedChannel$j.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
@@ -3772,13 +3772,13 @@ public final class b {
                         l4 = 1152921504606846975L;
                         l16 = l2 & l4;
                         i18 = api.Z7.b.p(o9, l2);
-                        i2 = api.Z7.c.b;
+                        i2 = api.Z7.BufferedChannel$c.b;
                         l3 = (long) i2;
                         l3 = l16 / l3;
                         l5 = (long) i2;
                         l5 = l16 % l5;
                         i8 = (int) l5;
-                        l5 = ((api.c8.C) o1).j;
+                        l5 = ((api.c8.ConcurrentLinkedList$C) o1).j;
                         i2 = Long.compare(l5, l3);
                         if (i2 == 0) { block = 14; continue; }
                     } catch (Throwable error) {
@@ -3893,7 +3893,7 @@ public final class b {
                     }
                 case 22:
                     try {
-                        ((api.c8.e) arg1).b();
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
@@ -3908,7 +3908,7 @@ public final class b {
                     }
                 case 24:
                     try {
-                        l1 = ((api.Z7.b) self).O();
+                        l1 = ((api.Z7.b) self).getReceiversCounter();
                         i1 = Long.compare(l16, l1);
                         if (i1 >= 0) { block = 11; continue; }
                     } catch (Throwable error) {
@@ -3917,7 +3917,7 @@ public final class b {
                     }
                 case 25:
                     try {
-                        ((api.c8.e) arg1).b();
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
                         block = 11; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3942,7 +3942,7 @@ public final class b {
                     }
                 case 28:
                     try {
-                        ((api.c8.C) arg1).p();
+                        ((api.c8.ConcurrentLinkedList$C) arg1).p();
                         block = 11; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3950,7 +3950,7 @@ public final class b {
                     }
                 case 29:
                     try {
-                        i0 = (o10 instanceof api.X7.M0 ? 1 : 0);
+                        i0 = (o10 instanceof api.X7.Waiter ? 1 : 0);
                         if (i0 == 0) { block = 31; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -3991,16 +3991,16 @@ public final class b {
                     }
                 case 34:
                     try {
-                        o0 = api.m6.o.e;
-                        o0 = api.m6.E.a;
-                        o0 = api.m6.o.a(o0);
+                        o0 = api.m6.Result$o.e;
+                        o0 = api.m6.Unit.a;
+                        o0 = api.m6.Result$o.a(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
                     }
                 case 35:
                     try {
-                        ((api.r6.d) o10).resumeWith(o0);
+                        ((api.r6.Continuation$d) o10).resumeWith(o0);
                         block = 44; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -4009,10 +4009,10 @@ public final class b {
                 case 36:
                     try {
                         o2 = arg1;
-                        ((api.c8.e) o2).b();
-                        o0 = api.m6.o.e;
-                        o0 = api.m6.E.a;
-                        o0 = api.m6.o.a(o0);
+                        ((api.c8.ConcurrentLinkedList$e) o2).b();
+                        o0 = api.m6.Result$o.e;
+                        o0 = api.m6.Unit.a;
+                        o0 = api.m6.Result$o.a(o0);
                         block = 35; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -4030,7 +4030,7 @@ public final class b {
                     }
                 case 38:
                     try {
-                        l1 = ((api.Z7.b) self).O();
+                        l1 = ((api.Z7.b) self).getReceiversCounter();
                         i1 = Long.compare(arg4, l1);
                         if (i1 >= 0) { block = 11; continue; }
                     } catch (Throwable error) {
@@ -4039,7 +4039,7 @@ public final class b {
                     }
                 case 39:
                     try {
-                        ((api.c8.e) arg1).b();
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
                         block = 11; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -4057,9 +4057,9 @@ public final class b {
                     }
                 case 41:
                     try {
-                        o0 = api.m6.o.e;
-                        o0 = api.m6.E.a;
-                        o0 = api.m6.o.a(o0);
+                        o0 = api.m6.Result$o.e;
+                        o0 = api.m6.Unit.a;
+                        o0 = api.m6.Result$o.a(o0);
                         block = 35; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -4068,10 +4068,10 @@ public final class b {
                 case 42:
                     try {
                         o0 = arg1;
-                        ((api.c8.e) arg1).b();
-                        o0 = api.m6.o.e;
-                        o0 = api.m6.E.a;
-                        o0 = api.m6.o.a(o0);
+                        ((api.c8.ConcurrentLinkedList$e) arg1).b();
+                        o0 = api.m6.Result$o.e;
+                        o0 = api.m6.Unit.a;
+                        o0 = api.m6.Result$o.a(o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 12; continue;
@@ -4079,28 +4079,28 @@ public final class b {
                 case 43:
                     block = 35; continue;
                 case 44:
-                    o0 = ((api.X7.m) o10).w();
+                    o0 = ((api.X7.CancellableContinuationImpl$m) o10).w();
                     o1 = api.s6.b.d();
                     if (o0 != o1) { block = 46; continue; }
                 case 45:
-                    api.t6.h.c(arg5);
+                    api.t6.DebugProbes.c(arg5);
                 case 46:
                     o1 = api.s6.b.d();
                     if (o0 != o1) { block = 48; continue; }
                 case 47:
                     return o0;
                 case 48:
-                    o0 = api.m6.E.a;
+                    o0 = api.m6.Unit.a;
                     return o0;
                 case 49:
-                    ((api.X7.m) o10).I();
+                    ((api.X7.CancellableContinuationImpl$m) o10).I();
                     throw (Throwable) o0;
             }
         }
     }
 
     /** x(J)Z */
-    public static int x(Object self, long arg1) throws Throwable {
+    public static int x(Object self, long curSenders) throws Throwable {
         Object oA1 = null;
         int i0 = 0, i2 = 0, iA1 = 0;
         long l0 = 0L, l2 = 0L;
@@ -4108,15 +4108,15 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    l0 = ((api.Z7.b) self).K();
-                    i0 = Long.compare(arg1, l0);
+                    l0 = ((api.Z7.b) self).getBufferEndCounter();
+                    i0 = Long.compare(curSenders, l0);
                     if (i0 < 0) { block = 4; continue; }
                 case 1:
-                    l0 = ((api.Z7.b) self).O();
-                    i2 = ((api.Z7.b) self).e;
+                    l0 = ((api.Z7.b) self).getReceiversCounter();
+                    i2 = ((api.Z7.b) self).capacity;
                     l2 = (long) i2;
                     l0 = l0 + l2;
-                    iA1 = Long.compare(arg1, l0);
+                    iA1 = Long.compare(curSenders, l0);
                     if (iA1 >= 0) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
@@ -4133,7 +4133,7 @@ public final class b {
     }
 
     /** x0(J)Z */
-    public static int x0(Object self, long arg1) throws Throwable {
+    public static int x0(Object self, long curSendersAndCloseStatus) throws Throwable {
         Object oA1 = null;
         int i0 = 0, iA1 = 0;
         long l0 = 0L;
@@ -4141,7 +4141,7 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.Z7.b) self).Z(arg1);
+                    i0 = ((api.Z7.b) self).isClosedForSend0(curSendersAndCloseStatus);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 0;
@@ -4149,8 +4149,8 @@ public final class b {
                     return iA1;
                 case 2:
                     l0 = 1152921504606846975L;
-                    arg1 = arg1 & l0;
-                    iA1 = ((api.Z7.b) self).x(arg1);
+                    curSendersAndCloseStatus = curSendersAndCloseStatus & l0;
+                    iA1 = ((api.Z7.b) self).x(curSendersAndCloseStatus);
                     iA1 = iA1 ^ 1;
                     return iA1;
             }
@@ -4158,21 +4158,21 @@ public final class b {
     }
 
     /** y(Ljava/lang/Throwable;)Z */
-    public static int y(Object self, Object arg1) throws Throwable {
+    public static int y(Object self, Object cause) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 != null) { block = 2; continue; }
+                    if (cause != null) { block = 2; continue; }
                 case 1:
-                    arg1 = api.java.util.concurrent.CancellationException.$allocate();
+                    cause = api.java.util.concurrent.CancellationException.$allocate();
                     o0 = "Channel was cancelled";
-                    ((api.java.util.concurrent.CancellationException) arg1).$init(o0);
+                    ((api.java.util.concurrent.CancellationException) cause).$init(o0);
                 case 2:
                     i0 = 1;
-                    iA1 = ((api.Z7.b) self).B(arg1, i0);
+                    iA1 = ((api.Z7.b) self).B(cause, i0);
                     return iA1;
             }
         }
@@ -4186,57 +4186,57 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.f8.b ? 1 : 0);
+                    i0 = (arg1 instanceof api.f8.Select$b ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.f8.b.class);
-                    iA1 = ((api.f8.b) arg1).a(self, arg2);
+                    arg1 = bridge.Runtime.cast(arg1, api.f8.Select$b.class);
+                    iA1 = ((api.f8.Select$b) arg1).a(self, arg2);
                     block = 12; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.Z7.s ? 1 : 0);
+                    i0 = (arg1 instanceof api.Z7.BufferedChannel$s ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 == 0) { block = 6; continue; }
                 case 3:
                     o0 = "null cannot be cast to non-null type kotlinx.coroutines.channels.ReceiveCatching<E of kotlinx.coroutines.channels.BufferedChannel>";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.s.class);
-                    o0 = ((api.Z7.s) arg1).e;
-                    o2 = api.Z7.h.b;
-                    o2 = ((api.Z7.h$b) o2).c(arg2);
-                    o2 = api.Z7.h.b(o2);
-                    o3 = ((api.Z7.b) self).i;
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
+                    arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$s.class);
+                    o0 = ((api.Z7.BufferedChannel$s) arg1).e;
+                    o2 = api.Z7.Channel$h.b;
+                    o2 = ((api.Z7.Channel$b) o2).c(arg2);
+                    o2 = api.Z7.Channel$h.b(o2);
+                    o3 = ((api.Z7.b) self).onUndeliveredElement;
                     if (o3 == null) { block = 5; continue; }
                 case 4:
-                    arg1 = ((api.Z7.s) arg1).e;
-                    arg1 = ((api.X7.m) arg1).getContext();
-                    o1 = api.c8.x.a(o3, arg2, arg1);
+                    arg1 = ((api.Z7.BufferedChannel$s) arg1).e;
+                    arg1 = ((api.X7.CancellableContinuationImpl$m) arg1).getContext();
+                    o1 = api.c8.OnUndeliveredElement$x.a(o3, arg2, arg1);
                 case 5:
-                    iA1 = api.Z7.c.u(o0, o2, o1);
+                    iA1 = api.Z7.BufferedChannel$c.u(o0, o2, o1);
                     block = 12; continue;
                 case 6:
-                    i0 = (arg1 instanceof api.Z7.b$a ? 1 : 0);
+                    i0 = (arg1 instanceof api.Z7.BufferedChannel$a$b$a ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 7:
                     o0 = "null cannot be cast to non-null type kotlinx.coroutines.channels.BufferedChannel.BufferedChannelIterator<E of kotlinx.coroutines.channels.BufferedChannel>";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.b$a.class);
-                    iA1 = ((api.Z7.b$a) arg1).i(arg2);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
+                    arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$a$b$a.class);
+                    iA1 = ((api.Z7.BufferedChannel$a$b$a) arg1).i(arg2);
                     block = 12; continue;
                 case 8:
-                    i0 = (arg1 instanceof api.X7.l ? 1 : 0);
+                    i0 = (arg1 instanceof api.X7.CancellableContinuation$l ? 1 : 0);
                     if (i0 == 0) { block = 13; continue; }
                 case 9:
                     o0 = "null cannot be cast to non-null type kotlinx.coroutines.CancellableContinuation<E of kotlinx.coroutines.channels.BufferedChannel>";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.X7.l.class);
-                    o0 = ((api.Z7.b) self).i;
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
+                    arg1 = bridge.Runtime.cast(arg1, api.X7.CancellableContinuation$l.class);
+                    o0 = ((api.Z7.b) self).onUndeliveredElement;
                     if (o0 == null) { block = 11; continue; }
                 case 10:
-                    o1 = ((api.r6.d) arg1).getContext();
-                    o1 = api.c8.x.a(o0, arg2, o1);
+                    o1 = ((api.r6.Continuation$d) arg1).getContext();
+                    o1 = api.c8.OnUndeliveredElement$x.a(o0, arg2, o1);
                 case 11:
-                    iA1 = api.Z7.c.u(arg1, arg2, o1);
+                    iA1 = api.Z7.BufferedChannel$c.u(arg1, arg2, o1);
                 case 12:
                     return iA1;
                 case 13:
@@ -4255,7 +4255,7 @@ public final class b {
     }
 
     /** z(LZ7/j;J)V */
-    public static void z(Object self, Object arg1, long arg2) throws Throwable {
+    public static void z(Object self, Object lastSegment, long sendersCounter) throws Throwable {
         Object o0 = null, o4 = null, o5 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, iA1 = 0;
         long l4 = 0L, l6 = 0L;
@@ -4266,68 +4266,68 @@ public final class b {
                     i0 = 0;
                     o0 = null;
                     i1 = 1;
-                    o0 = api.c8.l.b(o0, i1, o0);
+                    o0 = api.c8.InlineList.b(o0, i1, o0);
                 case 1:
                     i2 = -1;
-                    if (arg1 == null) { block = 18; continue; }
+                    if (lastSegment == null) { block = 18; continue; }
                 case 2:
-                    i3 = api.Z7.c.b;
+                    i3 = api.Z7.BufferedChannel$c.b;
                     i3 = i3 - i1;
                 case 3:
                     if (i2 >= i3) { block = 17; continue; }
                 case 4:
-                    l4 = ((api.c8.C) arg1).j;
-                    i6 = api.Z7.c.b;
+                    l4 = ((api.c8.ConcurrentLinkedList$C) lastSegment).j;
+                    i6 = api.Z7.BufferedChannel$c.b;
                     l6 = (long) i6;
                     l4 = l4 * l6;
                     l6 = (long) i3;
                     l4 = l4 + l6;
-                    i4 = Long.compare(l4, arg2);
+                    i4 = Long.compare(l4, sendersCounter);
                     if (i4 < 0) { block = 18; continue; }
                 case 5:
-                    o4 = ((api.Z7.j) arg1).w(i3);
+                    o4 = ((api.Z7.BufferedChannel$j) lastSegment).w(i3);
                     if (o4 == null) { block = 14; continue; }
                 case 6:
-                    o5 = api.Z7.c.k();
+                    o5 = api.Z7.BufferedChannel$c.k();
                     if (o4 != o5) { block = 8; continue; }
                 case 7:
                     block = 14; continue;
                 case 8:
-                    i5 = (o4 instanceof api.Z7.v ? 1 : 0);
+                    i5 = (o4 instanceof api.Z7.BufferedChannel$v ? 1 : 0);
                     if (i5 == 0) { block = 11; continue; }
                 case 9:
-                    o5 = api.Z7.c.z();
-                    i5 = ((api.Z7.j) arg1).r(i3, o4, o5);
+                    o5 = api.Z7.BufferedChannel$c.z();
+                    i5 = ((api.Z7.BufferedChannel$j) lastSegment).r(i3, o4, o5);
                     if (i5 == 0) { block = 5; continue; }
                 case 10:
-                    o4 = bridge.Runtime.cast(o4, api.Z7.v.class);
-                    o4 = ((api.Z7.v) o4).a;
-                    o0 = api.c8.l.c(o0, o4);
-                    ((api.Z7.j) arg1).x(i3, i1);
+                    o4 = bridge.Runtime.cast(o4, api.Z7.BufferedChannel$v.class);
+                    o4 = ((api.Z7.BufferedChannel$v) o4).a;
+                    o0 = api.c8.InlineList.c(o0, o4);
+                    ((api.Z7.BufferedChannel$j) lastSegment).x(i3, i1);
                     block = 16; continue;
                 case 11:
-                    i5 = (o4 instanceof api.X7.M0 ? 1 : 0);
+                    i5 = (o4 instanceof api.X7.Waiter ? 1 : 0);
                     if (i5 == 0) { block = 16; continue; }
                 case 12:
-                    o5 = api.Z7.c.z();
-                    i5 = ((api.Z7.j) arg1).r(i3, o4, o5);
+                    o5 = api.Z7.BufferedChannel$c.z();
+                    i5 = ((api.Z7.BufferedChannel$j) lastSegment).r(i3, o4, o5);
                     if (i5 == 0) { block = 5; continue; }
                 case 13:
-                    o0 = api.c8.l.c(o0, o4);
-                    ((api.Z7.j) arg1).x(i3, i1);
+                    o0 = api.c8.InlineList.c(o0, o4);
+                    ((api.Z7.BufferedChannel$j) lastSegment).x(i3, i1);
                     block = 16; continue;
                 case 14:
-                    o5 = api.Z7.c.z();
-                    i4 = ((api.Z7.j) arg1).r(i3, o4, o5);
+                    o5 = api.Z7.BufferedChannel$c.z();
+                    i4 = ((api.Z7.BufferedChannel$j) lastSegment).r(i3, o4, o5);
                     if (i4 == 0) { block = 5; continue; }
                 case 15:
-                    ((api.c8.C) arg1).p();
+                    ((api.c8.ConcurrentLinkedList$C) lastSegment).p();
                 case 16:
                     i3 = i3 + -1;
                     block = 3; continue;
                 case 17:
-                    arg1 = ((api.c8.e) arg1).g();
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.j.class);
+                    lastSegment = ((api.c8.ConcurrentLinkedList$e) lastSegment).getPrev();
+                    lastSegment = bridge.Runtime.cast(lastSegment, api.Z7.BufferedChannel$j.class);
                     block = 1; continue;
                 case 18:
                     if (o0 == null) { block = 24; continue; }
@@ -4335,12 +4335,12 @@ public final class b {
                     iA1 = (o0 instanceof api.java.util.ArrayList ? 1 : 0);
                     if (iA1 != 0) { block = 21; continue; }
                 case 20:
-                    o0 = bridge.Runtime.cast(o0, api.X7.M0.class);
+                    o0 = bridge.Runtime.cast(o0, api.X7.Waiter.class);
                     ((api.Z7.b) self).s0(o0);
                     block = 24; continue;
                 case 21:
-                    arg1 = "null cannot be cast to non-null type java.util.ArrayList<E of kotlinx.coroutines.internal.InlineList>{ kotlin.collections.TypeAliasesKt.ArrayList<E of kotlinx.coroutines.internal.InlineList> }";
-                    api.kotlin.jvm.internal.p.d(o0, arg1);
+                    lastSegment = "null cannot be cast to non-null type java.util.ArrayList<E of kotlinx.coroutines.internal.InlineList>{ kotlin.collections.TypeAliasesKt.ArrayList<E of kotlinx.coroutines.internal.InlineList> }";
+                    api.kotlin.jvm.internal.Intrinsics.d(o0, lastSegment);
                     o0 = bridge.Runtime.cast(o0, api.java.util.ArrayList.class);
                     iA1 = ((api.java.util.ArrayList) o0).size();
                     iA1 = iA1 - i1;
@@ -4348,7 +4348,7 @@ public final class b {
                     if (i2 >= iA1) { block = 24; continue; }
                 case 23:
                     oA2 = ((api.java.util.ArrayList) o0).get(iA1);
-                    oA2 = bridge.Runtime.cast(oA2, api.X7.M0.class);
+                    oA2 = bridge.Runtime.cast(oA2, api.X7.Waiter.class);
                     ((api.Z7.b) self).s0(oA2);
                     iA1 = iA1 + -1;
                     block = 22; continue;
@@ -4366,33 +4366,33 @@ public final class b {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.X7.l ? 1 : 0);
+                    i0 = (arg1 instanceof api.X7.CancellableContinuation$l ? 1 : 0);
                     i1 = 2;
                     i2 = 0;
                     o2 = null;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     arg2 = "null cannot be cast to non-null type kotlinx.coroutines.CancellableContinuation<kotlin.Unit>";
-                    api.kotlin.jvm.internal.p.d(arg1, arg2);
-                    arg1 = bridge.Runtime.cast(arg1, api.X7.l.class);
-                    arg2 = api.m6.E.a;
-                    iA1 = api.Z7.c.C(arg1, arg2, o2, i1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, arg2);
+                    arg1 = bridge.Runtime.cast(arg1, api.X7.CancellableContinuation$l.class);
+                    arg2 = api.m6.Unit.a;
+                    iA1 = api.Z7.BufferedChannel$c.C(arg1, arg2, o2, i1, o2);
                     block = 10; continue;
                 case 2:
-                    i0 = (arg1 instanceof api.f8.b ? 1 : 0);
+                    i0 = (arg1 instanceof api.f8.Select$b ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 3:
                     o0 = "null cannot be cast to non-null type kotlinx.coroutines.selects.SelectImplementation<*>";
-                    api.kotlin.jvm.internal.p.d(arg1, o0);
-                    arg1 = bridge.Runtime.cast(arg1, api.f8.a.class);
-                    o0 = api.m6.E.a;
-                    arg1 = ((api.f8.a) arg1).f(self, o0);
-                    o0 = api.f8.d.REREGISTER;
+                    api.kotlin.jvm.internal.Intrinsics.d(arg1, o0);
+                    arg1 = bridge.Runtime.cast(arg1, api.f8.Select$a.class);
+                    o0 = api.m6.Unit.a;
+                    arg1 = ((api.f8.Select$a) arg1).f(self, o0);
+                    o0 = api.f8.Select$d.REREGISTER;
                     if (arg1 != o0) { block = 5; continue; }
                 case 4:
-                    ((api.Z7.j) arg2).s(arg3);
+                    ((api.Z7.BufferedChannel$j) arg2).s(arg3);
                 case 5:
-                    arg2 = api.f8.d.SUCCESSFUL;
+                    arg2 = api.f8.Select$d.SUCCESSFUL;
                     if (arg1 != arg2) { block = 7; continue; }
                 case 6:
                     iA1 = 1;
@@ -4402,13 +4402,13 @@ public final class b {
                     arg1 = null;
                     block = 10; continue;
                 case 8:
-                    iA2 = (arg1 instanceof api.Z7.b$b ? 1 : 0);
+                    iA2 = (arg1 instanceof api.Z7.BufferedChannel$b ? 1 : 0);
                     if (iA2 == 0) { block = 11; continue; }
                 case 9:
-                    arg1 = bridge.Runtime.cast(arg1, api.Z7.b$b.class);
-                    arg1 = ((api.Z7.b$b) arg1).a();
+                    arg1 = bridge.Runtime.cast(arg1, api.Z7.BufferedChannel$b.class);
+                    arg1 = ((api.Z7.BufferedChannel$b) arg1).getCont();
                     arg2 = api.java.lang.Boolean.TRUE;
-                    iA1 = api.Z7.c.C(arg1, arg2, o2, i1, o2);
+                    iA1 = api.Z7.BufferedChannel$c.C(arg1, arg2, o2, i1, o2);
                 case 10:
                     return iA1;
                 case 11:

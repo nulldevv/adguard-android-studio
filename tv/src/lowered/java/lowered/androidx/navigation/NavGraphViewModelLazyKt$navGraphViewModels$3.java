@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$3 */
+/** NavGraphViewModelLazy.kt (androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$3) */
 public final class NavGraphViewModelLazyKt$navGraphViewModels$3 {
     /** Lm6/g; */
     public Object $backStackEntry$delegate;
@@ -14,7 +14,7 @@ public final class NavGraphViewModelLazyKt$navGraphViewModels$3 {
         ((api.androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$3) self).$backStackEntry$delegate = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -28,7 +28,7 @@ public final class NavGraphViewModelLazyKt$navGraphViewModels$3 {
                     o0 = ((api.androidx.navigation.NavGraphViewModelLazyKt$navGraphViewModels$3) self).$extrasProducer;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    o0 = ((api.B6.a) o0).invoke();
+                    o0 = ((api.B6.Functions$a) o0).invoke();
                     o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.viewmodel.CreationExtras.class);
                     if (o0 != null) { block = 3; continue; }
                 case 2:

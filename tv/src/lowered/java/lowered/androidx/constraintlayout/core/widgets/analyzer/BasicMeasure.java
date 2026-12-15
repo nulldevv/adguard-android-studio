@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.BasicMeasure */
+/** BasicMeasure.java (androidx.constraintlayout.core.widgets.analyzer.BasicMeasure) */
 public final class BasicMeasure {
     public static final int AT_MOST = -2147483648;
     public static final boolean DEBUG = false;

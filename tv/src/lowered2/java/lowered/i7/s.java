@@ -1,6 +1,6 @@
 package lowered.i7;
 
-/** i7.s */
+/** typeEnhancementUtils.kt (i7.s) */
 public final class s {
 
     /** a(Li7/e;Ljava/util/Collection;ZZZ)Li7/e; */
@@ -12,9 +12,9 @@ public final class s {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "superQualifiers";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     o1 = ((api.java.lang.Iterable) arg2).iterator();
@@ -161,13 +161,13 @@ public final class s {
         Object o0 = null, o1 = null;
         int iA0 = 0;
         o0 = "<this>";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = "type";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        o0 = api.a7.B.v;
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+        o0 = api.a7.JvmAnnotationNames$B.v;
         o1 = "ENHANCED_NULLABILITY_ANNOTATION";
-        api.kotlin.jvm.internal.p.e(o0, o1);
-        iA0 = ((api.I7.r0) arg1).S(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
+        iA0 = ((api.I7.TypeSystemCommonBackendContext) arg1).S(arg2, o0);
         return iA0;
     }
 
@@ -220,10 +220,10 @@ public final class s {
                 case 5:
                     arg1 = o0;
                 case 6:
-                    iA1 = api.kotlin.jvm.internal.p.a(arg1, arg2);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(arg1, arg2);
                     if (iA1 == 0) { block = 9; continue; }
                 case 7:
-                    iA1 = api.kotlin.jvm.internal.p.a(arg4, arg3);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(arg4, arg3);
                     if (iA1 == 0) { block = 9; continue; }
                 case 8:
                     arg4 = o0;

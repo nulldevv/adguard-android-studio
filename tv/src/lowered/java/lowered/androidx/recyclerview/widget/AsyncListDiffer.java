@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.AsyncListDiffer */
+/** AsyncListDiffer.java (androidx.recyclerview.widget.AsyncListDiffer) */
 public final class AsyncListDiffer {
     /** Ljava/util/concurrent/Executor; */
     public static Object sMainThreadExecutor;

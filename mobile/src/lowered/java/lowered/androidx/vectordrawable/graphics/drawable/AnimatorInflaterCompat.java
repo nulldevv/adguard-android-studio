@@ -1,6 +1,6 @@
 package lowered.androidx.vectordrawable.graphics.drawable;
 
-/** androidx.vectordrawable.graphics.drawable.AnimatorInflaterCompat */
+/** AnimatorInflaterCompat.java (androidx.vectordrawable.graphics.drawable.AnimatorInflaterCompat) */
 public final class AnimatorInflaterCompat {
     public static final boolean DBG_ANIMATOR_INFLATER = false;
     public static final int MAX_NUM_POINTS = 100;

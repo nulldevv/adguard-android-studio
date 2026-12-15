@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.GridLayoutManager$SpanSizeLookup */
+/** GridLayoutManager.java (androidx.recyclerview.widget.GridLayoutManager$SpanSizeLookup) */
 public abstract class GridLayoutManager$SpanSizeLookup {
     public boolean mCacheSpanGroupIndices;
     public boolean mCacheSpanIndices;

@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.utils;
 
-/** androidx.work.impl.utils.WorkTimer */
+/** WorkTimer.java (androidx.work.impl.utils.WorkTimer) */
 public final class WorkTimer {
     public static String TAG;
     /** Ljava/util/Map; */

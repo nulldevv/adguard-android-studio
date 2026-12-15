@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.MaterialStyledDatePickerDialog */
+/** MaterialStyledDatePickerDialog.java (com.google.android.material.datepicker.MaterialStyledDatePickerDialog) */
 public final class MaterialStyledDatePickerDialog {
     public static final int DEF_STYLE_ATTR = 16843612;
     public static int DEF_STYLE_RES;

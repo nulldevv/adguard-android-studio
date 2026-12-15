@@ -1,6 +1,6 @@
 package lowered.androidx.loader.content;
 
-/** androidx.loader.content.AsyncTaskLoader$LoadTask */
+/** AsyncTaskLoader.java (androidx.loader.content.AsyncTaskLoader$LoadTask) */
 public final class AsyncTaskLoader$LoadTask {
     /** Ljava/util/concurrent/CountDownLatch; */
     public Object mDone;

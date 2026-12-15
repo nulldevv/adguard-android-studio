@@ -1,6 +1,6 @@
 package lowered.i7;
 
-/** i7.b */
+/** typeEnhancement.kt (i7.b) */
 public final class b {
     /** Li7/b; */
     public static Object a;
@@ -43,7 +43,7 @@ public final class b {
     /** d()Lq7/c; */
     public static Object d(Object self) throws Throwable {
         Object o0 = null;
-        o0 = api.S6.c$a.a(self);
+        o0 = api.S6.AnnotationDescriptor$a.a(self);
         return o0;
     }
 

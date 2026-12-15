@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.annotation;
 
-/** com.fasterxml.jackson.databind.annotation.JsonSerialize */
+/** JsonSerialize.java (com.fasterxml.jackson.databind.annotation.JsonSerialize) */
 public abstract class JsonSerialize {
 
     /** as()Ljava/lang/Class; */

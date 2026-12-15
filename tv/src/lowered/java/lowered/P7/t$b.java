@@ -1,6 +1,6 @@
 package lowered.P7;
 
-/** P7.t$b */
+/** modifierChecks.kt (P7.t$b) */
 public final class t$b {
     public int b;
 
@@ -32,8 +32,8 @@ public final class t$b {
             switch (block) {
                 case 0:
                     o0 = "functionDescriptor";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    arg1 = ((api.R6.a) arg1).i();
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
+                    arg1 = ((api.R6.CallableDescriptor) arg1).i();
                     iA1 = ((api.java.util.List) arg1).size();
                     i0 = ((api.P7.t$b) self).b;
                     if (iA1 != i0) { block = 2; continue; }

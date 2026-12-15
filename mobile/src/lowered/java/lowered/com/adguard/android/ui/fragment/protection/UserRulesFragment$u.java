@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.UserRulesFragment$u */
+/** UserRulesFragment.kt (com.adguard.android.ui.fragment.protection.UserRulesFragment$u) */
 public final class UserRulesFragment$u {
     /** Lcom/adguard/android/ui/fragment/protection/UserRulesFragment; */
     public Object e;
@@ -22,7 +22,7 @@ public final class UserRulesFragment$u {
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$u) self).k = arg4;
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$u) self).l = arg5;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -37,14 +37,14 @@ public final class UserRulesFragment$u {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i3 = 0, i4 = 0, i5 = 0, i6 = 0;
         arg3 = "$view";
-        api.kotlin.jvm.internal.p.g(arg1, arg3);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
         arg3 = "$configuration";
-        api.kotlin.jvm.internal.p.g(arg2, arg3);
-        o0 = api.g5.k.a;
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg3);
+        o0 = api.g5.Navigation.a;
         o1 = ((api.android.view.View) arg1).getContext();
         arg1 = "getContext(...)";
-        api.kotlin.jvm.internal.p.f(o1, arg1);
-        o2 = ((api.X2.c$d) arg2).e();
+        api.kotlin.jvm.internal.Intrinsics.f(o1, arg1);
+        o2 = ((api.X2.UserRulesViewModel$d) arg2).getRedirectToKbLink();
         i5 = 12;
         i6 = 0;
         o6 = null;
@@ -52,7 +52,7 @@ public final class UserRulesFragment$u {
         o3 = null;
         i4 = 0;
         o4 = null;
-        api.g5.k.F(o0, o1, o2, o3, i4, i5, o6);
+        api.g5.Navigation.F(o0, o1, o2, o3, i4, i5, o6);
         return;
     }
 
@@ -70,9 +70,9 @@ public final class UserRulesFragment$u {
                     o2 = null;
                     i3 = 1;
                     o4 = "configurationHolder";
-                    api.kotlin.jvm.internal.p.g(o1, o4);
-                    o4 = ((api.C5.b) arg1).a();
-                    o4 = bridge.Runtime.cast(o4, api.X2.c$d.class);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o4);
+                    o4 = ((api.C5.OptionalHolder) arg1).a();
+                    o4 = bridge.Runtime.cast(o4, api.X2.UserRulesViewModel$d.class);
                     if (o4 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -88,10 +88,10 @@ public final class UserRulesFragment$u {
                     o1 = api.com.adguard.android.ui.fragment.protection.UserRulesFragment.F(o1);
                     if (o1 == null) { block = 5; continue; }
                 case 4:
-                    o2 = ((api.X2.c$d) o4).b();
-                    api.X4.b.g(o1, o2);
+                    o2 = ((api.X2.UserRulesViewModel$d) o4).getColorStrategy();
+                    api.X4.ViewColorStrategyExtensions.g(o1, o2);
                 case 5:
-                    ((api.N4.Q) o5).a();
+                    ((api.N4.RecyclerAssistant) o5).a();
                     return;
                 case 6:
                     o5 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$u) o0).e;
@@ -130,8 +130,8 @@ public final class UserRulesFragment$u {
                     o8 = api.com.adguard.android.ui.fragment.protection.UserRulesFragment.F(o6);
                     if (o8 == null) { block = 10; continue; }
                 case 9:
-                    o9 = ((api.X2.c$d) o4).b();
-                    api.X4.b.g(o8, o9);
+                    o9 = ((api.X2.UserRulesViewModel$d) o4).getColorStrategy();
+                    api.X4.ViewColorStrategyExtensions.g(o8, o9);
                 case 10:
                     i8 = api.e.f.z9;
                     o8 = ((api.android.view.View) o7).findViewById(i8);
@@ -152,7 +152,7 @@ public final class UserRulesFragment$u {
                     i4 = api.com.adguard.android.ui.fragment.protection.UserRulesFragment.M(o6, o4);
                     ((api.android.widget.TextView) o5).setText(i4);
                 case 14:
-                    o6 = api.h5.a.a;
+                    o6 = api.h5.Animation.a;
                     o7 = new api.android.view.View[i3];
                     ((Object[]) o7)[i2] = o1;
                     o4 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$u) o0).j;
@@ -170,8 +170,8 @@ public final class UserRulesFragment$u {
                     o8 = null;
                     i10 = 0;
                     o10 = null;
-                    api.h5.a.r(o6, o7, i8, o9, i10, o11, i12, o13);
-                    o14 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.a.a;
+                    api.h5.Animation.r(o6, o7, i8, o9, i10, o11, i12, o13);
+                    o14 = api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingViewOrchestrator.a;
                     o15 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$u) o0).k;
                     o1 = ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$u) o0).e;
                     o16 = api.com.adguard.android.ui.fragment.protection.UserRulesFragment.J(o1);
@@ -191,7 +191,7 @@ public final class UserRulesFragment$u {
                     o9 = api.java.lang.Integer.valueOf(i3);
                     o3 = new api.java.lang.Integer[] {(api.java.lang.Integer) o4, (api.java.lang.Integer) o5, (api.java.lang.Integer) o6, (api.java.lang.Integer) o7, (api.java.lang.Integer) o8, (api.java.lang.Integer) o9};
                     o3 = api.f7.q.p(o3);
-                    o3 = api.e7.t.a(o2, o3);
+                    o3 = api.e7.Tuples$t.a(o2, o3);
                     o18 = api.f7.L.e(o3);
                     i3 = api.e.f.k2;
                     o3 = api.java.lang.Integer.valueOf(i3);
@@ -199,10 +199,10 @@ public final class UserRulesFragment$u {
                     o4 = api.java.lang.Integer.valueOf(i4);
                     o3 = new api.java.lang.Integer[] {(api.java.lang.Integer) o3, (api.java.lang.Integer) o4};
                     o3 = api.f7.q.p(o3);
-                    o2 = api.e7.t.a(o2, o3);
+                    o2 = api.e7.Tuples$t.a(o2, o3);
                     o19 = api.f7.L.e(o2);
                     o17 = o1;
-                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.a) o14).a(o15, o16, o17, o18, o19);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.collapsing.CollapsingViewOrchestrator) o14).a(o15, o16, o17, o18, o19);
                     return;
             }
         }
@@ -210,9 +210,9 @@ public final class UserRulesFragment$u {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.C5.b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.C5.OptionalHolder.class);
         ((api.com.adguard.android.ui.fragment.protection.UserRulesFragment$u) self).b(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

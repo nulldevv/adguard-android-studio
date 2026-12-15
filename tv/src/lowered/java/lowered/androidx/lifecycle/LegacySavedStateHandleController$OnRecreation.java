@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.LegacySavedStateHandleController$OnRecreation */
+/** LegacySavedStateHandleController.kt (androidx.lifecycle.LegacySavedStateHandleController$OnRecreation) */
 public final class LegacySavedStateHandleController$OnRecreation {
 
     /** <init>()V */
@@ -10,7 +10,7 @@ public final class LegacySavedStateHandleController$OnRecreation {
     }
 
     /** onRecreated(Landroidx/savedstate/SavedStateRegistryOwner;)V */
-    public static void onRecreated(Object self, Object arg1) throws Throwable {
+    public static void onRecreated(Object self, Object owner) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i0 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -18,14 +18,14 @@ public final class LegacySavedStateHandleController$OnRecreation {
             switch (block) {
                 case 0:
                     o0 = "owner";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
-                    i0 = (arg1 instanceof api.androidx.lifecycle.ViewModelStoreOwner ? 1 : 0);
+                    api.kotlin.jvm.internal.Intrinsics.f(owner, o0);
+                    i0 = (owner instanceof api.androidx.lifecycle.ViewModelStoreOwner ? 1 : 0);
                     if (i0 == 0) { block = 7; continue; }
                 case 1:
-                    o0 = arg1;
+                    o0 = owner;
                     o0 = bridge.Runtime.cast(o0, api.androidx.lifecycle.ViewModelStoreOwner.class);
                     o0 = ((api.androidx.lifecycle.ViewModelStoreOwner) o0).getViewModelStore();
-                    o1 = ((api.androidx.savedstate.SavedStateRegistryOwner) arg1).getSavedStateRegistry();
+                    o1 = ((api.androidx.savedstate.SavedStateRegistryOwner) owner).getSavedStateRegistry();
                     o2 = ((api.androidx.lifecycle.ViewModelStore) o0).keys();
                     o2 = ((api.java.util.Set) o2).iterator();
                 case 2:
@@ -35,26 +35,26 @@ public final class LegacySavedStateHandleController$OnRecreation {
                     o3 = ((api.java.util.Iterator) o2).next();
                     o3 = bridge.Runtime.cast(o3, api.java.lang.String.class);
                     o3 = ((api.androidx.lifecycle.ViewModelStore) o0).get(o3);
-                    api.kotlin.jvm.internal.p.c(o3);
-                    o4 = ((api.androidx.lifecycle.LifecycleOwner) arg1).getLifecycle();
+                    api.kotlin.jvm.internal.Intrinsics.c(o3);
+                    o4 = ((api.androidx.lifecycle.LifecycleOwner) owner).getLifecycle();
                     api.androidx.lifecycle.LegacySavedStateHandleController.attachHandleIfNeeded(o3, o1, o4);
                     block = 2; continue;
                 case 4:
-                    arg1 = ((api.androidx.lifecycle.ViewModelStore) o0).keys();
-                    iA1 = ((api.java.util.Collection) arg1).isEmpty();
+                    owner = ((api.androidx.lifecycle.ViewModelStore) o0).keys();
+                    iA1 = ((api.java.util.Collection) owner).isEmpty();
                     iA1 = iA1 ^ 1;
                     if (iA1 == 0) { block = 6; continue; }
                 case 5:
-                    arg1 = api.androidx.lifecycle.LegacySavedStateHandleController$OnRecreation.class;
-                    ((api.androidx.savedstate.SavedStateRegistry) o1).runOnNextRecreation(arg1);
+                    owner = api.androidx.lifecycle.LegacySavedStateHandleController$OnRecreation.class;
+                    ((api.androidx.savedstate.SavedStateRegistry) o1).runOnNextRecreation(owner);
                 case 6:
                     return;
                 case 7:
-                    arg1 = api.java.lang.IllegalStateException.$allocate();
+                    owner = api.java.lang.IllegalStateException.$allocate();
                     o0 = "Internal error: OnRecreation should be registered only on components that implement ViewModelStoreOwner";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalStateException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalStateException) owner).$init(o0);
+                    throw (Throwable) owner;
             }
         }
     }

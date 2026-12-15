@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ShareCompat$IntentReader */
+/** ShareCompat.java (androidx.core.app.ShareCompat$IntentReader) */
 public final class ShareCompat$IntentReader {
     public static final String TAG = "IntentReader";
     /** Landroid/content/ComponentName; */
@@ -86,7 +86,7 @@ public final class ShareCompat$IntentReader {
                     o0 = caughtError;
                     o2 = "IntentReader";
                     o3 = "Could not retrieve icon for calling activity";
-                    api.io.sentry.android.core.w0.e(o2, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o3, o0);
                     return o1;
             }
         }
@@ -124,7 +124,7 @@ public final class ShareCompat$IntentReader {
                     o0 = caughtError;
                     o2 = "IntentReader";
                     o3 = "Could not retrieve icon for calling application";
-                    api.io.sentry.android.core.w0.e(o2, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o3, o0);
                     return o1;
             }
         }
@@ -165,7 +165,7 @@ public final class ShareCompat$IntentReader {
                     o0 = caughtError;
                     o2 = "IntentReader";
                     o3 = "Could not retrieve label for calling application";
-                    api.io.sentry.android.core.w0.e(o2, o3, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o2, o3, o0);
                     return o1;
             }
         }

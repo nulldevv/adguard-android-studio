@@ -1,5 +1,5 @@
 package lowered.androidx.work.impl.utils.futures;
 
-/** androidx.work.impl.utils.futures.package-info */
+/** package-info.java (androidx.work.impl.utils.futures.package-info) */
 public final class package$u002dinfo {
 }

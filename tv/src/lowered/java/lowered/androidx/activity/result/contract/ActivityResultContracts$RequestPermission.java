@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result.contract;
 
-/** androidx.activity.result.contract.ActivityResultContracts$RequestPermission */
+/** ActivityResultContracts.kt (androidx.activity.result.contract.ActivityResultContracts$RequestPermission) */
 public final class ActivityResultContracts$RequestPermission {
 
     /** <init>()V */
@@ -17,16 +17,16 @@ public final class ActivityResultContracts$RequestPermission {
     }
 
     /** createIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/content/Intent; */
-    public static Object createIntent$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createIntent2(Object self, Object context, Object input) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = "input";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
-        arg1 = api.androidx.activity.result.contract.ActivityResultContracts$RequestMultiplePermissions.Companion;
-        arg2 = new api.java.lang.String[] {(api.java.lang.String) arg2};
-        arg1 = ((api.androidx.activity.result.contract.ActivityResultContracts$RequestMultiplePermissions$Companion) arg1).createIntent$activity_release(arg2);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        context = "input";
+        api.kotlin.jvm.internal.Intrinsics.f(input, context);
+        context = api.androidx.activity.result.contract.ActivityResultContracts$RequestMultiplePermissions.Companion;
+        input = new api.java.lang.String[] {(api.java.lang.String) input};
+        context = ((api.androidx.activity.result.contract.ActivityResultContracts$RequestMultiplePermissions$Companion) context).createIntent$activity_release(input);
+        return context;
     }
 
     /** getSynchronousResult(Landroid/content/Context;Ljava/lang/Object;)Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult; */
@@ -37,7 +37,7 @@ public final class ActivityResultContracts$RequestPermission {
     }
 
     /** getSynchronousResult(Landroid/content/Context;Ljava/lang/String;)Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult; */
-    public static Object getSynchronousResult$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object getSynchronousResult2(Object self, Object context, Object input) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         int block = 0;
@@ -45,44 +45,44 @@ public final class ActivityResultContracts$RequestPermission {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     o0 = "input";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    iA1 = api.androidx.core.content.ContextCompat.checkSelfPermission(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(input, o0);
+                    iA1 = api.androidx.core.content.ContextCompat.checkSelfPermission(context, input);
                     if (iA1 != 0) { block = 2; continue; }
                 case 1:
-                    arg1 = api.androidx.activity.result.contract.ActivityResultContract$SynchronousResult.$allocate();
-                    arg2 = api.java.lang.Boolean.TRUE;
-                    ((api.androidx.activity.result.contract.ActivityResultContract$SynchronousResult) arg1).$init(arg2);
+                    context = api.androidx.activity.result.contract.ActivityResultContract$SynchronousResult.$allocate();
+                    input = api.java.lang.Boolean.TRUE;
+                    ((api.androidx.activity.result.contract.ActivityResultContract$SynchronousResult) context).$init(input);
                     block = 3; continue;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    context = null;
                 case 3:
-                    return arg1;
+                    return context;
             }
         }
     }
 
     /** parseResult(ILandroid/content/Intent;)Ljava/lang/Boolean; */
-    public static Object parseResult(Object self, int arg1, Object arg2) throws Throwable {
+    public static Object parseResult(Object self, int resultCode, Object intent) throws Throwable {
         Object oA1 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg2 == null) { block = 10; continue; }
+                    if (intent == null) { block = 10; continue; }
                 case 1:
                     i0 = -1;
-                    if (arg1 == i0) { block = 3; continue; }
+                    if (resultCode == i0) { block = 3; continue; }
                 case 2:
                     block = 10; continue;
                 case 3:
                     oA1 = "androidx.activity.result.contract.extra.PERMISSION_GRANT_RESULTS";
-                    oA1 = ((api.android.content.Intent) arg2).getIntArrayExtra(oA1);
+                    oA1 = ((api.android.content.Intent) intent).getIntArrayExtra(oA1);
                     iA2 = 0;
-                    arg2 = null;
+                    intent = null;
                     if (oA1 == null) { block = 9; continue; }
                 case 4:
                     i0 = java.lang.reflect.Array.getLength(oA1);

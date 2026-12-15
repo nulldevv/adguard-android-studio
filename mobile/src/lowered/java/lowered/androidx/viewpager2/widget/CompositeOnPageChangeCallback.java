@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.widget;
 
-/** androidx.viewpager2.widget.CompositeOnPageChangeCallback */
+/** CompositeOnPageChangeCallback.java (androidx.viewpager2.widget.CompositeOnPageChangeCallback) */
 public final class CompositeOnPageChangeCallback {
     /** Ljava/util/List; */
     public Object mCallbacks;

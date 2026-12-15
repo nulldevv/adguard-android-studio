@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$c$a */
+/** AppRulesFragment.kt (com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$c$a) */
 public final class AppRulesFragment$t$a$a$c$a {
     /** Lcom/adguard/android/ui/fragment/protection/firewall/AppRulesFragment$t$a$a$c$a; */
     public static Object e;
@@ -18,7 +18,7 @@ public final class AppRulesFragment$t$a$a$c$a {
     public static void initialize(Object self) throws Throwable {
         int i0 = 0;
         i0 = 2;
-        ((api.kotlin.jvm.internal.r) self).$init(i0);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(i0);
         return;
     }
 
@@ -31,9 +31,9 @@ public final class AppRulesFragment$t$a$a$c$a {
             switch (block) {
                 case 0:
                     o0 = "$this$filterWithNormalizedQuery";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "query";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     i0 = (arg1 instanceof api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$e ? 1 : 0);
                     i1 = 0;
                     o1 = null;
@@ -55,7 +55,7 @@ public final class AppRulesFragment$t$a$a$c$a {
                     o3 = bridge.Runtime.cast(o3, api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$f.class);
                     o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$f) o3).j();
                     o3 = ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$f) o3).k();
-                    o3 = api.e7.t.a(o4, o3);
+                    o3 = api.e7.Tuples$t.a(o4, o3);
                     ((api.java.util.Collection) o0).add(o3);
                     block = 2; continue;
                 case 4:
@@ -70,13 +70,13 @@ public final class AppRulesFragment$t$a$a$c$a {
                     if (i0 == 0) { block = 15; continue; }
                 case 8:
                     o0 = ((api.java.util.Iterator) arg1).next();
-                    o0 = bridge.Runtime.cast(o0, api.e7.n.class);
-                    o3 = ((api.e7.n) o0).c();
+                    o0 = bridge.Runtime.cast(o0, api.e7.Tuples$n.class);
+                    o3 = ((api.e7.Tuples$n) o0).c();
                     o3 = bridge.Runtime.cast(o3, api.java.lang.CharSequence.class);
                     i3 = api.N8.o.N(o3, arg2, i2);
                     if (i3 != 0) { block = 10; continue; }
                 case 9:
-                    o0 = ((api.e7.n) o0).d();
+                    o0 = ((api.e7.Tuples$n) o0).d();
                     o0 = bridge.Runtime.cast(o0, api.java.lang.CharSequence.class);
                     i0 = api.N8.o.N(o0, arg2, i2);
                     if (i0 == 0) { block = 7; continue; }
@@ -106,7 +106,7 @@ public final class AppRulesFragment$t$a$a$c$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.S.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.RecyclerEntities$S.class);
         arg2 = bridge.Runtime.cast(arg2, api.java.lang.String.class);
         arg1 = ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$c$a) self).a(arg1, arg2);
         return arg1;

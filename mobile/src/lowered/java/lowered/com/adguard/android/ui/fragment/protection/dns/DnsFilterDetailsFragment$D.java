@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.dns;
 
-/** com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$D */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$D) */
 public final class DnsFilterDetailsFragment$D {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class DnsFilterDetailsFragment$D {
         ((api.com.adguard.android.ui.fragment.protection.dns.DnsFilterDetailsFragment$D) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

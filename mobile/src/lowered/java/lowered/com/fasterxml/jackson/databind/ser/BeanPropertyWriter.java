@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.BeanPropertyWriter */
+/** BeanPropertyWriter.java (com.fasterxml.jackson.databind.ser.BeanPropertyWriter) */
 public final class BeanPropertyWriter {
     /** Ljava/lang/Object; */
     public static Object MARKER_FOR_EMPTY;

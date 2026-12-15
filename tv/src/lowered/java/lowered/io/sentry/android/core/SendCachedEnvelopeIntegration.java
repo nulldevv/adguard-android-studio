@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.SendCachedEnvelopeIntegration */
+/** SendCachedEnvelopeIntegration.java (io.sentry.android.core.SendCachedEnvelopeIntegration) */
 public final class SendCachedEnvelopeIntegration {
     /** Lio/sentry/k1; */
     public Object e;
@@ -38,8 +38,8 @@ public final class SendCachedEnvelopeIntegration {
         ((api.java.util.concurrent.atomic.AtomicBoolean) o0).$init(i1);
         ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).p = o0;
         o0 = "SendFireAndForgetFactory is required";
-        arg1 = api.io.sentry.util.p.c(arg1, o0);
-        arg1 = bridge.Runtime.cast(arg1, api.io.sentry.k1.class);
+        arg1 = api.io.sentry.util.Objects.c(arg1, o0);
+        arg1 = bridge.Runtime.cast(arg1, api.io.sentry.SendCachedEnvelopeFireAndForgetIntegration$k1.class);
         ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).e = arg1;
         ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).i = arg2;
         return;
@@ -65,7 +65,7 @@ public final class SendCachedEnvelopeIntegration {
                     o0 = ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).k;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.io.sentry.L) o0).d(self);
+                    ((api.io.sentry.IConnectionStatusProvider) o0).d(self);
                 case 2:
                     return;
             }
@@ -93,8 +93,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 1:
                     try {
-                        arg2 = ((api.io.sentry.q2) arg1).getLogger();
-                        o0 = api.io.sentry.h2.INFO;
+                        arg2 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                        o0 = api.io.sentry.SentryLevel.INFO;
                         o2 = "SendCachedEnvelopeIntegration, not trying to send after closing.";
                         o1 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) arg2).c(o0, o2, o1);
@@ -123,11 +123,11 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 4:
                     try {
-                        o0 = ((api.io.sentry.q2) arg1).getConnectionStatusProvider();
+                        o0 = ((api.io.sentry.SentryOptions) arg1).getConnectionStatusProvider();
                         ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).k = o0;
-                        ((api.io.sentry.L) o0).c(self);
+                        ((api.io.sentry.IConnectionStatusProvider) o0).c(self);
                         o0 = ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).e;
-                        o0 = ((api.io.sentry.k1) o0).d(arg2, arg1);
+                        o0 = ((api.io.sentry.SendCachedEnvelopeFireAndForgetIntegration$k1) o0).d(arg2, arg1);
                         ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).n = o0;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -143,8 +143,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 6:
                     try {
-                        o0 = ((api.io.sentry.L) o0).b();
-                        o2 = api.io.sentry.L$a.DISCONNECTED;
+                        o0 = ((api.io.sentry.IConnectionStatusProvider) o0).b();
+                        o2 = api.io.sentry.IConnectionStatusProvider$a.DISCONNECTED;
                         if (o0 != o2) { block = 8; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -152,8 +152,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 7:
                     try {
-                        arg2 = ((api.io.sentry.q2) arg1).getLogger();
-                        o0 = api.io.sentry.h2.INFO;
+                        arg2 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                        o0 = api.io.sentry.SentryLevel.INFO;
                         o2 = "SendCachedEnvelopeIntegration, no connection.";
                         o1 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) arg2).c(o0, o2, o1);
@@ -164,7 +164,7 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 8:
                     try {
-                        arg2 = ((api.io.sentry.O) arg2).d();
+                        arg2 = ((api.io.sentry.IHub) arg2).d();
                         if (arg2 == null) { block = 11; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -172,8 +172,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 9:
                     try {
-                        o0 = api.io.sentry.i.All;
-                        iA2 = ((api.io.sentry.transport.z) arg2).N(o0);
+                        o0 = api.io.sentry.DataCategory.All;
+                        iA2 = ((api.io.sentry.transport.RateLimiter) arg2).N(o0);
                         if (iA2 == 0) { block = 11; continue; }
                     } catch (Throwable error) {
                         caughtError = error;
@@ -181,8 +181,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 10:
                     try {
-                        arg2 = ((api.io.sentry.q2) arg1).getLogger();
-                        o0 = api.io.sentry.h2.INFO;
+                        arg2 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                        o0 = api.io.sentry.SentryLevel.INFO;
                         o2 = "SendCachedEnvelopeIntegration, rate limiting active.";
                         o1 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) arg2).c(o0, o2, o1);
@@ -201,8 +201,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 12:
                     try {
-                        arg2 = ((api.io.sentry.q2) arg1).getLogger();
-                        o0 = api.io.sentry.h2.ERROR;
+                        arg2 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                        o0 = api.io.sentry.SentryLevel.ERROR;
                         o2 = "SendCachedEnvelopeIntegration factory is null.";
                         o1 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) arg2).c(o0, o2, o1);
@@ -213,7 +213,7 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 13:
                     try {
-                        ((api.io.sentry.h1) arg2).a();
+                        ((api.io.sentry.SendCachedEnvelopeFireAndForgetIntegration$h1) arg2).a();
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 2; continue;
@@ -221,8 +221,8 @@ public final class SendCachedEnvelopeIntegration {
                 case 14:
                     block = 16; continue;
                 case 15:
-                    arg1 = ((api.io.sentry.q2) arg1).getLogger();
-                    o0 = api.io.sentry.h2.ERROR;
+                    arg1 = ((api.io.sentry.SentryOptions) arg1).getLogger();
+                    o0 = api.io.sentry.SentryLevel.ERROR;
                     o1 = "Failed trying to send cached events.";
                     ((api.io.sentry.ILogger) arg1).b(o0, o1, arg2);
                 case 16:
@@ -264,12 +264,12 @@ public final class SendCachedEnvelopeIntegration {
                     bridge.Runtime.lock(self);
                 case 1:
                     try {
-                        o0 = ((api.io.sentry.q2) arg2).getExecutorService();
+                        o0 = ((api.io.sentry.SentryOptions) arg2).getExecutorService();
                         o1 = api.io.sentry.android.core.p0.$allocate();
                         ((api.io.sentry.android.core.p0) o1).$init(self, arg2, arg1);
-                        arg1 = ((api.io.sentry.Y) o0).submit(o1);
+                        arg1 = ((api.io.sentry.ISentryExecutorService) o0).submit(o1);
                         o0 = ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).i;
-                        o0 = ((api.io.sentry.util.m) o0).a();
+                        o0 = ((api.io.sentry.util.LazyEvaluator) o0).a();
                         o0 = bridge.Runtime.cast(o0, api.java.lang.Boolean.class);
                         i0 = ((api.java.lang.Boolean) o0).booleanValue();
                         i1 = 0;
@@ -297,8 +297,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 3:
                     try {
-                        o0 = ((api.io.sentry.q2) arg2).getLogger();
-                        o2 = api.io.sentry.h2.DEBUG;
+                        o0 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o2 = api.io.sentry.SentryLevel.DEBUG;
                         o3 = "Startup Crash marker exists, blocking flush.";
                         o4 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) o0).c(o2, o3, o4);
@@ -334,8 +334,8 @@ public final class SendCachedEnvelopeIntegration {
                     block = 13; continue;
                 case 8:
                     try {
-                        arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                        o0 = api.io.sentry.h2.DEBUG;
+                        arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o0 = api.io.sentry.SentryLevel.DEBUG;
                         o2 = "Synchronous send timed out, continuing in the background.";
                         o3 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) arg1).c(o0, o2, o3);
@@ -348,8 +348,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 9:
                     try {
-                        arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                        o0 = api.io.sentry.h2.DEBUG;
+                        arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o0 = api.io.sentry.SentryLevel.DEBUG;
                         o2 = "SendCachedEnvelopeIntegration installed.";
                         o1 = new api.java.lang.Object[i1];
                         ((api.io.sentry.ILogger) arg1).c(o0, o2, o1);
@@ -364,8 +364,8 @@ public final class SendCachedEnvelopeIntegration {
                     block = 14; continue;
                 case 11:
                     try {
-                        arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                        o0 = api.io.sentry.h2.ERROR;
+                        arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o0 = api.io.sentry.SentryLevel.ERROR;
                         o1 = "Failed to call the executor. Cached events will not be sent";
                         ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                         block = 14; continue;
@@ -383,8 +383,8 @@ public final class SendCachedEnvelopeIntegration {
                     }
                 case 13:
                     try {
-                        arg2 = ((api.io.sentry.q2) arg2).getLogger();
-                        o0 = api.io.sentry.h2.ERROR;
+                        arg2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                        o0 = api.io.sentry.SentryLevel.ERROR;
                         o1 = "Failed to call the executor. Cached events will not be sent. Did you call Sentry.close()?";
                         ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                     } catch (Throwable error) {
@@ -410,8 +410,8 @@ public final class SendCachedEnvelopeIntegration {
             switch (block) {
                 case 0:
                     o0 = "Hub is required";
-                    o0 = api.io.sentry.util.p.c(arg1, o0);
-                    o0 = bridge.Runtime.cast(o0, api.io.sentry.O.class);
+                    o0 = api.io.sentry.util.Objects.c(arg1, o0);
+                    o0 = bridge.Runtime.cast(o0, api.io.sentry.IHub.class);
                     ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).l = o0;
                     i0 = (arg2 instanceof api.io.sentry.android.core.SentryAndroidOptions ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
@@ -424,17 +424,17 @@ public final class SendCachedEnvelopeIntegration {
                     o0 = null;
                 case 3:
                     o1 = "SentryAndroidOptions is required";
-                    o0 = api.io.sentry.util.p.c(o0, o1);
+                    o0 = api.io.sentry.util.Objects.c(o0, o1);
                     o0 = bridge.Runtime.cast(o0, api.io.sentry.android.core.SentryAndroidOptions.class);
                     ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).m = o0;
-                    o0 = ((api.io.sentry.q2) arg2).getCacheDirPath();
+                    o0 = ((api.io.sentry.SentryOptions) arg2).getCacheDirPath();
                     o1 = ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).e;
-                    o2 = ((api.io.sentry.q2) arg2).getLogger();
-                    i0 = ((api.io.sentry.k1) o1).e(o0, o2);
+                    o2 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    i0 = ((api.io.sentry.SendCachedEnvelopeFireAndForgetIntegration$k1) o1).e(o0, o2);
                     if (i0 != 0) { block = 5; continue; }
                 case 4:
-                    arg1 = ((api.io.sentry.q2) arg2).getLogger();
-                    arg2 = api.io.sentry.h2.ERROR;
+                    arg1 = ((api.io.sentry.SentryOptions) arg2).getLogger();
+                    arg2 = api.io.sentry.SentryLevel.ERROR;
                     i0 = 0;
                     o0 = null;
                     o0 = new api.java.lang.Object[i0];
@@ -443,7 +443,7 @@ public final class SendCachedEnvelopeIntegration {
                     return;
                 case 5:
                     arg2 = "SendCachedEnvelope";
-                    api.io.sentry.util.k.a(arg2);
+                    api.io.sentry.util.IntegrationUtils.a(arg2);
                     arg2 = ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).m;
                     ((api.io.sentry.android.core.SendCachedEnvelopeIntegration) self).o(arg1, arg2);
                     return;

@@ -11,11 +11,12 @@ def sourceIndex = file('sources.tsv')
 def attributes = file('attributes.jsonl')
 def headers = layout.buildDirectory.file('generated/ported/headers.jar')
 def compilerTool = rootProject.file('tools/CompilePorted.java')
-def javaSources = fileTree('src') { include 'ported*/java/**/*.java' }
+def javaSources = fileTree('src') { include 'ported*/java/**/*.java', 'readable*/java/**/*.java' }
 
+// Both groups use the same javac invocation so types can reference each other.
 // Expose the additional Java source roots in Android Studio. Only the dedicated
 // javac task writes these classes, since the default output directory folds case.
-def portRoots = file('src').listFiles().findAll { it.name ==~ /ported[0-9]*/ }
+def portRoots = file('src').listFiles().findAll { it.name ==~ /(ported|readable)[0-9]*/ }
         .collect { new File(it, 'java') }.findAll { it.isDirectory() }
 portRoots.each { android.sourceSets.main.java.srcDir(it) }
 tasks.withType(JavaCompile).configureEach {

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transition;
 
-/** com.google.android.material.transition.FitModeEvaluators */
+/** FitModeEvaluators.java (com.google.android.material.transition.FitModeEvaluators) */
 public final class FitModeEvaluators {
     /** Lcom/google/android/material/transition/FitModeEvaluator; */
     public static Object HEIGHT;

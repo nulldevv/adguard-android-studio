@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.FixedOffsetTimeZone$Companion */
+/** TimeZoneJvm.kt (kotlinx.datetime.FixedOffsetTimeZone$Companion) */
 public final class FixedOffsetTimeZone$Companion {
 
     /** <init>()V */

@@ -1,6 +1,6 @@
 package lowered.androidx.work;
 
-/** androidx.work.JobListenableFuture */
+/** ListenableFuture.kt (androidx.work.JobListenableFuture) */
 public final class JobListenableFuture {
     /** LX7/n0; */
     public Object job;
@@ -8,18 +8,18 @@ public final class JobListenableFuture {
     public Object underlying;
 
     /** <init>(LX7/n0;Landroidx/work/impl/utils/futures/SettableFuture;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object job, Object underlying) throws Throwable {
         Object o0 = null;
         o0 = "job";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(job, o0);
         o0 = "underlying";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(underlying, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.JobListenableFuture) self).job = arg1;
-        ((api.androidx.work.JobListenableFuture) self).underlying = arg2;
-        arg2 = api.androidx.work.JobListenableFuture$1.$allocate();
-        ((api.androidx.work.JobListenableFuture$1) arg2).$init(self);
-        ((api.X7.n0) arg1).T(arg2);
+        ((api.androidx.work.JobListenableFuture) self).job = job;
+        ((api.androidx.work.JobListenableFuture) self).underlying = underlying;
+        underlying = api.androidx.work.JobListenableFuture$1.$allocate();
+        ((api.androidx.work.JobListenableFuture$1) underlying).$init(self);
+        ((api.X7.Job$n0) job).T(underlying);
         return;
     }
 
@@ -35,7 +35,7 @@ public final class JobListenableFuture {
                 case 1:
                     arg2 = api.androidx.work.impl.utils.futures.SettableFuture.create();
                     oA3 = "create()";
-                    api.kotlin.jvm.internal.p.e(arg2, oA3);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg2, oA3);
                 case 2:
                     ((api.androidx.work.JobListenableFuture) self).$init(arg1, arg2);
                     return;
@@ -50,19 +50,19 @@ public final class JobListenableFuture {
     }
 
     /** addListener(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V */
-    public static void addListener(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void addListener(Object self, Object p0, Object p1) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.work.JobListenableFuture) self).underlying;
-        ((api.androidx.work.impl.utils.futures.AbstractFuture) o0).addListener(arg1, arg2);
+        ((api.androidx.work.impl.utils.futures.AbstractFuture) o0).addListener(p0, p1);
         return;
     }
 
     /** cancel(Z)Z */
-    public static int cancel(Object self, int arg1) throws Throwable {
+    public static int cancel(Object self, int p0) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.work.JobListenableFuture) self).underlying;
-        arg1 = ((api.androidx.work.impl.utils.futures.AbstractFuture) o0).cancel(arg1);
-        return arg1;
+        p0 = ((api.androidx.work.impl.utils.futures.AbstractFuture) o0).cancel(p0);
+        return p0;
     }
 
     /** complete(Ljava/lang/Object;)V */
@@ -82,10 +82,10 @@ public final class JobListenableFuture {
     }
 
     /** get(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object; */
-    public static Object get$2(Object self, long arg1, Object arg2) throws Throwable {
+    public static Object get2(Object self, long p0, Object p1) throws Throwable {
         Object o0 = null, oA1 = null;
         o0 = ((api.androidx.work.JobListenableFuture) self).underlying;
-        oA1 = ((api.androidx.work.impl.utils.futures.AbstractFuture) o0).get(arg1, arg2);
+        oA1 = ((api.androidx.work.impl.utils.futures.AbstractFuture) o0).get(p0, p1);
         return oA1;
     }
 

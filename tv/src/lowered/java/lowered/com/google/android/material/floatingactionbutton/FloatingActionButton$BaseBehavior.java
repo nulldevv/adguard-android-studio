@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.FloatingActionButton$BaseBehavior */
+/** FloatingActionButton.java (com.google.android.material.floatingactionbutton.FloatingActionButton$BaseBehavior) */
 public final class FloatingActionButton$BaseBehavior {
     public static final boolean AUTO_HIDE_DEFAULT = true;
     public boolean autoHideEnabled;

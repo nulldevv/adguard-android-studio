@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.DefaultSerializerProvider */
+/** DefaultSerializerProvider.java (com.fasterxml.jackson.databind.ser.DefaultSerializerProvider) */
 public abstract class DefaultSerializerProvider {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/core/JsonGenerator; */

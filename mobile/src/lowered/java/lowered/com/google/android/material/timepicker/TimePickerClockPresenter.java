@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.TimePickerClockPresenter */
+/** TimePickerClockPresenter.java (com.google.android.material.timepicker.TimePickerClockPresenter) */
 public final class TimePickerClockPresenter {
     public static final int DEGREES_PER_HOUR = 30;
     public static final int DEGREES_PER_MINUTE = 6;

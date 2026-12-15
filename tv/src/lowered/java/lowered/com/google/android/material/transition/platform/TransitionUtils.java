@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transition.platform;
 
-/** com.google.android.material.transition.platform.TransitionUtils */
+/** TransitionUtils.java (com.google.android.material.transition.platform.TransitionUtils) */
 public final class TransitionUtils {
     public static final int NO_ATTR_RES_ID = 0;
     public static final int NO_DURATION = -1;

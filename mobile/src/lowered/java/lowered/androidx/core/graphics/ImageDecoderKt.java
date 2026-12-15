@@ -1,6 +1,6 @@
 package lowered.androidx.core.graphics;
 
-/** androidx.core.graphics.ImageDecoderKt */
+/** ImageDecoder.kt (androidx.core.graphics.ImageDecoderKt) */
 public final class ImageDecoderKt {
 
     /** decodeBitmap(Landroid/graphics/ImageDecoder$Source;Lt7/o;)Landroid/graphics/Bitmap; */

@@ -1,6 +1,6 @@
 package lowered.androidx.window.layout;
 
-/** androidx.window.layout.SidecarCompat$Companion */
+/** SidecarCompat.kt (androidx.window.layout.SidecarCompat$Companion) */
 public final class SidecarCompat$Companion {
 
     /** <init>()V */
@@ -16,7 +16,7 @@ public final class SidecarCompat$Companion {
     }
 
     /** getActivityWindowToken$window_release(Landroid/app/Activity;)Landroid/os/IBinder; */
-    public static Object getActivityWindowToken$window_release(Object self, Object arg1) throws Throwable {
+    public static Object getActivityWindowToken(Object self, Object activity) throws Throwable {
         Object o0 = null;
         int i0 = 0;
         int block = 0;
@@ -25,21 +25,21 @@ public final class SidecarCompat$Companion {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    if (arg1 != null) { block = 2; continue; }
+                    if (activity != null) { block = 2; continue; }
                 case 1:
                     block = 7; continue;
                 case 2:
-                    arg1 = ((api.android.app.Activity) arg1).getWindow();
-                    if (arg1 != null) { block = 4; continue; }
+                    activity = ((api.android.app.Activity) activity).getWindow();
+                    if (activity != null) { block = 4; continue; }
                 case 3:
                     block = 7; continue;
                 case 4:
-                    arg1 = ((api.android.view.Window) arg1).getAttributes();
-                    if (arg1 != null) { block = 6; continue; }
+                    activity = ((api.android.view.Window) activity).getAttributes();
+                    if (activity != null) { block = 6; continue; }
                 case 5:
                     block = 7; continue;
                 case 6:
-                    o0 = ((api.android.view.WindowManager$LayoutParams) arg1).token;
+                    o0 = ((api.android.view.WindowManager$LayoutParams) activity).token;
                 case 7:
                     return o0;
             }
@@ -47,13 +47,13 @@ public final class SidecarCompat$Companion {
     }
 
     /** getSidecarCompat$window_release(Landroid/content/Context;)Landroidx/window/sidecar/SidecarInterface; */
-    public static Object getSidecarCompat$window_release(Object self, Object arg1) throws Throwable {
+    public static Object getSidecarCompat(Object self, Object context) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = ((api.android.content.Context) arg1).getApplicationContext();
-        arg1 = api.androidx.window.sidecar.SidecarProvider.getSidecarImpl(arg1);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        context = ((api.android.content.Context) context).getApplicationContext();
+        context = api.androidx.window.sidecar.SidecarProvider.getSidecarImpl(context);
+        return context;
     }
 
     /** getSidecarVersion()Landroidx/window/core/Version; */

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.cfg;
 
-/** com.fasterxml.jackson.databind.cfg.CoercionConfigs */
+/** CoercionConfigs.java (com.fasterxml.jackson.databind.cfg.CoercionConfigs) */
 public final class CoercionConfigs {
     public static final int TARGET_TYPE_COUNT = 0;
     public static final long serialVersionUID = 1L;

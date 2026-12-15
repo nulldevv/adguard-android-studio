@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.StdKeyDeserializer$StringFactoryKeyDeserializer */
+/** StdKeyDeserializer.java (com.fasterxml.jackson.databind.deser.std.StdKeyDeserializer$StringFactoryKeyDeserializer) */
 public final class StdKeyDeserializer$StringFactoryKeyDeserializer {
     public static final long serialVersionUID = 1L;
     /** Ljava/lang/reflect/Method; */

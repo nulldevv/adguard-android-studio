@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer */
+/** NumberDeserializers.java (com.fasterxml.jackson.databind.deser.std.NumberDeserializers$IntegerDeserializer) */
 public final class NumberDeserializers$IntegerDeserializer {
     /** Lcom/fasterxml/jackson/databind/deser/std/NumberDeserializers$IntegerDeserializer; */
     public static Object primitiveInstance;

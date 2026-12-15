@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.ActivityNavigatorDestinationBuilder */
+/** ActivityNavigatorDestinationBuilder.kt (androidx.navigation.ActivityNavigatorDestinationBuilder) */
 public final class ActivityNavigatorDestinationBuilder {
     public String action;
     /** Lkotlin/reflect/KClass; */
@@ -13,26 +13,26 @@ public final class ActivityNavigatorDestinationBuilder {
     public String targetPackage;
 
     /** <init>(Landroidx/navigation/ActivityNavigator;I)V */
-    public static void initialize(Object self, Object arg1, int arg2) throws Throwable {
+    public static void initialize(Object self, Object navigator, int id) throws Throwable {
         Object o0 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(arg1, arg2);
-        arg1 = ((api.androidx.navigation.ActivityNavigator) arg1).getContext();
-        ((api.androidx.navigation.ActivityNavigatorDestinationBuilder) self).context = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(navigator, o0);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(navigator, id);
+        navigator = ((api.androidx.navigation.ActivityNavigator) navigator).getContext();
+        ((api.androidx.navigation.ActivityNavigatorDestinationBuilder) self).context = navigator;
         return;
     }
 
     /** <init>(Landroidx/navigation/ActivityNavigator;Ljava/lang/String;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize$2(Object self, Object navigator, Object route) throws Throwable {
         Object o0 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(navigator, o0);
         o0 = "route";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.androidx.navigation.NavDestinationBuilder) self).$init(arg1, arg2);
-        arg1 = ((api.androidx.navigation.ActivityNavigator) arg1).getContext();
-        ((api.androidx.navigation.ActivityNavigatorDestinationBuilder) self).context = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(route, o0);
+        ((api.androidx.navigation.NavDestinationBuilder) self).$init(navigator, route);
+        navigator = ((api.androidx.navigation.ActivityNavigator) navigator).getContext();
+        ((api.androidx.navigation.ActivityNavigatorDestinationBuilder) self).context = navigator;
         return;
     }
 
@@ -43,7 +43,7 @@ public final class ActivityNavigatorDestinationBuilder {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.androidx.navigation.NavDestinationBuilder) self).$parent$build();
+                    o0 = ((api.androidx.navigation.NavDestinationBuilder) self).build2();
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.ActivityNavigator$Destination.class);
                     o1 = ((api.androidx.navigation.ActivityNavigatorDestinationBuilder) self).targetPackage;
                     ((api.androidx.navigation.ActivityNavigator$Destination) o0).setTargetPackage(o1);
@@ -52,7 +52,7 @@ public final class ActivityNavigatorDestinationBuilder {
                 case 1:
                     o2 = api.android.content.ComponentName.$allocate();
                     o3 = ((api.androidx.navigation.ActivityNavigatorDestinationBuilder) self).context;
-                    o1 = api.A6.a.b(o1);
+                    o1 = api.A6.JvmClassMapping.b(o1);
                     ((api.android.content.ComponentName) o2).$init$2(o3, o1);
                     ((api.androidx.navigation.ActivityNavigator$Destination) o0).setComponentName(o2);
                 case 2:

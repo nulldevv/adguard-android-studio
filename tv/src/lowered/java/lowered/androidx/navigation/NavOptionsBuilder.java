@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavOptionsBuilder */
+/** NavOptionsBuilder.kt (androidx.navigation.NavOptionsBuilder) */
 public final class NavOptionsBuilder {
     /** Landroidx/navigation/NavOptions$Builder; */
     public Object builder;
@@ -95,28 +95,28 @@ public final class NavOptionsBuilder {
     }
 
     /** anim(Lkotlin/jvm/functions/Function1;)V */
-    public static void anim(Object self, Object arg1) throws Throwable {
+    public static void anim(Object self, Object animBuilder) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "animBuilder";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(animBuilder, o0);
         o0 = api.androidx.navigation.AnimBuilder.$allocate();
         ((api.androidx.navigation.AnimBuilder) o0).$init();
-        ((api.kotlin.jvm.functions.Function1) arg1).invoke(o0);
-        arg1 = ((api.androidx.navigation.NavOptionsBuilder) self).builder;
+        ((api.kotlin.jvm.functions.Function1) animBuilder).invoke(o0);
+        animBuilder = ((api.androidx.navigation.NavOptionsBuilder) self).builder;
         i1 = ((api.androidx.navigation.AnimBuilder) o0).getEnter();
-        arg1 = ((api.androidx.navigation.NavOptions$Builder) arg1).setEnterAnim(i1);
+        animBuilder = ((api.androidx.navigation.NavOptions$Builder) animBuilder).setEnterAnim(i1);
         i1 = ((api.androidx.navigation.AnimBuilder) o0).getExit();
-        arg1 = ((api.androidx.navigation.NavOptions$Builder) arg1).setExitAnim(i1);
+        animBuilder = ((api.androidx.navigation.NavOptions$Builder) animBuilder).setExitAnim(i1);
         i1 = ((api.androidx.navigation.AnimBuilder) o0).getPopEnter();
-        arg1 = ((api.androidx.navigation.NavOptions$Builder) arg1).setPopEnterAnim(i1);
+        animBuilder = ((api.androidx.navigation.NavOptions$Builder) animBuilder).setPopEnterAnim(i1);
         i0 = ((api.androidx.navigation.AnimBuilder) o0).getPopExit();
-        ((api.androidx.navigation.NavOptions$Builder) arg1).setPopExitAnim(i0);
+        ((api.androidx.navigation.NavOptions$Builder) animBuilder).setPopExitAnim(i0);
         return;
     }
 
     /** build$navigation_common_release()Landroidx/navigation/NavOptions; */
-    public static Object build$navigation_common_release(Object self) throws Throwable {
+    public static Object build(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -183,42 +183,42 @@ public final class NavOptionsBuilder {
     }
 
     /** popUpTo(ILkotlin/jvm/functions/Function1;)V */
-    public static void popUpTo(Object self, int arg1, Object arg2) throws Throwable {
+    public static void popUpTo(Object self, int id, Object popUpToBuilder) throws Throwable {
         Object o0 = null, oA1 = null;
         int iA2 = 0;
         o0 = "popUpToBuilder";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.androidx.navigation.NavOptionsBuilder) self).setPopUpToId$navigation_common_release(arg1);
-        arg1 = 0;
+        api.kotlin.jvm.internal.Intrinsics.f(popUpToBuilder, o0);
+        ((api.androidx.navigation.NavOptionsBuilder) self).setPopUpToId(id);
+        id = 0;
         oA1 = null;
         ((api.androidx.navigation.NavOptionsBuilder) self).setPopUpToRoute(oA1);
         oA1 = api.androidx.navigation.PopUpToBuilder.$allocate();
         ((api.androidx.navigation.PopUpToBuilder) oA1).$init();
-        ((api.kotlin.jvm.functions.Function1) arg2).invoke(oA1);
+        ((api.kotlin.jvm.functions.Function1) popUpToBuilder).invoke(oA1);
         iA2 = ((api.androidx.navigation.PopUpToBuilder) oA1).getInclusive();
         ((api.androidx.navigation.NavOptionsBuilder) self).inclusive = iA2;
-        arg1 = ((api.androidx.navigation.PopUpToBuilder) oA1).getSaveState();
-        ((api.androidx.navigation.NavOptionsBuilder) self).saveState = arg1;
+        id = ((api.androidx.navigation.PopUpToBuilder) oA1).getSaveState();
+        ((api.androidx.navigation.NavOptionsBuilder) self).saveState = id;
         return;
     }
 
     /** popUpTo(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V */
-    public static void popUpTo$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void popUpTo2(Object self, Object route, Object popUpToBuilder) throws Throwable {
         Object o0 = null;
         int iA1 = 0, iA2 = 0;
         o0 = "route";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(route, o0);
         o0 = "popUpToBuilder";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.androidx.navigation.NavOptionsBuilder) self).setPopUpToRoute(arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(popUpToBuilder, o0);
+        ((api.androidx.navigation.NavOptionsBuilder) self).setPopUpToRoute(route);
         iA1 = -1;
-        ((api.androidx.navigation.NavOptionsBuilder) self).setPopUpToId$navigation_common_release(iA1);
-        arg1 = api.androidx.navigation.PopUpToBuilder.$allocate();
-        ((api.androidx.navigation.PopUpToBuilder) arg1).$init();
-        ((api.kotlin.jvm.functions.Function1) arg2).invoke(arg1);
-        iA2 = ((api.androidx.navigation.PopUpToBuilder) arg1).getInclusive();
+        ((api.androidx.navigation.NavOptionsBuilder) self).setPopUpToId(iA1);
+        route = api.androidx.navigation.PopUpToBuilder.$allocate();
+        ((api.androidx.navigation.PopUpToBuilder) route).$init();
+        ((api.kotlin.jvm.functions.Function1) popUpToBuilder).invoke(route);
+        iA2 = ((api.androidx.navigation.PopUpToBuilder) route).getInclusive();
         ((api.androidx.navigation.NavOptionsBuilder) self).inclusive = iA2;
-        iA1 = ((api.androidx.navigation.PopUpToBuilder) arg1).getSaveState();
+        iA1 = ((api.androidx.navigation.PopUpToBuilder) route).getSaveState();
         ((api.androidx.navigation.NavOptionsBuilder) self).saveState = iA1;
         return;
     }
@@ -241,7 +241,7 @@ public final class NavOptionsBuilder {
     }
 
     /** setPopUpToId$navigation_common_release(I)V */
-    public static void setPopUpToId$navigation_common_release(Object self, int arg1) throws Throwable {
+    public static void setPopUpToId(Object self, int arg1) throws Throwable {
         Object oA1 = null;
         ((api.androidx.navigation.NavOptionsBuilder) self).popUpToId = arg1;
         arg1 = 0;

@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.TransitionManager$MultiListener */
+/** TransitionManager.java (androidx.transition.TransitionManager$MultiListener) */
 public final class TransitionManager$MultiListener {
     /** Landroid/view/ViewGroup; */
     public Object mSceneRoot;

@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.UtcOffset$Companion */
+/** UtcOffsetJvm.kt (kotlinx.datetime.UtcOffset$Companion) */
 public final class UtcOffset$Companion {
 
     /** <init>()V */
@@ -36,7 +36,7 @@ public final class UtcOffset$Companion {
     public static Object Format(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "block";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.kotlinx.datetime.format.UtcOffsetFormat.Companion;
         arg1 = ((api.kotlinx.datetime.format.UtcOffsetFormat$Companion) o0).build(arg1);
         return arg1;
@@ -50,63 +50,63 @@ public final class UtcOffset$Companion {
     }
 
     /** parse(Ljava/lang/CharSequence;Lkotlinx/datetime/format/DateTimeFormat;)Lkotlinx/datetime/UtcOffset; */
-    public static Object parse(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object parse(Object self, Object input, Object format) throws Throwable {
         Object o0 = null, o1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     o0 = "input";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(input, o0);
                     o0 = "format";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(format, o0);
                     o0 = api.kotlinx.datetime.UtcOffset$Formats.INSTANCE;
                     o1 = ((api.kotlinx.datetime.UtcOffset$Formats) o0).getISO();
-                    if (arg2 != o1) { block = 2; continue; }
+                    if (format != o1) { block = 2; continue; }
                 case 1:
-                    arg2 = api.kotlinx.datetime.UtcOffsetJvmKt.access$getIsoFormat();
+                    format = api.kotlinx.datetime.UtcOffsetJvmKt.access$getIsoFormat();
                     o0 = "access$getIsoFormat(...)";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg1 = api.kotlinx.datetime.UtcOffsetJvmKt.access$parseWithFormat(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(format, o0);
+                    input = api.kotlinx.datetime.UtcOffsetJvmKt.access$parseWithFormat(input, format);
                     block = 7; continue;
                 case 2:
                     o1 = ((api.kotlinx.datetime.UtcOffset$Formats) o0).getISO_BASIC();
-                    if (arg2 != o1) { block = 4; continue; }
+                    if (format != o1) { block = 4; continue; }
                 case 3:
-                    arg2 = api.kotlinx.datetime.UtcOffsetJvmKt.access$getIsoBasicFormat();
+                    format = api.kotlinx.datetime.UtcOffsetJvmKt.access$getIsoBasicFormat();
                     o0 = "access$getIsoBasicFormat(...)";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg1 = api.kotlinx.datetime.UtcOffsetJvmKt.access$parseWithFormat(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(format, o0);
+                    input = api.kotlinx.datetime.UtcOffsetJvmKt.access$parseWithFormat(input, format);
                     block = 7; continue;
                 case 4:
                     o0 = ((api.kotlinx.datetime.UtcOffset$Formats) o0).getFOUR_DIGITS();
-                    if (arg2 != o0) { block = 6; continue; }
+                    if (format != o0) { block = 6; continue; }
                 case 5:
-                    arg2 = api.kotlinx.datetime.UtcOffsetJvmKt.access$getFourDigitsFormat();
+                    format = api.kotlinx.datetime.UtcOffsetJvmKt.access$getFourDigitsFormat();
                     o0 = "access$getFourDigitsFormat(...)";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    arg1 = api.kotlinx.datetime.UtcOffsetJvmKt.access$parseWithFormat(arg1, arg2);
+                    api.kotlin.jvm.internal.Intrinsics.f(format, o0);
+                    input = api.kotlinx.datetime.UtcOffsetJvmKt.access$parseWithFormat(input, format);
                     block = 7; continue;
                 case 6:
-                    arg1 = ((api.kotlinx.datetime.format.DateTimeFormat) arg2).parse(arg1);
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.UtcOffset.class);
+                    input = ((api.kotlinx.datetime.format.DateTimeFormat) format).parse(input);
+                    input = bridge.Runtime.cast(input, api.kotlinx.datetime.UtcOffset.class);
                 case 7:
-                    return arg1;
+                    return input;
             }
         }
     }
 
     /** parse(Ljava/lang/String;)Lkotlinx/datetime/UtcOffset; */
-    public static Object parse$2(Object self, Object arg1) throws Throwable {
+    public static Object parse2(Object self, Object offsetString) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0;
         o0 = "offsetString";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(offsetString, o0);
         i0 = 0;
         o0 = null;
         i1 = 2;
-        arg1 = api.kotlinx.datetime.UtcOffset$Companion.parse$default(self, arg1, o0, i1, o0);
-        return arg1;
+        offsetString = api.kotlinx.datetime.UtcOffset$Companion.parse$default(self, offsetString, o0, i1, o0);
+        return offsetString;
     }
 
     /** serializer()Lkotlinx/serialization/KSerializer; */

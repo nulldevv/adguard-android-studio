@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.ViewInfo */
+/** ViewInfo.kt (androidx.room.util.ViewInfo) */
 public final class ViewInfo {
     /** Landroidx/room/util/ViewInfo$Companion; */
     public static Object Companion;
@@ -20,13 +20,13 @@ public final class ViewInfo {
     }
 
     /** <init>(Ljava/lang/String;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object name, Object sql) throws Throwable {
         Object o0 = null;
         o0 = "name";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(name, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.util.ViewInfo) self).name = arg1;
-        ((api.androidx.room.util.ViewInfo) self).sql = arg2;
+        ((api.androidx.room.util.ViewInfo) self).name = name;
+        ((api.androidx.room.util.ViewInfo) self).sql = sql;
         return;
     }
 
@@ -39,7 +39,7 @@ public final class ViewInfo {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -47,11 +47,11 @@ public final class ViewInfo {
             switch (block) {
                 case 0:
                     i0 = 1;
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     return i0;
                 case 2:
-                    i1 = (arg1 instanceof api.androidx.room.util.ViewInfo ? 1 : 0);
+                    i1 = (other instanceof api.androidx.room.util.ViewInfo ? 1 : 0);
                     i2 = 0;
                     o2 = null;
                     if (i1 != 0) { block = 4; continue; }
@@ -59,21 +59,21 @@ public final class ViewInfo {
                     return i2;
                 case 4:
                     o1 = ((api.androidx.room.util.ViewInfo) self).name;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.room.util.ViewInfo.class);
-                    o3 = ((api.androidx.room.util.ViewInfo) arg1).name;
-                    i1 = api.kotlin.jvm.internal.p.b(o1, o3);
+                    other = bridge.Runtime.cast(other, api.androidx.room.util.ViewInfo.class);
+                    o3 = ((api.androidx.room.util.ViewInfo) other).name;
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o1, o3);
                     if (i1 == 0) { block = 10; continue; }
                 case 5:
                     o1 = ((api.androidx.room.util.ViewInfo) self).sql;
-                    arg1 = ((api.androidx.room.util.ViewInfo) arg1).sql;
+                    other = ((api.androidx.room.util.ViewInfo) other).sql;
                     if (o1 == null) { block = 8; continue; }
                 case 6:
-                    iA1 = api.kotlin.jvm.internal.p.b(o1, arg1);
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o1, other);
                     if (iA1 == 0) { block = 10; continue; }
                 case 7:
                     block = 11; continue;
                 case 8:
-                    if (arg1 != null) { block = 10; continue; }
+                    if (other != null) { block = 10; continue; }
                 case 9:
                     block = 11; continue;
                 case 10:

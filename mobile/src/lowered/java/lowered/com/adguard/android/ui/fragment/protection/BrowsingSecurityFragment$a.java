@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.BrowsingSecurityFragment$a */
+/** BrowsingSecurityFragment.kt (com.adguard.android.ui.fragment.protection.BrowsingSecurityFragment$a) */
 public final class BrowsingSecurityFragment$a {
     /** Lm7/a; */
     public static Object $ENTRIES;
@@ -45,7 +45,7 @@ public final class BrowsingSecurityFragment$a {
         api.com.adguard.android.ui.fragment.protection.BrowsingSecurityFragment$a.FullFunctionalityUnavailable = o0;
         o0 = api.com.adguard.android.ui.fragment.protection.BrowsingSecurityFragment$a.$values();
         api.com.adguard.android.ui.fragment.protection.BrowsingSecurityFragment$a.$VALUES = o0;
-        o0 = api.m7.b.a(o0);
+        o0 = api.m7.EnumEntries$b.a(o0);
         api.com.adguard.android.ui.fragment.protection.BrowsingSecurityFragment$a.$ENTRIES = o0;
         return;
     }

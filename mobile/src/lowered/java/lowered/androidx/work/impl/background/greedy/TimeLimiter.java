@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.background.greedy;
 
-/** androidx.work.impl.background.greedy.TimeLimiter */
+/** TimeLimiter.kt (androidx.work.impl.background.greedy.TimeLimiter) */
 public final class TimeLimiter {
     /** Landroidx/work/impl/WorkLauncher; */
     public Object launcher;
@@ -18,9 +18,9 @@ public final class TimeLimiter {
         int i6 = 0, i7 = 0;
         long l4 = 0L;
         o0 = "runnableScheduler";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "launcher";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         i6 = 4;
         i7 = 0;
         o7 = null;
@@ -33,22 +33,22 @@ public final class TimeLimiter {
     }
 
     /** <init>(Landroidx/work/RunnableScheduler;Landroidx/work/impl/WorkLauncher;J)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, long arg3) throws Throwable {
+    public static void initialize$2(Object self, Object runnableScheduler, Object launcher, long timeoutMs) throws Throwable {
         Object o0 = null;
         o0 = "runnableScheduler";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(runnableScheduler, o0);
         o0 = "launcher";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(launcher, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).runnableScheduler = arg1;
-        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).launcher = arg2;
-        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).timeoutMs = arg3;
-        arg1 = api.java.lang.Object.$allocate();
-        ((api.java.lang.Object) arg1).$init();
-        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).lock = arg1;
-        arg1 = api.java.util.LinkedHashMap.$allocate();
-        ((api.java.util.LinkedHashMap) arg1).$init();
-        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).tracked = arg1;
+        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).runnableScheduler = runnableScheduler;
+        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).launcher = launcher;
+        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).timeoutMs = timeoutMs;
+        runnableScheduler = api.java.lang.Object.$allocate();
+        ((api.java.lang.Object) runnableScheduler).$init();
+        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).lock = runnableScheduler;
+        runnableScheduler = api.java.util.LinkedHashMap.$allocate();
+        ((api.java.util.LinkedHashMap) runnableScheduler).$init();
+        ((api.androidx.work.impl.background.greedy.TimeLimiter) self).tracked = runnableScheduler;
         return;
     }
 
@@ -84,9 +84,9 @@ public final class TimeLimiter {
         Object o0 = null;
         int i0 = 0;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "$token";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         arg1 = ((api.androidx.work.impl.background.greedy.TimeLimiter) arg1).launcher;
         i0 = 3;
         ((api.androidx.work.impl.WorkLauncher) arg1).stopWork(arg2, i0);
@@ -94,7 +94,7 @@ public final class TimeLimiter {
     }
 
     /** cancel(Landroidx/work/impl/StartStopToken;)V */
-    public static void cancel(Object self, Object arg1) throws Throwable {
+    public static void cancel(Object self, Object token) throws Throwable {
         Object o0 = null, o1 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -102,36 +102,36 @@ public final class TimeLimiter {
             switch (block) {
                 case 0:
                     o0 = "token";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(token, o0);
                     o0 = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).lock;
                     bridge.Runtime.lock(o0);
                 case 1:
                     try {
                         o1 = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).tracked;
-                        arg1 = ((api.java.util.Map) o1).remove(arg1);
-                        arg1 = bridge.Runtime.cast(arg1, api.java.lang.Runnable.class);
+                        token = ((api.java.util.Map) o1).remove(token);
+                        token = bridge.Runtime.cast(token, api.java.lang.Runnable.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 5; continue;
                     }
                 case 2:
                     bridge.Runtime.unlock(o0);
-                    if (arg1 == null) { block = 4; continue; }
+                    if (token == null) { block = 4; continue; }
                 case 3:
                     o0 = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).runnableScheduler;
-                    ((api.androidx.work.RunnableScheduler) o0).cancel(arg1);
+                    ((api.androidx.work.RunnableScheduler) o0).cancel(token);
                 case 4:
                     return;
                 case 5:
-                    arg1 = caughtError;
+                    token = caughtError;
                     bridge.Runtime.unlock(o0);
-                    throw (Throwable) arg1;
+                    throw (Throwable) token;
             }
         }
     }
 
     /** track(Landroidx/work/impl/StartStopToken;)V */
-    public static void track(Object self, Object arg1) throws Throwable {
+    public static void track(Object self, Object token) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         long l1 = 0L;
         Throwable caughtError = null;
@@ -140,30 +140,30 @@ public final class TimeLimiter {
             switch (block) {
                 case 0:
                     o0 = "token";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(token, o0);
                     o0 = api.androidx.work.impl.background.greedy.a.$allocate();
-                    ((api.androidx.work.impl.background.greedy.a) o0).$init(self, arg1);
+                    ((api.androidx.work.impl.background.greedy.a) o0).$init(self, token);
                     o1 = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).lock;
                     bridge.Runtime.lock(o1);
                 case 1:
                     try {
                         o2 = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).tracked;
-                        arg1 = ((api.java.util.Map) o2).put(arg1, o0);
-                        arg1 = bridge.Runtime.cast(arg1, api.java.lang.Runnable.class);
+                        token = ((api.java.util.Map) o2).put(token, o0);
+                        token = bridge.Runtime.cast(token, api.java.lang.Runnable.class);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 2:
                     bridge.Runtime.unlock(o1);
-                    arg1 = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).runnableScheduler;
+                    token = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).runnableScheduler;
                     l1 = ((api.androidx.work.impl.background.greedy.TimeLimiter) self).timeoutMs;
-                    ((api.androidx.work.RunnableScheduler) arg1).scheduleWithDelay(l1, o0);
+                    ((api.androidx.work.RunnableScheduler) token).scheduleWithDelay(l1, o0);
                     return;
                 case 3:
-                    arg1 = caughtError;
+                    token = caughtError;
                     bridge.Runtime.unlock(o1);
-                    throw (Throwable) arg1;
+                    throw (Throwable) token;
             }
         }
     }

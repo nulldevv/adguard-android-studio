@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonCreator$Mode */
+/** JsonCreator.java (com.fasterxml.jackson.annotation.JsonCreator$Mode) */
 public final class JsonCreator$Mode {
     /** [Lcom/fasterxml/jackson/annotation/JsonCreator$Mode; */
     public static Object[] $VALUES;

@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationManagerCompat */
+/** NotificationManagerCompat.java (androidx.core.app.NotificationManagerCompat) */
 public final class NotificationManagerCompat {
     public static final String ACTION_BIND_SIDE_CHANNEL = "android.support.BIND_NOTIFICATION_SIDE_CHANNEL";
     public static final String CHECK_OP_NO_THROW = "checkOpNoThrow";

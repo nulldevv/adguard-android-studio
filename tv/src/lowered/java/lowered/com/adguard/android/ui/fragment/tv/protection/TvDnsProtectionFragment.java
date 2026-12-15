@@ -1,33 +1,33 @@
 package lowered.com.adguard.android.ui.fragment.tv.protection;
 
-/** com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment */
+/** TvDnsProtectionFragment.kt (com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) */
 public final class TvDnsProtectionFragment {
     /** Lm6/g; */
     public Object j;
     /** Lm6/g; */
-    public Object k;
+    public Object localization;
     /** Lm6/g; */
-    public Object l;
+    public Object bus;
     /** Ljava/util/ArrayList; */
-    public Object m;
+    public Object subscriptions;
 
     /** <init>()V */
     public static void initialize(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0;
-        ((api.W3.e) self).$init();
+        ((api.W3.NavigationFragment) self).$init();
         o0 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$g.$allocate();
         i1 = 0;
         o1 = null;
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$g) o0).$init(o1);
         o2 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$h.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$h) o2).$init(self);
-        o3 = api.m6.k.NONE;
+        o3 = api.m6.Lazy$k.NONE;
         o4 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$i.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$i) o4).$init(o2);
         o2 = api.m6.h.b(o3, o4);
-        o3 = api.b2.v.class;
-        o3 = api.kotlin.jvm.internal.G.b(o3);
+        o3 = api.b2.TvDnsProtectionViewModel.class;
+        o3 = api.kotlin.jvm.internal.Reflection.b(o3);
         o4 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$j.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$j) o4).$init(o2);
         o5 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$k.$allocate();
@@ -38,20 +38,20 @@ public final class TvDnsProtectionFragment {
         o0 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$e.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$e) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).k = o0;
+        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).localization = o0;
         o0 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$f.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$f) o0).$init(o1);
         o0 = api.m6.h.a(o0);
-        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).l = o0;
+        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).bus = o0;
         o0 = api.java.util.ArrayList.$allocate();
         ((api.java.util.ArrayList) o0).$init();
-        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).m = o0;
+        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).subscriptions = o0;
         return;
     }
 
     /** m(Lcom/adguard/android/ui/fragment/tv/protection/TvDnsProtectionFragment;)Lb2/v; */
     public static Object m(Object arg1) throws Throwable {
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) arg1).s();
+        arg1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) arg1).getVm();
         return arg1;
     }
 
@@ -74,25 +74,25 @@ public final class TvDnsProtectionFragment {
     }
 
     /** q()Lp2/e; */
-    public static Object q(Object self) throws Throwable {
+    public static Object getBus(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).l;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.p2.e.class);
+        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).bus;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.p2.Bus.class);
         return o0;
     }
 
     /** r()LB4/f; */
-    public static Object r(Object self) throws Throwable {
+    public static Object getLocalization(Object self) throws Throwable {
         Object o0 = null;
-        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).k;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.B4.f.class);
+        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).localization;
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.B4.Localization.class);
         return o0;
     }
 
     /** u(LF1/a;)V */
-    public static void u(Object self, Object arg1) throws Throwable {
+    public static void u(Object self, Object dnsServerData) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i2 = 0, iA1 = 0;
         o0 = api.android.os.Bundle.$allocate();
@@ -100,19 +100,19 @@ public final class TvDnsProtectionFragment {
         o1 = "tv-add-dns-server";
         i2 = 1;
         ((api.android.os.BaseBundle) o0).putBoolean(o1, i2);
-        o1 = ((api.F1.a) arg1).b();
+        o1 = ((api.F1.DnsServerNavigationEvents$a) dnsServerData).b();
         o2 = "tv-add-dns-server-name";
         ((api.android.os.BaseBundle) o0).putString(o2, o1);
         o1 = "tv-add-server-address";
-        arg1 = ((api.F1.a) arg1).a();
-        ((api.android.os.BaseBundle) o0).putString(o1, arg1);
+        dnsServerData = ((api.F1.DnsServerNavigationEvents$a) dnsServerData).a();
+        ((api.android.os.BaseBundle) o0).putString(o1, dnsServerData);
         iA1 = 0;
-        arg1 = null;
-        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).x(o0, arg1);
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).q();
-        o0 = api.F1.a.class;
-        o0 = api.kotlin.jvm.internal.G.b(o0);
-        ((api.p2.e) arg1).e(o0);
+        dnsServerData = null;
+        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).x(o0, dnsServerData);
+        dnsServerData = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getBus();
+        o0 = api.F1.DnsServerNavigationEvents$a.class;
+        o0 = api.kotlin.jvm.internal.Reflection.b(o0);
+        ((api.p2.Bus) dnsServerData).e(o0);
         return;
     }
 
@@ -136,16 +136,16 @@ public final class TvDnsProtectionFragment {
     }
 
     /** onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View; */
-    public static Object onCreateView(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static Object onCreateView(Object self, Object inflater, Object container, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA3 = 0;
-        arg3 = "inflater";
-        api.kotlin.jvm.internal.p.f(arg1, arg3);
+        savedInstanceState = "inflater";
+        api.kotlin.jvm.internal.Intrinsics.f(inflater, savedInstanceState);
         iA3 = api.e.f.R;
         i0 = 0;
         o0 = null;
-        arg1 = ((api.android.view.LayoutInflater) arg1).inflate(iA3, arg2, i0);
-        return arg1;
+        inflater = ((api.android.view.LayoutInflater) inflater).inflate(iA3, container, i0);
+        return inflater;
     }
 
     /** onDestroyView()V */
@@ -153,14 +153,14 @@ public final class TvDnsProtectionFragment {
         Object o0 = null, o1 = null, o3 = null, o4 = null;
         int i2 = 0, i3 = 0, i4 = 0;
         ((api.androidx.fragment.app.Fragment) self).$parent$onDestroyView();
-        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).q();
-        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).m;
+        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getBus();
+        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).subscriptions;
         i2 = 2;
         i3 = 0;
         o3 = null;
         i4 = 0;
         o4 = null;
-        api.p2.e$a.b(o0, o1, i4, i2, o3);
+        api.p2.Bus$a.b(o0, o1, i4, i2, o3);
         return;
     }
 
@@ -169,48 +169,48 @@ public final class TvDnsProtectionFragment {
         Object o0 = null, o1 = null, o2 = null, o6 = null;
         int i3 = 0, i4 = 0, i5 = 0;
         ((api.androidx.fragment.app.Fragment) self).$parent$onResume();
-        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).s();
-        ((api.b2.v) o0).i();
-        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).m;
-        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).q();
+        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getVm();
+        ((api.b2.TvDnsProtectionViewModel) o0).i();
+        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).subscriptions;
+        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getBus();
         o6 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$b.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$b) o6).$init(self);
-        o2 = api.F1.a.class;
-        o2 = api.kotlin.jvm.internal.G.b(o2);
+        o2 = api.F1.DnsServerNavigationEvents$a.class;
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
         i3 = 1;
         i4 = 1;
         i5 = 1;
-        o1 = ((api.p2.e) o1).c(o2, i3, i4, i5, o6);
+        o1 = ((api.p2.Bus) o1).c(o2, i3, i4, i5, o6);
         ((api.java.util.ArrayList) o0).add(o1);
-        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).m;
-        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).q();
+        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).subscriptions;
+        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getBus();
         o6 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$c.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$c) o6).$init(self);
-        o2 = api.F1.b.class;
-        o2 = api.kotlin.jvm.internal.G.b(o2);
-        o1 = ((api.p2.e) o1).c(o2, i3, i4, i5, o6);
+        o2 = api.F1.DnsServerNavigationEvents$b.class;
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.p2.Bus) o1).c(o2, i3, i4, i5, o6);
         ((api.java.util.ArrayList) o0).add(o1);
         return;
     }
 
     /** onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V */
-    public static void onViewCreated(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void onViewCreated(Object self, Object view, Object savedInstanceState) throws Throwable {
         Object o0 = null;
         o0 = "view";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(arg1, arg2);
-        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).t(arg1);
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).s();
-        ((api.b2.v) arg1).i();
+        api.kotlin.jvm.internal.Intrinsics.f(view, o0);
+        ((api.androidx.fragment.app.Fragment) self).$parent$onViewCreated(view, savedInstanceState);
+        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).t(view);
+        view = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getVm();
+        ((api.b2.TvDnsProtectionViewModel) view).i();
         return;
     }
 
     /** s()Lb2/v; */
-    public static Object s(Object self) throws Throwable {
+    public static Object getVm(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).j;
-        o0 = ((api.m6.g) o0).getValue();
-        o0 = bridge.Runtime.cast(o0, api.b2.v.class);
+        o0 = ((api.m6.Lazy$g) o0).getValue();
+        o0 = bridge.Runtime.cast(o0, api.b2.TvDnsProtectionViewModel.class);
         return o0;
     }
 
@@ -234,11 +234,11 @@ public final class TvDnsProtectionFragment {
         o0 = ((api.android.view.View) arg1).findViewById(i0);
         o6 = o0;
         o6 = bridge.Runtime.cast(o6, api.com.adguard.mobile.multikit.common.ui.view.construct.tv.TvConstructITS.class);
-        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).s();
-        o0 = ((api.b2.v) o0).g();
+        o0 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getVm();
+        o0 = ((api.b2.TvDnsProtectionViewModel) o0).getLiveData();
         o8 = ((api.androidx.fragment.app.Fragment) self).getViewLifecycleOwner();
         o1 = "getViewLifecycleOwner(...)";
-        api.kotlin.jvm.internal.p.e(o8, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o8, o1);
         o9 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$a.$allocate();
         o1 = o9;
         o4 = arg1;
@@ -246,12 +246,12 @@ public final class TvDnsProtectionFragment {
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$a) o1).$init(o2, o3, o4, o5, o6, o7);
         arg1 = api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$d.$allocate();
         ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment$d) arg1).$init(o9);
-        ((api.c4.h) o0).observe(o8, arg1);
+        ((api.c4.RealTimeLiveData) o0).observe(o8, arg1);
         return;
     }
 
     /** v(LF1/b;)V */
-    public static void v(Object self, Object arg1) throws Throwable {
+    public static void v(Object self, Object dnsServerEvent) throws Throwable {
         Object o0 = null, o1 = null;
         int i2 = 0, iA1 = 0;
         o0 = api.android.os.Bundle.$allocate();
@@ -259,18 +259,18 @@ public final class TvDnsProtectionFragment {
         o1 = "tv-add-dns-server";
         i2 = 1;
         ((api.android.os.BaseBundle) o0).putBoolean(o1, i2);
-        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).s();
-        arg1 = ((api.F1.b) arg1).a();
-        arg1 = ((api.b2.v) o1).f(arg1);
+        o1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getVm();
+        dnsServerEvent = ((api.F1.DnsServerNavigationEvents$b) dnsServerEvent).a();
+        dnsServerEvent = ((api.b2.TvDnsProtectionViewModel) o1).f(dnsServerEvent);
         o1 = "tv-add-server-address";
-        ((api.android.os.BaseBundle) o0).putString(o1, arg1);
+        ((api.android.os.BaseBundle) o0).putString(o1, dnsServerEvent);
         iA1 = 0;
-        arg1 = null;
-        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).x(o0, arg1);
-        arg1 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).q();
-        o0 = api.F1.b.class;
-        o0 = api.kotlin.jvm.internal.G.b(o0);
-        ((api.p2.e) arg1).e(o0);
+        dnsServerEvent = null;
+        ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).x(o0, dnsServerEvent);
+        dnsServerEvent = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getBus();
+        o0 = api.F1.DnsServerNavigationEvents$b.class;
+        o0 = api.kotlin.jvm.internal.Reflection.b(o0);
+        ((api.p2.Bus) dnsServerEvent).e(o0);
         return;
     }
 
@@ -282,18 +282,18 @@ public final class TvDnsProtectionFragment {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg2 instanceof api.b2.v$c$a ? 1 : 0);
+                    i0 = (arg2 instanceof api.b2.TvDnsProtectionViewModel$c$a ? 1 : 0);
                     o1 = ")";
                     o2 = " (";
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg2 = bridge.Runtime.cast(arg2, api.b2.v$c$a.class);
-                    o0 = ((api.b2.v$c$a) arg2).a();
-                    o0 = ((api.L2.b) o0).b();
+                    arg2 = bridge.Runtime.cast(arg2, api.b2.TvDnsProtectionViewModel$c$a.class);
+                    o0 = ((api.b2.TvDnsProtectionViewModel$c$a) arg2).a();
+                    o0 = ((api.L2.DnsServer) o0).getName();
                     o3 = ((api.android.view.View) arg1).getContext();
-                    arg2 = ((api.b2.v$c$a) arg2).a();
-                    arg2 = ((api.L2.b) arg2).c();
-                    iA2 = api.F1.c.a(arg2);
+                    arg2 = ((api.b2.TvDnsProtectionViewModel$c$a) arg2).a();
+                    arg2 = ((api.L2.DnsServer) arg2).getType();
+                    iA2 = api.F1.DnsServerTypeExtensions.a(arg2);
                     arg2 = ((api.android.content.Context) o3).getString(iA2);
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
@@ -304,17 +304,17 @@ public final class TvDnsProtectionFragment {
                     arg2 = ((api.java.lang.StringBuilder) o3).$toString();
                     block = 6; continue;
                 case 2:
-                    i0 = (arg2 instanceof api.b2.v$c$b ? 1 : 0);
+                    i0 = (arg2 instanceof api.b2.TvDnsProtectionViewModel$c$b ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 3:
-                    arg2 = bridge.Runtime.cast(arg2, api.b2.v$c$b.class);
-                    o0 = ((api.b2.v$c$b) arg2).a();
-                    o3 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).r();
-                    o0 = ((api.L2.a) o0).e(o3);
+                    arg2 = bridge.Runtime.cast(arg2, api.b2.TvDnsProtectionViewModel$c$b.class);
+                    o0 = ((api.b2.TvDnsProtectionViewModel$c$b) arg2).a();
+                    o3 = ((api.com.adguard.android.ui.fragment.tv.protection.TvDnsProtectionFragment) self).getLocalization();
+                    o0 = ((api.L2.DnsProvider) o0).e(o3);
                     o3 = ((api.android.view.View) arg1).getContext();
-                    arg2 = ((api.b2.v$c$b) arg2).b();
-                    arg2 = ((api.L2.b) arg2).c();
-                    iA2 = api.F1.c.a(arg2);
+                    arg2 = ((api.b2.TvDnsProtectionViewModel$c$b) arg2).b();
+                    arg2 = ((api.L2.DnsServer) arg2).getType();
+                    iA2 = api.F1.DnsServerTypeExtensions.a(arg2);
                     arg2 = ((api.android.content.Context) o3).getString(iA2);
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
@@ -325,15 +325,15 @@ public final class TvDnsProtectionFragment {
                     arg2 = ((api.java.lang.StringBuilder) o3).$toString();
                     block = 6; continue;
                 case 4:
-                    o0 = api.b2.v$c$c.a;
-                    iA2 = api.kotlin.jvm.internal.p.a(arg2, o0);
+                    o0 = api.b2.TvDnsProtectionViewModel$c$c.a;
+                    iA2 = api.kotlin.jvm.internal.Intrinsics.a(arg2, o0);
                     if (iA2 == 0) { block = 7; continue; }
                 case 5:
                     arg2 = ((api.android.view.View) arg1).getContext();
                     i0 = api.e.j.a3;
                     arg2 = ((api.android.content.Context) arg2).getString(i0);
                     o0 = "getString(...)";
-                    api.kotlin.jvm.internal.p.e(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg2, o0);
                 case 6:
                     i1 = api.e.j.Z2;
                     o2 = new api.java.lang.Object[] {(api.java.lang.Object) arg2};
@@ -343,19 +343,19 @@ public final class TvDnsProtectionFragment {
                     i3 = 0;
                     o3 = null;
                     o0 = self;
-                    arg2 = api.com.adguard.mobile.multikit.common.ui.extension.f.f(o0, i1, o2, o3, i4, o5);
+                    arg2 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.f(o0, i1, o2, o3, i4, o5);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg1).setMiddleSummary(arg2);
                     return;
                 case 7:
-                    arg1 = api.m6.l.$allocate();
-                    ((api.m6.l) arg1).$init();
+                    arg1 = api.m6.NoWhenBranchMatchedException.$allocate();
+                    ((api.m6.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }
     }
 
     /** x(Landroid/os/Bundle;Landroid/view/View;)V */
-    public static void x(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void x(Object self, Object bundle, Object sourceView) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null, o5 = null, o6 = null, o8 = null;
         int i3 = 0, i4 = 0, i7 = 0, i8 = 0;
         int block = 0;
@@ -369,7 +369,7 @@ public final class TvDnsProtectionFragment {
                 case 2:
                     o2 = ((api.androidx.fragment.app.Fragment) self).getLifecycle();
                     o0 = "<get-lifecycle>(...)";
-                    api.kotlin.jvm.internal.p.e(o2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(o2, o0);
                     i3 = api.e.g.n;
                     i7 = 16;
                     i8 = 0;
@@ -377,9 +377,9 @@ public final class TvDnsProtectionFragment {
                     o0 = "dns_servers_list";
                     i4 = 0;
                     o4 = null;
-                    o5 = arg1;
-                    o6 = arg2;
-                    api.G3.d.d(o0, o1, o2, i3, i4, o5, o6, i7, o8);
+                    o5 = bundle;
+                    o6 = sourceView;
+                    api.G3.TvDialog$d.d(o0, o1, o2, i3, i4, o5, o6, i7, o8);
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.annotation;
 
-/** com.fasterxml.jackson.annotation.JsonTypeInfo$As */
+/** JsonTypeInfo.java (com.fasterxml.jackson.annotation.JsonTypeInfo$As) */
 public final class JsonTypeInfo$As {
     /** [Lcom/fasterxml/jackson/annotation/JsonTypeInfo$As; */
     public static Object[] $VALUES;

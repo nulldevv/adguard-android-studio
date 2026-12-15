@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.PendingIntentCompat$GatedCallback */
+/** PendingIntentCompat.java (androidx.core.app.PendingIntentCompat$GatedCallback) */
 public final class PendingIntentCompat$GatedCallback {
     /** Landroid/app/PendingIntent$OnFinished; */
     public Object mCallback;

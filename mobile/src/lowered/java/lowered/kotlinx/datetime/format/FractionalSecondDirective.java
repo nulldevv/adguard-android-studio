@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.FractionalSecondDirective */
+/** LocalTimeFormat.kt (kotlinx.datetime.format.FractionalSecondDirective) */
 public final class FractionalSecondDirective {
     /** Lkotlinx/datetime/format/FractionalSecondDirective$Companion; */
     public static Object Companion;
@@ -50,15 +50,15 @@ public final class FractionalSecondDirective {
     }
 
     /** <init>(IILjava/util/List;)V */
-    public static void initialize(Object self, int arg1, int arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, int minDigits, int maxDigits, Object zerosToAdd) throws Throwable {
         Object o0 = null;
         o0 = "zerosToAdd";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(zerosToAdd, o0);
         o0 = api.kotlinx.datetime.format.TimeFields.INSTANCE;
         o0 = ((api.kotlinx.datetime.format.TimeFields) o0).getFractionOfSecond();
-        ((api.kotlinx.datetime.internal.format.DecimalFractionFieldFormatDirective) self).$init(o0, arg1, arg2, arg3);
-        ((api.kotlinx.datetime.format.FractionalSecondDirective) self).minDigits = arg1;
-        ((api.kotlinx.datetime.format.FractionalSecondDirective) self).maxDigits = arg2;
+        ((api.kotlinx.datetime.internal.format.DecimalFractionFieldFormatDirective) self).$init(o0, minDigits, maxDigits, zerosToAdd);
+        ((api.kotlinx.datetime.format.FractionalSecondDirective) self).minDigits = minDigits;
+        ((api.kotlinx.datetime.format.FractionalSecondDirective) self).maxDigits = maxDigits;
         return;
     }
 
@@ -94,29 +94,29 @@ public final class FractionalSecondDirective {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.FractionalSecondDirective ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.FractionalSecondDirective ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     i0 = ((api.kotlinx.datetime.format.FractionalSecondDirective) self).minDigits;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.FractionalSecondDirective.class);
-                    i1 = ((api.kotlinx.datetime.format.FractionalSecondDirective) arg1).minDigits;
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.FractionalSecondDirective.class);
+                    i1 = ((api.kotlinx.datetime.format.FractionalSecondDirective) other).minDigits;
                     if (i0 != i1) { block = 4; continue; }
                 case 2:
                     i0 = ((api.kotlinx.datetime.format.FractionalSecondDirective) self).maxDigits;
-                    iA1 = ((api.kotlinx.datetime.format.FractionalSecondDirective) arg1).maxDigits;
+                    iA1 = ((api.kotlinx.datetime.format.FractionalSecondDirective) other).maxDigits;
                     if (i0 != iA1) { block = 4; continue; }
                 case 3:
                     iA1 = 1;
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 5:
                     return iA1;
             }

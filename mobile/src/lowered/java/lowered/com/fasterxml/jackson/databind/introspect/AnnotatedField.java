@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotatedField */
+/** AnnotatedField.java (com.fasterxml.jackson.databind.introspect.AnnotatedField) */
 public final class AnnotatedField {
     public static final long serialVersionUID = 1L;
     /** Ljava/lang/reflect/Field; */

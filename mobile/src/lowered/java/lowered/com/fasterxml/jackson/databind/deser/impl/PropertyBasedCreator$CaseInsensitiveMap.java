@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.PropertyBasedCreator$CaseInsensitiveMap */
+/** PropertyBasedCreator.java (com.fasterxml.jackson.databind.deser.impl.PropertyBasedCreator$CaseInsensitiveMap) */
 public final class PropertyBasedCreator$CaseInsensitiveMap {
     public static final long serialVersionUID = 1L;
     /** Ljava/util/Locale; */

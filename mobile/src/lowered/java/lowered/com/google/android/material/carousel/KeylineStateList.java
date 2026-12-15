@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.carousel;
 
-/** com.google.android.material.carousel.KeylineStateList */
+/** KeylineStateList.java (com.google.android.material.carousel.KeylineStateList) */
 public final class KeylineStateList {
     public static final int NO_INDEX = -1;
     /** Lcom/google/android/material/carousel/KeylineState; */

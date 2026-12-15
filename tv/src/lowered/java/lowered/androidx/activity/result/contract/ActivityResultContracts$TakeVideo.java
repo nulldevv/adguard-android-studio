@@ -1,6 +1,6 @@
 package lowered.androidx.activity.result.contract;
 
-/** androidx.activity.result.contract.ActivityResultContracts$TakeVideo */
+/** ActivityResultContracts.kt (androidx.activity.result.contract.ActivityResultContracts$TakeVideo) */
 public final class ActivityResultContracts$TakeVideo {
 
     /** <init>()V */
@@ -10,20 +10,20 @@ public final class ActivityResultContracts$TakeVideo {
     }
 
     /** createIntent(Landroid/content/Context;Landroid/net/Uri;)Landroid/content/Intent; */
-    public static Object createIntent(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object createIntent(Object self, Object context, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = "input";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
-        arg1 = api.android.content.Intent.$allocate();
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        context = "input";
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, context);
+        context = api.android.content.Intent.$allocate();
         o0 = "android.media.action.VIDEO_CAPTURE";
-        ((api.android.content.Intent) arg1).$init(o0);
+        ((api.android.content.Intent) context).$init(o0);
         o0 = "output";
-        arg1 = ((api.android.content.Intent) arg1).putExtra$5(o0, arg2);
+        context = ((api.android.content.Intent) context).putExtra$5(o0, arg2);
         arg2 = "Intent(MediaStore.ACTION\u2026tore.EXTRA_OUTPUT, input)";
-        api.kotlin.jvm.internal.p.e(arg1, arg2);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.e(context, arg2);
+        return context;
     }
 
     /** createIntent(Landroid/content/Context;Ljava/lang/Object;)Landroid/content/Intent; */
@@ -34,16 +34,16 @@ public final class ActivityResultContracts$TakeVideo {
     }
 
     /** getSynchronousResult(Landroid/content/Context;Landroid/net/Uri;)Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult; */
-    public static Object getSynchronousResult(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object getSynchronousResult(Object self, Object context, Object input) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        arg1 = "input";
-        api.kotlin.jvm.internal.p.f(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        context = "input";
+        api.kotlin.jvm.internal.Intrinsics.f(input, context);
         iA1 = 0;
-        arg1 = null;
-        return arg1;
+        context = null;
+        return context;
     }
 
     /** getSynchronousResult(Landroid/content/Context;Ljava/lang/Object;)Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult; */
@@ -54,7 +54,7 @@ public final class ActivityResultContracts$TakeVideo {
     }
 
     /** parseResult(ILandroid/content/Intent;)Landroid/graphics/Bitmap; */
-    public static Object parseResult(Object self, int arg1, Object arg2) throws Throwable {
+    public static Object parseResult(Object self, int resultCode, Object intent) throws Throwable {
         Object o1 = null, oA1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -64,16 +64,16 @@ public final class ActivityResultContracts$TakeVideo {
                     i0 = -1;
                     i1 = 0;
                     o1 = null;
-                    if (arg1 != i0) { block = 2; continue; }
+                    if (resultCode != i0) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
-                    arg2 = o1;
+                    intent = o1;
                 case 3:
-                    if (arg2 == null) { block = 5; continue; }
+                    if (intent == null) { block = 5; continue; }
                 case 4:
                     oA1 = "data";
-                    oA1 = ((api.android.content.Intent) arg2).getParcelableExtra(oA1);
+                    oA1 = ((api.android.content.Intent) intent).getParcelableExtra(oA1);
                     o1 = oA1;
                     o1 = bridge.Runtime.cast(o1, api.android.graphics.Bitmap.class);
                 case 5:

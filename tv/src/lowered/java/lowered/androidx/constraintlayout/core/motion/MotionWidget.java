@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion;
 
-/** androidx.constraintlayout.core.motion.MotionWidget */
+/** MotionWidget.java (androidx.constraintlayout.core.motion.MotionWidget) */
 public final class MotionWidget {
     public static final int FILL_PARENT = -1;
     public static final int GONE_UNSET = -2147483648;

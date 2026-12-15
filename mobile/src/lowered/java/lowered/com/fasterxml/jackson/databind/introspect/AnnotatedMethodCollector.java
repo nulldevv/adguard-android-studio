@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotatedMethodCollector */
+/** AnnotatedMethodCollector.java (com.fasterxml.jackson.databind.introspect.AnnotatedMethodCollector) */
 public final class AnnotatedMethodCollector {
     public boolean _collectAnnotations;
     /** Lcom/fasterxml/jackson/databind/introspect/ClassIntrospector$MixInResolver; */

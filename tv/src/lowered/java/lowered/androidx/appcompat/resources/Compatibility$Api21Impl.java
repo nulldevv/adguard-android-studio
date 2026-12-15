@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.resources;
 
-/** androidx.appcompat.resources.Compatibility$Api21Impl */
+/** Compatibility.java (androidx.appcompat.resources.Compatibility$Api21Impl) */
 public final class Compatibility$Api21Impl {
 
     /** <init>()V */

@@ -1,48 +1,48 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.DayOfWeekDirective */
+/** LocalDateFormat.kt (kotlinx.datetime.format.DayOfWeekDirective) */
 public final class DayOfWeekDirective {
     /** Lkotlinx/datetime/format/DayOfWeekNames; */
     public Object names;
 
     /** <init>(Lkotlinx/datetime/format/DayOfWeekNames;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object names) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         o0 = "names";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(names, o0);
         o0 = api.kotlinx.datetime.format.DateFields.INSTANCE;
         o0 = ((api.kotlinx.datetime.format.DateFields) o0).getIsoDayOfWeek();
-        o1 = ((api.kotlinx.datetime.format.DayOfWeekNames) arg1).getNames();
+        o1 = ((api.kotlinx.datetime.format.DayOfWeekNames) names).getNames();
         o2 = "dayOfWeekName";
         ((api.kotlinx.datetime.internal.format.NamedUnsignedIntFieldFormatDirective) self).$init(o0, o1, o2);
-        ((api.kotlinx.datetime.format.DayOfWeekDirective) self).names = arg1;
+        ((api.kotlinx.datetime.format.DayOfWeekDirective) self).names = names;
         return;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.DayOfWeekDirective ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.DayOfWeekDirective ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.DayOfWeekDirective) self).names;
                     o0 = ((api.kotlinx.datetime.format.DayOfWeekNames) o0).getNames();
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.DayOfWeekDirective.class);
-                    arg1 = ((api.kotlinx.datetime.format.DayOfWeekDirective) arg1).names;
-                    arg1 = ((api.kotlinx.datetime.format.DayOfWeekNames) arg1).getNames();
-                    iA1 = api.kotlin.jvm.internal.p.b(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.DayOfWeekDirective.class);
+                    other = ((api.kotlinx.datetime.format.DayOfWeekDirective) other).names;
+                    other = ((api.kotlinx.datetime.format.DayOfWeekNames) other).getNames();
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o0, other);
                     if (iA1 == 0) { block = 3; continue; }
                 case 2:
                     iA1 = 1;
                     block = 4; continue;
                 case 3:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 4:
                     return iA1;
             }

@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.ToolbarActionBar */
+/** ToolbarActionBar.java (androidx.appcompat.app.ToolbarActionBar) */
 public final class ToolbarActionBar {
     /** Landroidx/appcompat/widget/DecorToolbar; */
     public Object mDecorToolbar;

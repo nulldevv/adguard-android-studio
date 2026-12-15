@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.view;
 
-/** androidx.appcompat.view.ContextThemeWrapper */
+/** ContextThemeWrapper.java (androidx.appcompat.view.ContextThemeWrapper) */
 public final class ContextThemeWrapper {
     /** Landroid/content/res/Configuration; */
     public static Object sEmptyConfig;

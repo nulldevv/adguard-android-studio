@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.CollectionDeserializer$CollectionReferringAccumulator */
+/** CollectionDeserializer.java (com.fasterxml.jackson.databind.deser.std.CollectionDeserializer$CollectionReferringAccumulator) */
 public final class CollectionDeserializer$CollectionReferringAccumulator {
     /** Ljava/util/List; */
     public Object _accumulator;

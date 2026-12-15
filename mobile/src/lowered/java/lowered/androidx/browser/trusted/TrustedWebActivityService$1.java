@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.TrustedWebActivityService$1 */
+/** TrustedWebActivityService.java (androidx.browser.trusted.TrustedWebActivityService$1) */
 public final class TrustedWebActivityService$1 {
     /** Landroidx/browser/trusted/TrustedWebActivityService; */
     public Object this$0;
@@ -8,7 +8,7 @@ public final class TrustedWebActivityService$1 {
     /** <init>(Landroidx/browser/trusted/TrustedWebActivityService;)V */
     public static void initialize(Object self, Object arg1) throws Throwable {
         ((api.androidx.browser.trusted.TrustedWebActivityService$1) self).this$0 = arg1;
-        ((api.android.support.customtabs.trusted.b$a) self).$init();
+        ((api.android.support.customtabs.trusted.ITrustedWebActivityService$a) self).$init();
         return;
     }
 

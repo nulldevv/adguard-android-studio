@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a */
+/** AppRulesFragment.kt (com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a) */
 public final class AppRulesFragment$t$a$a$a {
     /** Ljava/util/List; */
     public Object e;
@@ -22,7 +22,7 @@ public final class AppRulesFragment$t$a$a$a {
         ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a) self).k = arg4;
         ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a) self).l = arg5;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -30,7 +30,7 @@ public final class AppRulesFragment$t$a$a$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -45,7 +45,7 @@ public final class AppRulesFragment$t$a$a$a {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a) o0).e;
                     o3 = api.java.util.LinkedHashMap.$allocate();
                     ((api.java.util.LinkedHashMap) o3).$init();
@@ -56,8 +56,8 @@ public final class AppRulesFragment$t$a$a$a {
                 case 2:
                     o4 = ((api.java.util.Iterator) o2).next();
                     o5 = o4;
-                    o5 = bridge.Runtime.cast(o5, api.h.d$d.class);
-                    i5 = ((api.h.d$d) o5).c();
+                    o5 = bridge.Runtime.cast(o5, api.h.AppsProvider$d.class);
+                    i5 = ((api.h.AppsProvider$d) o5).c();
                     o5 = api.java.lang.Integer.valueOf(i5);
                     o6 = ((api.java.util.Map) o3).get(o5);
                     if (o6 != null) { block = 4; continue; }
@@ -118,15 +118,15 @@ public final class AppRulesFragment$t$a$a$a {
                     i8 = 0;
                     o8 = null;
                     o7 = ((api.java.util.List) o7).get(i8);
-                    o7 = bridge.Runtime.cast(o7, api.h.d$d.class);
+                    o7 = bridge.Runtime.cast(o7, api.h.AppsProvider$d.class);
                     ((api.java.util.Collection) o2).add(o7);
                     block = 14; continue;
                 case 16:
-                    o4 = api.e7.n.$allocate();
-                    ((api.e7.n) o4).$init(o3, o2);
-                    o2 = ((api.e7.n) o4).a();
+                    o4 = api.e7.Tuples$n.$allocate();
+                    ((api.e7.Tuples$n) o4).$init(o3, o2);
+                    o2 = ((api.e7.Tuples$n) o4).a();
                     o2 = bridge.Runtime.cast(o2, api.java.util.List.class);
-                    o3 = ((api.e7.n) o4).b();
+                    o3 = ((api.e7.Tuples$n) o4).b();
                     o3 = bridge.Runtime.cast(o3, api.java.util.List.class);
                     o4 = ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a) o0).i;
                     o14 = ((api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$t$a$a$a) o0).j;
@@ -144,8 +144,8 @@ public final class AppRulesFragment$t$a$a$a {
                     o8 = o7;
                     o8 = bridge.Runtime.cast(o8, api.java.util.List.class);
                     o7 = api.f7.q.l0(o8);
-                    o7 = bridge.Runtime.cast(o7, api.h.d$d.class);
-                    i7 = ((api.h.d$d) o7).c();
+                    o7 = bridge.Runtime.cast(o7, api.h.AppsProvider$d.class);
+                    i7 = ((api.h.AppsProvider$d) o7).c();
                     o7 = api.java.lang.Integer.valueOf(i7);
                     o7 = ((api.java.util.Map) o13).get(o7);
                     o7 = bridge.Runtime.cast(o7, api.java.lang.Boolean.class);
@@ -193,12 +193,12 @@ public final class AppRulesFragment$t$a$a$a {
                     if (i5 == 0) { block = 28; continue; }
                 case 24:
                     o5 = ((api.java.util.Iterator) o3).next();
-                    o5 = bridge.Runtime.cast(o5, api.h.d$d.class);
+                    o5 = bridge.Runtime.cast(o5, api.h.AppsProvider$d.class);
                     o12 = api.com.adguard.android.ui.fragment.protection.firewall.AppRulesFragment$d.$allocate();
-                    i8 = ((api.h.d$d) o5).c();
-                    o9 = ((api.h.d$d) o5).a();
-                    o10 = ((api.h.d$d) o5).b();
-                    i5 = ((api.h.d$d) o5).c();
+                    i8 = ((api.h.AppsProvider$d) o5).c();
+                    o9 = ((api.h.AppsProvider$d) o5).a();
+                    o10 = ((api.h.AppsProvider$d) o5).b();
+                    i5 = ((api.h.AppsProvider$d) o5).c();
                     o5 = api.java.lang.Integer.valueOf(i5);
                     o5 = ((api.java.util.Map) o14).get(o5);
                     o5 = bridge.Runtime.cast(o5, api.java.lang.Boolean.class);

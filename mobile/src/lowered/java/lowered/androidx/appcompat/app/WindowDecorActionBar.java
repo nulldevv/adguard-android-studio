@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.WindowDecorActionBar */
+/** WindowDecorActionBar.java (androidx.appcompat.app.WindowDecorActionBar) */
 public final class WindowDecorActionBar {
     public static final long FADE_IN_DURATION_MS = 200L;
     public static final long FADE_OUT_DURATION_MS = 100L;

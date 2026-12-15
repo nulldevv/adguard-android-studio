@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.BaseMotionStrategy */
+/** BaseMotionStrategy.java (com.google.android.material.floatingactionbutton.BaseMotionStrategy) */
 public final class BaseMotionStrategy {
     /** Landroid/content/Context; */
     public Object context;

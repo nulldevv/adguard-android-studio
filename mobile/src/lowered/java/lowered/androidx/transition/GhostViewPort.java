@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.GhostViewPort */
+/** GhostViewPort.java (androidx.transition.GhostViewPort) */
 public final class GhostViewPort {
     /** Landroid/graphics/Matrix; */
     public Object mMatrix;

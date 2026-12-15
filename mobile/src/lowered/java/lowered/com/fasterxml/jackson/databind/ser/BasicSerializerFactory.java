@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser;
 
-/** com.fasterxml.jackson.databind.ser.BasicSerializerFactory */
+/** BasicSerializerFactory.java (com.fasterxml.jackson.databind.ser.BasicSerializerFactory) */
 public abstract class BasicSerializerFactory {
     /** Ljava/util/HashMap; */
     public static Object _concrete;

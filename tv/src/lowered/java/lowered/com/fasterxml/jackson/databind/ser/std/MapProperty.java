@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.MapProperty */
+/** MapProperty.java (com.fasterxml.jackson.databind.ser.std.MapProperty) */
 public final class MapProperty {
     /** Lcom/fasterxml/jackson/databind/BeanProperty; */
     public static Object BOGUS_PROP;

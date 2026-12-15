@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion;
 
-/** androidx.constraintlayout.core.motion.Motion */
+/** Motion.java (androidx.constraintlayout.core.motion.Motion) */
 public final class Motion {
     public static final int BOUNCE = 4;
     public static final boolean DEBUG = false;

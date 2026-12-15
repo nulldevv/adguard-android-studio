@@ -1,26 +1,26 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.DefaultSpecialEffectsController */
+/** DefaultSpecialEffectsController.kt (androidx.fragment.app.DefaultSpecialEffectsController) */
 public final class DefaultSpecialEffectsController {
 
     /** <init>(Landroid/view/ViewGroup;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object container) throws Throwable {
         Object o0 = null;
         o0 = "container";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        ((api.androidx.fragment.app.SpecialEffectsController) self).$init(arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(container, o0);
+        ((api.androidx.fragment.app.SpecialEffectsController) self).$init(container);
         return;
     }
 
     /** applyContainerChanges(Landroidx/fragment/app/SpecialEffectsController$Operation;)V */
-    public static void applyContainerChanges(Object self, Object arg1) throws Throwable {
+    public static void applyContainerChanges(Object self, Object operation) throws Throwable {
         Object o0 = null, o1 = null;
-        o0 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg1).getFragment();
+        o0 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) operation).getFragment();
         o0 = ((api.androidx.fragment.app.Fragment) o0).mView;
-        arg1 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg1).getFinalState();
+        operation = ((api.androidx.fragment.app.SpecialEffectsController$Operation) operation).getFinalState();
         o1 = "view";
-        api.kotlin.jvm.internal.p.f(o0, o1);
-        ((api.androidx.fragment.app.SpecialEffectsController$Operation$State) arg1).applyState(o0);
+        api.kotlin.jvm.internal.Intrinsics.f(o0, o1);
+        ((api.androidx.fragment.app.SpecialEffectsController$Operation$State) operation).applyState(o0);
         return;
     }
 
@@ -31,25 +31,25 @@ public final class DefaultSpecialEffectsController {
     }
 
     /** captureTransitioningViews(Ljava/util/ArrayList;Landroid/view/View;)V */
-    public static void captureTransitioningViews(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void captureTransitioningViews(Object self, Object transitioningViews, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i3 = 0, iA2 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg2 instanceof api.android.view.ViewGroup ? 1 : 0);
+                    i0 = (view instanceof api.android.view.ViewGroup ? 1 : 0);
                     if (i0 == 0) { block = 9; continue; }
                 case 1:
-                    o0 = arg2;
+                    o0 = view;
                     o0 = bridge.Runtime.cast(o0, api.android.view.ViewGroup.class);
                     i1 = api.androidx.core.view.ViewGroupCompat.isTransitionGroup(o0);
                     if (i1 == 0) { block = 4; continue; }
                 case 2:
-                    i0 = ((api.java.util.ArrayList) arg1).contains(arg2);
+                    i0 = ((api.java.util.ArrayList) transitioningViews).contains(view);
                     if (i0 != 0) { block = 11; continue; }
                 case 3:
-                    ((api.java.util.ArrayList) arg1).add(arg2);
+                    ((api.java.util.ArrayList) transitioningViews).add(view);
                     block = 11; continue;
                 case 4:
                     iA2 = ((api.android.view.ViewGroup) o0).getChildCount();
@@ -63,16 +63,16 @@ public final class DefaultSpecialEffectsController {
                     if (i3 != 0) { block = 8; continue; }
                 case 7:
                     o3 = "child";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
-                    ((api.androidx.fragment.app.DefaultSpecialEffectsController) self).captureTransitioningViews(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
+                    ((api.androidx.fragment.app.DefaultSpecialEffectsController) self).captureTransitioningViews(transitioningViews, o2);
                 case 8:
                     i1 = i1 + 1;
                     block = 5; continue;
                 case 9:
-                    i0 = ((api.java.util.ArrayList) arg1).contains(arg2);
+                    i0 = ((api.java.util.ArrayList) transitioningViews).contains(view);
                     if (i0 != 0) { block = 11; continue; }
                 case 10:
-                    ((api.java.util.ArrayList) arg1).add(arg2);
+                    ((api.java.util.ArrayList) transitioningViews).add(view);
                 case 11:
                     return;
             }
@@ -100,11 +100,11 @@ public final class DefaultSpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "$awaitingContainerChanges";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$operation";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     i0 = ((api.java.util.List) arg1).contains(arg2);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -123,35 +123,35 @@ public final class DefaultSpecialEffectsController {
     }
 
     /** findNamedViews(Ljava/util/Map;Landroid/view/View;)V */
-    public static void findNamedViews(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void findNamedViews(Object self, Object namedViews, Object view) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i0 = 0, i1 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.androidx.core.view.ViewCompat.getTransitionName(arg2);
+                    o0 = api.androidx.core.view.ViewCompat.getTransitionName(view);
                     if (o0 == null) { block = 2; continue; }
                 case 1:
-                    ((api.java.util.Map) arg1).put(o0, arg2);
+                    ((api.java.util.Map) namedViews).put(o0, view);
                 case 2:
-                    i0 = (arg2 instanceof api.android.view.ViewGroup ? 1 : 0);
+                    i0 = (view instanceof api.android.view.ViewGroup ? 1 : 0);
                     if (i0 == 0) { block = 8; continue; }
                 case 3:
-                    arg2 = bridge.Runtime.cast(arg2, api.android.view.ViewGroup.class);
-                    i0 = ((api.android.view.ViewGroup) arg2).getChildCount();
+                    view = bridge.Runtime.cast(view, api.android.view.ViewGroup.class);
+                    i0 = ((api.android.view.ViewGroup) view).getChildCount();
                     i1 = 0;
                     o1 = null;
                 case 4:
                     if (i1 >= i0) { block = 8; continue; }
                 case 5:
-                    o2 = ((api.android.view.ViewGroup) arg2).getChildAt(i1);
+                    o2 = ((api.android.view.ViewGroup) view).getChildAt(i1);
                     i3 = ((api.android.view.View) o2).getVisibility();
                     if (i3 != 0) { block = 7; continue; }
                 case 6:
                     o3 = "child";
-                    api.kotlin.jvm.internal.p.f(o2, o3);
-                    ((api.androidx.fragment.app.DefaultSpecialEffectsController) self).findNamedViews(arg1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o3);
+                    ((api.androidx.fragment.app.DefaultSpecialEffectsController) self).findNamedViews(namedViews, o2);
                 case 7:
                     i1 = i1 + 1;
                     block = 4; continue;
@@ -184,7 +184,7 @@ public final class DefaultSpecialEffectsController {
         Object o0 = null;
         arg1 = ((api.androidx.collection.ArrayMap) arg1).entrySet();
         o0 = "entries";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         o0 = api.androidx.fragment.app.DefaultSpecialEffectsController$retainMatchingViews$1.$allocate();
         ((api.androidx.fragment.app.DefaultSpecialEffectsController$retainMatchingViews$1) o0).$init(arg2);
         api.f7.q.N(arg1, o0);
@@ -192,7 +192,7 @@ public final class DefaultSpecialEffectsController {
     }
 
     /** startAnimations(Ljava/util/List;Ljava/util/List;ZLjava/util/Map;)V */
-    public static void startAnimations(Object self, Object arg1, Object arg2, int arg3, Object arg4) throws Throwable {
+    public static void startAnimations(Object self, Object animationInfos, Object awaitingContainerChanges, int startedAnyTransition, Object startedTransitions) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o14 = null, o15 = null, o17 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i8 = 0, i13 = 0, i16 = 0;
         int block = 0;
@@ -204,7 +204,7 @@ public final class DefaultSpecialEffectsController {
                     o7 = ((api.android.view.View) o0).getContext();
                     o8 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o8).$init();
-                    o9 = ((api.java.util.List) arg1).iterator();
+                    o9 = ((api.java.util.List) animationInfos).iterator();
                     i0 = 0;
                     o0 = null;
                 case 1:
@@ -223,10 +223,10 @@ public final class DefaultSpecialEffectsController {
                 case 3:
                     ((api.androidx.fragment.app.DefaultSpecialEffectsController$SpecialEffectsInfo) o14).completeSpecialEffect();
                 case 4:
-                    o4 = arg4;
+                    o4 = startedTransitions;
                     block = 1; continue;
                 case 5:
-                    api.kotlin.jvm.internal.p.f(o7, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o2);
                     o1 = ((api.androidx.fragment.app.DefaultSpecialEffectsController$AnimationInfo) o14).getAnimation(o7);
                     if (o1 != null) { block = 7; continue; }
                 case 6:
@@ -241,10 +241,10 @@ public final class DefaultSpecialEffectsController {
                 case 9:
                     o5 = ((api.androidx.fragment.app.DefaultSpecialEffectsController$SpecialEffectsInfo) o14).getOperation();
                     o1 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o5).getFragment();
-                    o4 = arg4;
+                    o4 = startedTransitions;
                     o2 = ((api.java.util.Map) o4).get(o5);
                     o3 = api.java.lang.Boolean.TRUE;
-                    i2 = api.kotlin.jvm.internal.p.b(o2, o3);
+                    i2 = api.kotlin.jvm.internal.Intrinsics.b(o2, o3);
                     if (i2 == 0) { block = 13; continue; }
                 case 10:
                     i2 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i13);
@@ -274,7 +274,7 @@ public final class DefaultSpecialEffectsController {
                     i3 = 0;
                     o3 = null;
                 case 16:
-                    o2 = arg2;
+                    o2 = awaitingContainerChanges;
                     if (i3 == 0) { block = 18; continue; }
                 case 17:
                     ((api.java.util.List) o2).remove(o5);
@@ -283,7 +283,7 @@ public final class DefaultSpecialEffectsController {
                     o0 = ((api.androidx.fragment.app.SpecialEffectsController) self).getContainer();
                     ((api.android.view.ViewGroup) o0).startViewTransition(o1);
                     o0 = api.androidx.fragment.app.DefaultSpecialEffectsController$startAnimations$1.$allocate();
-                    arg1 = o0;
+                    animationInfos = o0;
                     o17 = o1;
                     o1 = self;
                     o2 = o17;
@@ -324,7 +324,7 @@ public final class DefaultSpecialEffectsController {
                     o4 = ((api.androidx.fragment.app.DefaultSpecialEffectsController$SpecialEffectsInfo) o3).getOperation();
                     o5 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o4).getFragment();
                     o8 = "Ignoring Animation set on ";
-                    if (arg3 == 0) { block = 27; continue; }
+                    if (startedAnyTransition == 0) { block = 27; continue; }
                 case 24:
                     i4 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(i13);
                     if (i4 == 0) { block = 26; continue; }
@@ -359,7 +359,7 @@ public final class DefaultSpecialEffectsController {
                     block = 22; continue;
                 case 31:
                     o5 = ((api.androidx.fragment.app.Fragment) o5).mView;
-                    api.kotlin.jvm.internal.p.f(o7, o2);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o2);
                     o8 = ((api.androidx.fragment.app.DefaultSpecialEffectsController$AnimationInfo) o3).getAnimation(o7);
                     o9 = "Required value was null.";
                     if (o8 == null) { block = 39; continue; }
@@ -426,7 +426,7 @@ public final class DefaultSpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "$operation";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     ((api.android.animation.Animator) arg1).end();
                     iA0 = 2;
                     iA0 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(iA0);
@@ -457,11 +457,11 @@ public final class DefaultSpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = "$animationInfo";
-                    api.kotlin.jvm.internal.p.g(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
                     o0 = "$operation";
-                    api.kotlin.jvm.internal.p.g(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
                     ((api.android.view.View) arg1).clearAnimation();
                     arg2 = ((api.androidx.fragment.app.SpecialEffectsController) arg2).getContainer();
                     ((api.android.view.ViewGroup) arg2).endViewTransition(arg1);
@@ -487,7 +487,7 @@ public final class DefaultSpecialEffectsController {
     }
 
     /** startTransitions(Ljava/util/List;Ljava/util/List;ZLandroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/SpecialEffectsController$Operation;)Ljava/util/Map; */
-    public static Object startTransitions(Object self, Object arg1, Object arg2, int arg3, Object arg4, Object arg5) throws Throwable {
+    public static Object startTransitions(Object self, Object transitionInfos, Object awaitingContainerChanges, int isPop, Object arg4, Object arg5) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, o13 = null, o14 = null, o15 = null, o16 = null, o17 = null, o18 = null, o19 = null, o20 = null, o21 = null, o22 = null, o23 = null, o24 = null, o25 = null, o26 = null, o27 = null, o28 = null, o29 = null, o30 = null, o31 = null, o32 = null, o33 = null, o34 = null, o35 = null, o36 = null, o37 = null, oA3 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0, i8 = 0, i9 = 0, i10 = 0, i12 = 0, i13 = 0, i14 = 0, i15 = 0, i17 = 0, i18 = 0, i19 = 0, i20 = 0, i25 = 0, i27 = 0, i28 = 0, i29 = 0, i30 = 0;
         int block = 0;
@@ -495,14 +495,14 @@ public final class DefaultSpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = self;
-                    i1 = arg3;
+                    i1 = isPop;
                     o2 = arg4;
                     o3 = arg5;
                     o4 = api.java.util.LinkedHashMap.$allocate();
                     ((api.java.util.LinkedHashMap) o4).$init();
                     o5 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o5).$init();
-                    o6 = ((api.java.lang.Iterable) arg1).iterator();
+                    o6 = ((api.java.lang.Iterable) transitionInfos).iterator();
                 case 1:
                     i7 = ((api.java.util.Iterator) o6).hasNext();
                     if (i7 == 0) { block = 4; continue; }
@@ -572,7 +572,7 @@ public final class DefaultSpecialEffectsController {
                 case 15:
                     if (o15 != null) { block = 20; continue; }
                 case 16:
-                    o1 = ((api.java.util.List) arg1).iterator();
+                    o1 = ((api.java.util.List) transitionInfos).iterator();
                 case 17:
                     i2 = ((api.java.util.Iterator) o1).hasNext();
                     if (i2 == 0) { block = 19; continue; }
@@ -599,7 +599,7 @@ public final class DefaultSpecialEffectsController {
                     ((api.java.util.ArrayList) o12).$init();
                     o11 = api.androidx.collection.ArrayMap.$allocate();
                     ((api.androidx.collection.ArrayMap) o11).$init();
-                    o16 = ((api.java.util.List) arg1).iterator();
+                    o16 = ((api.java.util.List) transitionInfos).iterator();
                     i8 = 0;
                     o8 = null;
                     i9 = 0;
@@ -627,17 +627,17 @@ public final class DefaultSpecialEffectsController {
                     o7 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg5).getFragment();
                     o7 = ((api.androidx.fragment.app.Fragment) o7).getSharedElementSourceNames();
                     o6 = "lastIn.fragment.sharedElementSourceNames";
-                    api.kotlin.jvm.internal.p.f(o7, o6);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o6);
                     o6 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg4).getFragment();
                     o6 = ((api.androidx.fragment.app.Fragment) o6).getSharedElementSourceNames();
                     o21 = o8;
                     o8 = "firstOut.fragment.sharedElementSourceNames";
-                    api.kotlin.jvm.internal.p.f(o6, o8);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o8);
                     o8 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg4).getFragment();
                     o8 = ((api.androidx.fragment.app.Fragment) o8).getSharedElementTargetNames();
                     o22 = o4;
                     o4 = "firstOut.fragment.sharedElementTargetNames";
-                    api.kotlin.jvm.internal.p.f(o8, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o8, o4);
                     i4 = ((api.java.util.ArrayList) o8).size();
                     o23 = o5;
                     o24 = o14;
@@ -662,25 +662,25 @@ public final class DefaultSpecialEffectsController {
                     o4 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg5).getFragment();
                     o4 = ((api.androidx.fragment.app.Fragment) o4).getSharedElementTargetNames();
                     o5 = "lastIn.fragment.sharedElementTargetNames";
-                    api.kotlin.jvm.internal.p.f(o4, o5);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o5);
                     if (i1 != 0) { block = 32; continue; }
                 case 31:
                     o5 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg4).getFragment();
                     o5 = ((api.androidx.fragment.app.Fragment) o5).getExitTransitionCallback();
                     o6 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg5).getFragment();
                     o6 = ((api.androidx.fragment.app.Fragment) o6).getEnterTransitionCallback();
-                    o5 = api.e7.t.a(o5, o6);
+                    o5 = api.e7.Tuples$t.a(o5, o6);
                     block = 33; continue;
                 case 32:
                     o5 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg4).getFragment();
                     o5 = ((api.androidx.fragment.app.Fragment) o5).getEnterTransitionCallback();
                     o6 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg5).getFragment();
                     o6 = ((api.androidx.fragment.app.Fragment) o6).getExitTransitionCallback();
-                    o5 = api.e7.t.a(o5, o6);
+                    o5 = api.e7.Tuples$t.a(o5, o6);
                 case 33:
-                    o6 = ((api.e7.n) o5).a();
+                    o6 = ((api.e7.Tuples$n) o5).a();
                     o6 = bridge.Runtime.cast(o6, api.androidx.core.app.SharedElementCallback.class);
-                    o5 = ((api.e7.n) o5).b();
+                    o5 = ((api.e7.Tuples$n) o5).b();
                     o5 = bridge.Runtime.cast(o5, api.androidx.core.app.SharedElementCallback.class);
                     i8 = ((api.java.util.ArrayList) o7).size();
                     i14 = 0;
@@ -750,7 +750,7 @@ public final class DefaultSpecialEffectsController {
                     o9 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg4).getFragment();
                     o9 = ((api.androidx.fragment.app.Fragment) o9).mView;
                     o14 = "firstOut.fragment.mView";
-                    api.kotlin.jvm.internal.p.f(o9, o14);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o14);
                     ((api.androidx.fragment.app.DefaultSpecialEffectsController) o0).findNamedViews(o8, o9);
                     ((api.androidx.collection.ArrayMap) o8).retainAll(o7);
                     if (o6 == null) { block = 55; continue; }
@@ -785,7 +785,7 @@ public final class DefaultSpecialEffectsController {
                 case 49:
                     o26 = o15;
                     o15 = api.androidx.core.view.ViewCompat.getTransitionName(o14);
-                    i15 = api.kotlin.jvm.internal.p.b(o6, o15);
+                    i15 = api.kotlin.jvm.internal.Intrinsics.b(o6, o15);
                     if (i15 != 0) { block = 51; continue; }
                 case 50:
                     o6 = ((api.androidx.collection.SimpleArrayMap) o11).remove(o6);
@@ -813,7 +813,7 @@ public final class DefaultSpecialEffectsController {
                     o9 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg5).getFragment();
                     o9 = ((api.androidx.fragment.app.Fragment) o9).mView;
                     o14 = "lastIn.fragment.mView";
-                    api.kotlin.jvm.internal.p.f(o9, o14);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o14);
                     ((api.androidx.fragment.app.DefaultSpecialEffectsController) o0).findNamedViews(o6, o9);
                     ((api.androidx.collection.ArrayMap) o6).retainAll(o4);
                     o9 = ((api.androidx.collection.ArrayMap) o11).values();
@@ -845,7 +845,7 @@ public final class DefaultSpecialEffectsController {
                     o14 = "name";
                     if (o10 != null) { block = 63; continue; }
                 case 61:
-                    api.kotlin.jvm.internal.p.f(o5, o14);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o14);
                     o5 = api.androidx.fragment.app.FragmentTransition.findKeyForValue(o11, o5);
                     if (o5 == null) { block = 66; continue; }
                 case 62:
@@ -853,10 +853,10 @@ public final class DefaultSpecialEffectsController {
                     block = 66; continue;
                 case 63:
                     o15 = api.androidx.core.view.ViewCompat.getTransitionName(o10);
-                    i15 = api.kotlin.jvm.internal.p.b(o5, o15);
+                    i15 = api.kotlin.jvm.internal.Intrinsics.b(o5, o15);
                     if (i15 != 0) { block = 66; continue; }
                 case 64:
-                    api.kotlin.jvm.internal.p.f(o5, o14);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o14);
                     o5 = api.androidx.fragment.app.FragmentTransition.findKeyForValue(o11, o5);
                     if (o5 == null) { block = 66; continue; }
                 case 65:
@@ -874,11 +874,11 @@ public final class DefaultSpecialEffectsController {
                 case 70:
                     o5 = ((api.androidx.collection.ArrayMap) o11).keySet();
                     o9 = "sharedElementNameMapping.keys";
-                    api.kotlin.jvm.internal.p.f(o5, o9);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o9);
                     ((api.androidx.fragment.app.DefaultSpecialEffectsController) o0).retainMatchingViews(o8, o5);
                     o5 = ((api.androidx.collection.ArrayMap) o11).values();
                     o9 = "sharedElementNameMapping.values";
-                    api.kotlin.jvm.internal.p.f(o5, o9);
+                    api.kotlin.jvm.internal.Intrinsics.f(o5, o9);
                     ((api.androidx.fragment.app.DefaultSpecialEffectsController) o0).retainMatchingViews(o6, o5);
                     i5 = ((api.androidx.collection.SimpleArrayMap) o11).isEmpty();
                     if (i5 == 0) { block = 72; continue; }
@@ -992,7 +992,7 @@ public final class DefaultSpecialEffectsController {
                     o4 = o14;
                 case 82:
                     o14 = o1;
-                    i1 = arg3;
+                    i1 = isPop;
                     block = 21; continue;
                 case 83:
                     o21 = o8;
@@ -1020,7 +1020,7 @@ public final class DefaultSpecialEffectsController {
                     o4 = o5;
                     o5 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o5).$init();
-                    o16 = ((api.java.util.List) arg1).iterator();
+                    o16 = ((api.java.util.List) transitionInfos).iterator();
                     i12 = 0;
                     o12 = null;
                     i13 = 0;
@@ -1073,7 +1073,7 @@ public final class DefaultSpecialEffectsController {
                     o9 = ((api.androidx.fragment.app.Fragment) o9).mView;
                     o26 = o10;
                     o10 = "operation.fragment.mView";
-                    api.kotlin.jvm.internal.p.f(o9, o10);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o10);
                     ((api.androidx.fragment.app.DefaultSpecialEffectsController) o0).captureTransitioningViews(o14, o9);
                     if (i7 == 0) { block = 100; continue; }
                 case 97:
@@ -1090,7 +1090,7 @@ public final class DefaultSpecialEffectsController {
                     if (i7 == 0) { block = 102; continue; }
                 case 101:
                     ((api.androidx.fragment.app.FragmentTransitionImpl) o15).addTarget(o11, o4);
-                    o7 = arg2;
+                    o7 = awaitingContainerChanges;
                     o35 = o12;
                     o36 = o13;
                     o32 = o21;
@@ -1135,7 +1135,7 @@ public final class DefaultSpecialEffectsController {
                     o8 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.GONE;
                     if (o7 != o8) { block = 104; continue; }
                 case 103:
-                    o7 = arg2;
+                    o7 = awaitingContainerChanges;
                     o8 = oA3;
                     ((api.java.util.List) o7).remove(o8);
                     o9 = api.java.util.ArrayList.$allocate();
@@ -1153,7 +1153,7 @@ public final class DefaultSpecialEffectsController {
                     api.androidx.core.view.OneShotPreDrawListener.add(o9, o10);
                     block = 105; continue;
                 case 104:
-                    o7 = arg2;
+                    o7 = awaitingContainerChanges;
                     o8 = oA3;
                     o11 = o34;
                 case 105:
@@ -1212,7 +1212,7 @@ public final class DefaultSpecialEffectsController {
                 case 116:
                     o4 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o4).$init();
-                    o7 = ((api.java.lang.Iterable) arg1).iterator();
+                    o7 = ((api.java.lang.Iterable) transitionInfos).iterator();
                 case 117:
                     i8 = ((api.java.util.Iterator) o7).hasNext();
                     if (i8 == 0) { block = 120; continue; }
@@ -1319,7 +1319,7 @@ public final class DefaultSpecialEffectsController {
                 case 143:
                     o3 = ((api.java.util.Iterator) o2).next();
                     o8 = "sharedElementFirstOutViews";
-                    api.kotlin.jvm.internal.p.f(o3, o8);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o8);
                     o3 = bridge.Runtime.cast(o3, api.android.view.View.class);
                     o8 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o8).$init();
@@ -1341,7 +1341,7 @@ public final class DefaultSpecialEffectsController {
                 case 146:
                     o3 = ((api.java.util.Iterator) o2).next();
                     o8 = "sharedElementLastInViews";
-                    api.kotlin.jvm.internal.p.f(o3, o8);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o8);
                     o3 = bridge.Runtime.cast(o3, api.android.view.View.class);
                     o8 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o8).$init();
@@ -1376,9 +1376,9 @@ public final class DefaultSpecialEffectsController {
     public static void startTransitions$lambda$10(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = "$impl";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "$lastInEpicenterRect";
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         ((api.androidx.fragment.app.FragmentTransitionImpl) arg1).getBoundsOnScreen(arg2, arg3);
         return;
     }
@@ -1388,7 +1388,7 @@ public final class DefaultSpecialEffectsController {
         Object o0 = null;
         int i0 = 0;
         o0 = "$transitioningViews";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i0 = 4;
         api.androidx.fragment.app.FragmentTransition.setViewVisibility(arg1, i0);
         return;
@@ -1403,9 +1403,9 @@ public final class DefaultSpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "$transitionInfo";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "$operation";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     ((api.androidx.fragment.app.DefaultSpecialEffectsController$SpecialEffectsInfo) arg1).completeSpecialEffect();
                     iA0 = 2;
                     iA0 = api.androidx.fragment.app.FragmentManager.isLoggingEnabled(iA0);
@@ -1432,7 +1432,7 @@ public final class DefaultSpecialEffectsController {
         Object o0 = null;
         int i0 = 0;
         o0 = "$lastInViews";
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
         arg1 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg1).getFragment();
         arg2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) arg2).getFragment();
         i0 = 0;
@@ -1442,22 +1442,22 @@ public final class DefaultSpecialEffectsController {
     }
 
     /** syncAnimations(Ljava/util/List;)V */
-    public static void syncAnimations(Object self, Object arg1) throws Throwable {
+    public static void syncAnimations(Object self, Object operations) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.f7.q.w0(arg1);
+                    o0 = api.f7.q.w0(operations);
                     o0 = bridge.Runtime.cast(o0, api.androidx.fragment.app.SpecialEffectsController$Operation.class);
                     o0 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o0).getFragment();
-                    arg1 = ((api.java.util.List) arg1).iterator();
+                    operations = ((api.java.util.List) operations).iterator();
                 case 1:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) operations).hasNext();
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) operations).next();
                     o1 = bridge.Runtime.cast(o1, api.androidx.fragment.app.SpecialEffectsController$Operation.class);
                     o2 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o1).getFragment();
                     o2 = ((api.androidx.fragment.app.Fragment) o2).mAnimationInfo;
@@ -1487,7 +1487,7 @@ public final class DefaultSpecialEffectsController {
     }
 
     /** executeOperations(Ljava/util/List;Z)V */
-    public static void executeOperations(Object self, Object arg1, int arg2) throws Throwable {
+    public static void executeOperations(Object self, Object arg1, int isPop) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null, o8 = null, o9 = null, o10 = null, o11 = null, o12 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0, i7 = 0, i8 = 0, i9 = 0, iA1 = 0;
         int block = 0;
@@ -1495,7 +1495,7 @@ public final class DefaultSpecialEffectsController {
             switch (block) {
                 case 0:
                     o0 = "operations";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.java.lang.Iterable) arg1).iterator();
                 case 1:
                     i1 = ((api.java.util.Iterator) o0).hasNext();
@@ -1510,7 +1510,7 @@ public final class DefaultSpecialEffectsController {
                     o5 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.Companion;
                     o6 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o4).getFragment();
                     o6 = ((api.androidx.fragment.app.Fragment) o6).mView;
-                    api.kotlin.jvm.internal.p.f(o6, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o3);
                     o5 = ((api.androidx.fragment.app.SpecialEffectsController$Operation$State$Companion) o5).asOperationState(o6);
                     o6 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.VISIBLE;
                     if (o5 != o6) { block = 1; continue; }
@@ -1535,7 +1535,7 @@ public final class DefaultSpecialEffectsController {
                     o6 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.Companion;
                     o7 = ((api.androidx.fragment.app.SpecialEffectsController$Operation) o5).getFragment();
                     o7 = ((api.androidx.fragment.app.Fragment) o7).mView;
-                    api.kotlin.jvm.internal.p.f(o7, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o7, o3);
                     o6 = ((api.androidx.fragment.app.SpecialEffectsController$Operation$State$Companion) o6).asOperationState(o7);
                     o7 = api.androidx.fragment.app.SpecialEffectsController$Operation$State.VISIBLE;
                     if (o6 == o7) { block = 7; continue; }
@@ -1579,7 +1579,7 @@ public final class DefaultSpecialEffectsController {
                     ((api.androidx.core.os.CancellationSignal) o6).$init();
                     ((api.androidx.fragment.app.SpecialEffectsController$Operation) o4).markStartedSpecialEffect(o6);
                     o7 = api.androidx.fragment.app.DefaultSpecialEffectsController$AnimationInfo.$allocate();
-                    ((api.androidx.fragment.app.DefaultSpecialEffectsController$AnimationInfo) o7).$init(o4, o6, arg2);
+                    ((api.androidx.fragment.app.DefaultSpecialEffectsController$AnimationInfo) o7).$init(o4, o6, isPop);
                     ((api.java.util.List) o3).add(o7);
                     o6 = api.androidx.core.os.CancellationSignal.$allocate();
                     ((api.androidx.core.os.CancellationSignal) o6).$init();
@@ -1588,7 +1588,7 @@ public final class DefaultSpecialEffectsController {
                     i8 = 0;
                     o8 = null;
                     i9 = 1;
-                    if (arg2 == 0) { block = 18; continue; }
+                    if (isPop == 0) { block = 18; continue; }
                 case 16:
                     if (o4 != o1) { block = 20; continue; }
                 case 17:
@@ -1599,7 +1599,7 @@ public final class DefaultSpecialEffectsController {
                 case 19:
                     block = 17; continue;
                 case 20:
-                    ((api.androidx.fragment.app.DefaultSpecialEffectsController$TransitionInfo) o7).$init(o4, o6, arg2, i8);
+                    ((api.androidx.fragment.app.DefaultSpecialEffectsController$TransitionInfo) o7).$init(o4, o6, isPop, i8);
                     ((api.java.util.List) o5).add(o7);
                     o6 = api.androidx.fragment.app.c.$allocate();
                     ((api.androidx.fragment.app.c) o6).$init(o12, o4, self);
@@ -1608,17 +1608,17 @@ public final class DefaultSpecialEffectsController {
                 case 21:
                     o4 = self;
                     o6 = o12;
-                    i7 = arg2;
+                    i7 = isPop;
                     o8 = o1;
                     o9 = o2;
                     arg1 = ((api.androidx.fragment.app.DefaultSpecialEffectsController) o4).startTransitions(o5, o6, i7, o8, o9);
                     oA2 = api.java.lang.Boolean.TRUE;
-                    arg2 = ((api.java.util.Map) arg1).containsValue(oA2);
-                    ((api.androidx.fragment.app.DefaultSpecialEffectsController) self).startAnimations(o3, o12, arg2, arg1);
+                    isPop = ((api.java.util.Map) arg1).containsValue(oA2);
+                    ((api.androidx.fragment.app.DefaultSpecialEffectsController) self).startAnimations(o3, o12, isPop, arg1);
                     arg1 = ((api.java.util.List) o12).iterator();
                 case 22:
-                    arg2 = ((api.java.util.Iterator) arg1).hasNext();
-                    if (arg2 == 0) { block = 24; continue; }
+                    isPop = ((api.java.util.Iterator) arg1).hasNext();
+                    if (isPop == 0) { block = 24; continue; }
                 case 23:
                     oA2 = ((api.java.util.Iterator) arg1).next();
                     oA2 = bridge.Runtime.cast(oA2, api.androidx.fragment.app.SpecialEffectsController$Operation.class);

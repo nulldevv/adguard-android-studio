@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.DateTimeUnitSerializersKt */
+/** DateTimeUnitSerializers.kt (kotlinx.datetime.serializers.DateTimeUnitSerializersKt) */
 public final class DateTimeUnitSerializersKt {
 
     /** throwUnknownIndexException(I)Ljava/lang/Void; */

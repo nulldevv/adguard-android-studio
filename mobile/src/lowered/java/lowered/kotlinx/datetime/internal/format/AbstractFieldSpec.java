@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format;
 
-/** kotlinx.datetime.internal.format.AbstractFieldSpec */
+/** FieldSpec.kt (kotlinx.datetime.internal.format.AbstractFieldSpec) */
 public final class AbstractFieldSpec {
 
     /** <init>()V */

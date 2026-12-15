@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.service.vpn;
 
-/** com.adguard.android.service.vpn.LocalVpnService$r */
+/** LocalVpnService.kt (com.adguard.android.service.vpn.LocalVpnService$r) */
 public final class LocalVpnService$r {
     /** Lcom/adguard/corelibs/tcpip/NativeTcpIpStack; */
     public Object e;
@@ -14,7 +14,7 @@ public final class LocalVpnService$r {
         ((api.com.adguard.android.service.vpn.LocalVpnService$r) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class LocalVpnService$r {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.service.vpn.LocalVpnService$r) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -37,14 +37,14 @@ public final class LocalVpnService$r {
                     o0 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o0);
                     o2 = "The native stack is starting...";
-                    ((api.C3.a) o1).info(o2);
+                    ((api.C3.AsyncLoggerDecorator) o1).info(o2);
                 case 1:
                     try {
                         o1 = ((api.com.adguard.android.service.vpn.LocalVpnService$r) self).e;
                         ((api.com.adguard.corelibs.tcpip.NativeTcpIpStack) o1).run();
                         o0 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o0);
                         o1 = "The native stack has finished its work";
-                        ((api.C3.a) o0).info(o1);
+                        ((api.C3.AsyncLoggerDecorator) o0).info(o1);
                     } catch (caught.api.java.lang.IllegalStateException error) {
                         caughtError = error;
                         block = 4; continue;
@@ -64,16 +64,16 @@ public final class LocalVpnService$r {
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                     o2 = "The native stack has finished its work unexpectedly";
-                    ((api.C3.a) o1).info(o2, o0);
+                    ((api.C3.AsyncLoggerDecorator) o1).info(o2, o0);
                     o0 = ((api.com.adguard.android.service.vpn.LocalVpnService$r) self).i;
-                    o1 = api.com.adguard.android.service.vpn.b$a.NativeStackFinishedUnexpectedly;
+                    o1 = api.com.adguard.android.service.vpn.SupportClasses$a.NativeStackFinishedUnexpectedly;
                     api.com.adguard.android.service.vpn.LocalVpnService.d(o0, o1);
                     block = 7; continue;
                 case 6:
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService.G;
                     o1 = api.com.adguard.android.service.vpn.LocalVpnService$a.n(o1);
                     o2 = "The TCP/IP stack failed to start";
-                    ((api.C3.a) o1).warn(o2, o0);
+                    ((api.C3.AsyncLoggerDecorator) o1).warn(o2, o0);
                 case 7:
                     return;
             }

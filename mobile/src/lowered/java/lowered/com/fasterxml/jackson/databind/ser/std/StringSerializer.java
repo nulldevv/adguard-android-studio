@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.StringSerializer */
+/** StringSerializer.java (com.fasterxml.jackson.databind.ser.std.StringSerializer) */
 public final class StringSerializer {
     public static final long serialVersionUID = 1L;
 

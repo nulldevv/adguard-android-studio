@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.MapEntryDeserializer */
+/** MapEntryDeserializer.java (com.fasterxml.jackson.databind.deser.std.MapEntryDeserializer) */
 public final class MapEntryDeserializer {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/KeyDeserializer; */

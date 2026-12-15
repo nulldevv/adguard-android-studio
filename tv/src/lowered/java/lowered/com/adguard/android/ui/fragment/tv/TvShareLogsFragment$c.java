@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv;
 
-/** com.adguard.android.ui.fragment.tv.TvShareLogsFragment$c */
+/** TvShareLogsFragment.kt (com.adguard.android.ui.fragment.tv.TvShareLogsFragment$c) */
 public final class TvShareLogsFragment$c {
     /** Lcom/adguard/mobile/multikit/common/ui/view/construct/tv/TVConstructLEIT; */
     public Object e;
@@ -11,7 +11,7 @@ public final class TvShareLogsFragment$c {
         ((api.com.adguard.android.ui.fragment.tv.TvShareLogsFragment$c) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class TvShareLogsFragment$c {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.tv.TvShareLogsFragment$c) self).invoke();
-        o0 = api.m6.E.a;
+        o0 = api.m6.Unit.a;
         return o0;
     }
 

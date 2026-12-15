@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.TreeTraversingParser */
+/** TreeTraversingParser.java (com.fasterxml.jackson.databind.node.TreeTraversingParser) */
 public final class TreeTraversingParser {
     public boolean _closed;
     /** Lcom/fasterxml/jackson/databind/node/NodeCursor; */

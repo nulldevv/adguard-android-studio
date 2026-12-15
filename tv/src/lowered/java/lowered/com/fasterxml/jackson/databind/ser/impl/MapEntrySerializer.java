@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.MapEntrySerializer */
+/** MapEntrySerializer.java (com.fasterxml.jackson.databind.ser.impl.MapEntrySerializer) */
 public final class MapEntrySerializer {
     /** Ljava/lang/Object; */
     public static Object MARKER_FOR_EMPTY;

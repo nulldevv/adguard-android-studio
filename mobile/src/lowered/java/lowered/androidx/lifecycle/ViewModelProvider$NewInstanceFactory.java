@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.ViewModelProvider$NewInstanceFactory */
+/** ViewModelProvider.kt (androidx.lifecycle.ViewModelProvider$NewInstanceFactory) */
 public final class ViewModelProvider$NewInstanceFactory {
     /** Landroidx/lifecycle/ViewModelProvider$NewInstanceFactory$Companion; */
     public static Object Companion;
@@ -51,7 +51,7 @@ public final class ViewModelProvider$NewInstanceFactory {
     }
 
     /** create(Ljava/lang/Class;)Landroidx/lifecycle/ViewModel; */
-    public static Object create(Object self, Object arg1) throws Throwable {
+    public static Object create(Object self, Object modelClass) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null;
         int i1 = 0;
         Throwable caughtError = null;
@@ -61,15 +61,15 @@ public final class ViewModelProvider$NewInstanceFactory {
                 case 0:
                     o0 = "Cannot create an instance of ";
                     o1 = "modelClass";
-                    api.kotlin.jvm.internal.p.g(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.g(modelClass, o1);
                     i1 = 0;
                     o1 = null;
                 case 1:
                     try {
-                        o2 = ((api.java.lang.Class) arg1).getDeclaredConstructor(o1);
+                        o2 = ((api.java.lang.Class) modelClass).getDeclaredConstructor(o1);
                         o1 = ((api.java.lang.reflect.Constructor) o2).newInstance(o1);
                         o2 = "{\n                modelC\u2026wInstance()\n            }";
-                        api.kotlin.jvm.internal.p.f(o1, o2);
+                        api.kotlin.jvm.internal.Intrinsics.f(o1, o2);
                         o1 = bridge.Runtime.cast(o1, api.androidx.lifecycle.ViewModel.class);
                     } catch (caught.api.java.lang.NoSuchMethodException error) {
                         caughtError = error;
@@ -97,27 +97,27 @@ public final class ViewModelProvider$NewInstanceFactory {
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
                     ((api.java.lang.StringBuilder) o3).append(o0);
-                    ((api.java.lang.StringBuilder) o3).append$2(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o3).$toString();
-                    ((api.java.lang.RuntimeException) o2).$init(arg1, o1);
+                    ((api.java.lang.StringBuilder) o3).append$2(modelClass);
+                    modelClass = ((api.java.lang.StringBuilder) o3).$toString();
+                    ((api.java.lang.RuntimeException) o2).$init(modelClass, o1);
                     throw (Throwable) o2;
                 case 7:
                     o2 = api.java.lang.RuntimeException.$allocate();
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
                     ((api.java.lang.StringBuilder) o3).append(o0);
-                    ((api.java.lang.StringBuilder) o3).append$2(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o3).$toString();
-                    ((api.java.lang.RuntimeException) o2).$init(arg1, o1);
+                    ((api.java.lang.StringBuilder) o3).append$2(modelClass);
+                    modelClass = ((api.java.lang.StringBuilder) o3).$toString();
+                    ((api.java.lang.RuntimeException) o2).$init(modelClass, o1);
                     throw (Throwable) o2;
                 case 8:
                     o2 = api.java.lang.RuntimeException.$allocate();
                     o3 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o3).$init();
                     ((api.java.lang.StringBuilder) o3).append(o0);
-                    ((api.java.lang.StringBuilder) o3).append$2(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o3).$toString();
-                    ((api.java.lang.RuntimeException) o2).$init(arg1, o1);
+                    ((api.java.lang.StringBuilder) o3).append$2(modelClass);
+                    modelClass = ((api.java.lang.StringBuilder) o3).$toString();
+                    ((api.java.lang.RuntimeException) o2).$init(modelClass, o1);
                     throw (Throwable) o2;
             }
         }

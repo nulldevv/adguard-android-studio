@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$d */
+/** HttpsExclusionsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsExclusionsFragment$d) */
 public final class HttpsExclusionsFragment$d {
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/HttpsExclusionsFragment; */
     public Object g;
@@ -22,7 +22,7 @@ public final class HttpsExclusionsFragment$d {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
         return;
     }
 }

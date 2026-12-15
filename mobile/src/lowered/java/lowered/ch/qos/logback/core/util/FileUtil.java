@@ -113,7 +113,7 @@ public final class FileUtil {
                         o1 = api.java.io.BufferedInputStream.$allocate();
                         o2 = api.java.io.FileInputStream.$allocate();
                         ((api.java.io.FileInputStream) o2).$init$2(arg1);
-                        o2 = api.io.sentry.instrumentation.file.h$b.c(o2, arg1);
+                        o2 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.c(o2, arg1);
                         ((api.java.io.BufferedInputStream) o1).$init(o2);
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;
@@ -127,7 +127,7 @@ public final class FileUtil {
                         o2 = api.java.io.BufferedOutputStream.$allocate();
                         o3 = api.java.io.FileOutputStream.$allocate();
                         ((api.java.io.FileOutputStream) o3).$init$3(arg2);
-                        o3 = api.io.sentry.instrumentation.file.l$b.d(o3, arg2);
+                        o3 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.d(o3, arg2);
                         ((api.java.io.BufferedOutputStream) o2).$init(o3);
                     } catch (caught.api.java.io.IOException error) {
                         caughtError = error;

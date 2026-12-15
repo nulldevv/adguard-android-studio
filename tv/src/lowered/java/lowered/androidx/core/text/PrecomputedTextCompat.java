@@ -1,6 +1,6 @@
 package lowered.androidx.core.text;
 
-/** androidx.core.text.PrecomputedTextCompat */
+/** PrecomputedTextCompat.java (androidx.core.text.PrecomputedTextCompat) */
 public final class PrecomputedTextCompat {
     public static final char LINE_FEED = 10;
     /** Ljava/util/concurrent/Executor; */

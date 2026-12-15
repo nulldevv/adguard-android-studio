@@ -1,6 +1,6 @@
 package lowered.z8;
 
-/** z8.k */
+/** locks.kt (z8.k) */
 public abstract class k {
     /** Lz8/k$a; */
     public static Object a;

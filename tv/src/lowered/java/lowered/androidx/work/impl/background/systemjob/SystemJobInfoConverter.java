@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.background.systemjob;
 
-/** androidx.work.impl.background.systemjob.SystemJobInfoConverter */
+/** SystemJobInfoConverter.java (androidx.work.impl.background.systemjob.SystemJobInfoConverter) */
 public final class SystemJobInfoConverter {
     public static final String EXTRA_IS_PERIODIC = "EXTRA_IS_PERIODIC";
     public static final String EXTRA_WORK_SPEC_GENERATION = "EXTRA_WORK_SPEC_GENERATION";

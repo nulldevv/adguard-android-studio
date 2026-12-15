@@ -1,6 +1,6 @@
 package lowered.m7;
 
-/** m7.c */
+/** readPackageFragment.kt (m7.c) */
 public final class c {
 
     /** a(Ljava/io/InputStream;)Lm6/n; */
@@ -13,12 +13,12 @@ public final class c {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                 case 1:
                     try {
-                        o0 = api.m7.a.g;
-                        o0 = ((api.m7.a$a) o0).a(arg1);
-                        i1 = ((api.m7.a) o0).h();
+                        o0 = api.m7.BuiltInsBinaryVersion.g;
+                        o0 = ((api.m7.BuiltInsBinaryVersion$a) o0).a(arg1);
+                        i1 = ((api.m7.BuiltInsBinaryVersion) o0).h();
                         i2 = 0;
                         o2 = null;
                         if (i1 == 0) { block = 4; continue; }
@@ -28,9 +28,9 @@ public final class c {
                     }
                 case 2:
                     try {
-                        o1 = api.s7.g.d();
-                        api.m7.b.a(o1);
-                        o1 = api.l7.m.X(arg1, o1);
+                        o1 = api.s7.ExtensionRegistryLite.d();
+                        api.m7.BuiltInsProtoBuf.a(o1);
+                        o1 = api.l7.ProtoBuf$m.X(arg1, o1);
                         block = 5; continue;
                     } catch (Throwable error) {
                         caughtError = error;
@@ -53,13 +53,13 @@ public final class c {
                     }
                 case 5:
                     try {
-                        o0 = api.m6.t.a(o1, o0);
+                        o0 = api.m6.Tuples$t.a(o1, o0);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
                     }
                 case 6:
-                    api.y6.c.a(arg1, o2);
+                    api.y6.Closeable.a(arg1, o2);
                     return o0;
                 case 7:
                     try {
@@ -70,7 +70,7 @@ public final class c {
                     }
                 case 8:
                     o1 = caughtError;
-                    api.y6.c.a(arg1, o0);
+                    api.y6.Closeable.a(arg1, o0);
                     throw (Throwable) o1;
             }
         }

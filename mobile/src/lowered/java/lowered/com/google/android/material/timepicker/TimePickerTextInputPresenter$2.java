@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.TimePickerTextInputPresenter$2 */
+/** TimePickerTextInputPresenter.java (com.google.android.material.timepicker.TimePickerTextInputPresenter$2) */
 public final class TimePickerTextInputPresenter$2 {
     /** Lcom/google/android/material/timepicker/TimePickerTextInputPresenter; */
     public Object this$0;

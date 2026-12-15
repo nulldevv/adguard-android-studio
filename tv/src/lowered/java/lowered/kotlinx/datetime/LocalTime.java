@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime;
 
-/** kotlinx.datetime.LocalTime */
+/** LocalTime.kt (kotlinx.datetime.LocalTime) */
 public final class LocalTime {
     /** Lkotlinx/datetime/LocalTime$Companion; */
     public static Object Companion;
@@ -23,20 +23,20 @@ public final class LocalTime {
         o0 = api.kotlinx.datetime.LocalTime.$allocate();
         o1 = api.java.time.LocalTime.MIN;
         o2 = "MIN";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.LocalTime) o0).$init(o1);
         api.kotlinx.datetime.LocalTime.MIN = o0;
         o0 = api.kotlinx.datetime.LocalTime.$allocate();
         o1 = api.java.time.LocalTime.MAX;
         o2 = "MAX";
-        api.kotlin.jvm.internal.p.e(o1, o2);
+        api.kotlin.jvm.internal.Intrinsics.e(o1, o2);
         ((api.kotlinx.datetime.LocalTime) o0).$init(o1);
         api.kotlinx.datetime.LocalTime.MAX = o0;
         return;
     }
 
     /** <init>(IIII)V */
-    public static void initialize(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void initialize(Object self, int hour, int minute, int second, int nanosecond) throws Throwable {
         Object oA1 = null, oA2 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -44,13 +44,13 @@ public final class LocalTime {
             switch (block) {
                 case 0:
                     try {
-                        oA1 = api.java.time.LocalTime.of(arg1, arg2, arg3, arg4);
+                        oA1 = api.java.time.LocalTime.of(hour, minute, second, nanosecond);
                     } catch (caught.api.java.time.DateTimeException error) {
                         caughtError = error;
                         block = 2; continue;
                     }
                 case 1:
-                    api.kotlin.jvm.internal.p.c(oA1);
+                    api.kotlin.jvm.internal.Intrinsics.c(oA1);
                     ((api.kotlinx.datetime.LocalTime) self).$init(oA1);
                     return;
                 case 2:
@@ -89,12 +89,12 @@ public final class LocalTime {
     }
 
     /** <init>(Ljava/time/LocalTime;)V */
-    public static void initialize$3(Object self, Object arg1) throws Throwable {
+    public static void initialize$3(Object self, Object value) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(value, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.LocalTime) self).value = arg1;
+        ((api.kotlinx.datetime.LocalTime) self).value = value;
         return;
     }
 
@@ -121,40 +121,40 @@ public final class LocalTime {
     }
 
     /** compareTo(Lkotlinx/datetime/LocalTime;)I */
-    public static int compareTo$2(Object self, Object arg1) throws Throwable {
+    public static int compareTo2(Object self, Object other) throws Throwable {
         Object o0 = null;
         int iA1 = 0;
         o0 = "other";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(other, o0);
         o0 = ((api.kotlinx.datetime.LocalTime) self).value;
-        arg1 = ((api.kotlinx.datetime.LocalTime) arg1).value;
-        iA1 = ((api.java.time.LocalTime) o0).compareTo(arg1);
+        other = ((api.kotlinx.datetime.LocalTime) other).value;
+        iA1 = ((api.java.time.LocalTime) o0).compareTo(other);
         return iA1;
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self == arg1) { block = 5; continue; }
+                    if (self == other) { block = 5; continue; }
                 case 1:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.LocalTime ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.LocalTime ? 1 : 0);
                     if (i0 == 0) { block = 4; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.LocalTime) self).value;
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.LocalTime.class);
-                    arg1 = ((api.kotlinx.datetime.LocalTime) arg1).value;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.LocalTime.class);
+                    other = ((api.kotlinx.datetime.LocalTime) other).value;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                     block = 6; continue;
                 case 5:
                     iA1 = 1;
@@ -201,7 +201,7 @@ public final class LocalTime {
     }
 
     /** getValue$kotlinx_datetime()Ljava/time/LocalTime; */
-    public static Object getValue$kotlinx_datetime(Object self) throws Throwable {
+    public static Object getValue(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.kotlinx.datetime.LocalTime) self).value;
         return o0;
@@ -254,7 +254,7 @@ public final class LocalTime {
         o0 = ((api.kotlinx.datetime.LocalTime) self).value;
         o0 = ((api.java.time.LocalTime) o0).$toString();
         o1 = "toString(...)";
-        api.kotlin.jvm.internal.p.e(o0, o1);
+        api.kotlin.jvm.internal.Intrinsics.e(o0, o1);
         return o0;
     }
 }

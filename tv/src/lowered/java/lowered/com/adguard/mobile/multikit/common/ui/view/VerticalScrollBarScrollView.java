@@ -1,6 +1,6 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view;
 
-/** com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView */
+/** VerticalScrollBarScrollView.kt (com.adguard.mobile.multikit.common.ui.view.VerticalScrollBarScrollView) */
 public final class VerticalScrollBarScrollView {
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
@@ -8,7 +8,7 @@ public final class VerticalScrollBarScrollView {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -22,11 +22,11 @@ public final class VerticalScrollBarScrollView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        ((api.android.widget.ScrollView) self).$init(arg1, arg2, arg3);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
+        ((api.android.widget.ScrollView) self).$init(context, attrs, defStyleAttr);
         return;
     }
 

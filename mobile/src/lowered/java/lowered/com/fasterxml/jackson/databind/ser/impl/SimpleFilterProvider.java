@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.SimpleFilterProvider */
+/** SimpleFilterProvider.java (com.fasterxml.jackson.databind.ser.impl.SimpleFilterProvider) */
 public final class SimpleFilterProvider {
     public static final long serialVersionUID = 1L;
     public boolean _cfgFailOnUnknownId;

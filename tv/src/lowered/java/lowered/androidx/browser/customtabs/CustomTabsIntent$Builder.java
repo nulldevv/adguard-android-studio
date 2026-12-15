@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.CustomTabsIntent$Builder */
+/** CustomTabsIntent.java (androidx.browser.customtabs.CustomTabsIntent$Builder) */
 public final class CustomTabsIntent$Builder {
     /** Ljava/util/ArrayList; */
     public Object mActionButtons;

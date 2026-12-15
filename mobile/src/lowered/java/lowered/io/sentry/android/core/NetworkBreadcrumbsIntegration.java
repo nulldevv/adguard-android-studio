@@ -1,6 +1,6 @@
 package lowered.io.sentry.android.core;
 
-/** io.sentry.android.core.NetworkBreadcrumbsIntegration */
+/** NetworkBreadcrumbsIntegration.java (io.sentry.android.core.NetworkBreadcrumbsIntegration) */
 public final class NetworkBreadcrumbsIntegration {
     /** Landroid/content/Context; */
     public Object e;
@@ -23,17 +23,17 @@ public final class NetworkBreadcrumbsIntegration {
         o0 = api.java.lang.Object.$allocate();
         ((api.java.lang.Object) o0).$init();
         ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).k = o0;
-        arg1 = api.io.sentry.android.core.W.a(arg1);
+        arg1 = api.io.sentry.android.core.ContextUtils.a(arg1);
         o0 = "Context is required";
-        arg1 = api.io.sentry.util.p.c(arg1, o0);
+        arg1 = api.io.sentry.util.Objects.c(arg1, o0);
         arg1 = bridge.Runtime.cast(arg1, api.android.content.Context.class);
         ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).e = arg1;
         arg1 = "BuildInfoProvider is required";
-        arg1 = api.io.sentry.util.p.c(arg2, arg1);
-        arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.T.class);
+        arg1 = api.io.sentry.util.Objects.c(arg2, arg1);
+        arg1 = bridge.Runtime.cast(arg1, api.io.sentry.android.core.BuildInfoProvider.class);
         ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).i = arg1;
         arg1 = "ILogger is required";
-        arg1 = api.io.sentry.util.p.c(arg3, arg1);
+        arg1 = api.io.sentry.util.Objects.c(arg3, arg1);
         arg1 = bridge.Runtime.cast(arg1, api.io.sentry.ILogger.class);
         ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).j = arg1;
         return;
@@ -101,9 +101,9 @@ public final class NetworkBreadcrumbsIntegration {
                         o2 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).j;
                         o3 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).i;
                         o4 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).n;
-                        api.io.sentry.android.core.internal.util.a.j(o1, o2, o3, o4);
+                        api.io.sentry.android.core.internal.util.AndroidConnectionStatusProvider.j(o1, o2, o3, o4);
                         o1 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).j;
-                        o2 = api.io.sentry.h2.DEBUG;
+                        o2 = api.io.sentry.SentryLevel.DEBUG;
                         o3 = "NetworkBreadcrumbsIntegration removed.";
                         i4 = 0;
                         o4 = null;
@@ -161,12 +161,12 @@ public final class NetworkBreadcrumbsIntegration {
                     try {
                         o0 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).m;
                         o1 = "Options is required";
-                        o0 = api.io.sentry.util.p.c(o0, o1);
-                        o0 = bridge.Runtime.cast(o0, api.io.sentry.q2.class);
-                        o0 = ((api.io.sentry.q2) o0).getExecutorService();
+                        o0 = api.io.sentry.util.Objects.c(o0, o1);
+                        o0 = bridge.Runtime.cast(o0, api.io.sentry.SentryOptions.class);
+                        o0 = ((api.io.sentry.SentryOptions) o0).getExecutorService();
                         o1 = api.io.sentry.android.core.k0.$allocate();
                         ((api.io.sentry.android.core.k0) o1).$init(self);
-                        ((api.io.sentry.Y) o0).submit(o1);
+                        ((api.io.sentry.ISentryExecutorService) o0).submit(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -176,7 +176,7 @@ public final class NetworkBreadcrumbsIntegration {
                 case 3:
                     o0 = caughtError;
                     o1 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).j;
-                    o2 = api.io.sentry.h2.ERROR;
+                    o2 = api.io.sentry.SentryLevel.ERROR;
                     o3 = "Error submitting NetworkBreadcrumbsIntegration task.";
                     ((api.io.sentry.ILogger) o1).b(o2, o3, o0);
                 case 4:
@@ -195,7 +195,7 @@ public final class NetworkBreadcrumbsIntegration {
             switch (block) {
                 case 0:
                     o0 = "Hub is required";
-                    api.io.sentry.util.p.c(arg1, o0);
+                    api.io.sentry.util.Objects.c(arg1, o0);
                     i0 = (arg2 instanceof api.io.sentry.android.core.SentryAndroidOptions ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -207,10 +207,10 @@ public final class NetworkBreadcrumbsIntegration {
                     o0 = null;
                 case 3:
                     o1 = "SentryAndroidOptions is required";
-                    o0 = api.io.sentry.util.p.c(o0, o1);
+                    o0 = api.io.sentry.util.Objects.c(o0, o1);
                     o0 = bridge.Runtime.cast(o0, api.io.sentry.android.core.SentryAndroidOptions.class);
                     o1 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).j;
-                    o2 = api.io.sentry.h2.DEBUG;
+                    o2 = api.io.sentry.SentryLevel.DEBUG;
                     i3 = ((api.io.sentry.android.core.SentryAndroidOptions) o0).isEnableNetworkEventBreadcrumbs();
                     o3 = api.java.lang.Boolean.valueOf(i3);
                     o3 = new api.java.lang.Object[] {(api.java.lang.Object) o3};
@@ -221,7 +221,7 @@ public final class NetworkBreadcrumbsIntegration {
                     if (i0 == 0) { block = 9; continue; }
                 case 4:
                     o0 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).i;
-                    i0 = ((api.io.sentry.android.core.T) o0).d();
+                    i0 = ((api.io.sentry.android.core.BuildInfoProvider) o0).d();
                     i1 = 24;
                     if (i0 >= i1) { block = 6; continue; }
                 case 5:
@@ -234,10 +234,10 @@ public final class NetworkBreadcrumbsIntegration {
                     return;
                 case 6:
                     try {
-                        o0 = ((api.io.sentry.q2) arg2).getExecutorService();
+                        o0 = ((api.io.sentry.SentryOptions) arg2).getExecutorService();
                         o1 = api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a.$allocate();
                         ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration$a) o1).$init(self, arg1, arg2);
-                        ((api.io.sentry.Y) o0).submit(o1);
+                        ((api.io.sentry.ISentryExecutorService) o0).submit(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 8; continue;
@@ -247,7 +247,7 @@ public final class NetworkBreadcrumbsIntegration {
                 case 8:
                     arg1 = caughtError;
                     arg2 = ((api.io.sentry.android.core.NetworkBreadcrumbsIntegration) self).j;
-                    o0 = api.io.sentry.h2.ERROR;
+                    o0 = api.io.sentry.SentryLevel.ERROR;
                     o1 = "Error submitting NetworkBreadcrumbsIntegration task.";
                     ((api.io.sentry.ILogger) arg2).b(o0, o1, arg1);
                 case 9:

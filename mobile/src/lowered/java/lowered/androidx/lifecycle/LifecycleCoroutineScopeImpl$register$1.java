@@ -1,6 +1,6 @@
 package lowered.androidx.lifecycle;
 
-/** androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1 */
+/** Lifecycle.kt (androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) */
 public final class LifecycleCoroutineScopeImpl$register$1 {
     /** Ljava/lang/Object; */
     public Object L$0;
@@ -13,7 +13,7 @@ public final class LifecycleCoroutineScopeImpl$register$1 {
         int iA1 = 0;
         ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) self).this$0 = arg1;
         iA1 = 2;
-        ((api.l7.l) self).$init(iA1, arg2);
+        ((api.l7.ContinuationImpl$l) self).$init(iA1, arg2);
         return;
     }
 
@@ -31,15 +31,15 @@ public final class LifecycleCoroutineScopeImpl$register$1 {
     public static Object invoke(Object self, Object arg1, Object arg2) throws Throwable {
         arg1 = ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) self).create(arg1, arg2);
         arg1 = bridge.Runtime.cast(arg1, api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1.class);
-        arg2 = api.e7.E.a;
+        arg2 = api.e7.Unit.a;
         arg1 = ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) arg1).invokeSuspend(arg2);
         return arg1;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke$2(Object self, Object arg1, Object arg2) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.P8.G.class);
-        arg2 = bridge.Runtime.cast(arg2, api.j7.d.class);
+        arg1 = bridge.Runtime.cast(arg1, api.P8.CoroutineScope$G.class);
+        arg2 = bridge.Runtime.cast(arg2, api.j7.Continuation$d.class);
         arg1 = ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) self).invoke(arg1, arg2);
         return arg1;
     }
@@ -56,9 +56,9 @@ public final class LifecycleCoroutineScopeImpl$register$1 {
                     i0 = ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) self).label;
                     if (i0 != 0) { block = 5; continue; }
                 case 1:
-                    api.e7.p.b(arg1);
+                    api.e7.Result$p.b(arg1);
                     arg1 = ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) self).L$0;
-                    arg1 = bridge.Runtime.cast(arg1, api.P8.G.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.P8.CoroutineScope$G.class);
                     o0 = ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1) self).this$0;
                     o0 = ((api.androidx.lifecycle.LifecycleCoroutineScopeImpl) o0).getLifecycle$lifecycle_common();
                     o0 = ((api.androidx.lifecycle.Lifecycle) o0).getCurrentState();
@@ -72,13 +72,13 @@ public final class LifecycleCoroutineScopeImpl$register$1 {
                     ((api.androidx.lifecycle.Lifecycle) arg1).addObserver(o0);
                     block = 4; continue;
                 case 3:
-                    arg1 = ((api.P8.G) arg1).getCoroutineContext();
+                    arg1 = ((api.P8.CoroutineScope$G) arg1).getCoroutineContext();
                     i0 = 1;
                     i1 = 0;
                     o1 = null;
                     api.P8.r0.d(arg1, o1, i0, o1);
                 case 4:
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
                 case 5:
                     arg1 = api.java.lang.IllegalStateException.$allocate();

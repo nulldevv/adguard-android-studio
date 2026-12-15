@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.CollectionLikeType */
+/** CollectionLikeType.java (com.fasterxml.jackson.databind.type.CollectionLikeType) */
 public final class CollectionLikeType {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/JavaType; */

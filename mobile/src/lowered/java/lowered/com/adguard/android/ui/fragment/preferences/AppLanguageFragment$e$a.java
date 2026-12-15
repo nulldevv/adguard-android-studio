@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a */
+/** AppLanguageFragment.kt (com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a) */
 public final class AppLanguageFragment$e$a {
     /** LJ2/a$a; */
     public Object e;
@@ -13,7 +13,7 @@ public final class AppLanguageFragment$e$a {
         ((api.com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class AppLanguageFragment$e$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -34,9 +34,9 @@ public final class AppLanguageFragment$e$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a) self).e;
-                    o0 = ((api.J2.a$a) o0).d();
+                    o0 = ((api.J2.AppLanguageViewModel$a) o0).d();
                     o7 = ((api.com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a) self).i;
                     o8 = ((api.com.adguard.android.ui.fragment.preferences.AppLanguageFragment$e$a) self).e;
                     o9 = api.java.util.ArrayList.$allocate();
@@ -57,9 +57,9 @@ public final class AppLanguageFragment$e$a {
                     o2 = ((api.java.util.Map$Entry) o1).getValue();
                     o2 = bridge.Runtime.cast(o2, api.java.lang.Number.class);
                     i4 = ((api.java.lang.Number) o2).intValue();
-                    o2 = ((api.J2.a$a) o8).c();
+                    o2 = ((api.J2.AppLanguageViewModel$a) o8).c();
                     o1 = ((api.java.util.Map$Entry) o1).getKey();
-                    i6 = api.kotlin.jvm.internal.p.b(o2, o1);
+                    i6 = api.kotlin.jvm.internal.Intrinsics.b(o2, o1);
                     o1 = o10;
                     o2 = o7;
                     o5 = o8;

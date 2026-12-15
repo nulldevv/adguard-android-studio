@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.navigationrail;
 
-/** com.google.android.material.navigationrail.NavigationRailItemView */
+/** NavigationRailItemView.java (com.google.android.material.navigationrail.NavigationRailItemView) */
 public final class NavigationRailItemView {
 
     /** <init>(Landroid/content/Context;)V */

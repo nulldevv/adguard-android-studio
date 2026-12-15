@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i */
+/** FiltersGroupFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) */
 public final class FiltersGroupFragment$i {
     /** Lcom/adguard/android/ui/fragment/preferences/filters/FiltersGroupFragment; */
     public Object e;
@@ -19,7 +19,7 @@ public final class FiltersGroupFragment$i {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) self).j = arg3;
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) self).k = arg4;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -34,23 +34,23 @@ public final class FiltersGroupFragment$i {
                     o0 = self;
                     o1 = arg1;
                     o2 = "it";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).e;
                     o2 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment.B(o2);
                     if (o2 == null) { block = 2; continue; }
                 case 1:
-                    ((api.N4.Q) o2).a();
+                    ((api.N4.RecyclerAssistant) o2).a();
                     return;
                 case 2:
                     o2 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$a.$allocate();
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).e;
                     o4 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).k;
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$a) o2).$init(o3, o4, o1);
-                    o3 = api.A2.a.$allocate();
+                    o3 = api.A2.TransitiveWarningBundle.$allocate();
                     o4 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).i;
                     o4 = ((api.android.view.View) o4).getContext();
                     o15 = "getContext(...)";
-                    api.kotlin.jvm.internal.p.f(o4, o15);
+                    api.kotlin.jvm.internal.Intrinsics.f(o4, o15);
                     i5 = api.e.l.h7;
                     i14 = 0;
                     o14 = null;
@@ -100,11 +100,11 @@ public final class FiltersGroupFragment$i {
                     i14 = i19;
                     o4 = o15;
                     i15 = i20;
-                    ((api.A2.a) o5).$init(o6, o7, o8, o9, o10, o11, o12, i13, i14, i15, i16, o17);
-                    o5 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o5).$init(o6, o7, o8, o9, o10, o11, o12, i13, i14, i15, i16, o17);
+                    o5 = api.A2.TransitiveWarningBundle.$allocate();
                     o6 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).i;
                     o6 = ((api.android.view.View) o6).getContext();
-                    api.kotlin.jvm.internal.p.f(o6, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o4);
                     i7 = api.e.l.e7;
                     i8 = 0;
                     o8 = null;
@@ -151,11 +151,11 @@ public final class FiltersGroupFragment$i {
                     o25 = o6;
                     o26 = o8;
                     o27 = o9;
-                    ((api.A2.a) o22).$init(o23, o24, o25, o26, o27, o28, o29, i30, i31, i32, i33, o34);
-                    o6 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o22).$init(o23, o24, o25, o26, o27, o28, o29, i30, i31, i32, i33, o34);
+                    o6 = api.A2.TransitiveWarningBundle.$allocate();
                     o8 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).i;
                     o8 = ((api.android.view.View) o8).getContext();
-                    api.kotlin.jvm.internal.p.f(o8, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o8, o4);
                     i9 = api.e.l.f7;
                     i10 = 0;
                     o10 = null;
@@ -200,11 +200,11 @@ public final class FiltersGroupFragment$i {
                     o38 = o8;
                     o39 = o9;
                     o40 = o10;
-                    ((api.A2.a) o35).$init(o36, o37, o38, o39, o40, o41, o42, i43, i44, i45, i46, o47);
-                    o8 = api.A2.a.$allocate();
+                    ((api.A2.TransitiveWarningBundle) o35).$init(o36, o37, o38, o39, o40, o41, o42, i43, i44, i45, i46, o47);
+                    o8 = api.A2.TransitiveWarningBundle.$allocate();
                     o9 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).i;
                     o9 = ((api.android.view.View) o9).getContext();
-                    api.kotlin.jvm.internal.p.f(o9, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o4);
                     i10 = api.e.l.i7;
                     i11 = 0;
                     o11 = null;
@@ -249,10 +249,10 @@ public final class FiltersGroupFragment$i {
                     o23 = o9;
                     o24 = o10;
                     o25 = o11;
-                    ((api.A2.a) o20).$init(o21, o22, o23, o24, o25, o26, o27, i28, i29, i30, i31, o32);
+                    ((api.A2.TransitiveWarningBundle) o20).$init(o21, o22, o23, o24, o25, o26, o27, i28, i29, i30, i31, o32);
                     o9 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).i;
                     o9 = ((api.android.view.View) o9).getContext();
-                    api.kotlin.jvm.internal.p.f(o9, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o9, o4);
                     i4 = api.e.l.g7;
                     i10 = 0;
                     o10 = null;
@@ -271,7 +271,7 @@ public final class FiltersGroupFragment$i {
                     o4 = ((api.android.view.View) o4).getContext();
                     i7 = api.e.l.d7;
                     o21 = ((api.android.content.Context) o4).getText(i7);
-                    o4 = api.A2.a.$allocate();
+                    o4 = api.A2.TransitiveWarningBundle.$allocate();
                     o7 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$e.$allocate();
                     o9 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).e;
                     ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i$e) o7).$init(o9);
@@ -300,18 +300,18 @@ public final class FiltersGroupFragment$i {
                     o23 = o9;
                     o24 = o10;
                     o26 = o2;
-                    ((api.A2.a) o19).$init(o20, o21, o22, o23, o24, o25, o26, i27, i28, i29, i30, o31);
-                    o2 = new api.A2.a[] {(api.A2.a) o3, (api.A2.a) o5, (api.A2.a) o6, (api.A2.a) o8, (api.A2.a) o4};
+                    ((api.A2.TransitiveWarningBundle) o19).$init(o20, o21, o22, o23, o24, o25, o26, i27, i28, i29, i30, o31);
+                    o2 = new api.A2.TransitiveWarningBundle[] {(api.A2.TransitiveWarningBundle) o3, (api.A2.TransitiveWarningBundle) o5, (api.A2.TransitiveWarningBundle) o6, (api.A2.TransitiveWarningBundle) o8, (api.A2.TransitiveWarningBundle) o4};
                     o2 = api.f7.q.p(o2);
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).e;
-                    o4 = api.A2.b.$allocate();
+                    o4 = api.A2.TransitiveWarningHandler.$allocate();
                     o5 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).i;
-                    ((api.A2.b) o4).$init(o5, o2);
+                    ((api.A2.TransitiveWarningHandler) o4).$init(o5, o2);
                     api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment.J(o3, o4);
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).e;
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) o0).j;
                     o4 = "$recyclerView";
-                    api.kotlin.jvm.internal.p.f(o3, o4);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, o4);
                     o1 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment.K(o2, o3, o1);
                     api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment.I(o2, o1);
                     return;
@@ -321,9 +321,9 @@ public final class FiltersGroupFragment$i {
 
     /** invoke(Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.C5.b.class);
+        arg1 = bridge.Runtime.cast(arg1, api.C5.OptionalHolder.class);
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$i) self).a(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

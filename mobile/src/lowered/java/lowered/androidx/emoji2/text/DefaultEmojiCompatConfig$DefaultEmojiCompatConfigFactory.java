@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.DefaultEmojiCompatConfig$DefaultEmojiCompatConfigFactory */
+/** DefaultEmojiCompatConfig.java (androidx.emoji2.text.DefaultEmojiCompatConfig$DefaultEmojiCompatConfigFactory) */
 public final class DefaultEmojiCompatConfig$DefaultEmojiCompatConfigFactory {
     public static final String DEFAULT_EMOJI_QUERY = "emojicompat-emoji-font";
     public static final String INTENT_LOAD_EMOJI_FONT = "androidx.content.action.LOAD_EMOJI_FONT";
@@ -200,7 +200,7 @@ public final class DefaultEmojiCompatConfig$DefaultEmojiCompatConfigFactory {
                 case 4:
                     arg1 = caughtError;
                     o0 = "emoji2.text.DefaultEmojiConfig";
-                    api.io.sentry.android.core.w0.i(o0, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.i(o0, arg1);
                     return o1;
             }
         }

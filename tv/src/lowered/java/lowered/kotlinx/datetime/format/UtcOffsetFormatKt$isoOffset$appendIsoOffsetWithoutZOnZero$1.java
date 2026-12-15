@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1 */
+/** UtcOffsetFormat.kt (kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1) */
 public final class UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1 {
     /** Lkotlinx/datetime/format/WhenToOutput; */
     public Object $outputSecond;
@@ -11,7 +11,7 @@ public final class UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1 {
         ((api.kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1) self).$useSeparator = arg1;
         ((api.kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1) self).$outputSecond = arg2;
         arg1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1 {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.DateTimeFormatBuilder$WithUtcOffset.class);
         ((api.kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -32,7 +32,7 @@ public final class UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1 {
             switch (block) {
                 case 0:
                     o0 = "$this$outputIfNeeded";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     i0 = ((api.kotlinx.datetime.format.UtcOffsetFormatKt$isoOffset$appendIsoOffsetWithoutZOnZero$1) self).$useSeparator;
                     if (i0 == 0) { block = 2; continue; }
                 case 1:

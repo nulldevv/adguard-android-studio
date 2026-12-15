@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavigatorProvider */
+/** NavigatorProvider.kt (androidx.navigation.NavigatorProvider) */
 public final class NavigatorProvider {
     /** Landroidx/navigation/NavigatorProvider$Companion; */
     public static Object Companion;
@@ -45,24 +45,24 @@ public final class NavigatorProvider {
     public static Object getNameForNavigator$navigation_common_release(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = api.androidx.navigation.NavigatorProvider.Companion;
-        arg1 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator$navigation_common_release(arg1);
+        arg1 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator(arg1);
         return arg1;
     }
 
     /** addNavigator(Landroidx/navigation/Navigator;)Landroidx/navigation/Navigator; */
-    public static Object addNavigator(Object self, Object arg1) throws Throwable {
+    public static Object addNavigator(Object self, Object navigator) throws Throwable {
         Object o0 = null, o1 = null;
         o0 = "navigator";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigator, o0);
         o0 = api.androidx.navigation.NavigatorProvider.Companion;
-        o1 = ((api.java.lang.Object) arg1).$getClass();
-        o0 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator$navigation_common_release(o1);
-        arg1 = ((api.androidx.navigation.NavigatorProvider) self).addNavigator(o0, arg1);
-        return arg1;
+        o1 = ((api.java.lang.Object) navigator).$getClass();
+        o0 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator(o1);
+        navigator = ((api.androidx.navigation.NavigatorProvider) self).addNavigator(o0, navigator);
+        return navigator;
     }
 
     /** addNavigator(Ljava/lang/String;Landroidx/navigation/Navigator;)Landroidx/navigation/Navigator; */
-    public static Object addNavigator$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static Object addNavigator2(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -70,17 +70,17 @@ public final class NavigatorProvider {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = "navigator";
-                    api.kotlin.jvm.internal.p.g(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
                     o0 = api.androidx.navigation.NavigatorProvider.Companion;
-                    i0 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).validateName$navigation_common_release(arg1);
+                    i0 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).validateName(arg1);
                     if (i0 == 0) { block = 11; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavigatorProvider) self)._navigators;
                     o0 = ((api.java.util.Map) o0).get(arg1);
                     o0 = bridge.Runtime.cast(o0, api.androidx.navigation.Navigator.class);
-                    i1 = api.kotlin.jvm.internal.p.b(o0, arg2);
+                    i1 = api.kotlin.jvm.internal.Intrinsics.b(o0, arg2);
                     if (i1 == 0) { block = 3; continue; }
                 case 2:
                     return arg2;
@@ -143,18 +143,18 @@ public final class NavigatorProvider {
     }
 
     /** getNavigator(Ljava/lang/Class;)Landroidx/navigation/Navigator; */
-    public static Object getNavigator(Object self, Object arg1) throws Throwable {
+    public static Object getNavigator(Object self, Object navigatorClass) throws Throwable {
         Object o0 = null;
         o0 = "navigatorClass";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(navigatorClass, o0);
         o0 = api.androidx.navigation.NavigatorProvider.Companion;
-        arg1 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator$navigation_common_release(arg1);
-        arg1 = ((api.androidx.navigation.NavigatorProvider) self).getNavigator$2(arg1);
-        return arg1;
+        navigatorClass = ((api.androidx.navigation.NavigatorProvider$Companion) o0).getNameForNavigator(navigatorClass);
+        navigatorClass = ((api.androidx.navigation.NavigatorProvider) self).getNavigator2(navigatorClass);
+        return navigatorClass;
     }
 
     /** getNavigator(Ljava/lang/String;)Landroidx/navigation/Navigator; */
-    public static Object getNavigator$2(Object self, Object arg1) throws Throwable {
+    public static Object getNavigator2(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0;
         int block = 0;
@@ -162,9 +162,9 @@ public final class NavigatorProvider {
             switch (block) {
                 case 0:
                     o0 = "name";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.androidx.navigation.NavigatorProvider.Companion;
-                    i0 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).validateName$navigation_common_release(arg1);
+                    i0 = ((api.androidx.navigation.NavigatorProvider$Companion) o0).validateName(arg1);
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     o0 = ((api.androidx.navigation.NavigatorProvider) self)._navigators;

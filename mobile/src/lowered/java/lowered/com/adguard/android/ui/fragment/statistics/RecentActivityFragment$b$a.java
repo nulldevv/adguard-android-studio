@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a */
+/** RecentActivityFragment.kt (com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) */
 public final class RecentActivityFragment$b$a {
     /** Lcom/adguard/android/ui/fragment/statistics/RecentActivityFragment; */
     public Object e;
@@ -27,7 +27,7 @@ public final class RecentActivityFragment$b$a {
         ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).o = arg8;
         ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).p = arg9;
         iA1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -46,15 +46,15 @@ public final class RecentActivityFragment$b$a {
             switch (block) {
                 case 0:
                     arg3 = "this$0";
-                    api.kotlin.jvm.internal.p.g(arg1, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, arg3);
                     iA3 = api.e.f.w0;
                     o0 = api.android.os.Bundle.$allocate();
                     ((api.android.os.Bundle) o0).$init();
                     o1 = "event_id";
                     ((api.android.os.BaseBundle) o0).putLong(o1, arg2);
-                    oA1 = api.e7.E.a;
+                    oA1 = api.e7.Unit.a;
                     api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment.M(arg1, iA3, o0);
-                    oA1 = api.com.adguard.mobile.multikit.common.ui.extension.i.c(arg1);
+                    oA1 = api.com.adguard.mobile.multikit.common.ui.extension.FragmentExtensions.c(arg1);
                     if (oA1 == null) { block = 12; continue; }
                 case 1:
                     oA1 = ((api.androidx.navigation.NavController) oA1).getPreviousBackStackEntry();
@@ -107,21 +107,21 @@ public final class RecentActivityFragment$b$a {
             switch (block) {
                 case 0:
                     o0 = "$this$null";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     arg1 = "view";
-                    api.kotlin.jvm.internal.p.g(arg2, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
                     arg1 = "<anonymous parameter 1>";
-                    api.kotlin.jvm.internal.p.g(arg3, arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).e;
                     arg1 = api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment.F(arg1);
                     arg3 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).i;
-                    arg1 = ((api.x5.n) arg1).i(arg3);
-                    arg1 = bridge.Runtime.cast(arg1, api.E5.b.class);
+                    arg1 = ((api.x5.MemCache) arg1).i(arg3);
+                    arg1 = bridge.Runtime.cast(arg1, api.E5.Icon.class);
                     iA3 = 0;
                     arg3 = null;
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.E5.b) arg1).a();
+                    arg1 = ((api.E5.Icon) arg1).a();
                     block = 3; continue;
                 case 2:
                     arg1 = arg3;
@@ -129,7 +129,7 @@ public final class RecentActivityFragment$b$a {
                     i0 = 0;
                     o0 = null;
                     i1 = 2;
-                    api.p5.l$a.b(arg2, arg1, i0, i1, arg3);
+                    api.p5.StartImage$a.b(arg2, arg1, i0, i1, arg3);
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).j;
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITT) arg2).setMiddleSummary(arg1);
                     iA1 = 1;
@@ -160,11 +160,11 @@ public final class RecentActivityFragment$b$a {
                     ((api.l2.b0) arg3).$init(arg1, l0);
                     ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(arg3);
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).n;
-                    iA1 = ((api.V2.l$j) arg1).getBackgroundId();
+                    iA1 = ((api.V2.RecentActivityViewModel$j) arg1).getBackgroundId();
                     if (iA1 == 0) { block = 8; continue; }
                 case 7:
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).n;
-                    iA1 = ((api.V2.l$j) arg1).getBackgroundId();
+                    iA1 = ((api.V2.RecentActivityViewModel$j) arg1).getBackgroundId();
                     ((api.android.view.View) arg2).setBackgroundResource(iA1);
                 case 8:
                     arg1 = ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).e;
@@ -178,11 +178,11 @@ public final class RecentActivityFragment$b$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITT.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.statistics.RecentActivityFragment$b$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

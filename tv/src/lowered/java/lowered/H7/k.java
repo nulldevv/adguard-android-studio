@@ -1,6 +1,6 @@
 package lowered.H7;
 
-/** H7.k */
+/** locks.kt (H7.k) */
 public abstract class k {
     /** LH7/k$a; */
     public static Object a;

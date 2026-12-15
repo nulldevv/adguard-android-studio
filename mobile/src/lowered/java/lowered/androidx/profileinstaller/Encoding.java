@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.Encoding */
+/** Encoding.java (androidx.profileinstaller.Encoding) */
 public final class Encoding {
     public static final int SIZEOF_BYTE = 8;
     public static final int UINT_16_SIZE = 2;

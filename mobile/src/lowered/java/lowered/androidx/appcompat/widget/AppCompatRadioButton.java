@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatRadioButton */
+/** AppCompatRadioButton.java (androidx.appcompat.widget.AppCompatRadioButton) */
 public final class AppCompatRadioButton {
     /** Landroidx/appcompat/widget/AppCompatEmojiTextHelper; */
     public Object mAppCompatEmojiTextHelper;

@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.RecyclerView$ViewFlinger */
+/** RecyclerView.java (androidx.recyclerview.widget.RecyclerView$ViewFlinger) */
 public final class RecyclerView$ViewFlinger {
     public boolean mEatRunOnAnimationRequest;
     /** Landroid/view/animation/Interpolator; */

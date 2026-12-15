@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets;
 
-/** androidx.constraintlayout.core.widgets.ConstraintWidget$DimensionBehaviour */
+/** ConstraintWidget.java (androidx.constraintlayout.core.widgets.ConstraintWidget$DimensionBehaviour) */
 public final class ConstraintWidget$DimensionBehaviour {
     /** [Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour; */
     public static Object[] $VALUES;

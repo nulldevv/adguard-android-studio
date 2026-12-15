@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentHostCallback */
+/** FragmentHostCallback.java (androidx.fragment.app.FragmentHostCallback) */
 public abstract class FragmentHostCallback {
     /** Landroid/app/Activity; */
     public Object mActivity;

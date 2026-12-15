@@ -1,6 +1,6 @@
 package lowered.com.adguard.kit.integration;
 
-/** com.adguard.kit.integration.Megazord$a */
+/** Megazord.java (com.adguard.kit.integration.Megazord$a) */
 public final class Megazord$a {
 
     /** <init>()V */
@@ -103,14 +103,14 @@ public final class Megazord$a {
                     block = 15; continue;
                 case 13:
                     oA1 = ((api.android.os.Parcel) arg2).readStrongBinder();
-                    oA1 = api.com.adguard.kit.integration.c$a.n0(oA1);
+                    oA1 = api.com.adguard.kit.integration.MegazordListener$a.n0(oA1);
                     arg1 = ((api.com.adguard.kit.integration.Megazord) self).d(oA1);
                     ((api.android.os.Parcel) arg3).writeNoException();
                     ((api.android.os.Parcel) arg3).writeInt(arg1);
                     block = 15; continue;
                 case 14:
                     oA1 = ((api.android.os.Parcel) arg2).readStrongBinder();
-                    oA1 = api.com.adguard.kit.integration.c$a.n0(oA1);
+                    oA1 = api.com.adguard.kit.integration.MegazordListener$a.n0(oA1);
                     arg1 = ((api.com.adguard.kit.integration.Megazord) self).W(oA1);
                     ((api.android.os.Parcel) arg3).writeNoException();
                     ((api.android.os.Parcel) arg3).writeInt(arg1);

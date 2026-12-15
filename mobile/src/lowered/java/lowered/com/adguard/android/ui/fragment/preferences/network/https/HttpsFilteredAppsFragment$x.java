@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$x */
+/** FragmentViewModelLazy.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$x) */
 public final class HttpsFilteredAppsFragment$x {
     /** Le7/g; */
     public Object e;
@@ -11,7 +11,7 @@ public final class HttpsFilteredAppsFragment$x {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$x) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 

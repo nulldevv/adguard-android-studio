@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.ExternalTypeHandler */
+/** ExternalTypeHandler.java (com.fasterxml.jackson.databind.deser.impl.ExternalTypeHandler) */
 public final class ExternalTypeHandler {
     /** Lcom/fasterxml/jackson/databind/JavaType; */
     public Object _beanType;

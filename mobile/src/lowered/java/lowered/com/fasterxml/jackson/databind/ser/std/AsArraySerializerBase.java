@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.std;
 
-/** com.fasterxml.jackson.databind.ser.std.AsArraySerializerBase */
+/** AsArraySerializerBase.java (com.fasterxml.jackson.databind.ser.std.AsArraySerializerBase) */
 public abstract class AsArraySerializerBase {
     /** Lcom/fasterxml/jackson/databind/ser/impl/PropertySerializerMap; */
     public Object _dynamicSerializers;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.color.utilities;
 
-/** com.google.android.material.color.utilities.QuantizerWsmeans */
+/** QuantizerWsmeans.java (com.google.android.material.color.utilities.QuantizerWsmeans) */
 public final class QuantizerWsmeans {
     public static final int MAX_ITERATIONS = 10;
     public static final double MIN_MOVEMENT_DISTANCE = 0x1.8000000000000p+1d;

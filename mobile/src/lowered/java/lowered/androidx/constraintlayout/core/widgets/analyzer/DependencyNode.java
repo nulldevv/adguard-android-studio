@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.widgets.analyzer;
 
-/** androidx.constraintlayout.core.widgets.analyzer.DependencyNode */
+/** DependencyNode.java (androidx.constraintlayout.core.widgets.analyzer.DependencyNode) */
 public final class DependencyNode {
     public boolean delegateToWidgetRun;
     /** Ljava/util/List; */

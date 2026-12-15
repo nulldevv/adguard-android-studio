@@ -101,7 +101,7 @@ public abstract class GenericConfigurator {
                         api.ch.qos.logback.core.joran.GenericConfigurator.informContextOfURLUsedForConfiguration(o2, o1);
                         o2 = api.java.io.FileInputStream.$allocate();
                         ((api.java.io.FileInputStream) o2).$init(arg1);
-                        o0 = api.io.sentry.instrumentation.file.h$b.a(o2, arg1);
+                        o0 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o2, arg1);
                         o1 = ((api.java.net.URL) o1).toExternalForm();
                         ((api.ch.qos.logback.core.joran.GenericConfigurator) self).doConfigure(o0, o1);
                     } catch (caught.api.java.io.IOException error) {

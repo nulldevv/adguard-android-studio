@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl;
 
-/** androidx.work.impl.WorkerWrapper */
+/** WorkerWrapper.java (androidx.work.impl.WorkerWrapper) */
 public final class WorkerWrapper {
     public static String TAG;
     /** Landroid/content/Context; */
@@ -785,7 +785,7 @@ public final class WorkerWrapper {
                     ((api.androidx.work.impl.WorkerWrapper$1) o1).$init(self, o0);
                     o2 = ((api.androidx.work.impl.WorkerWrapper) self).mWorkTaskExecutor;
                     o2 = ((api.androidx.work.impl.utils.taskexecutor.TaskExecutor) o2).getMainThreadExecutor();
-                    ((api.a6.a) o0).addListener(o1, o2);
+                    ((api.a6.ListenableFuture) o0).addListener(o1, o2);
                     o0 = ((api.androidx.work.impl.WorkerWrapper) self).mWorkDescription;
                     o1 = ((api.androidx.work.impl.WorkerWrapper) self).mWorkerResultFuture;
                     o2 = api.androidx.work.impl.WorkerWrapper$2.$allocate();

@@ -1,6 +1,6 @@
 package lowered.R6;
 
-/** R6.x */
+/** findClassInModule.kt (R6.x) */
 public final class x {
 
     /** a(LR6/H;Lq7/b;)LR6/e; */
@@ -12,14 +12,14 @@ public final class x {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "classId";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg1 = api.R6.x.b(arg1, arg2);
-                    iA1 = (arg1 instanceof api.R6.e ? 1 : 0);
+                    iA1 = (arg1 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.R6.e.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.ClassDescriptor.class);
                     block = 3; continue;
                 case 2:
                     iA0 = 0;
@@ -39,10 +39,10 @@ public final class x {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "classId";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
-                    o0 = api.u7.p.a(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
+                    o0 = api.u7.ResolutionAnchorProvider$p.a(arg1);
                     i1 = 1;
                     o2 = "first(...)";
                     o3 = "pathSegments(...)";
@@ -51,18 +51,18 @@ public final class x {
                     o5 = null;
                     if (o0 != null) { block = 13; continue; }
                 case 1:
-                    o0 = ((api.q7.b) arg2).h();
-                    api.kotlin.jvm.internal.p.e(o0, o4);
-                    arg1 = ((api.R6.H) arg1).r0(o0);
-                    arg2 = ((api.q7.b) arg2).i();
-                    arg2 = ((api.q7.c) arg2).f();
-                    api.kotlin.jvm.internal.p.e(arg2, o3);
-                    arg1 = ((api.R6.Q) arg1).o();
+                    o0 = ((api.q7.ClassId) arg2).h();
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o4);
+                    arg1 = ((api.R6.ModuleDescriptor) arg1).r0(o0);
+                    arg2 = ((api.q7.ClassId) arg2).i();
+                    arg2 = ((api.q7.FqName) arg2).f();
+                    api.kotlin.jvm.internal.Intrinsics.e(arg2, o3);
+                    arg1 = ((api.R6.PackageViewDescriptor) arg1).o();
                     o0 = api.n6.q.m0(arg2);
-                    api.kotlin.jvm.internal.p.e(o0, o2);
-                    o0 = bridge.Runtime.cast(o0, api.q7.f.class);
-                    o2 = api.Z6.d.FROM_DESERIALIZATION;
-                    arg1 = ((api.B7.k) arg1).e(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o2);
+                    o0 = bridge.Runtime.cast(o0, api.q7.Name.class);
+                    o2 = api.Z6.LookupLocation$d.FROM_DESERIALIZATION;
+                    arg1 = ((api.B7.ResolutionScope) arg1).e(o0, o2);
                     if (arg1 != null) { block = 3; continue; }
                 case 2:
                     block = 37; continue;
@@ -75,21 +75,21 @@ public final class x {
                     if (i0 == 0) { block = 12; continue; }
                 case 5:
                     o0 = ((api.java.util.Iterator) arg2).next();
-                    o0 = bridge.Runtime.cast(o0, api.q7.f.class);
-                    i1 = (arg1 instanceof api.R6.e ? 1 : 0);
+                    o0 = bridge.Runtime.cast(o0, api.q7.Name.class);
+                    i1 = (arg1 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i1 != 0) { block = 7; continue; }
                 case 6:
                     block = 37; continue;
                 case 7:
-                    arg1 = bridge.Runtime.cast(arg1, api.R6.e.class);
-                    arg1 = ((api.R6.e) arg1).w0();
-                    api.kotlin.jvm.internal.p.c(o0);
-                    o1 = api.Z6.d.FROM_DESERIALIZATION;
-                    arg1 = ((api.B7.k) arg1).e(o0, o1);
-                    i0 = (arg1 instanceof api.R6.e ? 1 : 0);
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.ClassDescriptor.class);
+                    arg1 = ((api.R6.ClassDescriptor) arg1).w0();
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
+                    o1 = api.Z6.LookupLocation$d.FROM_DESERIALIZATION;
+                    arg1 = ((api.B7.ResolutionScope) arg1).e(o0, o1);
+                    i0 = (arg1 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 9; continue; }
                 case 8:
-                    arg1 = bridge.Runtime.cast(arg1, api.R6.e.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.ClassDescriptor.class);
                     block = 10; continue;
                 case 9:
                     arg1 = o5;
@@ -101,18 +101,18 @@ public final class x {
                     o5 = arg1;
                     block = 37; continue;
                 case 13:
-                    o6 = ((api.q7.b) arg2).h();
-                    api.kotlin.jvm.internal.p.e(o6, o4);
-                    o0 = ((api.R6.H) o0).r0(o6);
-                    o6 = ((api.q7.b) arg2).i();
-                    o6 = ((api.q7.c) o6).f();
-                    api.kotlin.jvm.internal.p.e(o6, o3);
-                    o0 = ((api.R6.Q) o0).o();
+                    o6 = ((api.q7.ClassId) arg2).h();
+                    api.kotlin.jvm.internal.Intrinsics.e(o6, o4);
+                    o0 = ((api.R6.ModuleDescriptor) o0).r0(o6);
+                    o6 = ((api.q7.ClassId) arg2).i();
+                    o6 = ((api.q7.FqName) o6).f();
+                    api.kotlin.jvm.internal.Intrinsics.e(o6, o3);
+                    o0 = ((api.R6.PackageViewDescriptor) o0).o();
                     o7 = api.n6.q.m0(o6);
-                    api.kotlin.jvm.internal.p.e(o7, o2);
-                    o7 = bridge.Runtime.cast(o7, api.q7.f.class);
-                    o8 = api.Z6.d.FROM_DESERIALIZATION;
-                    o0 = ((api.B7.k) o0).e(o7, o8);
+                    api.kotlin.jvm.internal.Intrinsics.e(o7, o2);
+                    o7 = bridge.Runtime.cast(o7, api.q7.Name.class);
+                    o8 = api.Z6.LookupLocation$d.FROM_DESERIALIZATION;
+                    o0 = ((api.B7.ResolutionScope) o0).e(o7, o8);
                     if (o0 != null) { block = 15; continue; }
                 case 14:
                     o0 = o5;
@@ -126,21 +126,21 @@ public final class x {
                     if (i7 == 0) { block = 24; continue; }
                 case 17:
                     o7 = ((api.java.util.Iterator) o6).next();
-                    o7 = bridge.Runtime.cast(o7, api.q7.f.class);
-                    i8 = (o0 instanceof api.R6.e ? 1 : 0);
+                    o7 = bridge.Runtime.cast(o7, api.q7.Name.class);
+                    i8 = (o0 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i8 != 0) { block = 19; continue; }
                 case 18:
                     block = 14; continue;
                 case 19:
-                    o0 = bridge.Runtime.cast(o0, api.R6.e.class);
-                    o0 = ((api.R6.e) o0).w0();
-                    api.kotlin.jvm.internal.p.c(o7);
-                    o8 = api.Z6.d.FROM_DESERIALIZATION;
-                    o0 = ((api.B7.k) o0).e(o7, o8);
-                    i7 = (o0 instanceof api.R6.e ? 1 : 0);
+                    o0 = bridge.Runtime.cast(o0, api.R6.ClassDescriptor.class);
+                    o0 = ((api.R6.ClassDescriptor) o0).w0();
+                    api.kotlin.jvm.internal.Intrinsics.c(o7);
+                    o8 = api.Z6.LookupLocation$d.FROM_DESERIALIZATION;
+                    o0 = ((api.B7.ResolutionScope) o0).e(o7, o8);
+                    i7 = (o0 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i7 == 0) { block = 21; continue; }
                 case 20:
-                    o0 = bridge.Runtime.cast(o0, api.R6.e.class);
+                    o0 = bridge.Runtime.cast(o0, api.R6.ClassDescriptor.class);
                     block = 22; continue;
                 case 21:
                     o0 = o5;
@@ -151,18 +151,18 @@ public final class x {
                 case 24:
                     if (o0 != null) { block = 36; continue; }
                 case 25:
-                    o0 = ((api.q7.b) arg2).h();
-                    api.kotlin.jvm.internal.p.e(o0, o4);
-                    arg1 = ((api.R6.H) arg1).r0(o0);
-                    arg2 = ((api.q7.b) arg2).i();
-                    arg2 = ((api.q7.c) arg2).f();
-                    api.kotlin.jvm.internal.p.e(arg2, o3);
-                    arg1 = ((api.R6.Q) arg1).o();
+                    o0 = ((api.q7.ClassId) arg2).h();
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o4);
+                    arg1 = ((api.R6.ModuleDescriptor) arg1).r0(o0);
+                    arg2 = ((api.q7.ClassId) arg2).i();
+                    arg2 = ((api.q7.FqName) arg2).f();
+                    api.kotlin.jvm.internal.Intrinsics.e(arg2, o3);
+                    arg1 = ((api.R6.PackageViewDescriptor) arg1).o();
                     o0 = api.n6.q.m0(arg2);
-                    api.kotlin.jvm.internal.p.e(o0, o2);
-                    o0 = bridge.Runtime.cast(o0, api.q7.f.class);
-                    o2 = api.Z6.d.FROM_DESERIALIZATION;
-                    arg1 = ((api.B7.k) arg1).e(o0, o2);
+                    api.kotlin.jvm.internal.Intrinsics.e(o0, o2);
+                    o0 = bridge.Runtime.cast(o0, api.q7.Name.class);
+                    o2 = api.Z6.LookupLocation$d.FROM_DESERIALIZATION;
+                    arg1 = ((api.B7.ResolutionScope) arg1).e(o0, o2);
                     if (arg1 != null) { block = 27; continue; }
                 case 26:
                     block = 37; continue;
@@ -175,21 +175,21 @@ public final class x {
                     if (i0 == 0) { block = 12; continue; }
                 case 29:
                     o0 = ((api.java.util.Iterator) arg2).next();
-                    o0 = bridge.Runtime.cast(o0, api.q7.f.class);
-                    i1 = (arg1 instanceof api.R6.e ? 1 : 0);
+                    o0 = bridge.Runtime.cast(o0, api.q7.Name.class);
+                    i1 = (arg1 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i1 != 0) { block = 31; continue; }
                 case 30:
                     block = 37; continue;
                 case 31:
-                    arg1 = bridge.Runtime.cast(arg1, api.R6.e.class);
-                    arg1 = ((api.R6.e) arg1).w0();
-                    api.kotlin.jvm.internal.p.c(o0);
-                    o1 = api.Z6.d.FROM_DESERIALIZATION;
-                    arg1 = ((api.B7.k) arg1).e(o0, o1);
-                    i0 = (arg1 instanceof api.R6.e ? 1 : 0);
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.ClassDescriptor.class);
+                    arg1 = ((api.R6.ClassDescriptor) arg1).w0();
+                    api.kotlin.jvm.internal.Intrinsics.c(o0);
+                    o1 = api.Z6.LookupLocation$d.FROM_DESERIALIZATION;
+                    arg1 = ((api.B7.ResolutionScope) arg1).e(o0, o1);
+                    i0 = (arg1 instanceof api.R6.ClassDescriptor ? 1 : 0);
                     if (i0 == 0) { block = 33; continue; }
                 case 32:
-                    arg1 = bridge.Runtime.cast(arg1, api.R6.e.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.ClassDescriptor.class);
                     block = 34; continue;
                 case 33:
                     arg1 = o5;
@@ -213,11 +213,11 @@ public final class x {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "classId";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "notFoundClasses";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     arg1 = api.R6.x.a(arg1, arg2);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
@@ -228,7 +228,7 @@ public final class x {
                     o0 = api.R6.x$b.e;
                     arg1 = api.U7.k.y(arg1, o0);
                     arg1 = api.U7.k.E(arg1);
-                    arg1 = ((api.R6.K) arg3).d(arg2, arg1);
+                    arg1 = ((api.R6.NotFoundClasses) arg3).d(arg2, arg1);
                     return arg1;
             }
         }
@@ -243,14 +243,14 @@ public final class x {
             switch (block) {
                 case 0:
                     o0 = "<this>";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "classId";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     arg1 = api.R6.x.b(arg1, arg2);
-                    iA1 = (arg1 instanceof api.R6.f0 ? 1 : 0);
+                    iA1 = (arg1 instanceof api.R6.TypeAliasDescriptor ? 1 : 0);
                     if (iA1 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = bridge.Runtime.cast(arg1, api.R6.f0.class);
+                    arg1 = bridge.Runtime.cast(arg1, api.R6.TypeAliasDescriptor.class);
                     block = 3; continue;
                 case 2:
                     iA0 = 0;

@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format.parser;
 
-/** kotlinx.datetime.internal.format.parser.NumberSpanParserOperation */
+/** ParserOperation.kt (kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) */
 public final class NumberSpanParserOperation {
     /** Ljava/util/List; */
     public Object consumers;
@@ -8,7 +8,7 @@ public final class NumberSpanParserOperation {
     public int minLength;
 
     /** <init>(Ljava/util/List;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object consumers) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA1 = 0;
         int block = 0;
@@ -16,19 +16,19 @@ public final class NumberSpanParserOperation {
             switch (block) {
                 case 0:
                     o0 = "consumers";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(consumers, o0);
                     ((api.java.lang.Object) self).$init();
-                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers = arg1;
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers = consumers;
+                    consumers = ((api.java.lang.Iterable) consumers).iterator();
                     i0 = 0;
                     o0 = null;
                     i1 = i0;
                 case 1:
-                    i2 = ((api.java.util.Iterator) arg1).hasNext();
+                    i2 = ((api.java.util.Iterator) consumers).hasNext();
                     i3 = 1;
                     if (i2 == 0) { block = 5; continue; }
                 case 2:
-                    o2 = ((api.java.util.Iterator) arg1).next();
+                    o2 = ((api.java.util.Iterator) consumers).next();
                     o2 = bridge.Runtime.cast(o2, api.kotlinx.datetime.internal.format.parser.NumberConsumer.class);
                     o2 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o2).getLength();
                     if (o2 == null) { block = 4; continue; }
@@ -39,22 +39,22 @@ public final class NumberSpanParserOperation {
                     block = 1; continue;
                 case 5:
                     ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).minLength = i1;
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
-                    i1 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
+                    consumers = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
+                    i1 = (consumers instanceof api.java.util.Collection ? 1 : 0);
                     if (i1 == 0) { block = 8; continue; }
                 case 6:
-                    i1 = ((api.java.util.Collection) arg1).isEmpty();
+                    i1 = ((api.java.util.Collection) consumers).isEmpty();
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
                     iA1 = i0;
                     block = 12; continue;
                 case 8:
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    consumers = ((api.java.lang.Iterable) consumers).iterator();
                 case 9:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) consumers).hasNext();
                     if (i1 == 0) { block = 7; continue; }
                 case 10:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) consumers).next();
                     o1 = bridge.Runtime.cast(o1, api.kotlinx.datetime.internal.format.parser.NumberConsumer.class);
                     o1 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o1).getLength();
                     if (o1 != null) { block = 9; continue; }
@@ -62,21 +62,21 @@ public final class NumberSpanParserOperation {
                     iA1 = i3;
                 case 12:
                     ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).isFlexible = iA1;
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
-                    i1 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
+                    consumers = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
+                    i1 = (consumers instanceof api.java.util.Collection ? 1 : 0);
                     if (i1 == 0) { block = 15; continue; }
                 case 13:
-                    i1 = ((api.java.util.Collection) arg1).isEmpty();
+                    i1 = ((api.java.util.Collection) consumers).isEmpty();
                     if (i1 == 0) { block = 15; continue; }
                 case 14:
                     block = 21; continue;
                 case 15:
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    consumers = ((api.java.lang.Iterable) consumers).iterator();
                 case 16:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) consumers).hasNext();
                     if (i1 == 0) { block = 21; continue; }
                 case 17:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) consumers).next();
                     o1 = bridge.Runtime.cast(o1, api.kotlinx.datetime.internal.format.parser.NumberConsumer.class);
                     o1 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o1).getLength();
                     if (o1 == null) { block = 16; continue; }
@@ -86,27 +86,27 @@ public final class NumberSpanParserOperation {
                 case 19:
                     block = 16; continue;
                 case 20:
-                    arg1 = api.java.lang.IllegalArgumentException.$allocate();
+                    consumers = api.java.lang.IllegalArgumentException.$allocate();
                     o0 = "Failed requirement.";
                     o0 = ((api.java.lang.Object) o0).$toString();
-                    ((api.java.lang.IllegalArgumentException) arg1).$init(o0);
-                    throw (Throwable) arg1;
+                    ((api.java.lang.IllegalArgumentException) consumers).$init(o0);
+                    throw (Throwable) consumers;
                 case 21:
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
-                    i1 = (arg1 instanceof api.java.util.Collection ? 1 : 0);
+                    consumers = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
+                    i1 = (consumers instanceof api.java.util.Collection ? 1 : 0);
                     if (i1 == 0) { block = 24; continue; }
                 case 22:
-                    i1 = ((api.java.util.Collection) arg1).isEmpty();
+                    i1 = ((api.java.util.Collection) consumers).isEmpty();
                     if (i1 == 0) { block = 24; continue; }
                 case 23:
                     block = 30; continue;
                 case 24:
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    consumers = ((api.java.lang.Iterable) consumers).iterator();
                 case 25:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) consumers).hasNext();
                     if (i1 == 0) { block = 29; continue; }
                 case 26:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) consumers).next();
                     o1 = bridge.Runtime.cast(o1, api.kotlinx.datetime.internal.format.parser.NumberConsumer.class);
                     o1 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o1).getLength();
                     if (o1 != null) { block = 25; continue; }
@@ -121,15 +121,15 @@ public final class NumberSpanParserOperation {
                 case 30:
                     return;
                 case 31:
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
+                    consumers = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
-                    arg1 = ((api.java.lang.Iterable) arg1).iterator();
+                    consumers = ((api.java.lang.Iterable) consumers).iterator();
                 case 32:
-                    i1 = ((api.java.util.Iterator) arg1).hasNext();
+                    i1 = ((api.java.util.Iterator) consumers).hasNext();
                     if (i1 == 0) { block = 35; continue; }
                 case 33:
-                    o1 = ((api.java.util.Iterator) arg1).next();
+                    o1 = ((api.java.util.Iterator) consumers).next();
                     o2 = o1;
                     o2 = bridge.Runtime.cast(o2, api.kotlinx.datetime.internal.format.parser.NumberConsumer.class);
                     o2 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o2).getLength();
@@ -138,10 +138,10 @@ public final class NumberSpanParserOperation {
                     ((api.java.util.Collection) o0).add(o1);
                     block = 32; continue;
                 case 35:
-                    arg1 = api.java.util.ArrayList.$allocate();
+                    consumers = api.java.util.ArrayList.$allocate();
                     i1 = 10;
                     i1 = api.n6.q.x(o0, i1);
-                    ((api.java.util.ArrayList) arg1).$init(i1);
+                    ((api.java.util.ArrayList) consumers).$init(i1);
                     o0 = ((api.java.lang.Iterable) o0).iterator();
                 case 36:
                     i1 = ((api.java.util.Iterator) o0).hasNext();
@@ -150,20 +150,20 @@ public final class NumberSpanParserOperation {
                     o1 = ((api.java.util.Iterator) o0).next();
                     o1 = bridge.Runtime.cast(o1, api.kotlinx.datetime.internal.format.parser.NumberConsumer.class);
                     o1 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o1).getWhatThisExpects();
-                    ((api.java.util.Collection) arg1).add(o1);
+                    ((api.java.util.Collection) consumers).add(o1);
                     block = 36; continue;
                 case 38:
                     o0 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) o0).$init();
                     o1 = "At most one variable-length numeric field in a row is allowed, but got several: ";
                     ((api.java.lang.StringBuilder) o0).append(o1);
-                    ((api.java.lang.StringBuilder) o0).append$2(arg1);
-                    arg1 = ". Parsing is undefined: for example, with variable-length month number and variable-length day of month, \'111\' can be parsed as Jan 11th or Nov 1st.";
-                    ((api.java.lang.StringBuilder) o0).append(arg1);
-                    arg1 = ((api.java.lang.StringBuilder) o0).$toString();
+                    ((api.java.lang.StringBuilder) o0).append$2(consumers);
+                    consumers = ". Parsing is undefined: for example, with variable-length month number and variable-length day of month, \'111\' can be parsed as Jan 11th or Nov 1st.";
+                    ((api.java.lang.StringBuilder) o0).append(consumers);
+                    consumers = ((api.java.lang.StringBuilder) o0).$toString();
                     o0 = api.java.lang.IllegalArgumentException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalArgumentException) o0).$init(arg1);
+                    consumers = ((api.java.lang.Object) consumers).$toString();
+                    ((api.java.lang.IllegalArgumentException) o0).$init(consumers);
                     throw (Throwable) o0;
             }
         }
@@ -250,7 +250,7 @@ public final class NumberSpanParserOperation {
     }
 
     /** consume-FANa98k(Ljava/lang/Object;Ljava/lang/CharSequence;I)Ljava/lang/Object; */
-    public static Object consume$u002dFANa98k(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static Object consume(Object self, Object storage, Object input, int startIndex) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, i4 = 0;
         int block = 0;
@@ -258,46 +258,46 @@ public final class NumberSpanParserOperation {
             switch (block) {
                 case 0:
                     o0 = "input";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(input, o0);
                     i0 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).minLength;
-                    i0 = i0 + arg3;
-                    i1 = ((api.java.lang.CharSequence) arg2).length();
+                    i0 = i0 + startIndex;
+                    i1 = ((api.java.lang.CharSequence) input).length();
                     if (i0 <= i1) { block = 2; continue; }
                 case 1:
-                    arg1 = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
-                    arg2 = api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$1.$allocate();
-                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$1) arg2).$init(self);
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) arg1).Error$u002dRg3Co2E(arg3, arg2);
-                    return arg1;
+                    storage = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
+                    input = api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$1.$allocate();
+                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$1) input).$init(self);
+                    storage = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) storage).Error(startIndex, input);
+                    return storage;
                 case 2:
-                    o0 = api.kotlin.jvm.internal.E.$allocate();
-                    ((api.kotlin.jvm.internal.E) o0).$init();
+                    o0 = api.kotlin.jvm.internal.Ref$E.$allocate();
+                    ((api.kotlin.jvm.internal.Ref$E) o0).$init();
                 case 3:
-                    i1 = ((api.kotlin.jvm.internal.E) o0).e;
-                    i1 = i1 + arg3;
-                    i2 = ((api.java.lang.CharSequence) arg2).length();
+                    i1 = ((api.kotlin.jvm.internal.Ref$E) o0).e;
+                    i1 = i1 + startIndex;
+                    i2 = ((api.java.lang.CharSequence) input).length();
                     if (i1 >= i2) { block = 6; continue; }
                 case 4:
-                    i1 = ((api.kotlin.jvm.internal.E) o0).e;
-                    i1 = i1 + arg3;
-                    i1 = ((api.java.lang.CharSequence) arg2).charAt(i1);
+                    i1 = ((api.kotlin.jvm.internal.Ref$E) o0).e;
+                    i1 = i1 + startIndex;
+                    i1 = ((api.java.lang.CharSequence) input).charAt(i1);
                     i1 = api.kotlinx.datetime.internal.UtilKt.isAsciiDigit(i1);
                     if (i1 == 0) { block = 6; continue; }
                 case 5:
-                    i1 = ((api.kotlin.jvm.internal.E) o0).e;
+                    i1 = ((api.kotlin.jvm.internal.Ref$E) o0).e;
                     i1 = i1 + 1;
-                    ((api.kotlin.jvm.internal.E) o0).e = i1;
+                    ((api.kotlin.jvm.internal.Ref$E) o0).e = i1;
                     block = 3; continue;
                 case 6:
-                    i1 = ((api.kotlin.jvm.internal.E) o0).e;
+                    i1 = ((api.kotlin.jvm.internal.Ref$E) o0).e;
                     i2 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).minLength;
                     if (i1 >= i2) { block = 8; continue; }
                 case 7:
-                    arg1 = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
-                    arg2 = api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$2.$allocate();
-                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$2) arg2).$init(o0, self);
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) arg1).Error$u002dRg3Co2E(arg3, arg2);
-                    return arg1;
+                    storage = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
+                    input = api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$2.$allocate();
+                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$2) input).$init(o0, self);
+                    storage = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) storage).Error(startIndex, input);
+                    return storage;
                 case 8:
                     o1 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
                     i1 = ((api.java.util.List) o1).size();
@@ -315,7 +315,7 @@ public final class NumberSpanParserOperation {
                     i3 = ((api.java.lang.Integer) o3).intValue();
                     block = 13; continue;
                 case 12:
-                    i3 = ((api.kotlin.jvm.internal.E) o0).e;
+                    i3 = ((api.kotlin.jvm.internal.Ref$E) o0).e;
                     i4 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).minLength;
                     i3 = i3 - i4;
                     i3 = i3 + 1;
@@ -323,25 +323,25 @@ public final class NumberSpanParserOperation {
                     o4 = ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation) self).consumers;
                     o4 = ((api.java.util.List) o4).get(i2);
                     o4 = bridge.Runtime.cast(o4, api.kotlinx.datetime.internal.format.parser.NumberConsumer.class);
-                    i3 = i3 + arg3;
-                    o4 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o4).consume(arg1, arg2, arg3, i3);
+                    i3 = i3 + startIndex;
+                    o4 = ((api.kotlinx.datetime.internal.format.parser.NumberConsumer) o4).consume(storage, input, startIndex, i3);
                     if (o4 == null) { block = 15; continue; }
                 case 14:
-                    arg1 = ((api.java.lang.CharSequence) arg2).subSequence(arg3, i3);
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    arg2 = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
+                    storage = ((api.java.lang.CharSequence) input).subSequence(startIndex, i3);
+                    storage = ((api.java.lang.Object) storage).$toString();
+                    input = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
                     o0 = api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$3.$allocate();
-                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$3) o0).$init(arg1, self, i2, o4);
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) arg2).Error$u002dRg3Co2E(arg3, o0);
-                    return arg1;
+                    ((api.kotlinx.datetime.internal.format.parser.NumberSpanParserOperation$consume$3) o0).$init(storage, self, i2, o4);
+                    storage = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) input).Error(startIndex, o0);
+                    return storage;
                 case 15:
                     i2 = i2 + 1;
-                    arg3 = i3;
+                    startIndex = i3;
                     block = 9; continue;
                 case 16:
-                    arg1 = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
-                    arg1 = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) arg1).Ok$u002dQi1bsqg(arg3);
-                    return arg1;
+                    storage = api.kotlinx.datetime.internal.format.parser.ParseResult.Companion;
+                    storage = ((api.kotlinx.datetime.internal.format.parser.ParseResult$Companion) storage).Ok$u002dQi1bsqg(startIndex);
+                    return storage;
             }
         }
     }

@@ -1,6 +1,6 @@
 package lowered.androidx.cardview.widget;
 
-/** androidx.cardview.widget.RoundRectDrawableWithShadow */
+/** RoundRectDrawableWithShadow.java (androidx.cardview.widget.RoundRectDrawableWithShadow) */
 public final class RoundRectDrawableWithShadow {
     public static final double COS_45 = 0x0.0p+0d;
     public static final float SHADOW_MULTIPLIER = 0x1.8000000000000p+0f;

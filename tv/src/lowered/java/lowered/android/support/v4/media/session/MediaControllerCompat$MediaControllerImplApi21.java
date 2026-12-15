@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21 */
+/** MediaControllerCompat.java (android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21) */
 public final class MediaControllerCompat$MediaControllerImplApi21 {
     /** Landroid/media/session/MediaController; */
     public Object a;
@@ -87,7 +87,7 @@ public final class MediaControllerCompat$MediaControllerImplApi21 {
                     try {
                         o3 = ((api.android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21) self).e;
                         o3 = ((api.android.support.v4.media.session.MediaSessionCompat$Token) o3).c();
-                        ((api.android.support.v4.media.session.b) o3).c(o2);
+                        ((api.android.support.v4.media.session.IMediaSession) o3).c(o2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 7; continue;
@@ -102,7 +102,7 @@ public final class MediaControllerCompat$MediaControllerImplApi21 {
                     o0 = caughtError;
                     o1 = "MediaControllerCompat";
                     o2 = "Dead object in registerCallback.";
-                    api.io.sentry.android.core.w0.e(o1, o2, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.e(o1, o2, o0);
                 case 8:
                     o0 = ((api.android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21) self).c;
                     ((api.java.util.List) o0).clear();

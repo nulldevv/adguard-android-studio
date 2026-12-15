@@ -1,6 +1,6 @@
 package lowered.androidx.activity.contextaware;
 
-/** androidx.activity.contextaware.ContextAwareKt$withContextAvailable$2$listener$1 */
+/** ContextAware.kt (androidx.activity.contextaware.ContextAwareKt$withContextAvailable$2$listener$1) */
 public final class ContextAwareKt$withContextAvailable$2$listener$1 {
     /** LX7/l; */
     public Object $co;
@@ -16,7 +16,7 @@ public final class ContextAwareKt$withContextAvailable$2$listener$1 {
     }
 
     /** onContextAvailable(Landroid/content/Context;)V */
-    public static void onContextAvailable(Object self, Object arg1) throws Throwable {
+    public static void onContextAvailable(Object self, Object context) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         Throwable caughtError = null;
         int block = 0;
@@ -24,14 +24,14 @@ public final class ContextAwareKt$withContextAvailable$2$listener$1 {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(context, o0);
                     o0 = ((api.androidx.activity.contextaware.ContextAwareKt$withContextAvailable$2$listener$1) self).$co;
                     o1 = ((api.androidx.activity.contextaware.ContextAwareKt$withContextAvailable$2$listener$1) self).$onContextAvailable;
                 case 1:
                     try {
-                        o2 = api.m6.o.e;
-                        arg1 = ((api.kotlin.jvm.functions.Function1) o1).invoke(arg1);
-                        arg1 = api.m6.o.a(arg1);
+                        o2 = api.m6.Result$o.e;
+                        context = ((api.kotlin.jvm.functions.Function1) o1).invoke(context);
+                        context = api.m6.Result$o.a(context);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 3; continue;
@@ -39,12 +39,12 @@ public final class ContextAwareKt$withContextAvailable$2$listener$1 {
                 case 2:
                     block = 4; continue;
                 case 3:
-                    arg1 = caughtError;
-                    o1 = api.m6.o.e;
-                    arg1 = api.m6.p.a(arg1);
-                    arg1 = api.m6.o.a(arg1);
+                    context = caughtError;
+                    o1 = api.m6.Result$o.e;
+                    context = api.m6.Result$p.a(context);
+                    context = api.m6.Result$o.a(context);
                 case 4:
-                    ((api.r6.d) o0).resumeWith(arg1);
+                    ((api.r6.Continuation$d) o0).resumeWith(context);
                     return;
             }
         }

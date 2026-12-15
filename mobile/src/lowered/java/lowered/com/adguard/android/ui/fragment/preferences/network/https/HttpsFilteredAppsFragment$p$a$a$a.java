@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.network.https;
 
-/** com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a */
+/** HttpsFilteredAppsFragment.kt (com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a) */
 public final class HttpsFilteredAppsFragment$p$a$a$a {
     /** Lcom/adguard/android/ui/fragment/preferences/network/https/HttpsFilteredAppsFragment; */
     public Object e;
@@ -17,7 +17,7 @@ public final class HttpsFilteredAppsFragment$p$a$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a) self).j = arg3;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -25,7 +25,7 @@ public final class HttpsFilteredAppsFragment$p$a$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -39,26 +39,26 @@ public final class HttpsFilteredAppsFragment$p$a$a$a {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a) self).e;
                     o0 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment.M(o0);
-                    ((api.S2.b) o0).p();
+                    ((api.S2.HttpsFilteredAppsViewModel) o0).p();
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a) self).i;
-                    ((api.D4.j) o0).stop();
+                    ((api.D4.DialogProgressAnimation$j) o0).stop();
                     o0 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a) self).j;
-                    ((api.y4.d) o0).dismiss();
-                    o0 = api.a5.h.$allocate();
+                    ((api.y4.DialogInterface) o0).dismiss();
+                    o0 = api.a5.Snack$h.$allocate();
                     o1 = ((api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment$p$a$a$a) self).e;
                     o1 = api.com.adguard.android.ui.fragment.preferences.network.https.HttpsFilteredAppsFragment.I(o1);
                     if (o1 != null) { block = 2; continue; }
                 case 1:
                     o1 = "recyclerView";
-                    api.kotlin.jvm.internal.p.x(o1);
+                    api.kotlin.jvm.internal.Intrinsics.x(o1);
                     i1 = 0;
                     o1 = null;
                 case 2:
-                    ((api.a5.h) o0).$init(o1);
+                    ((api.a5.Snack$h) o0).$init(o1);
                     i1 = api.e.l.ue;
-                    o0 = ((api.a5.b) o0).r(i1);
-                    o0 = bridge.Runtime.cast(o0, api.a5.h.class);
-                    ((api.a5.b) o0).y();
+                    o0 = ((api.a5.AbstractSnackBuilder) o0).r(i1);
+                    o0 = bridge.Runtime.cast(o0, api.a5.Snack$h.class);
+                    ((api.a5.AbstractSnackBuilder) o0).y();
                     return;
             }
         }

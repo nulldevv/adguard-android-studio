@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionMenuPresenter */
+/** ActionMenuPresenter.java (androidx.appcompat.widget.ActionMenuPresenter) */
 public final class ActionMenuPresenter {
     public static final String TAG = "ActionMenuPresenter";
     /** Landroid/util/SparseBooleanArray; */

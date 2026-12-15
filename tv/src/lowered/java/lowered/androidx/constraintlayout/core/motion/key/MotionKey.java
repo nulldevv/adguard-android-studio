@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.motion.key;
 
-/** androidx.constraintlayout.core.motion.key.MotionKey */
+/** MotionKey.java (androidx.constraintlayout.core.motion.key.MotionKey) */
 public abstract class MotionKey {
     public static final String ALPHA = "alpha";
     public static final String CUSTOM = "CUSTOM";

@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.BackStackRecordState */
+/** BackStackRecordState.java (androidx.fragment.app.BackStackRecordState) */
 public final class BackStackRecordState {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

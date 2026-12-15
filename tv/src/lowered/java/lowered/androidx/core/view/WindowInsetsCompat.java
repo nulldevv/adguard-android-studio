@@ -1,6 +1,6 @@
 package lowered.androidx.core.view;
 
-/** androidx.core.view.WindowInsetsCompat */
+/** WindowInsetsCompat.java (androidx.core.view.WindowInsetsCompat) */
 public final class WindowInsetsCompat {
     /** Landroidx/core/view/WindowInsetsCompat; */
     public static Object CONSUMED;

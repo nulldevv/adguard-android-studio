@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.badge;
 
-/** com.google.android.material.badge.BadgeDrawable */
+/** BadgeDrawable.java (com.google.android.material.badge.BadgeDrawable) */
 public final class BadgeDrawable {
     public static final int BADGE_RADIUS_NOT_SPECIFIED = -1;
     public static final int BOTTOM_END = 8388693;

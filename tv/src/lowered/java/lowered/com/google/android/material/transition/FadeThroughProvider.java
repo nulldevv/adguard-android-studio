@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.transition;
 
-/** com.google.android.material.transition.FadeThroughProvider */
+/** FadeThroughProvider.java (com.google.android.material.transition.FadeThroughProvider) */
 public final class FadeThroughProvider {
     public static final float FADE_THROUGH_THRESHOLD = 0x1.6666660000000p-2f;
     public float progressThreshold;

@@ -1608,14 +1608,14 @@ public final class Logger {
     public static void log$2(Object self, Object arg1) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o7 = null;
         int i0 = 0;
-        o0 = ((api.p9.c) arg1).getLevel();
-        i0 = ((api.p9.b) o0).toInt();
+        o0 = ((api.p9.LoggingEvent) arg1).getLevel();
+        i0 = ((api.p9.Level) o0).toInt();
         o4 = api.ch.qos.logback.classic.Level.fromLocationAwareLoggerInteger(i0);
         o2 = api.ch.qos.logback.classic.Logger.FQCN;
-        o3 = ((api.p9.c) arg1).getMarker();
-        o5 = ((api.p9.c) arg1).getMessage();
-        o6 = ((api.p9.c) arg1).getArgumentArray();
-        o7 = ((api.p9.c) arg1).getThrowable();
+        o3 = ((api.p9.LoggingEvent) arg1).getMarker();
+        o5 = ((api.p9.LoggingEvent) arg1).getMessage();
+        o6 = ((api.p9.LoggingEvent) arg1).getArgumentArray();
+        o7 = ((api.p9.LoggingEvent) arg1).getThrowable();
         o1 = self;
         ((api.ch.qos.logback.classic.Logger) o1).filterAndLog_0_Or3Plus(o2, o3, o4, o5, o6, o7);
         return;
@@ -1625,7 +1625,7 @@ public final class Logger {
     public static Object readResolve(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.ch.qos.logback.classic.Logger) self).getName();
-        o0 = api.o9.d.j(o0);
+        o0 = api.o9.LoggerFactory.j(o0);
         return o0;
     }
 

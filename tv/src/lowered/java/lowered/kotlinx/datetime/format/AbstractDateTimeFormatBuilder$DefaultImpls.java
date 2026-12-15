@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.AbstractDateTimeFormatBuilder$DefaultImpls */
+/** DateTimeFormatBuilder.kt (kotlinx.datetime.format.AbstractDateTimeFormatBuilder$DefaultImpls) */
 public final class AbstractDateTimeFormatBuilder$DefaultImpls {
 
     /** appendAlternativeParsingImpl(Lkotlinx/datetime/format/AbstractDateTimeFormatBuilder;[Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)V */
@@ -12,9 +12,9 @@ public final class AbstractDateTimeFormatBuilder$DefaultImpls {
             switch (block) {
                 case 0:
                     o0 = "otherFormats";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "mainFormat";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     i1 = java.lang.reflect.Array.getLength(arg2);
                     ((api.java.util.ArrayList) o0).$init(i1);
@@ -50,13 +50,13 @@ public final class AbstractDateTimeFormatBuilder$DefaultImpls {
     public static void appendOptionalImpl(Object arg1, Object arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = "onZero";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         o0 = "format";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
         o0 = ((api.kotlinx.datetime.format.AbstractDateTimeFormatBuilder) arg1).getActualBuilder();
         arg1 = ((api.kotlinx.datetime.format.AbstractDateTimeFormatBuilder) arg1).createEmpty();
         ((api.kotlin.jvm.functions.Function1) arg3).invoke(arg1);
-        arg3 = api.m6.E.a;
+        arg3 = api.m6.Unit.a;
         arg1 = ((api.kotlinx.datetime.format.AbstractDateTimeFormatBuilder) arg1).getActualBuilder();
         arg1 = ((api.kotlinx.datetime.internal.format.AppendableFormatStructure) arg1).build();
         arg3 = api.kotlinx.datetime.internal.format.OptionalFormatStructure.$allocate();
@@ -80,7 +80,7 @@ public final class AbstractDateTimeFormatBuilder$DefaultImpls {
     public static void chars(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
         arg1 = ((api.kotlinx.datetime.format.AbstractDateTimeFormatBuilder) arg1).getActualBuilder();
         o0 = api.kotlinx.datetime.internal.format.ConstantFormatStructure.$allocate();
         ((api.kotlinx.datetime.internal.format.ConstantFormatStructure) o0).$init(arg2);

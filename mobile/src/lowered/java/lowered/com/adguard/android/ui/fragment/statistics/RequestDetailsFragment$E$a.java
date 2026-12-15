@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.statistics;
 
-/** com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$E$a */
+/** RequestDetailsFragment.kt (com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$E$a) */
 public final class RequestDetailsFragment$E$a {
     /** Lcom/adguard/android/ui/fragment/statistics/RequestDetailsFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class RequestDetailsFragment$E$a {
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$E$a) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class RequestDetailsFragment$E$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.statistics.RequestDetailsFragment$E$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -36,7 +36,7 @@ public final class RequestDetailsFragment$E$a {
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     o0 = "progress";
-                    api.kotlin.jvm.internal.p.x(o0);
+                    api.kotlin.jvm.internal.Intrinsics.x(o0);
                     i0 = 0;
                     o0 = null;
                 case 2:

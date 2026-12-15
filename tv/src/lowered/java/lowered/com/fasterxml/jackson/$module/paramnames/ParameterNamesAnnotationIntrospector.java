@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.paramnames;
 
-/** com.fasterxml.jackson.module.paramnames.ParameterNamesAnnotationIntrospector */
+/** ParameterNamesAnnotationIntrospector.java (com.fasterxml.jackson.module.paramnames.ParameterNamesAnnotationIntrospector) */
 public final class ParameterNamesAnnotationIntrospector {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/annotation/JsonCreator$Mode; */

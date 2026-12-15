@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.cfg;
 
-/** com.fasterxml.jackson.databind.cfg.MapperBuilder */
+/** MapperBuilder.java (com.fasterxml.jackson.databind.cfg.MapperBuilder) */
 public final class MapperBuilder {
     /** Lcom/fasterxml/jackson/databind/ObjectMapper; */
     public Object _mapper;

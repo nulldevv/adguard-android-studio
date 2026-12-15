@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ActionBarContextView */
+/** ActionBarContextView.java (androidx.appcompat.widget.ActionBarContextView) */
 public final class ActionBarContextView {
     /** Landroid/view/View; */
     public Object mClose;

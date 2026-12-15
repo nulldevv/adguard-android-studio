@@ -1,12 +1,12 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavDeepLink$MimeType */
+/** NavDeepLink.kt (androidx.navigation.NavDeepLink$MimeType) */
 public final class NavDeepLink$MimeType {
     public String subType;
     public String type;
 
     /** <init>(Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object mimeType) throws Throwable {
         Object o0 = null, o1 = null, o3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -14,20 +14,20 @@ public final class NavDeepLink$MimeType {
             switch (block) {
                 case 0:
                     o0 = "mimeType";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(mimeType, o0);
                     ((api.java.lang.Object) self).$init();
-                    o0 = api.N8.k.$allocate();
+                    o0 = api.N8.Regex$k.$allocate();
                     o1 = "/";
-                    ((api.N8.k) o0).$init(o1);
+                    ((api.N8.Regex$k) o0).$init(o1);
                     i1 = 0;
                     o1 = null;
-                    arg1 = ((api.N8.k) o0).i(arg1, i1);
-                    i0 = ((api.java.util.List) arg1).isEmpty();
+                    mimeType = ((api.N8.Regex$k) o0).i(mimeType, i1);
+                    i0 = ((api.java.util.List) mimeType).isEmpty();
                     i2 = 1;
                     if (i0 != 0) { block = 6; continue; }
                 case 1:
-                    i0 = ((api.java.util.List) arg1).size();
-                    o0 = ((api.java.util.List) arg1).listIterator(i0);
+                    i0 = ((api.java.util.List) mimeType).size();
+                    o0 = ((api.java.util.List) mimeType).listIterator(i0);
                 case 2:
                     i3 = ((api.java.util.ListIterator) o0).hasPrevious();
                     if (i3 == 0) { block = 6; continue; }
@@ -41,24 +41,24 @@ public final class NavDeepLink$MimeType {
                 case 5:
                     i0 = ((api.java.util.ListIterator) o0).nextIndex();
                     i0 = i0 + i2;
-                    arg1 = api.f7.q.U0(arg1, i0);
+                    mimeType = api.f7.q.U0(mimeType, i0);
                     block = 7; continue;
                 case 6:
-                    arg1 = api.f7.q.m();
+                    mimeType = api.f7.q.m();
                 case 7:
-                    o0 = ((api.java.util.List) arg1).get(i1);
+                    o0 = ((api.java.util.List) mimeType).get(i1);
                     o0 = bridge.Runtime.cast(o0, api.java.lang.String.class);
                     ((api.androidx.navigation.NavDeepLink$MimeType) self).type = o0;
-                    arg1 = ((api.java.util.List) arg1).get(i2);
-                    arg1 = bridge.Runtime.cast(arg1, api.java.lang.String.class);
-                    ((api.androidx.navigation.NavDeepLink$MimeType) self).subType = arg1;
+                    mimeType = ((api.java.util.List) mimeType).get(i2);
+                    mimeType = bridge.Runtime.cast(mimeType, api.java.lang.String.class);
+                    ((api.androidx.navigation.NavDeepLink$MimeType) self).subType = mimeType;
                     return;
             }
         }
     }
 
     /** compareTo(Landroidx/navigation/NavDeepLink$MimeType;)I */
-    public static int compareTo(Object self, Object arg1) throws Throwable {
+    public static int compareTo(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -66,10 +66,10 @@ public final class NavDeepLink$MimeType {
             switch (block) {
                 case 0:
                     o0 = "other";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(other, o0);
                     o0 = ((api.androidx.navigation.NavDeepLink$MimeType) self).type;
-                    o1 = ((api.androidx.navigation.NavDeepLink$MimeType) arg1).type;
-                    i0 = api.kotlin.jvm.internal.p.b(o0, o1);
+                    o1 = ((api.androidx.navigation.NavDeepLink$MimeType) other).type;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.b(o0, o1);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     i0 = 2;
@@ -79,8 +79,8 @@ public final class NavDeepLink$MimeType {
                     o0 = null;
                 case 3:
                     o1 = ((api.androidx.navigation.NavDeepLink$MimeType) self).subType;
-                    arg1 = ((api.androidx.navigation.NavDeepLink$MimeType) arg1).subType;
-                    iA1 = api.kotlin.jvm.internal.p.b(o1, arg1);
+                    other = ((api.androidx.navigation.NavDeepLink$MimeType) other).subType;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.b(o1, other);
                     if (iA1 == 0) { block = 5; continue; }
                 case 4:
                     i0 = i0 + 1;
@@ -116,7 +116,7 @@ public final class NavDeepLink$MimeType {
     public static void setSubType(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.navigation.NavDeepLink$MimeType) self).subType = arg1;
         return;
     }
@@ -125,7 +125,7 @@ public final class NavDeepLink$MimeType {
     public static void setType(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "<set-?>";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         ((api.androidx.navigation.NavDeepLink$MimeType) self).type = arg1;
         return;
     }

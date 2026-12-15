@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.bottomsheet;
 
-/** com.google.android.material.bottomsheet.BottomSheetDragHandleView */
+/** BottomSheetDragHandleView.java (com.google.android.material.bottomsheet.BottomSheetDragHandleView) */
 public final class BottomSheetDragHandleView {
     public static int DEF_STYLE_RES;
     /** Landroid/view/accessibility/AccessibilityManager; */

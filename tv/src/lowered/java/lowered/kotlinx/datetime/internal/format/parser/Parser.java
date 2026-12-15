@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.internal.format.parser;
 
-/** kotlinx.datetime.internal.format.parser.Parser */
+/** Parser.kt (kotlinx.datetime.internal.format.parser.Parser) */
 public final class Parser {
     /** Lkotlinx/datetime/internal/format/parser/ParserStructure; */
     public Object commands;
@@ -21,11 +21,11 @@ public final class Parser {
     }
 
     /** constructor-impl(Lkotlinx/datetime/internal/format/parser/ParserStructure;)Lkotlinx/datetime/internal/format/parser/ParserStructure; */
-    public static Object constructor$u002dimpl(Object arg1) throws Throwable {
+    public static Object constructor$u002dimpl(Object commands) throws Throwable {
         Object o0 = null;
         o0 = "commands";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        return arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(commands, o0);
+        return commands;
     }
 
     /** equals-impl(Lkotlinx/datetime/internal/format/parser/ParserStructure;Ljava/lang/Object;)Z */
@@ -45,7 +45,7 @@ public final class Parser {
                 case 2:
                     arg2 = bridge.Runtime.cast(arg2, api.kotlinx.datetime.internal.format.parser.Parser.class);
                     arg2 = ((api.kotlinx.datetime.internal.format.parser.Parser) arg2).unbox$u002dimpl();
-                    iA0 = api.kotlin.jvm.internal.p.a(arg1, arg2);
+                    iA0 = api.kotlin.jvm.internal.Intrinsics.a(arg1, arg2);
                     if (iA0 != 0) { block = 4; continue; }
                 case 3:
                     return i1;
@@ -59,7 +59,7 @@ public final class Parser {
     /** equals-impl0(Lkotlinx/datetime/internal/format/parser/ParserStructure;Lkotlinx/datetime/internal/format/parser/ParserStructure;)Z */
     public static int equals$u002dimpl0(Object arg1, Object arg2) throws Throwable {
         int iA0 = 0;
-        iA0 = api.kotlin.jvm.internal.p.a(arg1, arg2);
+        iA0 = api.kotlin.jvm.internal.Intrinsics.a(arg1, arg2);
         return iA0;
     }
 
@@ -71,7 +71,7 @@ public final class Parser {
     }
 
     /** match-impl(Lkotlinx/datetime/internal/format/parser/ParserStructure;Ljava/lang/CharSequence;Lkotlinx/datetime/internal/format/parser/Copyable;I)Lkotlinx/datetime/internal/format/parser/Copyable; */
-    public static Object match$u002dimpl(Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+    public static Object match(Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, oA3 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, iA0 = 0, iA1 = 0, iA2 = 0;
         int block = 0;
@@ -79,9 +79,9 @@ public final class Parser {
             switch (block) {
                 case 0:
                     o0 = "input";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "initialContainer";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = api.java.util.ArrayList.$allocate();
                     ((api.java.util.ArrayList) o0).$init();
                     o1 = api.kotlinx.datetime.internal.format.parser.Parser$ParserState.$allocate();
@@ -121,7 +121,7 @@ public final class Parser {
                     o4 = ((api.kotlinx.datetime.internal.format.parser.ParserStructure) arg3).getOperations();
                     o4 = ((api.java.util.List) o4).get(i3);
                     o4 = bridge.Runtime.cast(o4, api.kotlinx.datetime.internal.format.parser.ParserOperation.class);
-                    o1 = ((api.kotlinx.datetime.internal.format.parser.ParserOperation) o4).consume$u002dFANa98k(oA3, arg2, i1);
+                    o1 = ((api.kotlinx.datetime.internal.format.parser.ParserOperation) o4).consume(oA3, arg2, i1);
                     i4 = (o1 instanceof api.java.lang.Integer ? 1 : 0);
                     if (i4 == 0) { block = 9; continue; }
                 case 8:
@@ -198,14 +198,14 @@ public final class Parser {
                     arg4 = 0;
                     oA3 = null;
                 case 2:
-                    arg1 = api.kotlinx.datetime.internal.format.parser.Parser.match$u002dimpl(arg1, arg2, arg3, arg4);
+                    arg1 = api.kotlinx.datetime.internal.format.parser.Parser.match(arg1, arg2, arg3, arg4);
                     return arg1;
             }
         }
     }
 
     /** matchOrNull-impl(Lkotlinx/datetime/internal/format/parser/ParserStructure;Ljava/lang/CharSequence;Lkotlinx/datetime/internal/format/parser/Copyable;I)Lkotlinx/datetime/internal/format/parser/Copyable; */
-    public static Object matchOrNull$u002dimpl(Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
+    public static Object matchOrNull(Object arg1, Object arg2, Object arg3, int arg4) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, oA3 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0, iA0 = 0, iA2 = 0;
         int block = 0;
@@ -213,9 +213,9 @@ public final class Parser {
             switch (block) {
                 case 0:
                     o0 = "input";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "initialContainer";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = api.kotlinx.datetime.internal.format.parser.Parser$ParserState.$allocate();
                     ((api.kotlinx.datetime.internal.format.parser.Parser$ParserState) o0).$init(arg3, arg1, arg4);
                     arg1 = new api.kotlinx.datetime.internal.format.parser.Parser$ParserState[] {(api.kotlinx.datetime.internal.format.parser.Parser$ParserState) o0};
@@ -245,7 +245,7 @@ public final class Parser {
                     o3 = ((api.kotlinx.datetime.internal.format.parser.ParserStructure) arg3).getOperations();
                     o3 = ((api.java.util.List) o3).get(i2);
                     o3 = bridge.Runtime.cast(o3, api.kotlinx.datetime.internal.format.parser.ParserOperation.class);
-                    o0 = ((api.kotlinx.datetime.internal.format.parser.ParserOperation) o3).consume$u002dFANa98k(oA3, arg2, i0);
+                    o0 = ((api.kotlinx.datetime.internal.format.parser.ParserOperation) o3).consume(oA3, arg2, i0);
                     i3 = (o0 instanceof api.java.lang.Integer ? 1 : 0);
                     if (i3 == 0) { block = 7; continue; }
                 case 6:
@@ -319,14 +319,14 @@ public final class Parser {
                     arg4 = 0;
                     oA3 = null;
                 case 2:
-                    arg1 = api.kotlinx.datetime.internal.format.parser.Parser.matchOrNull$u002dimpl(arg1, arg2, arg3, arg4);
+                    arg1 = api.kotlinx.datetime.internal.format.parser.Parser.matchOrNull(arg1, arg2, arg3, arg4);
                     return arg1;
             }
         }
     }
 
     /** parse-impl(Lkotlinx/datetime/internal/format/parser/ParserStructure;Ljava/lang/CharSequence;ILkotlinx/datetime/internal/format/parser/Copyable;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;)V */
-    public static void parse$u002dimpl(Object arg1, Object arg2, int arg3, Object arg4, int arg5, Object arg6, Object arg7) throws Throwable {
+    public static void parse(Object arg1, Object arg2, int arg3, Object arg4, int arg5, Object arg6, Object arg7) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, oA2 = null;
         int i0 = 0, i1 = 0, i2 = 0, i3 = 0;
         int block = 0;
@@ -360,7 +360,7 @@ public final class Parser {
                     o3 = ((api.kotlinx.datetime.internal.format.parser.ParserStructure) oA2).getOperations();
                     o3 = ((api.java.util.List) o3).get(i2);
                     o3 = bridge.Runtime.cast(o3, api.kotlinx.datetime.internal.format.parser.ParserOperation.class);
-                    o0 = ((api.kotlinx.datetime.internal.format.parser.ParserOperation) o3).consume$u002dFANa98k(arg4, arg2, i0);
+                    o0 = ((api.kotlinx.datetime.internal.format.parser.ParserOperation) o3).consume(arg4, arg2, i0);
                     i3 = (o0 instanceof api.java.lang.Integer ? 1 : 0);
                     if (i3 == 0) { block = 7; continue; }
                 case 6:

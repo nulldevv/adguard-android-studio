@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.Transition */
+/** Transition.java (androidx.transition.Transition) */
 public abstract class Transition {
     public static final boolean DBG = false;
     /** [I */

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.util;
 
-/** com.fasterxml.jackson.databind.util.PrimitiveArrayBuilder */
+/** PrimitiveArrayBuilder.java (com.fasterxml.jackson.databind.util.PrimitiveArrayBuilder) */
 public abstract class PrimitiveArrayBuilder {
     public static final int INITIAL_CHUNK_SIZE = 12;
     public static final int MAX_CHUNK_SIZE = 262144;

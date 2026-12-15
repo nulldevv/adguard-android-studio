@@ -1,6 +1,6 @@
 package lowered.w8;
 
-/** w8.k */
+/** context.kt (w8.k) */
 public final class k {
     /** Lz8/n; */
     public Object a;
@@ -66,50 +66,50 @@ public final class k {
         o15 = arg15;
         o0 = arg16;
         o0 = "storageManager";
-        api.kotlin.jvm.internal.p.g(o1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o1, o0);
         o0 = "moduleDescriptor";
-        api.kotlin.jvm.internal.p.g(o2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o2, o0);
         o0 = "configuration";
-        api.kotlin.jvm.internal.p.g(o3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o3, o0);
         o0 = "classDataFinder";
-        api.kotlin.jvm.internal.p.g(o4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o4, o0);
         o0 = "annotationAndConstantLoader";
-        api.kotlin.jvm.internal.p.g(o5, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o5, o0);
         o0 = "packageFragmentProvider";
-        api.kotlin.jvm.internal.p.g(o6, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o6, o0);
         o0 = "localClassifierTypeSettings";
-        api.kotlin.jvm.internal.p.g(o7, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o0);
         o0 = "errorReporter";
-        api.kotlin.jvm.internal.p.g(o8, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o8, o0);
         o0 = "lookupTracker";
-        api.kotlin.jvm.internal.p.g(o9, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o9, o0);
         o0 = "flexibleTypeDeserializer";
-        api.kotlin.jvm.internal.p.g(o10, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o10, o0);
         o0 = "fictitiousClassDescriptorFactories";
-        api.kotlin.jvm.internal.p.g(o11, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o11, o0);
         o0 = "notFoundClasses";
-        api.kotlin.jvm.internal.p.g(o12, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o12, o0);
         o0 = "contractDeserializer";
-        api.kotlin.jvm.internal.p.g(o13, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o13, o0);
         o0 = "additionalClassPartsProvider";
-        api.kotlin.jvm.internal.p.g(o14, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o14, o0);
         o0 = "platformDependentDeclarationFilter";
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "extensionRegistryLite";
         o15 = arg16;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "kotlinTypeChecker";
         o15 = arg17;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "samConversionResolver";
         o15 = arg18;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "typeAttributeTranslators";
         o15 = arg19;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         o0 = "enumEntriesDeserializationSupport";
         o15 = arg20;
-        api.kotlin.jvm.internal.p.g(o15, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o15, o0);
         ((api.java.lang.Object) self).$init();
         o0 = self;
         o15 = arg16;
@@ -138,8 +138,8 @@ public final class k {
         o2 = arg20;
         ((api.w8.k) o0).s = o1;
         ((api.w8.k) o0).t = o2;
-        o1 = api.w8.i.$allocate();
-        ((api.w8.i) o1).$init(o0);
+        o1 = api.w8.ClassDeserializer.$allocate();
+        ((api.w8.ClassDeserializer) o1).$init(o0);
         ((api.w8.k) o0).u = o1;
         return;
     }
@@ -156,7 +156,7 @@ public final class k {
                     i1 = i0 & 8192;
                     if (i1 == 0) { block = 2; continue; }
                 case 1:
-                    o1 = api.L7.a$a.a;
+                    o1 = api.L7.AdditionalClassPartsProvider$a.a;
                     o16 = o1;
                     block = 3; continue;
                 case 2:
@@ -165,7 +165,7 @@ public final class k {
                     i1 = i0 & 16384;
                     if (i1 == 0) { block = 5; continue; }
                 case 4:
-                    o1 = api.L7.c$a.a;
+                    o1 = api.L7.PlatformDependentDeclarationFilter$a.a;
                     o17 = o1;
                     block = 6; continue;
                 case 5:
@@ -175,8 +175,8 @@ public final class k {
                     i1 = i1 & i0;
                     if (i1 == 0) { block = 8; continue; }
                 case 7:
-                    o1 = api.B8.l.b;
-                    o1 = ((api.B8.l$a) o1).a();
+                    o1 = api.B8.NewKotlinTypeChecker$l.b;
+                    o1 = ((api.B8.NewKotlinTypeChecker$a) o1).a();
                     o19 = o1;
                     block = 9; continue;
                 case 8:
@@ -186,7 +186,7 @@ public final class k {
                     i1 = i1 & i0;
                     if (i1 == 0) { block = 11; continue; }
                 case 10:
-                    o1 = api.A8.o.a;
+                    o1 = api.A8.TypeAttributeTranslator$o.a;
                     o1 = api.f7.q.e(o1);
                     o21 = o1;
                     block = 12; continue;
@@ -197,7 +197,7 @@ public final class k {
                     i0 = i0 & i1;
                     if (i0 == 0) { block = 14; continue; }
                 case 13:
-                    o0 = api.w8.q$a.a;
+                    o0 = api.w8.EnumEntriesDeserializationSupport$a.a;
                     o22 = o0;
                     block = 15; continue;
                 case 14:
@@ -231,19 +231,19 @@ public final class k {
         int i9 = 0;
         o0 = "descriptor";
         o4 = arg1;
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = "nameResolver";
         o3 = arg2;
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, o0);
         o0 = "typeTable";
         o5 = arg3;
-        api.kotlin.jvm.internal.p.g(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, o0);
         o0 = "versionRequirementTable";
         o6 = arg4;
-        api.kotlin.jvm.internal.p.g(arg4, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg4, o0);
         o0 = "metadataVersion";
         o7 = arg5;
-        api.kotlin.jvm.internal.p.g(o7, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(o7, o0);
         o0 = api.w8.m.$allocate();
         i9 = 0;
         o9 = null;
@@ -260,12 +260,12 @@ public final class k {
         Object o0 = null, o1 = null;
         int i1 = 0, i2 = 0;
         o0 = "classId";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = ((api.w8.k) self).u;
         i1 = 0;
         o1 = null;
         i2 = 2;
-        arg1 = api.w8.i.e(o0, arg1, o1, i2, o1);
+        arg1 = api.w8.ClassDeserializer.e(o0, arg1, o1, i2, o1);
         return arg1;
     }
 

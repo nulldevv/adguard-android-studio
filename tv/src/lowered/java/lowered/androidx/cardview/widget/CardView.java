@@ -1,6 +1,6 @@
 package lowered.androidx.cardview.widget;
 
-/** androidx.cardview.widget.CardView */
+/** CardView.java (androidx.cardview.widget.CardView) */
 public final class CardView {
     /** [I */
     public static int[] COLOR_BACKGROUND_ATTR;

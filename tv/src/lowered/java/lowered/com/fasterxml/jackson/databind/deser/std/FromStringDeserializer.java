@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.std;
 
-/** com.fasterxml.jackson.databind.deser.std.FromStringDeserializer */
+/** FromStringDeserializer.java (com.fasterxml.jackson.databind.deser.std.FromStringDeserializer) */
 public abstract class FromStringDeserializer {
 
     /** _deserialize(Ljava/lang/String;Lcom/fasterxml/jackson/databind/DeserializationContext;)Ljava/lang/Object; */

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.format;
 
-/** com.fasterxml.jackson.core.format.InputAccessor$Std */
+/** InputAccessor.java (com.fasterxml.jackson.core.format.InputAccessor$Std) */
 public final class InputAccessor$Std {
     /** [B */
     public byte[] _buffer;

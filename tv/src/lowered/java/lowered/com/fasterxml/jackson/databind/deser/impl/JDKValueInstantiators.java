@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.JDKValueInstantiators */
+/** JDKValueInstantiators.java (com.fasterxml.jackson.databind.deser.impl.JDKValueInstantiators) */
 public final class JDKValueInstantiators {
 
     /** <init>()V */

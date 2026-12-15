@@ -1,6 +1,6 @@
 package lowered.androidx.room.util;
 
-/** androidx.room.util.FtsTableInfo */
+/** FtsTableInfo.kt (androidx.room.util.FtsTableInfo) */
 public final class FtsTableInfo {
     /** Landroidx/room/util/FtsTableInfo$Companion; */
     public static Object Companion;
@@ -36,33 +36,33 @@ public final class FtsTableInfo {
     }
 
     /** <init>(Ljava/lang/String;Ljava/util/Set;Ljava/lang/String;)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize(Object self, Object name, Object columns, Object createSql) throws Throwable {
         Object o0 = null;
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(name, o0);
         o0 = "columns";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(columns, o0);
         o0 = "createSql";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(createSql, o0);
         o0 = api.androidx.room.util.FtsTableInfo.Companion;
-        arg3 = ((api.androidx.room.util.FtsTableInfo$Companion) o0).parseOptions(arg3);
-        ((api.androidx.room.util.FtsTableInfo) self).$init(arg1, arg2, arg3);
+        createSql = ((api.androidx.room.util.FtsTableInfo$Companion) o0).parseOptions(createSql);
+        ((api.androidx.room.util.FtsTableInfo) self).$init(name, columns, createSql);
         return;
     }
 
     /** <init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
+    public static void initialize$2(Object self, Object name, Object columns, Object options) throws Throwable {
         Object o0 = null;
         o0 = "name";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(name, o0);
         o0 = "columns";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(columns, o0);
         o0 = "options";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(options, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.room.util.FtsTableInfo) self).name = arg1;
-        ((api.androidx.room.util.FtsTableInfo) self).columns = arg2;
-        ((api.androidx.room.util.FtsTableInfo) self).options = arg3;
+        ((api.androidx.room.util.FtsTableInfo) self).name = name;
+        ((api.androidx.room.util.FtsTableInfo) self).columns = columns;
+        ((api.androidx.room.util.FtsTableInfo) self).options = options;
         return;
     }
 
@@ -90,19 +90,19 @@ public final class FtsTableInfo {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (self != arg1) { block = 2; continue; }
+                    if (self != other) { block = 2; continue; }
                 case 1:
                     iA1 = 1;
                     return iA1;
                 case 2:
-                    i0 = (arg1 instanceof api.androidx.room.util.FtsTableInfo ? 1 : 0);
+                    i0 = (other instanceof api.androidx.room.util.FtsTableInfo ? 1 : 0);
                     i1 = 0;
                     o1 = null;
                     if (i0 != 0) { block = 4; continue; }
@@ -110,23 +110,23 @@ public final class FtsTableInfo {
                     return i1;
                 case 4:
                     o0 = ((api.androidx.room.util.FtsTableInfo) self).name;
-                    arg1 = bridge.Runtime.cast(arg1, api.androidx.room.util.FtsTableInfo.class);
-                    o2 = ((api.androidx.room.util.FtsTableInfo) arg1).name;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o2);
+                    other = bridge.Runtime.cast(other, api.androidx.room.util.FtsTableInfo.class);
+                    o2 = ((api.androidx.room.util.FtsTableInfo) other).name;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o2);
                     if (i0 != 0) { block = 6; continue; }
                 case 5:
                     return i1;
                 case 6:
                     o0 = ((api.androidx.room.util.FtsTableInfo) self).columns;
-                    o2 = ((api.androidx.room.util.FtsTableInfo) arg1).columns;
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o2);
+                    o2 = ((api.androidx.room.util.FtsTableInfo) other).columns;
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o2);
                     if (i0 != 0) { block = 8; continue; }
                 case 7:
                     return i1;
                 case 8:
                     o0 = ((api.androidx.room.util.FtsTableInfo) self).options;
-                    arg1 = ((api.androidx.room.util.FtsTableInfo) arg1).options;
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = ((api.androidx.room.util.FtsTableInfo) other).options;
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     return iA1;
             }
         }

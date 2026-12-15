@@ -1,6 +1,6 @@
 package lowered.androidx.loader.content;
 
-/** androidx.loader.content.ModernAsyncTask$Status */
+/** ModernAsyncTask.java (androidx.loader.content.ModernAsyncTask$Status) */
 public final class ModernAsyncTask$Status {
     /** [Landroidx/loader/content/ModernAsyncTask$Status; */
     public static Object[] $VALUES;

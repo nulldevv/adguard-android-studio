@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.$module.kotlin;
 
-/** com.fasterxml.jackson.module.kotlin.KotlinModuleKt */
+/** KotlinModule.kt (com.fasterxml.jackson.module.kotlin.KotlinModuleKt) */
 public final class KotlinModuleKt {
     public static final String metadataFqName = "kotlin.Metadata";
 
@@ -18,10 +18,10 @@ public final class KotlinModuleKt {
             switch (block) {
                 case 0:
                     o0 = "$this$isKotlinClass";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.java.lang.Class) arg1).getDeclaredAnnotations();
                     o0 = "declaredAnnotations";
-                    api.kotlin.jvm.internal.p.e(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.e(arg1, o0);
                     i0 = java.lang.reflect.Array.getLength(arg1);
                     i1 = 0;
                     o1 = null;
@@ -30,11 +30,11 @@ public final class KotlinModuleKt {
                     if (i2 >= i0) { block = 5; continue; }
                 case 2:
                     o3 = ((Object[]) arg1)[i2];
-                    o3 = api.A6.a.a(o3);
-                    o3 = api.A6.a.b(o3);
+                    o3 = api.A6.JvmClassMapping.a(o3);
+                    o3 = api.A6.JvmClassMapping.b(o3);
                     o3 = ((api.java.lang.Class) o3).getName();
                     o4 = api.com.fasterxml.jackson.$module.kotlin.KotlinModuleKt.metadataFqName;
-                    i3 = api.kotlin.jvm.internal.p.a(o3, o4);
+                    i3 = api.kotlin.jvm.internal.Intrinsics.a(o3, o4);
                     if (i3 == 0) { block = 4; continue; }
                 case 3:
                     i1 = 1;

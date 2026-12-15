@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.util;
 
-/** com.fasterxml.jackson.core.util.VersionUtil */
+/** VersionUtil.java (com.fasterxml.jackson.core.util.VersionUtil) */
 public final class VersionUtil {
     /** Ljava/util/regex/Pattern; */
     public static Object V_SEP;

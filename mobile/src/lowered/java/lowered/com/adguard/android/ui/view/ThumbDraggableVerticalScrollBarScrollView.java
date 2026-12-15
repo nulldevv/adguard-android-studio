@@ -1,36 +1,36 @@
 package lowered.com.adguard.android.ui.view;
 
-/** com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView */
+/** ThumbDraggableVerticalScrollBarScrollView.kt (com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) */
 public final class ThumbDraggableVerticalScrollBarScrollView {
     /** Lcom/adguard/android/ui/view/ThumbDraggableVerticalScrollBarScrollView$a; */
     public static Object B;
-    public boolean A;
+    public boolean isFastScrollEnabled;
     /** Landroid/graphics/drawable/Drawable; */
-    public Object e;
+    public Object thumbNormal;
     /** Landroid/graphics/drawable/Drawable; */
-    public Object i;
+    public Object thumbPressed;
     /** Landroid/graphics/drawable/Drawable; */
-    public Object j;
-    public int k;
-    public int l;
-    public int m;
-    public int n;
+    public Object currentThumbDrawable;
+    public int thumbWidth;
+    public int thumbPadding;
+    public int touchThumbWidth;
+    public int thumbMinHeight;
     /** Landroid/graphics/Rect; */
-    public Object o;
+    public Object thumbBounds;
     /** Landroid/graphics/Rect; */
-    public Object p;
-    public boolean q;
-    public float r;
-    public float s;
-    public int t;
-    public float u;
-    public int v;
-    public int w;
-    public int x;
+    public Object touchBounds;
+    public boolean isDraggingThumb;
+    public float dragStartY;
+    public float dragStartFraction;
+    public int maxOverscroll;
+    public float currentFraction;
+    public int dragStartTop;
+    public int dragStartScrollY;
+    public int topOffset;
     /** [I */
-    public int[] y;
+    public int[] consumed;
     /** [I */
-    public int[] z;
+    public int[] offsetInWindow;
 
     /** <clinit>()V */
     public static void initializeClass() throws Throwable {
@@ -49,7 +49,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -63,7 +63,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null, o1 = null, oA3 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA2 = 0;
         Throwable caughtError = null;
@@ -72,19 +72,19 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.android.widget.ScrollView) self).$init(arg1, arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+                    ((api.android.widget.ScrollView) self).$init(context, attrs, defStyleAttr);
                     o0 = api.android.graphics.Rect.$allocate();
                     ((api.android.graphics.Rect) o0).$init();
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).o = o0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbBounds = o0;
                     o0 = api.android.graphics.Rect.$allocate();
                     ((api.android.graphics.Rect) o0).$init();
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).p = o0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).touchBounds = o0;
                     i0 = 2;
                     o1 = new int[i0];
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).y = o1;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).consumed = o1;
                     o0 = new int[i0];
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).z = o0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).offsetInWindow = o0;
                     i0 = 0;
                     o0 = null;
                     ((api.android.view.View) self).setVerticalScrollBarEnabled(i0);
@@ -92,57 +92,57 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                     ((api.android.view.View) self).setNestedScrollingEnabled(i0);
                     o0 = api.e.n.V4;
                     i1 = api.e.m.j;
-                    arg1 = ((api.android.content.Context) arg1).obtainStyledAttributes(arg2, o0, arg3, i1);
-                    arg2 = "obtainStyledAttributes(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, arg2);
+                    context = ((api.android.content.Context) context).obtainStyledAttributes(attrs, o0, defStyleAttr, i1);
+                    attrs = "obtainStyledAttributes(...)";
+                    api.kotlin.jvm.internal.Intrinsics.f(context, attrs);
                 case 1:
                     try {
                         iA2 = api.e.n.Y4;
-                        arg2 = ((api.android.content.res.TypedArray) arg1).getDrawable(iA2);
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).e = arg2;
-                        arg3 = api.e.n.a5;
-                        oA3 = ((api.android.content.res.TypedArray) arg1).getDrawable(arg3);
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).i = oA3;
-                        arg3 = api.e.n.c5;
+                        attrs = ((api.android.content.res.TypedArray) context).getDrawable(iA2);
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbNormal = attrs;
+                        defStyleAttr = api.e.n.a5;
+                        oA3 = ((api.android.content.res.TypedArray) context).getDrawable(defStyleAttr);
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbPressed = oA3;
+                        defStyleAttr = api.e.n.c5;
                         o0 = ((api.android.view.View) self).getResources();
                         i1 = api.e.d.c;
                         i0 = ((api.android.content.res.Resources) o0).getDimensionPixelSize(i1);
-                        arg3 = ((api.android.content.res.TypedArray) arg1).getDimensionPixelSize(arg3, i0);
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).k = arg3;
-                        arg3 = api.e.n.Z4;
+                        defStyleAttr = ((api.android.content.res.TypedArray) context).getDimensionPixelSize(defStyleAttr, i0);
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbWidth = defStyleAttr;
+                        defStyleAttr = api.e.n.Z4;
                         o0 = ((api.android.view.View) self).getResources();
                         i1 = api.e.d.c;
                         i0 = ((api.android.content.res.Resources) o0).getDimensionPixelSize(i1);
-                        arg3 = ((api.android.content.res.TypedArray) arg1).getDimensionPixelSize(arg3, i0);
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).l = arg3;
-                        arg3 = api.e.n.b5;
+                        defStyleAttr = ((api.android.content.res.TypedArray) context).getDimensionPixelSize(defStyleAttr, i0);
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbPadding = defStyleAttr;
+                        defStyleAttr = api.e.n.b5;
                         o0 = ((api.android.view.View) self).getResources();
                         i1 = api.e.d.a;
                         i0 = ((api.android.content.res.Resources) o0).getDimensionPixelSize(i1);
-                        arg3 = ((api.android.content.res.TypedArray) arg1).getDimensionPixelSize(arg3, i0);
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).m = arg3;
-                        arg3 = api.e.n.X4;
+                        defStyleAttr = ((api.android.content.res.TypedArray) context).getDimensionPixelSize(defStyleAttr, i0);
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).touchThumbWidth = defStyleAttr;
+                        defStyleAttr = api.e.n.X4;
                         o0 = ((api.android.view.View) self).getResources();
                         i1 = api.e.d.d;
                         i0 = ((api.android.content.res.Resources) o0).getDimensionPixelSize(i1);
-                        arg3 = ((api.android.content.res.TypedArray) arg1).getDimensionPixelSize(arg3, i0);
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).n = arg3;
-                        arg3 = api.e.n.W4;
+                        defStyleAttr = ((api.android.content.res.TypedArray) context).getDimensionPixelSize(defStyleAttr, i0);
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbMinHeight = defStyleAttr;
+                        defStyleAttr = api.e.n.W4;
                         o0 = ((api.android.view.View) self).getResources();
                         o0 = ((api.android.content.res.Resources) o0).getDisplayMetrics();
                         i0 = Float.floatToRawIntBits(((api.android.util.DisplayMetrics) o0).density);
                         i1 = 0x43960000;
                         i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) * Float.intBitsToFloat(i1));
                         i0 = api.v7.a.d(Float.intBitsToFloat(i0));
-                        arg3 = ((api.android.content.res.TypedArray) arg1).getDimensionPixelSize(arg3, i0);
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).t = arg3;
-                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).j = arg2;
+                        defStyleAttr = ((api.android.content.res.TypedArray) context).getDimensionPixelSize(defStyleAttr, i0);
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).maxOverscroll = defStyleAttr;
+                        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentThumbDrawable = attrs;
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
                     }
                 case 2:
-                    ((api.android.content.res.TypedArray) arg1).recycle();
+                    ((api.android.content.res.TypedArray) context).recycle();
                     iA1 = ((api.android.view.View) self).isLaidOut();
                     if (iA1 == 0) { block = 5; continue; }
                 case 3:
@@ -153,15 +153,15 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                     api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView.a(self, iA1);
                     block = 6; continue;
                 case 5:
-                    arg1 = api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$c.$allocate();
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$c) arg1).$init(self);
-                    ((api.android.view.View) self).addOnLayoutChangeListener(arg1);
+                    context = api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$c.$allocate();
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$c) context).$init(self);
+                    ((api.android.view.View) self).addOnLayoutChangeListener(context);
                 case 6:
                     return;
                 case 7:
-                    arg2 = caughtError;
-                    ((api.android.content.res.TypedArray) arg1).recycle();
-                    throw (Throwable) arg2;
+                    attrs = caughtError;
+                    ((api.android.content.res.TypedArray) context).recycle();
+                    throw (Throwable) attrs;
             }
         }
     }
@@ -192,7 +192,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
 
     /** a(Lcom/adguard/android/ui/view/ThumbDraggableVerticalScrollBarScrollView;I)V */
     public static void a(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) arg1).v = arg2;
+        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) arg1).dragStartTop = arg2;
         return;
     }
 
@@ -246,13 +246,13 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** b(FI)F */
-    public static float b(Object self, float arg1, int arg2) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static float b(Object self, float adjustedCurrentY, int trackHeight) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(adjustedCurrentY);
         int i0 = 0;
-        i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).r);
+        i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartY);
         bits1 = Float.floatToRawIntBits(Float.intBitsToFloat(bits1) - Float.intBitsToFloat(i0));
-        arg2 = Float.floatToRawIntBits((float) arg2);
-        bits1 = Float.floatToRawIntBits(Float.intBitsToFloat(bits1) / Float.intBitsToFloat(arg2));
+        trackHeight = Float.floatToRawIntBits((float) trackHeight);
+        bits1 = Float.floatToRawIntBits(Float.intBitsToFloat(bits1) / Float.intBitsToFloat(trackHeight));
         return Float.intBitsToFloat(bits1);
     }
 
@@ -264,7 +264,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u);
+                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentFraction);
                     i1 = 0;
                     o1 = null;
                     i2 = bridge.Runtime.cmpg(Float.intBitsToFloat(i0), Float.intBitsToFloat(i1));
@@ -276,11 +276,11 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                 case 2:
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) - Float.intBitsToFloat(i3));
                 case 3:
-                    i2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).t;
+                    i2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).maxOverscroll;
                     i2 = Float.floatToRawIntBits((float) i2);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) * Float.intBitsToFloat(i2));
                     i0 = api.v7.a.d(Float.intBitsToFloat(i0));
-                    i2 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u);
+                    i2 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentFraction);
                     i1 = bridge.Runtime.cmpg(Float.intBitsToFloat(i2), Float.intBitsToFloat(i1));
                     if (i1 >= 0) { block = 5; continue; }
                 case 4:
@@ -308,7 +308,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u);
+                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentFraction);
                     i1 = 0;
                     o1 = null;
                     i2 = 0x3f800000;
@@ -327,7 +327,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** dispatchDraw(Landroid/graphics/Canvas;)V */
-    public static void dispatchDraw(Object self, Object arg1) throws Throwable {
+    public static void dispatchDraw(Object self, Object canvas) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -335,33 +335,33 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
             switch (block) {
                 case 0:
                     o0 = "canvas";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.android.view.View) self).$parent$dispatchDraw(arg1);
+                    api.kotlin.jvm.internal.Intrinsics.g(canvas, o0);
+                    ((api.android.view.View) self).$parent$dispatchDraw(canvas);
                     i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).t();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    ((api.android.graphics.Canvas) arg1).save();
+                    ((api.android.graphics.Canvas) canvas).save();
                     i0 = ((api.android.view.View) self).getScrollY();
                     i0 = Float.floatToRawIntBits((float) i0);
                     i1 = 0;
                     o1 = null;
-                    ((api.android.graphics.Canvas) arg1).translate(Float.intBitsToFloat(i1), Float.intBitsToFloat(i0));
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).j;
+                    ((api.android.graphics.Canvas) canvas).translate(Float.intBitsToFloat(i1), Float.intBitsToFloat(i0));
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentThumbDrawable;
                     if (o0 != null) { block = 4; continue; }
                 case 3:
                     block = 5; continue;
                 case 4:
-                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).o;
+                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbBounds;
                     ((api.android.graphics.drawable.Drawable) o0).setBounds(o1);
                 case 5:
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).j;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentThumbDrawable;
                     if (o0 == null) { block = 7; continue; }
                 case 6:
-                    ((api.android.graphics.drawable.Drawable) o0).draw(arg1);
+                    ((api.android.graphics.drawable.Drawable) o0).draw(canvas);
                 case 7:
-                    ((api.android.graphics.Canvas) arg1).restore();
+                    ((api.android.graphics.Canvas) canvas).restore();
                     return;
             }
         }
@@ -375,18 +375,18 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).j;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentThumbDrawable;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     i0 = ((api.android.graphics.drawable.Drawable) o0).getIntrinsicWidth();
                     block = 3; continue;
                 case 2:
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).k;
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbWidth;
                 case 3:
                     i1 = 1;
                     i0 = api.z7.l.c(i0, i1);
-                    i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).k;
-                    o2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).i;
+                    i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbWidth;
+                    o2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbPressed;
                     if (o2 == null) { block = 5; continue; }
                 case 4:
                     i2 = ((api.android.graphics.drawable.Drawable) o2).getIntrinsicWidth();
@@ -404,49 +404,49 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** f(III)F */
-    public static float f(Object self, int arg1, int arg2, int arg3) throws Throwable {
+    public static float f(Object self, int range, int extent, int viewHeight) throws Throwable {
         Object oA1 = null;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 <= 0) { block = 2; continue; }
+                    if (range <= 0) { block = 2; continue; }
                 case 1:
-                    arg2 = Float.floatToRawIntBits((float) arg2);
-                    arg1 = Float.floatToRawIntBits((float) arg1);
-                    arg2 = Float.floatToRawIntBits(Float.intBitsToFloat(arg2) / Float.intBitsToFloat(arg1));
-                    arg1 = Float.floatToRawIntBits((float) arg3);
-                    arg2 = Float.floatToRawIntBits(Float.intBitsToFloat(arg2) * Float.intBitsToFloat(arg1));
-                    arg1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).n;
-                    arg1 = Float.floatToRawIntBits((float) arg1);
-                    arg1 = Float.floatToRawIntBits(api.z7.l.b(Float.intBitsToFloat(arg2), Float.intBitsToFloat(arg1)));
+                    extent = Float.floatToRawIntBits((float) extent);
+                    range = Float.floatToRawIntBits((float) range);
+                    extent = Float.floatToRawIntBits(Float.intBitsToFloat(extent) / Float.intBitsToFloat(range));
+                    range = Float.floatToRawIntBits((float) viewHeight);
+                    extent = Float.floatToRawIntBits(Float.intBitsToFloat(extent) * Float.intBitsToFloat(range));
+                    range = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbMinHeight;
+                    range = Float.floatToRawIntBits((float) range);
+                    range = Float.floatToRawIntBits(api.z7.l.b(Float.intBitsToFloat(extent), Float.intBitsToFloat(range)));
                     block = 3; continue;
                 case 2:
-                    arg1 = 0;
+                    range = 0;
                     oA1 = null;
                 case 3:
-                    return Float.intBitsToFloat(arg1);
+                    return Float.intBitsToFloat(range);
             }
         }
     }
 
     /** g(IF)F */
-    public static float g(Object self, int arg1, float arg2) throws Throwable {
-        int bits2 = Float.floatToRawIntBits(arg2);
+    public static float g(Object self, int viewHeight, float thumbHeight) throws Throwable {
+        int bits2 = Float.floatToRawIntBits(thumbHeight);
         Object o0 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    arg1 = Float.floatToRawIntBits((float) arg1);
-                    arg1 = Float.floatToRawIntBits(Float.intBitsToFloat(arg1) - Float.intBitsToFloat(bits2));
-                    bits2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).q;
+                    viewHeight = Float.floatToRawIntBits((float) viewHeight);
+                    viewHeight = Float.floatToRawIntBits(Float.intBitsToFloat(viewHeight) - Float.intBitsToFloat(bits2));
+                    bits2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isDraggingThumb;
                     i0 = 0;
                     o0 = null;
                     if (bits2 == 0) { block = 2; continue; }
                 case 1:
-                    bits2 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u);
+                    bits2 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentFraction);
                     i1 = 0x3f800000;
                     bits2 = Float.floatToRawIntBits(api.z7.l.i(Float.intBitsToFloat(bits2), Float.intBitsToFloat(i0), Float.intBitsToFloat(i1)));
                     block = 3; continue;
@@ -455,9 +455,9 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                 case 3:
                     i1 = ((api.android.view.View) self).getPaddingTop();
                     i1 = Float.floatToRawIntBits((float) i1);
-                    arg1 = Float.floatToRawIntBits(Float.intBitsToFloat(arg1) * Float.intBitsToFloat(bits2));
-                    arg1 = Float.floatToRawIntBits(api.z7.l.b(Float.intBitsToFloat(arg1), Float.intBitsToFloat(i0)));
-                    i1 = Float.floatToRawIntBits(Float.intBitsToFloat(i1) + Float.intBitsToFloat(arg1));
+                    viewHeight = Float.floatToRawIntBits(Float.intBitsToFloat(viewHeight) * Float.intBitsToFloat(bits2));
+                    viewHeight = Float.floatToRawIntBits(api.z7.l.b(Float.intBitsToFloat(viewHeight), Float.intBitsToFloat(i0)));
+                    i1 = Float.floatToRawIntBits(Float.intBitsToFloat(i1) + Float.intBitsToFloat(viewHeight));
                     return Float.intBitsToFloat(i1);
             }
         }
@@ -481,25 +481,25 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                     i3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).getScrollableRange();
                     if (i3 <= 0) { block = 6; continue; }
                 case 3:
-                    i3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).A;
+                    i3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isFastScrollEnabled;
                     if (i3 != 0) { block = 5; continue; }
                 case 4:
                     block = 6; continue;
                 case 5:
                     i1 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).f(i1, i2, i0));
                     i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).g(i0, Float.intBitsToFloat(i1)));
-                    i2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).v;
+                    i2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartTop;
                     i3 = ((api.android.view.View) self).getTop();
                     i2 = i2 - i3;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).x = i2;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).topOffset = i2;
                     o2 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).e();
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).r(Float.intBitsToFloat(i0), Float.intBitsToFloat(i1), o2);
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).s(Float.intBitsToFloat(i0), Float.intBitsToFloat(i1), o2);
                     return;
                 case 6:
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).o;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbBounds;
                     ((api.android.graphics.Rect) o0).setEmpty();
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).p;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).touchBounds;
                     ((api.android.graphics.Rect) o0).setEmpty();
                     return;
             }
@@ -507,7 +507,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** i(I)V */
-    public static void i(Object self, int arg1) throws Throwable {
+    public static void i(Object self, int delta) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0, i2 = 0;
         int block = 0;
@@ -515,18 +515,18 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
             switch (block) {
                 case 0:
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).q();
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).y;
-                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).z;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).consumed;
+                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).offsetInWindow;
                     i2 = 0;
                     o2 = null;
-                    ((api.android.view.View) self).dispatchNestedPreScroll(i2, arg1, o0, o1);
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).y;
+                    ((api.android.view.View) self).dispatchNestedPreScroll(i2, delta, o0, o1);
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).consumed;
                     i1 = 1;
                     i0 = ((int[]) o0)[i1];
-                    arg1 = arg1 - i0;
-                    if (arg1 == 0) { block = 2; continue; }
+                    delta = delta - i0;
+                    if (delta == 0) { block = 2; continue; }
                 case 1:
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).l(arg1);
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).l(delta);
                 case 2:
                     return;
             }
@@ -534,8 +534,8 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** j(F)I */
-    public static int j(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static int j(Object self, float fraction) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(fraction);
         Object o1 = null;
         int i0 = 0, i1 = 0;
         i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).getScrollableRange();
@@ -549,15 +549,15 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** k(F)V */
-    public static void k(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void k(Object self, float currentY) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(currentY);
         Object o1 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).x;
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).topOffset;
                     i0 = Float.floatToRawIntBits((float) i0);
                     bits1 = Float.floatToRawIntBits(Float.intBitsToFloat(bits1) - Float.intBitsToFloat(i0));
                     i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).getUsableViewHeight();
@@ -568,7 +568,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                 case 2:
                     block = 8; continue;
                 case 3:
-                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).o;
+                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbBounds;
                     i1 = ((api.android.graphics.Rect) o1).height();
                     i0 = i0 - i1;
                     if (i0 > 0) { block = 5; continue; }
@@ -576,9 +576,9 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                     return;
                 case 5:
                     bits1 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).b(Float.intBitsToFloat(bits1), i0));
-                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).s);
+                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartFraction);
                     i0 = Float.floatToRawIntBits(Float.intBitsToFloat(i0) + Float.intBitsToFloat(bits1));
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u = Float.intBitsToFloat(i0);
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentFraction = Float.intBitsToFloat(i0);
                     bits1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).d();
                     if (bits1 == 0) { block = 7; continue; }
                 case 6:
@@ -592,23 +592,23 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** l(I)V */
-    public static void l(Object self, int arg1) throws Throwable {
+    public static void l(Object self, int unconsumedY) throws Throwable {
         Object o1 = null, o3 = null, o4 = null, o6 = null, o8 = null, oA1 = null;
         int i0 = 0, i1 = 0, i2 = 0, i4 = 0, i5 = 0, i6 = 0, i7 = 0;
         i0 = ((api.android.view.View) self).getScrollY();
         i1 = 0;
         o1 = null;
-        ((api.android.view.View) self).scrollBy(i1, arg1);
+        ((api.android.view.View) self).scrollBy(i1, unconsumedY);
         i2 = ((api.android.view.View) self).getScrollY();
         i5 = i2 - i0;
-        i7 = arg1 - i5;
-        oA1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).y;
+        i7 = unconsumedY - i5;
+        oA1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).consumed;
         ((int[]) oA1)[i1] = i1;
         i0 = 1;
         ((int[]) oA1)[i0] = i1;
         i6 = 0;
         o6 = null;
-        o8 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).z;
+        o8 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).offsetInWindow;
         i4 = 0;
         o4 = null;
         o3 = self;
@@ -626,12 +626,12 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                 case 0:
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).q = i0;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).x = i0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isDraggingThumb = i0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).topOffset = i0;
                     i1 = ((api.android.view.View) self).getTop();
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).v = i1;
-                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).e;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).j = o1;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartTop = i1;
+                    o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbNormal;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentThumbDrawable = o1;
                     ((api.android.view.View) self).stopNestedScroll();
                     o1 = ((api.android.view.View) self).getParent();
                     if (o1 == null) { block = 2; continue; }
@@ -646,23 +646,23 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** n(Landroid/view/MotionEvent;)Z */
-    public static int n(Object self, Object arg1) throws Throwable {
+    public static int n(Object self, Object ev) throws Throwable {
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).h();
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).p(arg1);
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).p(ev);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getY());
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u(Float.intBitsToFloat(iA1));
                     iA1 = 1;
                     return iA1;
                 case 2:
                     iA1 = 0;
-                    arg1 = null;
+                    ev = null;
                     return iA1;
             }
         }
@@ -676,7 +676,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u);
+                    i0 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentFraction);
                     i1 = 0;
                     o1 = null;
                     i1 = bridge.Runtime.cmpg(Float.intBitsToFloat(i0), Float.intBitsToFloat(i1));
@@ -700,7 +700,7 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** onInterceptTouchEvent(Landroid/view/MotionEvent;)Z */
-    public static int onInterceptTouchEvent(Object self, Object arg1) throws Throwable {
+    public static int onInterceptTouchEvent(Object self, Object ev) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
@@ -708,42 +708,42 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
             switch (block) {
                 case 0:
                     o0 = "ev";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).A;
+                    api.kotlin.jvm.internal.Intrinsics.g(ev, o0);
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isFastScrollEnabled;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
-                    iA1 = ((api.android.widget.ScrollView) self).$parent$onInterceptTouchEvent(arg1);
+                    iA1 = ((api.android.widget.ScrollView) self).$parent$onInterceptTouchEvent(ev);
                     return iA1;
                 case 2:
-                    i0 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    i0 = ((api.android.view.MotionEvent) ev).getActionMasked();
                     if (i0 != 0) { block = 5; continue; }
                 case 3:
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).n(arg1);
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).n(ev);
                     if (i0 == 0) { block = 5; continue; }
                 case 4:
                     iA1 = 1;
                     return iA1;
                 case 5:
-                    iA1 = ((api.android.widget.ScrollView) self).$parent$onInterceptTouchEvent(arg1);
+                    iA1 = ((api.android.widget.ScrollView) self).$parent$onInterceptTouchEvent(ev);
                     return iA1;
             }
         }
     }
 
     /** onLayout(ZIIII)V */
-    public static void onLayout(Object self, int arg1, int arg2, int arg3, int arg4, int arg5) throws Throwable {
+    public static void onLayout(Object self, int changed, int arg2, int arg3, int arg4, int arg5) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.widget.ScrollView) self).$parent$onLayout(arg1, arg2, arg3, arg4, arg5);
-                    arg1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).q;
-                    if (arg1 == 0) { block = 2; continue; }
+                    ((api.android.widget.ScrollView) self).$parent$onLayout(changed, arg2, arg3, arg4, arg5);
+                    changed = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isDraggingThumb;
+                    if (changed == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).v;
+                    changed = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartTop;
                     arg2 = ((api.android.view.View) self).getTop();
-                    arg1 = arg1 - arg2;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).x = arg1;
+                    changed = changed - arg2;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).topOffset = changed;
                 case 2:
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).h();
                     return;
@@ -752,13 +752,13 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** onScrollChanged(IIII)V */
-    public static void onScrollChanged(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
+    public static void onScrollChanged(Object self, int arg1, int arg2, int oldl, int oldt) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.android.view.View) self).$parent$onScrollChanged(arg1, arg2, arg3, arg4);
-                    arg1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).q;
+                    ((api.android.view.View) self).$parent$onScrollChanged(arg1, arg2, oldl, oldt);
+                    arg1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isDraggingThumb;
                     if (arg1 != 0) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).h();
@@ -770,14 +770,14 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** onSizeChanged(IIII)V */
-    public static void onSizeChanged(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
-        ((api.android.widget.ScrollView) self).$parent$onSizeChanged(arg1, arg2, arg3, arg4);
+    public static void onSizeChanged(Object self, int arg1, int arg2, int oldw, int oldh) throws Throwable {
+        ((api.android.widget.ScrollView) self).$parent$onSizeChanged(arg1, arg2, oldw, oldh);
         ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).h();
         return;
     }
 
     /** onTouchEvent(Landroid/view/MotionEvent;)Z */
-    public static int onTouchEvent(Object self, Object arg1) throws Throwable {
+    public static int onTouchEvent(Object self, Object ev) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA1 = 0;
         int block = 0;
@@ -785,16 +785,16 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
             switch (block) {
                 case 0:
                     o0 = "ev";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).A;
+                    api.kotlin.jvm.internal.Intrinsics.g(ev, o0);
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isFastScrollEnabled;
                     if (i0 == 0) { block = 9; continue; }
                 case 1:
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).q;
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isDraggingThumb;
                     if (i0 != 0) { block = 3; continue; }
                 case 2:
                     block = 9; continue;
                 case 3:
-                    i0 = ((api.android.view.MotionEvent) arg1).getActionMasked();
+                    i0 = ((api.android.view.MotionEvent) ev).getActionMasked();
                     i1 = 1;
                     if (i0 == i1) { block = 8; continue; }
                 case 4:
@@ -804,42 +804,42 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
                     i2 = 3;
                     if (i0 == i2) { block = 8; continue; }
                 case 6:
-                    iA1 = ((api.android.widget.ScrollView) self).$parent$onTouchEvent(arg1);
+                    iA1 = ((api.android.widget.ScrollView) self).$parent$onTouchEvent(ev);
                     return iA1;
                 case 7:
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) ev).getY());
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).k(Float.intBitsToFloat(iA1));
                     return i1;
                 case 8:
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).m();
                     return i1;
                 case 9:
-                    iA1 = ((api.android.widget.ScrollView) self).$parent$onTouchEvent(arg1);
+                    iA1 = ((api.android.widget.ScrollView) self).$parent$onTouchEvent(ev);
                     return iA1;
             }
         }
     }
 
     /** p(Landroid/view/MotionEvent;)Z */
-    public static int p(Object self, Object arg1) throws Throwable {
+    public static int p(Object self, Object event) throws Throwable {
         Object o0 = null;
         int i0 = 0, i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).p;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).touchBounds;
                     i0 = ((api.android.graphics.Rect) o0).isEmpty();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
                     iA1 = 0;
-                    arg1 = null;
+                    event = null;
                     return iA1;
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).p;
-                    i1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getX());
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).touchBounds;
+                    i1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getX());
                     i1 = (int) Float.intBitsToFloat(i1);
-                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) arg1).getY());
+                    iA1 = Float.floatToRawIntBits(((api.android.view.MotionEvent) event).getY());
                     iA1 = (int) Float.intBitsToFloat(iA1);
                     iA1 = ((api.android.graphics.Rect) o0).contains(i1, iA1);
                     return iA1;
@@ -851,32 +851,32 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     public static void q(Object self) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, i2 = 0;
-        o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).y;
+        o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).consumed;
         i1 = 0;
         o1 = null;
         ((int[]) o0)[i1] = i1;
         i2 = 1;
         ((int[]) o0)[i2] = i1;
-        o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).z;
+        o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).offsetInWindow;
         ((int[]) o0)[i1] = i1;
         ((int[]) o0)[i2] = i1;
         return;
     }
 
     /** r(FFLcom/adguard/android/ui/view/ThumbDraggableVerticalScrollBarScrollView$b;)V */
-    public static void r(Object self, float arg1, float arg2, Object arg3) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
-        int bits2 = Float.floatToRawIntBits(arg2);
+    public static void r(Object self, float thumbY, float thumbHeight, Object dimensions) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(thumbY);
+        int bits2 = Float.floatToRawIntBits(thumbHeight);
         Object o1 = null;
         int i0 = 0, i1 = 0, i2 = 0, iA3 = 0;
         i0 = ((api.android.view.View) self).getWidth();
-        i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$b) arg3).a();
+        i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$b) dimensions).a();
         i0 = i0 - i1;
-        i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).l;
+        i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbPadding;
         i0 = i0 - i1;
-        o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).o;
+        o1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbBounds;
         i2 = api.v7.a.d(Float.intBitsToFloat(bits1));
-        iA3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$b) arg3).a();
+        iA3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$b) dimensions).a();
         iA3 = iA3 + i0;
         bits1 = Float.floatToRawIntBits(Float.intBitsToFloat(bits1) + Float.intBitsToFloat(bits2));
         bits1 = api.v7.a.d(Float.intBitsToFloat(bits1));
@@ -885,27 +885,27 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** s(FFLcom/adguard/android/ui/view/ThumbDraggableVerticalScrollBarScrollView$b;)V */
-    public static void s(Object self, float arg1, float arg2, Object arg3) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
-        int bits2 = Float.floatToRawIntBits(arg2);
+    public static void s(Object self, float thumbY, float thumbHeight, Object dimensions) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(thumbY);
+        int bits2 = Float.floatToRawIntBits(thumbHeight);
         int i0 = 0, i1 = 0, i2 = 0, iA3 = 0;
         i0 = ((api.android.view.View) self).getWidth();
-        i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).m;
-        iA3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$b) arg3).b();
+        i1 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).touchThumbWidth;
+        iA3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView$b) dimensions).b();
         iA3 = api.java.lang.Math.max(i1, iA3);
         i0 = i0 - iA3;
-        arg3 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).p;
+        dimensions = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).touchBounds;
         i1 = api.v7.a.d(Float.intBitsToFloat(bits1));
         i2 = ((api.android.view.View) self).getWidth();
         bits1 = Float.floatToRawIntBits(Float.intBitsToFloat(bits1) + Float.intBitsToFloat(bits2));
         bits1 = api.v7.a.d(Float.intBitsToFloat(bits1));
-        ((api.android.graphics.Rect) arg3).set(i0, i1, i2, bits1);
+        ((api.android.graphics.Rect) dimensions).set(i0, i1, i2, bits1);
         return;
     }
 
     /** setFastScrollEnabled(Z)V */
-    public static void setFastScrollEnabled(Object self, int arg1) throws Throwable {
-        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).A = arg1;
+    public static void setIsFastScrollEnabled(Object self, int arg1) throws Throwable {
+        ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isFastScrollEnabled = arg1;
         ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).h();
         ((api.android.view.View) self).invalidate();
         return;
@@ -919,13 +919,13 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).A;
+                    i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isFastScrollEnabled;
                     if (i0 == 0) { block = 4; continue; }
                 case 1:
                     i0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).getScrollableRange();
                     if (i0 <= 0) { block = 4; continue; }
                 case 2:
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).o;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbBounds;
                     i0 = ((api.android.graphics.Rect) o0).height();
                     if (i0 <= 0) { block = 4; continue; }
                 case 3:
@@ -941,31 +941,31 @@ public final class ThumbDraggableVerticalScrollBarScrollView {
     }
 
     /** u(F)V */
-    public static void u(Object self, float arg1) throws Throwable {
-        int bits1 = Float.floatToRawIntBits(arg1);
+    public static void u(Object self, float touchY) throws Throwable {
+        int bits1 = Float.floatToRawIntBits(touchY);
         Object o0 = null;
         int i0 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).i;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).j = o0;
+                    o0 = ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).thumbPressed;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentThumbDrawable = o0;
                     ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).h();
                     ((api.android.view.View) self).invalidate();
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).r = Float.intBitsToFloat(bits1);
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartY = Float.intBitsToFloat(bits1);
                     bits1 = Float.floatToRawIntBits(((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).getScrollFraction());
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).s = Float.intBitsToFloat(bits1);
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).u = Float.intBitsToFloat(bits1);
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartFraction = Float.intBitsToFloat(bits1);
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).currentFraction = Float.intBitsToFloat(bits1);
                     bits1 = 1;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).q = bits1;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).isDraggingThumb = bits1;
                     i0 = ((api.android.view.View) self).getTop();
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).v = i0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartTop = i0;
                     i0 = ((api.android.view.View) self).getScrollY();
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).w = i0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).dragStartScrollY = i0;
                     i0 = 0;
                     o0 = null;
-                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).x = i0;
+                    ((api.com.adguard.android.ui.view.ThumbDraggableVerticalScrollBarScrollView) self).topOffset = i0;
                     i0 = 2;
                     ((api.android.view.View) self).startNestedScroll(i0);
                     o0 = ((api.android.view.View) self).getParent();

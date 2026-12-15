@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.constraints.trackers;
 
-/** androidx.work.impl.constraints.trackers.NetworkStateTracker24 */
+/** NetworkStateTracker.kt (androidx.work.impl.constraints.trackers.NetworkStateTracker24) */
 public final class NetworkStateTracker24 {
     /** Landroid/net/ConnectivityManager; */
     public Object connectivityManager;
@@ -8,23 +8,23 @@ public final class NetworkStateTracker24 {
     public Object networkCallback;
 
     /** <init>(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V */
-    public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void initialize(Object self, Object context, Object taskExecutor) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "taskExecutor";
-        api.kotlin.jvm.internal.p.f(arg2, o0);
-        ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).$init(arg1, arg2);
-        arg1 = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).getAppContext();
-        arg2 = "connectivity";
-        arg1 = ((api.android.content.Context) arg1).getSystemService(arg2);
-        arg2 = "null cannot be cast to non-null type android.net.ConnectivityManager";
-        api.kotlin.jvm.internal.p.d(arg1, arg2);
-        arg1 = bridge.Runtime.cast(arg1, api.android.net.ConnectivityManager.class);
-        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24) self).connectivityManager = arg1;
-        arg1 = api.androidx.work.impl.constraints.trackers.NetworkStateTracker24$networkCallback$1.$allocate();
-        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24$networkCallback$1) arg1).$init(self);
-        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24) self).networkCallback = arg1;
+        api.kotlin.jvm.internal.Intrinsics.f(taskExecutor, o0);
+        ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).$init(context, taskExecutor);
+        context = ((api.androidx.work.impl.constraints.trackers.ConstraintTracker) self).getAppContext();
+        taskExecutor = "connectivity";
+        context = ((api.android.content.Context) context).getSystemService(taskExecutor);
+        taskExecutor = "null cannot be cast to non-null type android.net.ConnectivityManager";
+        api.kotlin.jvm.internal.Intrinsics.d(context, taskExecutor);
+        context = bridge.Runtime.cast(context, api.android.net.ConnectivityManager.class);
+        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24) self).connectivityManager = context;
+        context = api.androidx.work.impl.constraints.trackers.NetworkStateTracker24$networkCallback$1.$allocate();
+        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24$networkCallback$1) context).$init(self);
+        ((api.androidx.work.impl.constraints.trackers.NetworkStateTracker24) self).networkCallback = context;
         return;
     }
 

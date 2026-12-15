@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.ButtonBarLayout */
+/** ButtonBarLayout.java (androidx.appcompat.widget.ButtonBarLayout) */
 public final class ButtonBarLayout {
     public static final int PEEK_BUTTON_DP = 16;
     public boolean mAllowStacking;

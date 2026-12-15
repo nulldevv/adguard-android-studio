@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.appbar;
 
-/** com.google.android.material.appbar.AppBarLayout$BaseBehavior */
+/** AppBarLayout.java (com.google.android.material.appbar.AppBarLayout$BaseBehavior) */
 public final class AppBarLayout$BaseBehavior {
     public static final double EXPAND_BY_KEY_EVENT_THRESHOLD_PERCENTAGE = 0x1.999999999999ap-4d;
     public static final int MAX_OFFSET_ANIMATION_DURATION = 600;

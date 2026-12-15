@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.format;
 
-/** kotlinx.datetime.format.IncompleteLocalDate */
+/** LocalDateFormat.kt (kotlinx.datetime.format.IncompleteLocalDate) */
 public final class IncompleteLocalDate {
     /** Ljava/lang/Integer; */
     public Object dayOfMonth;
@@ -36,13 +36,13 @@ public final class IncompleteLocalDate {
     }
 
     /** <init>(Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, Object arg3, Object arg4, Object arg5) throws Throwable {
+    public static void initialize$2(Object self, Object year, Object monthNumber, Object dayOfMonth, Object isoDayOfWeek, Object dayOfYear) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).year = arg1;
-        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).monthNumber = arg2;
-        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).dayOfMonth = arg3;
-        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).isoDayOfWeek = arg4;
-        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).dayOfYear = arg5;
+        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).year = year;
+        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).monthNumber = monthNumber;
+        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).dayOfMonth = dayOfMonth;
+        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).isoDayOfWeek = isoDayOfWeek;
+        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).dayOfYear = dayOfYear;
         return;
     }
 
@@ -115,7 +115,7 @@ public final class IncompleteLocalDate {
     }
 
     /** copy()Lkotlinx/datetime/format/IncompleteLocalDate; */
-    public static Object copy$2(Object self) throws Throwable {
+    public static Object copy2(Object self) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null;
         o6 = api.kotlinx.datetime.format.IncompleteLocalDate.$allocate();
         o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) self).getYear();
@@ -129,47 +129,47 @@ public final class IncompleteLocalDate {
     }
 
     /** equals(Ljava/lang/Object;)Z */
-    public static int $equals(Object self, Object arg1) throws Throwable {
+    public static int $equals(Object self, Object other) throws Throwable {
         Object o0 = null, o1 = null;
         int i0 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    i0 = (arg1 instanceof api.kotlinx.datetime.format.IncompleteLocalDate ? 1 : 0);
+                    i0 = (other instanceof api.kotlinx.datetime.format.IncompleteLocalDate ? 1 : 0);
                     if (i0 == 0) { block = 7; continue; }
                 case 1:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalDate) self).getYear();
-                    arg1 = bridge.Runtime.cast(arg1, api.kotlinx.datetime.format.IncompleteLocalDate.class);
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) arg1).getYear();
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    other = bridge.Runtime.cast(other, api.kotlinx.datetime.format.IncompleteLocalDate.class);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) other).getYear();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 7; continue; }
                 case 2:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalDate) self).getMonthNumber();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) arg1).getMonthNumber();
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) other).getMonthNumber();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 7; continue; }
                 case 3:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalDate) self).getDayOfMonth();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) arg1).getDayOfMonth();
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) other).getDayOfMonth();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 7; continue; }
                 case 4:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalDate) self).getIsoDayOfWeek();
-                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) arg1).getIsoDayOfWeek();
-                    i0 = api.kotlin.jvm.internal.p.a(o0, o1);
+                    o1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) other).getIsoDayOfWeek();
+                    i0 = api.kotlin.jvm.internal.Intrinsics.a(o0, o1);
                     if (i0 == 0) { block = 7; continue; }
                 case 5:
                     o0 = ((api.kotlinx.datetime.format.IncompleteLocalDate) self).getDayOfYear();
-                    arg1 = ((api.kotlinx.datetime.format.IncompleteLocalDate) arg1).getDayOfYear();
-                    iA1 = api.kotlin.jvm.internal.p.a(o0, arg1);
+                    other = ((api.kotlinx.datetime.format.IncompleteLocalDate) other).getDayOfYear();
+                    iA1 = api.kotlin.jvm.internal.Intrinsics.a(o0, other);
                     if (iA1 == 0) { block = 7; continue; }
                 case 6:
                     iA1 = 1;
                     block = 8; continue;
                 case 7:
                     iA1 = 0;
-                    arg1 = null;
+                    other = null;
                 case 8:
                     return iA1;
             }
@@ -273,27 +273,27 @@ public final class IncompleteLocalDate {
     }
 
     /** populateFrom(Lkotlinx/datetime/LocalDate;)V */
-    public static void populateFrom(Object self, Object arg1) throws Throwable {
+    public static void populateFrom(Object self, Object date) throws Throwable {
         Object o0 = null;
         int i0 = 0, iA1 = 0;
         o0 = "date";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
-        i0 = ((api.kotlinx.datetime.LocalDate) arg1).getYear();
+        api.kotlin.jvm.internal.Intrinsics.f(date, o0);
+        i0 = ((api.kotlinx.datetime.LocalDate) date).getYear();
         o0 = api.java.lang.Integer.valueOf(i0);
         ((api.kotlinx.datetime.format.IncompleteLocalDate) self).setYear(o0);
-        i0 = ((api.kotlinx.datetime.LocalDate) arg1).getMonthNumber();
+        i0 = ((api.kotlinx.datetime.LocalDate) date).getMonthNumber();
         o0 = api.java.lang.Integer.valueOf(i0);
         ((api.kotlinx.datetime.format.IncompleteLocalDate) self).setMonthNumber(o0);
-        i0 = ((api.kotlinx.datetime.LocalDate) arg1).getDayOfMonth();
+        i0 = ((api.kotlinx.datetime.LocalDate) date).getDayOfMonth();
         o0 = api.java.lang.Integer.valueOf(i0);
         ((api.kotlinx.datetime.format.IncompleteLocalDate) self).setDayOfMonth(o0);
-        o0 = ((api.kotlinx.datetime.LocalDate) arg1).getDayOfWeek();
+        o0 = ((api.kotlinx.datetime.LocalDate) date).getDayOfWeek();
         i0 = api.kotlinx.datetime.DayOfWeekKt.getIsoDayNumber(o0);
         o0 = api.java.lang.Integer.valueOf(i0);
         ((api.kotlinx.datetime.format.IncompleteLocalDate) self).setIsoDayOfWeek(o0);
-        iA1 = ((api.kotlinx.datetime.LocalDate) arg1).getDayOfYear();
-        arg1 = api.java.lang.Integer.valueOf(iA1);
-        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).setDayOfYear(arg1);
+        iA1 = ((api.kotlinx.datetime.LocalDate) date).getDayOfYear();
+        date = api.java.lang.Integer.valueOf(iA1);
+        ((api.kotlinx.datetime.format.IncompleteLocalDate) self).setDayOfYear(date);
         return;
     }
 

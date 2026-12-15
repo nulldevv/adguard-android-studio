@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppDetailsFragment$h$a$a */
+/** AppDetailsFragment.kt (com.adguard.android.ui.fragment.preferences.AppDetailsFragment$h$a$a) */
 public final class AppDetailsFragment$h$a$a {
     /** Lcom/adguard/android/ui/fragment/preferences/AppDetailsFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class AppDetailsFragment$h$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$h$a$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class AppDetailsFragment$h$a$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$h$a$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -38,9 +38,9 @@ public final class AppDetailsFragment$h$a$a {
         ((api.android.os.Bundle) o3).$init();
         o4 = ((api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment$h$a$a) self).i;
         o5 = "package_name";
-        o4 = ((api.I2.i$e$b) o4).n();
+        o4 = ((api.I2.AppDetailsViewModel$e$b) o4).n();
         ((api.android.os.BaseBundle) o3).putString(o5, o4);
-        o4 = api.e7.E.a;
+        o4 = api.e7.Unit.a;
         api.com.adguard.android.ui.fragment.preferences.AppDetailsFragment.J(o0, o1, i2, o3);
         return;
     }

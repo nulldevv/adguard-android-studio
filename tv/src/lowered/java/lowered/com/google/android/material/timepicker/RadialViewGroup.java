@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.timepicker;
 
-/** com.google.android.material.timepicker.RadialViewGroup */
+/** RadialViewGroup.java (com.google.android.material.timepicker.RadialViewGroup) */
 public final class RadialViewGroup {
     public static final int LEVEL_1 = 1;
     public static final int LEVEL_2 = 2;

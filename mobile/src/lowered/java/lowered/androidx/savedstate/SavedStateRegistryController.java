@@ -1,6 +1,6 @@
 package lowered.androidx.savedstate;
 
-/** androidx.savedstate.SavedStateRegistryController */
+/** SavedStateRegistryController.kt (androidx.savedstate.SavedStateRegistryController) */
 public final class SavedStateRegistryController {
     /** Landroidx/savedstate/SavedStateRegistryController$Companion; */
     public static Object Companion;
@@ -23,12 +23,12 @@ public final class SavedStateRegistryController {
     }
 
     /** <init>(Landroidx/savedstate/SavedStateRegistryOwner;)V */
-    public static void initialize(Object self, Object arg1) throws Throwable {
+    public static void initialize(Object self, Object owner) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.savedstate.SavedStateRegistryController) self).owner = arg1;
-        arg1 = api.androidx.savedstate.SavedStateRegistry.$allocate();
-        ((api.androidx.savedstate.SavedStateRegistry) arg1).$init();
-        ((api.androidx.savedstate.SavedStateRegistryController) self).savedStateRegistry = arg1;
+        ((api.androidx.savedstate.SavedStateRegistryController) self).owner = owner;
+        owner = api.androidx.savedstate.SavedStateRegistry.$allocate();
+        ((api.androidx.savedstate.SavedStateRegistry) owner).$init();
+        ((api.androidx.savedstate.SavedStateRegistryController) self).savedStateRegistry = owner;
         return;
     }
 
@@ -72,7 +72,7 @@ public final class SavedStateRegistryController {
                     ((api.androidx.savedstate.Recreator) o1).$init(o2);
                     ((api.androidx.lifecycle.Lifecycle) o0).addObserver(o1);
                     o1 = ((api.androidx.savedstate.SavedStateRegistryController) self).savedStateRegistry;
-                    ((api.androidx.savedstate.SavedStateRegistry) o1).performAttach$savedstate_release(o0);
+                    ((api.androidx.savedstate.SavedStateRegistry) o1).performAttach(o0);
                     i0 = 1;
                     ((api.androidx.savedstate.SavedStateRegistryController) self).attached = i0;
                     return;
@@ -87,7 +87,7 @@ public final class SavedStateRegistryController {
     }
 
     /** performRestore(Landroid/os/Bundle;)V */
-    public static void performRestore(Object self, Object arg1) throws Throwable {
+    public static void performRestore(Object self, Object savedState) throws Throwable {
         Object o0 = null, o1 = null, o2 = null;
         int i0 = 0, i1 = 0;
         int block = 0;
@@ -108,31 +108,31 @@ public final class SavedStateRegistryController {
                     if (i1 == 0) { block = 4; continue; }
                 case 3:
                     o0 = ((api.androidx.savedstate.SavedStateRegistryController) self).savedStateRegistry;
-                    ((api.androidx.savedstate.SavedStateRegistry) o0).performRestore$savedstate_release(arg1);
+                    ((api.androidx.savedstate.SavedStateRegistry) o0).performRestore(savedState);
                     return;
                 case 4:
-                    arg1 = api.java.lang.StringBuilder.$allocate();
-                    ((api.java.lang.StringBuilder) arg1).$init();
+                    savedState = api.java.lang.StringBuilder.$allocate();
+                    ((api.java.lang.StringBuilder) savedState).$init();
                     o1 = "performRestore cannot be called when owner is ";
-                    ((api.java.lang.StringBuilder) arg1).append(o1);
+                    ((api.java.lang.StringBuilder) savedState).append(o1);
                     o0 = ((api.androidx.lifecycle.Lifecycle) o0).getCurrentState();
-                    ((api.java.lang.StringBuilder) arg1).append$2(o0);
-                    arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
+                    ((api.java.lang.StringBuilder) savedState).append$2(o0);
+                    savedState = ((api.java.lang.StringBuilder) savedState).$toString();
                     o0 = api.java.lang.IllegalStateException.$allocate();
-                    arg1 = ((api.java.lang.Object) arg1).$toString();
-                    ((api.java.lang.IllegalStateException) o0).$init(arg1);
+                    savedState = ((api.java.lang.Object) savedState).$toString();
+                    ((api.java.lang.IllegalStateException) o0).$init(savedState);
                     throw (Throwable) o0;
             }
         }
     }
 
     /** performSave(Landroid/os/Bundle;)V */
-    public static void performSave(Object self, Object arg1) throws Throwable {
+    public static void performSave(Object self, Object outBundle) throws Throwable {
         Object o0 = null;
         o0 = "outBundle";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(outBundle, o0);
         o0 = ((api.androidx.savedstate.SavedStateRegistryController) self).savedStateRegistry;
-        ((api.androidx.savedstate.SavedStateRegistry) o0).performSave(arg1);
+        ((api.androidx.savedstate.SavedStateRegistry) o0).performSave(outBundle);
         return;
     }
 }

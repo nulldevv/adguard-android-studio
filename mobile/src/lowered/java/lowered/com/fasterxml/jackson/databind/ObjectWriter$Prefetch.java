@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.ObjectWriter$Prefetch */
+/** ObjectWriter.java (com.fasterxml.jackson.databind.ObjectWriter$Prefetch) */
 public final class ObjectWriter$Prefetch {
     /** Lcom/fasterxml/jackson/databind/ObjectWriter$Prefetch; */
     public static Object empty;

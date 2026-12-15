@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.SearchView$InspectionCompanion */
+/** SearchView$InspectionCompanion.java (androidx.appcompat.widget.SearchView$InspectionCompanion) */
 public final class SearchView$InspectionCompanion {
     public int mIconifiedByDefaultId;
     public int mImeOptionsId;

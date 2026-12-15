@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$CallStyle */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$CallStyle) */
 public final class NotificationCompat$CallStyle {
     public static final int CALL_TYPE_INCOMING = 1;
     public static final int CALL_TYPE_ONGOING = 2;

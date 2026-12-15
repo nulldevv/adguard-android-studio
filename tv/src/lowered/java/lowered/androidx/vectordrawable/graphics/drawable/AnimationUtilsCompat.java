@@ -1,6 +1,6 @@
 package lowered.androidx.vectordrawable.graphics.drawable;
 
-/** androidx.vectordrawable.graphics.drawable.AnimationUtilsCompat */
+/** AnimationUtilsCompat.java (androidx.vectordrawable.graphics.drawable.AnimationUtilsCompat) */
 public final class AnimationUtilsCompat {
 
     /** <init>()V */

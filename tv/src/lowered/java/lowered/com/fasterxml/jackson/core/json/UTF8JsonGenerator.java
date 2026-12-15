@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.json;
 
-/** com.fasterxml.jackson.core.json.UTF8JsonGenerator */
+/** UTF8JsonGenerator.java (com.fasterxml.jackson.core.json.UTF8JsonGenerator) */
 public final class UTF8JsonGenerator {
     public static final byte BYTE_0 = 48;
     public static final byte BYTE_BACKSLASH = 92;

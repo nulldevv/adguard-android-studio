@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.ActivityCompat$Api31Impl */
+/** ActivityCompat.java (androidx.core.app.ActivityCompat$Api31Impl) */
 public final class ActivityCompat$Api31Impl {
 
     /** <init>()V */

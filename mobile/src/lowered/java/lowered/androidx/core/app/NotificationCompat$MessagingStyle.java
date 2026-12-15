@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.NotificationCompat$MessagingStyle */
+/** NotificationCompat.java (androidx.core.app.NotificationCompat$MessagingStyle) */
 public final class NotificationCompat$MessagingStyle {
     public static final int MAXIMUM_RETAINED_MESSAGES = 25;
     public static final String TEMPLATE_CLASS_NAME = "androidx.core.app.NotificationCompat$MessagingStyle";

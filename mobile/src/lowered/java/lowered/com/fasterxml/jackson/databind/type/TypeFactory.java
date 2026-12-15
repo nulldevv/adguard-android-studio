@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.type;
 
-/** com.fasterxml.jackson.databind.type.TypeFactory */
+/** TypeFactory.java (com.fasterxml.jackson.databind.type.TypeFactory) */
 public final class TypeFactory {
     /** Ljava/lang/Class; */
     public static Object CLS_BOOL;

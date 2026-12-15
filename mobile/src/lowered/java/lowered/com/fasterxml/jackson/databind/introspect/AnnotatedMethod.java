@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.introspect;
 
-/** com.fasterxml.jackson.databind.introspect.AnnotatedMethod */
+/** AnnotatedMethod.java (com.fasterxml.jackson.databind.introspect.AnnotatedMethod) */
 public final class AnnotatedMethod {
     public static final long serialVersionUID = 1L;
     /** Ljava/lang/reflect/Method; */

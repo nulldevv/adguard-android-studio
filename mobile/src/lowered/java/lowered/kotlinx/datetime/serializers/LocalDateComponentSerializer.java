@@ -1,6 +1,6 @@
 package lowered.kotlinx.datetime.serializers;
 
-/** kotlinx.datetime.serializers.LocalDateComponentSerializer */
+/** LocalDateSerializers.kt (kotlinx.datetime.serializers.LocalDateComponentSerializer) */
 public final class LocalDateComponentSerializer {
     /** Lkotlinx/datetime/serializers/LocalDateComponentSerializer; */
     public static Object INSTANCE;
@@ -37,7 +37,7 @@ public final class LocalDateComponentSerializer {
     }
 
     /** deserialize(Lkotlinx/serialization/encoding/Decoder;)Lkotlinx/datetime/LocalDate; */
-    public static Object deserialize$2(Object self, Object arg1) throws Throwable {
+    public static Object deserialize2(Object self, Object decoder) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null;
         int i1 = 0, i2 = 0, i3 = 0, i4 = 0, i5 = 0, i6 = 0;
         int block = 0;
@@ -45,9 +45,9 @@ public final class LocalDateComponentSerializer {
             switch (block) {
                 case 0:
                     o0 = "decoder";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(decoder, o0);
                     o0 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) self).getDescriptor();
-                    arg1 = ((api.kotlinx.serialization.encoding.Decoder) arg1).beginStructure(o0);
+                    decoder = ((api.kotlinx.serialization.encoding.Decoder) decoder).beginStructure(o0);
                     i1 = 0;
                     o1 = null;
                     o2 = o1;
@@ -55,7 +55,7 @@ public final class LocalDateComponentSerializer {
                 case 1:
                     o4 = api.kotlinx.datetime.serializers.LocalDateComponentSerializer.INSTANCE;
                     o5 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o4).getDescriptor();
-                    i5 = ((api.kotlinx.serialization.encoding.CompositeDecoder) arg1).decodeElementIndex(o5);
+                    i5 = ((api.kotlinx.serialization.encoding.CompositeDecoder) decoder).decodeElementIndex(o5);
                     i6 = -1;
                     if (i5 == i6) { block = 9; continue; }
                 case 2:
@@ -68,24 +68,24 @@ public final class LocalDateComponentSerializer {
                     if (i5 != i3) { block = 6; continue; }
                 case 5:
                     o4 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o4).getDescriptor();
-                    i3 = ((api.kotlinx.serialization.encoding.CompositeDecoder) arg1).decodeShortElement(o4, i3);
+                    i3 = ((api.kotlinx.serialization.encoding.CompositeDecoder) decoder).decodeShortElement(o4, i3);
                     o3 = api.java.lang.Short.valueOf(i3);
                     block = 1; continue;
                 case 6:
                     api.kotlinx.datetime.serializers.DateTimeUnitSerializersKt.throwUnknownIndexException(i5);
-                    arg1 = api.e7.d.$allocate();
-                    ((api.e7.d) arg1).$init();
-                    throw (Throwable) arg1;
+                    decoder = api.e7.ExceptionsH.$allocate();
+                    ((api.e7.ExceptionsH) decoder).$init();
+                    throw (Throwable) decoder;
                 case 7:
                     o2 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o4).getDescriptor();
-                    i2 = ((api.kotlinx.serialization.encoding.CompositeDecoder) arg1).decodeShortElement(o2, i6);
+                    i2 = ((api.kotlinx.serialization.encoding.CompositeDecoder) decoder).decodeShortElement(o2, i6);
                     o2 = api.java.lang.Short.valueOf(i2);
                     block = 1; continue;
                 case 8:
                     o1 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o4).getDescriptor();
                     i4 = 0;
                     o4 = null;
-                    i1 = ((api.kotlinx.serialization.encoding.CompositeDecoder) arg1).decodeIntElement(o1, i4);
+                    i1 = ((api.kotlinx.serialization.encoding.CompositeDecoder) decoder).decodeIntElement(o1, i4);
                     o1 = api.java.lang.Integer.valueOf(i1);
                     block = 1; continue;
                 case 9:
@@ -100,29 +100,29 @@ public final class LocalDateComponentSerializer {
                     i2 = ((api.java.lang.Short) o2).shortValue();
                     i3 = ((api.java.lang.Short) o3).shortValue();
                     ((api.kotlinx.datetime.LocalDate) o4).$init(i1, i2, i3);
-                    ((api.kotlinx.serialization.encoding.CompositeDecoder) arg1).endStructure(o0);
+                    ((api.kotlinx.serialization.encoding.CompositeDecoder) decoder).endStructure(o0);
                     return o4;
                 case 13:
-                    arg1 = api.kotlinx.serialization.MissingFieldException.$allocate();
+                    decoder = api.kotlinx.serialization.MissingFieldException.$allocate();
                     o0 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o4).getDescriptor();
                     o0 = ((api.kotlinx.serialization.descriptors.SerialDescriptor) o0).getSerialName();
                     o1 = "day";
-                    ((api.kotlinx.serialization.MissingFieldException) arg1).$init(o1, o0);
-                    throw (Throwable) arg1;
+                    ((api.kotlinx.serialization.MissingFieldException) decoder).$init(o1, o0);
+                    throw (Throwable) decoder;
                 case 14:
-                    arg1 = api.kotlinx.serialization.MissingFieldException.$allocate();
+                    decoder = api.kotlinx.serialization.MissingFieldException.$allocate();
                     o0 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o4).getDescriptor();
                     o0 = ((api.kotlinx.serialization.descriptors.SerialDescriptor) o0).getSerialName();
                     o1 = "month";
-                    ((api.kotlinx.serialization.MissingFieldException) arg1).$init(o1, o0);
-                    throw (Throwable) arg1;
+                    ((api.kotlinx.serialization.MissingFieldException) decoder).$init(o1, o0);
+                    throw (Throwable) decoder;
                 case 15:
-                    arg1 = api.kotlinx.serialization.MissingFieldException.$allocate();
+                    decoder = api.kotlinx.serialization.MissingFieldException.$allocate();
                     o0 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o4).getDescriptor();
                     o0 = ((api.kotlinx.serialization.descriptors.SerialDescriptor) o0).getSerialName();
                     o1 = "year";
-                    ((api.kotlinx.serialization.MissingFieldException) arg1).$init(o1, o0);
-                    throw (Throwable) arg1;
+                    ((api.kotlinx.serialization.MissingFieldException) decoder).$init(o1, o0);
+                    throw (Throwable) decoder;
             }
         }
     }
@@ -142,32 +142,32 @@ public final class LocalDateComponentSerializer {
     }
 
     /** serialize(Lkotlinx/serialization/encoding/Encoder;Lkotlinx/datetime/LocalDate;)V */
-    public static void serialize$2(Object self, Object arg1, Object arg2) throws Throwable {
+    public static void serialize2(Object self, Object encoder, Object value) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o4 = null;
         int i2 = 0, i3 = 0, i4 = 0, iA2 = 0;
         o0 = "encoder";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(encoder, o0);
         o0 = "value";
-        api.kotlin.jvm.internal.p.g(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(value, o0);
         o0 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) self).getDescriptor();
-        arg1 = ((api.kotlinx.serialization.encoding.Encoder) arg1).beginStructure(o0);
+        encoder = ((api.kotlinx.serialization.encoding.Encoder) encoder).beginStructure(o0);
         o1 = api.kotlinx.datetime.serializers.LocalDateComponentSerializer.INSTANCE;
         o2 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o1).getDescriptor();
-        i3 = ((api.kotlinx.datetime.LocalDate) arg2).getYear();
+        i3 = ((api.kotlinx.datetime.LocalDate) value).getYear();
         i4 = 0;
         o4 = null;
-        ((api.kotlinx.serialization.encoding.CompositeEncoder) arg1).encodeIntElement(o2, i4, i3);
+        ((api.kotlinx.serialization.encoding.CompositeEncoder) encoder).encodeIntElement(o2, i4, i3);
         o2 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o1).getDescriptor();
-        i3 = ((api.kotlinx.datetime.LocalDate) arg2).getMonthNumber();
+        i3 = ((api.kotlinx.datetime.LocalDate) value).getMonthNumber();
         i3 = (short) i3;
         i4 = 1;
-        ((api.kotlinx.serialization.encoding.CompositeEncoder) arg1).encodeShortElement(o2, i4, i3);
+        ((api.kotlinx.serialization.encoding.CompositeEncoder) encoder).encodeShortElement(o2, i4, i3);
         o1 = ((api.kotlinx.datetime.serializers.LocalDateComponentSerializer) o1).getDescriptor();
-        iA2 = ((api.kotlinx.datetime.LocalDate) arg2).getDayOfMonth();
+        iA2 = ((api.kotlinx.datetime.LocalDate) value).getDayOfMonth();
         iA2 = (short) iA2;
         i2 = 2;
-        ((api.kotlinx.serialization.encoding.CompositeEncoder) arg1).encodeShortElement(o1, i2, iA2);
-        ((api.kotlinx.serialization.encoding.CompositeEncoder) arg1).endStructure(o0);
+        ((api.kotlinx.serialization.encoding.CompositeEncoder) encoder).encodeShortElement(o1, i2, iA2);
+        ((api.kotlinx.serialization.encoding.CompositeEncoder) encoder).endStructure(o0);
         return;
     }
 }

@@ -1,6 +1,6 @@
 package lowered.androidx.constraintlayout.core.state;
 
-/** androidx.constraintlayout.core.state.Dimension$Type */
+/** Dimension.java (androidx.constraintlayout.core.state.Dimension$Type) */
 public final class Dimension$Type {
     /** [Landroidx/constraintlayout/core/state/Dimension$Type; */
     public static Object[] $VALUES;

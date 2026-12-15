@@ -1,11 +1,11 @@
 package lowered.com.adguard.android.ui.fragment.protection.firewall;
 
-/** com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s */
+/** FirewallRuleDetailsFragment.kt (com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) */
 public final class FirewallRuleDetailsFragment$s {
-    public int g;
+    public int titleId;
     /** Ljava/lang/Integer; */
-    public Object h;
-    public boolean i;
+    public Object summaryId;
+    public boolean showSummary;
     /** Lcom/adguard/android/ui/fragment/protection/firewall/FirewallRuleDetailsFragment; */
     public Object j;
 
@@ -28,10 +28,10 @@ public final class FirewallRuleDetailsFragment$s {
         i6 = 0;
         o6 = null;
         o0 = self;
-        ((api.N4.S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).g = arg2;
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).h = arg3;
-        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).i = arg4;
+        ((api.N4.RecyclerEntities$S) o0).$init(i1, o2, o3, o4, o5, i6, i7, o8);
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).titleId = arg2;
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).summaryId = arg3;
+        ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).showSummary = arg4;
         return;
     }
 
@@ -62,9 +62,9 @@ public final class FirewallRuleDetailsFragment$s {
     }
 
     /** i()Z */
-    public static int i(Object self) throws Throwable {
+    public static int getShowSummary(Object self) throws Throwable {
         int i0 = 0;
-        i0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).i;
+        i0 = ((api.com.adguard.android.ui.fragment.protection.firewall.FirewallRuleDetailsFragment$s) self).showSummary;
         return i0;
     }
 }

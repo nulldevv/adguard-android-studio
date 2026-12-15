@@ -1,18 +1,18 @@
 package lowered.com.adguard.mobile.multikit.common.ui.view;
 
-/** com.adguard.mobile.multikit.common.ui.view.InteractiveImageView */
+/** InteractiveImageView.kt (com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) */
 public final class InteractiveImageView {
     /** Lk5/f; */
-    public Object e;
-    public int i;
-    public int j;
+    public Object expandedDrawable;
+    public int rippleDiameterPx;
+    public int rippleColorRes;
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o6 = null;
         int i4 = 0, i5 = 0, i6 = 0;
         o0 = "context";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         i5 = 4;
         i6 = 0;
         o6 = null;
@@ -26,7 +26,7 @@ public final class InteractiveImageView {
     }
 
     /** <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V */
-    public static void initialize$2(Object self, Object arg1, Object arg2, int arg3) throws Throwable {
+    public static void initialize$2(Object self, Object context, Object attrs, int defStyleAttr) throws Throwable {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o6 = null, o8 = null, oA3 = null;
         int i4 = 0, i5 = 0, i7 = 0, i8 = 0;
         int block = 0;
@@ -34,11 +34,11 @@ public final class InteractiveImageView {
             switch (block) {
                 case 0:
                     o0 = "context";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
-                    ((api.androidx.appcompat.widget.AppCompatImageView) self).$init(arg1, arg2, arg3);
+                    api.kotlin.jvm.internal.Intrinsics.g(context, o0);
+                    ((api.androidx.appcompat.widget.AppCompatImageView) self).$init(context, attrs, defStyleAttr);
                     o3 = api.i3.j.i3;
                     oA3 = "InteractiveImageView";
-                    api.kotlin.jvm.internal.p.f(o3, oA3);
+                    api.kotlin.jvm.internal.Intrinsics.f(o3, oA3);
                     o6 = api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView$a.$allocate();
                     ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView$a) o6).$init(self);
                     i7 = 12;
@@ -48,11 +48,11 @@ public final class InteractiveImageView {
                     o4 = null;
                     i5 = 0;
                     o5 = null;
-                    o1 = arg1;
-                    o2 = arg2;
-                    api.y3.j.e(o1, o2, o3, i4, i5, o6, i7, o8);
-                    arg1 = ((api.android.view.View) self).getBackground();
-                    if (arg1 != null) { block = 2; continue; }
+                    o1 = context;
+                    o2 = attrs;
+                    api.y3.ResourceExtensions.e(o1, o2, o3, i4, i5, o6, i7, o8);
+                    context = ((api.android.view.View) self).getBackground();
+                    if (context != null) { block = 2; continue; }
                 case 1:
                     ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).c();
                 case 2:
@@ -89,13 +89,13 @@ public final class InteractiveImageView {
 
     /** a(Lcom/adguard/mobile/multikit/common/ui/view/InteractiveImageView;I)V */
     public static void a(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) arg1).j = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) arg1).rippleColorRes = arg2;
         return;
     }
 
     /** b(Lcom/adguard/mobile/multikit/common/ui/view/InteractiveImageView;I)V */
     public static void b(Object arg1, int arg2) throws Throwable {
-        ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) arg1).i = arg2;
+        ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) arg1).rippleDiameterPx = arg2;
         return;
     }
 
@@ -129,18 +129,18 @@ public final class InteractiveImageView {
                 case 6:
                     return;
                 case 7:
-                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).j;
+                    i0 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).rippleColorRes;
                     if (i0 == 0) { block = 9; continue; }
                 case 8:
                     o0 = ((api.android.view.View) self).getContext();
-                    i2 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).j;
+                    i2 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).rippleColorRes;
                     i0 = api.androidx.core.content.ContextCompat.getColor(o0, i2);
                     o0 = api.android.content.res.ColorStateList.valueOf(i0);
                     ((api.android.graphics.drawable.RippleDrawable) o1).setColor(o0);
                 case 9:
-                    o0 = api.k5.f.$allocate();
-                    ((api.k5.f) o0).$init(o1);
-                    ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).e = o0;
+                    o0 = api.k5.ExpandedDrawable.$allocate();
+                    ((api.k5.ExpandedDrawable) o0).$init(o1);
+                    ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).expandedDrawable = o0;
                     ((api.android.view.View) self).setBackground(o0);
                     return;
             }
@@ -155,12 +155,12 @@ public final class InteractiveImageView {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).expandedDrawable;
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    i1 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).i;
+                    i1 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).rippleDiameterPx;
                     if (i1 > 0) { block = 4; continue; }
                 case 3:
                     return;
@@ -179,13 +179,13 @@ public final class InteractiveImageView {
                     arg2 = arg2 - i2;
                     arg2 = arg2 / 2;
                     arg1 = arg1 + arg2;
-                    arg2 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).i;
+                    arg2 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).rippleDiameterPx;
                     arg2 = arg2 / 2;
                     i2 = i1 - arg2;
                     i3 = arg1 - arg2;
                     i1 = i1 + arg2;
                     arg1 = arg1 + arg2;
-                    ((api.k5.f) o0).a(i2, i3, i1, arg1);
+                    ((api.k5.ExpandedDrawable) o0).a(i2, i3, i1, arg1);
                     return;
             }
         }
@@ -230,7 +230,7 @@ public final class InteractiveImageView {
             switch (block) {
                 case 0:
                     ((api.android.view.View) self).$parent$onAttachedToWindow();
-                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).e;
+                    o0 = ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).expandedDrawable;
                     if (o0 == null) { block = 7; continue; }
                 case 1:
                     o0 = ((api.android.view.View) self).getParent();
@@ -257,8 +257,8 @@ public final class InteractiveImageView {
     }
 
     /** onSizeChanged(IIII)V */
-    public static void onSizeChanged(Object self, int arg1, int arg2, int arg3, int arg4) throws Throwable {
-        ((api.android.view.View) self).$parent$onSizeChanged(arg1, arg2, arg3, arg4);
+    public static void onSizeChanged(Object self, int arg1, int arg2, int oldw, int oldh) throws Throwable {
+        ((api.android.view.View) self).$parent$onSizeChanged(arg1, arg2, oldw, oldh);
         ((api.com.adguard.mobile.multikit.common.ui.view.InteractiveImageView) self).d(arg1, arg2);
         return;
     }

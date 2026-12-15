@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.onboarding;
 
-/** com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$d */
+/** OnboardingAnnoyancesFragment.kt (com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$d) */
 public final class OnboardingAnnoyancesFragment$d {
     /** Lcom/adguard/android/ui/fragment/onboarding/OnboardingAnnoyancesFragment; */
     public Object e;
@@ -11,7 +11,7 @@ public final class OnboardingAnnoyancesFragment$d {
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$d) self).e = arg1;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -19,7 +19,7 @@ public final class OnboardingAnnoyancesFragment$d {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$d) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -32,8 +32,8 @@ public final class OnboardingAnnoyancesFragment$d {
             switch (block) {
                 case 0:
                     o0 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$d) self).e;
-                    o0 = ((api.U1.a) o0).H();
-                    i0 = ((api.com.adguard.android.ui.viewmodel.onboarding.a) o0).o();
+                    o0 = ((api.U1.AnimationOnboardingFragment) o0).getSharedVm();
+                    i0 = ((api.com.adguard.android.ui.viewmodel.onboarding.OnboardingViewModel) o0).getDisableYoutubePlayer();
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
                     i0 = api.e.f.W;
@@ -46,7 +46,7 @@ public final class OnboardingAnnoyancesFragment$d {
                     ((api.android.os.Bundle) o2).$init();
                     o3 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment$d) self).e;
                     o3 = ((api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment) o3).P();
-                    o2 = api.x3.c.i(o2, o3);
+                    o2 = api.x3.BundleExtensions.i(o2, o3);
                     api.com.adguard.android.ui.fragment.onboarding.OnboardingAnnoyancesFragment.N(o1, i0, o2);
                     return;
             }

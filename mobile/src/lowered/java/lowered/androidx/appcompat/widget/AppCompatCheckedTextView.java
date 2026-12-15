@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.widget;
 
-/** androidx.appcompat.widget.AppCompatCheckedTextView */
+/** AppCompatCheckedTextView.java (androidx.appcompat.widget.AppCompatCheckedTextView) */
 public final class AppCompatCheckedTextView {
     /** Landroidx/appcompat/widget/AppCompatEmojiTextHelper; */
     public Object mAppCompatEmojiTextHelper;

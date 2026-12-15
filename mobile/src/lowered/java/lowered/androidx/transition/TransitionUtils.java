@@ -1,6 +1,6 @@
 package lowered.androidx.transition;
 
-/** androidx.transition.TransitionUtils */
+/** TransitionUtils.java (androidx.transition.TransitionUtils) */
 public final class TransitionUtils {
     public static final boolean HAS_IS_ATTACHED_TO_WINDOW = false;
     public static final boolean HAS_OVERLAY = false;

@@ -1,6 +1,6 @@
 package lowered.android.support.v4.media.session;
 
-/** android.support.v4.media.session.MediaSessionCompat$Token */
+/** MediaSessionCompat.java (android.support.v4.media.session.MediaSessionCompat$Token) */
 public final class MediaSessionCompat$Token {
     /** Landroid/os/Parcelable$Creator; */
     public static Object CREATOR;

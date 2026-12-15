@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.EmojiCompat$CompatInternal19 */
+/** EmojiCompat.java (androidx.emoji2.text.EmojiCompat$CompatInternal19) */
 public final class EmojiCompat$CompatInternal19 {
     /** Landroidx/emoji2/text/MetadataRepo; */
     public volatile Object mMetadataRepo;

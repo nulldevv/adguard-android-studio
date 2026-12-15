@@ -1,6 +1,6 @@
 package lowered.androidx.viewpager2.widget;
 
-/** androidx.viewpager2.widget.AnimateLayoutChangeDetector */
+/** AnimateLayoutChangeDetector.java (androidx.viewpager2.widget.AnimateLayoutChangeDetector) */
 public final class AnimateLayoutChangeDetector {
     /** Landroid/view/ViewGroup$MarginLayoutParams; */
     public static Object ZERO_MARGIN_LAYOUT_PARAMS;

@@ -1,6 +1,6 @@
 package lowered.androidx.collection;
 
-/** androidx.collection.SparseArrayKt */
+/** SparseArray.kt (androidx.collection.SparseArrayKt) */
 public final class SparseArrayKt {
 
     /** contains(Landroidx/collection/SparseArrayCompat;I)Z */
@@ -8,7 +8,7 @@ public final class SparseArrayKt {
         Object o0 = null;
         int iA0 = 0;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         iA0 = ((api.androidx.collection.SparseArrayCompat) arg1).containsKey(arg2);
         return iA0;
     }
@@ -22,9 +22,9 @@ public final class SparseArrayKt {
             switch (block) {
                 case 0:
                     o0 = "receiver$0";
-                    api.kotlin.jvm.internal.p.h(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
                     o0 = "action";
-                    api.kotlin.jvm.internal.p.h(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.h(arg2, o0);
                     i0 = ((api.androidx.collection.SparseArrayCompat) arg1).size();
                     i1 = 0;
                     o1 = null;
@@ -47,7 +47,7 @@ public final class SparseArrayKt {
     public static Object getOrDefault(Object arg1, int arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         arg1 = ((api.androidx.collection.SparseArrayCompat) arg1).get(arg2, arg3);
         return arg1;
     }
@@ -60,15 +60,15 @@ public final class SparseArrayKt {
             switch (block) {
                 case 0:
                     o0 = "receiver$0";
-                    api.kotlin.jvm.internal.p.h(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
                     o0 = "defaultValue";
-                    api.kotlin.jvm.internal.p.h(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.h(arg3, o0);
                     arg1 = ((api.androidx.collection.SparseArrayCompat) arg1).get(arg2);
                     if (arg1 == null) { block = 2; continue; }
                 case 1:
                     block = 3; continue;
                 case 2:
-                    arg1 = ((api.t7.a) arg3).invoke();
+                    arg1 = ((api.t7.Functions$a) arg3).invoke();
                 case 3:
                     return arg1;
             }
@@ -80,7 +80,7 @@ public final class SparseArrayKt {
         Object o0 = null;
         int iA0 = 0;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         iA0 = ((api.androidx.collection.SparseArrayCompat) arg1).size();
         return iA0;
     }
@@ -90,7 +90,7 @@ public final class SparseArrayKt {
         Object o0 = null;
         int iA0 = 0;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         iA0 = ((api.androidx.collection.SparseArrayCompat) arg1).isEmpty();
         iA0 = iA0 ^ 1;
         return iA0;
@@ -100,7 +100,7 @@ public final class SparseArrayKt {
     public static Object keyIterator(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         o0 = api.androidx.collection.SparseArrayKt$keyIterator$1.$allocate();
         ((api.androidx.collection.SparseArrayKt$keyIterator$1) o0).$init(arg1);
         return o0;
@@ -111,9 +111,9 @@ public final class SparseArrayKt {
         Object o0 = null;
         int i1 = 0, i2 = 0;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         o0 = "other";
-        api.kotlin.jvm.internal.p.h(arg2, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg2, o0);
         o0 = api.androidx.collection.SparseArrayCompat.$allocate();
         i1 = ((api.androidx.collection.SparseArrayCompat) arg1).size();
         i2 = ((api.androidx.collection.SparseArrayCompat) arg2).size();
@@ -129,7 +129,7 @@ public final class SparseArrayKt {
         Object o0 = null;
         int iA0 = 0;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         iA0 = ((api.androidx.collection.SparseArrayCompat) arg1).remove(arg2, arg3);
         return iA0;
     }
@@ -138,7 +138,7 @@ public final class SparseArrayKt {
     public static void set(Object arg1, int arg2, Object arg3) throws Throwable {
         Object o0 = null;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         ((api.androidx.collection.SparseArrayCompat) arg1).put(arg2, arg3);
         return;
     }
@@ -147,7 +147,7 @@ public final class SparseArrayKt {
     public static Object valueIterator(Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "receiver$0";
-        api.kotlin.jvm.internal.p.h(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.h(arg1, o0);
         o0 = api.androidx.collection.SparseArrayKt$valueIterator$1.$allocate();
         ((api.androidx.collection.SparseArrayKt$valueIterator$1) o0).$init(arg1);
         return o0;

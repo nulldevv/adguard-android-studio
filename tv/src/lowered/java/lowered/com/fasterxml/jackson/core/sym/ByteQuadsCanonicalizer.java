@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.core.sym;
 
-/** com.fasterxml.jackson.core.sym.ByteQuadsCanonicalizer */
+/** ByteQuadsCanonicalizer.java (com.fasterxml.jackson.core.sym.ByteQuadsCanonicalizer) */
 public final class ByteQuadsCanonicalizer {
     public static final int DEFAULT_T_SIZE = 64;
     public static final int MAX_ENTRIES_FOR_REUSE = 6000;

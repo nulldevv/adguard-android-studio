@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.MaterialDatePicker */
+/** MaterialDatePicker.java (com.google.android.material.datepicker.MaterialDatePicker) */
 public final class MaterialDatePicker {
     public static final String CALENDAR_CONSTRAINTS_KEY = "CALENDAR_CONSTRAINTS_KEY";
     /** Ljava/lang/Object; */

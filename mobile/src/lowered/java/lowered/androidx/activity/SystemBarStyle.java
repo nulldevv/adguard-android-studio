@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.SystemBarStyle */
+/** EdgeToEdge.kt (androidx.activity.SystemBarStyle) */
 public final class SystemBarStyle {
     /** Landroidx/activity/SystemBarStyle$Companion; */
     public static Object Companion;
@@ -23,12 +23,12 @@ public final class SystemBarStyle {
     }
 
     /** <init>(IIILkotlin/jvm/functions/Function1;)V */
-    public static void initialize(Object self, int arg1, int arg2, int arg3, Object arg4) throws Throwable {
+    public static void initialize(Object self, int lightScrim, int darkScrim, int nightMode, Object detectDarkMode) throws Throwable {
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.activity.SystemBarStyle) self).lightScrim = arg1;
-        ((api.androidx.activity.SystemBarStyle) self).darkScrim = arg2;
-        ((api.androidx.activity.SystemBarStyle) self).nightMode = arg3;
-        ((api.androidx.activity.SystemBarStyle) self).detectDarkMode = arg4;
+        ((api.androidx.activity.SystemBarStyle) self).lightScrim = lightScrim;
+        ((api.androidx.activity.SystemBarStyle) self).darkScrim = darkScrim;
+        ((api.androidx.activity.SystemBarStyle) self).nightMode = nightMode;
+        ((api.androidx.activity.SystemBarStyle) self).detectDarkMode = detectDarkMode;
         return;
     }
 
@@ -71,46 +71,46 @@ public final class SystemBarStyle {
     }
 
     /** getDarkScrim$activity_release()I */
-    public static int getDarkScrim$activity_release(Object self) throws Throwable {
+    public static int getDarkScrim(Object self) throws Throwable {
         int i0 = 0;
         i0 = ((api.androidx.activity.SystemBarStyle) self).darkScrim;
         return i0;
     }
 
     /** getDetectDarkMode$activity_release()Lkotlin/jvm/functions/Function1; */
-    public static Object getDetectDarkMode$activity_release(Object self) throws Throwable {
+    public static Object getDetectDarkMode(Object self) throws Throwable {
         Object o0 = null;
         o0 = ((api.androidx.activity.SystemBarStyle) self).detectDarkMode;
         return o0;
     }
 
     /** getNightMode$activity_release()I */
-    public static int getNightMode$activity_release(Object self) throws Throwable {
+    public static int getNightMode(Object self) throws Throwable {
         int i0 = 0;
         i0 = ((api.androidx.activity.SystemBarStyle) self).nightMode;
         return i0;
     }
 
     /** getScrim$activity_release(Z)I */
-    public static int getScrim$activity_release(Object self, int arg1) throws Throwable {
+    public static int getScrim(Object self, int isDark) throws Throwable {
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    if (arg1 == 0) { block = 2; continue; }
+                    if (isDark == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = ((api.androidx.activity.SystemBarStyle) self).darkScrim;
+                    isDark = ((api.androidx.activity.SystemBarStyle) self).darkScrim;
                     block = 3; continue;
                 case 2:
-                    arg1 = ((api.androidx.activity.SystemBarStyle) self).lightScrim;
+                    isDark = ((api.androidx.activity.SystemBarStyle) self).lightScrim;
                 case 3:
-                    return arg1;
+                    return isDark;
             }
         }
     }
 
     /** getScrimWithEnforcedContrast$activity_release(Z)I */
-    public static int getScrimWithEnforcedContrast$activity_release(Object self, int arg1) throws Throwable {
+    public static int getScrimWithEnforcedContrast(Object self, int isDark) throws Throwable {
         Object oA1 = null;
         int i0 = 0;
         int block = 0;
@@ -120,18 +120,18 @@ public final class SystemBarStyle {
                     i0 = ((api.androidx.activity.SystemBarStyle) self).nightMode;
                     if (i0 != 0) { block = 2; continue; }
                 case 1:
-                    arg1 = 0;
+                    isDark = 0;
                     oA1 = null;
                     block = 5; continue;
                 case 2:
-                    if (arg1 == 0) { block = 4; continue; }
+                    if (isDark == 0) { block = 4; continue; }
                 case 3:
-                    arg1 = ((api.androidx.activity.SystemBarStyle) self).darkScrim;
+                    isDark = ((api.androidx.activity.SystemBarStyle) self).darkScrim;
                     block = 5; continue;
                 case 4:
-                    arg1 = ((api.androidx.activity.SystemBarStyle) self).lightScrim;
+                    isDark = ((api.androidx.activity.SystemBarStyle) self).lightScrim;
                 case 5:
-                    return arg1;
+                    return isDark;
             }
         }
     }

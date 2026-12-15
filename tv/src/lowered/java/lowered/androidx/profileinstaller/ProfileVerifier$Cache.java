@@ -1,6 +1,6 @@
 package lowered.androidx.profileinstaller;
 
-/** androidx.profileinstaller.ProfileVerifier$Cache */
+/** ProfileVerifier.java (androidx.profileinstaller.ProfileVerifier$Cache) */
 public final class ProfileVerifier$Cache {
     public static final int SCHEMA = 1;
     public long mInstalledCurrentProfileSize;
@@ -31,7 +31,7 @@ public final class ProfileVerifier$Cache {
                     o0 = api.java.io.DataInputStream.$allocate();
                     o1 = api.java.io.FileInputStream.$allocate();
                     ((api.java.io.FileInputStream) o1).$init(arg1);
-                    arg1 = api.io.sentry.instrumentation.file.h$b.a(o1, arg1);
+                    arg1 = api.io.sentry.instrumentation.file.SentryFileInputStream$b.a(o1, arg1);
                     ((api.java.io.DataInputStream) o0).$init(arg1);
                 case 1:
                     try {
@@ -154,7 +154,7 @@ public final class ProfileVerifier$Cache {
                     o0 = api.java.io.DataOutputStream.$allocate();
                     o1 = api.java.io.FileOutputStream.$allocate();
                     ((api.java.io.FileOutputStream) o1).$init(arg1);
-                    arg1 = api.io.sentry.instrumentation.file.l$b.a(o1, arg1);
+                    arg1 = api.io.sentry.instrumentation.file.SentryFileOutputStream$b.a(o1, arg1);
                     ((api.java.io.DataOutputStream) o0).$init(arg1);
                 case 1:
                     try {

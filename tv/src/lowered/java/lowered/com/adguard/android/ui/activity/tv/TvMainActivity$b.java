@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity.tv;
 
-/** com.adguard.android.ui.activity.tv.TvMainActivity$b */
+/** TvMainActivity.kt (com.adguard.android.ui.activity.tv.TvMainActivity$b) */
 public final class TvMainActivity$b {
     /** Lcom/adguard/android/ui/activity/tv/TvMainActivity; */
     public Object e;
@@ -10,7 +10,7 @@ public final class TvMainActivity$b {
         int iA1 = 0;
         ((api.com.adguard.android.ui.activity.tv.TvMainActivity$b) self).e = arg1;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -23,7 +23,7 @@ public final class TvMainActivity$b {
             switch (block) {
                 case 0:
                     o0 = "it";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.com.adguard.android.ui.activity.tv.TvMainActivity$b) self).e;
                     arg1 = api.com.adguard.android.ui.activity.tv.TvMainActivity.N(arg1);
                     if (arg1 == null) { block = 2; continue; }
@@ -40,7 +40,7 @@ public final class TvMainActivity$b {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.android.view.View.class);
         ((api.com.adguard.android.ui.activity.tv.TvMainActivity$b) self).a(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 }

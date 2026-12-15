@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection;
 
-/** com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b$a */
+/** ProtectionFragment.kt (com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b$a) */
 public final class ProtectionFragment$j$b$a {
     /** Lcom/adguard/android/ui/fragment/protection/ProtectionFragment; */
     public Object e;
@@ -14,7 +14,7 @@ public final class ProtectionFragment$j$b$a {
         ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b$a) self).i = arg2;
         iA1 = 0;
         arg1 = null;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -22,7 +22,7 @@ public final class ProtectionFragment$j$b$a {
     public static Object invoke(Object self) throws Throwable {
         Object o0 = null;
         ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b$a) self).invoke();
-        o0 = api.e7.E.a;
+        o0 = api.e7.Unit.a;
         return o0;
     }
 
@@ -37,7 +37,7 @@ public final class ProtectionFragment$j$b$a {
                     o0 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b$a) self).e;
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment.H(o0);
                     o1 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b$a) self).i;
-                    o1 = ((api.I2.U$b) o1).b();
+                    o1 = ((api.I2.ProtectionViewModel$b) o1).getAnnoyanceFiltersWithoutConsent();
                     o2 = api.java.util.ArrayList.$allocate();
                     i3 = 10;
                     i3 = api.f7.q.x(o1, i3);
@@ -48,17 +48,17 @@ public final class ProtectionFragment$j$b$a {
                     if (i3 == 0) { block = 3; continue; }
                 case 2:
                     o3 = ((api.java.util.Iterator) o1).next();
-                    o3 = bridge.Runtime.cast(o3, api.p1.d.class);
-                    i3 = ((api.p1.d) o3).b();
+                    o3 = bridge.Runtime.cast(o3, api.p1.FilterWithMeta.class);
+                    i3 = ((api.p1.FilterWithMeta) o3).b();
                     o3 = api.java.lang.Integer.valueOf(i3);
                     ((api.java.util.Collection) o2).add(o3);
                     block = 1; continue;
                 case 3:
-                    ((api.I2.U) o0).z(o2);
+                    ((api.I2.ProtectionViewModel) o0).z(o2);
                     o0 = ((api.com.adguard.android.ui.fragment.protection.ProtectionFragment$j$b$a) self).e;
                     o0 = api.com.adguard.android.ui.fragment.protection.ProtectionFragment.H(o0);
                     i1 = 1;
-                    ((api.I2.U) o0).y(i1);
+                    ((api.I2.ProtectionViewModel) o0).setAnnoyanceBlockingEnabled(i1);
                     return;
             }
         }

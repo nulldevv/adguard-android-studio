@@ -1,6 +1,6 @@
 package lowered.androidx.sqlite.db;
 
-/** androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration */
+/** SupportSQLiteOpenHelper.kt (androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) */
 public final class SupportSQLiteOpenHelper$Configuration {
     /** Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration$Companion; */
     public static Object Companion;
@@ -25,18 +25,18 @@ public final class SupportSQLiteOpenHelper$Configuration {
     }
 
     /** <init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V */
-    public static void initialize(Object self, Object arg1, Object arg2, Object arg3, int arg4, int arg5) throws Throwable {
+    public static void initialize(Object self, Object context, Object name, Object callback, int useNoBackupDirectory, int allowDataLossOnRecovery) throws Throwable {
         Object o0 = null;
         o0 = "context";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(context, o0);
         o0 = "callback";
-        api.kotlin.jvm.internal.p.f(arg3, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(callback, o0);
         ((api.java.lang.Object) self).$init();
-        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).context = arg1;
-        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).name = arg2;
-        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).callback = arg3;
-        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).useNoBackupDirectory = arg4;
-        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).allowDataLossOnRecovery = arg5;
+        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).context = context;
+        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).name = name;
+        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).callback = callback;
+        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).useNoBackupDirectory = useNoBackupDirectory;
+        ((api.androidx.sqlite.db.SupportSQLiteOpenHelper$Configuration) self).allowDataLossOnRecovery = allowDataLossOnRecovery;
         return;
     }
 

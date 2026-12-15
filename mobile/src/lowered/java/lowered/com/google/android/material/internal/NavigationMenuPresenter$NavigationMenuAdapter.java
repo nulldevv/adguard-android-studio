@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.internal;
 
-/** com.google.android.material.internal.NavigationMenuPresenter$NavigationMenuAdapter */
+/** NavigationMenuPresenter.java (com.google.android.material.internal.NavigationMenuPresenter$NavigationMenuAdapter) */
 public final class NavigationMenuPresenter$NavigationMenuAdapter {
     public static final String STATE_ACTION_VIEWS = "android:menu:action_views";
     public static final String STATE_CHECKED_ITEM = "android:menu:checked";

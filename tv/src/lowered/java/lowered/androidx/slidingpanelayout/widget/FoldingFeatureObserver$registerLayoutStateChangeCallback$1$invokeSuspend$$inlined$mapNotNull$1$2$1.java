@@ -13,7 +13,7 @@ public final class FoldingFeatureObserver$registerLayoutStateChangeCallback$1$in
     /** <init>(Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1$2;Lr6/d;)V */
     public static void initialize(Object self, Object arg1, Object arg2) throws Throwable {
         ((api.androidx.slidingpanelayout.widget.FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1$2$1) self).this$0 = arg1;
-        ((api.t6.d) self).$init(arg2);
+        ((api.t6.ContinuationImpl$d) self).$init(arg2);
         return;
     }
 

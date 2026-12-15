@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences.filters;
 
-/** com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a */
+/** FiltersGroupFragment.kt (com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a) */
 public final class FiltersGroupFragment$a$a {
     public int e;
     /** Lcom/adguard/android/ui/fragment/preferences/filters/FiltersGroupFragment; */
@@ -11,7 +11,7 @@ public final class FiltersGroupFragment$a$a {
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a) self).i = arg2;
         arg1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -26,7 +26,7 @@ public final class FiltersGroupFragment$a$a {
         Object o0 = null, o1 = null, o2 = null, o3 = null, o4 = null, o5 = null, o7 = null;
         int i4 = 0, i6 = 0, i7 = 0;
         o0 = "this$0";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o2 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a$a.$allocate();
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a$a) o2).$init(arg1);
         o3 = api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a$b.$allocate();
@@ -47,11 +47,11 @@ public final class FiltersGroupFragment$a$a {
         Object o0 = null, o1 = null;
         int i0 = 0, i1 = 0, iA1 = 0, iA3 = 0;
         o0 = "$this$null";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = "view";
-        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
         arg1 = "<anonymous parameter 1>";
-        api.kotlin.jvm.internal.p.g(arg3, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
         iA1 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a) self).e;
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI) arg2).setMiddleTitle(iA1);
         iA1 = api.e.e.b2;
@@ -60,7 +60,7 @@ public final class FiltersGroupFragment$a$a {
         o0 = null;
         i1 = 0;
         o1 = null;
-        api.p5.l$a.a(arg2, iA1, i1, iA3, o0);
+        api.p5.StartImage$a.a(arg2, iA1, i1, iA3, o0);
         arg1 = ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a) self).i;
         arg3 = api.X1.i.$allocate();
         ((api.X1.i) arg3).$init(arg1);
@@ -70,11 +70,11 @@ public final class FiltersGroupFragment$a$a {
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITI.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.preferences.filters.FiltersGroupFragment$a$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

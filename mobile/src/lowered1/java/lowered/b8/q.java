@@ -1,6 +1,6 @@
 package lowered.b8;
 
-/** b8.q */
+/** methodSignatureMapping.kt (b8.q) */
 public final class q {
     /** Lb8/q; */
     public static Object a;
@@ -68,7 +68,7 @@ public final class q {
             switch (block) {
                 case 0:
                     o0 = "possiblyPrimitiveType";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = (arg1 instanceof api.b8.o$d ? 1 : 0);
                     if (i0 == 0) { block = 3; continue; }
                 case 1:
@@ -78,11 +78,11 @@ public final class q {
                     if (o1 == null) { block = 3; continue; }
                 case 2:
                     arg1 = ((api.b8.o$d) o0).i();
-                    arg1 = ((api.r8.e) arg1).getWrapperFqName();
-                    arg1 = api.r8.d.c(arg1);
-                    arg1 = ((api.r8.d) arg1).f();
+                    arg1 = ((api.r8.JvmPrimitiveType) arg1).getWrapperFqName();
+                    arg1 = api.r8.JvmClassName.c(arg1);
+                    arg1 = ((api.r8.JvmClassName) arg1).f();
                     o0 = "getInternalName(...)";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     arg1 = ((api.b8.q) self).i(arg1);
                 case 3:
                     return arg1;
@@ -99,12 +99,12 @@ public final class q {
             switch (block) {
                 case 0:
                     o0 = "representation";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     ((api.java.lang.CharSequence) arg1).length();
                     i0 = 0;
                     o0 = null;
                     i1 = ((api.java.lang.String) arg1).charAt(i0);
-                    o2 = api.r8.e.values();
+                    o2 = api.r8.JvmPrimitiveType.values();
                     i3 = java.lang.reflect.Array.getLength(o2);
                     i4 = i0;
                 case 1:
@@ -113,7 +113,7 @@ public final class q {
                     if (i4 >= i3) { block = 5; continue; }
                 case 2:
                     o6 = ((Object[]) o2)[i4];
-                    o7 = ((api.r8.e) o6).getDesc();
+                    o7 = ((api.r8.JvmPrimitiveType) o6).getDesc();
                     i7 = ((api.java.lang.String) o7).charAt(i0);
                     if (i7 != i1) { block = 4; continue; }
                 case 3:
@@ -144,7 +144,7 @@ public final class q {
                 case 11:
                     o0 = api.b8.o$a.$allocate();
                     arg1 = ((api.java.lang.String) arg1).substring(i4);
-                    api.kotlin.jvm.internal.p.f(arg1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o3);
                     arg1 = ((api.b8.q) self).h(arg1);
                     ((api.b8.o$a) o0).$init(arg1);
                 case 12:
@@ -162,7 +162,7 @@ public final class q {
                     i1 = ((api.java.lang.String) arg1).length();
                     i1 = i1 - i4;
                     arg1 = ((api.java.lang.String) arg1).substring(i4, i1);
-                    api.kotlin.jvm.internal.p.f(arg1, o3);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o3);
                     ((api.b8.o$c) o0).$init(arg1);
                     block = 12; continue;
                 case 16:
@@ -175,7 +175,7 @@ public final class q {
     public static Object i(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "internalName";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         o0 = api.b8.o$c.$allocate();
         ((api.b8.o$c) o0).$init(arg1);
         return o0;
@@ -190,7 +190,7 @@ public final class q {
             switch (block) {
                 case 0:
                     o0 = "primitiveType";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     o0 = api.b8.q$a.a;
                     iA1 = ((api.java.lang.Enum) arg1).ordinal();
                     iA1 = ((int[]) o0)[iA1];
@@ -205,8 +205,8 @@ public final class q {
                         case 8: block = 2; continue;
                     }
                 case 1:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
                 case 2:
                     arg1 = api.b8.o.a;
@@ -262,7 +262,7 @@ public final class q {
             switch (block) {
                 case 0:
                     o0 = "type";
-                    api.kotlin.jvm.internal.p.g(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
                     i0 = (arg1 instanceof api.b8.o$a ? 1 : 0);
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
@@ -284,7 +284,7 @@ public final class q {
                     arg1 = ((api.b8.o$d) arg1).i();
                     if (arg1 == null) { block = 5; continue; }
                 case 4:
-                    arg1 = ((api.r8.e) arg1).getDesc();
+                    arg1 = ((api.r8.JvmPrimitiveType) arg1).getDesc();
                     if (arg1 != null) { block = 8; continue; }
                 case 5:
                     arg1 = "V";
@@ -306,8 +306,8 @@ public final class q {
                 case 8:
                     return arg1;
                 case 9:
-                    arg1 = api.e7.l.$allocate();
-                    ((api.e7.l) arg1).$init();
+                    arg1 = api.e7.NoWhenBranchMatchedException.$allocate();
+                    ((api.e7.NoWhenBranchMatchedException) arg1).$init();
                     throw (Throwable) arg1;
             }
         }

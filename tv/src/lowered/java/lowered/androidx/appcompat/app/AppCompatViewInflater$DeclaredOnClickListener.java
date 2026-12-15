@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatViewInflater$DeclaredOnClickListener */
+/** AppCompatViewInflater.java (androidx.appcompat.app.AppCompatViewInflater$DeclaredOnClickListener) */
 public final class AppCompatViewInflater$DeclaredOnClickListener {
     /** Landroid/view/View; */
     public Object mHostView;

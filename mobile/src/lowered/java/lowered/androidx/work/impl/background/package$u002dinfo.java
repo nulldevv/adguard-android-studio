@@ -1,5 +1,5 @@
 package lowered.androidx.work.impl.background;
 
-/** androidx.work.impl.background.package-info */
+/** package-info.java (androidx.work.impl.background.package-info) */
 public final class package$u002dinfo {
 }

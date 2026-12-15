@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.activity;
 
-/** com.adguard.android.ui.activity.AssistantActivity */
+/** AssistantActivity.kt (com.adguard.android.ui.activity.AssistantActivity) */
 public final class AssistantActivity {
     /** Lcom/adguard/android/ui/activity/AssistantActivity$a; */
     public static Object w;
@@ -19,12 +19,12 @@ public final class AssistantActivity {
         o1 = null;
         ((api.com.adguard.android.ui.activity.AssistantActivity$a) o0).$init(o1);
         api.com.adguard.android.ui.activity.AssistantActivity.w = o0;
-        o0 = api.C3.a.$allocate();
-        o1 = api.C3.q.a;
+        o0 = api.C3.AsyncLoggerDecorator.$allocate();
+        o1 = api.C3.LoggerFactory.a;
         o2 = api.com.adguard.android.ui.activity.AssistantActivity.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
-        o1 = ((api.C3.q) o1).b(o2);
-        ((api.C3.a) o0).$init(o1);
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
+        o1 = ((api.C3.LoggerFactory) o1).b(o2);
+        ((api.C3.AsyncLoggerDecorator) o0).$init(o1);
         api.com.adguard.android.ui.activity.AssistantActivity.x = o0;
         i0 = api.e.b.a;
         api.com.adguard.android.ui.activity.AssistantActivity.y = i0;
@@ -41,12 +41,12 @@ public final class AssistantActivity {
         i2 = 2;
         i3 = 0;
         o3 = null;
-        ((api.Z4.l) self).$init(i0, i1, i2, o3);
+        ((api.Z4.NavigationFragmentActivity) self).$init(i0, i1, i2, o3);
         o0 = api.com.adguard.android.ui.activity.AssistantActivity$b.$allocate();
         ((api.com.adguard.android.ui.activity.AssistantActivity$b) o0).$init(o3);
         o1 = api.androidx.lifecycle.ViewModelLazy.$allocate();
-        o2 = api.I2.m.class;
-        o2 = api.kotlin.jvm.internal.H.b(o2);
+        o2 = api.I2.AssistantViewModel.class;
+        o2 = api.kotlin.jvm.internal.Reflection.b(o2);
         o4 = api.com.adguard.android.ui.activity.AssistantActivity$c.$allocate();
         ((api.com.adguard.android.ui.activity.AssistantActivity$c) o4).$init(self);
         o5 = api.com.adguard.android.ui.activity.AssistantActivity$d.$allocate();
@@ -86,7 +86,7 @@ public final class AssistantActivity {
                     o2 = " attribute, finish and return";
                     ((api.java.lang.StringBuilder) o1).append(o2);
                     o1 = ((api.java.lang.StringBuilder) o1).$toString();
-                    ((api.C3.a) o0).warn(o1);
+                    ((api.C3.AsyncLoggerDecorator) o0).warn(o1);
                     i0 = 0;
                     o0 = null;
                     return i0;
@@ -95,23 +95,23 @@ public final class AssistantActivity {
     }
 
     /** onCreate(Landroid/os/Bundle;)V */
-    public static void onCreate(Object self, Object arg1) throws Throwable {
+    public static void onCreate(Object self, Object savedInstanceState) throws Throwable {
         int i0 = 0;
         i0 = 1;
         ((api.android.app.Activity) self).requestWindowFeature(i0);
-        ((api.T4.d) self).$parent$onCreate(arg1);
+        ((api.T4.SymbioticActivity) self).onCreate(savedInstanceState);
         return;
     }
 
     /** r(Landroid/os/Bundle;)V */
-    public static void r(Object self, Object arg1) throws Throwable {
+    public static void r(Object self, Object savedInstanceState) throws Throwable {
         Object o0 = null, o1 = null;
         int i1 = 0, iA1 = 0;
         int block = 0;
         for (;;) {
             switch (block) {
                 case 0:
-                    ((api.T4.d) self).$parent$r(arg1);
+                    ((api.T4.SymbioticActivity) self).$parent$r(savedInstanceState);
                     iA1 = ((api.com.adguard.android.ui.activity.AssistantActivity) self).R();
                     if (iA1 != 0) { block = 2; continue; }
                 case 1:
@@ -119,15 +119,15 @@ public final class AssistantActivity {
                     return;
                 case 2:
                     iA1 = api.e.g.b;
-                    ((api.T4.d) self).setContentView(iA1);
+                    ((api.T4.SymbioticActivity) self).setContentView(iA1);
                     iA1 = api.e.f.P6;
-                    arg1 = api.androidx.navigation.ActivityKt.findNavController(self, iA1);
-                    o0 = ((api.androidx.navigation.NavController) arg1).getNavInflater();
+                    savedInstanceState = api.androidx.navigation.ActivityKt.findNavController(self, iA1);
+                    o0 = ((api.androidx.navigation.NavController) savedInstanceState).getNavInflater();
                     i1 = api.e.i.a;
                     o0 = ((api.androidx.navigation.NavInflater) o0).inflate(i1);
                     o1 = ((api.android.app.Activity) self).getIntent();
                     o1 = ((api.android.content.Intent) o1).getExtras();
-                    ((api.androidx.navigation.NavController) arg1).setGraph(o0, o1);
+                    ((api.androidx.navigation.NavController) savedInstanceState).setGraph(o0, o1);
                     return;
             }
         }

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.tv.user_rules;
 
-/** com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a */
+/** TvUserRulesFragment.kt (com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) */
 public final class TvUserRulesFragment$f$a {
     /** Ly4/b; */
     public Object e;
@@ -16,7 +16,7 @@ public final class TvUserRulesFragment$f$a {
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) self).i = arg2;
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) self).j = arg3;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -24,7 +24,7 @@ public final class TvUserRulesFragment$f$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) self).invoke(arg1);
-        arg1 = api.m6.E.a;
+        arg1 = api.m6.Unit.a;
         return arg1;
     }
 
@@ -37,10 +37,10 @@ public final class TvUserRulesFragment$f$a {
             switch (block) {
                 case 0:
                     o0 = "$this$entities";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) self).e;
-                    o0 = ((api.y4.b) o0).a();
-                    o0 = bridge.Runtime.cast(o0, api.b2.G$a.class);
+                    o0 = ((api.y4.OptionalHolder) o0).a();
+                    o0 = bridge.Runtime.cast(o0, api.b2.TvUserRulesViewModel$a.class);
                     if (o0 != null) { block = 2; continue; }
                 case 1:
                     return;
@@ -49,7 +49,7 @@ public final class TvUserRulesFragment$f$a {
                     o2 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) self).i;
                     ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$a) o1).$init(o2);
                     ((api.java.util.List) arg1).add(o1);
-                    o1 = ((api.b2.G$a) o0).a();
+                    o1 = ((api.b2.TvUserRulesViewModel$a) o0).a();
                     o2 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) self).i;
                     o3 = api.java.util.ArrayList.$allocate();
                     i4 = 10;
@@ -68,7 +68,7 @@ public final class TvUserRulesFragment$f$a {
                 case 5:
                     return;
                 case 6:
-                    o7 = ((api.b2.G$a) o0).b();
+                    o7 = ((api.b2.TvUserRulesViewModel$a) o0).b();
                     i7 = ((api.java.util.List) o7).contains(o4);
                     i7 = i7 ^ 1;
                     ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$c) o5).$init(o2, o6, o4, i7);
@@ -78,7 +78,7 @@ public final class TvUserRulesFragment$f$a {
                     ((api.java.util.List) arg1).addAll(o3);
                     arg1 = ((api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a) self).j;
                     o0 = api.com.adguard.android.ui.fragment.tv.user_rules.TvUserRulesFragment$f$a$a.e;
-                    ((api.L3.a) arg1).m(o0);
+                    ((api.L3.AbstractRecyclerPackager) arg1).m(o0);
                     return;
             }
         }

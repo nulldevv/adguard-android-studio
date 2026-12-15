@@ -1,6 +1,6 @@
 package lowered.androidx.fragment.app;
 
-/** androidx.fragment.app.FragmentFactory */
+/** FragmentFactory.java (androidx.fragment.app.FragmentFactory) */
 public final class FragmentFactory {
     /** Landroidx/collection/SimpleArrayMap; */
     public static Object sClassCacheMap;

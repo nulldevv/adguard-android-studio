@@ -1,6 +1,6 @@
 package lowered.androidx.activity;
 
-/** androidx.activity.FullyDrawnReporterKt */
+/** FullyDrawnReporter.kt (androidx.activity.FullyDrawnReporterKt) */
 public final class FullyDrawnReporterKt {
 
     /** reportWhenComplete(Landroidx/activity/FullyDrawnReporter;Lkotlin/jvm/functions/Function1;Lj7/d;)Ljava/lang/Object; */
@@ -41,7 +41,7 @@ public final class FullyDrawnReporterKt {
                     arg1 = bridge.Runtime.cast(arg1, api.androidx.activity.FullyDrawnReporter.class);
                 case 7:
                     try {
-                        api.e7.p.b(arg3);
+                        api.e7.Result$p.b(arg3);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 9; continue;
@@ -57,12 +57,12 @@ public final class FullyDrawnReporterKt {
                     ((api.java.lang.IllegalStateException) arg1).$init(arg2);
                     throw (Throwable) arg1;
                 case 11:
-                    api.e7.p.b(arg3);
+                    api.e7.Result$p.b(arg3);
                     ((api.androidx.activity.FullyDrawnReporter) arg1).addReporter();
                     iA2 = ((api.androidx.activity.FullyDrawnReporter) arg1).isFullyDrawnReported();
                     if (iA2 == 0) { block = 13; continue; }
                 case 12:
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
                 case 13:
                     try {
@@ -81,7 +81,7 @@ public final class FullyDrawnReporterKt {
                     api.kotlin.jvm.internal.o.b(i3);
                     ((api.androidx.activity.FullyDrawnReporter) arg1).removeReporter();
                     api.kotlin.jvm.internal.o.a(i3);
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
                 case 17:
                     api.kotlin.jvm.internal.o.b(i3);
@@ -104,7 +104,7 @@ public final class FullyDrawnReporterKt {
                     i0 = ((api.androidx.activity.FullyDrawnReporter) arg1).isFullyDrawnReported();
                     if (i0 == 0) { block = 2; continue; }
                 case 1:
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
                 case 2:
                     i0 = 1;
@@ -119,7 +119,7 @@ public final class FullyDrawnReporterKt {
                     api.kotlin.jvm.internal.o.b(i0);
                     ((api.androidx.activity.FullyDrawnReporter) arg1).removeReporter();
                     api.kotlin.jvm.internal.o.a(i0);
-                    arg1 = api.e7.E.a;
+                    arg1 = api.e7.Unit.a;
                     return arg1;
                 case 5:
                     arg2 = caughtError;

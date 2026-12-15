@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AlertController$1 */
+/** AlertController.java (androidx.appcompat.app.AlertController$1) */
 public final class AlertController$1 {
     /** Landroidx/appcompat/app/AlertController; */
     public Object this$0;

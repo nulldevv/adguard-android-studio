@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.ExpandButton */
+/** ExpandButton.java (androidx.preference.ExpandButton) */
 public final class ExpandButton {
     public long mId;
 

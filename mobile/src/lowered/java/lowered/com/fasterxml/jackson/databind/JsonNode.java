@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.JsonNode */
+/** JsonNode.java (com.fasterxml.jackson.databind.JsonNode) */
 public abstract class JsonNode {
 
     /** _at(Lcom/fasterxml/jackson/core/JsonPointer;)Lcom/fasterxml/jackson/databind/JsonNode; */

@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.preferences;
 
-/** com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a */
+/** AppsManagementFragment.kt (com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a) */
 public final class AppsManagementFragment$p$a {
     /** LC5/b; */
     public Object e;
@@ -13,7 +13,7 @@ public final class AppsManagementFragment$p$a {
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a) self).e = arg1;
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a) self).i = arg2;
         iA1 = 1;
-        ((api.kotlin.jvm.internal.r) self).$init(iA1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(iA1);
         return;
     }
 
@@ -21,7 +21,7 @@ public final class AppsManagementFragment$p$a {
     public static Object invoke(Object self, Object arg1) throws Throwable {
         arg1 = bridge.Runtime.cast(arg1, api.java.util.List.class);
         ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a) self).invoke(arg1);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 
@@ -36,15 +36,15 @@ public final class AppsManagementFragment$p$a {
                     o0 = self;
                     o1 = arg1;
                     o2 = "$this$entities";
-                    api.kotlin.jvm.internal.p.g(o1, o2);
+                    api.kotlin.jvm.internal.Intrinsics.g(o1, o2);
                     o2 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a) o0).e;
-                    o2 = ((api.C5.b) o2).a();
-                    o2 = bridge.Runtime.cast(o2, api.I2.k$e.class);
+                    o2 = ((api.C5.OptionalHolder) o2).a();
+                    o2 = bridge.Runtime.cast(o2, api.I2.AppsManagementViewModel$e.class);
                     if (o2 != null) { block = 2; continue; }
                 case 1:
                     return;
                 case 2:
-                    o3 = ((api.I2.k$e) o2).a();
+                    o3 = ((api.I2.AppsManagementViewModel$e) o2).a();
                     o4 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a) o0).i;
                     o5 = api.java.util.ArrayList.$allocate();
                     i6 = 10;
@@ -56,7 +56,7 @@ public final class AppsManagementFragment$p$a {
                     if (i7 == 0) { block = 5; continue; }
                 case 4:
                     o7 = ((api.java.util.Iterator) o3).next();
-                    o7 = bridge.Runtime.cast(o7, api.I2.k$c.class);
+                    o7 = bridge.Runtime.cast(o7, api.I2.AppsManagementViewModel$c.class);
                     o7 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment.J(o4, o7);
                     ((api.java.util.Collection) o5).add(o7);
                     block = 3; continue;
@@ -65,7 +65,7 @@ public final class AppsManagementFragment$p$a {
                     ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a$a) o3).$init();
                     o3 = api.f7.q.S0(o5, o3);
                     ((api.java.util.List) o1).addAll(o3);
-                    o2 = ((api.I2.k$e) o2).b();
+                    o2 = ((api.I2.AppsManagementViewModel$e) o2).b();
                     o3 = ((api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$p$a) o0).i;
                     o4 = api.java.util.ArrayList.$allocate();
                     i5 = api.f7.q.x(o2, i6);
@@ -76,25 +76,25 @@ public final class AppsManagementFragment$p$a {
                     if (i5 == 0) { block = 12; continue; }
                 case 7:
                     o5 = ((api.java.util.Iterator) o2).next();
-                    o5 = bridge.Runtime.cast(o5, api.I2.k$d.class);
+                    o5 = bridge.Runtime.cast(o5, api.I2.AppsManagementViewModel$d.class);
                     o6 = api.com.adguard.android.ui.fragment.preferences.AppsManagementFragment$a.$allocate();
-                    o7 = ((api.I2.k$d) o5).b();
-                    o9 = ((api.h.d$d) o7).a();
-                    o7 = ((api.I2.k$d) o5).b();
-                    o10 = ((api.h.d$d) o7).b();
-                    o7 = ((api.I2.k$d) o5).b();
-                    i11 = ((api.h.d$d) o7).c();
-                    o12 = api.C5.a.$allocate();
-                    i7 = ((api.I2.k$d) o5).c();
+                    o7 = ((api.I2.AppsManagementViewModel$d) o5).getApp();
+                    o9 = ((api.h.AppsProvider$d) o7).a();
+                    o7 = ((api.I2.AppsManagementViewModel$d) o5).getApp();
+                    o10 = ((api.h.AppsProvider$d) o7).b();
+                    o7 = ((api.I2.AppsManagementViewModel$d) o5).getApp();
+                    i11 = ((api.h.AppsProvider$d) o7).c();
+                    o12 = api.C5.Holder.$allocate();
+                    i7 = ((api.I2.AppsManagementViewModel$d) o5).getFilterTrafficAllowed();
                     o7 = api.java.lang.Boolean.valueOf(i7);
-                    ((api.C5.a) o12).$init(o7);
-                    o13 = ((api.I2.k$d) o5).f();
-                    i14 = ((api.I2.k$d) o5).h();
-                    i15 = ((api.I2.k$d) o5).a();
-                    i16 = ((api.I2.k$d) o5).e();
-                    i17 = ((api.I2.k$d) o5).g();
-                    i18 = ((api.I2.k$d) o5).d();
-                    i5 = ((api.I2.k$d) o5).h();
+                    ((api.C5.Holder) o12).$init(o7);
+                    o13 = ((api.I2.AppsManagementViewModel$d) o5).getIconColorStrategy();
+                    i14 = ((api.I2.AppsManagementViewModel$d) o5).getTrafficRoutingEnabled();
+                    i15 = ((api.I2.AppsManagementViewModel$d) o5).getAdBlockingEnabled();
+                    i16 = ((api.I2.AppsManagementViewModel$d) o5).getHttpsFilteringEnabled();
+                    i17 = ((api.I2.AppsManagementViewModel$d) o5).getProxyEnabled();
+                    i18 = ((api.I2.AppsManagementViewModel$d) o5).getFirewallEnabled();
+                    i5 = ((api.I2.AppsManagementViewModel$d) o5).getTrafficRoutingEnabled();
                     if (i5 != 0) { block = 10; continue; }
                 case 8:
                     i5 = api.e.l.jj;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.datepicker;
 
-/** com.google.android.material.datepicker.DateSelector */
+/** DateSelector.java (com.google.android.material.datepicker.DateSelector) */
 public abstract class DateSelector {
 
     /** getDefaultThemeResId(Landroid/content/Context;)I */

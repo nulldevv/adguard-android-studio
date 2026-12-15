@@ -1,6 +1,6 @@
 package lowered.androidx.preference;
 
-/** androidx.preference.SeekBarPreference */
+/** SeekBarPreference.java (androidx.preference.SeekBarPreference) */
 public final class SeekBarPreference {
     public static final String TAG = "SeekBarPreference";
     public boolean mAdjustable;
@@ -207,7 +207,7 @@ public final class SeekBarPreference {
                 case 4:
                     arg1 = "SeekBarPreference";
                     o0 = "SeekBar view is null in onBindViewHolder.";
-                    api.io.sentry.android.core.w0.d(arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, o0);
                     return;
                 case 5:
                     o0 = ((api.androidx.preference.SeekBarPreference) self).mSeekBarChangeListener;

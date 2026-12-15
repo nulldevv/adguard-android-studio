@@ -1,6 +1,6 @@
 package lowered.androidx.navigation;
 
-/** androidx.navigation.NavArgumentBuilder */
+/** NavDestinationBuilder.kt (androidx.navigation.NavArgumentBuilder) */
 public final class NavArgumentBuilder {
     /** Landroidx/navigation/NavType; */
     public Object _type;
@@ -84,7 +84,7 @@ public final class NavArgumentBuilder {
     public static void setType(Object self, Object arg1) throws Throwable {
         Object o0 = null;
         o0 = "value";
-        api.kotlin.jvm.internal.p.f(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
         ((api.androidx.navigation.NavArgumentBuilder) self)._type = arg1;
         o0 = ((api.androidx.navigation.NavArgumentBuilder) self).builder;
         ((api.androidx.navigation.NavArgument$Builder) o0).setType(arg1);

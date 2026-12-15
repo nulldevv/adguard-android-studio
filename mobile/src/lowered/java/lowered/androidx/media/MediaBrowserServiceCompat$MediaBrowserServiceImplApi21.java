@@ -1,6 +1,6 @@
 package lowered.androidx.media;
 
-/** androidx.media.MediaBrowserServiceCompat$MediaBrowserServiceImplApi21 */
+/** MediaBrowserServiceCompat.java (androidx.media.MediaBrowserServiceCompat$MediaBrowserServiceImplApi21) */
 public final class MediaBrowserServiceCompat$MediaBrowserServiceImplApi21 {
     /** Landroid/os/Messenger; */
     public Object mMessenger;

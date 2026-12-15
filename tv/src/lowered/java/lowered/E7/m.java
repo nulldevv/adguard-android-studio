@@ -1,6 +1,6 @@
 package lowered.E7;
 
-/** E7.m */
+/** context.kt (E7.m) */
 public final class m {
     /** LE7/k; */
     public Object a;
@@ -30,19 +30,19 @@ public final class m {
             switch (block) {
                 case 0:
                     o0 = "components";
-                    api.kotlin.jvm.internal.p.f(arg1, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o0);
                     o0 = "nameResolver";
-                    api.kotlin.jvm.internal.p.f(arg2, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o0);
                     o0 = "containingDeclaration";
-                    api.kotlin.jvm.internal.p.f(arg3, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o0);
                     o0 = "typeTable";
-                    api.kotlin.jvm.internal.p.f(arg4, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg4, o0);
                     o0 = "versionRequirementTable";
-                    api.kotlin.jvm.internal.p.f(arg5, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg5, o0);
                     o0 = "metadataVersion";
-                    api.kotlin.jvm.internal.p.f(arg6, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg6, o0);
                     o0 = "typeParameters";
-                    api.kotlin.jvm.internal.p.f(arg9, o0);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg9, o0);
                     ((api.java.lang.Object) self).$init();
                     ((api.E7.m) self).a = arg1;
                     ((api.E7.m) self).b = arg2;
@@ -51,19 +51,19 @@ public final class m {
                     ((api.E7.m) self).e = arg5;
                     ((api.E7.m) self).f = arg6;
                     ((api.E7.m) self).g = arg7;
-                    o0 = api.E7.E.$allocate();
+                    o0 = api.E7.TypeDeserializer$E.$allocate();
                     arg1 = api.java.lang.StringBuilder.$allocate();
                     ((api.java.lang.StringBuilder) arg1).$init();
                     arg2 = "Deserializer for \"";
                     ((api.java.lang.StringBuilder) arg1).append(arg2);
-                    arg2 = ((api.R6.J) arg3).getName();
+                    arg2 = ((api.R6.Named) arg3).getName();
                     ((api.java.lang.StringBuilder) arg1).append$2(arg2);
                     iA2 = 34;
                     ((api.java.lang.StringBuilder) arg1).append$2(iA2);
                     arg5 = ((api.java.lang.StringBuilder) arg1).$toString();
                     if (arg7 == null) { block = 4; continue; }
                 case 1:
-                    arg1 = ((api.G7.f) arg7).c();
+                    arg1 = ((api.G7.DeserializedContainerSource$f) arg7).c();
                     if (arg1 != null) { block = 3; continue; }
                 case 2:
                     block = 4; continue;
@@ -78,10 +78,10 @@ public final class m {
                     arg2 = self;
                     arg3 = arg8;
                     arg4 = arg9;
-                    ((api.E7.E) arg1).$init(arg2, arg3, arg4, arg5, arg6);
+                    ((api.E7.TypeDeserializer$E) arg1).$init(arg2, arg3, arg4, arg5, arg6);
                     ((api.E7.m) self).h = o0;
-                    arg1 = api.E7.x.$allocate();
-                    ((api.E7.x) arg1).$init(self);
+                    arg1 = api.E7.MemberDeserializer.$allocate();
+                    ((api.E7.MemberDeserializer) arg1).$init(self);
                     ((api.E7.m) self).i = arg1;
                     return;
             }
@@ -140,22 +140,22 @@ public final class m {
                     o0 = self;
                     o1 = "descriptor";
                     o5 = arg1;
-                    api.kotlin.jvm.internal.p.f(arg1, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg1, o1);
                     o1 = "typeParameterProtos";
                     o11 = arg2;
-                    api.kotlin.jvm.internal.p.f(arg2, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg2, o1);
                     o1 = "nameResolver";
                     o4 = arg3;
-                    api.kotlin.jvm.internal.p.f(arg3, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(arg3, o1);
                     o1 = "typeTable";
                     o6 = arg4;
-                    api.kotlin.jvm.internal.p.f(o6, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o6, o1);
                     o1 = "versionRequirementTable";
                     o2 = arg5;
-                    api.kotlin.jvm.internal.p.f(o2, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o2, o1);
                     o1 = "metadataVersion";
                     o8 = arg6;
-                    api.kotlin.jvm.internal.p.f(o8, o1);
+                    api.kotlin.jvm.internal.Intrinsics.f(o8, o1);
                     o1 = api.E7.m.$allocate();
                     o3 = ((api.E7.m) o0).a;
                     i7 = api.n7.i.b(arg6);

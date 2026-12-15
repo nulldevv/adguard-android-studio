@@ -1,6 +1,6 @@
 package lowered.androidx.recyclerview.widget;
 
-/** androidx.recyclerview.widget.RecyclerView$Adapter */
+/** RecyclerView.java (androidx.recyclerview.widget.RecyclerView$Adapter) */
 public abstract class RecyclerView$Adapter {
     public boolean mHasStableIds;
     /** Landroidx/recyclerview/widget/RecyclerView$AdapterDataObservable; */

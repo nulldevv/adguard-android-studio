@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.MetadataListReader$InputStreamOpenTypeReader */
+/** MetadataListReader.java (androidx.emoji2.text.MetadataListReader$InputStreamOpenTypeReader) */
 public final class MetadataListReader$InputStreamOpenTypeReader {
     /** [B */
     public byte[] mByteArray;

@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.BorderDrawable$BorderState */
+/** BorderDrawable.java (com.google.android.material.floatingactionbutton.BorderDrawable$BorderState) */
 public final class BorderDrawable$BorderState {
     /** Lcom/google/android/material/floatingactionbutton/BorderDrawable; */
     public Object this$0;

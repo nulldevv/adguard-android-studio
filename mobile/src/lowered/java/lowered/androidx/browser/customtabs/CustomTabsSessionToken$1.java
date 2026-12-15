@@ -1,6 +1,6 @@
 package lowered.androidx.browser.customtabs;
 
-/** androidx.browser.customtabs.CustomTabsSessionToken$1 */
+/** CustomTabsSessionToken.java (androidx.browser.customtabs.CustomTabsSessionToken$1) */
 public final class CustomTabsSessionToken$1 {
     /** Landroidx/browser/customtabs/CustomTabsSessionToken; */
     public Object this$0;
@@ -23,7 +23,7 @@ public final class CustomTabsSessionToken$1 {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken$1) self).this$0;
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken) o0).mCallbackBinder;
-                        ((api.android.support.customtabs.a) o0).extraCallback(arg1, arg2);
+                        ((api.android.support.customtabs.ICustomTabsCallback) o0).extraCallback(arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -33,7 +33,7 @@ public final class CustomTabsSessionToken$1 {
                 case 2:
                     arg1 = "CustomTabsSessionToken";
                     arg2 = "RemoteException during ICustomTabsCallback transaction";
-                    api.io.sentry.android.core.w0.d(arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, arg2);
                 case 3:
                     return;
             }
@@ -52,7 +52,7 @@ public final class CustomTabsSessionToken$1 {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken$1) self).this$0;
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken) o0).mCallbackBinder;
-                        arg1 = ((api.android.support.customtabs.a) o0).extraCallbackWithResult(arg1, arg2);
+                        arg1 = ((api.android.support.customtabs.ICustomTabsCallback) o0).extraCallbackWithResult(arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -62,7 +62,7 @@ public final class CustomTabsSessionToken$1 {
                 case 2:
                     arg1 = "CustomTabsSessionToken";
                     arg2 = "RemoteException during ICustomTabsCallback transaction";
-                    api.io.sentry.android.core.w0.d(arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, arg2);
                     iA1 = 0;
                     arg1 = null;
                     return arg1;
@@ -81,7 +81,7 @@ public final class CustomTabsSessionToken$1 {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken$1) self).this$0;
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken) o0).mCallbackBinder;
-                        ((api.android.support.customtabs.a) o0).onMessageChannelReady(arg1);
+                        ((api.android.support.customtabs.ICustomTabsCallback) o0).onMessageChannelReady(arg1);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -91,7 +91,7 @@ public final class CustomTabsSessionToken$1 {
                 case 2:
                     arg1 = "CustomTabsSessionToken";
                     o0 = "RemoteException during ICustomTabsCallback transaction";
-                    api.io.sentry.android.core.w0.d(arg1, o0);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, o0);
                 case 3:
                     return;
             }
@@ -109,7 +109,7 @@ public final class CustomTabsSessionToken$1 {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken$1) self).this$0;
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken) o0).mCallbackBinder;
-                        ((api.android.support.customtabs.a) o0).onNavigationEvent(arg1, arg2);
+                        ((api.android.support.customtabs.ICustomTabsCallback) o0).onNavigationEvent(arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -119,7 +119,7 @@ public final class CustomTabsSessionToken$1 {
                 case 2:
                     oA1 = "CustomTabsSessionToken";
                     arg2 = "RemoteException during ICustomTabsCallback transaction";
-                    api.io.sentry.android.core.w0.d(oA1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, arg2);
                 case 3:
                     return;
             }
@@ -137,7 +137,7 @@ public final class CustomTabsSessionToken$1 {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken$1) self).this$0;
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken) o0).mCallbackBinder;
-                        ((api.android.support.customtabs.a) o0).onPostMessage(arg1, arg2);
+                        ((api.android.support.customtabs.ICustomTabsCallback) o0).onPostMessage(arg1, arg2);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -147,7 +147,7 @@ public final class CustomTabsSessionToken$1 {
                 case 2:
                     arg1 = "CustomTabsSessionToken";
                     arg2 = "RemoteException during ICustomTabsCallback transaction";
-                    api.io.sentry.android.core.w0.d(arg1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(arg1, arg2);
                 case 3:
                     return;
             }
@@ -165,7 +165,7 @@ public final class CustomTabsSessionToken$1 {
                     try {
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken$1) self).this$0;
                         o0 = ((api.androidx.browser.customtabs.CustomTabsSessionToken) o0).mCallbackBinder;
-                        ((api.android.support.customtabs.a) o0).onRelationshipValidationResult(arg1, arg2, arg3, arg4);
+                        ((api.android.support.customtabs.ICustomTabsCallback) o0).onRelationshipValidationResult(arg1, arg2, arg3, arg4);
                     } catch (caught.api.android.os.RemoteException error) {
                         caughtError = error;
                         block = 2; continue;
@@ -175,7 +175,7 @@ public final class CustomTabsSessionToken$1 {
                 case 2:
                     oA1 = "CustomTabsSessionToken";
                     arg2 = "RemoteException during ICustomTabsCallback transaction";
-                    api.io.sentry.android.core.w0.d(oA1, arg2);
+                    api.io.sentry.android.core.SentryLogcatAdapter.d(oA1, arg2);
                 case 3:
                     return;
             }

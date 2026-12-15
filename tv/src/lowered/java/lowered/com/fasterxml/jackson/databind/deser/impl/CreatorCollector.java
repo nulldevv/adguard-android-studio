@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.deser.impl;
 
-/** com.fasterxml.jackson.databind.deser.impl.CreatorCollector */
+/** CreatorCollector.java (com.fasterxml.jackson.databind.deser.impl.CreatorCollector) */
 public final class CreatorCollector {
     public static final int C_ARRAY_DELEGATE = 10;
     public static final int C_BIG_DECIMAL = 6;

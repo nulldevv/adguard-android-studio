@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.floatingactionbutton;
 
-/** com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton */
+/** ExtendedFloatingActionButton.java (com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton) */
 public final class ExtendedFloatingActionButton {
     public static final int ANIM_STATE_HIDING = 1;
     public static final int ANIM_STATE_NONE = 0;

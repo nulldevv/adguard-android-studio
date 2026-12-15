@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.node;
 
-/** com.fasterxml.jackson.databind.node.ContainerNode */
+/** ContainerNode.java (com.fasterxml.jackson.databind.node.ContainerNode) */
 public abstract class ContainerNode {
     public static final long serialVersionUID = 1L;
     /** Lcom/fasterxml/jackson/databind/node/JsonNodeFactory; */

@@ -1,6 +1,6 @@
 package lowered.androidx.emoji2.text;
 
-/** androidx.emoji2.text.EmojiExclusions$EmojiExclusions_Reflections */
+/** EmojiExclusions.java (androidx.emoji2.text.EmojiExclusions$EmojiExclusions_Reflections) */
 public final class EmojiExclusions$EmojiExclusions_Reflections {
 
     /** <init>()V */

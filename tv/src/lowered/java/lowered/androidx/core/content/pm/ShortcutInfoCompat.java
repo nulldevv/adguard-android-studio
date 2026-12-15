@@ -1,6 +1,6 @@
 package lowered.androidx.core.content.pm;
 
-/** androidx.core.content.pm.ShortcutInfoCompat */
+/** ShortcutInfoCompat.java (androidx.core.content.pm.ShortcutInfoCompat) */
 public final class ShortcutInfoCompat {
     public static final String EXTRA_LOCUS_ID = "extraLocusId";
     public static final String EXTRA_LONG_LIVED = "extraLongLived";

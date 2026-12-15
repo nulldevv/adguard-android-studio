@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.SystemIdInfoDao_Impl */
+/** SystemIdInfoDao_Impl.java (androidx.work.impl.model.SystemIdInfoDao_Impl) */
 public final class SystemIdInfoDao_Impl {
     /** Landroidx/room/RoomDatabase; */
     public Object __db;
@@ -51,14 +51,14 @@ public final class SystemIdInfoDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o2 = "db";
                     o3 = "androidx.work.impl.model.SystemIdInfoDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o2, o3);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o2, o3);
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -156,8 +156,8 @@ public final class SystemIdInfoDao_Impl {
                     ((api.android.database.Cursor) arg1).close();
                     if (o0 == null) { block = 17; continue; }
                 case 16:
-                    arg1 = api.io.sentry.P2.OK;
-                    ((api.io.sentry.a0) o0).h(arg1);
+                    arg1 = api.io.sentry.SpanStatus.OK;
+                    ((api.io.sentry.ISpan) o0).h(arg1);
                 case 17:
                     ((api.androidx.room.RoomSQLiteQuery) o2).release();
                     return o1;
@@ -165,9 +165,9 @@ public final class SystemIdInfoDao_Impl {
                     if (o0 == null) { block = 20; continue; }
                 case 19:
                     try {
-                        o1 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o1);
-                        ((api.io.sentry.a0) o0).g(oA2);
+                        o1 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o1);
+                        ((api.io.sentry.ISpan) o0).g(oA2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 13; continue;
@@ -183,7 +183,7 @@ public final class SystemIdInfoDao_Impl {
                     ((api.android.database.Cursor) arg1).close();
                     if (o0 == null) { block = 23; continue; }
                 case 22:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 23:
                     ((api.androidx.room.RoomSQLiteQuery) o2).release();
                     throw (Throwable) oA2;
@@ -200,14 +200,14 @@ public final class SystemIdInfoDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o2 = "db";
                     o3 = "androidx.work.impl.model.SystemIdInfoDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o2, o3);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o2, o3);
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -297,8 +297,8 @@ public final class SystemIdInfoDao_Impl {
                     ((api.android.database.Cursor) o4).close();
                     if (o0 == null) { block = 15; continue; }
                 case 14:
-                    o1 = api.io.sentry.P2.OK;
-                    ((api.io.sentry.a0) o0).h(o1);
+                    o1 = api.io.sentry.SpanStatus.OK;
+                    ((api.io.sentry.ISpan) o0).h(o1);
                 case 15:
                     ((api.androidx.room.RoomSQLiteQuery) o2).release();
                     return o5;
@@ -306,9 +306,9 @@ public final class SystemIdInfoDao_Impl {
                     if (o0 == null) { block = 18; continue; }
                 case 17:
                     try {
-                        o3 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o3);
-                        ((api.io.sentry.a0) o0).g(o1);
+                        o3 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o3);
+                        ((api.io.sentry.ISpan) o0).g(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 11; continue;
@@ -324,7 +324,7 @@ public final class SystemIdInfoDao_Impl {
                     ((api.android.database.Cursor) o4).close();
                     if (o0 == null) { block = 21; continue; }
                 case 20:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 21:
                     ((api.androidx.room.RoomSQLiteQuery) o2).release();
                     throw (Throwable) o1;
@@ -341,12 +341,12 @@ public final class SystemIdInfoDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "db";
                     o2 = "androidx.work.impl.model.SystemIdInfoDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o1, o2);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o1, o2);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -372,8 +372,8 @@ public final class SystemIdInfoDao_Impl {
                     }
                 case 5:
                     try {
-                        arg1 = api.io.sentry.P2.OK;
-                        ((api.io.sentry.a0) o0).a(arg1);
+                        arg1 = api.io.sentry.SpanStatus.OK;
+                        ((api.io.sentry.ISpan) o0).a(arg1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 8; continue;
@@ -394,16 +394,16 @@ public final class SystemIdInfoDao_Impl {
                     ((api.androidx.room.RoomDatabase) arg1).endTransaction();
                     if (o0 == null) { block = 11; continue; }
                 case 10:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 11:
                     return;
                 case 12:
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     try {
-                        o1 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o1);
-                        ((api.io.sentry.a0) o0).g(arg1);
+                        o1 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o1);
+                        ((api.io.sentry.ISpan) o0).g(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -420,7 +420,7 @@ public final class SystemIdInfoDao_Impl {
                     ((api.androidx.room.RoomDatabase) o1).endTransaction();
                     if (o0 == null) { block = 17; continue; }
                 case 16:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 17:
                     throw (Throwable) arg1;
             }
@@ -442,12 +442,12 @@ public final class SystemIdInfoDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "db";
                     o2 = "androidx.work.impl.model.SystemIdInfoDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o1, o2);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o1, o2);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -482,8 +482,8 @@ public final class SystemIdInfoDao_Impl {
                     }
                 case 8:
                     try {
-                        arg1 = api.io.sentry.P2.OK;
-                        ((api.io.sentry.a0) o0).a(arg1);
+                        arg1 = api.io.sentry.SpanStatus.OK;
+                        ((api.io.sentry.ISpan) o0).a(arg1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 11; continue;
@@ -504,7 +504,7 @@ public final class SystemIdInfoDao_Impl {
                     ((api.androidx.room.RoomDatabase) arg1).endTransaction();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 14:
                     arg1 = ((api.androidx.work.impl.model.SystemIdInfoDao_Impl) self).__preparedStmtOfRemoveSystemIdInfo_1;
                     ((api.androidx.room.SharedSQLiteStatement) arg1).release(o1);
@@ -513,9 +513,9 @@ public final class SystemIdInfoDao_Impl {
                     if (o0 == null) { block = 17; continue; }
                 case 16:
                     try {
-                        o2 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o2);
-                        ((api.io.sentry.a0) o0).g(arg1);
+                        o2 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o2);
+                        ((api.io.sentry.ISpan) o0).g(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 10; continue;
@@ -532,7 +532,7 @@ public final class SystemIdInfoDao_Impl {
                     ((api.androidx.room.RoomDatabase) o2).endTransaction();
                     if (o0 == null) { block = 20; continue; }
                 case 19:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 20:
                     o0 = ((api.androidx.work.impl.model.SystemIdInfoDao_Impl) self).__preparedStmtOfRemoveSystemIdInfo_1;
                     ((api.androidx.room.SharedSQLiteStatement) o0).release(o1);
@@ -551,12 +551,12 @@ public final class SystemIdInfoDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "db";
                     o2 = "androidx.work.impl.model.SystemIdInfoDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o1, o2);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o1, o2);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -594,8 +594,8 @@ public final class SystemIdInfoDao_Impl {
                     }
                 case 8:
                     try {
-                        arg1 = api.io.sentry.P2.OK;
-                        ((api.io.sentry.a0) o0).a(arg1);
+                        arg1 = api.io.sentry.SpanStatus.OK;
+                        ((api.io.sentry.ISpan) o0).a(arg1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 11; continue;
@@ -616,7 +616,7 @@ public final class SystemIdInfoDao_Impl {
                     ((api.androidx.room.RoomDatabase) arg1).endTransaction();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 14:
                     arg1 = ((api.androidx.work.impl.model.SystemIdInfoDao_Impl) self).__preparedStmtOfRemoveSystemIdInfo;
                     ((api.androidx.room.SharedSQLiteStatement) arg1).release(o1);
@@ -625,9 +625,9 @@ public final class SystemIdInfoDao_Impl {
                     if (o0 == null) { block = 17; continue; }
                 case 16:
                     try {
-                        oA2 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(oA2);
-                        ((api.io.sentry.a0) o0).g(arg1);
+                        oA2 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(oA2);
+                        ((api.io.sentry.ISpan) o0).g(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 10; continue;
@@ -644,7 +644,7 @@ public final class SystemIdInfoDao_Impl {
                     ((api.androidx.room.RoomDatabase) oA2).endTransaction();
                     if (o0 == null) { block = 20; continue; }
                 case 19:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 20:
                     oA2 = ((api.androidx.work.impl.model.SystemIdInfoDao_Impl) self).__preparedStmtOfRemoveSystemIdInfo;
                     ((api.androidx.room.SharedSQLiteStatement) oA2).release(o1);

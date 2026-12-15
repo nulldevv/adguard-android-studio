@@ -1,6 +1,6 @@
 package lowered.androidx.work.impl.model;
 
-/** androidx.work.impl.model.WorkProgressDao_Impl */
+/** WorkProgressDao_Impl.java (androidx.work.impl.model.WorkProgressDao_Impl) */
 public final class WorkProgressDao_Impl {
     /** Landroidx/room/RoomDatabase; */
     public Object __db;
@@ -44,12 +44,12 @@ public final class WorkProgressDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "db";
                     o2 = "androidx.work.impl.model.WorkProgressDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o1, o2);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o1, o2);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -84,8 +84,8 @@ public final class WorkProgressDao_Impl {
                     }
                 case 8:
                     try {
-                        arg1 = api.io.sentry.P2.OK;
-                        ((api.io.sentry.a0) o0).a(arg1);
+                        arg1 = api.io.sentry.SpanStatus.OK;
+                        ((api.io.sentry.ISpan) o0).a(arg1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 11; continue;
@@ -106,7 +106,7 @@ public final class WorkProgressDao_Impl {
                     ((api.androidx.room.RoomDatabase) arg1).endTransaction();
                     if (o0 == null) { block = 14; continue; }
                 case 13:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 14:
                     arg1 = ((api.androidx.work.impl.model.WorkProgressDao_Impl) self).__preparedStmtOfDelete;
                     ((api.androidx.room.SharedSQLiteStatement) arg1).release(o1);
@@ -115,9 +115,9 @@ public final class WorkProgressDao_Impl {
                     if (o0 == null) { block = 17; continue; }
                 case 16:
                     try {
-                        o2 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o2);
-                        ((api.io.sentry.a0) o0).g(arg1);
+                        o2 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o2);
+                        ((api.io.sentry.ISpan) o0).g(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 10; continue;
@@ -134,7 +134,7 @@ public final class WorkProgressDao_Impl {
                     ((api.androidx.room.RoomDatabase) o2).endTransaction();
                     if (o0 == null) { block = 20; continue; }
                 case 19:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 20:
                     o0 = ((api.androidx.work.impl.model.WorkProgressDao_Impl) self).__preparedStmtOfDelete;
                     ((api.androidx.room.SharedSQLiteStatement) o0).release(o1);
@@ -152,12 +152,12 @@ public final class WorkProgressDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "db";
                     o2 = "androidx.work.impl.model.WorkProgressDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o1, o2);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o1, o2);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -184,8 +184,8 @@ public final class WorkProgressDao_Impl {
                     }
                 case 5:
                     try {
-                        o2 = api.io.sentry.P2.OK;
-                        ((api.io.sentry.a0) o0).a(o2);
+                        o2 = api.io.sentry.SpanStatus.OK;
+                        ((api.io.sentry.ISpan) o0).a(o2);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 8; continue;
@@ -206,7 +206,7 @@ public final class WorkProgressDao_Impl {
                     ((api.androidx.room.RoomDatabase) o2).endTransaction();
                     if (o0 == null) { block = 11; continue; }
                 case 10:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 11:
                     o0 = ((api.androidx.work.impl.model.WorkProgressDao_Impl) self).__preparedStmtOfDeleteAll;
                     ((api.androidx.room.SharedSQLiteStatement) o0).release(o1);
@@ -215,9 +215,9 @@ public final class WorkProgressDao_Impl {
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     try {
-                        o3 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o3);
-                        ((api.io.sentry.a0) o0).g(o2);
+                        o3 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o3);
+                        ((api.io.sentry.ISpan) o0).g(o2);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -234,7 +234,7 @@ public final class WorkProgressDao_Impl {
                     ((api.androidx.room.RoomDatabase) o3).endTransaction();
                     if (o0 == null) { block = 17; continue; }
                 case 16:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 17:
                     o0 = ((api.androidx.work.impl.model.WorkProgressDao_Impl) self).__preparedStmtOfDeleteAll;
                     ((api.androidx.room.SharedSQLiteStatement) o0).release(o1);
@@ -252,14 +252,14 @@ public final class WorkProgressDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     i1 = 0;
                     o1 = null;
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o2 = "db";
                     o3 = "androidx.work.impl.model.WorkProgressDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o2, o3);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o2, o3);
                     block = 3; continue;
                 case 2:
                     o0 = o1;
@@ -365,8 +365,8 @@ public final class WorkProgressDao_Impl {
                     ((api.android.database.Cursor) arg1).close();
                     if (o0 == null) { block = 19; continue; }
                 case 18:
-                    arg1 = api.io.sentry.P2.OK;
-                    ((api.io.sentry.a0) o0).h(arg1);
+                    arg1 = api.io.sentry.SpanStatus.OK;
+                    ((api.io.sentry.ISpan) o0).h(arg1);
                 case 19:
                     ((api.androidx.room.RoomSQLiteQuery) o2).release();
                     return o1;
@@ -374,9 +374,9 @@ public final class WorkProgressDao_Impl {
                     if (o0 == null) { block = 22; continue; }
                 case 21:
                     try {
-                        o3 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o3);
-                        ((api.io.sentry.a0) o0).g(o1);
+                        o3 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o3);
+                        ((api.io.sentry.ISpan) o0).g(o1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 15; continue;
@@ -392,7 +392,7 @@ public final class WorkProgressDao_Impl {
                     ((api.android.database.Cursor) arg1).close();
                     if (o0 == null) { block = 25; continue; }
                 case 24:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 25:
                     ((api.androidx.room.RoomSQLiteQuery) o2).release();
                     throw (Throwable) o1;
@@ -409,12 +409,12 @@ public final class WorkProgressDao_Impl {
         for (;;) {
             switch (block) {
                 case 0:
-                    o0 = api.io.sentry.r1.q();
+                    o0 = api.io.sentry.Sentry.q();
                     if (o0 == null) { block = 2; continue; }
                 case 1:
                     o1 = "db";
                     o2 = "androidx.work.impl.model.WorkProgressDao";
-                    o0 = ((api.io.sentry.a0) o0).v(o1, o2);
+                    o0 = ((api.io.sentry.ISpan) o0).v(o1, o2);
                     block = 3; continue;
                 case 2:
                     i0 = 0;
@@ -440,8 +440,8 @@ public final class WorkProgressDao_Impl {
                     }
                 case 5:
                     try {
-                        arg1 = api.io.sentry.P2.OK;
-                        ((api.io.sentry.a0) o0).a(arg1);
+                        arg1 = api.io.sentry.SpanStatus.OK;
+                        ((api.io.sentry.ISpan) o0).a(arg1);
                     } catch (caught.api.java.lang.Exception error) {
                         caughtError = error;
                         block = 8; continue;
@@ -462,16 +462,16 @@ public final class WorkProgressDao_Impl {
                     ((api.androidx.room.RoomDatabase) arg1).endTransaction();
                     if (o0 == null) { block = 11; continue; }
                 case 10:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 11:
                     return;
                 case 12:
                     if (o0 == null) { block = 14; continue; }
                 case 13:
                     try {
-                        o1 = api.io.sentry.P2.INTERNAL_ERROR;
-                        ((api.io.sentry.a0) o0).a(o1);
-                        ((api.io.sentry.a0) o0).g(arg1);
+                        o1 = api.io.sentry.SpanStatus.INTERNAL_ERROR;
+                        ((api.io.sentry.ISpan) o0).a(o1);
+                        ((api.io.sentry.ISpan) o0).g(arg1);
                     } catch (Throwable error) {
                         caughtError = error;
                         block = 7; continue;
@@ -488,7 +488,7 @@ public final class WorkProgressDao_Impl {
                     ((api.androidx.room.RoomDatabase) o1).endTransaction();
                     if (o0 == null) { block = 17; continue; }
                 case 16:
-                    ((api.io.sentry.a0) o0).j();
+                    ((api.io.sentry.ISpan) o0).j();
                 case 17:
                     throw (Throwable) arg1;
             }

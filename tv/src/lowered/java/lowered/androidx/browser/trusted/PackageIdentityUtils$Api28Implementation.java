@@ -1,6 +1,6 @@
 package lowered.androidx.browser.trusted;
 
-/** androidx.browser.trusted.PackageIdentityUtils$Api28Implementation */
+/** PackageIdentityUtils.java (androidx.browser.trusted.PackageIdentityUtils$Api28Implementation) */
 public final class PackageIdentityUtils$Api28Implementation {
 
     /** <init>()V */

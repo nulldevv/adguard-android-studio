@@ -1,6 +1,6 @@
 package lowered.androidx.core.app;
 
-/** androidx.core.app.RemoteInput$Api20Impl */
+/** RemoteInput.java (androidx.core.app.RemoteInput$Api20Impl) */
 public final class RemoteInput$Api20Impl {
 
     /** <init>()V */

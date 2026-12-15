@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind.ser.impl;
 
-/** com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer */
+/** IndexedListSerializer.java (com.fasterxml.jackson.databind.ser.impl.IndexedListSerializer) */
 public final class IndexedListSerializer {
     public static final long serialVersionUID = 1L;
 

@@ -1,6 +1,6 @@
 package lowered.com.fasterxml.jackson.databind;
 
-/** com.fasterxml.jackson.databind.ObjectWriter */
+/** ObjectWriter.java (com.fasterxml.jackson.databind.ObjectWriter) */
 public final class ObjectWriter {
     /** Lcom/fasterxml/jackson/core/PrettyPrinter; */
     public static Object NULL_PRETTY_PRINTER;

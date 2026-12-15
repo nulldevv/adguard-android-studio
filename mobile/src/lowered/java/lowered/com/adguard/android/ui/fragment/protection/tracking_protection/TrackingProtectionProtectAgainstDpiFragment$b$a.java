@@ -1,6 +1,6 @@
 package lowered.com.adguard.android.ui.fragment.protection.tracking_protection;
 
-/** com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a */
+/** TrackingProtectionProtectAgainstDpiFragment.kt (com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a) */
 public final class TrackingProtectionProtectAgainstDpiFragment$b$a {
     public int e;
     public String i;
@@ -23,7 +23,7 @@ public final class TrackingProtectionProtectAgainstDpiFragment$b$a {
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a) self).m = arg6;
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a) self).n = arg7;
         arg1 = 3;
-        ((api.kotlin.jvm.internal.r) self).$init(arg1);
+        ((api.kotlin.jvm.internal.Lambda) self).$init(arg1);
         return;
     }
 
@@ -37,8 +37,8 @@ public final class TrackingProtectionProtectAgainstDpiFragment$b$a {
     public static void c(Object arg1, Object arg2) throws Throwable {
         Object o0 = null;
         o0 = "$onClick";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
-        api.kotlin.jvm.internal.p.d(arg2);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.d(arg2);
         ((api.kotlin.jvm.functions.Function1) arg1).invoke(arg2);
         return;
     }
@@ -48,11 +48,11 @@ public final class TrackingProtectionProtectAgainstDpiFragment$b$a {
         Object o0 = null, o2 = null, o3 = null, o4 = null;
         int i1 = 0, iA1 = 0;
         o0 = "$this$null";
-        api.kotlin.jvm.internal.p.g(arg1, o0);
+        api.kotlin.jvm.internal.Intrinsics.g(arg1, o0);
         arg1 = "view";
-        api.kotlin.jvm.internal.p.g(arg2, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg2, arg1);
         arg1 = "<anonymous parameter 1>";
-        api.kotlin.jvm.internal.p.g(arg3, arg1);
+        api.kotlin.jvm.internal.Intrinsics.g(arg3, arg1);
         iA1 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a) self).e;
         arg3 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a) self).i;
         o0 = ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a) self).j;
@@ -69,17 +69,17 @@ public final class TrackingProtectionProtectAgainstDpiFragment$b$a {
         arg1 = api.k2.d.$allocate();
         ((api.k2.d) arg1).$init(o4);
         ((api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructBase) arg2).setOnClickListener(arg1);
-        api.X4.b.h(arg2, o3);
+        api.X4.ViewColorStrategyExtensions.h(arg2, o3);
         return;
     }
 
     /** invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object; */
     public static Object invoke(Object self, Object arg1, Object arg2, Object arg3) throws Throwable {
-        arg1 = bridge.Runtime.cast(arg1, api.N4.e0$a.class);
+        arg1 = bridge.Runtime.cast(arg1, api.N4.UniversalViewHolder$a.class);
         arg2 = bridge.Runtime.cast(arg2, api.com.adguard.mobile.multikit.common.ui.view.construct.ConstructITDS.class);
-        arg3 = bridge.Runtime.cast(arg3, api.N4.P$b.class);
+        arg3 = bridge.Runtime.cast(arg3, api.N4.RecyclerAdapter$b.class);
         ((api.com.adguard.android.ui.fragment.protection.tracking_protection.TrackingProtectionProtectAgainstDpiFragment$b$a) self).b(arg1, arg2, arg3);
-        arg1 = api.e7.E.a;
+        arg1 = api.e7.Unit.a;
         return arg1;
     }
 }

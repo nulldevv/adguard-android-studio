@@ -1,6 +1,6 @@
 package lowered.com.google.android.material.badge;
 
-/** com.google.android.material.badge.BadgeUtils */
+/** BadgeUtils.java (com.google.android.material.badge.BadgeUtils) */
 public final class BadgeUtils {
     public static final String LOG_TAG = "BadgeUtils";
     public static boolean USE_COMPAT_PARENT;
@@ -279,7 +279,7 @@ public final class BadgeUtils {
                     ((api.java.lang.StringBuilder) arg1).append(arg3);
                     arg1 = ((api.java.lang.StringBuilder) arg1).$toString();
                     arg2 = "BadgeUtils";
-                    api.io.sentry.android.core.w0.f(arg2, arg1);
+                    api.io.sentry.android.core.SentryLogcatAdapter.f(arg2, arg1);
                 case 5:
                     return;
             }

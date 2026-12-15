@@ -1,6 +1,6 @@
 package lowered.androidx.appcompat.app;
 
-/** androidx.appcompat.app.AppCompatDelegateImpl$AutoNightModeManager */
+/** AppCompatDelegateImpl.java (androidx.appcompat.app.AppCompatDelegateImpl$AutoNightModeManager) */
 public abstract class AppCompatDelegateImpl$AutoNightModeManager {
     /** Landroid/content/BroadcastReceiver; */
     public Object mReceiver;
