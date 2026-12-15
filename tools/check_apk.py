@@ -3,6 +3,7 @@ import hashlib
 import json
 import re
 import struct
+import sys
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -141,6 +142,12 @@ def check(tag):
     expected_java = {f.relative_to(module).as_posix() for f in (module / 'src').rglob('*.java')}
     expected_java.update('../' + f.relative_to(ROOT).as_posix()
                          for f in (ROOT / 'shared/src/main/java').rglob('*.java'))
+    # Windows reports the spelling of the first package directory created.
+    # Check each declared path as well, so collisions cannot hide a missing file.
+    if sys.platform == 'win32':
+        require(len(expected_java) == len(java_files), 'Case collision in Java paths')
+        expected_java = {path.casefold() for path in expected_java}
+        java_files = {path.casefold() for path in java_files}
     require(expected_java == java_files, f'Java source list mismatch {sorted(expected_java ^ java_files)[:5]}')
     require(set(map(descriptor, names)) == lowered, 'Incorrect class bindings')
     definitions = {(json.loads(line)['type']).encode()
